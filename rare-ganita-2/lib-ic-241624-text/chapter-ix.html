@@ -1,0 +1,622 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-241624-text/chapter-ix.html">
+<link rel="prev" href="writingits-development.html">
+<link rel="next" href="../lib-ic-3009089-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=82dbb64fda"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. CHAPTER IX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-chapter-ix" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. CHAPTER IX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Buddhist India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+ILLUSTRATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-iiiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTERS II–IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Chapter V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Chapter VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="writingthe-beginnings.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. WRITING—THE BEGINNINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Chapter VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="writingits-development.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. WRITING—ITS DEVELOPMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. CHAPTER IX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-ix.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. CHAPTER IX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-chapter-ix" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 CHAPTER IX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-chapter-ix" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 CHAPTER IX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-chapter-ix">Chapter 8: CHAPTER IX<a class="headerlink" href="#chapter-8-chapter-ix" title="Permanent link">&para;</a></h1>
+<h2 id="81-chapter-ix">8.1 CHAPTER IX<a class="headerlink" href="#81-chapter-ix" title="Permanent link">&para;</a></h2>
+<p>LANGUAGE AND LITERATURE</p>
+<p>I. GENERAL VIEW N early times there must have been several systems of literature preserved independently among the followers of different schools.</p>
+<p>No one of these schools preserved (that is, learnt by heart) the literature of the others.</p>
+<p>But each knew of the others, talked over the opinions maintained in them, considered in their own Suttas what was preserved in the Suttas of their opponents.</p>
+<p>We have a fair number of well-established instances of men who had received a long training in one school passing over to another.</p>
+<p>These men at. least had thus acquired a familiarity, more or less complete, with two literatures. In the forests adjoining the settlements, the dis­ ciples of the various schools, living a hermit life, occupied themselves, according to the various tend­ encies of the schools to which they belonged, either in meditation or in sacrificial rites, or in practices of self-torture, or in repeating over to themselves,</p>
+<p>140 in teaching to their pupils, the Suttas contain­ ing the tenets of their school.</p>
+<p>Much time was spent in gathering fruits and roots for their susten­ ance, or in going into the village for aims.</p>
+<p>And there was difference of opinion, and of practice, as to the comparative importance attached to the learn­ ing of texts.</p>
+<p>But the hermitages where the learn­ ing, or the repeating, of texts was unknown were the exceptions. Then, besides the Hermits, there was another body of men, greatly respected throughout the country, quite peculiar to India, and not known even there much before the rise of Buddhism, called the Wanderers Paribbdjaka).</p>
+<p>They were teachers, or sophists, who spent eight or nine months of every year wandering about precisely with the object of engaging in conversational discussions on matters of ethics and philosophy, nature lore and mysticism. Like the sophists among the Greeks, they differed very much in intelligence, in earnestness, and in honesty.</p>
+<p>Some are described as “ Eel-wrigglers,” “ Ilair-splitters,” and not without reason if we may fairly judge from the specimens of their lucubrations preserved by their opponents.1</p>
+<p>But there must have been many of a very different character, or the high reputation they enjoyed, as a body, would scarcely have been maintained.</p>
+<p>We hear of halls put up for their accommodation, for the discussion by them of their systems of belief.</p>
+<p>Such was “ The Hall ” in Queen Mallika’s park at Savatthi,5 and the “ Gabled Pavilion” put up by the Licchavi clan in<sup id="fnref:p158-1"><a class="footnote-ref" href="#fn:p158-1">1</a></sup><sup id="fnref:p158-2"><a class="footnote-ref" href="#fn:p158-2">2</a></sup> the Great Wood adjoining their capital of Vesali, and often mentioned in the books as the resort of the Wanderers.</p>
+<p>Or a special space was set apart for them in the groves adjoining the settlement,— such were the sweet-smelling Champaka Grove on the borders of the lake dug out by Queen Gaggara at Champa1; the Mora-11 ivapa, the place where the peacocks were fed, at Rajagaha,5 and others.</p>
+<p>The Wanderers are often represented as meeting one another at such places, or at the rest-houses (chowltries) which it was a prevalent custom for vil­ lagers to put up on the roadside for the common use of travellers.</p>
+<p>And they wrere in the habit, on their journeys, of calling on other Wanderers, or on the learned brahmins, or on the Hermits, resident in the neighbourhood of the places where they stopped. So Dlgha-nakha calls on the Buddha," the Buddha visits Sakuludayi,1 Vekhanassa calls on the Buddha,6 Keniya does the same," and Total iputta calls on Samiddhi.’</p>
+<p>The residents also,' both to testify respect and to listen to their talk, used to call on the Wanderers when the latter stayed in or near a village— evidence both of the popularity of the Wanderers, and of the frequent interchange of opinion. The Wanderers, some of whom were women, were not ascetics, except so far as they were celibates. The practices of self-mortification are always re­ ferred to as carried out by the Hermits in the woods. The Buddha, before he attained Nirvana under the<sup id="fnref:p159-1"><a class="footnote-ref" href="#fn:p159-1">3</a></sup><sup id="fnref:p159-2"><a class="footnote-ref" href="#fn:p159-2">4</a></sup><sup id="fnref:p159-3"><a class="footnote-ref" href="#fn:p159-3">5</a></sup><sup id="fnref:p159-4"><a class="footnote-ref" href="#fn:p159-4">6</a></sup><sup id="fnref:p159-5"><a class="footnote-ref" href="#fn:p159-5">7</a></sup><sup id="fnref:p159-6"><a class="footnote-ref" href="#fn:p159-6">8</a></sup> Tree of Wisdom, had been such a self-torturer {tdpasa) in the woods on the banks of the Nerafljaiu.</p>
+<p>Thenceforward he became a Wanderer. was easy to pass from one career to the other.</p>
+<p>But they were quite distinct, were spoken of by different names, and in the priestly law-books we find quite different regulations laid down for the Hermits on the one hand, and the Wanderers on the other.1 We have the names of a considerable number of the individuals in both of these classes.</p>
+<p>And not only the personal names.</p>
+<p>In those cases when a number of individuals acknowledged the leader­ ship of one teacher, or adhered to the same set of opinions (whether attributed to one teacher or not), they had also corporate names. Thus the members of that Order which we call the Buddhist Order were called Sakyaputtiya Samanas.</p>
+<p>Each order was called a Sangha. The members of the Sangha which we call the Jain Order were called the Niganthas, “ The Unfettered.”</p>
+<p>There was an Order the mem­ bers of which were called the Ajivaka, the “ Men of the Livelihood.”</p>
+<p>Both of these orders were older than the Buddhist.</p>
+<p>The Jains have.remained as an organised community all through the history of India from before the rise of Buddhism down to to-day. The Aji.vakas still existed as an organised community down to the time of Asoka’s grandson Dasaratha, who gave them, as we learn from the in­ scriptions on the caves, certain cave-hermitages. They have long ago died out.</p>
+<p>And with the dis-<sup id="fnref:p160-1"><a class="footnote-ref" href="#fn:p160-1">9</a></sup> appearance of the Order, the Suttas containing their ideas have vanished also.</p>
+<p>B'or during a long period they existed only in the memories of the members of the Order; and even after writing was applied to the preservation of such literary works, it was only the members of the Order or lay adherents of the school who would copy them.</p>
+<p>There are many references' in Jain and Buddhist books to this Or­ der, and to the opinions they professed.</p>
+<p>And it will be possible, when these have been fully com­ pared and summarised, to arrive at a more or less complete and accurate view of their tenets. The names of other orders, of which we know little more than the names, have been preserved in the Anguttara.2</p>
+<p>And the existence of at least two or three others can be inferred from incidental refer­ ences.</p>
+<p>There is still in existence a Vaikhanasa Sutra, of about the third century A.D ., which pur­ ports to contain the rules of an Order founded by one Vikhanas.</p>
+<p>It has just been mentioned that a certain Vekhanassa, a Wanderer, called on the Bud­ dha.</p>
+<p>It is not improbable that he belonged to that Order.</p>
+<p>In a note on Panini, iv. 3. no, there are mentioned two brahmin orders, the Karmandinas and the Parasarinas.</p>
+<p>Now in the Majjhima (3. 298) the opinions of a certain Parasariya, a brahmin teacher, are discussed by the Buddha.</p>
+<p>It is very probable that he was either the founder or an ad­ herent of the second of these schools.</p>
+<p>In any case the Order still existed at the time when the note<sup id="fnref:p161-1"><a class="footnote-ref" href="#fn:p161-1">10</a></sup><sup id="fnref:p161-2"><a class="footnote-ref" href="#fn:p161-2">11</a></sup> v ^X . Tismw! _ /</p>
+<p>Paiiini was made; and it is probably referred to in an inscription mentioned by Cunningham.1 Of the other schools or corporate bodies of Wan­ derers, or of Hermits, only the names are known. But as even the names throw light on the movement they may here be mentioned.2</p>
+<p>They are</p>
+<p>!. Munda-sdvaka.— “ The disciples of the Shave­ ling.” 2. Jatilaka.— “ Those who wear their hair in braids.”</p>
+<p>To do so was the rule for those of the Hermits who were brahmins, and perhaps other her­ mits also did so.</p>
+<p>In that case they cannot have formed one corporate body. 3. Magandika.— This name is probably derived from the name of the founder of a corporate body. But all their records have perished, and we know nothing of them otherwise. 4. Tcdandikd.— “ The bearers of the triple staff.” This is probably the name given, in the Buddhist community, to those of the Wanderers (not Her­ mits) who were brahmins.</p>
+<p>They were not allowed, by their rules, to wear their hair in braids, but must either have their heads shaved entirely, or so shaved as to leave a forelock only. 5. Aviruddkaka.—“ The friends.”</p>
+<p>We know as yet nothing otherwise about them. 6. Gotamakd.— “ The followers of Gotama.” These are almost certainly the followers of Devadatta, the Buddha’s cousin, who founded an Order in opposi­ tion to the Buddhist Order, on the ground that the<sup id="fnref:p162-1"><a class="footnote-ref" href="#fn:p162-1">12</a></sup><sup id="fnref:p162-2"><a class="footnote-ref" href="#fn:p162-2">13</a></sup> latter was too easy-going in its regulations as to food, and did not favour asceticism.</p>
+<p>D ev a d h a m m ika Those who follow the re­ ligion of the gods” or perhaps “ of the god." neither interpretation do we know the exact mean­ ing of the term. We find in this curious list several names, used technically as the designation of particular orders, or bodies of relig icu x, but in meaning applicable quite as much to most of the others.</p>
+<p>1 hey all claimed to be pure as regards means of livelihood (like the Ajlvakas); to be unfettered (like the Niganthas) ; to be friends (like the Aviruddhakas); they were all, except the Jatilakas, Wanderers, they were all mendicants (Bhikshus).</p>
+<p>The names can only gradually have come to have the special mean­ ing of the member of one division or order, only. We find a similar state of things in the names of Christian sects in England to-day.</p>
+<p>And a consider­ able time must have elapsed before the names could thus have become specialised.</p>
+<p>All this is very suggestive from more than one point of view.</p>
+<p>And as some of these points are of the first importance for a right understanding of the questions of language and literature, I may be al­ lowed to enlarge a little on one or two of them. is clear, in the first place, that there was no obstacle, arising from diversity of language, to intercourse — and that not merely as regards ordinary conversa­ tion about the ordinary necessities of daily life, but as regards philosophical and religious discussions of a subtle and earnest kind.</p>
+<p>The common language widely understood — used from the land of the Kurus in the west to Magadha in the east, north­ wards at Sfivatthi and Kusinara in the Nepal hills, and southwards in one direction as far as Ujjen could not have been Sanskrit.</p>
+<p>Classical Sanskrit was not yet in existence ; and the language used in the Brahmanas was neither sufficiently known out­ side the widely scattered schools of the brahmins, nor of a nature to lend itself easily to such discus­ sions.</p>
+<p>The very last thing one would say of it would be to call it a conversational idiom.</p>
+<p>Neither is it probable that each one could have spoken in the dialect of the peasantry of his own place of origin.</p>
+<p>It would have been impossible to use such a dialect for the discussion of such subjects as are described as the matter of these dialogues. The only reasonable and probable explanation is that the Wanderers talked in a language common among the cultured laity (officials, nobles, mer­ chants, and others), which bore to the local dialects much the same relation as the English of London, in Shakespeare’s time, bore to the various dialects spoken in Somersetshire, Yorkshire, and Essex. The growth of such a language had only just then become possible.</p>
+<p>It was greatly promoted by (if not, indeed, the immediate result of) the growth of the great kingdom of Kosala.. This included, just before the rise of Buddhism, all, and mote than all, of the present United Provinces.</p>
+<p>And it gave occasion and security for peaceful intercourse, both of a commercial and of an official kind, from one end to the other of its extensive territory.</p>
+<p>It was precisely these political conditions which favoured also the rapid growth of the institution or custom of the Wanderers, of whom we have no evidence prior to the establishment of the Kosalan power, and who doubtless contributed much to the cultivation of the more intellectual side of the common language which was enabled to grow up under the protective shield of the Kosalan peace. The question has been much complicated and obscured by the impressions derived from the San­ skrit dramas which early in the history of our ac­ quaintance with Indian literature became known to Europeans.</p>
+<p>In them the men of any social stand­ ing speak Sanskrit, except occasionally when ad­ dressing women.</p>
+<p>And even the women, especially those of higher rank, are supposed to understand, and occasionally, mostly when verses are put into their mouths, to speak it.</p>
+<p>Otherwise in the dramas the characters talk, not the vernacular, but the literary Prakrits,1 It is probable, even at the time when the dramas were written, that as a matter of fact every one, in ordinary daily life, spoke neither Sanskrit nor Prakrit, but simply the vernaculars.</p>
+<p>It is only the authors, when addressing a cultured public at: a date when Sanskrit had become the paramount literary language, who thought it proper, in their dramas, to divide up the speeches between Sanskrit and the equally unreal literary Prakrits.</p>
+<p>But how­ ever that may be, even if Sanskrit were then used<sup id="fnref:p165-1"><a class="footnote-ref" href="#fn:p165-1">14</a></sup></p>
+<p>ordinary people in their daily intercourse,— which seems to me quite incredible,— that is still of no value at all as evidence of the condition of things twelve centuries before, in a much more simple and natural state of society. Another point is that though brahmins take part in the religious and philosophical conversations of those early times, and in the accounts of them are always referred to with respect, and treated with the same courtesy that they always themselves (with one or two instructive exceptions) extended also to others, yet they hold no predominant po­ sition.</p>
+<p>The majority of the Wanderers, and the most influential individuals among them, are not brahmins.</p>
+<p>And the general impression conveyed by the texts is that the Wanderers and other non-priestly teachers were quite as much, if not more esteemed than the brahmins by the whole peoplekings, nobles, officials, merchants, artisans, and peasantry. “ But that is only a matter of course,” will be the obvious objection.</p>
+<p>“ The books you quote, if not the work of bitter opponents, were at least com­ posed under rajput influence, and are prejudiced against the brahmins.</p>
+<p>The law-books and the epics represent the brahmins as the centre round which everything in India turns; an'd that not only be­ cause of the sacredness of their persons, but because of their marked intellectual superiority to the rest of the people.</p>
+<p>Or take the European books on Indian literature and religion.</p>
+<p>They treat these subjects as practically identical with literature and religion as shown in brahmin books.</p>
+<p>Surely, then, the brahmins must have been predominant in the intellectual life of the period you are considering.” “ These are not two independent testimonies,” one would reply.</p>
+<p>“ The European writers would be perfectly willing to consider other texts, if they only had them.</p>
+<p>They have been perfectly right in using the material before them.</p>
+<p>And in editing texts they naturally chose first those nearest at hand.</p>
+<p>But even so, with practically only priestly books to judge by, they are by no means unani­ mous in accepting the views of those texts as to the exclusive supremacy of the brahmins in early times,” Consider, for instance, the opinion of Profes­ sor Bhandarkar- -himself, be it noted, a high-caste brahmin, and not only the most distinguished of native scholars, but so versed in the methods of historical criticism that his opinion is entitled to special weight.</p>
+<p>In a strikingly suggestive and im­ portant paper1 he calls attention to the evidence of the inscriptions.</p>
+<p>In the second century after Christ they begin to record grants of land to brahmins.</p>
+<p>In the third there are also a few in­ stances.</p>
+<p>From the fourth century onwards there are quite numerous inscriptions showing a marked rise in brahmin influence.</p>
+<p>The Gupta kings are then stated to have carried out the most com­ plicated and expensive sacrifices, such as the Horsesacrifice.</p>
+<p>Each of two inscriptions records the<sup id="fnref:p167-1"><a class="footnote-ref" href="#fn:p167-1">15</a></sup> X.V’ -ii^ection of a sacrificial post, another an endow­ ment. for lighting lamps in a temple to the sun. There are grants of villages for the performance of sacrificial rites; and numerous grants of land to brahmins, and to the temples in their charge. But for the four centuries before that (that is to say, from 300 B.C. to 100 A.D .) no brahmin, no brahmin temple, no brahmin god, no sacrifice or ritualistic act of any kind is ever, even once, re­ ferred to.</p>
+<p>There is a very large number of gifts recorded as given by kings, princes, and chiefs, by merchants, goldsmiths, artisans, and ordinary householders; but not one of them is given in support of anything—of any opinion or divinity or practice— with which the brahmins had anything to do.</p>
+<p>And whereas the later inscriptions, favour­ ing the brahmins and their special sacrifices, are in Sanskrit, these earlier ones, in which they are not mentioned, are in a sort of Pali— not in the local vernacular of the place where the inscriptions are found, but in a dialect similar, in many essential respects, to the dialect for common intercourse, based on the vernacular, which, I suggest, the Wanderers must have used, in their discussions, at the time when Buddhism arose.</p>
+<p>This marked distinction in the inscriptions of the two periods— both as to the object of the gifts they record, and as to the language in which they are written-—leads Professor Bhandarkar to the follow­<sup id="fnref:p168-1"><a class="footnote-ref" href="#fn:p168-1">16</a></sup> from the beginning of the second century u.c. to the end of the fourth century after] lias left no trace of a building or sculpture devoted to the use of the Brahmin religion.</p>
+<p>Of course Brahminism existed ; and it was probably, during the period, being developed into the form which it assumed in later times.</p>
+<p>But the religion certainly does not occupy a prominent position, and Buddhism was followed by the large mass of the people from princes down to the humble workman.” And he goes on to say that the language of the earlier inscriptions “ indicates a greater deference for the peo­ ple who used it, than for Brahmanic learning.”</p>
+<p>If this opinion be accepted as accurate for that period (200 B.C.-400 A.P.)— and it certainly seems incontrovertible— then, a fortiori, it must be ac­ cepted in yet larger measure for the period four centuries earlier.</p>
+<p>As Professor Hopkins says*: “ Brahminism has always been an island in a sea. Even in the Brahmanic age there is evidence to show that it was the isolated belief of a comparatively small group of minds.</p>
+<p>It did not even control all the Aryan population.” With regard to the inscriptions, M. Senart has shown conclusively, by an exhaustive study of the whole subject, that they at no time, either in spelling or in vocabulary, present us with a faithful picture of any vernacular.</p>
+<p>The degree in which they become more and more nearly allied to Sanskrit is a curious and interesting barometer by which we can gauge the approach of the impending revolution in politics, religion, and literature.</p>
+<p>And the gradual change in<sup id="fnref:p169-1"><a class="footnote-ref" href="#fn:p169-1">17</a></sup> !,. &gt;5^'«Tiieir form, though that form never gives us the real vernacular, is an invaluable assistance in establishing the linguistic history of India.</p>
+<p>To treat that ques­ tion at all fully, even in an elementary manner, would demand at least a volume.</p>
+<p>But the main features may be summarised as follows.</p>
+<p>We have, in the following order (as to time)</p>
+<p>1. The dialects spoken by the Aryan invaders of India, and by the Dravidian and Kolarian inhabitants they found there. 2. Ancient High Indian, the Vedic.</p>
+<p>3. The dialects spoken by the Aryans, now often united by marriage and by political union with the Dravidians, in their settlements either along the spurs of the Himalaya range from Kashmir to Nepal, or down the Indus Valley and then across to Avanti, or along the valleys of the Jumna and the Ganges.</p>
+<p>4. Second High Indian, Brahmanic, the liteiary language of the Brahmanas and Upanishads.</p>
+<p>5. The vernaculars from Gandhara to Magadha at the time of the rise of Buddhism, not so divergent probably as not to be more or less mutually intel­ ligible.</p>
+<p>6. A conversational dialect, based probably on the local dialect of Savatthi, the capital of Kosala, and in general use among Kosala officials, among mer­ chants, and among the more cultured classes, not only throughout the Kosala dominions, but east and west from Delhi to Patna, and north and south from Savatthi to Avanti.</p>
+<p>7. Middle High Indian, Pali, the literary Kiguage based on No. 6, probably in the form in which it was spoken in Avanti.</p>
+<p>8. The Asoka dialect, founded on No. 6, especially as spoken at Patna, but much influenced by the aim at approximation to Nos. 7 and 11.</p>
+<p>9. The Ardha-Magadhi, the dialect of the Jain An gas.</p>
+<p>10. I he Lena1 dialect of the cave inscriptions from the second century b.c. onwards, based on No. 8, but approximating more and more to the next, No. 11, until it merges altogether into it.</p>
+<p>11. Standard High Indian, Sanskrit— elaborated, as to form and vocabulary, out of No. 4 ; but greatly enriched by words first taken from Nos. 5 to 7, and then brought back, as to form, into harmony with No. 4.</p>
+<p>For long the literary language only of the priestly schools, it was first used in inscriptions and coins from the second century a .D. onwards; and from the fourth and fifth centuries onwards became the literary lingua franca for all India.</p>
+<p>12. The vernaculars of the India of the fifth century A.D. and onwards.</p>
+<p>13. Prakrit, the literary form of these vernaculars, and especially of Maharashtra</p>
+<p>These are derived, not from No. 11 (Sanskrit), but from No, 12, the later forms of the sister dialects to No. 6. The technical terms Sanskrit and Prakrit are used strictly, in India, as shown in Nos. 11 and 13.</p>
+<p>San­ skrit is never used for No. 2 or No. 4.</p>
+<p>Prakrit is never used for No. 7 or No. 8. Sanskrit was, and is,<sup id="fnref:p171-1"><a class="footnote-ref" href="#fn:p171-1">18</a></sup> '^22i-3®^ten in India in various alphabets, a scribe in the north using that form of the Brahml alphabet cur­ rent in the district in which he wrote, and a scribe in the south using the corresponding form of the I Iravidian alphabet.</p>
+<p>The particular one of these many alphabets usually selected for use in Lurope is an alphabet from Western India of the ninth century A/D. ; and it is, therefore, often called the Sanskrit alphabet.</p>
+<p>As appears from the foregoing list, the centre of linguistic predominance has naturally shifted, in India, with political power.</p>
+<p>At first it was in the Panjab; then in Kosala; then in Magadha; and finally, when Sanskrit had become the lingua franca, it was in Western India that the most important ver­ nacular was found.</p>
+<p>It is only in Ceylon that we have documents sufficient to follow the continuous development of a vernacular that has been able to hold its own against the depressing influence of the dead language used in the schools.</p>
+<p>And the relation there between the vernacular, the lan­ guage of the inscriptions (based on the vernacular, but subject to the constant and increasing influence of a desire to show knowledge of the “ higher languages), the language used in poetry, Elu (the Prakrit of Ceylon), and Pali, which was there^ a dead language, used in the schools, is most in­ structively parallel, throughout, to the history of language in India.</p>
+<p>Throughout the long history of Aryan speech Dravidian dialects were also spoken; arid in the north, I venture to think, to a much larger extent and much later in time than is usually sup­ posed.</p>
+<p>Our No. 2, Vedic, is largely subject to Dravidian influence, both in phonetics and in vo­ cabulary.</p>
+<p>The Aryan vernaculars throughout, and all the literary forms of speech,-- Pali, Sanskrit, and Prakrit,— are charged with it In a degree no less than that in which the descent and the blood-rela­ tionships of the many peoples of India are charged with non-Aryan elements — and that is saying a great deal.</p>
+<p>The fact that south of the Godavari we find the reverse state of things — Dravidian dialects charged with Aryan elements — shows that the Aryan settle-. merits there were late, and not very important in regard to numbers.</p>
+<p>And it took a long time, in spite of a fair sprinkling of brahmin colonists, for the brahmin influence, now so supreme, to reach its supremacy in those parts.</p>
+<p>The mass of the more wealthy classes, and the more cultured people, in the south, were Buddhists and Jain before they were Hindu in faith.</p>
+<p>As late as the fifth and sixth centuries we have Pali books written in Kaftcipura and Tafijur; and as Buddhism declined Jainism be­ came predominant.</p>
+<p>It was only after the rise of brahmin influence in Northern India in the fourth and fifth centuries, and after it had become well established there, that it became the chief factor also in the south.</p>
+<p>But when once it had reached that stage, it developed so strongly as to react with great results on the north, where the final victory was actually won during the period from Kumarila to Sankara (700 to 830 A.D.), both of them born in the XV,,Zgjjjfui, and one of them, apparently, of half Dravidian blood. The victory was won.</p>
+<p>But how far was it a vic­ tory ? The brahmins had become the sole arbiters in law and social institutions.</p>
+<p>Their theory of castes had been admitted, and to their own castes whs accorded an unquestioned supremacy.</p>
+<p>Their claim to the exclusive right to teach was practically acknowledged.</p>
+<p>Of those.rajputs who had disputed their authority, the Buddhists and Jains were both reduced to feeble minorities, and the rest had be­ come mostly subservient.</p>
+<p>All philosophy, except their own pantheistic theosophy, had been driven out of the field.</p>
+<p>But Vedic rights and Vedic di­ vinities, the Vedic' language and Vedic theology, had also gone under in the struggle.</p>
+<p>The gods of the people received now the homage of the people. Bloody sacrifices were still occasionally offered, but to new divinities; alid.brahmins no longer presided over the ritual.</p>
+<p>Their literature had had to be re­ cast to suit the'new'.worship, to gain the favour and support of those who drd not reverence and worship the Vedic gods. And all sense of history had been lost in the necessity of garbling the story of the past so as to make it tally with their own pretensions. It was when they had ceased to depend on their rights as priests of those sacrifices not much used by the people (who preferred the less costly cult of their local gods), when they had become the champions, the literary defenders, the poets, of the popular gods, that they succeeded in their aim. They had probably gained what most of them wanted most.</p>
+<p>And in deserting the faith of their forefathers to adopt other views it is by no means certain that they were not first really converted, that they gave up anything they themselves still wanted to keep.</p>
+<p>The most able of them had ceased philosophically to care for any such divinities as the Vedic ones, and it was a matter of indifference to them what gods the people followed.</p>
+<p>A small and decreasing minority continued to keep alive the flickering lamp of Vedic learning; and to them the Indian peoples will one day look back with especial gratitude and esteem. This rapid sketch of the general history of lan­ guage and literature in India is enough to show that there also, precisely as in Europe, a dominant factor in the story is the contest between the temporal and spiritual powers.</p>
+<p>Guelph and Ghibelin, priest and noble, rajput and brahmin, these are the contending forces.</p>
+<p>From India we had had hitherto only that version of the long war, of its causes and of its con­ sequences, which has been preserved by the priestly faction.</p>
+<p>They make out that they were throughout the leading party.</p>
+<p>Perhaps so.</p>
+<p>But it is well to consider also the other side ; and not to forget the gravity of the error we should commit if we shduld happen, in reliance on the priestly books, to ante­ date, by about a thousand years, the victory of the priests; to suppose, in other words, that the con­ dition of things was the same at the beginning of the struggle as it was at the end. It is difficult to avoid being misunderstood.</p>
+<p>So I would repeat that the priests were always there,</p>
+<p><em>Scan pages 157–175 of the <a href="https://www.indianculture.gov.in/rare-books/title=Buddhist_India/nid=241624">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p158-1">
+<p>Dialogues o f ike Buddha, 1. 37, 38,&#160;<a class="footnote-backref" href="#fnref:p158-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-2">
+<p>Did., p. 244.&#160;<a class="footnote-backref" href="#fnref:p158-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-1">
+<p>Dialogues o f the Buddha, 144.&#160;<a class="footnote-backref" href="#fnref:p159-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-2">
+<p>M. 2. i. 29.</p>
+<p>s S. N. p, 99.&#160;<a class="footnote-backref" href="#fnref:p159-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-3">
+<p>M. 2. t.&#160;<a class="footnote-backref" href="#fnref:p159-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-4">
+<p>M. I. 497?&#160;<a class="footnote-backref" href="#fnref:p159-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-5">
+<p>M. 2. 40.&#160;<a class="footnote-backref" href="#fnref:p159-5" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-6">
+<p>M. 3. 207.&#160;<a class="footnote-backref" href="#fnref:p159-6" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-1">
+<p>The references are collected in' Dialogues o f the Buddha, I. pp. 20S-212, 221.&#160;<a class="footnote-backref" href="#fnref:p160-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-1">
+<p>Collected in Dialogues o f the Buddha, i. pp. 71 &gt; 22i-&#160;<a class="footnote-backref" href="#fnref:p161-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-2">
+<p>Ibid. p. 220.&#160;<a class="footnote-backref" href="#fnref:p161-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-1">
+<p>Archazological Reports, xx. 105.&#160;<a class="footnote-backref" href="#fnref:p162-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-2">
+<p>For references see Dialogues o f Ike Buddha, pp. 220-222.&#160;<a class="footnote-backref" href="#fnref:p162-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-1">
+<p>See the instances collected by Pischel, Grammatik der Prakritsprat hen, pp. 31, 32.&#160;<a class="footnote-backref" href="#fnref:p165-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-1">
+<p>Journal o f the Bombay Branch o f the Royal Asiatic Society for 1901, ing conclusion&#160;<a class="footnote-backref" href="#fnref:p167-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p168-1">
+<p>The period that we have been speaking of [that is,&#160;<a class="footnote-backref" href="#fnref:p168-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p169-1">
+<p>Religions o f India ( 1 8 9 6 ) , p . 5 4 8.&#160;<a class="footnote-backref" href="#fnref:p169-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-1">
+<p>This is the n a m e suggested by Professor Pischel, Grammatik tier Prakrit»j&gt;rachen, 1901, p, 5.&#160;<a class="footnote-backref" href="#fnref:p171-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="writingits-development.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. WRITING—ITS DEVELOPMENT">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. WRITING—ITS DEVELOPMENT
+</div>
+</div>
+</a>
+<a href="../lib-ic-3009089-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

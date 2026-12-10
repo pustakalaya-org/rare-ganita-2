@@ -1,0 +1,1308 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ceylon-almanac-1855-text/the-calendar.html">
+<link rel="prev" href="preliminary-notes.html">
+<link rel="next" href="account-of-the-calendar.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=82dbb64fda"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>THE CALENDAR - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#the-calendar_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+THE CALENDAR
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Ceylon Almanac and Annual Register (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ceylon-almanac-annual-register.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE CEYLON ALMANAC ANNUAL REGISTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-part-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents. PART I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-part-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents. PART II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preliminary-notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+PRELIMINARY NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+THE CALENDAR
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-calendar.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+THE CALENDAR
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-calendar_1" class="md-nav__link">
+<span class="md-ellipsis">
+THE CALENDAR
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="account-of-the-calendar.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Account of the Calendar
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="explanation-of-feasts-and-festivals.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Explanation of Feasts and Festivals
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="native-festivals.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Native Festivals
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="weights-and-measures.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Weights and Measures
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-interest.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Table of Interest
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="names-of-streets-c-in-colombo.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Names of Streets, &c. in Colombo
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="native-titles.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Native Titles
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="native-sovereigns-of-ceylon.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Native Sovereigns of Ceylon
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="portuguese-and-dutch-governors-of-ceylon.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Portuguese and Dutch Governors of Ceylon
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="english-governors-of-ceylon-consuls-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. English Governors of Ceylon, Consuls, &c.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-establishments.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART II. Establishments
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="civil-judicial-and-military-establishments-etc.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Civil, Judicial and Military Establishments, etc.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-the-civil-service-of-ceylon.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. List of the Civil Service of Ceylon
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="provincial-and-district-road-committees.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Provincial and District Road Committees
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="boards-of-health.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Boards of Health
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="minutes-on-pensions.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Minutes on Pensions
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examinations-in-native-languages.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Examinations in Native Languages
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="justices-of-the-peace.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Justices of the Peace
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="coroners-and-deputy-coroners.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Coroners and Deputy Coroners
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="military-establishments.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Military Establishments
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="army-and-navy-agents.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Army and Navy Agents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="naval-establishment-in-the-east-indies.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Naval Establishment in the East Indies
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii-institutions.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART III. Institutions
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii-institutions-institutions.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. PART III. Institutions · Institutions
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ceylon-chamber-of-commerce.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Ceylon Chamber of Commerce
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii-institutions-institutions-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. PART III. Institutions · Institutions (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="government-schools-throughout-ceylon.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Government Schools Throughout Ceylon
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="st-thomas-s-college.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. St. Thomas's College
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="scottish-ladies-association-for-the-advancement-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Scottish Ladies' Association for the Advancement of
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="charitable.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. Charitable
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="missionary-institutions.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. Missionary Institutions
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="missions-in-the-island.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. Missions in the Island
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ceylon-mission-of-the-church-missionary-society.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Ceylon Mission of the Church Missionary Society
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="american-ceylon-mission.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. American Ceylon Mission
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="missions.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. Missions
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iv-legal-and-mercantile.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART IV. Legal and Mercantile
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="legislative-enactments.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. Legislative Enactments
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="advocates-and-proctors-fees.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. Advocates and Proctors' Fees
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="proctors-fees.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. Proctors' Fees
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notaries-fees.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. Notaries' Fees
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="church-fees.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. Church Fees
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="post-office-notices-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. Post Office Notices, &c.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="customs-duties.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. Customs' Duties
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="warehouse-rates.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. Warehouse Rates
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="port-dues-pilotagegalle-boat-hire.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. Port Dues Pilotage—Galle Boat hire
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="customs-regulations.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. Customs Regulations
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-rates-of-agency.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. General Rates of Agency
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shipping-and-landing-chargescarriage-hire.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. Shipping and Landing Charges—Carriage Hire
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-the-sale-of-crown-lands.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. Rules for the Sale of Crown Lands
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="steam-navigation-to-england-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. Steam Navigation to England, &c.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mails-and-mail-coaches.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. Mails and Mail Coaches
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART V.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="statement-of-revenue-for-1853.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. Statement of Revenue for 1853
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="statement-of-expenditure-for-1853.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. Statement of Expenditure for 1853
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="estimate-of-the-revenue-for-the-year-1855.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. Estimate of the Revenue for the Year 1855
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="estimate-of-the-expenditure-for-the-year-1855.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. Estimate of the Expenditure for the Year 1855
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="revenue-expenditure.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. Revenue & Expenditure
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="customs-returns-of-the-island-of-ceylon-from-1849-to-1853.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. Customs Returns of the Island of Ceylon from 1849 to 1853
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="trade-c-of-ceylon-for-the-year-1853.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. Trade, &c., of Ceylon for the year 1853
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="coffee-c-exported-from-1837-to-1854.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. Coffee, &c., exported from 1837 to 1854
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="trade-c-of-ceylon-from-1838-to-1854.html" class="md-nav__link">
+<span class="md-ellipsis">
+57. Trade &c., of Ceylon, from 1838 to 1854
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="coffee-crops-bonded-warehouses-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+58. Coffee Crops, Bonded Warehouses, &c.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="coffee-shipments.html" class="md-nav__link">
+<span class="md-ellipsis">
+59. Coffee Shipments
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shipping-returns-from-1837-to-1854.html" class="md-nav__link">
+<span class="md-ellipsis">
+60. Shipping Returns from 1837 to 1854
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="immigration.html" class="md-nav__link">
+<span class="md-ellipsis">
+61. Immigration
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sale-of-crown-lands.html" class="md-nav__link">
+<span class="md-ellipsis">
+62. Sale of Crown Lands
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="salt.html" class="md-nav__link">
+<span class="md-ellipsis">
+63. Salt
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="population.html" class="md-nav__link">
+<span class="md-ellipsis">
+64. Population
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="government-schools-in-ceylon.html" class="md-nav__link">
+<span class="md-ellipsis">
+65. Government Schools in Ceylon
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="schools-in-the-island.html" class="md-nav__link">
+<span class="md-ellipsis">
+66. Schools in the Island
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="meteorological-observations.html" class="md-nav__link">
+<span class="md-ellipsis">
+67. Meteorological Observations
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="expenditure-on-roads.html" class="md-nav__link">
+<span class="md-ellipsis">
+68. Expenditure on Roads
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tables-of-roads-in-the-island-of-ceylon.html" class="md-nav__link">
+<span class="md-ellipsis">
+69. Tables of Roads in the Island of Ceylon
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="toll-stations.html" class="md-nav__link">
+<span class="md-ellipsis">
+70. Toll Stations
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="port-of-colombo.html" class="md-nav__link">
+<span class="md-ellipsis">
+71. Port of Colombo
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="port-of-point-de-galleharbour-of-trincomalie.html" class="md-nav__link">
+<span class="md-ellipsis">
+72. Port of Point de Galle—Harbour of Trincomalie
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="instructions-for-navigating.html" class="md-nav__link">
+<span class="md-ellipsis">
+73. Instructions for Navigating
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="paumben-light-housesailing-instructions.html" class="md-nav__link">
+<span class="md-ellipsis">
+74. Paumben Light House—Sailing Instructions
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="latitudes-and-longitudes.html" class="md-nav__link">
+<span class="md-ellipsis">
+75. Latitudes and Longitudes
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shipping-intelligence.html" class="md-nav__link">
+<span class="md-ellipsis">
+76. Shipping Intelligence
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="domestic-occurrences.html" class="md-nav__link">
+<span class="md-ellipsis">
+77. Domestic Occurrences
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="official-returns.html" class="md-nav__link">
+<span class="md-ellipsis">
+78. Official Returns
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="royal-family.html" class="md-nav__link">
+<span class="md-ellipsis">
+79. Royal Family
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mercantile-firms-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+80. Mercantile Firms, &c.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="advocatesproctors.html" class="md-nav__link">
+<span class="md-ellipsis">
+81. Advocates—Proctors
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="licensed-notaries.html" class="md-nav__link">
+<span class="md-ellipsis">
+82. Licensed Notaries
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="licensed-stamp-vendors.html" class="md-nav__link">
+<span class="md-ellipsis">
+83. Licensed Stamp Vendors
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="native-headmenwestern-province.html" class="md-nav__link">
+<span class="md-ellipsis">
+84. Native Headmen—Western Province
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="native-headmensouthern-province.html" class="md-nav__link">
+<span class="md-ellipsis">
+85. Native Headmen—Southern Province
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="native-headmeneastern-province.html" class="md-nav__link">
+<span class="md-ellipsis">
+86. Native Headmen—Eastern Province
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="native-headmennorthern-province.html" class="md-nav__link">
+<span class="md-ellipsis">
+87. Native Headmen—Northern Province
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="native-headmencentral-province.html" class="md-nav__link">
+<span class="md-ellipsis">
+88. Native Headmen—Central Province
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="coffee-estates.html" class="md-nav__link">
+<span class="md-ellipsis">
+89. Coffee Estates
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cinnamon-estates.html" class="md-nav__link">
+<span class="md-ellipsis">
+90. Cinnamon Estates
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cocoanut-estates.html" class="md-nav__link">
+<span class="md-ellipsis">
+91. Cocoanut Estates
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="european-residents.html" class="md-nav__link">
+<span class="md-ellipsis">
+92. European Residents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="british-isles-and-colonies.html" class="md-nav__link">
+<span class="md-ellipsis">
+93. British Isles and Colonies
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-from-mr-cleghorn-s-minute-dated-1st-june-1799.html" class="md-nav__link">
+<span class="md-ellipsis">
+Notes from Mr. Cleghorn's Minute dated 1st June 1799
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="medical-and-surgical-hints.html" class="md-nav__link">
+<span class="md-ellipsis">
+Medical and Surgical Hints
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="materials-for-paper-making.html" class="md-nav__link">
+<span class="md-ellipsis">
+Materials for Paper making
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-calendar_1" class="md-nav__link">
+<span class="md-ellipsis">
+THE CALENDAR
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="the-calendar">THE CALENDAR<a class="headerlink" href="#the-calendar" title="Permanent link">&para;</a></h1>
+<h2 id="the-calendar_1">THE CALENDAR<a class="headerlink" href="#the-calendar_1" title="Permanent link">&para;</a></h2>
+<p>THE CALENDAR.</p>
+<p>1855.</p>
+<p>THE WEATHER. CotomsBo.—The rains which accompany the setting in of the N. E. monsoon are usually over, the soil is still moist, the sky is clear, and the nights cold, with an along-shore or land wind blowing, which must be guarded against. ‘Therm. Max. 86:2. Min. 73-4. Mean 79°8. TrixcomMALie.—The rains of the N.E. monsoon are now generally over. Strong winds from N. E. Fine weather throughout and most pleasant. Therm. Max. 82. Min, 71. Mean 78.</p>
+<p>PHASES OF TITE MOON, Fut Moon... 3d. 1h. 39m. p.m. New Moon ...18d. Th. S7in. pom. LastQvuarrerl!] 5 33 First Quarter25 6 59 A.M.</p>
+<p>GREFNWICH MEAN NOON, San’s Semidiameter.</p>
+<p>Moon January 1.—16’ 18” 3 Day oF Sun's Trme to be Rises at 2nury 16—16 176 MontTH. Declination aprcrent tine Coromo. Particutar Days.</p>
+<p>2 ‘| m s. h. m.</p>
+<p>OOO MWDNNAAARNAE HS! M. 41/823 2)4+ 3 44) 4 18 PM. TY. 24 22 57 12} 510 Calcutta retaken, 1757. WwW. 3 22 52 40] 6 2 Th. 4] 22 46 71 6 54 West Indies discover’d, 1492. F. 5 22 39 341.7 43 S. 6] 22 32 1} 8 31 Epiphany. Sun. 7] 22 25 27} 917 st after Epiphany. M. 8] 2217 53] 10 2 T. 9 18 10 46 Nelson’s Funeral, 1806.</p>
+<p>43 11 27 War dec. agt. Kandy, 1815. W. 10} 22 0 Th. 11 { 21 51 7</p>
+<p>Trincomalie taken, 1795. F 12 21 42 30 O 14 a.m. [1822. S. 18] 21 32 53 1 8 Greece decl. Independent, Sun.14] 21 21 16} 1 55 2d after Epiphany. M. 15] 21 121 88 2 52 T. 16] 20 59 59 3 54 Battle of Corunna, 1809. Ww. 17] 2048) 1019] 4 59 Mozart born, 1756. Th. 18 20 36] 1039] 6 6 Capture of Bhurtpore, 1826. F. 19] 2024; 1058] 7 9 Capture of Aden, 1839. S. 20] 2011] 11 16} 8 7 1st EnglishParliament, 1269, Sun. 21 19 58 11 33 8 59 3rd after Epiphany. M. 22] 19 44} 11 50] 9 45 T. 23] 19 30] 12 61] 10 380 William Pitt died, 1806. W. 24] 1916) 12 21] 11 18 Handel born, 1683. Th. 25 19 2 12 35 1 11 56 Robert Boyle born, 1627. F. 26] 18 47 12 48] O 40 p.m Dr. Jenner died, 1823. S. 27] 18 31 13 1 1 27 Sun.28 } 18 16] 13 13] 2 15 4th after Epiphany. M. 29 18 0 13 24 3. «6 T. 30 17 44 13 34 3 59 K. Charles I. behd., 1649. W. 31 17 27 13 43] 4 51 Guy Fawkes executed, 1606. Coma NO PF WD Sun. er eres er OD SH OO ell aol on) [ Ce ee —= Oo ODO ON TD Xr Sun. wp we we DS Ww bw Ww SN Da ek &amp;w WD wo w rw</p>
+<p>THE WEATHER. Cotomso.—The along-shore wind (a strong parching wind from the N. E.) often continues to blow the greater part of this month night and day. It carries off the moisture of the ground and the skin rapidly, and gives rheumatism, &amp;c. to those who expose themselves incautiously to it. Therm. Max. 89. Min. 72°1. Mean 79°8. TrincoMaLie.—Fine weather throughout, wind N. E. but more moderate. Occasional land wind after midnight and very cold. Therm. Max. 83. Min. 72. Mean 79.</p>
+<p>PHASES OF THE MOON. Futt Moon... 2d.9h. 1m, a.m. New Moon ... 17d. Oh. 8m. a.m. Last QuaRTER10 8 20 ——| FirstQuartTeR23 10 54° P.M.</p>
+<p>GREENWICH MEAN NOON. Sun’s Semidiameter.</p>
+<p>; Moon February 1.—16’ 15! 9 Ore sme Time tobe Rises ar J Somay I67 16 Mont. Declination. aprrent tie Corompo. ParticuLaRr Days.</p>
+<p>o 6f}])h6mm 8} ohm Th. 118.17 10 |413 51] 5 41 p.m] Battle of Mortimer’s Cross, F. 2] 1653] 13 59] 6 22 Candlemas Day. [1461. Ss. 3] 1636] 14 6] 7 14 Sir R. Peel born, 1788. Sun. 4] 1618} 1412] 7 59 Septuagesima. M. 5 16 0 14 17] 8 44 T. 6] 15 42| 1421] 9 26 Charles II. died, 1685. WwW. 7 15 23 14 25] 10 11 Th. 8] 15 4| 14 28] 10 57 Mary Q. of Scots behd., 1587. F. 9 1445 14 30] 11 46 [ried, 1840. S. 10] 14 26] 14 31} ——.- H. M. Queen Victoria mar- Sun.11] 14 6] 14 31] O 394.m] Sexagesima. M. 12] 13 47| 14 81} 1 37 [1820. T. 13] 13 27| 14 80] 2 39 Duke de Berri assassinated, W. 14] 13 6] 14 28] 38 48 Capture of Kandy, 1815. Th. 15] 12 46| 14 26] 4 46 Wn. Hastings Impchd. 1788. F. 16] 12 25] 1422] 5 47 Capitulation of Colombo, S 17] 12 4] 1419] 6 41 Bat. of Meanee, 1843. [1796. Sun.18] 11 43 14 14] 7 33 Quinquagesima. — Shrove M. 19] 11 22] 14 9] 8 20 Galileo born, 1564. [ Sunday. T. 20] 11 1| 14 2] 9 5 Shrove Tuesday. W. 21] 10 39| 13 56] 9 50 Ash Wednesday. Th. 22] 1017] 13 48] 10 34 Lord Bacon born,’ 1561. F. 23 9 55 13 40} 11 22 Cato street Conspiracy, 1820. S. 24 9 33 13 32] O 10P.m] French Revolution, 1848. Sun. 25 911} 1822] 1 1 Quadragesima—Ist in Lent. M. 26 849] 1312] 1 53 T. 27 826| 18 2] 2 45 . Battle of Orthes, 1814. W.. 28 8 4] 12 51] 3 37 oonrn non fF WO DH = gengane or eagik wo bw TERRE 40 E Pe Bpase ww n we = ee yy</p>
+<p>THE WEATHER. CotomBo.—The dry earth now receives far more heat from the sun than it parts with by evaporation or terrestrial radiation. ‘The weather is becoming very warm, Notwithstanding the alternate sea breezes by day and land winds by night,the heat is oppressive compared with that of the rest of the year. Therm. Max. 88:1. Min. 74. Mean 81:8. TRINCOMALIE.—Fine weather throughout, wind more moderate and veers round to E. N. E. and East with morning land wind. Towards the end of the month the weather becomes warm. Therm. Max. 86. Min. 72. Mean 81.</p>
+<p>PHASES OF THE MOON. Fut Moon ... 4d. 3h. 28m. a.m. New Moon... 18d. 10h. 5m. a.m. Last QuarTeRI1 7 19 p.m. FirsrQuarTER25 4 45) PM.</p>
+<p>GREENWICH MEAN NOON. Sun’s Semidiameter.</p>
+<p>March 1.—16! ue Day or Equation of Reo’ March 1616 6 3 THE pectinaton. anntied ee CoLomno. Monta. " Japparent time, CoLomso. Particutar Days.</p>
+<p>° ‘| mos. hom, Th. 1158.7 41 |+12 89] 4 27P.m} St. David’s day. F 2 718 12 271 5 14 Rev. J. Wesley died, 1791. Ss. 3 655 12 15] 5 58 Jamsetjee Jejeebhoy knight- Sun. 4 6 32 12 2] 6 41 2nd in Lent. [ed, 1842. M. 5 6 9 11 48 7 25 T. 6 5 46 11 34} 8 10 [land, 1707. Ww. 7 5 23} 11 20] 8 56 Union of Scotland with Eng- Th. 8 4 59 ll 5] 9 44 F 9 ‘4 36} 10 507 10 33 David Rizzio murd., 1566. Ss. 10 4 138 10 84] 11 29 Son.11 3 49 10 18 —— 3rd in Lent. M. 12 325} 10 2] O 28a.mJ Chelsea Hospital founded, T. 13 38 2 9 46 1 29 (1682. WwW. 14 2 38 929] 2 31 Th. 15 214 912] 3 30 Bogue Forts destroyed, 1842. F. 16 1 5l 8 55] 4 27 Netherlands madeakingdom, Ss. 17] 127] 838] 520 St. Patrick’sday. [1815. Sun. 18 1 3 8 20] 6 6 4th in Lent.—Pr. Louisa M. :19 0 40 8 3] 6 53 [Alberta b., 1848. T. 2018.0 16 74541 7 38 Sir I. Newton died, 1727. W. 211N0 8 7274 8 25 Battle of Alexandria, 180). Th, 22 0 31 7 8} 912 Riots at Toronto, 1849. F, 23 0 55 6 50] 10 3 Laplace born, 1749. S. 24 119 6 32] 10 53 Queen Elizabeth died, 1603. Sun. 25 1 42 6 13] 11 45 5th in Lent.— Annunciation. M. 26 2 6 5 55} O 39P.™M. (Lady Day. T. 27 2 29 5 386] 1 30 Peace of Amiens, 1802. W. 28 2 53 5 18] 2 20 Abercrombie killed, 1801. Th. 29 3 16 459] 3 8 Capitulation of Paris, 1814. F. 30 3 40 441] 3 54 Sicilian Vespers, 1282. s. 31 4 3 422} 4 39 Allies entered Paris, 1814.</p>
+<p>Th 1</p>
+<p>Sun. 4</p>
+<p>WwW. 7</p>
+<p>Th 8</p>
+<p>Ss. 10</p>
+<p>Sun. 11</p>
+<p>M. 12</p>
+<p>T. 13</p>
+<p>W. 14</p>
+<p>Th. 15</p>
+<p>F. 16</p>
+<p>Ss 17</p>
+<p>Sun. 18</p>
+<p>M. 19</p>
+<p>T. 20</p>
+<p>W. 21</p>
+<p>Th. 22</p>
+<p>F.° 23</p>
+<p>S. 24</p>
+<p>Sun. 25</p>
+<p>M. 26</p>
+<p>T. 27</p>
+<p>W. 28</p>
+<p>Th. 29</p>
+<p>F. 30</p>
+<p>S. 31</p>
+<p>THE WEATHER. Cotouso.—Indications of the approach of the S. W. monsoon are to be observed ina ground swell in the sea and S. W. breeze more steady than the sea breeze of last month. The temperature, however, continues to rise, and all who can, leave for the mountains. Therm. Max. 88:5. Min. 73°1. Mean 81°7. TRINCOMALIE.—This is the most oppressive month in the year. The sea breeze light from the Eastward which dies away soon after sunset and remains calm all night with the Therm: seldom lower than 86. Therm. Max. 90. Min. 77. Mean 84.</p>
+<p>PHASES OF THE MOON. Fut Moon ... 2d. 7h. 48m. p.s. NEw Moon ... 16d. 8h. 24m. p.m. Last QuarTER10 2 56 a.m. FirstQuarTER24 11 17 a.m.</p>
+<p>GREENWICH MEAN NOON. Sun’s Semidiameter.</p>
+<p>‘ono Moon April 1.—16' 1"9 Dar oF ; Sur's Tine of RIses At April 16.—15 57 ‘8 Monts. manom appovent time! CoLomso. Particutar Days.</p>
+<p>° ‘| mos. f bh. m. Sun. 1] N.4 26 |+ 4 4] 5 23p.m.] Palm Sunday. M. 2 4 49 346] 6 6 T. 38]. 512 3 27 6 53 WwW. 4 5 35 3 9} 7 39 [1753. Th. 5 5 58 252] 8 30 British Museum instituted, F. 6 6 21 234] 9 24 Good Friday. Ss. 7 6 43 2 17] 10 22 Sir R. Sale’s victory, Jellaha- Sun. 8 7 6 1 59} 11 22 Easter Sunday. [bad, 1842. M. 9 7 28 142} —— T. 10 7 51 1 26] O 24a.m.] Battle of Toulouse, 1814. W. ii 8 13 1 9 1 23 Th. 12 8 35 053) 218 Peace of Utrecht, 1713. F. 138 8 57 0 387] 310 Rodney’s Victory, 1782, S. 14 9 18 0 22 3 59 Sun. 15 9 40 O 7] 4 45 Low Sunday. M. 16] 10 1|—O 8] 5 30 1st Indian Railway opened, T. 17 10 23 0 22 6 13 (1853. WwW. 18 10 44 0 36 7 0 Th. 197 11 5 0 50] 7 49 Lord Exmouth born, 1757. F. 20] 11 25 1 3] 8 41 Ss. 21 11 46 116] 9 34 Brazil discovered, 1500. Sun. 22 12 6 1 29} 10 28 2nd after Easter. M. 23] 12 26 1 41} 11 12 St. George’s day. T. 24 12 46 152] O 13pm W. 25] 13 6 2 3] 1 2 Princess Alice born, 1843. Th. 26 13 25 214 1 48 F. 27] 18 45 2241 2 33 Sir W. Jones died, 1794. S. 28 14.4 2 34] 3 18 Chaucer died, 1434. Sun.29 14 23 243] 4 2 3rd after Easter. M. 30 14 41 2 52 4 46 Sun. PH AZAR PY ZHE</p>
+<p>So ONT Da Pw Sun.</p>
+<p>aA Fw DH HF OO a el Sun.</p>
+<p>oe Oo 6 DON wonnwbbd bw bw WY omor nn P Ww Sun.</p>
+<p>THE WEATHER. Cortomno.—By the middle of this month, genial showers begin to fall. The wind in the S. W., and towards the close of the month thunder and lightning in the afternoons in the S. W., with heavy showers, each preceded by a squall. ‘Therm. Max. 87, Min. 74:7. Mean 82. TrixcomsLiz.—&lt;A few showers generally ‘precede the S. W. monsoon, which usually sets in about the 2d week, with very strong winds, fine dry, but hot weather to the end, the breeze extremely refreshing as soon as the Sun sets. ‘Therm. Max. 90. Min. 79. Mean 84.</p>
+<p>PHASES OF THE MOON. Fut Moon... 2d. 9h. 23m. a.m. First QuarTER 24d. 5h. 22m.a.mM. Last QuarTERS 8 22 ——]|Fvtii Moon... 31 8 8 PM. New Moon... 16 17 383 ——</p>
+<p>GREENWICII MEAN NOON. Sun’s Semidiameter.</p>
+<p>May 1.—15' 53° -0 Day or Equation of ae May 16.—15 50 ‘8 THE Destination nite! Cc ee oe Monta. om prarent time,| ~OLOMBO- Particutar Days. T. 1 4N.14 59 —3 Of 5 19P.M.| Prince Arthur Wm. Patrick W. 2) 15 18 3 7] 6 22 [Albert born, 1850. Th 3] 15 35 314] 7 16 F. 47 #15 53 321] 8 15 (1821. Ss. 6 16 10 3 27| 9 16 Bonaparte died at St. Helena, Suny. 6] 16 27 3 32 10 18 4th after Easter—Sir R. M. 7{ 16 44 3 37411 17 {Cotton died, 1631. T. 8 17 1 38 41 —— W. 9f 17:17 3 45 O 12 4.m.| Corp. &amp; Test. Acts repealed, Th. 10] 17 33 848] 1 7 [1828. F. 11] 17 49 3 50] 1 54 Rangoon taken, 1824. Ss. 12 18 4 3 52 2 50 Sun.13 18 19 3 53] 3 23 Rogation Sunday.—Birth of M. 14] = 18 34 354] 4 8 [Budha, B. c. 623. T. 15] 1848] 8 54] 4 58 Cuvier died, 1832. W. 16] #19 2 3 53] 5 40 Th. 17] 19 16 3 52] 6 29 Ascension Day, Holy Thurs. F. 18] 19 29 3 51] 7 23 (Trial by Jury instit., 970. Ss. 19] 19 48 348] 8 17 Bassein taken, 1852. Sun.20 19 55 3 46] 9 12 6th after Easter.—Columbus M. 214 20 8 38 42]10 4 [died, 1506. T. 22] 20 20 3 39 |] 10 55 First Railway Act, 1801. W. 23] 20 32 8 34] 11 42 Linnzus born, 1707. Th. 24} 20 43 3 30] O 27 P.m.| Queen Victoria born, 1819. F. 25} 20 54 324] 1 7 Princess Helena born, 1846. S. 26] 21 5 3818} 1 54 Sun.27 } 21 15 312] 2 39 Pentecost.— Whit Sunday. M. 284 21 25 3 6] 38 24 T. 29 {| 21 385 258 4 12 Restoration of K. Chas. II. W. 80] 21 44 251] 5 6 Th. 31} 21 53 243] 5 49 Dr. Chalmers died, 1847. o aon on fF WO NS HE</p>
+<p>THE WEATHER. Cortomso.—It now rains heavily with squalls from the S.W. The sky often clouded for a fortnight ; but it seldom rains 24 hours without intermission. Therm. Max. 84:8, Min. 74-9. Mean 81-9. TRINCoMALIE.—Strong winds from S. W. throughout, fine dry weather, clear atmosphere. Therm. Max. 90. Min. 79. Mean 84.</p>
+<p>PHASES OF THE MOON. Last QuarRTER 7d. lh. 8m.p.m. FrrstQuarTEr22d. 10h. 12m. p.m. New Moon...14 7 49 Futt Moon ...20 4 34 a.m,</p>
+<p>GREENWICH MEAN NOON. Sun’s Semidiameter.</p>
+<p>; Moon June 1—15’ 48” 2 Dar oF att Time te Risks at June 16.—15 46 °5</p>
+<p>Equation of —. Moxtn. apparent time. Cotomso. ParticuLaR Days.</p>
+<p>o f')} m sf] bh. m. F. 1 4N.22 1] —2 34] 7 4p.m.] N. Poussin born, 1594. S. 2] 22 10 225] 8 7 No Popery Riots, 1780, Sun. 3 22 17 216] 9 9 Trinity Sunday. M. 4] 22 25 2 64310 9 T. 5] 22 31 156] 11 4 Gas Lights, 1807. W. 6] 22 38 1 46] 11 53 P. Corneille born, 1606. The 7 {| 22 44 135 —— Corpus Christi. F. 8] 22 50 1 24] O 39a.m.] Seven Bishops sent to the S. 9] 22 55 1138 1 24 [ Tower, 1688. Sun.10 23 0 1 #1 2 6 Ist after Trinity. M. 11] 28 6 049} 2 50 T. 12] 28 9 0 37] 3 36 W. 134] 23 13 0 24] 4 24 Sir Colin Campbell d., 1847. Th. 14] 238 16 012] 5 14 F. 15] 2319] +0 1] 6 7 Magna Charta signed, 1215. S. 16] 23 21 014] 7 2 Sun.17 23 23 0 26] 7 56 2nd after Trinity. M. 18] 238 25 0 39 |. 8 47 Waterloo, 1815. T. 19] 23 26 0 52] 9 36 W. 20] 23 27 1 5] 10 22 Queen’s Accession, 1837. Th. 21 23 28 119711 5 Queen Proclaimed, 1837. F. 22] 23 28 1 82} 11 50 S. 23] 23 27 1 44] O 31P.m.] Stamp Duties instit., 1694. Sun.24 23 26 157} 1 16 3rdafter Trinity Midsum- M. 25} 23 25 210] 2 2 [mer Day. T. 26] 23 23 223] 2 51 George IV. died, 1830. W. 277) 23 21 235] 3 45 Battle of Pultowa, 1709. Th. 28 23 19 248] 4 45 Queen’s Coronation, 1838. F. 29] 23 16 3 Of} 5 49 S. 30] 23 13 312] 6 55 oon nrnanrt WN &amp; Sun. esa apk Sena aa eg Sun.</p>
+<p>THE WEATHER. Cotomso.—The rains mostly over and a steady S. W. wind blowing day and night; the difference between the wet and dry thermometer seldom exceeding 6°. Therm. Max. 84. Min. 74°9, Mean 80:2. TRINCOMALIE.—Strong winds from S. W., clear weather, occasional (sometimes very violent) squalls from N. W. with lightning, thunder and heavy rain for an hour, cooling the air greatly, and the excessive heat of the monsoon may be considered over. Therm. Max. 89. Min. 76. Mean 83.</p>
+<p>PHASES OF THE MOON. Last QuarTER 6d. 6h. 48m. p.m. FirstQuarTer 22d. lh. 10m.p.a. New Moon... 14 9 21° a.m. Furr Moon... 29 11 40 am.</p>
+<p>GREENWICH MEAN NOON. Sun’s Semidiameter.</p>
+<p>; July 1—15’ 46% -0 Day orf. Hanation ef Moon July 16.—15 46 “4 THE Declination. applied to RisEs AT Monta. apparent time.) COLOMBO. PartTicuLaR Days.</p>
+<p>o tf] m sf hom. Sun. 1 JN.23 9 +3 23] 7 56 p.m. 4th after Trinity. M. 245 23 5 835] 8 55 Sir R. Peel died, 1850. T. 3 23 1 3 46] 9 49 W. 44 22 56 38 57 1 10 87 Decl. American Ind., 1776. Th. 5] 22 50 4 8] 11 21 Algiers taken by the French, F. 6] 22 45 418} — Chusan capt., 1840. [1829. Ss. 7] 22 39 4 28 O 6a.m. Sun. 8] 22 32 4 38} 0 49 bth after Trinity. Peace of M. Qf 22 25 447] 1 34 [ Tilsit, 1807. T. 10] 22 18 456] 2 21 (1584, W. 114 22 10 5 5] 310 Pr. of Orange assassinated, Th. 12] 22 2 513] 4 1 French Revolution, 1789. F. 1384 21 54 5 20} 4 55 Duke of Orleans killed, 1842. S. 14] 21 45 5 28] 5 50 Birmingham Riots, 1791. Sun.15 21 36 5 34] 6 42 6th after Trinity. M. 16] 21 27 541] 7 31 Death of Budha, B. c. 543. T. 17] 2117 5 46] 8 18 Isaac Watts born, 1674. W. 18] 21 6 552] 9 8 Petrarch died, 1374. Th. 19 20 56 5 56} 9 45 Pr. Augusta of Cambridge F. 20] 20 45 6 Of] 10 36 (born, 1822. S. 21 20 34 6 41411 10 Lord Russell beheaded, 1683. Sun.22 20 22 6 7] 11 54 7th after Trinity. M. 23] 20 10 6 9] O 40p.m.] Ghuznitaken by storm,1839. T. 24] 19 58 611] 1 32 Insurances began, 1696. W. 25 19 45 612] 2 28 Th. 26] 19 32 613] 3 28 F. 27 19 19 6 13 4 32 S. 28 19 5 612] 5 36 Sun.29 18 51 6 11] 6 39 8th after Trinity. M. 30 18 37 6 9] 7 36 T. 31 18 22 6 7] 8 28</p>
+<p>Sun. 1</p>
+<p>WwW. 4</p>
+<p>Th 5</p>
+<p>Ss. 7</p>
+<p>Sun. 8</p>
+<p>T. 10</p>
+<p>W. iil</p>
+<p>Th. 12</p>
+<p>F 13</p>
+<p>Ss. 14</p>
+<p>Sun. 15</p>
+<p>M. 16</p>
+<p>WwW. 18</p>
+<p>Th. 19</p>
+<p>|F. 20</p>
+<p>Ss. 21</p>
+<p>Sun. 22</p>
+<p>M. 23</p>
+<p>T. 24</p>
+<p>W. 25</p>
+<p>Th. 26</p>
+<p>F. 27</p>
+<p>S. 28</p>
+<p>Sun. 29</p>
+<p>M. 30</p>
+<p>T. 31</p>
+<p>THE WEATHER. Coromsop.— Weather the same as July, but somewhat warmer, in consequence of the smaller amount of evaporation. Therm. Max. 84. Min. 76. Mean 80°9. TRINCOMALIE.—The wind still S. W., but occasional sea breeze from noon to sunset, attended with lightning, thunder, and passing showers. Therm. Max. 89. Min. 75. Mean 83.</p>
+<p>PHASES OF THE MOON. Last Quarter 5d. 2h. 41m. a.m. FrrstQuaRTER 21d, lh. 53m. a.m. New Moon... 18 O 12 ——J] Furr Moon...27 6 41 P.M</p>
+<p>GREENWICH MEAN NOON. , Sun’s Semidiameter. Day OF ation o} Moon August 1—15! 47% 9 THE Sun's Tine ove Rises at Avgust 16.15 50 3 Monta, Dectination. acrerent dans Cotomso. Particutar Days.</p>
+<p>eo tf) m= 8 fh. m W. 1/)JN.18 7) +6 3] 9 15 p.m!. Th. 2] 17 52 6 O} 10 2 Battle of Blenheim, 1'704. F, 3] 17 37 5 56] 10 46 Ss. 4 17 21 5 51] 11 82 Sun. 5] 17 5 545) —— 9th after Trinity. M. 6] 16 49 5 40] O 19 a.m] Pr. Alfred E. Albert b.,1844. T. 7 16 32 5 33 1 8 WwW. 8s 16 15 5 26] 1 58 Batavia surrendered, 1811. Th. 9 15 58 5 18] 2 51 F. 10] 15 41 5 10] 3 48 Hurricane, Barbadoes, 1881. Ss. 11 15 23 5 1 4 35 Sun.12] 15 5 452] 5 26 10th after Trinity. M. 13 14 47 4 42 6 15 T. 14] 14 29 431] 7 1 Printing invented, 1437. W. 15] 1410 420] 7 44 Sir Walter Scott born, 1771. Th. 16] 13 52 4 9] 8 25 Ben. Jonson died, 1637. F. 17] 13 33 38571 9 8 Duchess of Kent born, 1786. 8. 18] 13 13 38 44] 9 52 [George sunk, 1782. Sun.19 12 54 3 31 10 37 11th after Trinity.— Royal M. 20 12 34 317] 11 24 T. 21 12 14 3 3 O 16P.m. W. 22] 11 54 249] 112 Treaty of Peace,China,1852. Th 23} 11 34 2 33]. 2 13 Sir W. Herschell died, 1822. F. 24 11 14 218] 3 26 8. 25] 10 53 2 2] 419 Congress of Verona, 1822. Sun.26 10 32 145] 5 18 12th after Trinity.—Prince M. 27 10 12 1 29 6 13 [Albert born, 1819. T. 28 9 50 lll] 7 4 W. 29 3 29 0 54] 7 52 John Locke born, 1632. Th. 30 9 8 0 36] 8 33 Torres Straits disc., 1606. F. 31 8 46 O 18 9 25 Bunyan died, 1688.</p>
+<p>WwW. 1</p>
+<p>Th 2</p>
+<p>Ss. 4</p>
+<p>Sun. 5</p>
+<p>WwW. 8</p>
+<p>Th 9</p>
+<p>F. 10</p>
+<p>Ss. 11</p>
+<p>Sun. 12</p>
+<p>M 13</p>
+<p>T. 14</p>
+<p>W. 15</p>
+<p>Th. 16</p>
+<p>F 17</p>
+<p>Ss. 18</p>
+<p>Sun. 19</p>
+<p>M. 20</p>
+<p>T. 21</p>
+<p>W. 22</p>
+<p>Th. 23</p>
+<p>F. 24</p>
+<p>SS. 25</p>
+<p>Sun. 26</p>
+<p>M. 27</p>
+<p>T. 28</p>
+<p>WwW. 29</p>
+<p>Th. 30 Cotomso.—Weather the same as July and August, but warmer in consequence of the smaller amount of evaporation. These months are usually cool, however, compared with March, April and May, and towards the end of this month heavy showers fall. Therm. Max. 85. Min. 75°4. Mean 80°9. TRINCOMALIE.—Land and sea breezes, towards sunset lightning, thunder, and occasional showers, calm oppressive nights. Therm. Max. 89, Min. 75. Mean 82.</p>
+<p>PHASES OF THE MOON. Last QuarTEeR 3d, lh. 44m. p.m. FirstQuarTER 19d. Oh. 21m.pP. Mu. New Moon... 11 4 12 ——| Furi Moon...26 2 45 a.m.</p>
+<p>GREENWICH MEAN NOON. Sun’s Semidiameter. Day or nation o Moon September 1—15’ 53” °5 THE cute eT Rises av September 16—15 57 3 Monta } Deciuation. appeent time. Coromno. ParTIcuLaR Days.</p>
+<p>° ! m. s. fh. m. S. 14N.8 25 |—0O 11] 10 12 p.m. Sun. 2 8 3 020711 2 13th after Trinity.—Fire of M. 3 7 41 O 389] 11 54 [London, 1666. T. 4 7 19 0 58 —— W. 5 6 57 118] O 46 a.m.J Malta taken, 1800. Th. 6 6 34 1 38 1 40 Scottish Rebellion, 1715. F. 7 6 12 1 577 2 32 Queen Elizabeth born, 1533. Ss. 8 5 49 218} 3 24 Sun. 9 5 27 2387 411 14th after Trinity.—Bat. of M. 10 5 4 259] 4 57 ({Flodden Field, 1513. T. 11 4 4] 319] 5 43 Battle of Limbach, 1793. PW. 12 4 18 3 40] 6 25 Th. 13 3 55 4 1] 7 7 Dukeof Wellington d., 1852. F. 14 3 82 4 22 7 50 New York surr., 1776. S. 15 38 9 4 43 8 34 Marshal Turenne b., 1611. Sun. 16 2 46 5 4] 9 20 15th after Trinity. M. 17 2 23 5 25710 10 T. 18 2 0 5 46] 11 5 Quebec capitulated, 1759. WwW. 19 136). 6 7] O 2 P.M Battle of Poictiers, 1356. Th. 20 1138 628] 1 8 F. 21 O 41 649] 2 8 Sir W. Scott died, 1832. S. 22 0 26 710} 3 1 Sun.23 [N.0 38 7 381] 3 57 16th after Trinity. M. 24175S.0 21 752] 4 48°. T. 25 04 8 13] 5 36 Colombus’ 2d voyage, 1492. W. 26 1 7 8 33 6 26 Lord Collingwood b., 1750. Th. 27 1 31 8 54 718 F, 28 1 54 914} 8 1 Sir W. Jones born, 1746. S. 29 218 9 384] 8 52 Michaelmas Day. Suy,30 2 41 9 53] 9 43 With after Trinity. CONT DA hk WD Sun. PAUSE oes an rk WO ND &amp; OO el ee Sun. one OF O© Ow em Pans nN ND ND HY — eS Sun. men © bw Ww ea B4ane OCOATA AER Sun.</p>
+<p>THE WEATHER. Cotomso.—The first half of this month is usually marked by rains, due to the N. E. monsoon, which are very heavy though of short duration. By these the air is cooled and the soil refreshed, though extensive inundations often result. Therm. Max. 86:4. Min. 73°6. Mean 80:1. TRINCOMALIE.—Land and sea breezes with occasional showers ; towards the end of the month gloomy weather. Therm. Max. 87. Min. 74. Mean 81.</p>
+<p>PHASES OF THE MOON. Last QuarTER 3d. 4h. 24m. a.m. First QuaRTER 18d. 8h. 58m. P. 3. New Moon 11 8 44 -———| Futt Moon...25 0 47 —— . GREENWICH MEAN NOON. Sun’s Semidiameter. Day oF ; Moon October 1.—16’ 1” ‘3 THE sun's en ot Rises aT October 16.—16 5 °5 Mon tH. Declination. Pactate ce. CoLomso. Partic Days. M. 178.38 4 |—~10 13 10 37 P.M, T. 2 3 28 10 82} 11 82 WwW. 3 3 51 10 51} —— Th. 4 414! 11 9] O 25 a.m] Bishop Heber died, 1833. F 5 4 37] 1127] 1 18 Ss. 6 5 0] 1145] 2 7 Louis Philippe born, 1773. Sun. 7 523; 12 2] 2 54 18th after Trinity.—Peace M. 8 5 46 12 19 3 39 {with America, 1783. T. 9 6 9| 12 35] 4 21 Benjamin West born, 1738. W. 10 6 32 12 51 5 4 Th. 11 655| 13 7] 5 48 America discovered, 1492. F 12 718} 138 22] 6 22 Ss. 138 740| 138 86] 719 Queenstown taken, 1812. Sun.14 8 3] 13 50] 8 8 19th after Trinity.—The M. 15 825| 14 4] 9 1 [Conquest, 1066. T. 16 8 47| 1417] 9 56 W. 17 9 9| 14 29] 10 56 Th. 18] 931| 14 41] 11 56 Battle of Leipzig, 1813. F. 19 9 53] 14 52] O 53 p.m] Dean Swift died, 1745. S. 20] 1015] 15 3] 1 46 Cochin taken, 1795. Sun.21 10 36 15 13 2 37 20th after Trinity.—Battle M. 22] 10 58] 15 22°] 3-25 {of Trafalgar, 1805. T. 23] 1119] 15 81] 4 12 . WwW. 24) 1140] 15 89] 5 O Peace of Westphalia, 1648. Th. 25] 12 1 15 46] 5 48 Battle of Agincourt, 1415. F. 26] 12 22) 15 53] 6 37 S. 27] 12 42] 15 59] 7 30 Cuba discovered, 1492. Sun.28] 13 2] 16 4] 8 24° 21st after Trinity.</p>
+<p>wy pa M. 29] 13 22} 16 9] 921 “T. 30] #13 42] 16 12]10 16 W. 317 14 2] #1615]11 11 Hallow Even. eS aso Pesan oD TA AR WH hw ND = © ao nr won = waa ene bt wo wp Ww W esSarvans Sun.</p>
+<p>wow vd 4°58 Cotomso.—The pleasant weather of the latter part of October is usually continued to the middle of this month, when thunder clouds gather every afternoon in the N. E. followed by night rains and land winds. Therm. Max. 87°5. Min. 70-9. Mean 78-86. TrincomaLie.— Variable winds, sky overcast, squalls, lightning, thunder, and occasional heavy rains, until the third week, when the N. E. wind generally sets in strong with more constant rain. Therm. Max. 84. Min. 72. Mean 77.</p>
+<p>PHASES OF THE MOON. Last QuarTERId. 10h. 37m. P. wu. FrrstQuarTer17d. 4h. 35m. 4. New Moon... 10 O 51 aA.M.| Futt Moon...24 1 1] — —</p>
+<p>GREENWICH MEAN NOON. Sun’s Semidiameter. Day oF Equation of Moon November 1.—16’ 9” -7 THE Sean’s Time to be RISES AT November 16.—16 13 +1 Monta. Destination. apreneat tine] COLOMBO. Particu.arR Days. Th. 1 48.14 21 |—16 17 —— Earthquake at Lisbon, 1755. FL 2] 1441) 1618] O 1 a.m} Duke of Kent born, 1767. Ss. 3 15 0 16 18 O 48 Sun. 4 15 18 16 18 1 33 22nd after Trinity. M. 5] 15 87| 1617] 217 Gunpowder Plot, 1605. T. 6 15 55 16 15 3 0, W. 74) °#1613} 1612] 3 48 First Newspaper, 1665. Th. 8] 16 31] 16 8] 4 27 Milton died, 1674. F 9f 1648; 16 3] 518 Prince of Wales born, 1841. S. 10] 17 5 15 58] 6 2 Luther born, 1483. Sun.11 17 22 15 51 6 55 28rd after Trinity. M. 12 17 38 15 44 7 51 T. 13 17 55 15 36 8 50 WwW. 14 18 1l 15 27 9 49 Th. 15 18 26 15 17] 10 48 Lord Chatham born, 1708. F. 16] 18 41 15 71] 11 42 Rubens born, 1577. S. 17] 18 56) 1455] 0 34 p.m} Queen Charlotte died, 1818. Son.18 19 11 14 43] 1 21 24th after Trinity.—City of M. 19] 19 25] 14 30] 2 7 [Poonah taken, 1817. T. 20 19 39 14 16 2 50 Pegu taken, 1852. - W. 21] 1953 14 2] 8 386 Princess Royal born, 1840. Th. 22} 20 6| 13 46] 4 23 Treaty with Scindia, 1805. F, 23] 2019] 18 80] 5 14 S. 24] 20 31 13 13] 610 John Knox died, 1572. Sun.25 20 43 12 55] 7 5 25th after Trinity. M. 26] 2055] 12 37] 8 2 T. 27] 21 6 1218] 8 59 Princess Mary of Cambridge WwW. 28 21 17 11 58 9 51 [b., 1833. Th. 29} 21 27] 11 87110 40 Polish Revolution, 1830. F. 30] 21 37} 11 16] 11 27 St. Andrew’s day. oo vrnrn fF HD} — Sun. Haan UN. 11 eA ane Sun. 18 eM aH Sun, 25 M. 26 T. 27 W: 28 Th. 29 F. 30</p>
+<p>THE WEATHER. Cotomso.—The rains from the N. E. of the preceding month often continue during this, usually with thunder and lightning and alternate sea breezes and land winds, so that the new year sets in with the soil saturated with moisture and colder than at any other time. Therm. Max. 85. Min. 68°9. Mean 78-4. TrincoMaLiz.—Heavy rain with strong windsand squalls from N.E. Much lightning and thunder until towards the end of the month, when the weather clears up and is very pleasant. Therm. Max. 82. Min. 72. Mean 78.</p>
+<p>PHASES OF THE MOON. Last QuarTER ld. 7h. 31m.pP.m. Futn Moon... 23d. 3h. 59m. P.M. New Moon... 8 3 88 Last QuarTER 381 5 24 —— FirstQuarTerl6 O 16 ——</p>
+<p>GREENWICH MEAN NOON, Sun’s Semidiameter. Day or —— Moon December 1.—16’ 15” ‘8 THE Son's Eanation of Rises av December 16.—16 17 ‘6 MONTH. Declination. aprement tine Coromso. ParTICcULaR Days.</p>
+<p>e ‘| m s. [&gt; b m S. 1 48.21 47 |—10 54 —— Buonaparte crowned, 1804. Sun. 2] 21 56} 10 81] O 124.14 1st in Advent.—Queen Ade- M. 38 22 5 10 7 O 54 [laide died, 1849. T. 4] 22 18 943] 1 36 W. df 22 21 919} 219 Mozart died, 1792. Th. 6] 22 29 854] 3 4 Insurr. in Canada, 1837. F. 7 22 36 8 28 3 52 S. 8 22 43 8 2 4 43 Milton born, 1608. Sun. 9] 22 49 7 385] 5 41 2nd in Advent.—Mauritius M. 10] 22 55 7 8] 639 {surrendered, 1810. T. Il 23 0} - 6 40 7 41 W. 127 23 ~«5 612] 8 40 New Zealand discov. 1642. Th. 13 23 9 5 44 9 39 F. 14 23 13 5 15 10 31 Washington died, 1799. Ss. 15 23 17 4 46111 20 Sun.16 23 20 4.17] O 4p.m] 3rd in Advent.— Cromwell M. 17] 23 22 3 48] 0 48 (dec. Protector. 1653 T. 18 23 24 3 18 1 33 W. 19] 23 26 249] 217 Battle of Niagara, 1813. Th. 20 [ 23 27 219} 3 6 Louis Napoleon procl. 1848. F. 21 23 27 1 49 3 58 Battle of Feroozeshah, 1845. S. 22] 23 28 119] 4 538 Insurrection, Jamaica, 1831. Sun.23 23 27 049] 5 50 Ath in Advent. M. 24 23 27 0 19 6 46 T. 25] 23 25/] +011 7 41 Christmas Day.—Newton b. W. 26 23 24 0 40 8 32 [1642. Th. 27 23 21 1 10 9 20 F. 28 23 19 140310 6 s. 29 23 16 2 91] 10 49 Sun.30 23 12 2 38} 11 31 lst after Christmas.—Trea- M. 31] 23 8 38 7, — [ty with Scindia, 1803.</p>
+<p>Sun 2</p>
+<p>WwW. 5</p>
+<p>Th. 6</p>
+<p>Sun. 9</p>
+<p>M. 10</p>
+<p>T. ii</p>
+<p>W. 12</p>
+<p>Th. 13</p>
+<p>F 14</p>
+<p>S15</p>
+<p>Sun. 16</p>
+<p>M. 17</p>
+<p>T. 18</p>
+<p>WwW. 19</p>
+<p>Th. 20</p>
+<p>F. 21</p>
+<p>S. 22</p>
+<p>Sun. 23</p>
+<p>M. 24</p>
+<p>T. 25</p>
+<p>W. 26</p>
+<p>Th. 27</p>
+<p>F. 28</p>
+<p>Ss. 29</p>
+<p>Suwn. 30</p>
+<p>M. 31 The JuLtan or CoMMON CIVIL YeAR* is that which is employed in chronology. Thin is in effect a solar year, commonly containing a certain number of whole days, the odd hours and minutes being set aside to render the computation of time in the common</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0018.jpg" alt="Page 18 of the scan: a picture, a plate or a page with little text." loading="lazy" width="569" height="896">
+<figcaption><strong>Scan page 18.</strong> Page 18 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0020.jpg" alt="Page 20 of the scan: a picture, a plate or a page with little text." loading="lazy" width="575" height="898">
+<figcaption><strong>Scan page 20.</strong> Page 20 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0022.jpg" alt="Page 22 of the scan: a picture, a plate or a page with little text." loading="lazy" width="582" height="897">
+<figcaption><strong>Scan page 22.</strong> Page 22 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0024.jpg" alt="Page 24 of the scan: a picture, a plate or a page with little text." loading="lazy" width="575" height="897">
+<figcaption><strong>Scan page 24.</strong> Page 24 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0026.jpg" alt="Page 26 of the scan: a picture, a plate or a page with little text." loading="lazy" width="583" height="900">
+<figcaption><strong>Scan page 26.</strong> Page 26 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0028.jpg" alt="Page 28 of the scan: a picture, a plate or a page with little text." loading="lazy" width="583" height="897">
+<figcaption><strong>Scan page 28.</strong> Page 28 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0030.jpg" alt="Page 30 of the scan: a picture, a plate or a page with little text." loading="lazy" width="576" height="896">
+<figcaption><strong>Scan page 30.</strong> Page 30 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0032.jpg" alt="Page 32 of the scan: a picture, a plate or a page with little text." loading="lazy" width="574" height="896">
+<figcaption><strong>Scan page 32.</strong> Page 32 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0034.jpg" alt="Page 34 of the scan: a picture, a plate or a page with little text." loading="lazy" width="584" height="897">
+<figcaption><strong>Scan page 34.</strong> Page 34 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0036.jpg" alt="Page 36 of the scan: a picture, a plate or a page with little text." loading="lazy" width="583" height="896">
+<figcaption><strong>Scan page 36.</strong> Page 36 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0038.jpg" alt="Page 38 of the scan: a picture, a plate or a page with little text." loading="lazy" width="582" height="897">
+<figcaption><strong>Scan page 38.</strong> Page 38 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0040.jpg" alt="Page 40 of the scan: a picture, a plate or a page with little text." loading="lazy" width="571" height="890">
+<figcaption><strong>Scan page 40.</strong> Page 40 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0042.jpg" alt="Page 42 of the scan: a picture, a plate or a page with little text." loading="lazy" width="571" height="890">
+<figcaption><strong>Scan page 42.</strong> Page 42 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 18–42 of the <a href="https://archive.org/details/ceylon-almanac-1855">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preliminary-notes.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PRELIMINARY NOTES">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PRELIMINARY NOTES
+</div>
+</div>
+</a>
+<a href="account-of-the-calendar.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. Account of the Calendar">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. Account of the Calendar
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
