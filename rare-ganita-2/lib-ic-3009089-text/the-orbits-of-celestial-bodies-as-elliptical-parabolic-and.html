@@ -1,0 +1,710 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-3009089-text/the-orbits-of-celestial-bodies-as-elliptical-parabolic-and.html">
+<link rel="prev" href="a-note-on-mira-ceti.html">
+<link rel="next" href="memoranda-for-observers-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=82dbb64fda"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>39. The Orbits of Celestial Bodies, as Elliptical, Parabolic and Hyperbolic - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#391-the-orbits-of-celestial-bodies-as-elliptical-parabolic-and-hyperbolic" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+39. The Orbits of Celestial Bodies, as Elliptical, Parabolic and Hyperbolic
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Journal of the Astronomical Society of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-journal-of-the-astronomical-society-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Journal of the Astronomical Society of India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-of-the-meeting-of-the-society-held-on-tuesday-31st.html" class="md-nav__link">
+<span class="md-ellipsis">
+Report of the Meeting of the Society held on Tuesday, 31st October 1913
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="extracts-from-publications.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Extracts from Publications
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="memoranda-for-observers.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Memoranda for Observers
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notices-of-the-society.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Notices of the Society
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="officers-and-council.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Officers and Council
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-of-the-meeting-of-the-society-held-on-wednesday-26th.html" class="md-nav__link">
+<span class="md-ellipsis">
+Report of the Meeting of the Society held on Wednesday, 26th November 1913
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-shifting-ecliptic.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. The Shifting Ecliptic
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-forces-which-go-to-determine-the-motions-of-the-moon-in.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Forces which go to determine the Motions of the Moon in Space
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="extracts-from-publications-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Extracts from Publications (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="memoranda-for-observers-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Memoranda for Observers (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notices-of-the-society-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Notices of the Society (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="officers-and-council-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Officers and Council (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-of-the-meeting-of-the-society-held-on-tuesday-23rd.html" class="md-nav__link">
+<span class="md-ellipsis">
+Report of the Meeting of the Society held on Tuesday, 23rd December 1913
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-composition-of-the-tonk-meteorite.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. The Composition of the Tonk Meteorite
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-movements-of-the-planets-in-1914.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Movements of the Planets in 1914
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-on-the-moon.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Notes on the Moon
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="extracts-from-publications-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Extracts from Publications (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="memoranda-for-observers-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Memoranda for Observers (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notices-of-the-society-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Notices of the Society (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="officers-and-council-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Officers and Council (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-of-the-meeting-of-the-society-held-on-tuesday-27th.html" class="md-nav__link">
+<span class="md-ellipsis">
+Report of the Meeting of the Society held on Tuesday, 27th January 1914
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="forces-that-go-to-determine-the-moons-motion-in-space.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Forces that go to determine the Moon’s Motion in Space
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="observations-of-the-gegenschien.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Observations of the Gegenschien
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="extracts-from-publications-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Extracts from Publications (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="memoranda-for-observers-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Memoranda for Observers (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notices-of-the-society-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Notices of the Society (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="officers-and-council-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Officers and Council (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-of-the-meeting-of-the-society-held-on-tuesday-24th.html" class="md-nav__link">
+<span class="md-ellipsis">
+Report of the Meeting of the Society held on Tuesday, 24th February 1914
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reply-to-criticism-on-captain-urquharts-paper-on-the-moon.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Reply to criticism on Captain Urquhart’s paper on the Moon
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="correspondence.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Correspondence
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="extracts-from-publications-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Extracts from Publications (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="memoranda-for-observers-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Memoranda for Observers (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notices-of-the-society-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. Notices of the Society (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="officers-and-council-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. Officers and Council (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-of-the-meeting-of-the-society-held-on-tuesday-31st-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Report of the Meeting of the Society held on Tuesday, 31st March 1914
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-approximate-method-of-computing-precession.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. An approximate method of computing precession
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="saturn-in-a-small-telescope.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Saturn in a small telescope
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-mathematical-calculations-of-the-dimensions-weight-etc.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. Some mathematical calculations of the dimensions, weight, etc., of Earth, Moon and Sun
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="extracts-from-publications-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. Extracts from Publications (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="memoranda-for-observers-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. Memoranda for Observers (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notices-of-the-society-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. Notices of the Society (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="officers-and-council-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. Officers and Council (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="report-of-the-meeting.html" class="md-nav__link">
+<span class="md-ellipsis">
+Report of the Meeting
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-paper-on-jupiter.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. A Paper on Jupiter
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-mira-ceti.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. A Note on Mira Ceti
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+39. The Orbits of Celestial Bodies, as Elliptical, Parabolic and Hyperbolic
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-orbits-of-celestial-bodies-as-elliptical-parabolic-and.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+39. The Orbits of Celestial Bodies, as Elliptical, Parabolic and Hyperbolic
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#391-the-orbits-of-celestial-bodies-as-elliptical-parabolic-and-hyperbolic" class="md-nav__link">
+<span class="md-ellipsis">
+39.1 The Orbits of Celestial Bodies, as Elliptical, Parabolic and Hyperbolic
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="memoranda-for-observers-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. Memoranda for Observers (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notices-of-the-society-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. Notices of the Society (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="officers-and-council-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. Officers and Council (7)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#391-the-orbits-of-celestial-bodies-as-elliptical-parabolic-and-hyperbolic" class="md-nav__link">
+<span class="md-ellipsis">
+39.1 The Orbits of Celestial Bodies, as Elliptical, Parabolic and Hyperbolic
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-39-the-orbits-of-celestial-bodies-as-elliptical-parabolic-and-hyperbolic">Chapter 39: The Orbits of Celestial Bodies, as Elliptical, Parabolic and Hyperbolic<a class="headerlink" href="#chapter-39-the-orbits-of-celestial-bodies-as-elliptical-parabolic-and-hyperbolic" title="Permanent link">&para;</a></h1>
+<h2 id="391-the-orbits-of-celestial-bodies-as-elliptical-parabolic-and-hyperbolic">39.1 The Orbits of Celestial Bodies, as Elliptical, Parabolic and Hyperbolic<a class="headerlink" href="#391-the-orbits-of-celestial-bodies-as-elliptical-parabolic-and-hyperbolic" title="Permanent link">&para;</a></h2>
+<p>&gt;, L9th .. a Ceti.</p>
+<p>3, 20th, 21st &amp; 22nd Clouds.</p>
+<p>&gt; 2rd ; .. vy Ceti (4th magnitude).</p>
+<p>&gt;&gt; 24th Visible, but no comparison possible.</p>
+<p>owing to luminosity of western hon-.</p>
+<p>zon and thickness of atmosphere.</p>
+<p>25th we UY Ceti.</p>
+<p>29, 26th - Y Ceti.</p>
+<p>By this time the Star became too low for any certain comparison, as the decreasing brightness might be due to the: Sunset light in which it was obscured, but it seems as though the maximum had in reality been reached, in which case it, never appeared brighter than a star of 3rd magnitude.</p>
+<p>The Orbits of Celestial Bodies, as Elliptical, Parabolic and Hyperbolic</p>
+<p>Plane Curves.</p>
+<p>By Revo. A.C. Ripspats, M.A., F.R.A.S.</p>
+<p>Newton proved in his Principia, that any body whick moves around its centre of attracting force, in a manner such that the attraction is always in the inverse duplicate ratio of its distance from that centre, must describe a plane conic, curve. And conversely, if any body is found moving round. another in a conic curve, the force which effects its motion must be that of the “law of the inverse squares” or gravitation. So long, however, as a body obeys this law of the inverse squares of the distance, it is free to move round the Sun at any distance, in any plane, in any direction, and in any conic orbit. It may describe an elliptical curve, which may be of any eccentricity, ranging from a perfect circle to an extremely elongated oval. And it may be in any plane, and the body may be moving in any direction. Again, a body moving under the law of inverse squares or gravitation, may not be moving in an ellipse at all, but in ‘a parabolic curve. And although the parabola has only one shape, yet it may be of any size, and the perihelion distance may vary to any extent, as also its direction and plane. Again the body under this law of gravitation, may be travelling in a, hyperbolic curve, and the hyperbola may vary not only ‘in. plane, and direction, and perihelion distance, but also in shape. The planets move in elliptical orbits, making complete revolutions in equal periods of time, but varying in velocity in each revolution, whilst the triangular areas remain constant. Let us see why areal velocity is constant, whilst linear velocity is variable. The areal velocity, or triangular areas described by the radius vector joining points plotted at equal intervals on a straight path to a point without it, will obviously be equal, since the triangles will all be on equal bases and between the same parallels. Again, any impulse along the line of the radius vector cannot alter the magnitudes of these areas. And the continuous central force acting upon the circulating body is merely equivalent to an indefinite number of separate impulses along the line of the radius vector. And hence the areas swept out will still remain invariable in equal periods of time, Again since the triangular area per unit of time is constant, and is =} x distance travelled in a unit of time x distance from focal centre, therefore, since in any conic except a circle the distance from the focal centre varies, the distance travelled ina unit of time, or the velocity, must also vary. The planets’ ellipses differ in eccentricity and in orbital plane, and perihelion distance, but not in direction. When the period of any planet is known, we can find by asimple process its distance, and vice versa. This is the Harmonie law, which Kepler enunciated, viz., that the squares of planets’ periods are proportional to the cubes of their distances, Thus if we know the period of a planet to be twice that of the Harth its distance twill be"24 or 3,/4 x the Earth’s distance. If again a planet’s distance is known to be twice that of the Harth, its eriod will be 27 or 2,/8 x the Earth’s period. This method, owever, owing to the disturbing influence of the planets upon one another, can only give approximate results, The whole matter of the planetary orbits is a question of two opposite and equal forces. The one force is the tendenoy of bodies to come together, and the tendency is proportional to the product of the masses of the 2 bodies, and inversely proportional to the duplicate ratio of their distance apart, This is the gravitational force. The second force is the tendency of a body to escape away from the attracting body in &amp; straight line tangential to the point of its orbit. This latter is the centrifugal force, and is proportional to thé square of the velocity of the circulating body, and inversely proportional to its distance from the attracting body. hese 2 forces then,-the gravitational and centrifugal forces must balance ench other, Thus if we take the case of a virvular orbit the gravitational or central force @ will be constant, and will be equal to the (velocity) divided by the distance. Thus + V2 /d. @ is the central force measured axsoan = “acceleration.” A moro convenient formula than the above, however, is one in which for V2 (@ quantity which bi not. given by direct observation) is substituted its equivalent, viz. —4e8 dd /f. Thus @ = 4x9 3/8 “4 = 4nt df = Ag (5) This central force @ will then balance or = 42 But @ or the central force is the mass divided by the square of the distance, or i . Hence if we equate the two values of we wots tee (1). Mond = 4 a, snd 4 boing n vonstant quantity we got the Harmonic law or Kepler’s 3rl law, piz., that £2 is proportional to d3. Now when » meond force draws a body aside out of its natural course in a straight lino, it is able to do so by just a6 great an amount aa if the attracted body had not been originally moving at all, And honece the circulating body. may be represented as moving along the diagonal of a parallelogram, one side of which will represent in velovity and direction the path the body would have taken if undisturbed in space, and the other nide the velocity and direction it would have taken had the only force acting upon it been the attracting force from the centre. Thus conversely, the motion of the circulating body may be resolved into two directions and velocities in any unit of time, represented by the 2 sides of this parallelogram, whowe diagonal is ita actual path, We noticed that centrifugal force in a circle = velocity squared divided by the distance, Ail the Sun's attraction is his mass divided by his distance xyiared, ‘That the Sun's gravitational attraction upon bodies circulating round him is inversely proportional to hin (distance) can be seen from the following. We have shown above that @ = 4% (; ) and Gt = 47% (2)</p>
+<p>d ay. Hence G/@ we, But ®: &amp;, = a: d, Hence ft, = tdi /d! and hence G/G, = d’/d* and therefore @: as di: d, that is the Sun's attraction is in the inverse ratio of the square of the distance. And for circular orbits (and the orbits of the planets are neatly circular) the centrifugal force must always balance exactly the gravitational force. For circular orbits, the body must be projected at a certain definite velocity (which we will discuss more fully later on), and it must also be projected at right angles to the radius vector joining it to the Sun. If the (velocity): of projection be more than the circular (velocity)*, the orbit will be an elliptical curve. If it be exactly twice the circular (velocity) , the orbit will be a parabolic curve. If the (velocity)? be still greater than twice the circular (velocity)?, the orbit will be an hyperbola. Now, in order to find the character of any particular conic, that is, whether it be an ellipse, parabola or hyperbola, it is necessary first to find its major axis, And the semi-axis major of the conic is determined by the equation V2 = M j _ :): For if V (velocity), M (mass), and D (distance) be known, then we can find 2a (the major axis) which is 2M € u—dv? )</p>
+<p>And since in an ellipse the two focal radii together = major axis, we can find the magnitude of the second focal radius d, by subtracting the known d from 2a, and we can also find its direction by making its tangential angle equal to the tangential angle of the known focal radius d. “If the conic be an hyperbola a will be a negative quantity, and in order to find d, in this case, we must make d = 2 a+d, measuring it off on the other side of the line of motion, that is backwards or on the other side of the curve, and in a direction which will make its tangential angle =that made by d. Whether it be an ellipse or an hyperbola, the second focus can thus be found. ‘The line drawn through the foci will be the line of apsides, and the point'midway between the foci will be the centre. Thus having found the position of the 2 foci, and the magnitude of the major axis, we can trace out the conic curve. Now if a particle falls towards an attracting body, whose mass is M, from one distance p to another - distance d, then its (velocity)? will be 2 (a . And if the difference between d and p be called h, then V' = M G — r4) =2M (ara): And if h be very exoall I 1 h compared with d we have V2 = ( ) h, and this expression is identical with that which gives the gravitational velocity at the EHarth’s surface, viz. 27h. Again, if the particle 188 ORBITS OF CELESTIAL BODIES. {IV, 7 ro 9. come from an infinite distance, it will not acquire an infinite velocity until its distance from the Sun’s centre become zero. The velocity from infinity for the distance d from the Sun’s centre which is called the ‘‘ parabolic velocity ” is usually given as U which = vs or U2 = x ,» and hence M=} d@ U*, andd = ee From the first of these equations, it can be seen, that the parabolic velocity is proportional to the inverse sub-duplicate ratio of the. distance: from the Sun. The parabolic velocity at the Earth’s distance from the Sun will be rather over 26 miles a second. At the distance of the furthest planet it will be less than 5 miles a second. At the Sun’s surface it will be 383 miles a second. Again since U = /f *, the parabolic velocity ‘varies in the sub-duplicate ratio of the mass. Thus if the Sun’s mass were doubled, U would be increased in the ratio of V* to L. Again the velocity determines the character or nature of the orbit, that is to say, whether it be an elliptical, parabolic or hyperbolic curve. We have said above that a = tM — avr and again that M = 4d U2. Therefore @ = &#36;d U2 (azar -slmo—pn ). Now from the above d d v2 equation, if V2 be less than U2 , then a (the semi-major axis} will be a positive quantity, and therefore the curve will be an ellipse. In other words if the velocity of a body falling towards the Sun be less than that which would he acquired by a@ body falling from an infinite distance, then that body will not again quit the Sun, but will move round him for ever in an elliptical curve. If, however, V2 be greater than U2_ in the above formula, a will be negative, and the orbit will be hyperbolic, and the body will quit the Sun for ever towards opposite parts of the heavens. If thirdly V2 =U? the denominator will be zero, and will be infinite, and the curve will therefore be parabolic and the body will recede from the Sun in a direction nearly parallel to that whence it came. It is probable that no bodies move exactly in parabolic curves, since the slightost increase or diminution of their velocity would convert the parabola into an hyperbola or ellipse. From this same expression, @ = a oz— pr ), it can be seen that d U2 . ., where V2 is constant and d is constant, or in other words, when different bodies have the same velocity at the same ‘distance from the Sun, their orbits (if ellipses or hyperbolas) will all have the same-sized major axis, whatever be their shape due to variations in direction of projection, and (if ellipses) they will all have the same period as well. If, however, at the same distance their velocities differ, of course their major axis will likewise differ in magnitude. Thus, for example, if V2 = unity = U2, then a =o and the second focal radius = and the curve will be a parabola. If again V2 is (say) U2, then a = 2 and d, = 3, and the curve will be an ellipse. If V2= 2 U*,thena = —&#36;andd, = — 2, and the curve will be an hyperbola. We mentioned above that the parabolic velocity due to the Sun’s accelerating force was 383 miles per second. But the parabolic velocity at the Earth’s surface (that is, when V = U) is only 6-9 miles per second. A body moving at 69 miles per second then would quit the Earth in a parabolic curve, If the body’s velocity were = 4 U = 4:9 miles per second and in a direction perpendicular to the Earth’s radius, it would move round the earth in a circular orbit. If again its V7 U = &gt; 69 miles per second, it would quit the Earth in a hyperbolic curve. The parabolic (velocity) varies directly as the mass of the attracting body. Thus at the surface of Mercury, it will be only 2°2 miles per second, at the surface of the Moon 1:5 miles, and at that of Jupiter as much as 37 ‘miles per second. If bodies are to move in circular orbits, not only must their (velocity)? =+4 the parabolic (velocity) but their motion must be at right angles to the line joining them to their centre of attraction. In the case of the planets and their satellites which move nearly in circular orbits, these two conditions are nearly fulfilled. When the law of gravitation was first discovered, no other bodies except planets and their satellites were known to move. around the Sun. The planets indeed obeyed perfectly this law of gra« vitation (after perturbations had been duly accounted for) but they did much more than obey it. The law of gravitation would allow bodies to move in any of the 3 classes of conic sections, in any direction and in any plane. But the planets move only in ellipses, and nearly in the same plane, and all in the same direction. And even their perihelion distances differ in an orderly progression. Bodies then that would illustrate this great law of gravitation in all its variety; bodies that would be found to movein each of the conics, in all directions, planes, and perihelion distances were yet to ‘seek. These bodies are the comets. No sooner had the law of pravitation--been discovered; than the astronomers and mathematicians set themselves to see if the law could not be illustrated by their motions. Up to this time comets had boon regarded as “ portents,” obeying no laws of nature, It was not oven known whether they were cosmical or merely metoorio phenomena—whether, in other words, their paths lay in infinite space or merely in the upper atmosphere of our Earth. Their appearances in the past had indeed been recorded, but without the precision necessary to deduce any mathematical laws of their true motions. It was not till exact observation had been taken after the promulgation of the law of gravity, that the principles of cometary orbits were completely established, and their orbits shown to be in entire accord with the principles of gravitation. Other comets appeared, and they all confirmed this great discovery of Newton. His mathematical demonstrations were entirely corroborated by observation, and it was satisfactorily establinhod as a scientic fact that the comets move in conics, But what conics ? The geometrical form of an orbit will depend upon two things. The initial velocity of the body, and the distance from the Sun. We will negleot for the present, for simplicity’s sake, the direction of the initial velocity. A certain velocity at a certain distance produces a circular orbit. A greater velocity an ellipse. The ellipse will increase in cocentricity. until the velocity = ./2 x the circular velocity, At that point the ellipse, which bas been increasing in eoventricity (and whose major axis has been lengthening and has at the last stages been lengthening at an enormous rate) will suddenly assume the form of a parabola, a ourve with infinite branches and major axis of infinite length, and centre at an infinite dis . A body whose velocity is " parabolic” when at 7 must. he % bedy, whioh baa pome from an infinite distance in space, and will return again into infinite space. It could not then form part of the Solar system, but must be only a temporary visitor. And unless ita parabolic orbit were sufficiently interfered with by the planeta which it will have to pass as it issues from the Solar nystem, it will never be seen again by us. Next let us consider the case:of a body moving with a velocity still greater than " parabolic,” It will then desoribe an hyperbola. Its curve will still be one of infinite branches, of which the Sun will be as before one of the foci, but it will depart from the Solar system in a direction quite different from thet in whioh it entered the region of the Sun’s influence. The two pranches of the parabola on the other hand tend to become more and more parallel to the major axis, whilst they never benome actually parallel, much less can they ever converge. They therefore never reunite, but when at a distance from the focal centre which is indefinitely in excess of the perihelion distance, their direction is practically parallel. Since parabolas are all of the same shape, the distance between these 2 parallels is proportional to the perihelion distance. There is of course no such thing as periodic time for a body moving in a parabola. It will enter the Solar system in a definite direction from an indefinite distance, and as it enters within the sphere of Solar attraction, its path which before was practically in a straight line will begin sensibly to bend, and its curvature will become greatest at the point where it approaches nearest to the Sun. But such is its velocity that its inertia carries it once again in a direction away from the Sun. As it recedes, its path again becomes gradually less curved, and continues in almost a straight line again to infinity, in a direction parallel to that along which it entered the Solar system. The conduct of a hyperbolic body is very similar to that of a parabolic body, except that as we have said it comes and goes in quite different directions. It is not easy to decide what is the particular conic in which a body is really moving. Whilst the almost circular orbit of a planet can be traced and observed almost throughout its whole period, the parabolic or hyperbolic or even the elliptical path if it have a considerable eccentricity cannot be observed except in a comparatively very small arc of its orbit extending only a little distance on either side of perihelion. In general this arc in which alone the body will be visible, will not be greater than the portion which is bounded by the latus rectum or parameter. The orbits of comets are usually very long ellipses, i.e., ellipses whose excentricity is very nearly equal to unity, or in other words they approach the parabola. As then comets remain visible for only a very small portion of their whole orbit, soon getting beyond ‘the reach of the most powerful telescopes, it is no easy. matter to determine from this very small arc, exactly to what form of ellipse the body belongs, or even if its orbit may ‘not be parabolic or even hyperbolic, of the same perihelion distance, since these curves cannot vary much within so small a perihelion arc. If it be determined, however, from observations of the visible arc that the curve of the body’s path is re-enter~ ing, or elliptical, then the invisible part can be inferred from the visible, and the major axis can be found. The body will of course then be periodic, and the time of its period can be found from the length of its major axis. It will then not be an occasional visitor, but as permanent a: member of the solar system as a planet. However the smallness of -the visible arc, as I have said, makes it extremely difficult to determine whether the orbit be an elliptical, parabolic, or hyperbolic curve, In fact the only absolute proof of an orbit being elliptical is that the body returns, or in other words is periodic, Hence it will be inferred that the body had passed perihelion in former times and will come again to perihelion inthe future in equal intervals, Consequently searches are made in the records for former appearances of such a body. If such a body were not affected in its orbital path by any other attraction than that of the Sun’s central gravitational force, it would always reappear at the exact interval, at exactly the same distance, would always trace out exactly the same visible arc, and would move in exactly the same plane, inclined at the same angle to the ecliptic, and having its nodes in the same position. This éxact punctuality and regularity, however, in the periodic returns of cometary bodies cannot be expected, because their elliptical paths being very eccentric, they necessarily cut clean across the paths of many of the planets (and sometimes issue to @ vast distance out beyond Neptune), and therefore their paths and periods are to some extent modified by the disturbing interference of the planets. However, such is the predominating central influence of the Sun, that such perturbations cannot ordinarily be very considerable. But most of the comets have so eccentric an — ellipse, that they do not reappear at perihelion for many hundreds, nay thousands, of years. It is therefore even in the case of true elliptical comets extremely difficult in most cases to establish for certain that their paths are ellip+ tical, and not parabolic, Even with the most refined modern instruments of observation, it is a. matter. of. .the: vimost. delicacy to calculate the exact path of the body. “Net was the first to conceive a method for simplifying orbital calculations, by assuming the path in the first instance to be parabolic, since the parabola is easier than either the el ipse or the hyperbola to compute, and as a matter of fact, @ cometary path never lies very far on one side or the other of the parabolic curve. The method of determining a parabolic orbit is as follows. First the true position of the plane of the’ parabola which passes through the centre of the Sun must be determined. And this is done, by determining the line of intersection where it cuts the ecliptic, and secondly, its inclination to the ecliptic. The line of nodes of the parabola will pass through the Sun, It is sufficient to know one only of the two nodes, generally the node where the body passes, from South to North of the ecliptic plane. Its position,as: given by the angle it makes at the Sun with the First Point: of Aries, or in other words its longitude. The next element is the inclination of the parabolic plane to the ecliptic (the fundamental plane of reference), which is the angle the 2 planes make with each other at the nodes. Now we have ‘found the position of the plane. It remains to fix the actual curve in space. First we must know the perihelion distance, and secondly the longitude of the pericentre.</p>
+<p>Then the vertex of the parabola will have been completely found. Next we must find the direction of the body’s motion. For this purpose the plane of the parabola must be projected upon the plane of the ecliptic, and if the motion be from West to East like the motion of the Earth, it will be direct, and vice versa. The last element to be ascertained is the exact date of the perehelion passage. Thence its position at any future time can be determined (since its areal velocity is constant) from the fact that the portion of the area traversed by the radius vector during time ¢ will be in the same ratio to the whole area of the ellipse as t: T (the periodic time). From these elements all the necessary data of time and space can be mathematically calculated. At least 3 accurate observations of the body are required before these elements can be determined. More than 3 observations are not absolutely necessary, but extra observations may be of great practical service in verifying the results of calculation ; or -in other words of observing whether the body does in fact accurately keep to the curve plotted out for it by the ephe- Ieris. If it do not, and if the observed path differ from the calculated parabolic one, by an amount that is too great to be attributed merely to errors of observation, then we must conclude that its path is either elliptical or hyperbolic. Most of the orbits that differ from the parabolic are elliptical, and hence most bodies will return periodically to perihelion, and. are therefore true members of the Solar. - fe not, and have hyperbolic &lt;srbite:: ‘Other “hd orbits indeed, but of so great ecdentri¢ity, a6 £6 be pF non-periodic. Thus the comet of 1780 had appeared“ perihelion previously to that occasion no less than 75,840 years before, and the comet of 1844 will not reappear fot another thousand centuries to come. These comets in~'spité of the immense eccentricity of their elliptical paths aré however, true members of the Solar system. They donvt indesd travel out into space as much as ‘one-fiftieth of the ‘Uistancd of the nearest Star (it must be remembered that’ ¢ven “fréitr the nearest Star Alpha centauti it takes light, Whielf“travels at 186,330 miles a-second, over 4 years to reat out Marth), and consequently the Sux will: always ¥ethain “for theitt the chief attracting force governing their motions. The method of computing an orbit has been greatly improved and simplified by more recent mathematicians, especially G. F. Gauss, whose monumental work “ Theoria Motus Corporum Celestium ”’ is still the great authority on the subject. But it is still a matter of considerable difficulty and complexity. Now-a-days, after the first approximate parabolic orbit has been found, an ephemeris is drawn up, with which the daily observed positions of the body during its period of visibility are compared. If as we have said the observations do not agree with the theoretical calculations, it remains to examine whether the orbit be hyperbolic or elliptical. If as is generally the case the orbit proves to be elliptical, two more elements beyond those required for a parabolic orbit have to be found. Those are first, the eccentricity, which together with the perihelion distance gives us the major axis, and secondly, the length of.the period of revolution, which can by means of the harmonic law be found from the major axis. The ‘periodicity of a comet can be judged not from its appearance, which is very changeable, but from the elements of its orbit. If the longitude of perihelion and the nodes and the perihelion distance and the inclination and direction are the same (or nearly the same—since allowances have to be made for planetary disturbances) as observed on a former occasion, ‘the chances are it is the same comet returned once more, and. its next return to perihelion can be accurately predicted. The first certain proof of the periodicity of a cometary body, viz., its return in accordance with prediction, meant the triumph of the Newtonian theory of gravitation, over all the other theories hitherto pit Sqrmard tq scconnt, for fhe celestial motions, in ¢ word, Hit he osletinl be. 6 the ‘law of the inverse squares” necessarily trace out about their centre of attraction elliptical, parabolic, or hyperbolic plane curves. We will next turn our attention to the orbits of those celestial bodies which we call meteors. It is now known that they pursue regular elliptical orbits around the Sun. The velocity with which the meteoric bodies enter the Earth’s atmosphere is found to be a little less than 26 miles per second, which is a little less than the parabolic velocity for bodies at the Earth’s distance from the Sun. This velocity is similar to that of elliptical comets. The earth Encounters them periodically, whenever its path intersects that of the meteoric Swarm. Thus of the three chief Swarms,. the Leonids and Andromedes come in contact with the Earth fn November, and the Perseids in August. The Leonids circulate round the Sun in an opposite direction from the, Earth’s motion, and therefore appear to us to have a motion much swifter than the Perseids and Andromedes which move in the same direction as the Earth. Olmsted in 1833 proved that the orbits of certain comets were identical with those of meteoric Swarms, and Erman a year later showed these Swarms were distributed as elliptical rings all or most of the way around their orbits. These meteoric rings are formed of an almost infinite number of individual ellipses (massed or tangled together) traced out by each meteoric body separately. We may naturally conclude then that a comet the elements of whose orbit are identical in magnitude shape and position with the average meteoric ellipses, would be one of the constituent members of the meteoric Swarm or ring. The great wiathematician Adams made out a very laborious and complete computation of the orbit of the autumn meteorites as affected by planetary perturbation. He found that there was a slow motion of its nodes of 52” a year. Thus the Arab Chronicles in complete accordance with Adam’s calculations, give the date of contact with the Earth of this Autumnal meteoric shower in the year 90 A.D. as occurring on October 19th, whereas the modern date is November 12th. Schiaparelli in 1866 proved that the Perseids were moving in the same path as’ Tuttle’s comet of 1862. lLeverrier again showed that the Leonids’ orbit was identical with that of Tempel’s comet of 1866. In 1872 the Andromedes were seen to be moving in’ exactly the same orbit as Biela’s comet of the previous year. The elements of the orbit of the Perseids (or August meteors) is as follows. The sidereal period is 134 years. The perihelion distance is unity. The aphelion distance is 10}. The eccentricity is 4. The longitude of its perihelion is about 1164°, and that of its ascending node about 270°, and its inclination 544°. The Andromedes (or November meteors) have an orbital period of 6% years, perihelion distance 0-8, aphelion distance 6-2, cooen ticity 1g longitude of perihelion’ 110° and that of the node 245° and’ inclination 124°. Leverrier showed that the Leonid meteors must have passed (no doubt in a hyperbolic or parabolic orbit) very near Uranus in A.D. 126, and that they were then drawn into our Solar system by his attraction, and henceforth made to perform an elliptical orbit round the Sun in a direction opposite to that in which they entered the Sun’s sphere of influence. The Leonids’ present orbit’ is, period 64 years, perihelion distance 2, aphelidn 5, eccentricity 2, inclination nearly 11. A paper on the orbit of celestial bodies would be wholly incomplete, if we omitted ‘all mention of the orbits-of ‘the Sun and the Stars: Let us begin with the Sun’s motion. It can be easily calculated that the Sun’s motion, as seen from a sixth magnitude star, would be -05 seconds of arc in a year. We could say how many miles a year that amount would be equivalent to, if we knew exactly the distance of a sixth magnitude Star. The probable distance (judging from the fact that star-light varies in the inverse ratio of the square of the distance) is 20,000,000 x the distance of the Earth from the Sun. And if this estimate is correct, the Sun’s velocity will be 15 miles per second. This represents the Sun’s motion as a transversal or “ proper ” motion. But the spectroscopic analysis of radial motion makes the Sun’s velocity to be only 11 miles per second. The true velocity then of the Sun’s motion in space is probably something between 11 and 15 miles a second. The question for us then is whether the Sun’s motion of say 13 miles per second is an orbital or rectilinear motion. And precisely the same question applies to the Stars as well. Now the Stars. with the exception of those that are of the same group or family, are acted upon by forces of every variety of power and direction. And since these forces must in general pretty nearly balance one another, the resultant attraction upon any individual Star (and the Sun is but an individual Star) cannot be very great or very permanent, The Stars consequently move in the main in broken rectilinear directions. As the resultant balance of attractions, however, will seldom or never be exact, the paths of the Stars will not be exactly rectilinear at any time, but slightly curved, and as with change of position a Star will constantly meet with change in the power and direction of attracting forces, its path will consequently be bent in various directions, and these directions will not be in the same plane. The curvature however of its path would probably be so slight that its change of direction could hardly be ordinarily observed in the space of hundreds or even thousands of years. In fact the stars in general doubtless move in no fixed mathematical curves. The question is, does the stellar universe form an organized system, in which the motions of the individual Stars have a definite and sub-ordinate relation to that system ? Do the laws of gravitation which obtain in the Solar system hold good for the whole stellar universe? We know from micrometric and spectroscopic observations that the Stars are moving with immense velocities,—are they governed without exception by the “law of the inverse square’’? For it must be remembered that whilst their motions (so far as they have been ascertained) are quite consistent with the laws of gravitation, they could equally well be due to many other imaginable laws of force. We can only say then for certain that if there be any central governing force at all for the stellar universe (such as the Sun is for the Solar system) it must needs be very slight indeed, and irregular perturbation rather than orbital regularity would appear to be the main principle which governs the motions of the Stars. It has been very generally held that the whole stellar universe possesses a slow rotation in the plane of the galactic circle. And such a general orbital motion would not be in the least inconsistent with the independent motions of individual Stars. Indeed there is high probability that such a general orbital motion exists. However, exact astronomy is not yet old enough for sufficient data to have been accumulated in order to draw any certain conclusions. With regard then to the paths of the Sun and individual Stars, we cannot as yet lay down any preciso general laws. But when we come to pairs or groups of Stars, the case is wholly different. The orbit described by binary Stars are invariably found to be true ellipses, having their common centre of gravity at the foous. The ellipses described by the two Stars round one another are similar, and the magnitudes are in inverse proportion to the masses of the Stars. It is convenient for purposes of calculation to oonsider one of the two Stars as at rest and the other as circulating round it in a relative orbit. This relative orbit will be similar to the two real orbits, but its semi-major axis will be equal té the sum of the two semi-major axes of the real orbits. As a rule (except where there is a third independent Star in the same field of view from which we can measure the position, angles and distances of each orbit separately) the relative orbit is the only one we can deduce at present, being measured as it is by the varying distances and angular’ positions of the two Stars themselves. No doubt in time by the help of the spectroscope we shall be able to follow out the ble, stars which have hitherto baffled aputation ; so lohg as they are not too close toget ow of their spectra being examined separately We could then determine with great precision not only the form and size and position of the pair of Stars, but also their distance and masses. If the observer be in a position which is perpendicular to the plane of the binary orbit, he will see it as it really is, with the larger Star at the focus and the major and minor axes at right angles to each other. It will then be found that as the smaller Star revolves round the larger, it sweeps out equal triangular areas in equal periods of time, just as do the bodies belonging to the Solar system in accordance with the law of the inverse squares. If, however, 198 ORBITS OF CELESTIAL BoDIES. ([IV,7 To 9. the observer be not in a position perpendicular to the orbit, the orbit will be seen distorted or in perspective. But even in the case of this distorted ellipse, although the larger Star will not be at the foous, and the major and minor axes will not be at right angles, nor will they represent the longest and, shortest diameters of the ellipse, yet being still a true ellipse (for all projections of a conic are themselves conics) the smaller Star will still be observed to sweep out equal areas in equal periods. Five absolutely accurate observations are indeed sufficient to determine the relative orbit, but.since even so small a quantity as 0°1 second of arc makes a large difference in such calculations, the observations must be exceedingly accurate, unless the orbit has been completed or very nearly completed, when in that case other matters enter in to help in its computation. Over sixty orbits of binary Stars have already been found and confirmed. Their periods range from eleven up to many thousands of years, and their angular semi-axis major range from 0-3 up to 18 seconds of arc, their real dimensions being known of course only when we also know their parallaxes. Thus in the case of Alpha. Centauri, whose parallax is. 0°75, and whose angular semi-axis is 17:7, its real semi-axis major will be 17°7 x ay x Earth’s distance from the Suh = 23-6 x that distance. Again Sirius’ parallax is 0°39, and the angular semi-axis major is 8-03, and therefore the real semi-axis major will be 20°6: astronomical units. The orbits of those binary Stars’ which have no measureable parallax, but yet give an equally large apparent senti-axis major, must be of still larger dimensions: The-orbite:of the sixty “binary: Starrs at-present known* have. ellipses’ of great ‘arerapinid OO! iis thet. is: probably-dire te the extrenvely powerful and effective tidal! reaction’ which would necessarily be set up between two bodies, which have separated from an original single nebulous mass. Besides binary or physically double Stars, there are triple, and multiple Stars, exhibiting all the permutations and combinations of orbital motion. Epsilon Lyrae, for example, is a pair of pairs. Each pair has a period of about four hundred years, and: meanwhile pair revolves round pair in a period of many thousands of years. The case of Zeta Cancri is more complicated. Here we have two Stars at the mean distance of two seconds of arc apart revolving round’ each other in ellipses, and a third Star at a greater distance revolving round this pair, and at the same time showing by’ thie peculiarity of the curve of its orbit, that it is also at the’ same time making a secondary revolution around a fourth’ Star which is not bright enough to be visible to us. In Theta Orionis again we have a case of a large number of Stars, all physically connected, not moving in pairs, but in every variety of elliptical orbits around each other, presenting for the mathematician are almost insoluble problem of infinite complexity. The paths then of the Sun and of individual Stars in general can be represented by no. known mathematical curves, whilst the paths of binaries or their multiples have so far been found to be invariably ellipses of great eccentricity. I have now tried to put before you the chief facts freed as far as possible from mathematical technicalities, relating to the orbits of celestial bodies, as elliptical, parabolic, and hyperbolic plane curves. We began by showing how Newton proved that all celestial bodies that are subject to the law of gravitation must be moving in plane conic curves, and that under this law great variety of motion was possible in regard to distance, velocity, position of plane, direction, etc. We showed why the areal velocity of bodies moving in conics must be constant, whilst their linear velocity must be variable, and how a body’s mean distance can be computed from its period, and vice versa. We examined into the elements of the centrifugal and centripetal forces and saw how that they must balance each other, and proved this by taking a circular orbit, and thence showed why the harmonic law must be true. We explained how the motion of a body can be represented as moving along a diagonal of the 2 component forces, centrifugal and centripetal, re-resented by the 2 sides of a parallelogram, and thence showed why the centripetal force is in the inverse ratio of the Sun’s distance. We next showed how the velocity determines the particular form of conic, and how itis possible thence to lay down an ellipitical, an hyperbolic, or a parabolic path for, an... body. We explained the mean- Ing ANG, MEG, Ahi: WOR. fon...“ parabolic velocity” or “ welogty froma infinity ”, amd showed its different values at the surface of the Sun, the Earth, and the planets. We demonstrated that if the V? = parabolic V* or U*, the orbit will be a parabola, and if V' &gt; U , the orbit will be an hyperbola, and if V* = U?, the orbit will be an ellipse. We saw that when different bodies had the same velocity and distance, their major axes and periods will always be equal, and that the values of the major axes and consequently the second focal radii depend upon the (velocity)! of the body when that quantity varies, and that in the case of the parabola they will both be infinite. We showed that when the law of gravitation was first discovered, no bodies were known to move in any but elliptical curves, but that it was soon guessed and proved, that the comets illustrated movement in parabolic and hyperbolic as well as elliptical curves. We showed that a parabolic or hyperbolic body must have travelled from infinity and will. never return again to the’solar system, and we traced the various stages in the approach and recession of a body in a parabolic orbit. We showed how difficult it is to exactly determine the path of an ellipse of great eccentricity and noticed Newton’s method for simplifying orbital calculation by assuming them to be in the first instance approximately parabolic, and we showed how to compute a parabolic curve, and to completely fix its position and that of all its elements in space. We then discussed the elements of meteoric orbits, and showed they were rings consisting of a conglomeration of an almost infinite number of ellipses, traced out by individual meteorites. We showed how Adams, Schiaparelli and Leverrier in many instances had identified meteoric orbits with cometary orbits, and we gave the exact elements of the Leonids, Andromedes and Perseids. We next discussed the path of the Sun in space, and its direction and velocity, and the path of individual Stars and speculated upon the general motion of the Universe. We concluded that no fixed mathematical curves could represent these stellar motions. We next showed that in the case of binary Stars, their movements were in regular ellipses, and in several cases we gave the precise values of their orbital elements. We noticed the remarkable fact, that the 60 binary orbits which have so far been computed, without exception possessed great excentricity, and we attributed this to,tidal-reaction, 0s</p>
+<p>Lastly we made mention of the ‘moré recent improvements in the methods of finding the nature of the various celestial orbits, that is, as elliptical parabolic or hyperbolic plane curves. Wonderful indeed is the perfection that has now been reached by purely mathematical processes, so that the vast conical curves of the paths of celestial bodies by reference to a system of co-ordinate axes can be accurately laid down years, and even ages, in advance. Standard Time of India is adopted in these Memoranda.</p>
+<p>For the month of July 1914.</p>
+<p><em>Scan pages 195–211 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Journal_of_the_Astronomical_Society_of_Indi.../nid=3009089">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-note-on-mira-ceti.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 38. A Note on Mira Ceti">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+38. A Note on Mira Ceti
+</div>
+</div>
+</a>
+<a href="memoranda-for-observers-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 40. Memoranda for Observers (7)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+40. Memoranda for Observers (7)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
