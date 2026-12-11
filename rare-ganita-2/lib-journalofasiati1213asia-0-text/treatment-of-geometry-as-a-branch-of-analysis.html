@@ -1,0 +1,489 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-journalofasiati1213asia-0-text/treatment-of-geometry-as-a-branch-of-analysis.html">
+<link rel="prev" href="a-perpetual-moon-table.html">
+<link rel="next" href="description-of-a-new-genus-of-falconide.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. Treatment of Geometry as a branch of Analysis - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-treatment-of-geometry-as-a-branch-of-analysis" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. Treatment of Geometry as a branch of Analysis
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Journal of the Asiatic Society of Bengal (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-of-part-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents of Part I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-to-part-i-vol-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index to Part I, Vol. XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-to-names-of-contributors-to-part-i-vol-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index to Names of Contributors to Part I, Vol. XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="journal-of-the-asiatic-society.html" class="md-nav__link">
+<span class="md-ellipsis">
+Journal of the Asiatic Society
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-somnath-gates.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Somnath Gates
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="trip-to-the-bulcha-and-oonta-dhoora-passes.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Trip to the Bulcha and Oonta Dhoora Passes
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-perpetual-moon-table.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. A perpetual Moon Table
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. Treatment of Geometry as a branch of Analysis
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="treatment-of-geometry-as-a-branch-of-analysis.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. Treatment of Geometry as a branch of Analysis
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-treatment-of-geometry-as-a-branch-of-analysis" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Treatment of Geometry as a branch of Analysis
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="description-of-a-new-genus-of-falconide.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Description of a new genus of Falconide
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="proceedings-of-the-asiatic-society.html" class="md-nav__link">
+<span class="md-ellipsis">
+Proceedings of the Asiatic Society
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="correspondence-regarding-the-discovery-of-the-tea-plant-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+Correspondence regarding the Discovery of the Tea Plant of Assam
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="asiatic-society.html" class="md-nav__link">
+<span class="md-ellipsis">
+Asiatic Society
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-treatment-of-geometry-as-a-branch-of-analysis" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Treatment of Geometry as a branch of Analysis
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-treatment-of-geometry-as-a-branch-of-analysis">Chapter 4: Treatment of Geometry as a branch of Analysis<a class="headerlink" href="#chapter-4-treatment-of-geometry-as-a-branch-of-analysis" title="Permanent link">&para;</a></h1>
+<h2 id="41-treatment-of-geometry-as-a-branch-of-analysis">4.1 Treatment of Geometry as a branch of Analysis<a class="headerlink" href="#41-treatment-of-geometry-as-a-branch-of-analysis" title="Permanent link">&para;</a></h2>
+<p>2. Inthe 2nd volume of the Memoirs of Turin, there is a demonstration, purporting to be by M. Daviet de Foncenex, of the parallelogram of forces. Assuming two forces, each equal to a, acting at an angle @ and denoting their resultant by z, he states z to be a determinate function of a and 9, and that this expression must by the principle of homogeneity be of the form z=af (6) It follows from thence, that the angle 0 remaining constant, z is always proportional to a. ‘On pourrait,” continues the author, “de meme demontrer par cette methode d’une maniere directe et fort naturelle plusieurs theoremes sur la proportionalité des cotés des figures et un grand nombre d’autres propositions de geometrie et de mecanique.” This essay, I have said, bears the name of Foncenex, but. I am induced to attribute it to Lagrange, on the foundation of some curious facts revealed by Delambre in his eloge on that mathematician, (Annals of Philosophy, vol. 111). It is there stated that Foncenex received the analytical part of his memoirs from Lagrange, and only performed the task of developing the reasoning on which the formulas depend.* Parts of this very memoir were afterwards reclaimed and re-written by Lagrange, and the beauty and boldness of the portion we are considering, betray I think undeniable traces of being ex ungue leonem, even without the collateral evidence. The conclusion of this historiette is amusing. In recompense for the science displayed in these identical memoirs, Foncenex was appointed Minister of Marine by the Sardinian monarch, an honour which separated him from Lagrange, and he ceased in a short time to take interest in mathematical pursuits. Too simple minded to discern between cause and effect, Montucla laments the unaccountable apathy which Foncenex thenceforward displayed towards researches which had given him profit, and might have added honour. Certain it is, the Minister died and made no sign anent the “plusieurs theéremes de geometrie et de mecanique.” The essay, which we may therefore attribute to Lagrange, is quoted by Legendre at the foot of his celebrated second note, as doing for me-<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">1</a></sup> chanics what he had done for geometry. And when we take further into account, the long and early intimacy between the two analysts, (Legendre having edited the first edition of the Mecanique Analytique), it becomes highly probable that Lagrange was the first who conceived the idea of condensing the scattered truths of geometry into a few families of formule, as he did those of mechanics: and that Legendre caught the spirit of such peculiar reasoning from his friend, his own original genius enabling him to apply it with the success he did. 3. Legendre’s mode of’ procedure may be put in the following manner. Iffrom the ends of a given base we draw two straight lines making given angles with that base, we have performed definite operations giving a single fixed result. If this result prove to be a triangle, then the triangle being sole and invariable, its elements must all be determinable by calculations founded on the data which produce that invariability ; viz. the base and the base angles. Both the data and the quesita can only appear in these calculations in the shape of numbers, and therefore either as ratios inéer se, or ratios involving some constant unit of measurement. Now the angles have such a constant unit in the right angle, but the sides have not, there being no natural unit of linearity. The consequence will be, that the sides can only appear in the calculations as ratios inter se, but the angles may appear either as ratios zxter se, or as fractions of a right angle. Now among the elements of the triangle which are determined by the base and base angles is the third angle, it will follow therefore that there is some form of calculation connecting this third with the data. But of these four the angles easily enter the calculation, while we do not see how the side can, since there is no other line necessarily involved in the matter. We conclude therefore that the side cannot enter, and therefore that the third angle is determinable only by help of the ether two. Hence, whenever two angles in each of two triangles are identical, each to each, the third angles are also identical. The sequel of this demonstration is geometrical. By dropping a perpendicular on the hypothenuse from the right angle, we divide a right angled triangle into two others, each of which has two angles equal to two of the primitive triangle. They are consequently equiangular to the primitive triangle and to each other, whence it is seen, that the two acute angles of the large triangle are together equal to the right angle, and hence all three to two right angles. The proof is then extended to triangles in general, by dividing them into right angled triangles. 4, The publication of this train of reasoning excited a discussion unprecedented in the cold calm regions of science, and one which assumed a character of acrimony, that can only be accounted for by the political antipathies which extended even to the schools of mathematics. Ivory, Leslie, Playfair, Brewster, Maurice, Nieuport, and the great author himself, took prominent parts in the controversy. It is not my intention to raise, or lay the ghosts of departed objections. Stated in the manner I have done, divested of the appalling formalities of a functional investigation, there are only two points in Legendre’s proof over which the reader will pause for an instant. The first is, why will geometric determination afford any grounds for numerical calculation? This is easily answered. The remaining elements being geometrically given, their proportions to the data are given, that is, a series of numbers being assumed for these last, a series of numbers for the rest are found. Hence the necessity of supposing a numerical process connecting the consequent numbers with the assumed ones. The second is of a graver character. It is suggested at the place where, having settled that the calculation of the third angle involves only the magnitudes of the other two, we conclude that two triangles, having two angles equal each to each, will also have the third angles equal. This conclusion is evidently founded on the assumption that there is an invariable formula of calculation for al/ triangles, connecting the third angle with the other two. The question is, having assured ourselves that the triangle ABC has a formula connecting the angle C with A and B, what grounds have we to suppose that the same formula will be applicable to A’B’C’? The fairest mode of meeting the query I conceive to be this. When a base is laid down and lines are drawn making given angles with it, we perceive intuitively that the system is fixed. The magnitude of the base and base angles is not a constituent of this fixity. They may vary, but the conception of determination remains not the less distinct. To express this fact analytieally, we must say that the magnitudes in the triangular system vary inter se, but the laws which connect their respective variations are invariable and universal. Hence we conclude that every geometrical figure has its peculiar but invariable formula of calculation. The geometrical definition prescribes an invariability of form as regards Jigure: when we transfer the question into the domains of analysis, we introduce a consideration equivalent to this, it is the invariability of form as regards calculation. Legendre’s own attempt to clear up this point is not even specious, although while his impregnable positions were hotly attacked, the weakest escaped all but the practised eye of Sir James Ivory. He had to prove that the formula by which the third angle is-calculated from the base and base-angles applies to all triangles. He imagines two triangles, one constructed with the data a, B, C, and another with a’, B, C, having if possible different formula, the first say &#36;, the second ¢'. Then considering a’ to vary to a, he obtains a third triangle. But this third triangle has the same data as the first, and its third angle is therefore equal to that of the first. Hence it must be calculated by the same formula. But the formula of the third is that of the second, that is &#36;’, hence? &amp; ? are the sathe formula. The words in italics beg the question glaringly: if the variation of an element can make a formula vary (which is to be disproved,) then the change of a’ into a gives the third triangle some new formula more or less different from &#36;’: the principle of superposition shews that it is identical with ¢, hence ? differs from ¢’, and there is no absurdity forced upon the adversary. 5. The geometrical weight of this flaw is of importance and great interest. It was pointed out by Sir J. Ivory, that to assume a’ to change to a while the base angles remain B and C as before, is equivalent to drawing from the ends of a base a, lines making with it angles equal to those of a given triangle A’ BC. To assume further that the formula of A’ B C will apply to the new figure is to assume, that the new lines will form a triangle with the new base a. The double assumption amounts therefore to stating, that two lines making given angles with a third will always meet, the only thing known regarding those given angles being that they are less than two right angles ; since they are angles of a given triangle. This is nothing more nor less than Euclid’s axiom, and therefore Legendre’s process involves the assumption of that axiom. ‘The analytical investigation therefore rests on an assumption, that of the znvariability of formula as distinguishing a defined geometrical figure, which no skill can do away with, and which must either be the subject of postulate, axiom or demonstration. 6. To his striking presentation of the 32d Prop. Legendre added the “plusieurs theoremes sur la proportionalité des cotés des figures,” yet notwithstanding the intense interest excited by the publication, the violent discussions to which it gave rise, and the eminent individuals who enlisted themselves on one or other side, it has often appeared to me singular, that no attempt should have been made to develope the whole system of elementary geometry in a concinnous form on the same principles.* Independent of its utility as an introduction to the methods of analysis, the young mathematician would be benefited by seeing grouped together those truths which are nearest related in affinity: he would, in the language of Decandolle, have those nearest in books which are nearest in the order of nature. 7. The only principle on which it would be necessary to base such an attempt would be this: that every defined geometrical figure is the representation of certain invariable formule of calculation, the numbers involved in such calculations being represented by the ratios of sides, angles, areas, and the other concomitants of the figure, either inter se, or to any homogeneous natural constants that may exist. 8. A triangle then considered analytically will represent a set of formule expressing the relation between its sides and angles. If according to the usual notation these be a, 6, c, A, B, C, we have</p>
+<p>F{ 44,8, CK! The letter K, introduced into the formula, stands for the constants which may be furnished by nature. There are, however, no linear constants, but there is an angular one—the right angle; it follows therefore that K can only bea function of the right angle. When therefore the formula assumes a numerical shape, it must be written</p>
+<p>F 1 a x} =0 a a 2 z C These are all the ratios — to be taken into account as 6.4 a A A B ec e- 6b and B K*K’'™<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">2</a></sup> 116 Treatment of Geometry as a branch of Analysis. (No. 134. 9. The next step is to inquire whether the expression does not admit of modification, or whether it is essential to the determination of the triangle that five at least of its elements should be given. A short process of deduction informs us, that from the data a, B, C, not more than a single triangle can be constructed, and that therefore those three elements are sufficient for the complete determination of allthe rest. But it will be quite unwarrantable to say, that even these three are absolutely necessary (every one of them) to calculate any given one of the elements. In calculating A it is at once evident, that two will be quite enough. For the 4 and c being settled to be foreign to the computatation the ratios ; and = cannot enter, and therefore a itself is foreign. Hence the computation of C depends exclusively on A and B; or</p>
+<p>C=F fa, B, K Recurring now to the artifice of Legendre or Leslie, itis easy to prove A+B+Cz=7. This truth embodies Euclid I. 32, 16, 17. If there be another triangle A’BC on the same base BC dnd enveloping ABC; the angles A‘'BC + A'CB 7 B + C, hence A’ — A (Buclid I. 21). If A then move away from BC, the angle A diminishes and B + C increases. When A =~ 0, the lines b and cdo not meet, that is, they become parallel; at this moment then B + C= 7m. Hence parallels cut by a third straight line have the interior angles equal to two right angles. The converse is also true since if B + C= 7 the angle A made by 6 and ec must be zero, whence those lines are parallels. (Euclid I. 27, 28, 29, 30.) 10. I now proceed to determine the form of the functional equation representing a triangle. Take a triangle right angled at C, then since it is determinable by the data A, B, c, we can calculate a and 4 by the help of c, A, B. But C being right, A is calculable from B directly, therefore each side is calculable by the hypothenuse and one of the angles. The formula will therefore contain the ratio of the two lines and the ratio of the angle. Write it thus :— But the relation of a to its opposite angle A is symmetrical with that of &amp; to B, ..</p>
+<p>oo y (B) and - — 9(B) Calling the functions @ and # by the names sin and cos, we have a= ccos B =e sin A, and 6 —eccos A ~ ¢ sin B. These considerations premised, it is easy to determine the general form of the functional equation for any triangle ABC. Drop a perpendicular from A on a, then a will be divided into two parts, the one adjacent to the angle B must as above be equal to ¢ cos B, and the other, adjacent to the angle C must also be 6 cos C. Hence a= bcos C + cos B. Besides, the perpendicular in the one triangle equals 5 sin C, in the other it is c sin B; these are therefore equal or</p>
+<p>6 sin C—c sin B = 0 The conditions of symmetry give us two other pairs of equations.</p>
+<p>=bcosC + ec cos B 6 sin C—e sin B —0 b=acosC + c¢ cos at (a) asin C—c sin A =o} ...(B) e=acosB + beosA asin B—é sin A = 0 11. We must remember, however, that the functions sin and cos are only intelligible with regard to acute angles, since from the consideration of such only they were derived in (10). The formule above apply therefore only to acute angled triangles, unless we are able to put such an interpretation on sin and cos in the case of right and obtuse angles, as will permit us to consider (a) and (8) universal forms. If (a) and (8) are to apply to all triangles, then if C were a right angle we should have 6 =a cos 2) + ec cos A and a sin z)—esina =o</p>
+<p>But examining a triangle right angled at C, we perceive as in (10),</p>
+<p>6=ccosA anda —ecsin A =O.</p>
+<p>Hence to admit the generality of (a) and (8) we must interpret cos (*) as O and sin (| as ],</p>
+<p>If the triangle again were obtuse at C, the perpendicular from A would fall on @ produced, hence @ would be the difference of ¢ cos B and 5 cos (7—C) or a = ¢ cos B—b cos (7—C). The perpendicular is also in one case ¢ sin B, in another d sin (7—C) ; or e sin B—dsin (7—C) =0</p>
+<p>Compare these with (a) and (8) supposed to be universal, and it must follow that cos C = — cos (7—C) and sin C = sin (7—C) are the only interpretations that can be put on the sin and cos of the 118 Treatment of Geometry as a branch of Analysis. (No. 134. obtuse angle C. We are now in a position to consider (a) and (8) universal. A little further study of the angular functions will contribute to subsequent condensation. In the triangle right angled at C, we have a =c sin A and 6 = ecos A, dividing one by the other a sin A</p>
+<p>== a function of A; specify it as tan A</p>
+<p>6 cos A ..a == 6 tan A. Now 6 remaining the same, by inspection a will increase as A increases, therefore tan A increases with A. This will make sin A increase with A. For cos A (being sin B) is related to Bassin A to A. When A increases, B diminishes ; if then sin A did not increase, cos A would not decrease, and tan A their quotient would not increase. This as relates to acute angles ; with regard to obtuse ones 7 — A decreases as A increases, hence the sin will decrease positively, and the Cos increase negatively, the tan of course increasing negatively.</p>
+<p>Table of change with angle increasing.</p>
+<p>Angle. Sin. Cos. Tan.</p>
+<p>acute + increase. |+ decrease. + increase.</p>
+<p>right 1 (0) + % obtuse + decrease. |— increase. — decrease. It will follow therefore as the sin is a function increasing continuously from 0 to |, and then decreasing continuously from 1 to 0, as the angle increases continuously from 0 to 7, that any given value of sin will be found in two parts of this course on either side of the maximum I and thus belongs to two angles A and 7—A; whence there is an ambiguity in determining the angle from the sin, unless there is something to tell us whether it is obtuse or acute. Also if sin B be less than sin A, B may be an angle less than the angle A; but if A be an acute angle, B may also be an angle greater than the obtuse 7—-A. The latter case, however, can never occur when B and A belong to the same triangle, since B + A are always —&lt; 7 and... B &lt;&lt; 7—A. In a triangle therefore if sin A 7 sin B; A 7 B, and vice versa. With the cos there is no ambiguity, the sign + or — immediately determines whether the angle is acute or obtuse. If we have cos A = cos B, A= B; if cos A 7 cos B, A — B. 12, We are now in a condition to discuss the geometrical properties implicated in equations (a) and (B). The first set can be presented in amore convenient form by eliminating cos B and cos C from the first by the help of the second and third. It then becomes a = b2 +c2 —2becos A symmetrically 6? = a2 + 2 —2accos B - + (y)</p>
+<p>and ¢2= a2 + b2—2abcosC On these two sets of equations, B dependent on the sinal and y on the cosinal forms of the functions, the entire geometry of triangles can be raised with little more difficulty than is experienced in the deduction of a corollary. Taking the first equation of G3, it can be changed to the proportion b: c==sin B: sin C.* Hence if 6 =c; sinB=sinC. It will follow that B = C (I. 5) for the ambiguity B — 7—C cannot take place, since two angles of a triangle cannot both be obtuse. Similarly, if B= C;b=—c(I.6). If 57, sin B7 sin C, and therefore B must be greater than C (I. 18). The converse evidently follows (I. 19). Again, by composition the proportion becomes b +e: c=sin B, + sin C: sin C. and compounding this with a proportion derived from the 2d of (3, b+e¢:a=sin B + sin C: sin A. Suppose another triangle A’B’C’ on the same base a inclosed within ABC, so that B 7 B’ and C 7 C’ then also A’ 7 A. This triangle will also have bo +e¢:a—sin B’ + sin C’: sin A’. Compounding 6+ ¢: 6’ +c’ ==(sin B+sin C) sin A’: (sin B’+sinC’)sin A. But the second antecedent is entirely greater than its consequent;</p>
+<p>- DA CTU AE ceces ceceseteees (I. 21) If A’ fall on the base, 5’ + ce’ will equal a</p>
+<p>DHA CTE cersercreee pc09900000C (1. 20)</p>
+<p>13. Consulting the first of y. As A increases while acute, cos A decreases, hence a less amount is taken from 6? + c?and a consequently increases. When A becomes obtuse, cos A is negative, and the third term therefore additive ; now also then increase of A adds more to 6? + c? and therefore to a2 Always therefore if 6 and ¢ remain<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">3</a></sup> 120 Treatment of Geometry as a branch of Analysis. [No. 184. constant, the increase of A increases a, and vice versa, the increase of a will increase A, (I. 24, 25).</p>
+<p>14. We proceed now to the general determination of triangles. We might first fix the conditions necessary to determine them in individuality, and then in species as Euclid has done; but it will be more consonant to the spirit of analysis to obtain the most general first. Dividing the equations (y) by c? and (8) by ¢ and writing as mand — as 7, we have m2 =n? +1—2n cosA nsinC— sin B=O n?—m? +1—2m cosB pand msinC— sinA=0 1 =i Fim oo m sin B—nsin A= 09; From these six equations, each involving three quantities, any two being given, the rest will be determined. The cases will be First: m and m given or the ratios of the sides. Here the angles are determined by their cosines, and hence no ambiguity can occur. The form of the triangle is known, or its species determined (VI. 5). Second: m and B given or the ratios of two sides (a,c) and the included angle. Still x being determined by the 2nd of the first set, the rest are determined as in the former case, and no ambiguity is involved. (VI. 6.) Third: A,B and therefore C,given; or the three angles. Here m and z are determined by the first two of the 2nd set, and there is no ambiguity. (VI. 4.). Fourth : m and A given or the ratio of two sides (a, c) and, an angle opposite to one. In this case C is determined by the 2nd of the 2nd set: the sinal function entering occasions ambiguity. If m be 7 1, ais greater than ¢ and therefore A than C, whence C cannot be obtuse and there is no ambiguity; but if m — 1 or a is less than e, there is no way of avoiding the difficulty, unless the species of C be directly given. (VI. 7.) If now the length of one of the sides be given in addition to the ratio in which it is involved, the triangle will be determined individually as well as in species. This can occur in Ist, 2nd and 4th cases, which produce (Euclid I. 8, 4 and 26) and (Young I. 26). There being no ratio given in the third case, there is no individual triangle determined by the three angles. 15. With regard to the linear properties of parallels. Ifa straight line cut the sides of a triangle or these produced, parallel to the base, a triangle is formed of the same species, and hence the sides are divided proportionally. The converse is similarly true (VI. 2). The base of the new triangle will also bear the same proportion to that of the primitive. If now the base angles of the primitive triangle increase, so that the sides approach parallelism, the sides of the two triangles increase without limit, approaching equality as they do so, without limit. Hence when the sides do become parallel, the ratio is one of equality, and the frustrum of the triangle having become a parallelogram, it follows that the opposite sides of a parallelogram are equal (I. 34). If the parallelogram be rectangular, each pair of sides will be the distances between the other pair, hence parallels are equidistant. The two very elegant propositions (VI. 3, A,) are fragments of an entire series relating to the segments of sides by lines drawn from the opposite angles. It is not the intention of this paper to touch on supplemental trains of inquiry, but only to sketch those on which the rest may be scaffolded with ease. The propositions in question may, however, be simply proved thus: If a line be drawn from A to @ and making with ¢ an angle called 9, the segment on a between this line Br oS at netween the _ bsin (AH 0)</p>
+<p>sin (B 4 0) that between the line &amp; C is sin (BL (B+ 0) Their ratio is consequently always ¢ sin 0: 4 sin (A ~ 9), and will be reduced to that of ¢: b, when sin? = sin(Ar 9). If the cutting line fall within the triangle, this gives 9 = A — 4 or 0 = 1A; (VI. 3). If without, 6 = 7 — (0 — A)or 0 =1(7 + A); 16. The area of any plane figure is a function of its sides and angles, But the sides can be projected on two rectangular axes by help of what precedes, hence the area is also determinable by means of these projections and the angles. The simplest area to consider is that of the rectangle, because if the origin be at one of its angles and the including sides be the axes, they are also the projections of the others. The angles are besides equal, and natural constants. Let the ratio of the sides to the linear unit be a and 6, and that of the area to the superficial unit be A, then A = 6 (a, 6). Inspection and our previous 122 Treatment of Geometry as a branch of Analysis. [No. 184. knowledge inform us at once, that if a be increased p times and 4, g times, the area is increased pq times, hence pgA = ¢ (pa, gd).</p>
+<p>a, gb Hence ¢ (pa, g) must be divisible by pg with a quotient independent of pg. Symmetrically therefore it must also be divisible by ab with a quotient independent of a and 6; let the quotient of both divisions be k. Then</p>
+<p>? (pa, gb) = habpg.</p>
+<p>«. pgA = kabpg or A = kab. Assuming now as is usual, that the superficial unit is the square on the linear unit, we find &amp; by making a = b = 1 (the linear unit). A = (the superficial unit). Hence &amp; = 1 and therefore i A = ab.</p>
+<p>17. From this well known theorem, the various properties of rectangular areas flow with the utmost facility. The first ten of Euclid’s second book are reduced to the results of algebraic multiplication and division, remembering that area of square on a equals a x a = a, Recurring to equations y in (12), if a perpendicular be dropped on a from A, the segment between it and B is ¢ cos B; call it s,</p>
+<p>62 =atr+c?#+ 2as a the double sign depending on the species of B. If it be obtuse 2 as is additive (II. 12); if acute, 2 as is subtractive (II. 13); if it be right s = Oor b? = a2 + c%, (I. 47). Similarly if 52 = a? + c%, cos B = Oand.. B = } 7 (I. 48.) 18, A triangle is easily shewn to be half a rectangle on the same base, and with the same altitude, hence a triangle = 3 altitude x base. The following consequences immediately result. Triangles or parallelograms on equal bases vary as their altitudes and vice versa (Young VI. 12). Triangles and parallelograms having equal bases and equal altitudes are equal, and the contrary (I. 35, 36, 37, 38, 39, 40). If @ be the base of a triangle A, the altitude or perp. from A=csinB.</p>
+<p>= lac sin B.</p>
+<p>. &amp;3 A = ae sin B: a’e' sin B’ If then the triangles (A, A’) are equal and an angle in each (B, B’) equal, ac = a’'c' or the sides are reciprocally proportional (VI. 15). If ac = a'c' and B= B’; A= A'‘(VI. 13). If again equal triangles have each a pair of sides reciprocally proportional, or A=A' and ac = a'c’; then sin B = sin B’, or the angles contained by those sides are equal or supplementary. Also if B only = B’; MANE ac:a'c. This extended to parallelograms is (VI. 23), as (III. 15) may be extended into (VI. 14). Again, since two rectangles are as their products ab: a’ 6’, the truth of (VI. 16 and 17) is evident. 19. Considering the area P of a polygon in the light of a function of sides and angles, we have</p>
+<p>P= 9 fa, b, C ssveseseeeee A, B, Cu..000- or in a numerical form</p>
+<p>3 -_ 2 a. A, B, C..... 4 , a@ being taken as linear and a? as superficial unit. Hence in all similar polygons P: P’ = a?: a’® (VI. 19, 20.) If further P’: P” = a’? : a”? and it be givena: a’ — a’: al” then ex equali</p>
+<p>P: P’ =P”; Pp” (VI. 22.) Likewise if P: P’: P” = a2: a@?: a? and a® = a’? 4+ a2; then 20. As we have treated areas, we might treat volumes. The right solid being of three dimensions V = &#36;(a, 6, c). Increasing a p-fold, 6 g-fold and ¢ r-fold V is increased pgr-fold and ¢ (a, 8, c) is shewn to be habe. The solid unit then assumed is the cube on the linear unit, and V = abe = altitude X base. Hence the right prism is also altitude x triangular base. The oblique parallelopiped is also altitude X base. By these principles we see at once the truth of (XI. 25, 28, 29, 30, 31, 32, 33, D, 34, 40.)</p>
+<p>21. The examination of the circle is divided into the consideration - of angles, of chords, secants, and tangents (which have one general analytical character,) and of areas as connected with the circle.</p>
+<p>Laying down the angle at the centre double of that at the circumference on the same arc, as in Euclid, it will apply even if the former be 7 or a reverse angle, (III. 20). One consequence is—all angles at the circumference on the same arc are equal, (IIJ. 21). Another, that they will be 4 (7—2), £m, or} (w + x) as the angle at the centre is less, =, or greater than 7; (III. 31). Lastly, if an angle at centre 124 Treatment of Geometry as a branch of Analysis. No. 134. = a, the reverse is 27—-x; hence their halves or the angles at the circumference on opposite sides of the same chord are } x and 7—3 2, their sum is therefore 7 (III. 22.) If the angle 8 at the circumference stand on the chord c¢, the radius being 7, the angle at the centre is 20 and (by Y in art. 12) it is seen c=2rsin 9. I assume the formule of trigonometry here, as they are all deducible independently by help of y. Hence if ¢ and.r be constant, 8 is constant; or if 7 and @ be constant, c is constant, (III. 26, 27, 28, 29), Also c is a maximum with sin 9, i. e, when O=27 (IIT. 15). 22. Now as to lines intersecting a circle. Let P be a point whose distance from the centre is d, and p a secant through it inclined to d at an angle 8. Then p, d and r (the radius) form a triangle, the two former including 83; hence v2 = p? + d?— 2 pd. cos 0 or p?—2pdcos0 = r2 — d® The quadratic form shews that there are two roots only. Hence the line cuts the circle in two points at most. The solution of the quadratic is :;</p>
+<p>p=des9+V 7? — d? (sin 0)? If the point be within the circle, 77 d; and the roots are both always possible since sin 9-1. If 8 = 2 a, the two values of p become equal; which with its converse is (Ill. 8). The increase of 0, dimtnishing d cos O and increasing d sin 0, will diminish P3 the maximum of p being when 8 = 0 and the minimum when 8 = 7 (III. 7). If 8 be measured negatively and the secant called R, we shall have,</p>
+<p>R = dos (— 0) + J 0? — @ (sin — 6?</p>
+<p>= doo 9+ Jr? — d? (sin 9)? which shews an equal secant on the opposite side of the diameter, (IIT. 7). The same is true if the point be beyond the circle, but as d is then 7 7, the line o will only cut the circle while d sin 0 is less than 7, (III. 8). When d sin 0 = 7, e = d cos 9;since there is only one value the line 9 is a tangent and for that value 7? + (tan)? = d? or the tangent is perpendicular to the radius through the point of contact, (111.17, 18, 19). 23. By the theory of equations, if s and s’ be the segments of p between the point P and the circumference, ss’ = d? — rg. Hence when dis constant, or for secants through the same point, the rectangle of the segments is a constant quantity, (III. 35, 36). If the point be without the circle, d is greater than r and d? — r? is tan?, therefore ss’ = tan? (36, 37.) 24. If two radii be drawn including a given angle 0 at the centre, they determine a certain are of the circle in length, as well as the sector corresponding to that are. Denote the former by /. the latter by S; then (6 standing for the ratio of the angle 9 to the right angle)</p>
+<p>== ¢ (0) and B= y (0) Take p ares equal to /, we have p angles equal to 9 and p sectors equal to s; The solutions of these equations are &#36;(0)—m 8 and ¥(0) = 20: m and n being certain constants,</p>
+<p>1= mr Oand S = nr 0 Hence if r remains the same, /and S are proportional to 9, (VI. 33). 25. We cannot determine m and » without the aid of limits, because they involve the comparison of curvilinear length with rectilinear length. If we bisect the are continually and join the points of bisection, we shall have a series of polygons of chords whose perimeters approximate to the are without limit, while the areas between them and the radii approximate at the same rate to the sector. Denoting the ratio of the chord of @ to radius by c; that of the chord of 3 0 by [2]; that of chord of } 8 by ¢ [4]’, and so on we have for the perimeters of the successive polygons, er; Qe([h}. 13 22% [Err 2c (A) r And their areas successively u ae 2 1 v Qn I}”</p>
+<p>7 oy @([2:Jb P 000200 o0c oh e(4].7 tol s At the limit, therefore, the sector = x are, and consequently the area of the circle = x X circumference. Also we calculate the chord of half an are from that of the whole by eli=v {2-va—al 126 Treatment of Geometry as a branch of Analysis. [No 134. Commence with the angle 60° or 6 — 7 when c = I, and calculate successively c [4], c [4], ? &amp;c.; and we shall find the series of perimeters given above approach the limit 1.0471975511 .. x 7, which is consequently the length of the arc of 60°; call it r, then 7 = 3.14159... and the circumference of the circle is 2 7r, and its area is Tr; proving circles to be as the squares of their radii, (XII.”). Now recurring to the general formula for are and sector ; if 9 = 4, the arc becomes 2,77 and the sector 77? ; hence m = sand N= 3 consequently 7= qr and S = 7r’9 26. In conclusion, by freely applying the principle of limits, the — pyramid is treated as the limiting value of a series of inscribed prisms,</p>
+<p>Bh Bh Bh Bh me Tamed)? Ty (n-2)%, ore 2°» al where B is the base of the pyramid, and &amp; its altitude, and n the number of inscribed prisms ; the sum of the a is</p>
+<p>Bh n+ 1) (22—1) =.</p>
+<p>ns” eee A+) ny @ —*) At the limit x is infinite, and the series im the —e Therefore</p>
+<p>Pyramid = 4 base x altitude. This involves (XII. 3, 4, 5,6, 7, 8,9). The case of similar pyramids, (XII. 8,) is done by transformations into similar parallelopipeds. Cylinders are the limits of polygonal prisms inscribed in them; and cones, those of the inscribed pyramids. Their properties are therefore the same as those of prisms and pyramids, their circular bases permitting a definite reference to the homologous lines, the radii. (XII. 10, 11, 12, 13, 14, 15.) Lastly, the sphere is determined solely by its radius. Hence the volume of the sphere bears a determinate ratio to the cube of its radius. 27. Modern authors of the highest repute have concurred in deducing the theory of Trigonometry from the definitions of sin and cos, which I have adopted at the commencement of this paper, introducing the functions tan, sec, &amp;c. as convenient abbreviations, but without any reference to their geometric meaning. (See Peacock’s Report on Analysis. Brit. Assoc. 1838, page 291.) The application of a few abstract principles to geometrical ideas of the simplest character enables us thus to develope the whole mass of complicated properties founded on them, in a comprehensive and concinnous mode; justifying by the result the daring paradox of D’Alembert, that the more abstractedly an investigation is carried on, the more lucid and satisfactory does it become. It must not, however, be for a moment forgotten that analysis is but the lever; the fulcrum of its support lies in the ideas peculiar to the subject to which it is applied. Without a vivid and distinct conception of them our labour is idle. - Professor Whewell in his tractates has done mathematical education signal service by insisting on this point, and his own works on Mechanics, with those of Professor De Morgan on Algebra and the Differential Calculus, may be hailed as some of the most valuable gifts which the thoughtful student has received from the hands of the masters of science. Description of a new genus of Falconide. By B. H. Hopeson, Ese. In the Journal of the Society for April, 1836, p. 227, I described a species of Eagle as Aquila pernigra, but without noticing its singular peculiarities of form, as especially the unique foot, of which the outermost fore digit is even smaller, in proportion to the innermost, than in the human hand. There is no such foot heretofore described in the whole family. The rest of its structure, as the feeble legs and vast floating wings, agrees with Melvus ; and, in sooth, our genus Heteropus should stand znter Aquilinarum et Milvinarum stirpes, and be thus characterized :— Bill and head small and undepressed, aguilomilvine. Figure slender, with very ample wings and tail, the formey rather exceeding the latter; their gradation aquiline, having the greatest quills incurved. Tarsi short and plumed. Toes nervous, unequal, the inner and hind highly developed, the inner being nearly as long as the central and stouter, the outer being much the shortest and feeblest: talons very acute, and unequal, but not highly curved. Type, Aquila pernigra, Nobis, loc. cit. [N. B.—In Mr. Jerdon’s Catalogue of the Birds of Peninsular India (Madr. Ji.<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">4</a></sup></p>
+<p><em>Scan pages 69–85 of the <a href="https://archive.org/details/journalofasiati1213asia_0">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p69-1">
+<p>This, by the way, is the manner in which GGthe is said to have accounted for the fertility and variety of Scott’s pen. Sir Walter was supposed to have sketched the plot and skeletoned the chief characters, the whole being then worked up by younger artists at the foot of this Gamaliel! A delicious theory on fertility and variety by one of the most fertile and varied intellects of the age!&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>While this has been passing through the press, I have met with in Lacroix an allusion to ‘‘M. Corancez qui dans un Memoire fondé sur des principes analogues est parvenu aux theoremes les plus importans de la Geometrie Elementaire.”&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>This notation is German, and very expressive, proportion being the eywality of ratios.&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>No. XXIV, 68,) that naturalist remarks, that—‘‘ On the summit of the Neilgherries there is frequently seen a black Eagle, larger than the Wokhab (Aquila Vindhiana, Franklin), but of which I was unable to procure a specimen. I have heard it is also&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-perpetual-moon-table.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. A perpetual Moon Table">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. A perpetual Moon Table
+</div>
+</div>
+</a>
+<a href="description-of-a-new-genus-of-falconide.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. Description of a new genus of Falconide">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. Description of a new genus of Falconide
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
