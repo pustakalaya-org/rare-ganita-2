@@ -1,0 +1,460 @@
+
+<!doctype html>
+<html lang="gu" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-dli-ernet-520721-text/chapter-9.html">
+<link rel="prev" href="chapter-8.html">
+<link rel="next" href="chapter-10.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. શ્રી ગૌતમ શુક્રનાવળી - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. શ્રી ગૌતમ શુક્રનાવળી
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Narchandra Jain Jyotish Prakash (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+શ્રી નરચંદ્ર જૈન જ્યોતિષ પ્રકાશ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+પ્રસ્તાવના
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+વિષયાનુક્રમણિકા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. શ્રી નરચંદ્ર જૈન જ્યોતિષ ભાગ ૧ લો
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. શ્રી નરચંદ્ર જૈન જ્યોતિષ ભાગ ૨ જો
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. શ્રી ઠાણાંગ, જંબુદ્રીપપન્નત્તિ સ્ત્રોને આધારે
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. શ્રી પુરુષ લક્ષણશાસ્ત્ર
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. શ્રી સ્ત્રી-પુરુષ લક્ષણશાસ્ત્ર
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. શ્રી ગૌતમ શુક્રનાવળી
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-9.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. શ્રી ગૌતમ શુક્રનાવળી
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 શ્રી ગૌતમ શુક્રનાવળી
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. શ્રી સ્વરાદય શાસ્ત્ર
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. શ્રી કાળગ્રાન
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. શ્રી હસ્ત રેખા શાસ્ત્ર
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. શ્રી સ્વરમંડળ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. શ્રી અંગ સ્પૂરણ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. સ્વપ્ત કલાકલ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ગણીત શાસ્ત્ર
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 શ્રી ગૌતમ શુક્રનાવળી
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6">Chapter 6: શ્રી ગૌતમ શુક્રનાવળી<a class="headerlink" href="#chapter-6" title="Permanent link">&para;</a></h1>
+<h2 id="61">6.1 શ્રી ગૌતમ શુક્રનાવળી<a class="headerlink" href="#61" title="Permanent link">&para;</a></h2>
+<p>श्री गौतम शुकनावळी.</p>
+<p>પ્રથમ પુછનાર માણુસને ગુરૂ સન્મુખ અથવા પૂર્વ, ઊત્તર દીશા તરફ મુખ રાખી બેસોડવા. પછી એક ચિત્ત શ્રી ગૌતમસ્વામીનું પાંચવાર નામ લેવરાવલું. પછી નીચેના કાેઠામાં આંગળી સુકાવવી. તે જે આંક ઉપર આંગળી સુકે તે આંક ધ્યાનમાં રાખવા. પછી તે આંકમાં ગૌતમનાં ત્રણ અક્ષર વધારવા તેમાં પુછનારના જેટલા અક્ષર હાેય તે ઊમેરી જે આંક આવે તેટલા નંબરવાળું પ્રશ્ન જેવું કે જેથી તરત ખુલાસા જણાશે. રમત, હાંસી કે મશ્કરી તરીકે જોવું નહીં.</p>
+<p>આંગળી મૂકવાના કોઠા.</p>
+<p>219</p>
+<p>પ્રક્ષ ૧ લું – તમે જે ધાયું છે તે થાય તાે થાય, કારણ કે હવે ખુશીના વખત નજીક આવે છે. ઘણું કરીને કામ ફતેહ થશે પણ વાર લાગશે. ઘણા વખતથી તમારા દિવસ મધ્યમ હતા તેથી મરજી મુજબ કામ થવું મુશ્કેલ છે. પીડા તથા ગુપ્ત ચિંતા અને શત્રુતા થશે. અને તાે દાન પુષ્ય કરાે. તમારા શરીરે ચાઠાંની નીશાની છે. પ્રશ્ન ૨ જીં-તમારા પાછલા દિવસાે ફીકર કરાવનારા ગયા છે. ખરચ વિશેષ, લાભ મધ્યમ છે. હવે પ્રાપ્તિ થશે. જીવનાે લાભ, ઘરમાં ખુશાલી થાય, આજસુધી વિચારેલાં કામ મનમાં રહ્યાં છે. ઊંચી પદિ પ્રાપ્ત થાય. કામ કાભુથી બહાર છે તાે સિદ્ધ થશે. પ્રક્ષ ૩ જી'-તમારૂ' કાર્ય સિદ્ધ થશે. પ્રથમ દશા મધ્યમ હતી હવે સારી દશા આવશે. છવની તથા લાભની ચિંતા છે, પરંતુ લાભ અધુરા થાય છે તે દ્વર થશે. કષ્ટ ગયું, ખુશીની વાત સાંભળશા. પ્રક્ષ ૪ શું-તમારૂ પ્રશ્ન આ સમયે કાબુથી બહાર છે. ચિંતા અને કષ્ટ, કાેઇ જીવ ગુપ્ત શત્રતા અજમાવે છે, એક જીવ ઉપર તમને પ્યાર વધારે રહે છે. દશા મધ્યમ છે, પણ ધીરજથી થશે પ્રક્ષ ૫ મું-તમારૂ પ્રશ્ન ચિંતારૂપ કષ્ટનું છે. ખરચ વિશેષ, જીવની લાલચ, ચિંતા હરવખત થયાં કરે છે. કામ કાણથી બહાર છે. આસ્તેથી થશે. પ્રક્ષ ૬ ટૂં-તમારી મન કામના પૂર્ણ થશે. મરજી માફક ધારેલું ( કતેલ ) થશે. ઘણાં દિવસની ચિંતા છે. ગ્રહાના પ્રઅળથી થવા પામી નથી. પ્રશ્ન ૭ મું-તમારી ધારેલી વસ્તુ ડીકડીક ખંધ બેસશે. ઇજજતના ભય રહ્યાં કરે છે. ગુપ્ત ચિંતા છે. મધ્યમ દશામાં ખરચ વધુ થાય છે. એક મનારથ ગુપ્ત છે, તે બંધ બેસરો. દશા વચમાં ક્ષેષ્ટ આવવાવાળી છે. ઇષ્ટદેવનું સ્મરણ કરા, ચિંતા દ્વર થશે. પ્રશ્ન ૮ સું-તમારી રાશી ઉપર કેટલાક ગહના કાંપ છે. શત્રુ ઉત્પન્ન થાય છે. મીત્રથી જીદાઇ રહે છે. કષ્ટ કલેશ ઊત્પન્ન થાય છે જેમાં પૂર્ણ લાભ હાેય તાે તે અધુરા મળે. એક જીવની પીપાશા, લાભ મધ્યમ છે. મધ્યમ ગ્રહેાનાં જાપ કરા તેથી મન કામનાં પૂર્ણુ થશે. યુત્ર પ્રાપ્તિ, રાજદ્વારમાં લાલ, મીત્રથી પ્રીતિ વધશે. પ્રશ્ન ૯ સું — હે પુછનાર! તમે પ્રશ્ન કર્યું છે પણ હવે દશા શ્રેષ્ટ આવનારી છે. મન કામનાં પૂર્ણ થશે. મનની ચિંતા પુરી થશે. કામ ફતેહ થાય. જે વિચાર કર્યો છે તે વિચાર બંધ બેસશે. પ્રક્ષ શ્રેષ્ટ છે. ઉદ્યોગ ઊપાય ઘણા કર્યાં, પણ નિષ્ફળ થયા. કામ કાભુથી બહાર છે. ગુપ્ત લાભ થશે. ગૌતમસ્વામીના જાપ કરા. શ્વેત વસ્તુનું દાન કરા. મન ઇચ્છા પૂર્ણ થશે. પ્રક્ષ ૧૦ સું---તમારં કામ કાભુથી બહાર છે. ધનના ખર્ચ, અકસ્માત જીવની ચિંતા બહુ છે. માટામાટા ખરચ થાય. તમારૂં પ્રશ્ન જીવ તથા ધનનું છે. ઈજજતના લય રહે છે. ઘણી સાસનાં થાય છે. ઇષ્ટદેવનું સ્મરણ. ગહ જાપ, દાન પુષ્ટયથી સુખ થશે. પ્રક્ષ ૧૧ સું — આ સમયે પ્રશ્ન દ્રો સ્વભાવ છે. શાય અથવા ન થાય, છવનની ચિંતા, વંશ વૃદ્ધિ, મનમાં ચિંતા, ગૌતમના જાપ કરા, ભુખ્યાને અન્ન આપા. સાર થશે. પ્રક્ષ ૧૨ મું- ગુપ્ત ચિંતા છે. જીવની લાલચ રહે છે. ધનથી અધાં કામ થાય છે. ધારેલું કામ થયું નથી, પણુ કંઇક લાભ થશે. દિવસ સારાં આવે છે. ઇષ્ટદેવનું સ્મરણ કરાે. પ્રક્ષ ૧૩ સું—જીવને ચિંતા, મળવું મુશ્કેલ, રાજગારમાં હાની પણ હવે વૃદ્ધિ થાય. દિવસ સારાં આવે છે. પ્રક્ષ ૧૪ મું - જીવની ચિંતા, કામ પરાધીન, કાણથી બહાર, ઘણી વાતાેથી સાસના થાય છે. સારૂં કામ સારી દશામાં પ્રાપ્ત થાય છે. કામને વાર લાગશે પણુ મળશે ઇચ્છા પૂર્ણુ થશે. શ્વેત વસ્તુનું દાન કરાે. પ્રક્ષ ૧૫ મું-જીવને ચિંતા, ઘરમાં કલેશ, ધન હાનિ, પીડા, દાન ધર્મ કરા. વખત સારા આવે છે. પ્રશ ૧૬ સું-ગુપ્ત ચિંતા, શરીરે પીડા, ધન હાનિ, દ્વિ સ્વભાવ થાય અથવા ન થાય. રાજગારમાં લાભ, ત્રણ ગ્રહ પીડાકારક છે. પ્રક્ષ<sup id="fnref:p283-1"><a class="footnote-ref" href="#fn:p283-1">1</a></sup> રાજગાર મધ્યમ, ઘણી વસ્તુના શાસ થાય છે. ઇષ્ટદેવનું સ્મરણ કરા. વખત સારા આવશે. પ્રશ્ન ૨૦ મં-કામ કતેહ થાય. ચિંતા મટે, જીવની પ્રાપ્તિ, રાજદ્વારે લાલ, ખુશીની વાત સાંભળવામાં આવે, દિવસ થાડા વખતમાં પ્રભળ થશે. પ્રશ્ન ૨૧ મું-જરા મધ્યમ માલમ પડે છે. પુત્રની સગાઇ, રાજગાર મધ્યમ દશામાં સુરકેલ હાેય છે. ધનનું નુકશાન થાય છે. રાજદ્વારથી ક્તેહ સુશ્કેલ છે. જે ચિંતા કરાે છેા તે ભંગ થાય છે. ગ્રુપ્ત શત્રુ પાતાનું કામ બજાવી રહ્યા છે. ઇષ્ટદેવનું હાલ સ્મરણ કરા. ગ્રક્ષ ૨૨ મું--- તમાર્ મનારથ સિદ્ધ થશે. શ્રેષ્ટ દશા આવવાવાળી છે. અમે તે તરફના લાભ મળે. રાજદ્વારમાં કૃતેહ થાય. મનારથ સિદ્ધ થાય. શ્વેત દાન કરા. ઊતાવળું કામ થશે. પ્રશ્ન ૨૩ મું-હે પુછનાર! હવે શું કરવા કીકર કરે છે ? લાભ મળવાની તૈયારી થઇ છે. મનારથ સિદ્ધ થશે. એક ફીકર તારા મનમાં ભારે છે. ખરચ વિશેષ, ધન થાડું પણ ચિંતા ન કરાે. ધારેલું કામ સિદ્ધ થશે. દાન પુછ્ય કરાે વિશ્વ નહીં આવે. પ્રશ્ન ૨૪ મું – તમારા ઊપર ગુપ્ત શત્રુ કામ બગાડી रहा। छे. साल आवेसे। जय छे. ઇज्जतने। अय रहे छे. रेाज- ગારમાં હાનિ થાય છે. ધીરજથી કામ કરા. દશા મધ્યમ છે. પ્રશ્ન ૨૫ મં---વખત તમારે માટે બારીક છે માટે ઇષ્ટદેવતું રમરણ કરા, એકદમ ધારેલું કામ નહિ થાય, ધીરજથી થશે, ચિંતા નહીં કરા. પ્રશ્ન ૨૬ મું--પ્રશ્ન ઘણું શ્રેષ્ટ. સારા દિવસ આવ- વવાની તૈયારી, વંશ વૃદ્ધિ, ઘણાં દિવસની ચિંતા દ્રર થશે. પીળી વસ્તુનું દાન કરા. કામ જલદી થશે. પ્રશ્ન ૨૭ મું--પ્રશ્ન તમાર મધ્યમ છે. કામમાં વાર થશે. કલેશ ચિંતા થાય છે. એક મીત્રથી પ્રીતિ ઘણી થઇ છે, સાથે શત્ર પણ તૈયાર છે. એક જીવની અભિલાષા છે. ઇષ્ટદેવનું સ્મરણ કરવાથી લાભ થશે. પ્રશ્ન ૨૮ મું-- ખરચ વિશેષ, લાભ એાછેા, જીવઉપર ધ્યાન, સારૂ થશે, ધન ઘણી વખત પછી મળશે, મીત્ર પર પ્રીતિ આગળ ઉપર વધે. પ્રશ્ન ૨૯ મું--- તમારી ખુદ્ધિ ભમતી રહે છે, ધર્મ પર કાંઇક પ્રીવિ એાછી થઇ છે. ધર્મ પર પૂર્ણ આસ્થા રાખેા, આશા પૂર્ણ થશે, ચિંતા નહીં કરા પ્રશ્ન ૩૦ મું-તમારૂ પ્રશ્ન ધારેલું કામ સિદ્ થાય, લાભ મળે, ખુશી ખબર સાંભળેા. આવક મધ્યમ, ખરચ વધારે. ભાગ્યાદય થવાની તૈયારી. ઇષ્ટદેવનું સ્મરણ કરા. પ્રશ્ન ૩૧ મું—તમારા કામમાં વિલંબ થશે. હાલ ઠીક નહીં થાય દશા હાનિકારક છે. પંચાગ જીવેા કાંઇક વાતની ચિંતા છે. જીવ, ધન તરફથી કષ્ટ છે. હંમેશાં સત્ય બાલવાના પ્રયત્ન કરા, જીઠુ બાલ- વાના ત્યાગ કરા, કામ ઊતાવળથી થશે. પ્રશ્ન ૩૨ મું--હે પુછનાર ! તમારૂ પ્રશ્ન ઘણું શ્રેષ્ટ છે, તમાે કાેઇ જાતની નાહક ચિંતા ન કરા, ધન સુખ મળશે, પીડાનાે વખત દુર ગયાે. એકાએક વગર ધારેલી ખુશી પ્રાપ્ત થશે. ગૌતમ સ્વામીનું હંમેશાં ધ્યાન કરા. પ્રશ્ન ૩૩ મું--તમારં પ્રશ્ન દ્વી રવભાવ છે. થાય તાે થાય, કનિષ્ટ દિવસ ગયા, શ્રેષ્ટ દિવસ આવવાવાળા છે. કારજ કૃતેહ થશે. ચિંતવાેછા તે મળશે પણ વાર લાગશે, દિવસ ઘણા મધ્યમ હતા. શત્રુ, ચિંતા દાન પુષ્ટ્યથી નાશ થશે. પ્રક્ષ ૩૪ મું--હે પુછનાર ! તમારા પાછલા દીવસ પ્રીકરમાં ગયા છે. કુખર્ચ વિશેષ, લાભ મધ્યમ, હવે પ્રાપ્તિ વખત નજીક આવે છે, ખુશીની વાત સાંભળશા. દાન પુરુષ ઊપર વધુ લક્ષ રાખા. પ્રશ્ન ૩૫ મું--હે પુછનાર ! તમારં પ્રશ્ન સિદ્ધ થશે. શ્રેષ્ટ દશા આવવાની તૈયારી છે, જીવ ચિંતા ઊદ્યાગ વિશેષ પણ લાભ અધુરા રહે છે. હવે ફીકર દ્વર થશે. શ્વેત વસ્તુનું દાન કરેા જેથી કાર્ય તાકીદથી થશે. પ્રશ્ન ૩૬ મું--- તમારું કામ કાભુથી બહાર છે. કષ્ટ, ચિંતા, જીવ, શગ્રુતા, ગુપ્ત રહે છે. દશા મધ્યમ, અનેક પ્રકારની હાની, શાસના થયાં કરે છે, પણ હવે ચિંતા દુર થશે, લાલ અથવા પીળુ દાન કરા, ઇબ્ટદેવની માળા રાજ ફેરવા. પ્રશ્ન ૩૭ મું---તમારૂ પ્રશ્ન ચિંતા રૂપ કષ્ટનું છે. ખર્ચ વિશેષ, જીવની લાલચ, જીવ ચિંતા, ઊદ્વેગી ચિત્ત, કામ કાભુથી ખહાર બીજા માણુસાનાં હાથમાં, દશા મધ્યમ, કાર્ય વિલ'ખર્થા થશે, ચિ'તા દૂર કરા, ગૌતમ સ્વામીની માળા ફેરવા. પ્રશ્ન ૩૮મું કામ પૂર્ણ થશે. ધારેલી વસ્તુ મળશે, ચિત્ત વ્યાકુળ રહેછે. સિદ્ધ થશે. પ્રશ્ન ૩૯ મં – તમાર કામ ઠીકઠીક થશે. ઇજજતના ભય રહ્યા કરે છે. ગુપ્ત ચિંતા, મનારથ કયારે સિદ્ધ થશે તે ઊતાવળ કરાછા, કામ થશે,અન્નદાન કરા. પ્રશ્ત ૪૦ મું --- પુછનાર ! તમારા ગ્રહ હાલ મધ્યમ છે. લાભને ઠેકાણે રાવ્રુતા પેદા થાય છે. મીત્રથી વિરાધ થાય છે આવેલા લાભ જાય છે. હમેશાં ગૌતમ સ્વામીનું સ્મરણ કરાે લાલ વસ્તુનું દાન કરાે. પ્રશ્ન ૪૧ મું--- પૂછનાર ! તમારી દશા હાલ શ્રેષ્ટ આવવાવાળી છે. મન કામના પૂર્ણ થશે, ચિંતા દુર જશે. મીત્રથી પ્રીતિ વધશે. દશા ઘણા વખતથી મધ્યમ હતી. હવે શ્રેષ્ટ છે. હજી કામ કાબુથી બહાર છે, પણુ સારી વાત સાંભળશા. પ્રશ્ન ૪૨ મું—કામ કાણથી બહાર, ધન ખરચ વિશેષ, જીવચિંતા, ઇજજતના ખ્યાલ, માટા ખરચ નજર ઉપર તરી આવે છે, છવ તથા ધનનું પ્રશ્ન છે, ઇજજતના લય રહે છે. ધર્મ ધ્યાનથી આરામ થશે, ચિંતા દુર કરા, પ્રશ્ન ૪૩ મું- પ્રશ્ન દ્વીસ્વભાવ મળે અથવા નહીં મળે. ધીરજ રાખા, ધર્મ કરા કામ ક્તેહ થશે પણ વખત લાગશે. જીવ ચિંતા, વંશ વૃદ્ધિ ઊપાય દાન પુષ્ટય, જાપથી મનારથ સિદ્ધ થશે. પ્રશ્ન ૪૪ મું---- આ વખતનું તમારૂં પ્રશ્ન ગુપ્ત ચિંતાનું હેાવું જોઇએ. પણુ ધનથી સર્વે કાર્ય સિદ્ધ થાય છે. રાજગાર મધ્યમ, લાભ પ્રાપ્ત થશે. ઝગડા મટશે, ચિંતા કલેશ દ્વર થશે પણ વખત લાગશે. ઇ•ટદેવનું સ્મરણ કરા. પ્રશ્ન ૪૫ મું--જીવ ચિંતા, દશા મધ્યમ, રાજ- ગારની હાનિ, દાન પુણ્ય ઊપર વિશેષ નેર રાખા, વખત સારા આવશે. પ્ર*ન ૪૬ મું-- છવ ચિંતા, કામ પરાધીન કાણથી બહાર ઘણા પ્રયત્ન કરાછા, કામ વિલંખથી, ઇચ્છા પૂર્ણ થશે, જીવ પ્રાપ્તિ થશે. સંદેહ મટશે. દયાનું કામ કરા. પ્રશ્ન ૪૭ મું-- ચિત્ત ચિંતા, દશા કેટલાક વખતથી મધ્યમ ચાલે છે, ધન હાનિ લાલ મધ્યમ, કલેશ ચિંતા નુકશાન થાય છે પણુ સવે દ્વર થશે. ઇબ્ટદેવનું સ્મરણુ કરા. પ્રશ્ત ૪૮ મું—ગુ∿ત ચિંતા, ધન હાની, પીડા, વિદ્યા લાભ ઘણેા, અકસાસ ન કરા, ગહ જાપ કરા સ્વભાવ છે. થાય તાે હાલ થાય નહીં તાે કેટલાક વખત પછી થાય. ચિંતવેલા ઊપાય વ્યર્થ થાય છે પણ હવે શાન્તિના વખત નજીક આવ્યા છે. લાલ વસ્તુનું દાન કરા. પ્રશ્ત ૫૦ મું--ઘણાં દિવસની ચિંતા, છવ પ્રાપ્તિ, પ્રીકર, ધનનું કામ, કલેશ રહે છે, લાભ થશે. સાેસના દ્વર કરા, ગૌતમસ્વામીની માળા ફેરવા. સુખ થશે. પ્રશ્ન પ૧ મું--તમાર કામ કાણથી બહાર છે. રાત્રિ દિવસ ચિંતા થયા કરે છે, પણ તે ચિંતા નકામી, રાજગાર મધ્યમ, માઠી દશામાં ખાટા વિચાર આવે. ઠાન પુષ્ટ્ય ઉપર શ્રદ્ધા રાખો, સારૂ થશે. પ્રશ્ન પર મું--તમારૂં કામ ક્રતેહ થશે, ચિંતા મટશે, ગઇ તે ગઇ, જીવની પ્રાપ્તિ, રાજદ્વારમાં લાભ, મીત્રથી પ્રીતિ થશે, શ્વેત વસ્તુનું દાન કરા. પ્રશ્ન પર મું ---પ્રશ્ન તમારૂં મધ્યમ છે, પુત્ર પ્રાપ્તિ, રાજગાર મધ્યમ, કેટલીક મુશીઅત વેઠવી પડે, ધન નુકશાન, રાજદ્વારથી કતેહ થશે, પણ વખત લાગશે, જીવની ચિંતા રહે છે, ગૌતમ સ્વામીનું સ્મરણુ કરાે. પ્રશ્ન ૫૪ મું—તમારૂં મનેારથ સિદ્ધ થશે દશા શ્રેષ્ટ આવવાવાળી છે, ગઇ ચીજ મળશે. રાજ- ગારના લાલ, જીવ પ્રાપ્તિ, ઘરમાં આનન્દ, પીળી વસ્તુનું દાન કરા, વિઘ્ન નાશ થશે. પ્રશ્ન ૫૫ મું--હે પુછનાર ! પ્રીકર શું કરવા કરે છે. તારૂ કામ થાડા વખતમાં થશે. ઘણા વખત નહીં લાગે. મનારથ સિદ્ધ થશે. તને એક ચિંતા ભારે રહે છે. ખરચ આવશે. ધન પાસે વિશેષ નથી. પણ પ્રીકર ના કર. કામ અડી ધુમથી થશે. કામ કરનારા તારા તરફ મીત્ર દુષ્ટિથી જીવે છે. માટે થાેડા દિવસમાં થશે. શ્વેત વસ્તુનું દાન કરાે. તારૂં કામ સિદ્ધ થશે. પ્રશ્ત ૫૬ મું–-તારૂં કામ થવાની તૈયારીમાં છે. આજ સુધી શત્રુનાં હાથમાં વાત હતી પણ હવે તે શત્રુ મટી મીત્ર શયે છે પણુ હવે ખુશીના વખત આવશે. સાંજ વખતે ગૌતમ સ્વામીની માળા ફેરવેા. પ્રશ્ન ૫૭ મું–-હે પુછનાર ! ખાટા દિવસ તારા ગયા. સારા દિવસ આવવાની તૈયારીમાં છે. ફીકર ઘણી ન કરા. નુકશાન થાય છે. કલેશ, ધન ખર્ચ વિશેષ થાય છે, જેથી ગ્રહ</p>
+<p><em>Scan pages 281–287 of the <a href="https://archive.org/details/dli.ernet.520721">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p283-1">
+<p>સું—પ્રશ્ન જીવરૂપ લક્ષ્મીનું છે. ચિંતા ઘણા દીવસની. દ્વિ સ્વભાવ છે. ચિત્તની ચિંતા ચિત્તમાં રહે છે. ઘરમાં અંધાર છે. એક વસ્તુ ઉપર પ્રીતિ છે. પ્રયત્નથી અનશે. પ્રક્ષ ૧૮ મું--- ઘણાજ દિવસના વિચાર, ફીકર, ચિંતા, ગુપ્ત કલેશ લાભની આશા રાખા છેા પછુ વ્યર્થ જાય છે તે પૂર્ણ થશે પણ વાર લાગશે. બોજી વસ્તુથી લાભ થાય. રાતી વસ્તુનું દાન કરા. પ્રશ્ન ૧૯ સું--કાણુથી&#160;<a class="footnote-backref" href="#fnref:p283-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-8.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. શ્રી સ્ત્રી-પુરુષ લક્ષણશાસ્ત્ર">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. શ્રી સ્ત્રી-પુરુષ લક્ષણશાસ્ત્ર
+</div>
+</div>
+</a>
+<a href="chapter-10.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. શ્રી સ્વરાદય શાસ્ત્ર">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. શ્રી સ્વરાદય શાસ્ત્ર
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
