@@ -1,0 +1,807 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2553656-text/appendixgrammar.html">
+<link rel="prev" href="additional-poetry.html">
+<link rel="next" href="../lib-ic-2554135-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Appendix—Grammar - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendixgrammar_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Appendix—Grammar
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Nelson's Indian Readers (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nelson-s-indian-readers.html" class="md-nav__link">
+<span class="md-ellipsis">
+Nelson's Indian Readers
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prefatory-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+Prefatory Note
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Book III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-and-the-farmer.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. The King and the Farmer
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Lesson II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Lesson III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Lesson IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Lesson V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Lesson VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Lesson VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lullaby-of-an-infant-chief.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Lullaby of an Infant Chief
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Lesson VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Lesson IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-toils-of-jason-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Toils of Jason.—II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Lesson X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Lesson XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Lesson XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Lesson XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-river-thames-at-london.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. The River Thames at London
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Lesson XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Lesson XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cricket.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Cricket
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Lesson XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fox-and-the-crane.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. The Fox and the Crane
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Lesson XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="true-growth.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. True Growth
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Lesson XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Lesson XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Lesson XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. Lesson XXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. Lesson XXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. Lesson XXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lady-clare.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Lady Clare
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. Lesson XXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. Lesson XXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-crater-of-vesuvius-during-an-eruption.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. The Crater of Vesuvius During an Eruption
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. Lesson XXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. Lesson XXVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-miller-his.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. The Miller, His
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-village-among-the-alps.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. A Village Among the Alps
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. Lesson XXIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xxx.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. Lesson XXX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sancho-panza-as-judge.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. Sancho Panza as Judge
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xxxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. Lesson XXXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. Lesson XXXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xxxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. Lesson XXXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xxxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. Lesson XXXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xxxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. Lesson XXXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="odysseus-and-the-bow.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. Odysseus and the Bow
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xxxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. Lesson XXXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="river-flowing-from-a-glacier.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. River Flowing from a Glacier
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xxxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. Lesson XXXVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xxxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. Lesson XXXIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-xl.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. Lesson XL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="additional-poetry.html" class="md-nav__link">
+<span class="md-ellipsis">
+Additional Poetry
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Appendix—Grammar
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendixgrammar.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Appendix—Grammar
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendixgrammar_1" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix—Grammar
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendixgrammar_1" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix—Grammar
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendixgrammar">Appendix—Grammar<a class="headerlink" href="#appendixgrammar" title="Permanent link">&para;</a></h1>
+<h2 id="appendixgrammar_1">Appendix—Grammar<a class="headerlink" href="#appendixgrammar_1" title="Permanent link">&para;</a></h2>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0191.jpg" alt="Page 191 of the scan: a picture, a plate or a page with little text." loading="lazy" width="491" height="735">
+<figcaption><strong>Scan page 191.</strong> Page 191 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0192.jpg" alt="Page 192 of the scan: a picture, a plate or a page with little text." loading="lazy" width="491" height="735">
+<figcaption><strong>Scan page 192.</strong> Page 192 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 180–192 of the <a href="https://www.indianculture.gov.in/rare-books/title=Nelson's_Indian_Readers:_Third_Book/nid=2553656">original scan</a>.</em></p>
+<p><sup id="fnref:p180-1"><a class="footnote-ref" href="#fn:p180-1">1</a></sup></p>
+<p>Another class of nouns is collective nouns, or nouns of multitude. -These nouns, although they each stand for a number of persons, are singular, and are followed by a verb in the singular—e.g. class, army, troop, party, side (in games). Notice that the same noun may belong to more than one of these classes. Baber is a concrete noun, and is also a proper noun. Truth is a common noun, and is also an abstract noun.</p>
+<p>Inflection.</p>
+<p>NuMBER. Ox forms its plural by adding -en—ox“en. Deer, salmon, innings, means are the same in the singular and plural. Alms and news are singular although plural in form.</p>
+<p>GENDER.</p>
+<p>Masculine. Feminine.</p>
+<p>heir heir-ess god-father god-mother knight lord lady boar sow buck doe bull cow cock hen Nouns which are the names of things without life are said to be in the neuter gender.<sup id="fnref:p181-1"><a class="footnote-ref" href="#fn:p181-1">2</a></sup> The possessive case of singular nouns which end in s is often formed by adding the apostrophe (’) only—e.g. Odysseus’ bow; but the ’s is also often used—e.g. Achilles’s helmet. We often use of instead of the inflection for the possessive, however, with names</p>
+<p>Relative Pronouns. These may have an antecedent which is not a noun—Penelope undid the cloth every night, which put off her choice of one of the suitors. Some verbs are used either transitively or intransitively—e.g. boil, burn, fly, stop, move, steal, roll, hide, drop, spread, gather, melt. The following pairs of intransitive and transitive verbs should be noticed :—rise, raise ; lie, lay.</p>
+<p>The Conjugation of the Verb. The following may be added to the parts of the verbs already given :—</p>
+<p>ACTIVE VOICE. Inrinrrivg Moop. Past Perfect. to have loved. PaRTIOIPLE. Past Perfect. having loved. GERUNDS. Present. loving.</p>
+<p>Perfect. having loved.</p>
+<p>PASSIVE VOICE. - Invinrrrvz Moon. Past Perfect. to have been loved. PARTICIPLES. Present Continuous. being loved.</p>
+<p>Past Perrect. having been loved. GERUNDS. Present. being loved.</p>
+<p>Perfect. having been loved.</p>
+<p>Principal Parts of Verbs. (The following may be added to those in the previous books.) _.1, Weak verbs that take -d or -t instead of -ed in the past participle, sometimes with vowel change..</p>
+<p>1. Without vowel change.</p>
+<p>dwell, dwelt repay, repaid</p>
+<p>2. Suffix dropped and vowel changed.</p>
+<p>cleave cleft cleft creep » crept crept</p>
+<p>3. Suffix dropped and no vowel change.</p>
+<p>thrust, thrust, thrust 2. Strong verbs.</p>
+<p>1. Participles in en or n.</p>
+<p>bear, born, born Weave, wove, woven freeze, froze, frozen tread, trod, trodden or trod</p>
+<p>2. Present and Past Tense or Past Participle alike.</p>
+<p>bind, bound, bound grind, ground, ground</p>
+<p>USES OF THE SUBJUNCTIVE MOOD. Another use of the subjunctive with the conjunction Jest to express a purpose may be noted :—The miller walked 20 that the ass might not be tired, or the miller walked feet the ass should be tired, The future subjunctive is also used to express a small degree of obligation—e.g. Boys should not forget to do their home work. Here should has nearly the same meaning as ought. I should like, you would like, he would like, etc., are very commonly used to express a wish—e.g. I should like to fly. Here, and in all such cases, the condition is omitted: I should like to fly [if I could]. Hector would have liked to kill Achilles [if he could have done so].</p>
+<p>USES OF THE INFINITIVE MOOD. The perfect infinitive is often used wrongly. It should be used only to suggest that the action expressed by it was not performede.g. The miller and his son ought to have continued to walk [but they did not do so]. The old man should have repaid the money [but he had not done.so]. Baber wished to have marched by way of Kandahar [but he went over the mountains]. It will have been noticed that to is sometimes used with the infinitive when it is the object of a verb, and sometimes not. To is omitted after auxiliary and defective verbs except ought. It is also omitted after certain commonly-used verbs. Some of these are :—hear, see, feel, know, dare, bid, make, let, watch.</p>
+<p>USES OF PARTICIPLES. The past indefinite participle has the same form in the active and the passive voices. The past indefinite participle of the active voice is only used in forming tenses. The past indefinite participle of the passive voice is also used as an adjective—e.g. The tired soldiers; the finished horse; the well dug by the cooly. Intransitive verbs cannot have a passive voice, therefore their past indefinite participles are, as a rule, only used in forming tenses. These participles of a few verbs are, however, used in an active sense—e.g. a faded flower—i.e. a flower which has faded. ‘ A number of adjectives have been formed from nouns by additg -ed or -d, which consequently look like participles—e.g. winged, (one) -eyed, pointed, forked, furrowed, wonted, fevered. andtted, gifted, crooked.</p>
+<p>Defective Verbs. ‘These are verbs that cannot be conjugated in full. They sre—shall, -will, may, can (which have only the present and pas indefinite tenses), must (which is present or past indefinite tense fof all peraons and numbers), ought (I ought, thou oughtest, he oughtwe, you, they ought), which is present or past indefinite tense; quoth, which is past indefinite tense, and is used only in the first and third persons (quoth I, he, she, we, they); and hark, which is only used in the imperative mood, second person, singular and plural.</p>
+<p>Compound Verbs. Certain verbs are constantly used with (1) certain adverbs, and (2) certain prepositions. These may be considered as compound verbs—e.g., (1.) Set off, turn out, grow up, give up, put out, put on, put off, make up, guard against, hold on, depend on, find out, belong to, bring up, come off. (2.) Laugh at, look at. Note that adding a preposition to an intransitive verb makes it transitive. Such a compound verb can therefore have a passive voice: Odysseus was laughed at by the suitors. Prepositions constantly follow active verbs, but are not compounded with them—e.g. The Arabs use dates for food. Dates are used for food by the Arabs. In both the active and passive forms of the sentence the preposition for is followed by the noun food.</p>
+<p>ADVERBS. The following uses of adverbs in this book should be noted :— All is used as an adverb in ‘‘all the more.” As is a conjunctive adverb of time in ‘‘as they were going out ;” of manner in “‘as beggars often do;” of reason in ‘‘as the guards were asleep they did not resist.” In ‘‘ The princess had as servant a saucy maid,” as seems to do the work of a preposition. We could say for a servant in place of as servant. About is an adverb in ‘‘ about fifteen men ;” and a preposition in ‘we read about Hector.” Buti is an adverb and means only i in, “He could but stay outaide the cave.” Enough is sometimes an adverb—e.g. Baber and his men were not warm enough. Now, usually an adverb of time, is used to show that a new topic is being introduced without any reference to time. Only is an adjective in ‘an only child,” ‘the only fruit. of Asabia.” No and not, qualifying adjectives in the comparative degree, have different meanings—“ no less than five millions” does not mean the same as ‘‘not less than five millions.” So is an adverb of manner—“ Break the stick,” said Sancho Panza; and they did so. Well is used as an adjective in ‘that is well.” The following adverbial phrases may also be noted :—By degrees, in all, at last, little by little, long ago, over and over, o’er and o’er, round and round, in time, all at once, after all, most likely, from far and near.</p>
+<p>PREPOSITIONS. The use of the prepositions in the following phrases should be noted :—From ten to twelve, at a word, to his great surprise, on hearing, with that the king said, etc. Certain phrases may be considered as prepositions—e.g. instead of, in the course of.</p>
+<p>Sequence of Prepositions. It will be noticed that certain verbs, nouns, and adjectives must be followed by certain prepositions—e.g. We read about or of Hector and Achilles. Men ride on horseback, on elephants, or on camels. Hector had great love for his wife and fear of Achilles. People are afraid of tigers. The preposition following a verb often, however, depends on the noun following it—e.g. men fight with swords against their enemies Jor their native country. We travel by train, but in a cart. The correct use of prepositions can only be learnt by much reading and practice.</p>
+<p>CONJUNCTIONS. Certain commonly used pairs of conjunctions may be noted :— Either ... or, neither ... nor, if (not) ... neither, whether ... or, both ... and. Among conjunctions not used in the first two books are—as if, as though, yet.</p>
+<p>INTERJECTIONS. These are words used to express some feeling or to attract attention—e.g. O and Oh, alas. They can usually be omitted without altering the structure of the sentence.</p>
+<p>IDIOMS. An idiom of a language is, properly speaking, a form of expression only found in that language. The following are not all English idioms in this sense, but they may he found difficult. ‘You had better sit down.” The other half of the comparison—<sup id="fnref:p189-1"><a class="footnote-ref" href="#fn:p189-1">3</a></sup><sup id="fnref:p189-2"><a class="footnote-ref" href="#fn:p189-2">4</a></sup> ness—high, high-ness ; cool, cool-ness. ship—relation, relation-ship ; friend, friend-ship.</p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p180-1">
+<p>[Skt.]</p>
+<p>Classification. Nouns are classified according to their meaning. They are first divided into common nouns and proper nouns. A common noun is the name of any number of things of the same kind—e.g. man, horse, town, shooting-box, grass-cutter. A proper noun is a name given to some particular thing to distinguish it from other things of the same kind—e.g, Govind is a name given to a boy to distinguish him from other boys. Smith is a name given to a man to distinguish him from other men. Calcutta is one town, Bombay is another; Mont Blanc is one mountain, Vesuvius another. Many people in India have the name Govind and many in England the name Smith, so men named Govind or Smith will have other names to distinguish them from ether Govinds or Smiths. Note that proper nouns are spelt in English with capital letters, Nouns may also be divided into concrete and abstract nouna, abstract nouns being the names of the qualities which concrete nouns possess—e.g. Timur was cool; he had the quality of coolness, Govind’s brother was: his relation ; there was relationship between them. The cooly was clever ; he had cleverness. Because abstract nouns are names of qualities, most of them are formed from adjectives which gqualify—e.g. good, good-ness; rash, rash-neds; honest, honesty ; wise, wisdom ; true, truth. Some are formed from nouns, as relation, relationship. Names of actions are often considered abstract nouns. Such are formed from [Skt.] resist, resistance ; defend, defence ; inspect, inspection. e&#160;<a class="footnote-backref" href="#fnref:p180-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p181-1">
+<p>The following nouns are of, the common gender; they may mean persons or animals of either sex :—child, cousin, deer,. friend, monarch, pig, pupil, relation, servant, sheep, teacher, beggar, companion.</p>
+<p>CasE. The possessive case does not always imply possession. Shakespeare’s plays are those written by Shakespeare. Hector’s funeral pile is that on which his body was burnt. Sancho Panza’s master did not belong to him, etc. The possessive case is used to show a number of different relations between the persons or things two nouns stand for. a Neuter nouns are not generally used in the possessive case; they are connected instead by the preposition of—e.g. The wall of a house; the beauty of-a flower. Certain neuter nouns, however, are commonly.used in the poseessive. Among these are earth, sun, ending in s—e.g. The bow of Odysseus ; the helmet of Achilles. [Skt.] The new adjectives in the book may be classified as shown in Book IT. Descriptive adjectives formed from proper names are sometimes’ called proper adjectives—French, Grecian, Italian. Note that certain adjectives are adjectives of either number or quantity, according to the noun with which they are used—Some water, some rupees; enough bread, enough loaves; all the iron, all the shields ; no wood, no arrows; any air, any winds. Much and little are always quantitative; many and few are always numeral. . [Skt.] OF [Skt.] There are two ways in which adjectives are used : (1) they qualify nouns directly—A sharp sword; a brave hero; or (2) they qualify them indirectly—The sword was sharp; Hector seemed afraid. In the first. case the adjective is said to be attributive, in the second predicative. Adjectives are sometimes used as nouns, and have inflections for number and case. They should be then considered simply as nouns—e.g. The nobles’ horses. Trains carry goods as well as passengers. [Skt.] Personal Pronouns. [Skt.] pronoun it is used sometimes without an antecedent to form an emphatic clause—It was Odysseus who first dropped out of the horse. It was the fox that first played a trick. It is also used without an antecedent, in an introductory manner, as the subject of a verb—e.g. Jt occurred to me to make ladders. It occurred to Timur that the guards were asleep. Here the real subjects - of the sentences are the portions in italics. Similarly—Jé. happened that the wall was partly broken. It seems that Hector ran away. [Skt.] is also always used with certain verbs—e.g. It rains; it snogvs. Demonstrative Prenouns. This and that, these and those, are used as both adjectives and pronouns. When they qualify nouns, they are adjectives; when they are used in place of antecedents, they are pronouns. Their antecedents are usually nouns, but sometimes they are sentences—e.g. Timur told his men how he had inspected Karshy. Hearing this, some praised him, others blamed him. [Skt.] Classification of Verbs. Verbs are divided into three main classes, according to their meaning and use:—l. Transitive verbs; 2. Intransitive verbs; 3. Auxiliary verbs. TRANSITIVE AND INTRANSITIVE [Skt.] Only transitive verbs are conjugated in the passive voice. A transitive verb must have an object. This may be a noun or a pronoun, a gerund or an infinitive, a clause or a phrase—e.g. Arabs eat dates; they eat them often. Some boys do not like reading. Hector determined to stop. The people heard the weaver girl weeptng. The Trojans wondered why the Greeks were building the wooden horse. Some verbs have two objects—e.g. The boy gave his brother The Arabian Nights. Here his brother and The Arabian Nights are both objects of the verb gave. Eumeus sent the sustors a sow. The first object is called the indirect object, the second the direct object. We can usually change the place of the indirect object and put the preposition to before it without altering the meaning of the sentenceeg. The boy gave The Arabian Nights to his brother. Eumeus sent @ sow to the suitors. Verbs sometimes néed an object and also some other word to make the meaning complete. Such other word is called the complement e.g. The Trojans found the gate too narrow. The people of Ithaca made Telemachus king. Boys can run. Note that the same verbs do not always need a complement—t.g. The,boy found his book.. Timur’s men made ladders. Intransitive verbs and verbs in the passive voice sometimes re-quire a complement to complete the meaning of the sentence—e.g. The man is a soldier, or is brave. This seems a good book. The cave seemed too small; it was found to be large enough. The goddess appeared to be ashepherd. Baber continued to beat down the snow. Some verbs usually intransitive are sometimes followed by an object of similar meaning to the verb—e.g. He laughed a laugh of merry scorn. The batsman ran three runs. AUXILIARY [Skt.] These verbs are used in conjugating other verbs or one anothere.g. Before he died, Shakespeare had written many plays. The school will have a holiday to-morrow. The auxiliary verbs are—to be, to have, shall, will, may, do, let. The first two have been partly, and shall and will completely, conjugated in previous books. May has only the past tense might. The conjugations of do and let can be completed from their principal parts—do, did, done ; let, let, let. Have and be are always followed by participles; the other auxiliaries are always followed by infinitives, Do is not used merely to form tenses, but to form tenses used interrogatively or negatively. Did you walk four miles? I did not walk four miles. Do you like cricket? I do not like cricket. Do you not like football ? It is also used for emphasis, Examples of this are found on page 59, All the auxiliaries can also be used as independent verbs. Do is sometimes called a pro-verb, because it is used to save the repetition of another verb—e.g. Idle boys do not work hard, but industrious boys do so. Let is only used as an auxiliary to form the first and third per-.. sons of the imperative mood, and then is itself in the imperative mood. It is often not considered an auxiliary verb-at all, and in, for example, let me love is parsed as an independent verb, having the infinitive Jove for its object.&#160;<a class="footnote-backref" href="#fnref:p181-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-1">
+<p>eg. ‘‘than stand up ”—is omitted. Boys have to go to school. Here the verb have is used to express ‘obligation. The boys are or were going to open their books. Notice the difference of meaning between are going to open and will open. The idiom is necessary because English has no future participle. That is, used to introduce an explanation. What is to be explained is the antecedent of that, and may be a word, a phrase, or a sentence. As follows, a short form of expression in which the verb has no subject expressed. Of course, no doubt, shortened from ‘‘it is a matter of course,” ‘there is no doubt.” In the face of, by way of, in the course of, instead of, are common phrases which have the force of prepositions. The following are usual contracted forms of expression :— As wise as possible—i.e. as it is possible to be. Whether it is so or not [or is not so]. As soon as he could [do so]. Boys think football [to be] a good game.</p>
+<p>[Skt.] AND [Skt.] Words can be altered from one part of speech to another or changed in meaning by the use of prefixes and suffixes. The following examples are found in these books :—</p>
+<p>Prefixes.</p>
+<p>dis—dis-grace, dis-honour, dis-aster, dis-mount.</p>
+<p>ul—ill-treat.</p>
+<p>in, im—in-visible, im-possible.</p>
+<p>un—un-frequented, un-do.</p>
+<p>re—re-pay, re-turn.</p>
+<p>Suffixes.&#160;<a class="footnote-backref" href="#fnref:p189-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-2">
+<p>The following are used to form abstract 3 nouns :—</p>
+<p>dom—wire, wisdom:</p>
+<p>hood—man. mah-hood: knight. ‘knicht-hood. The following form nouns of wider meaning :— dom—king, king-dom. hood—neighbour, neighbour-hood, The following forms verbs :— en—black, black-en; white, whit-en. Or adjectives :— . wood, wood-en ; brass, braz-en. The following also form adjectives :— some—lone-some, whole-some, toil-some, hand-somea. tsh—fool, foolish. tve—defence, defens-ive. The following form nouns from verbs :— er—score, scor-er ; write, writ-er; read, read-er; drive, driv-er. ton—promote, promotion ; possess, possess-ion. ment—move, move-ment. ure—fail, fail-ure. or—inspect, inspect-or. The following is a negative suffix :— less—care-less, heed-less, number-less. THE END.&#160;<a class="footnote-backref" href="#fnref:p189-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="additional-poetry.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Additional Poetry">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Additional Poetry
+</div>
+</div>
+</a>
+<a href="../lib-ic-2554135-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

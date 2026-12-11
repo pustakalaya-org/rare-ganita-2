@@ -1,0 +1,680 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2498866-text/chapter-11.html">
+<link rel="prev" href="chapter-10.html">
+<link rel="next" href="chapter-12.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. त्तेत्रव्यवहारः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. त्तेत्रव्यवहारः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">व्यक्तवासना (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+व्यक्तवासना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अभिन्नपरिकर्माष्टकम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. समत्रिघातश्रति
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. जातिचतुष्टयम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. इएकर्म
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. संक्रमणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. वर्गकमें
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. त्रैराशिकम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. मिश्रव्यवहारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. श्रेढीब्यवहारः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. त्तेत्रव्यवहारः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-11.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. त्तेत्रव्यवहारः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 त्तेत्रव्यवहारः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. दोत्रव्यवहारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. बातन्यवहारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. खातब्यवहारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. ं छायाव्यवहारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. कु (काध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. कुट्रकाध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. अङ्गपाशः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. प्रश्नान्तराणि
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 त्तेत्रव्यवहारः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10">Chapter 10: त्तेत्रव्यवहारः<a class="headerlink" href="#chapter-10" title="Permanent link">&para;</a></h1>
+<h2 id="101">10.1 त्तेत्रव्यवहारः<a class="headerlink" href="#101" title="Permanent link">&para;</a></h2>
+<p>अथ चेत्रव्यवहारः ।</p>
+<p>इष्टो बाहुरिति।</p>
+<p>अत्र कल्प्यते अ, इ, उ जात्यत्तेत्रं यत्र आ इ, कोटिः अउ, भुजः इ उ, कर्णुः । तदा अ, समकोणविन्दोः इ उ, कर्णोपरि अ क, लम्बोत्पादनेन ये द्वे उक, इक, कर्णुखरुडे प्रथम- द्वितीयाख्ये तत्र 'आत्ये कर्णे सिद्धलम्बः समास्रात्, इत्यादिमत्कृतरेखागणितषष्ठाध्यायस्याष्टमत्तेत्रानुमा नस्योत्तरार्धात्. क= सुतथा क= कोसु तथा को = द्वि. ततः ‘रेखा- त्रये चेत्. प्रथमद्वितीये, इत्यादिमत्कृतरेखागणित- षष्ठाध्यायस्य सप्तदशत्तेत्रेण जातम्. क. प्र= सु</p>
+<p>क. द्वि = को'। ततः क. म + क. द्वि = भु' + को'.</p>
+<p>150 वा, क. (प्र+द्वि) = भुं ÷ कों, परंच प्र+द्वि = क अतः क. क= भुं + को = क, ततः 🗸 मुं + को = क, अत उपपर्श तत्कृत्योयोंगपदं कर्ण इति।</p>
+<p>छथ भुजकोटिवर्गयोगस्य कर्णवर्गसमत्वात्कर्णभुजवर्गान्तरं कोटि- वर्गसमं तथा कोटिकर्णवर्गान्तरं च भुजवर्गसममित्यतस्तयोर्मूले कोटिसुजाविति सर्वं स्पष्टमेवेत्युपपन्नं सर्वम्।</p>
+<p>अथवा अुजकर्णयोगविन्दुतः कर्णव्यासार्धजनितवृत्तपादे कोटि- भुजयोमिथो भुजज्याकोटिज्यारूपत्वात्कर्ण्स्य च तचापयोयोंगज्या- समत्वात् 'चापयोरिष्टयोदोंज्यें, इत्यादिना साधितयोगज्यायाः कर्णेन साम्यात् स्फुटमुपपद्यते यथोकस्त्रम् । अथवा रेखागणितप्रथमाभ्या यसन्नचत्वारिंशत्त्वेत्रेण वा मत्कृतपष्ठाध्यायस्य 'जात्यत्रिकोणे भुज- कोटिकर्णनिष्टानि, इत्यादिना अष्टाविंशतिचेत्रेण रक्तटा वासनेति।</p>
+<p>राश्योरन्तरवर्गेणेति-</p>
+<p>अत्र राशी अ, क, ततो राश्यन्तरं = अ-क। ततः 'समदिवात, इत्यादिना ( ग्र-क)' = ( ग्र-क ). ( ग्र-क ) ततः जएडगुएने कृते ( ग्र-क)'= ग्र'-२ अ.क+क', ततः समयोधनेन।</p>
+<p>अ-क )'+ २ अ. क = अ'+ क', अत उपपन्नं राष्ट्रयोरम्तरवर्गेण</p>
+<p>ध्यायस्य सप्तमत्तेत्रानुमानेनात्र स्कुटा वासना ।</p>
+<p>अथ पूर्वविहितराश्योरेव योगान्तरे (अ+क) = योग, (अ-क) =</p>
+<p>अन्तर। ततोऽनयोघति कृते जातम् (अ+क). (अ-क) = अ'-क'</p>
+<p>खरडगुरानरीत्या संगुरय तुल्यधनर्रानशाज्जातम् । अत उपपन्नं तयोर्योगान्तराहतिर्वर्गान्तरं भवेदिति । अथवा रेखागणितद्वितीया- ध्यायस्य पंचमत्तेत्रानुमानेनात्र स्फुटा वासना।</p>
+<p>वर्गेषा महतेष्टनेति ।</p>
+<p>अत्र करप्यते 🕱 , श्रस्य मूलमपेत्तितं तदास्यांशहरयो-</p>
+<p>मूंले गृहीत्वा श्रंशमूलस्य हरमूलांशो मूलमिति भिन्नमूलातयने- नातिरोहितम् । किन्तु तयोर्म्लालाभे आसन्नम्लानयनाव स्त्रावता रोऽयम् । तत्र भाज्यहरयोस्तुल्याङ्केन गुणनेऽपि तुल्यतायास्तथात्वात् &lt;math display="block"&gt;frac{x}{x} = frac{x}{x} cdot frac{x}{x} cdot frac{x}{x} = frac{x}{x} cdot frac{x}{x} cdot frac{x}{x} cdot frac{x}{x} cdot frac{x}{x} = frac{x}{x} cdot frac{x}{x} cdot frac{x}{x} cdot frac{x}{x} = frac{x}{x} cdot frac{x}{x} cdot frac{x}{x} cdot frac{x}{x} = frac{x}{x} cdot frac{x}{x} cdot frac{x}{x} cdot frac{x}{x} = frac{x}{x} cdot √ झ. क. इ° अत्र यथाग्यासथाल इष्टमानसधिक तथा तथा स्दमा- वयवर्द्त्लाभाद्वास्तवमूतासन्नत्वाद्वास्तवत्वमित्युपपन्नं यथोक- स्त्रम् । वस्तुतस्त्ववर्गाङ्कस्य भिन्नमभिन्नं वा न वास्तवमूलं भवितु- महति युक्तया भिन्नवर्गे भिन्नत्वसद्भावादभिन्नवर्गे च वर्गरूपत्वात् अतः संस्थापरिच्छिन्नं न वास्तवमूलमवर्णाङ्कस्य वक्तुं खुज्यते । किन्तु रेजाकरिच्छिम्नं च स्यात् । तथा हि येनाङ्केन भक्ता करशी शुद्धिमेति तदङ्गतत्फलरूपाभ्यां अजकोटिभ्यामुत्पञ्चसमायतत्तेत्रस्य समं वर्ग- देत्रं रे. श्र. २ चे. १४) युक्तया यत् स्वात्तस्य वर्गचेत्रस्य मुज- तुल्घमेव करएया वास्तवं रेखात्मकम्लमिति। अत्रायतचेत्रभुजकोटि- घातरूपकरएया वर्गचेत्रफलसमत्वात् वर्गचेत्रभुनस्य च चेत्रफलमूल- समत्वाह्रासना स्पष्टैवेति कि प्रपञ्चेन।</p>
+<p>इष्टो छनोऽस्मादिति-</p>
+<p>अत्र कल्प्यते, क = को. इ-भु । ततो वर्गकर रोन क' =</p>
+<p>को ?. इ'-२ को. इ. भु+भु'। कोटिवगोंनः कर्णवर्गा भुजवर्ग इति को'. इ'-२ को. इ. भु + भु'-को' = भु' ततः समशोधनादिना को, ततः समशोधनादिना जातम्।</p>
+<p>को. इ'-को=२ इ.भु, ततः को. (इ'-१)=२ इ.भु, अतः २ भु. इ ततः पूर्वस्वरूपे कोटेहत्थापनेन कर्णुः स्यादित्युपपन्नं यथोक्तं प्रथम- सूत्रम् । अथ तत्कृत्योर्योगपद्मित्यादिना भुजवर्गस्य कोटिकर्णयोर्व- र्गान्तरसमत्वात् वर्गान्तरस्य च योगान्तरघातसमत्वात् कोटिकर्णान न्तरमिष्टसमं मत्वा तेन भक्तो भुजवर्गः कोटिकर्णयोगः स्यात्ततः संक्रमणेन कोटिकर्णात्मकलघुवृहद्राश्योर्ज्ञानमतिरोहितमेवेत्युपपन्नं ‘इष्टो भुजस्तत्कृति’रित्यादिद्वितीयसूत्रम् ।</p>
+<p>PRIME INCLUS</p>
+<p>TE MERTER AND BID</p>
+<p>इष्टेन निघादिति ।</p>
+<p>अत्रापि को. इ-क=भु, ततो वर्गें छते जातम्, को. इ'-२ को. क + क' = भु', ततो भुजकोटिवर्गयोगः कर्णवर्गसम इति</p>
+<p>कों. इ'-२ को. इ क+क'+कों = क' ततः । समशोधनादिना</p>
+<p>कों. इ'+कों = २ को. इ. क, ततः को. इ'+को=२ इ. क=को. (इ१+१) अतः २ इ. क = को, ततः पूर्वसरूपे कोटेरुत्थापनेन भुज- ज्ञानमित्युपपन्नं यथोकस्त्रमिति-</p>
+<p>限品的历史。”中一“含土”··· 14/51/10 1121</p>
+<p>इष्टवर्गे ऐति ।</p>
+<p>अत्र न = फ, तथा च, क-फ = को, इति कल्पितं ततः</p>
+<p>क'-र क. फ + फ' = को', ततः कोटिवर्गानस्य कर्णवर्गस्य अुजवर्ग- समत्वात जातो भुजवर्गः क'-(क'-२ क. फ + फ') = भु', ततः कोष्ठाप- गमे तुल्यधनर्खनाशात् २ क. फ-फ' = भु', ततः फलतद्वर्गयोरुत्थापनेन २ क. २ क ४ क = भु, ततः समच्छेदेनान्तरेइ*+१ (इ*+१) अ क2, इ2 + ४ क2-४ क2जातं (ह2 + १)2 = मु2, ततो जातं frac{8}{(s^2+t)^2} = 3^2, ततो मूलग्रहणे frac{2}{s^2+t} = 3^2 । दा, फ. इ=3 अत उपपन्नं यथोक्तसूत्रमिति।</p>
+<p>इष्टयोगहतिरिति ।</p>
+<p>अत्र भुजकोटिकर्णानां त्रयाणामप्यज्ञाने तेषां कल्पनाय सुत्रावता- रोऽयम्। तत्र जात्ये भुजकोटिवगयोगस्य कर्ण्वर्गसमत्वात् तथा बीजग- णितीय "चतुर्गुणस्य घातस्ये"त्यादिना रेखागणितद्वितायाध्यायाष्ट- मत्तेत्रानुमानेन वा कयोरपिराश्योरन्तरवर्गे तचतुर्गुणघातयोगेन तयोर्युतिवर्गसमत्वदर्शनात् इष्टयोर्वर्गान्तरसमो भुजस्तथेष्टयोद्विन्न- घातसमा कोटिस्तथेष्टवर्गयोगसमः कर्णं इत्यभिन्नभुजकोटिकर्णकल्पनं युक्तियुतमेवेत्युपपन्तं यथोक्तम्।</p>
+<p>वंशाग्रमूलान्तरेति ।</p>
+<p>म्रत्र वंशरूपस्य कोटिकर्ण्योगस्य तथा वंशाग्रमृलान्तररूपस्य भुजस्य ज्ञानात्काटिकर्एयोः पृथक् पृथक् ज्ञानाय स्त्रावतारोऽयम् । तत्र भुजवर्गस्य काटिकर्णवर्गान्तरसमत्वाद्वर्गान्तरस्य च योगान्तर- धातसमत्वात् वंशात्रमुलान्तरभूमिवर्गे वंशभक्ते कोटिकर्णान्तरं स्यात्ततो योगान्तरयोर्ज्ञानात्संक्रमणेन कोटिकर्णयोर्ज्ञानमित्युपपन्नं यथोक्तम्। श्रथवा यदि क = या,तदा,वं-या = को, ततःव'-२वं.या + या'=को' ततोभुजकोटिवर्गयोगः कर्णवर्ग इति व'-२ वं. या+ था + %' = या', ततः समशोधनादिना, वं' + अं' = २ वं. या, तता जातम dot{mathbf{a}} + frac{mathbf{x}^2}{mathbf{a}} = mathbf{a}, mathbf{x}सिन् वंशाच्छोधिते कोटिरिति</p>
+<p>&lt;math display="block"&gt;frac{dot{a} + frac{x}{dot{a}}}{dot{a} - frac{x}{2}} = dot{a} = frac{dot{a} - frac{x}{2}}{2}</p>
+<p>अत उपपन्नं वंशात्रम्लान्तरभूमिवर्ग, इत्यादियथोकस्त्रम्.</p>
+<p>अथवा चेत्रगता वासना तत्र अ ग, = अन्तरम्मिः, अव = वंशः गव = नूतनकर्णः, ततः अवग कोणात् अगव कोणस्याधिकत्वात् अवग कोणुसमः चगव कोणुः, कार्यं; ततः वच, गच, रेखयोः सम- स्वात गच, चग्र, योगः अव समस्तेत गच = इष्ठकणः = चव, तथा अच = इष्टकोटिः। अथ वचग, समदिवाहुकत्रिभुजे च शोर्षकोणात् वग आधारे चप कृतो लम्बः, वग आधारस्यार्धकारक इति रेखागणितेन सुप्रसिद्धम् । ततः अवग, चपव, त्तेत्रयोः व, कोण्स्योभयगतत्वात् पकैककोण्स्य च समकोणत्वात्साजात्यमतिराहितमेव ततो रेखागणितषष्ठाध्यायचतुर्थन्तेत्रेण</p>
+<p>वग×पवश्रव = चव = गच जातम्</p>
+<p>&lt;math display="block"&gt;=frac{apitimes api}{2,saa}=frac{api^3}{2,saa} श्रथ, श्रव'+ अग' = वग', तत उत्थापने</p>
+<p>श्रग' + श्रव ततोऽस्मिन् वंशाच्छोधिते अच कोटिः स्यादिति, वं वं- ग्रं</p>
+<p>31 22 17 5 वा = को', अत उपपन्नं यथोक्तम्।</p>
+<p>अथवा त्रिकोएामित्या वासना ।</p>
+<p>तत्र रूपत्रिज्यायां वग भक्तः गश्र, श्रवग कोणज्या तथा तेनैव भक्तः अव, अगव, कोण्स्य ज्या स्यात् , अथ भुजज्याकाटिज्ययोर्दि- गुण्घातस्य द्रिगुण्कोण्ज्यासमत्वात् अवग, अगव, कोण्याज्ययो- र्घातो द्विगुणः अचग कोणज्या स्यात्ततस्तया भक्तः अग, चग इष्ट- कर्ण इति सर्वं विन्यस्य स्फुटमुपपचत इत्यतो गौरवेणालम् ।</p>
+<p>स्तम्पस्य वर्ग इति । अत्र भुजकर्णयोगे कोट्यां च ज्ञातायां तयोः पृथक् करणाय सुत्रावतारोऽयम् । तत्र कोटिभुजयोन मभेदात् स्तंभं वंशावमूलात्तरभूमि प्रकल्प अहिविलान्तरं च वंशं प्रकल्प “वंशाप्रमूला तरम्भिवर्ग” इत्यादिवदेव सर्वा वासना स्कुटेति लेख- गौरवेणालमिन्युपपन्नं यथोकमिति।</p>
+<p>अजाद्रगितादिति ।</p>
+<p>अत्र भुजस्य कोटिक र्णान्तरस्य च झाने तयोः पृथक् करणाय स्त्रावतारोयम्। तत्र भुजवर्गस्य कोटिकर्णवगन्तिरसमत्वाद्रगान्त- रस्य च योगान्तरघा समत्वात् कोटिकर्णान्तरेण अुजवर्गे भक्ते कोटि- कर्णुयोगः स्यात्ततो योगान्तरयो क्रनिाः संक्रमणेन कोटिकर्श् ज्ञानमति- रोहितमित्युपपन्नं यथोकस्त्रम्।</p>
+<p>अथवा क = या ततः या-श्रं = को, ततः या'-२ या. श्रं + श्रं = को , ततः कोटिभुजवर्गयोगः कर्णवर्ग इति या -२ या. श्रं + श्रं + भु = या', ततः समशोधनादिना भु' + ग्रं = २ या. ग्रं, ततः भुं + ग्रं मु + ग्रं - ग्रंश्रं - श्रं = - श्रं- श्रं = - श्रं = को, श्रत उपपन्नम्।</p>
+<p>अथवा चेत्रगता वासना । तत्र अकग इष्टत्रिभुजं अक = कोटिः कग = भुजः, अग = कर्गुः, ततः कोटि वर्धयत्वा कच कोटि कर्णा- न्तरं देयं चग रेखा कार्या ततः अचग त्रिमुजस्य समहिवाहुकत्वात् अ शीर्षको एात् गच आधारे छतः अव लम्बः आधारार्धकारकः स्यात्ततः कगच, अवच चेत्रयोः समानको खत्वमतिराहितमेव । ततो-</p>
+<p>&lt;math display="block"&gt;frac{1}{1} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1} ऽनुपातेन गचे परञ्च, गचं = कचं + कग a = frac{a cdot 1^{2} + a cdot 2^{2}}{2 cdot 1 cdot 1 cdot 1} = 32 = 32 = 322 = 322 = 322 = 322 = 322 = 322 = 322 = 322 = 322 = 322 = 322 = 322 = 322 = 322 = 322 = 322 = 322 = 322 = 322 = 322 = 322 = 322 = 322 = 322 = 322 असादन्तरस्य शोधनेनभुं + झंकोटिः स्याद्तो जातम् - - - - - - - - - - - - - - - - - - - गुमित्या कगच कोण्स्य ज्या = कच, तथा चयव कोण्ज्या वच,परंच पूर्वं चअव, चगक कोगो समो सिद्धावतः कचं = वच अतः अच = वच×गच = गच3कच - २ कच ततः पूर्ववदेव गच, वर्गस्योत्थापनेन यथोक मुप- पद्यत इति गौरवेणालमिति।</p>
+<p>दिनिम्नतालोच्छितीति-</p>
+<p>अत्र यदि उमा = या, तदा ता + या = को, तथा च, ता + ग्रं-या= क, ततः कर्णुकोटिवर्गान्तरं भुजवर्ग इति ता' + २ता. श्रं-२ता.या + भ्रों-२ ग्रं. या +या'-( ता' + ? ता.या + या')= भ्रं, ततस्तुल्यधन- र्णनाशाजातम् २ ता. ग्रं- ४ ता. या + ग्रं-२ ग्रं. या = ग्रं, ततः समशोधनादिना २ ता. श्रं = ४ ताः या+ २ श्रं. या, ततो द्वाभ्यां भक्ते ता. ग्रं = २ ता. या + ग्रं. या = या. (२ ता + ग्रं), अतः रता + ग्रं = या = उमा, अत उपपन्नं यधोकम् ।</p>
+<p>अथवा चेत्रगता वासना। अत्र अक = ताल, तथा अग = ताल- सरोन्तर=अं, ततः कव न्ता + अं इति कार्यं, तदा अव = २ ता + अं, इति स्यात् । वग रेखा कार्य्या । ततः अवग को एसमः वगच को एः कार्यः, ततः गच, वच रेखयोस्तुल्यत्वात् कव रेखायाश्च तालसरो- न्तरयोगसमत्वान् कच = उड्डोनमानं, तथा अचग इष्टत्रिभुजं, इत्य- तिरोहितमेव चेत्रविदाम्। अथ गचव समद्विवाहुकत्रिमुजे च, शीर्षकोणात् वग, आधारे छतः चप, लम्बः आधारार्धकारकः । ततः चपवः अगव, त्रिभुजयोः साजात्यस्यातिरोहितत्वाद्नुपातेन गव. पवअव = चव = गव. गवअव. २ = ज्यव. २ = गव' परंच, अव' + अग'=गव'; अत-</p>
+<p>उत्थापनेन जातम् frac{312^3 + 311^2}{312 - 32} = 323, 323, 323, 323, 323, 323, 323, 32 ४ ता° + ४ ता. श्रं + ग्रं' + श्र'( २ ता + ग्रं ). २ धिते. उड्डोनमानं स्याइतः समच्छेदेन शोधिते ( ना + श्रं ). ( २ ना + श्रं ). २-४ ता -४ ता. श्रं-२ श्रॅं=डमा</p>
+<p>(२ता+झं). २</p>
+<p>४ ता भना. इ. २+२ ता. इं+इं. २-४ ता -४ ता. इं-२ इं</p>
+<p>(२ता+ग्रं). २ ततस्तुल्यधनर्शनाशात् ता. श्रं. २ = ता. श्रं(२ ता + श्रं)२ = २ ता + श्रं = उमा, अत- उपपन्नं योक्तं स्त्रम् ।</p>
+<p>, त्रिको समित्या वा. गव, भक्ता अव, अगव, को खज्या स्वात् तथा चव, भक्ता पव, श्रवग, कोख आ स्थात्। पूर्व चेत्र साजात्ये तयोः को खयो स्तुल्य वदर्शना त्तुज्ययो स्तुल्यतां विधाय चव, मानं ज्ञायते तस्मिन्तथेव तालसरोन्तरयोगाहिसोधिते उडुोनमानमिति सर्वं खक- पविन्यासेन स्फुटमुपपचत इति कि गौरवेग्रेति-</p>
+<p>अथवा तालाप्रात् वृहत्कर्णसमानान्तररेखाकरणेन यज्ञात्यं तत्र भुजमा सिडुोनमा तसमं रेखागणितप्रचुरप्रपञ्च निर्णीय - क्षेत्रयोः साजात्यात् द्वितिझतालोचिद्वतियुतशरोन्तररूपकोटौ तालसरोन्तरा- त्मकं भुजमानं लभ्यते तदा तालतुल्यकोटौ किमिति उड्डीनमानस्य सिद्धत्वादेवमेकानुमातेनापि स्त्रोपपतिं विद्यते चेत्रप्रपञ्चनिषुणा- इति विस्तरेणालम् । ( त्तेत्रं वंश प्रमुलान्तरेत्य त्रैव द्रष्टव्यम् )</p>
+<p>कर्णस्य वर्गीदिति ।</p>
+<p>अत्र ( मु + को )' = भु' + को' + २ मु.को, तथा ( भु-को )' = भुं + को - २ भु.को, ततोऽनयोयोंगे तुल्यधनर्शनाशात् ( भु + को )' + (मुलको)'=२(भु'+को')=२ क' अतो भुजकोट्योयोंगान्तरव- गैयोयोंगस्य द्विझकर्णवर्गसमत्वात् द्विझकर्णवर्गे योगवर्गस्य विशोध- नेनान्तरवर्गोऽवशिष्यते। अन्तरवर्गस्य च विशोधनेन युतिबर्गः शिष्यते ततस्तयोर्मू ले कमेणान्तरयोगमाने ततः संक्रमणेन कोटिभुजयोर्ज्ञान- मतिरोहितमित्युपपन्नं यथोक्तस्त्रम्।</p>
+<p>अथवोपपत्ती रेखागणितेन-</p>
+<p>अत्र अक कोटिः, अग भुजः, कग कर्णः, यत्र कोटेर्भुजोधिकः। ततः अग, भुजोपरि अगचप, वर्गन्तेत्रं (रे० अ १ ने ४६) युक्तवा विधाय , झ क ग, को एसमः , झगव, को एः कार्य्यः , कव, रेखा च कार्थ्या । ततः श्रकग, वगच, त्रिभुजयोः कोणद्वयस्यैकभुजस्य च साम्यदर्शनात् (रे. अ. १ क्ते २६) युक्त्या तयोः साम्यमतिरोहित- मेवातः । कग = गव तथा च,वच = अक, ततश्च पव, कोटिमुजान्तरं सिद्धं पक, कोटिभुजयोगः। अथ अगक, अगव, को एयो योंगस्य समको- गत्वात् कगव त्रिभुजस्य जात्यत्व- मतिरोहितमेवातः कग'+वग'= २ कग' = कव', अतोऽत्र कव, वर्गो द्रिगुराकर्णवर्गसमो जातः स पव कपव, जात्ये कप, पव, भुजकों- खोर्योगान्तर थोवगयोगसमो अवि- for th तुमईतीत्यतः शेषा वासना'पूर्वोक- प्रकारवदेव स्कुटेति कि लेखेनेति।</p>
+<p>अन्योन्यम् ताग्रगेति-</p>
+<p>171</p>
+<p>अत्र अग वृहद्वंशः कच. लघुवंशः ततः घल, साध्यलम्बः अथ क, विन्दोः कृता अच, समानान्तरा रेखा वर्धितवु- हहरे यत्र लग्ना तत्र च, विन्दुः कृतः तथा वर्धितलम्बस्तत्र यत्र लग्नस्तत्र प. विन्दुः कल्प्यः ततः समानान्तरचत. भुंजत्वात् घप, अव, रेखे कच, लघु- वंशतल्ये अतः गव = वंशयोगः, ततः घपक, गवक, जेत्रयोः साजात्यस्याति- रोहितत्वात्साजात्यत्वाच लम्बावाधादीनामपि निष्पत्तिसाम्याद्तु- पातः । यदि गव, वंशयोगरूपभूमी अग, वृहद्वंशरूपा आवाधा लभ्यते तदा घप, लघुवंशरूपभूमो केत्यागतं घल, लम्बरूपमावाधामानम् वृवं × लवं</p>
+<p>= लम्ब, अत उपपन्नं वेरवोर्वधे योगहतेवलम्ब इति॥</p>
+<p>वंये। अथ तत्रैव वंशयोगेन भूमितुल्यं लम्बमानं तदा वंशतुल्येन किमित्या- बाधे सेत्स्यतः । इत्युपपन्नं वंशौ स्वयोगेन हतावित्यादि यथोक्तम् । पवमत्र वासनायां बहूनि प्रकारान्तराणि भवन्तीि विस्तरेणालम्</p>
+<p>श्रथ प्रसंगात् भिन्ने भिन्ने वेख्वन्तरभूमानेऽपि लम्बमानं समानं कथमिति विचार्यते ॥ तत्र पूर्वप्रदर्शितमाने वंशघातरूपभाज्यस्य स्थिरत्वाद्वंशयोगरूपभाजकस्य च स्थिरत्वाज्ञम्बमानस्य स्थिरत्वम- तिरोहितमेवेति-</p>
+<p>अथ प्रकारान्तरेण चेत्रगता वासना । अत्र अक, वृददंशः गच, लघुवंशः। तदाऽत्र ल ल, लम्वयोस्तुल्यत्वमपेद्गितम् । तत्र अकप, गचप, त्तेत्रयोः साजा-andhi त्यस्यातिरोहितत्वादेकान्तरनि- ष्पत्त्या अक, गच, वंशयोर्तिष्प- त्तिमानं गप, पक, रेखयोर्निष्प- त्तिसमं (रे. अ. ६ त्ते. ४)। तथैव अकव, नतव, चेत्रयोः साजा- त्यात् श्रक, नत, वंशयोर्निष्पत्तिमानं नव, वक, रेखयोर्निष्पत्तिसमं भवितुमहैति । परमुभयोवेशद्वयनिष्पत्तिमानं समानं तेन गप, पक निष्पत्तिमानं नव, वक, निष्पत्तिसमं (रे. अ. ६ प ५) ततः पच रेजा गन, आधारसमानान्तरा (रे. अ. ६ ज्ञे. २) ततः समानान्तरचतुर्भुजत्वात् ल, ल, लम्बमाने समाने इति सब्व चेत्रविदामतिरो।हतमेवेत्युपपन्नं यथोक्तमिति॥</p>
+<p>धृष्टोदिष्टमिति ।</p>
+<p>अत्र त्रिभुजे भुजद्वययोगस्य तृतीयभुजादधिकत्वात् रेखागणित- प्रथमाध्यायस्य विशतिच्नेत्रेण वासना स्पष्टैव। चतुर्भुजेऽपि भुजद्वय योगस्य कर्णादधिकत्वात् कर्णतृतीयभुजयोगस्य च चतुर्थभुजाद- धिकत्वाद्भुजत्रययोगश्चतुर्थभुजात्सुतरामधिका भवितुमईतीत्येवंपञ्चभुजादावपि। अतोऽन्यथात्वे तस्यात्तेत्रत्व कथनं युक्तमेवेति सुष्ठूकां यत्रैकवाहुतः स्वल्पा तदितरभुजयुतिरथवा तुल्येत्यादि ।</p>
+<p>त्रिभुजे भुजयोरिति ।</p>
+<p>म्रत्र त्रिभुजे स्वस्वाबाधावर्गोनभुजवर्गरूपस्य लम्बवर्गस्य समत्वादाबाधावर्गान्तरं भुजवर्गान्तरसमं भवितुमईतोति प्रसिद्धमेव तावद्गाणितिकानाम । परंच वर्गान्तरस्य योगान्तरघातलमत्वात् आवाधायोगान्तरघातो भुजयोगान्तरघातसम इत्यपि स्पष्टमेव। अतोऽन्तर्लम्वे सुजयोगान्तरघात आवाधायोगरूपेण भूमानेन चिभ- ज्यते चेदाबाधान्तरं स्यात् । वहिर्लम्चे तु आबाधान्तररूपेण भूमानेन विभज्यते चेदाबाधायोगो भवितुमईति। ततो योगान्तरयोर्ज्ञानात् संक्रमणादावाधाद्वयज्ञानमतिरोहितमेव । अत उपपन्नं “त्रिमुजेमुज- यो,” रित्यादि आवाधे तयो.स्याता, मित्यन्तं यथोकम् ।</p>
+<p>अथवोपपत्तिः।</p>
+<p>तत्र अकग, इष्टत्रिभुजं ग, शीर्ष- कोगाः अग लघु- भूजः, कग वृहद्ध जः, अक भूमिः। अथ ग, शीर्षकोणात. तघुभुजव्यासार्धेन वग्रच, वृत्तं कायं। ततो वधितवृहद्भुज- वृत्तयोगे च, बिन्दुः</p>
+<p>कार्यः । ततो वन, अच, गव, रेखाः कार्याः । गप लम्बश्च निष्पाद्यः । ततः कच = भुज-</p>
+<p>योगः । कन = भुजान्तरं, वक = आबाधान्तरम् । इति सर्वं चेत्रा-</p>
+<p>वलोकनेनैव सुस्पष्टं। ततः अचनव, वृत्तान्तगतचतुर्भुजे अवन,</p>
+<p>अचन, कोग्रयोयोंगस्य समकोग्रहयसमत्वात् (रे. घ. ३ त्ते २०)</p>
+<p>नवक, नवग्र, कोण्योर्योगस्यापि समकोण्ड्रयसमत्वात (रे. श्र. १</p>
+<p>त्ते १३) नवक, अचक, कोण्योः समत्वमतिराहितमेव ।</p>
+<p>ततश्च अचक, वनक, त्रिभुजयोः साजात्यमप्यतिरोहितमित्यतोऽनुपातः, अक, भूमौ कच, भुजयोगस्तदा कन, भुजान्तरे किमिति. वक, आबाधान्तरं लभ्यते ततश्चाबाधादयज्ञानं पूर्ववदेव सुप्रसिद्धमिति । अथ "दोः क- र्णवर्गयोर्विवरान्मूलं कोटिः, इत्यनेन लम्बानयनवासना स्पष्टैव । त्रि- भुजफलानयने तु झकग, त्रिभुजस्य ग शीर्षको एविन्दोः झक झाधार- समान्तरां पव रेखां कृत्वा अ, क, विन्दुभ्यां अप, कव, लम्बद्धये च छते श्रकवप, आयतस्य फलं "तथाऽऽयते तद्भुजकोटिवात" इतिवच्य- माणसूत्रेण अक, आधारस्य अप, त्रिभुजलम्बलमस्य कोटिमानस्य च घातेन समम्। परंच अक, एकाधारे वर्त्तमानयोः अकग, अकवप, त्रिभुजसमानान्तरचतुर्भुजयोर्मध्ये त्रिभुजाचतुर्भुज- फलं दिगुणं (रे. श्र १ चे. ४१) झत आधारलम्बधातार्थं त्रिभुज- फलं भवितुमईतीति फतितमित्यु प्यन्नं “तम्वगुणं भूभ्वधं स्वष्टं त्रिभुजे फल" मिति।</p>
+<p>सर्वदोर्युतिदलपिति +</p>
+<p>श्रत्रानेन भुजेभ्यसिभुजचतुर्भु ज्योः फलानयनं प्रदृष्यते । तत्र तावत्रिभुजफलानयने वासना । अत्र पूर्वद्वेत्रं इष्टव्यम् । कल्प्यते अकग त्रिभुजं, तत्र श्रग लघुभुजः, श्रक श्राधारः, कग वृहद्धजः, गच लम्बः। तदा 'लम्बगुणं भूम्यर्थ, मित्यादिना पूर्वस्त्रेण त्रिभु नफलम् = अक×गच परंच त्रिकोणमित्या गश्रच, कोखज्या श्रग, गुणिता गच, त्तस्वो भवितुमईति । तत्र यदि गत्रच, कोग्रः छ, इति कल्प्यते तदा ज्याश्र. अग = गच, अत उत्थापनेन त्रिमुजफलम् = ज्याश्र. अग. अक यतेन "भुजमध्यगता जीवा जुएएा दोष्योर्वधेन सा।</p>
+<p>दलिता त्रिभुजस्य स्थात्फलं वाऽन्य प्रकारतः॥”</p>
+<p>इति विशेषोक्तत्रिभुजफलानयनस्त्रमुपपद्यते ।</p>
+<p>अथ “त्रिभुजे भुजयोयोंग” इत्यादिना पूर्वसुत्रेख अच लघ्वावा- frac{33a^{2}-(an^{2}-32n^{2})}{2} = frac{33a^{2}+32n^{2}-an^{2}}{2} = 323</p>
+<p>अग, भक्ता अच, रेखा अगच कोणज्या स्यादिति। अक' + अग'-कग' = कोज्यांत्र, जात्ये न्यूनको खयोयोंगस्य समको ख- २ अक. अग द्वयसमत्वात् । श्रथ कोटिज्यावर्गोनस्य रपस्य ज्यावर्गत्वाद्वर्गान्त- रस्य च योगान्तरघातसमत्वात्। left(2+frac{33pi^{2}+31pi^{2}-pipi^{2}}{233pi^{2}}right) left(2-frac{33pi^{2}+31pi^{2}-pipi^{2}}{233pi^{2}}right)=3313^{2} ततः समच्छेदेन योगेऽन्तरे च विहिते - (२ अक. अग + अक' + अग'-कग'), (२ अक. अग-अक'-अग' + कग')</p>
+<p>४ छको, छन = ज्याइव । अथ कोऽपि राशिः स्वयूलवर्गसमो भवतीति । &lt;math display="block"&gt;left{ left( Im mathfrak{T} + Im mathfrak{T} right)^{2} - mathfrak{T} mathfrak{T}^{2} right} stackrel{text{Indira Gandhi National}}{cdot left{ mathfrak{T} + mathfrak{T} + mathfrak{T} + mathfrak{T} + mathfrak{T} + mathfrak{T} + mathfrak{T} + mathfrak{T} + mathfrak{T} + mathfrak{T} + mathfrak{T} + mathfrak{T} + mathfrak{T} + mathfrak{T} + mathfrak{T} + mathfrak{T} + mathfrak{T} + mathfrak{T} + mathfrak{T} + mathfrak{T}</p>
+<p>४ अक'. अग' ततः पुनरपि वर्गान्तरस्य योगान्तरघातसमत्वात् । (अक + अग + कग). (अक + अग-कग) ×</p>
+<p>४ श्रक' आग'</p>
+<p>(कग + अक-अग) (कग + अग-अक) = ज्याश्च । अथ यदि, अक+ अग + कग=यो=२ योद, तदा सर्वत्रोत्थापनेन २ योद. २ ( योड-कग ). २ ( योद-अग ). २ (योद-अक) =ज्याअ</p>
+<p>४ अर्क, अग'</p>
+<p>. योद. (योद-कग). ४ (योद-छग). (योद-छक) = ज्याझ',इक°. छग°</p>
+<p>ततोऽस्य सूलं अज्या, स्यादिति जातम् ।</p>
+<p>२ 🗸 योद. ( योद-कग ) ( योद-छग ). ( योद-छक )=ज्याझ</p>
+<p>ञक. जग अथ पूर्व ज्यात्र. श्रक. श्रग =त्रिभुजफलं, इति सिद्धमत उत्थापनेन तुल्यगु खहरनाशाः √योद. ( योद-कग ).( योद-ञ्रग ).( योद-ञ्रक ) = त्रिभुफ. अत उपपन्नं “सर्वदोर्युतिदलं चतुःस्थित” मित्यादि, स्पष्टमेवमुदितं त्रिवाहुके” इत्यन्तं त्रिभुजफलानयनम् ॥</p>
+<p>अत्र लम्बगुणं सूस्यर्धं फलं भवतोति विलोमेन सूम्यर्धभक्तं फलं लम्बो भचितुमईतीत्यतः पूर्वफलं द्वाभ्यां गुणितं भूम्या भक्तं लम्बो भवितुमईति। एतेन 'त्रिभुजे समस्तदोर्युतिदलं चतुः स्थं भुजैः क्रमाद्र- हितम् । तद्वधमूलादिझाङ्रम्या लब्धं भवेलम्बः । इति, संशोधकोको लम्वानयनप्रकार उपपद्यत इति ॥</p>
+<p>अथ चतुर्भुजफलानयनं प्रदर्श्यते । तत्र कल्प्यते झ उ इ क, चतुर्भुजं यत्र अउ, उइ, इक, कन्र, मुजाः। अइ, उक, कर्णौ। तदा अउक, इउक, त्रिभुजयोः फलयोगः खलु, अ उ इ क, चतुर्भुजफलमिति ताव द्तिरोहितमेव । परंच मुजमध्यगता जीवा चुएएगा दोब्गोवधेन सा, इत्यादिपूर्वप्रदर्शितत्रिभुजफलानयन- स्त्रेण उद्यक कोणज्या उद्य, अक, भुजाभ्यां गुणिता द्विभका उन्नक, त्रिभुजफलं स्यादेवमपरत्रापि। तत्र यदि उश्रक कोणः = अ, तथा च, उइक, कोणः = इ, तदा अज्या. उञ्च. ग्रक</p>
+<p>= उद्यक, त्रिभुजफलम्, तथा इज्या. उइ. इक = उ इ क, त्रिभुजफलम् । एतयोर्यांगेन च आज्या. उग्र. श्रक + इज्या. उइ. इक= चतुर्भुजफलं, परन्तु</p>
+<p>"मुजवर्गयुतिर्भूमिवगीना मुजघातहत्।</p>
+<p>दलिता त्रिभुजस्यास्रकोटिज्या, भुजसंयुती” इति विशेषोकस्त्रेग</p>
+<p>ाः त्रिभुजद्वये अक3 + अउ3 - उक3 = अकोज्याः२ अक. अउ ैइउ+ इक'-उक' = इकांज्या,२ इउ. इक ग्रतः १ + अकोज्या = १ + अक* + अउ* - उक२ अक. अउ.</p>
+<p>२ झक. झउ + झकर + झउ°-उक°</p>
+<p>२ ग्रक. ग्रउ</p>
+<p>२ द्यक. अउ</p>
+<p>पवं च, १ + इकोज्या = frac{( underline{s} + underline{s} + underline{s} + underline{s})^2 - 3 overline{a}^2}{2 underline{s} - 3 underline{s} + underline{s} + 3 underline{s} + 3 underline{s} + 3 underline{s} + 3 underline{s} + 3 underline{s} + 3 underline{s} + 3 underline{s} + 3 underline{s} + 3 underline{s} + 3 underline{s} + 3 underline{s} + 3 underline{s} + 3 underline{s} + 3 underline{s} +</p>
+<p>तथा १- इकोज्या = उक२-( इउ-इक )२......(घ)</p>
+<p>1 2 इउ. इक</p>
+<p>ततः (क) अस्मात्</p>
+<p>( श्रक + अउ)2-२ अक. अउ.( १ + अकोज्या ) = उक2, तथा</p>
+<p>(घ) अस्मात् (१-इकोज्या). २ इउ. इक + (इउ-इक) = उक? । ततः पुनरनयोः समीकरणात् , (श्रक + श्रउ) ?-(इउ-इक) ? =(१-इकोज्या). २ इउ. इक + २ अक. अउ. (१ + अकोज्या), ततः (१-इकेाज्या). इउ. इंदक + झक. अउ.</p>
+<p>(श्रक + श्रउ)२-(इउ-इक)२</p>
+<p>अत्र प्रथमपत्ते रूपकोटिज्ययोरन्तरार्धं दलज्यावर्गसमं योगार्धं च. दलकोटिज्यावर्गसमं त्रिकोण्मितिचतुर्विशप्रक्रमेण सिध्यति । द्वितीयपचे च वर्गान्तरस्य योगान्तरघातसमत्वात् । तथा कृते पूर्व. दर्शितत्रिभुजफलानयनवत् सकलभुजयोगार्धं यदि योद, इति कल्प्यते तदोत्थापनेन पूर्वसमीकरणमेतादृशं स्यात्, इद्याः इड. इक + अक. भ्र. अद्कोज्या = ( योद-इउ). ( योद-इक ) ..... (च) । पवमेव, ( ख ), (ग), आभ्यां समीकरखेन जातं, इद्कोज्यां. इड. इक + अक. अड. अद्ज्या° = (योद्-अड) (योद्-अक) ······(छ), ततः (च), (छ),</p>
+<p>अदकोज्याः. इउ. इक. श्रक. श्रउ + अदज्याः. इदज्याः. इउ. इक. श्रक.</p>
+<p>अउ + अरज्या. अरकोज्या. अक. अउ. = (योद-इउ). (योद-इक)</p>
+<p>(योद-अउ). (योद-अक), ततः पूर्वपत्ते, २ अद्या. अर्कोज्या. इदज्या.</p>
+<p>इदकोज्या. इउ. इक. श्रक. श्रउ, इति धनमृणुंच. विधाय. यथासंभव</p>
+<p>मूलं गृदोत्वा वगचिह्ने न्यस्ते जातम्. (इद्ज्या. इद्कोज्या. इउ. इक +</p>
+<p>अदज्या. अहकोज्या. अक. अड) + इड. इक. अक. अड. (इदकोज्या.</p>
+<p>अदकोज्या-ग्रदज्या. इदज्या) = (योद-इउ). (योद-इक). (योद-</p>
+<p>अउ). ( योद-अक) अध त्रिकोणमित्या ज्याकोटिज्याधातो द्विगुणो द्विगुएकोएज्या स्यादतः केवलज्याकोटिज्याघातो द्विगुएकोएज्याध भवितुमईति । तथा कयोरपि ज्यावातानकोटिज्याघातो योगकोटि- ज्येति सर्वं स्कुटमेव तद्विदामत उत्थापनेन पूर्वपत्तमेतादशं</p>
+<p>(इज्या. इउ. इक + अज्या. अक. अउ) + इउ. इक. अक. अउ. इद अद्योकोज्या । अथ यैव दलयोगकोटि- ज्या सैव योगदलकोटिज्येत्यतः।</p>
+<p>(इज्या. इउ. इक + अज्या. अक. अउ.)</p>
+<p>+ इ.उ. इक. अक. अउ. इअयोदकोज्या</p>
+<p>= (योद-इउ). (योद-इक). (योद-अउ). (योद-अक)</p>
+<p>अत्र पूर्वपत्रे कोष्ठान्तर्गतपदार्थः पूर्वदर्शितचतुर्भुजफलसमोस्त्यतः फ + इउ. इक. अक. अउ. इत्रयोदकोज्या = (योद-इउ). (योद-इक). (योद-अउ). (योद-श्रक),।ततः समशोधनं विधाय पत्तयोम् लग्रहणेन. √(याद-इउ)(याद-इक)(याद्-झउ)(याद-झक)-सुधा.इझयादकोज्या</p>
+<p>= फ अथ संज्ञाकल्पनावशाजातम्।</p>
+<p>√अन्य-आग्र= फ। पतेन “कोख्योरभिमुखस्थयोर्युतेःखरहको टिगुणवर्गसंगुणा' इत्यादिवियमचतुर्भुजफलानयनं श्रीनोलाम्बरीय- मुपपद्यते ।</p>
+<p>अ 1 यदि उक्तचतुर्मुजं वृत्तान्तर्गतं तदा इ, अ, कोएयौयोंगस्य- रेखागणिततृतं याध्यायांवशतिचेत्रेण समकोणद्वयसमत्वात्तद्लकोटि- ज्या ग्रःयसभा अत एव आधमानं ग्रःयसमं स्यातेन √अन्य = फ, चतुर्भुजफन्नानयनं च वृत्तान्तर्गतएरमित्युपपद्यते । अत पवान्यस्था "अस्फुटफलं चतुर्भुजे" इति कथनं युक्तमेव ।</p>
+<p>अथ वृत्तान्तगतचतुर्भुजे फलस्यान्यमूलेन समत्वदर्शनात्तदन्यथा च आद्योनान्यमूलेन समत्वाद्वुतान्तर्गतस्य फलं महत्तममिति स्पष्ट- मेव तडिदामिति।</p>
+<p>अथवा बुतान्तर्गत वतुर्भु जफलानयनवासना ।</p>
+<p>F1871736品学习</p>
+<p>तत्र पूर्वरिजया. इउ. इक + ग्रज्या. ग्रउ. ग्रकभाषा हो जिल्हा हो है। इति सिद्धम्।</p>
+<p>अथ प्रकृते अ + इ = १८० अतः, अ = १८०-इ, ततः अज्या = इज्या, त्रिकोणमित्या कोण्ज्यायास्तद्वीनसमकोण्द्रयस्य ज्यया तुल्य त्वात् ।</p>
+<p>अतः ( इउ. इक + अउ. अक). इज्या = फ.</p>
+<p>अथ इउक, त्रिभुजे पूर्वोक्तत्रिको शमितिसिद्धान्तेन । इउ + इक - उक = इकोज्या, एवं अउक, त्रिभुजे त्र २०. २नअउ° + अक° - उक° = अकोज्या, अत्रिकीभ्यां उक, इत्यस्य माने</p>
+<p>२ अउ. अक विज्ञाय तयोः इकांटिज्यायाः ज्ञयगतया अकोटिज्यया तुल्यत्वात् समीकर रोन।</p>
+<p>&lt;math display="block"&gt;frac{frac{23^{2}+23^{2}-33}{2}-33}{2(23.23+32)}=23</p>
+<p>12114年1月2 ततः कोटिज्यायुतोन रूपघातस्य ज्यावगंसमत्वात् पूर्वौकत्रिभुज- फलानयनोक्तरीतिवत् यदि सर्वभुजयोगार्धं योद, इति कल्प्यते तदा. त्रिभुजकोगज्यावत्। √(याद-इउ). (याद-इक). (याद ग्रउ). (योद-अक)×२ = इज्या</p>
+<p>इउ. इक+ अउ. अक</p>
+<p>ततोनन्तरोक्तफलसक्षे इज्याया उत्यापनेन तुल्यधनर्शनाशाच जातं चतुभुजफलम्।</p>
+<p>√(योद-इउ). (योद-इक). (योद-अउ). (योद-अक)=फ. अत उपपन्नं यथोक्तं “सर्वदोर्युतिद्लं” इत्यादि चतुर्भुजफलानयनम् ।</p>
+<p>अत्र चतुर्भुजे हि एकान्तरको खावाकम्य, इत्यादिना प्रन्थकारोक्ते- नैव युकिः स्पष्टेति प्रपञ्चेनालम् ।</p>
+<p>लम्बयोः कर्णयोरिति ।</p>
+<p>अत्र चतुर्भुजभुजचतुष्टयस्य याथातथ्येऽपि ‘देष्वेव बाहूष्वपरौ च कर्णों” इत्यादिना पूर्वोक्तेन लम्बयोः कर्णयोश्चानियतत्वं ततश्च न्नेत्रफलस्याप्यनियतत्वं भवितुमईत्यतः कर्ण्योर्लम्बयोर्वा अनिर्देरो केवलभुजवशात्वेत्रस्यानियतत्वान्नियतफलानयनप्रश्नः</p>
+<p>सर्वथाऽसंगत पवेति सुष्ठूक्तं लम्बयोः कर्णयोर्वापीत्यादि ।</p>
+<p>अथ चतुर्भुजे कोणयोनिंदेंशे चतुर्भुजस्य सितेर्नियतत्वात्कर्णत- म्बफलानां च नियतत्वात् 'लम्बयोः कोणयोर्वापि' इत्यादिविशेषोकसूत्रं युक्तियुतमेवेति ।</p>
+<p>, इष्टा श्रुतिस्तुन्यचतुर्भु जस्येति ।</p>
+<p>अत्र समचतुर्भु जस्य समान्वरस्यातिरोहितत्वात्समान्तर चतुर्भु जे च रेखागणितेन सवभुजवर्गथोगस्य कर्णवर्गयोगसमत्वात् सम वतुर्भुज- भुजवर्गश्चतुर्गुणः कर्णवर्गयोगसमः सेस्हयति। वा समचतुर्भुजे कर्णुयो मिथो लम्बरूपत्वस्यार्थकारित्वस्य चातिरोहितत्वात्कर्णार्धयोवगयो- गश्चतुर्भुजभुजवगंसमो भवितुमईतीति रेखागणितविदां तावदति- रोहितमेव । अत एव चतुर्गुणभुजवर्गादेककर्णवर्गविशोधनेनापरकर्ण- वर्गोवशिष्यते तन्मूलं च द्वितोयकर्णंः स्यादित्युपपन्नं 'मूल द्वितोयश्र- वणप्रमाग्' मित्यन्तम् । अथ पूर्वप्रदर्शितयुत्तया कर्णयोर्मिथो लम्बरूप- त्वात् एककण्ममावपरकर्णाधंस्य लम्बत्वात् 'लम्बगुणं सूम्यधं, मि- त्यादिना कर्णार्धयोहतिः कर्णैकपार्श्वस्थत्रिभुजफलं स्यात्. कर्णपार्श्वद्व यगतत्रिभुजयोश्च समत्वात्तरफलं द्विगुणं समस्तचतुर्भुं जफलं भवितुम- हंतीति स्क "अतुल्यकणाभिहतिद्विभका फलं स्कुट तुल्यचतुभुं जे स्यादिति । अत्र समचतुर्भु जे । कर्णयोः समत्वं वर्गदोत्रत्वात्त स्य च फलानयनस्य च वद्यमाखत्वादतुल्यकर्णोपादानं युक्तियुतमेवेतिः वर्गद्वेत्रे आयते च विभागोक्तयोः काटिभुजयोः प्रत्येकविभागविन्दो- मु जकोटिसमान्तररेखाकरखेन मुजकोटिघाततुल्या समकोष्टमितिरुप- पद्यत इति प्रसिद्धमेव चेत्रविदाम् । अतः सुष्ठूकं “समश्रुतौ तुल्यचतु- भुंजे च तथाऽऽयते तद्धजकोटिघात” इति ।</p>
+<p>अथ समचतुभूज फलानयनम्।</p>
+<p>तत्र कल्प्यते अकग च, समलम्बचतुभूज अक, भूमिः गच, मुखं अच, कग भुजो चप, गव, समलम्बी तदा त्रिभुजफलानयनयु- क्तयात्रपच,त्रिभुजफलम् = श्रप. चप पर्व वकग, त्रिभुजफलम् = कव. गव = कव. चप२ २ २ तथाऽऽयतत्तेत्रफलानयनयुत्त्या ,चपवग,श्रायतत्तेत्रफलम् = चप. चग, ततः सर्वयोगे केते जातम् अप. चप + कव. चप + २ चप. चग</p>
+<p>चप. ( ग्रप + कव + २ चग ) = समलंचक = &lt;math display="block"&gt;=frac{= exists u. (3u + aa + ua + = u)}{2} = 3a; = frac{= u. (3a + = u)}{2} = समलंचफ। श्रत उपपन्नं लम्बेन निघ्नं कुमुखेक्यखएडभिति । ज्ञातेःवलम्ब इति ।</p>
+<p>सुत्रमिदं सुचनारूपमित्यतः स्पष्टमेवेति ।</p>
+<p>चतुर्भुजान्तस्त्रिञ्चज इति ।</p>
+<p>अत्र चतुर्भुजे कर्णरेखाबन्धनेन कर्ण एको भुजश्चतुर्भुजभुजा द्रितीयभुजस्तथा चतुर्भुजभूमिर्भूमिरिति यत्रिभुजमुत्पद्यते तत्र लम्ब- अतुर्भुजलम्ब एव भवितुमईतीति सबं चेत्रविदामतिरोहितमेवेति सुष्ठूकं चतुर्भुजान्तस्त्रिभुजेऽवलम्ब, इत्यादि ।</p>
+<p>यल्नम्बलम्बेति ।</p>
+<p>श्रत्र लम्बाश्रितवाहोः कर्णरूपत्वाल्लम्बस्य च कोटिरूपत्वात्तयोर्ष- र्गान्तरपदमाबाधारूपो भुजो भवितुमईतीति कि चित्रम् । ततस्तदू- नमूमिरूपा द्वितीयावाधा अुजो लम्वः कोटिस्तत्र चतुर्भुजकर्णः कर्णु इति चेत्रमात्रेण स्पष्टम् । अतस्तत्कत्योयोंगपदमित्यादिना कर्णानय- नवासना स्पष्टैवेत्युपपन्नं यथोकम् ।</p>
+<p>इष्टोत्रकर्ण इति ।</p>
+<p>अत्र अकगच, चतु- भुजं तत्र झग, कल्पित- कर्याः। ततः झ ग च, त्रि. भूजे अप, पग आवाधे चप, लम्बश्च साध्यः। द्यं अक ग, त्रिभुजे अव, वग, आबाधे कव, लम्ब म साध्यः । ततः कव, अन लम्बस्य स्वमार्गं वर्धनेन च बिन्दोः कल्पितकर्णस्य समान्तरा चम, रेखाकरणेन यत् कचम, जात्यत्रिभुजं तत्र कम, लम्बयोगः कोटिः पव, आबाधान्तरतुल्या- चम, रेखा मुजस्तथा कच, द्वितीयकर्णश्च कर्णं इत्यतस्तत्कृत्योयोंग- पदं कर्णं इत्यादिना द्वितीयकर्णानयनवासना सुस्पष्टैवेत्युपपन्नं बथोक्तम्।</p>
+<p>कणाश्रितस्वल्पभुजेक्यमिति ।</p>
+<p>अत्र कर्णाश्रितभुजद्वयसम्बंधेन कर्णरेखाधारोपरि यच्चिभुजं तत्र रेलागणितप्रथमाध्यायस्य विंशतित्तेत्रेण अजद्वययोगस्तृतीयाद्धिक इत्यतः कर्णाश्रितस्वल्पभुजद्वययोगात् कर्णमानमल्पमेव । एवं तद्- न्यकर्णाश्रितस्वल्पभुजैक्यस्य तदन्यकर्णरूपत्वे चतुर्भुजस्य त्रिभुजा- कारत्वात्प्रथमकर्णमानं परमाल्पं। तत्र च तदन्य कर्णाश्रितस्वल्पभुजैकय- रूपभूमी इतरभुजै क्या लम्बकर खेन लम्बाबाधा- ज्ञानं त्रिभुजे</p>
+<p>भुजयो रित्यादिना स्पष्टम् । तत पकदिकावाधा भुजान्तरं भुजो लम्बः कोटिस्तद्वर्गयोगपदं परमाल्पकर्शमानम् ।</p>
+<p>যথাগে कस्यापि अकचग, चतुर्भुजस्य चक, कर्णाश्रितस्वल्पमुजयोयोंगरूपे कग, भूमाने सति अच, परमाल्पकर्णमानं भवितुमईति । तत्र अप, लम्बः कोटिः पच, मुजः, श्रच, कर्णं इति। अतपच 'तदन्यकर्णंत्रिभुजेऽत्र भूस्थे भुजावधे ये विषमैककोणात् । तद्भेदबाही च विलम्बकोटी कर्णः स्वकीयोऽतिलघुर्मतो मे, इति कमलाकरभट्टस्तत्वविवेके । अतश्च तद्न्यलम्बादिति भास्करीयपाठोऽसङ्गतस्तद्न्यकर्णादिति पाठश्च।सङ्गत इत्यादि सर्वमतिराहितमेवेत्युपपन्नं यथोक्तम् ।</p>
+<p>ज्यस्ते तु कर्णोभयत इति ।</p>
+<p>अत्र कर्णोभयगतत्रिभुजयोयोंगस्य चतुर्भुजसमत्वाद्वासनः स्पष्टे- वेति अपञ्चेनालम् । समानलम्बस्येति</p>
+<p>श्रत्र</p>
+<p>श्वकगच, समलम्बचतुर्भुजे पच गव, समलम्बी अग, कच, कणौं, चग, मुखं अक, भूमिः अच, वृहद्भुजः गक, लघु- भुजः । श्रथ समलम्बचतुर्भुजे भूमिमुखयोः समान्तरत्वं रेखागणित विद्ामतिरोहितमेव । ततः गक, समान्तरा च, बिन्दोः चम, रेखा कार्या तदा चम = गक, चग = मक, इतिस्पच्टमेव। ततः अमच, त्रिभुजे अच, चम, चतुर्भुजभुजावेव भुजौ अम, मुखोनभूमिश्च भूमिरिति । त्रिभुजे।यत् चप, लम्बमानं तदेव चतुर्भुजलम्बमाममिति । अथच चपम, गवक, त्रिभुजयोः समत्वस्य रेखागणितविदामतिरोद्दितत्वात् पम = वक । ततः पम, पत्र, त्राबाधाभ्यां पृथक् पृथक् हीनचतुरस- भूमेभुं ज कपत्वाल स्वस्य च कोटिकपत्वात् चतुर्भु जकर्णस्य च कर्णक- पत्वादावाधयोनेत्यादिना कर्णानयनवासना सुप्रसिद्धैवेति किले- खेनेति । अथ अचम, त्रिभुजे मअ, मच, भुजयोयाँगः चअ, भ्जादधिकः (रे. अ. १ चे. २०) वा मअ, कग, मुजययोंगः चझ, मुजाद्धिकः। ततः पत्तयोः मक, चग, रेखयोः समयोः कमेण योगेन न्यूनाधिकत्वस्य तथात्वात् अक, कग भमिलघुभुजयोंगः अच, चग, वृहद्भज- मुखयोगादधिक इति खर्द रेखागणितज्ञानां सुस्पण्टमिति सुष्ठ्कं “समानलम्वे लघुदोः कुयोगा” दित्यादि ।</p>
+<p>कर्णाश्रितभ्रज्यातैक्यमिति ।</p>
+<p>अत्र आकागाचा, वृत्ता- न्तर्गतं चतुर्भुजंयत्र आका = अ, कागा = क, गाचा = ग, चात्रा=च, ग्रागा=प, काचा =ब, ततः "भुजवगयुति- भूमिवर्गोना भुजघातहत्। द्लिता त्रिभुजस्यास्रकोटि- ज्या भुजसंयुती, इति सरल- त्रिको गमितिसुत्रेण आचा- का, त्रिभुजे आ-</p>
+<p>=कोज्यात्रा, एवं काचागा,</p>
+<p>ब.च.२ त्रिभुजे कैं+ग'-व' = कोज्यागा, परंच वृत्तान्तर्गतचतुर्भुजे संमुखकोणयोर्योगस्य समकोणद्वयसमत्वात् त्रिकोणमित्यां च कोण- कोटिज्या तद्वीनसमकोण् द्वयस्य कोटिज्यया ऋणुगतया तुल्या भव- तीति धनर्णपत्तयोः साम्यकरणेन श्छेदगमेन जातम्-</p>
+<p>अ.'क.ग+च' क. ग-व'क. ग=व' अ. च-क'. अ. च-ग'अ.च.</p>
+<p>ततः पत्तानयनेन, अ क. ग + च क. ग + क'. अ. च + ग' अ. च =</p>
+<p>व.' अ. च + व' क. ग, ततस्तुल्य गुणकपृथकर खेन जातं स्वरूपं ग्र. क. (ग्र. ग+क. च)+च. ग. (ग्र. ग+क. च)=</p>
+<p>व' (अ. च + क. ग) = (अ. क + च. ग). (अ. ग + क. च) अतः (ग्र. क+च. ग) (ग्र. ग+क. च)</p>
+<p>= व'. एवमेवापरकर्णनिष्ठत्रि-</p>
+<p>ञ. च + क. ग मुजद्वयेऽपि कर ऐन जातम त्र. च + क. ग). ( अ. ग + क. च)</p>
+<p>प', अनयोः पदे कर्णावि-</p>
+<p>ञ. क+च. ग परमित्यपि तद्विदामतिरोहितमेवेति।</p>
+<p>110 0 . 1 16 399</p>
+<p>अभीष्टजात्यद्वयबाहुकोटय इति । कारल कार</p>
+<p>अत्र 'जात्यद्वयकोटिमुजाः परस्परं श्रुतिहता सुजा विषमे, इति ब्रह्मगुप्तोक्तविषमचतुर्भुजे कर्णानयनं लघुप्रकारेण दर्शयति । तत्र रेखागणितषष्ठाध्यायेन जात्यभुजकोटिकर्णानां केनापि गुणने---</p>
+<p>यज्ञात्यं तत्यूर्वजात्यसजातीयमिति प्रसिद्धम् । अतः भु, को, क, इति प्रथमभुजकोटिकर्णानां को', भुं, इति द्वितीयकोटिभुजाभ्यां. तथा भुं,, को, क, इति द्वितीयभुजकोटिकर्णानां।</p>
+<p>को, भु, इति प्रथमकोटिभुजाभ्यां गुणने कमेण चत्वारि जात्यानि । तत्र प्रथमत्तेत्रकोटेस्तृतीयकोटेः समत्वात् । प्रथमभुजस्य च चतुर्थं- कोटेः समत्वात् एवं द्वितीयकोटेस्तृतीयभुजसमत्वात्. द्वितीयभुजस्य च चतुर्थंभुजेन समत्वात्तुल्यस्य तुल्योपरिनिवेशनपूर्वकं जात्यचतुष्टय- योगेनैकं विषमचतुर्भुजं भवितुमईति। यत्र जात्यद्वयभुजकोटयः पर- स्परकर्णगुणा भुजास्तथा रेखागणितप्रथमाध्यायचतुर्दशत्तेत्रयुक्त्या प्रथमत्तेत्रकोटेद्विंतीयत्तेत्रभुजस्य च योग एकः कर्णस्तथा च द्वितीयत्तेत्र- कोटेः प्रथमचेत्रभुजस्य च योगोद्वितीयः कर्णं इति चेत्रप्रपञ्चनिषुणानां सुरपष्टमिति किं बहुना ।</p>
+<p>अत उपपन्नं 'अभीष- जात्यद्वयबाहुकोटय' इत्यादि यथोक्तम्।</p>
+<p>अत्र सर्वादिमजात्ययोः परस्परकर्णाभ्यां कोटिभुज- कर्णानां गुणनेन ये जात्ये तयोः कर्णघातरूपकर्णस्य तुल्यत्वात्कर्णोपरि कर्णस्य निवेशनपूर्वकं विरुद्धदिशि जात्ययोर्निवेशनेन यचतुर्भुजं तत्रापि मुजचतुष्टयं पूर्वो- क्तमेव एककर्णंश्च कर्णंघातसम इति तावद्तिरोहितमेव । तथा पूर्वो- कजात्यचतुष्टयकर्णांनां चतुर्भुजमुजैः साम्याद्भुजोपरिकर्णनिवेशनेन प्रथमद्वितीयजात्यद्वयसमावेशाद्वितीयकर्णुः पूर्वोक्तप्रथमकर्ण्तुल्य पव। पवं सति पार्श्वभुजब्यत्यासः प्रत्यच्चसिद्ध इत्युपपन्नं ‘झथ यदि ' पार्श्वमुजयोर्ब्यत्यय'मित्यादि द्वितीयकर्ण, इत्यन्तं फक्तिकोक्तम् ।</p>
+<p>अथ सूचीत्तेत्रस्य बासना ।</p>
+<p>अत्र अकगच, चतुर्भुजं अक, सूमिः गच, मुखं कग, एकसुजः अच, दितीयः। अन्यत्सवं चेत्रावलोकनेनेव स्पष्टम् । ततः कोटिकण्वर्गान्तर- पदस्य भुजसमत्वात् सन्ध्यानयनवासना स्पष्टा । अथ जात्यान्तर्गत- जात्ययोः साजात्यस्यातिरोहितत्वात् परपीठतुल्ये भुजे परलम्बतुल्या कोटिस्तरा ससन्धितुल्ये भुजे का तथा परपीठतुल्ये भुजे सकर्णतुल्यः कर्शस्तदा स्वसन्धितुल्ये भुजे क इत्यनुपाताभ्यां लम्बकर्शयोयोंगाद्धः- बरडसाधनवासनाऽपि स्पष्टैव । पुनश्चजात्यान्तर्गतजात्ययोः सा- जात्यात् पीठतुल्ये भुजे लम्बः कोटिस्तदा भूतुल्ये भुजे केत्यनुपातेन प्रथक् पृथक् भूमान्ताद्विदितलम्बस्य वर्धितकर्णस्य च योगाङूमान्ता- वधिलम्बमानं वंशाख्यं स्यात्तत्व कर्ण्योयोगाल्लम्वसाधनं 'वेग्वोर्वधे योगहतेऽवलम्ब, इत्यनेनैव स्पष्टम् । अत उक्तं लम्बी भूझी निजनिज- अपरभुजे यत्र लग्ना तसाद्रमी कृतो लम्बः प्रथमलम्बसमस्तथा तसा- देव कृता प्रथमभुजसमानान्तरा रेखा भूमौ यत्र लग्ना सा च प्रथम- भुजसमा तयोरन्तरं च भूमौ सन्धिसममिति तावत्यसिद्ममेव । अथ तन्नम्बमूलाट्द्रितीयभुजमूलावधि भूमौ समसंज्ञं कल्प्यं तज्हानं च जात्यान्तर्गतजात्ययोः साजात्यात् लम्बकोटौ सन्धिर्भुजस्तदा पर- लम्बकोटो क इत्यनुपातेन सुस्पष्टम् । अथ मुजसमान्तररेखामूमि- योगादन्यभुजमूलावधिःभूमौ समपरसन्ध्योयांगसमा हाराख्या भूमिः चतुर्भुजभुजौ च मुजी। तथा चतुर्भुजभूमिभूमिः स्वीभुजौ च मुजा वित्यनयोख्यस्रयोः साजात्यस्यातिरोहितत्वात् सजातीयत्रिभुजयोश्च लम्वावाधादोनामपि निष्पत्तिमानस्य साम्यात्रैराशिकेन सुच्या- साजात्यात् खसलम्बकोटौ स्वस्वभुजस्तदा सूचीलम्बकोटौ क रत्यनुपातेन सूचीभुजानयनमपि सुबोधमित्युपपन्नं 'लम्बहृतो निज- सन्धिरित्यादि भुजौ सृच्या, इत्यन्तं यथोक्तम् । एवं चेत्रचोदः प्राज्ञै- स्रैराशिकात्क्रयते, इति यदुक्तं तत् पदेपदेऽतिरोहितमिति किं बहुना ।</p>
+<p>व्यासे भनन्दाग्निहत इति ।</p>
+<p>अत्र वृत्तशतांशादिसुदमविभागस्य ज्या चापासन्ना भवतीति तावत्प्रसिद्धम् । अथच तत्रापि यथा यथा ब्यासार्धमानमधिकं तथा तथा वृत्तपरिधेरधिकत्वाच्छतांशादिसूदमावभागेऽतिसरतत्वाज्ज्या- चापयोरभेद्मपि गणितार्थं वक्तुं युज्यते ।</p>
+<p>श्रतो यत्संख्याकस्य विभागस्य ज्या साधिता तत्संख्यया सा गुणिता सती परिधिर्भवितुमईतीत्यपिप्रसिद्धमेव। अतोऽत्र कोटिमितं व्यासार्धं प्रकल्प्य तथा साधिते परिधिमानं ६२=३१=५३ एतावद्ध- षति । ततः कोटिद्वयव्यासे पतावत्परिधिमानं तदेष्टव्यासे किमिति &lt;math display="block"&gt;frac{xi 2 = 2xi = 43 times xi overline{sal}}{20000000} = overline{xi u}, overline{323} overline{sal} = overline{xi u}, overline{323} overline{sal} overline{sal} ६२=३२००० × इव्या = इप = ६२=३२ × इव्या = ३८२७ × इव्या२००००००० = ३८२७ × इव्या२०००० अतउपपन्नं व्यासे भनन्दाझिहते, इत्यादि सूच्मपरिध्यानयनम् ।</p>
+<p>श्रथ च पूर्वोक्तवास्तवपरिधिस्वरूपे।</p>
+<p>इर्ट्रेड्ड्ड्ड् अस्यासन्नमानानयनविधिना । र र र र र र र र र र र र र र र र र र र तत्रद्वितीयासन्नमानमुररीकृत्य भास्करोक्तं स्यूलपरिध्यानयनमुपप- धते । चतुर्थं मानं च परिगृह्य संशोधकोक्तं ।</p>
+<p>व्यासे पञ्चशराग्निजुश्णे दहनेशभाजिते परिधिः।</p>
+<p>आचार्य्योकात् सूचमात् परिधेरपि भवति सूचमतरः॥</p>
+<p>इति परिध्यानयनमुपपद्यते । अत्र हैइदेह, अस्य वास्तवभिन्नेन सहान्तरस्याधिकत्वात् हेर्डु, अस्य च वास्तवभिन्नेन सहान्तरस्या- ल्पत्वात्। सूचमत्ववासना स्पष्टैव गाणितिकानामित्यलं पत्तवितेने- त्यूपपन्नं सर्वम्।</p>
+<p>वृत्तत्तेत्र उति ।</p>
+<p>अथ वृत्तपरिधेस्तथा समाः स्दमविमागाः कार्या यथा वृत्तके- न्द्रात् प्रत्येकविभागविन्दी रेखाकर ऐन एकैकविभागरूपाधारो वृत्त- व्यासार्धकपौ च भुजाविति यानि त्रिभुजान्युत्पद्यन्ते तेषु आधार- स्यातिस् कमत्वात् त्रिभुजलम्बो वृत्तव्यासार्धसम एव भवेत् । एवं सति सर्वत्रिभुजयोगो वृत्तचेत्रफलं भवितुमईतीति प्रसिद्धमेव । तत्र यदि विभागमानं = पतदा लम्बगुणं भूम्यर्धमित्यादिना, त्रिभुजफलं = प. व्यादन x२ इदं न, अनेन गुणितं सर्वत्रिभुजफलं प, ब्याद. नज x २ =सर्वत्रिफ=द्यफ= प.ब्याद२ व</p>
+<p>श्रत उपपन्नं वृत्तत्तेत्रफलानयनम्।</p>
+<p>गोलपृष्ठफलानयने तु गोलमस्तके बिन्दुं कृत्वा ततो वृत्तपरगव- तिभागेन शारदिदस्त २२५ मितेन चापेन वृत्तमेकं दिगुणेन तेन द्वितीयं त्रिगुरोन तृतीयमेवं चतुर्विंशतिवृत्तानि कार्याणि तत्रान्तिम- वृत्तमानं गोलपरिधिमितं तद्यासार्धं च गोलत्रिज्या अतोऽनुपातेन वृत्तमानानि प. प्रज्यात्रि = प्रवृ, प. द्विज्यात्रि = द्विवृ, इत्यादीनि । अथ द्वयो- ईयोरासन्नवृत्तयोर्मध्ये पकैकं वलयाकारत्तेत्रं तत् फलं च लम्वगुणं- कुमुखयोगार्धमिति।</p>
+<p>प. प्रज्या. लं = प्रफ, प. ( प्रज्या + द्विज्या), = द्विफ,त्रि. २ त्रि. २ इत्यादि। सर्वयोगे गोलार्धपृष्ठफलम्। तत्र त्रिज्यारूपहरस्य सर्वत्र सम- त्वात् परिधिलम्बयोर्गुणयोश्च सदृशत्वात् प्रथमज्यार्धस्य तथा प्रथम- ज्याद्वितीयज्यायोगार्धस्य तथा द्वितीयज्यातृतीयज्यायोगार्धस्य एव- मित्यादेयोंगो जम्बपरिधिगुएस्त्रिज्याभक्तो गोलार्धपृष्ठफलमिति सि- तिरस्ति। श्रतस्तावत्तदेव योगमानं साध्यते तत्र के. केन्द्रं अक, प्रथमचापं अग, द्वितीयचापं च, दलबिन्दुः पवं द, इत्यपि दलबिन्दुः।</p>
+<p>दलकोटिज्याम्लात् ततो केत्र, रेखावधिलम्बरूपम- न्तरं प्रथमज्यार्धं तथा द्विती- यदलकोटिज्यामूलात् केन्न, रेखावधि प्रथमज्या द्वितीय- ज्ययोयोंगार्धमेवमग्रेऽपीति सर्वं चेत्रविदामतिरोहितम् अतः चेत्रसाजात्यात् दिगुग्रदत्तज्यायां प्रथमोत्कमज्या तदा दलको- टिज्यायां केति प्रथमज्यार्धं । तथा द्विगुणदत्तज्यायां प्रथमद्वितीयो- त्कमज्यान्तरं तदा दलकोटिज्यायां केति प्रथमद्वितीयज्यायोगार्धमेव- मग्रेऽपि यथा प्र उ. दकोज्या = प्रज्या तथाच तत्र्या, दकोज्या = प्रज्या + द्विज्या</p>
+<p>२ दज्या इत्यादि । ततः सर्वयोगे तु हरगुणयोः सर्वत्र समत्वात् सर्वोत्कमज्या- न्तरयोगस्य च त्रिज्यासमत्वाज्ञातम् त्रि. दकोज्या = योग । ततोऽयं योगो लम्बपरिधिगुगस्त्रिज्याभक्तो गोलार्धपृष्ठफलम् = त्रि. दकोज्या. प. लं. = दकोज्या. प, यतः पूर्वं लं = २ दज्या, इतिक- ल्पितम् । अत्र यथा यथा चापमानं स्दमं तथा तथा गोलार्धफलम- पि स्दमम्। श्रतो यदा दलचापं = ० तदाऽतिस्दमं स्यात् । परंच तदा दकोज्या = त्रि, अतः त्रि. प = गोलार्धपृक, नतः २ त्रि. प = गोलपृक = ब्या. प। अतः परिधिब्यासघातचतुर्थांशरूपं वृत्तफलं चतुर्गुणं परिधिव्यासघातरूपं गोलपृष्ठफलं भवितुमईतीति सुष्ठूकं जुग्खं वेदैरिति । अथ गोलघनफलानयने तु गोलकेन्द्राहोलपृष्ठफलाख्यसम- कोष्ठानां कोणविन्दुषु स्त्रप्रसारणेन रूपतुल्यवाहूनि व्यासार्धतुल्य- वेधानि स्चीचेत्राशि जायन्ते। सकलस्चीचेत्रफलयोगश्च मोलघनफल स्यात् । तत्र वद्यमाणखातव्यवहारोक्तयुक्त्वा नि. १ = स्तेफ । इदं गोलपृष्ठफलसंख्यया गुणितं सकलस्चीद्वेत्रफलयोगात्मकं घनफलमिति</p>
+<p><em>Scan pages 37–64 of the <a href="https://www.indianculture.gov.in/rare-books/title=व्यक्तवासना:_लीलावतीविवरणाम्/nid=2498866">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-10.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. श्रेढीब्यवहारः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. श्रेढीब्यवहारः
+</div>
+</div>
+</a>
+<a href="chapter-12.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. दोत्रव्यवहारः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. दोत्रव्यवहारः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

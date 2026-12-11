@@ -1,0 +1,554 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2547031-text/lesson-x.html">
+<link rel="prev" href="lesson-v.html">
+<link rel="next" href="../lib-ic-2547880-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. Lesson X - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-lesson-x" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. Lesson X
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">An Agricultural Primer (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="agricultural-primer.html" class="md-nav__link">
+<span class="md-ellipsis">
+AGRICULTURAL PRIMER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Lesson I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lesson-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Lesson V
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. Lesson X
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lesson-x.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. Lesson X
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-lesson-x" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 Lesson X
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-lesson-x" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 Lesson X
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-lesson-x">Chapter 3: Lesson X<a class="headerlink" href="#chapter-3-lesson-x" title="Permanent link">&para;</a></h1>
+<h2 id="31-lesson-x">3.1 Lesson X<a class="headerlink" href="#31-lesson-x" title="Permanent link">&para;</a></h2>
+<p>The three requisites for successful cultivation.</p>
+<p>(2) Plant-food. First Rore.—The solid elements needed by the plant must be present in the soil.</p>
+<p>Every one knows that there are very different kinds of soils, varying from the rich land, which can give two or even three good crops a year to the wear plain, which will hardly bear a single tuft of grass. Now rich land differs from waar in that it has all the elements required for plant-food in proper quantity, while the wear has only some of them.,</p>
+<p>A plant cannot do without any part of its usual food and cannot replace any missing part with something else. A man who has always lived on cakes of wheat-flour and mung pulse, flavoured with Lahori salt, will live almost as well on cakes of-millet, arhar, pulse, and Sambhar salt, if obliged todo so. Buta plant must have each of and all of the kinds of its proper food, or it cannot thrive. Rich land bears such good crops because all the necessary elements are in it and in their proper proportion. Those of which the plants want most are in greatest abundance; those of which the plants want but little are there but to a small amount. Now it must not be supposed that even reh is altogether useless. Plants want some reh, and no land could be extremely fertile which had not some reh in it; but plants require a very little reh, while in the usar plain<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">1</a></sup> on a reh plain is like a man who has nothing to eat but salt,</p>
+<p>Land may be fertile—that is to say, it may possess all the necessary elements, either niturally or it may have been made so by manuring ; but however fertile a field may be naturally, it gradually gives fess and less produce, unless it be occasionally manured. The plants eat up either all of some necessary thing, or at all events all that part of it which is in a fine enovgh state to be taken up by the roots ; and in this case the field must either be manured, or so well ploughed and dug that fresh portions of the necessary food-substances may be exposed to the atmosphere and may be made fine by the action of sun, wind, and rain. There are fields in the Ganges khddir which have for fifteen years borne alternate crops of sugarcane and rice without once having been manured ; but now they are beginning to show signs of poverty, and cultivators have to manure them to get the same magnificent crops.</p>
+<p>Thus it is by manure that a cultivator is able to feed his crops in giving them things which they want, but which are not in the soil, and by sufficient manure the most barren fields may be made fertile. Some old brick-fields near the city of Cawnpore were recently well dug and copiously manured with the refuse of municipal latrines buried in trenches. Before this was done the land would not have let for 8 annas an acre; now it has been leased at over Rs. 60 an acre..</p>
+<p>In Europe great attention has been paid to the pifferent kinds of manure, and for each kind of soil a manure has been discovered which supplies exactly the food-substances which is wanting in it. People actually send to America, across the Atlantic Ocean, and fetch in ships the dung of seabirds, which is found in great heaps by the seashore. The expense of bringing it is very great, and its price in Europe comes to over Rs. 4 a maund, but it is much used even at this high price.</p>
+<p>Now the following are the chief kinds of manure which are available in India, if people chose to use them : the dung of men and beasts, urine, sweepings, ashes, dead leaves, indigo refuse, green crops ploughed, in khdri earth or water, and powdered ones. Out of these, in ordinary villages only the four first-named are ever used, and those very scantily and with great iniprudence, In the cold weather and hot months cow-dung is all consumed in making fuel-cakes, and although this is a terrible waste of manure, yet in the scarcity of wood it cannot be helped. It is only in the rains that the cow-dung is stored up as, manure, and then the storing merely consists in heaping it in one corner of a yard, where it is soaked with the rain or scorched by the sun. This exposure to the sun and rain is bad, because some of the most valuable plant- feeding substances incow-dung are either soluble in water or liable to be evaporated off by the heat of the sun. Exposure to rain and sun therefore soon occusions the loss of these substances; the former drain off with the water that falls on the dung-heap, the latter fly off into the air; so that by the time the dung should be carried to the field, instead of being, as it might be, a most nourishing manure, it is a washed-out and dried-up mixture of comparatively little value. It known that the water of the village tanks is of more service to crops than ordinary canal or wel water, and this is because the tank water contains acertain amount of urine which has filtered down into it. The bitter salt in the water of some wells and in some soils is the product of urine which has been allowed to soak in the ground for a long time and has mixed with other substances and changed to this form.</p>
+<p>Wells in which there is tidri-water® (as water containing this bitter salt is called) nearly always occur close to the sites of old villages or near kheras, on which old villages formerly stood, where the ground has been soaked for a long time with the urine of both men and beasts. Good cultivators are well aware of the vulno of this Ahiériwater, and use it very extensively in tobacco cultivation. Often a white salt-like reh is seen to come out on old mud walls. If the earth of which the walls are, built was taken from an usar dain, then this white substance is probably reh itself ; but very often it is khdri if the earth of which the walls were built was dug from the village pond, into which a great deal of the urine always filters. In seme parts of India AAdri-earth as well as khdri-water is always used as a manure for tobacco.</p>
+<p>But of course the benefit gained from urine in this haphazard way is very small compared with what might be gzined if it were collected in a<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">2</a></sup> systematic manner. If in each stable or cowshed there were a vat in which the urine of horses and cattle was allowed to collect, and from which, after having been allowed to stand for a few days, it could bo carried out mixed with earth and spread on the land, the improvement which would be effected in the crops would be very marked.</p>
+<p>Ashes and house-sweepings are as a rule used as manure, being heaped on the manure-pile in the corner of the cattle-yard. Dead leaves anywhere near a village are nearly all swept up b the gram-parchers instead of being collected and stored, Even in the cotton-fields all the fallen leaves are swept up by the gram-parchers, and the ground is thus robbed of the manure which the plant itself leaves as some payment for the nourishment it has taken from the soil.</p>
+<p>Indigo refuse is one of the best manures, but it is only used by the wiser landholders, the imprudent ones burning it in their factory furnaces. It should always if possible be thrown on to the fields, and it is said that much land in the Aligarh district has become ruined by the landholders not doing this, but taking large crops of indigo off their fields with the help of the canal-water, without putting any manure back on to the land.</p>
+<p>Another way in which land is often manured in England is by raising a crop of peas and then not gathering the crop, but ploughing it into the ground while green. Plants belonging to the kinds which have long seed-pods, such as peas, gram, indigo, or hemp, take a great deal of nourishment from the air by their leaves and store itup. Wher they are ploughed into the ground and covered with earth, the soil gets the advantage of all this nourishment. Some Indian cultivators seem to be dimly aware of this and occasionally grow a crop of hemp in the rains, which is cut down and allowed to rot on the ground at the end of August and then ploughed in as manure. ‘bis practice is a most excellent one and cannot be too strongly recommended. The substance which plants of the ped kind extract from the air is the very one which many Indian soils need most sorely, and if the plants are ploughed in, this substance is of course ploughed in with them. The expense is small, being merely the cost of ploughing and sowing and the price of the seed; no rent can be charged against it since the fiel|, heing intended for a rabi crop, would otherwise have lain fallow during the kharff. To give you an idea of the advantage which results from green soiling, as it is termed, in this way the results of two experiments made on the Cawnpore Farm during the year 1880 are quoted. In one experiment a crop of hemp was ploughed in and in the other a crop of indigo. The field manured with hemp yielded seven maunds of wheat to the bigha, while a portion of it which had been left unnmanured onl yielded four maunds. The field manured wit indigo gave still more excellent results, yieldin 11 maunds to the bigha, while the wainanured portion only yielded 44 maunds. Thus we see that the expenditure of, at the most, Rs. 3-8-0 r bigha on a crop of hemp or indigo gave an increase in the outturn amounting in one case ta Rs, 6 and in the other to Rs. 13. Another most excellent manure {s the bones of cattle or horses finely ground or powderev- Bones, extraordinary though it may seem, contain a substance which is especially necessary for the grain of wheat, barley, maize, or indeed of any grain crop ; and one reason why certain soils yield crops with a great deal of bhusa, but very Tittle grain, is because they are deficient in this substance. The bones should be ground as fine as possible in the lever mill called dhekoli worked by three coolies, and the preparation of a maund of bone-dust in this way should not cost more than 12 annas, ‘The bone-dust should be mixed with earth and spread on the land at the rate of 24 maunds to the bigha, and under eerain circumstances will be found to add enormously to the produce. But since the plant-fuod contained in bones mixes with water very slowly, and until it is mixed with water the plant roots cannot absorb it, these good results must not be expected until after a year or eighteen months. Bone-dust when applied in this way to a crop of rice on the Cawnpore Farm increased the produce from 6 maunds to 8 maunds per bigha, and taking the increase in straw into account added Rs. 5 to the value to the outturn, Deducting Rs, 2 as the cost of the bone-dust, a net profit remains of</p>
+<p>The plant-food in bone-dust can be made to mix far more quickly with water if the bones be rotted in sulphuric acid. But this is an expensive process in India from the high cost of the acid, and is not therefore recommended. In England sulphuric acid is cheap, and bones are generally treated with it before being used as manure. The bones are ground and then gradually mixed with the acid in the proportion of two parts of bones to one part of acid, and are then left to stand for two or three days, when they are found to have become quite soft, like white paste, and to mix very readily with water. When applied to the land in this form they give far quicker results than ordinary Lone-dust.</p>
+<p>It must be remembered that these manures do not all supply the same plant-food ; some supply one substance which plants require and others another substance. The plant-fuod, for instance, yielded by crushed bone is of a totally different character from what yielded by dung, urine, green soiling or khdri water ; while the plant-food yielded by ashes of either dung or vegetable matter is also different from that yielded by bones or by any of the manures last mentioned. In applying manures, therefore, it must be carefully borne in mind that only that manure need be applied to the soil which affords the particular plant-foods in which that soil is deficient. For instance, the rich land of the Taréi abounds in the plant-foods contained in dung, urine, or green crops, and the application of any of these as manures will give little or no advantage. On the other hand it is generally deficient in the plant-food yielded by bunes or even lime, and therefore the application of ground bones or lime may give excellent results. The soil of the Dofb, on the cther hand, chiefly lacks the plant-food contained in dang, urine, green crops, and khdri water, and therefore it is these manures which are most advantageous. Another important fact about manures is that the application of any one plant-food only produces its full effect when there is a sufficient store of all other plant-foods in the soil. If, for instance, a soil is deficient in the plant-food which crushed bones contain and also in that contained by dung, the application of either of these manures separately will give but poor results compared with what may be obtained if both are applied together. On such land the use of crushed bones alone may give an increase of two maunds to the bjgha, while the use of dung alone may vive an increase of 4 maunds. But if both crushed bones and dung be applied together, the increase will not be 6 maunds, but 1U or 12. If, therefore, the application of any kind of manure to a field does not add much to the outturn, this may be due to two causes: either the soil is well supplied with the particular kind of plant-food yielded by the manure, or it is very deficient in gome other plant-food which must be also supplied before the manure can exert its full power. If, for instance, the application of two maunds of bone-dust to an acre of grounds adds but little to the outturn, it may be concluded that either the soil already contains the plant-food yielded by bones, or that it is greatly deficient in some other plant-food. Before deciding, therefore, that the bone-dust is useless, it will be well to apply some dung in company with it, or to manure the field by green soiling before the bones are applied. If after this the ase of bones still shows no benefit, then it may be finally concluded that they are not required by the soil. . We see, then, that not only Indian cultivators do not use properly the manures with which they are acquainted, but that there are many kinds of manure of the value of which they are quite ignorant and the use of which may be expected to add very largely to the produce of the land. The waste of cattle-urine and of bones is particularly objectionable, since they are the most valuable manures available to the ordinary cultivator, although he makes little or no use of them.</p>
+<p>Leeson XIT.</p>
+<p>The three requisites for successful cultivation.</p>
+<p>(2) Plant-food. Sxooxp Rore.—The elements wanted by the plant must be in very minute particles, so as to dissolve in water,</p>
+<p>WE have seen that a field in order to be fertile roust possess all the different elements required by the crop that is to be grown in it, and, moreover, must have them as nearly as possible in the proportion in which they are required. But since thie only way the plant can feed on these substances is through its root, it is further necessary that they should be in very fine minute particles, s0 as to dissolve in water and be absorbed from the soil with it. So long as they are in large hard blocks, they are practically as useless to the plant as if they were not there at all, A man might starve wita a cake in his hand if he were not allowed to eat it otherwise than by swallowing it whole.</p>
+<p>A great portion of the soil which covers the surface of all cultivable ground was once hard rock or stone, on which no plant could grow. A fertile soil often only differs from the hard rock from which it was formed in consisting of a vast number of separate particles insted of being one hard lump, and this difference of condition is sufficient to change a barren substance into one exe tremely fertile. The process by which soils are formed from rocks and stones is always going on. The hard rocks and stones on the earth are always being slowly reduced to fine powder or dust by the influence of the heat of the sun or great cold and rain. Large masses of rock are by these means slowly worn away or split up, and thus it is that on the most barren rocky hills, first a few small mosses or grasses spring up; these are succeeded by low shrubs, the roots of which can live in very shallow soil ; and lastly, sufficient soil is formed to grow fine trees or good crops of corn.</p>
+<p>The same forces which have created this soil out of hard rock continue to make it finer and finer by dividing its particles, if they are properly exposed to the air. The most powerful force in splitting up rocks is extreme cold. If a thin glass bott!e be filled with water and the water frozen to ice, the bottle will burst, since ice takes up more room than water. If, then, rocks be first saturated with rain and then frozen, they are split open in exactly the same way as the bottle. In India there is very seldom frost enough to cause this, and the two forces which do most in dividing up the masses of soil are the heat of the sun, which cracks them, and rain, which slowly melts them away. Since, then, the heat of the sun and the washing of rain are so advantageous to the svil, it is important that as much of the soil as possible should be exposed to them. As long as the ground is hard and caked either heat or rain can do but little, since only the upper surface is exposed to them. If, however, the ground be &amp;rst of all loosened by digging or ploughing, the heat and rain can penetrate deep into the ground and can do their work all through it instead of only at the top. Careful cultivators know this, and after the rabi crop has been cut give their fields a watering and plough them up, so that the hot winds ray blow over loose soil instead of a hard caked surface, and may therefore be better able to split up its particles.</p>
+<p>One of the principal uses of ploughing land is, then, to break up the soil into small fragments and render the plant-food which it contains availuble for absorption by the plant roots. Ploughing brings this about in two ways: in the first place by opening up the soil it enables the air and rain-water to circulate round the soil particles and produce their full effect in splitting them up into smaller pieces ; and in the second place it subdivides the soil particles itself by the cutting and grinding action of the plough. Floughing land enables the air and rain-water to break up the soil as well as breaking it up itself.</p>
+<p>Yn Europe the air and water split up the soil particles mainly by the action of frost, and the land is therefore ploughed up and exposed before the cold weather. But in India heat is the chief agent, and ploughing up for an * open fallow,” as it is termed, is most efficacious if performed before the hot weather. Crops of cotton, millets, and pulses are very much benefited if the, land be ‘HUNO Nd ONINENL-HLYVE AXYOdNMYSD JHL ploughed up two months before they are sown and allowed to lie fallow during the hot months of May and June. A fine subdivision of the soil is even more necessary for rabi than for kharif crops, and hence it is very important that the ploughing up of land for rabi crops should commence as soon aa possible after the kharff crops have been sown. It is evident that, when land is thus ploughed up to be exposed to the action of air and rain-water, it is important that as much soil should be exposed as possible ; or, in other words, that the ploughing should be a deep and not a shallow one. Deep ploughing is only possible with the native plough by driving it over the land a great number of times. This is actually done in the case of rabi crops, fields being often ploughed and replonghed as often as 12 or 15 times during the months of July, Angust, September, and October.</p>
+<p>But there is seldom sufficient time to allow of this being done for khartf crops, since it is necessary that many of them be sown as soon after the rains as possible. It is plain, therefore, that an implement which would do in one ploughing what the native plough does in 12 ploughings would be a great benefit to the country. The earth-turning plough, such as is now used in all European countries, is just such an implement. A picture of the kind which appears best suited to India is given on the opposite page. You will see that the body of this plough consists of a flat broad share which cuts the soil 5 inches below the surface and a curved breast which turns the slice of earth cut by the share right over: so that the earth which was 5 inches beneath the surface comes uppermost, and the whole soil to that depth is quite loose. The Indian plough does not turn over the svil at all, but merely scrapes a little trench in it. The earth which was at the surface remains on the top, merely being pushed up on each side of the share, and the furrow, which may be 24 inches broad at the top, dwindles into a point at the bottom, since the share is pointed. It may be said, then, that the Indian plough only moves the soil to the depth of 24 inches, since below that depth the furrows are quite narrow ; and though at the surface their edges may touch one another, yet the bottoms are wide apart, unless the field is ploughed over and over again 8 or 10 times, instead of once only, as is the practice in Europe ; but even then soil is not turned over at all, The European plough, then, is of great advantage, since it loosens so much more soil and exposes it so much more effectually to the heat and rain. But besides this it brings up to the surface new soil, the elements of which have not been consumed by crops, and thus a single ploughing with a European plough is often equal to manuring a field.</p>
+<p>Its good effects, however, are sometimes not seen for two or three years, since the new svil needs some exposure to heat and rain before it can yield gocd crops.</p>
+<p>e see, therefore, that if a field contains the substances which plants require, the best thing we can do is to expose these substances as much as possible to the influences of heat and rain, and we do this best by keeping the soil aa loose as possible to as great a depth as we can. Whenever the land lies fallow or without a crop, as is nearly always the case in April and May, it is always advisable to water and plough it, so that the hot winds of these months may find the soil open and may be able more thoroughly to split up and crumble it. There is no doubt that in some cases deep ploughing may do harm—namely, in fields where the natue ral soil is actually bad, and the good soil is only a crust two or three inches deep, the result of constant surface manuring. Deep ploughing brings the natural soil of the field to the surface and buries the upper crust with the manure it contains.</p>
+<p>The real benefit which, a8 a rule, results from deep ploughing is proved by the fact that gardeners who wish to raise very heavy crops on @ small area always dig up the soil with mattocks to the depth of six or eight inches. This is very expensive if it has to be done by hired labour; but the effect of the English plough is very much the same as this, and its share digs up and turns over the earth very much as a mattock does.</p>
+<p>We have seen therefore that for the purpose of exposing the soil to the action of air and rain the soil-turning plough is far superior to the native plough of the country. Ploughing, however, is meant to break up the soil itself as well as allow the air and rain to do so, and for this purpose repeated ploughings with the native plough is robably as good a process as can well be devised. Bat here again a great saving of time and trouble may be effected by using the earth-turning plough, If the ground be first of all once ploughed up with it and then run over twice or three times with the native plough, the soil will be as finely powdered as if the native plough had been used 12 or 15 times.</p>
+<p>Lesson XIII.</p>
+<p>The three requisites for successful cultivation.</p>
+<p>(2) Plant-food. Tuizp Rurz.—There must be water to dissolve the particles of the necessary food substances. ‘Warsr is necessary to plants for two reasons in the jirst place a very large portion of the plant is actually made up of water; and in the second place the roots can only absorb the food substances contained in the soil when they are dissolved in water. Thus water is needed by a plant on its own acconnt as well as on account of the substances it contains,</p>
+<p>It is at first difficult to believe how so large a part of ordinary plants consists of water which under great heat may be driven off in the form of steam. Nearly four-fifths of the weight of green wheat, first beginning to flower, consists of water. Nine-tenths of the weight of a cabbage is due to the water it contains ; while even the dr straw of wheat and barley contains nearly one-sixt of its weight of water. This is discovered by first of all weighing some of the plant just as it is when reaped or gathored, then drying it in reat heat and weighing it again. The great eat drives the water off, and the difference of weight shows the amount of water which was contained. But water is equally important to plants as a carrier of the sybstances on which they feed, and which, unless dissolved in water could not be taken up by the roots at all. Tha water carries these substances up the stem into the leaves, where they are digested, and the surplus water being evaporated cff, the remainder finds its way into the different parts of the plant which needs nourishment.</p>
+<p>We thus see that the importance which cultivators attach to water is not exaggerated, for it is donbly necessary to plants. It often makes up itself nine-tenths of their weight, and without it a great part of the remaining one-tenth could never be taken up from the soil.</p>
+<p>In Europe, asa rule, the rainfall is sufficient irrigation for the fields, and cultivators are not put to the trouble and expense of watering like the cultivators of this country. This is all the “more curious because the amcant of rain which falls during a year in many parts of England is nearly exactly the same as that which falls’ in many parts of India (80 inches) ; yet in England this amount is found gufficient, while in India it requires to be supplemented by artificial waterings, at any rate for the more valuable crops of the spring harvest. One reason, no doubt, is the greater heat of India, which evaporates the water more quickly from the ground; bet the chief cause of the difference is that in England the rainfall is distributed somewhat evenly throughout the year, some rain falling in every month, while in India it is all crowded into three months, the remaining nine being abso-~ lutely or nearly without any at all. Since, however, 30 incehes of rain are found sufficient in England, they will be sufficient in India if they can only be kept in the soil till wanted and prevented from being too quickly evaporated by the heat of the sun. If this could only be done, much of the irrigation from canals and wells would be rendered needless.</p>
+<p>The soil luses the rain-water which falls on it in two ways: the water either rans away off the surface at once without sinking into the ground at all, or, if it einks in, it does not go deep enough and is evaporated away by the heat of the sun.</p>
+<p>In the first way an enormous quantity of water is lost to the soil, because ut the time the ruins full the ground is extremely hard—so hard, indeed, that the rain-water takes a long time to soak into it. Instead of being drunk up by the earth at once, it accumulates on the surface and runs away in channels or water-courses into the great rivers, It is in this way that great floods ocour, which sometimes cover a part of the country with water to a depth of many feet, destroying all the crops and houses and causing the death of many men and animals. In no part of the North-Western Provinces, except just under the Himflayan mountains, does more than 48 inches of rain fall in the year. This means that if all the rain stayed where it fell and none sank into the ground or flowed away, the country would be covered with water to the depth of 48 inches. But in tnese floods water often rises to three times this depth, because, besides the water which has fallen at that place, other water has come from other places.</p>
+<p>It should be the object of every good cultivator, therefure, to ensure as far as possible all the rain which falls on his land sinking in at once and not running away elsewhere. This can be done by making bands round the fields to stop the water from draining away, and also by keeping the surface of the ground soft, so that the rain will sink into it directly it falls on to it.</p>
+<p>But a great portion of the rain-water which does sink into the soil is afterwards lost by evaporation. The best method of preventing this is to keep the surface soil loose and not allow it to become hard and caked. At first sight it would seem that the opposite of this would be the case, and that the moisture in the soil would be less likely to evaporate when there was a crust of hard earth above it than when it was only protected from the sun’s heat by a layer of loose mould. But fine earth, when tightly packed, as, for instance, a sun-burnt brick, soaks up water more quickly than when it is in a loose condition ; so that when the surface of the ground is hard, it keeps soaking up the moisture from below and exposing it to the heat of the sun, while loose earth cannot absorb it in this way, and therefore leaves it below it protected from the direct action of the heat. It is well known that trees will often die of drought in the hot weather, unless the soil above their roots is kept loose, and to dig up the surface soil of a mango grove is one of the surest ways of preventing the fruit from drying up in the hot winds and falling off prematurely in a shrivelled condition.</p>
+<p>Cultivators who take the trouble to water and plough up their fields after their crop has been cut, even although the land will not be resown for six months, are therefore benefited by the less amount of moisture their land loses by evaporation and by the greater amount of water which it will absorb when the rain falls, as well as by the aplitting up of the soil under the hot winds which has been noticed before. When possible, lands should always be ploughed up before the rain falls, so as to act like a sponge and soak it up quickly. An excellent illustration of the advantage which results from allowing the rain to fall on ploughed instead of on unploughed land is afforded by a crop of wheat gathered on the Cawnpore Farm in the rabi season of 1881. The preceding kharif had been one of great drought, the rainfall only amounting to 4th of the average. A portion of a field was ploughed with the earth-turning plough at the commencement of the rainy season in July, while the remainder was left unploughed till the end of the rains in September. The little rain which fell was all absorbed at once on the ploughed-up portion, while on the unploughed portion it was absorbed more slowly, and much was lost either by evaporation or by running off the surface. In October both portions were ploughed up and sown with wheat. The portion which was ploughed up in July gave an outturn of 10 maunds of grain to the bigha, while the other only yielded 6 maunds. arly ploughing in this case made a difference of Re. 11 in the profits per</p>
+<p>It is evident that the earth-turning plough is very much more useful in opening the soil, so as to absord the rainfall, than the native implement. The trampling of the bullocks in ploughing year after year and the rubbing of the lough-share have made in most fields a hard layer of tightly pressed earth 24 or 3 inches below the surface. The rain-water cannot penetrate it, and although the water may rapidly soak into the 24 inches of soft soil, it cannot sink quickly down farther than this. The result is that, instead of the soil to the depth of 2 feet being properly saturated with moisture, there is a sloppy marsh of mud and water to the depth of 24 inches, while below that the earth is as hard as ever. The moisture, being only to the depth of 24 or 8 inches, is fully exposed to the fierce heat ot the sun and is evaporated off in a few days, leaving the mud behind caked into a mass as hard as stone.</p>
+<p>Of course it would be quite possible to remedy this state of things and open up the soil to a greater depth by driving the native plough over a field a great many number of times. But this takes a long time, and at the periods when ploughing is possible no time can be spared. And besides this, the repeated pressure of the bullocks’ feet and of the plough-sole has a tendency to harden the soil a few inches below the surface and counteract to some extent the loosening cftect of the ploughing. The earth-turning plough, however, in one ploughing will break up and open out the soil to a depth of 5 or 6 inches, and witha pair of fairly good bullocks a bigha of land can be ploughed in this manner in one day. The advantages which result from this deep ploughing have been proved by numerous and careful experiments in all parts of India, and are especially noticeable in a year of deficient rainfall. On the Cawnpore Farm during the kharif of 1880 (which has already been mentioned as a season of great drought) unirrigated fields which had been cultivated with the earth-turning ploagh gave an outturn of two maunds of clean cotton to the bigha, whole fields cultivated in the native manner only yie'ded one maund. There was therefore a difference in value of at least Rs. 16 per bigha.</p>
+<p>The adoption of the earth-turning plough by native cultivators is therefore very much to be desired. ‘wo oljections are, however, commonly made by them to it: firstly, that it is so heavy that the small bullocks of the country cannot draw it; and secondly, that it costs so much that they cannot afford to buy it.</p>
+<p>The earth-turning plough is undoubtedly harder to draw than most native ploughs, as indeed must follow from the far larger amount of work that it does. But the increase in weight is not at all in proportion to the increase in work, and it may be safely said that a plough constructed on the native system and intended to do as much work as the earth-turning plough would be at least twice as difficult todraw. Such a plough actually exists in the Ndgar of Bundelkhand, which ploughs 9 inches deep and is drawn by four pairs of bullocks, An earth-turning plough could be made to do this easily if worked by two pairs, since it cuts the soil instead of tearing it, and therefore travels lighter. But the light ploughs now made at Cawnpore under the Department of Agriculture and Commerce, which sre meant to plough to a depth of 5 inches, can easily be drawn by a pair of fairly good bullocks; and if none but the smallest bullocks are available, it will be found profitable to work it with two pairs, since one ploughing in this way will be more effectual than three ploughings with each pair using the native P A good earth-turning plough can now be proough. cured for Rs. 6 or 7, and there are very few cultivators who cannot afford to give this for an implement which will last two or three years, and will often more than pay for its price in the first season by the increase in crops which will follow on its use.</p>
+<p>Lesson XIV.</p>
+<p>The three requisites for successful cultivation.</p>
+<p>(2) Plant-food. Tarev Rus (continued.)—There must be water to dissolve the particles of the necessary food substances.</p>
+<p>We have explained the reason why as arule the rain which falls in India is not sufficient watering for the more valuable kinds of spring-crops, such as wheat, and we have seen how deeper ploughing may probably remedy this. But, fortunately, a great portion of the cultivated land in Upper Yndia is not altogether dependent on the rainfall for its water-supply, but can be irrigated from canals, tanks, or wells.</p>
+<p>The total cropped area in the North-West Pro« vinces and Oudh is about 36 millions of acres, Of this nearly one-half could be irrigated if wells were dug wherever possible ; but the area actually watered is less than one-third (11 million acres), the remaining 25 million acres being dependent on the rainfull for their water-supply. ' Irrigation may be derived from canals, wells, or other sources, such as rivers and tanks. Out of the total 11 million acres irrigated, canals give water to (roughly) speaking) 1§ million, wells to 54 millions, while the remaining 4 million acres are watered from other sources.</p>
+<p>1t is often said that canal-water does harm to land, and it is undoubtedly true that in sume cases land has been impoverished and weur extended by the use of canal-water. But it has been proved that the harm results not so much from the canal-water itself as from the way in which the cultivators use it, When a man has to water his fields from a well, each drop of water he puts on to it costs a good deal of labour and trouble. But with canal-water the case is different. All that is often necessary is to cut a hole in a bank and the water flows over the land without farther trouble. The result is that while only just as much well-water is used as is absolutely necessary, as much canal-water is let on to the field as can be got, and the land becomes swamped instead of irrigated, As has been mentioned before, the native plough only loosens the soil to a little depth, below which there is a hard layer of earth. The water therefore does not sink right down into the earth, but merely makes the field a slough of mud and water to the depth of some 24 inches, and lies till it is dried up b the heat of the sun, when it leaves the eart caked and as hard as a brick. Indeed, bricks are made much in this manner. Whatever salt or reh there may be in the ground is dissolved by the water, and as the water dries up is brought to’ the surface with it, making the land quite barren. Every one knows that it is after a good fall of rain that 7ek comes to the surface most abundantly.</p>
+<p>An excess of water is also harmful because it makes the land cold, since when it evaporates it draws the heat of land away with it. Hence we see that too much water cakes the ground, draws reh to the surface, and chills the soil. When canal-water is available it is generally used in excess, and hence it is that cultivators blame canal-water when it is only their own way of using it which should really be found fault with.</p>
+<p>The indiscriminate use of canal-water may harm the land in another way. People often irrigate with canal-water land which it would not pay to irrigate from a well unless it wore first manured. They use water instead of manure, forgetting that, though water may constitute nine-tenths of the plant, it is useless without the other one-tenth-that is to say, the food substances which should be present in the soil and which it can dissolve, but for which it cannot act as substitute.</p>
+<p>At the oatset magnificent crops are often obtained from land which was previously unirrigated, but to which canal irrigation has been extended, though no manure is used. The food substances of the soil had from lack of water been but little dissolved, and therefore but little consumed by the crops. A more plentiful supply of water dissolves more of these substances, and more of them become available as plant-foot, giving a larger crop in consequence. But it must not be forgotten that the water has not added anything to the land, and in reality actually impoverishes it for succeeding years. It is as if a man, to whom a monthly allowance of 15 seers of flour is given, were to eat it all up in the first 15 days instead of keeping to 4 seer a day for the whole 80 days. Though at first he may thrive extraordinarily, yet when the flour fails and he is only half way through the month, he will be worse off than if he had contented himself with a more moderate allowance.</p>
+<p>Land becomes poor when a large proportion of the food substances which it once possessed have been eaten up by successive crops. A light watering from a well would not be able to dissolve the little of them that is left, and if only well-water were available, it would be necessary to manure the ground before growing a crop on it. Or if the field, instead of being cropped, had been left to lie fallow for a year or two, it would have recovered itself, since by the crumbling up of the soil, food substances which were before in too large pieces to be taken up by the plant roots become fined down and soluble in water. Before canals were made, the area irrigated was much smaller than it is now. In those days, when wells were the principal means of irrigation, nearly all the irriyated fields were well manured, since, being few in number, there was sufficient manure for them.</p>
+<p>But now the irrigated fields have become more numerous, and there is not sufficient manure for them all. A great portion of them is therefore watered without being given any manure at all, or in anything like proper quantities, Of course a field which is both watered and manored gives a better crop than one which is watered but not manured. Land watered from a well is nearly always manured, but a great deal of that watered from canals is not manured; and hence the average outturn from canal-irrigated land may bo less than that of well-irrigated land without its being any fault whatever of the canal-water.</p>
+<p>It has been pointed out before that the system of watering without manuring not only gives less crops than watering with manuring, but also in time may impoverish the land. The water enables the crops to eat up more food substances than can be prepared for them during the year by the action of the sun, rain and air on the soil, and the plants are therefore like a man who eats up his whole month’s allowance of food in fifteen days and has to starve for the remainder.</p>
+<p>We have thus seen that most of the faults which people attribute to canal-water are really only faults in the way it is used. To see the wonderful advantages which canal-irrigation gives, one should look at the fields in a year in which the rains fail, such as 1877. In that year in most distriots the kharif crops entirely failed on all fields which depended on rain for their watering, and many of the wells dried up, so that crops which depended on them moatly failed in addition. But in those parts where canal-water was obtainable crops flourished as usual, and the zemindars in consequence made very great profits.</p>
+<p>The harm that an over-supply of canal-water does can be greatly Irssened by deep ploughing or draining. Deep ploughing loosens the soil to a greater depth, and so enables the ground to absorb more of the water instead of keeping it lying on the surface till evaporated by the sun’s heat.</p>
+<p>Draining acts in much the same way, but is too expensive to be much used in India. The following is the: way in which land is drained in England :—Parellel trenches are dug about 4 feet deep and at intervals of 8 yards, right across the fields, all sloping in one direction towards a ditch, pond, or river, which can carry off the surplus water. In these trenches are laid pipes of burnt clay about 3 inches in diameter and 2 feet long, and joined end to end by collars so as to make one long pipe running down each trench. The pipes are covered in with earth and the ground levelled off as before, When there is any surplus water in the ground as after heavy rain or over-irrigation from a canal, the excess water sinks into the ground through the loosened earth down to the pipes. The pipes are empty, and the water pressing to get inside them trickles through the tiny holes there are always in burnt clay, or filters in at the joint of the pipes and flows down them into the pond or river towards which they slope.</p>
+<p>By this process, instead of the water mixing with the upper soil, rendering it sloppy, and then evaporating off, bringing the salts and reh up to the top with it, it keeps soaking down through the soil and runs off from below the surface: it does not make the ground too wet, because it is carried off by the pipes before it can do this, and instead of bringing the salts to the top it keeps carrying. them down, since the pipes do the work of the sun and carry off the extra water instead of letting it rise to the surface and evaporate there. If this ‘could be done in India, most user plains could probably be made fertile; but it would cost at least Rs. 100 an acre, and this very few landlords would care to expend.</p>
+<p>There is one way, however, in which much good can be done to wsar land at a very little expense. In the cold weather, before the rains begin, shallow trenches should be dug or scooped right across the field at about 2 feet apart. These should all slope towards a pit which should be dug in one corner. It is during the heat of April and May that the rek chiefly comes to the sutface; and when the rain falls, it will dissolve and run down the trenches into the pit. After a month the pit should be closed with earth, and by degrees, in this way, the veh can be gradually w:s' el of usav land and the soil be made capable of cultivation. The reason why, unless this be done, usar land can never improve is that each year the rain-water carries the reh down into the soil with it, and brings it up again when it evaporates, just like the bucket of a well—up and down, up and down.</p>
+<p>There can be no doubt that when available well-water is better than canal-water, and cultivators express this in the proverb—Md ke dudh se kya bihtar. This is a very true proverb, for the urefulness of the water is due to its containing in solution some of the substances on which plants feed, which it brings up from underneath the surface, and so gives a fresh supply of the very substances which the crops have been removing.</p>
+<p>Thus, tobacco drinks up saltpetre and other khari solutions eagerly, and, if there is anything of that kind in the soil, quickly devours it. If there is a khari well from which to water it, the thirst of the plant is constantly being satisficd by a fresh supply of its favourite drink and it thrives. If the supply of salts be not renewed, it grows pale and yellow, as you may often have seen,</p>
+<p>Not uncommonly cultivators ruin the quality of their well-water by the way in which they carry it to their field. The field may be some little distance from the well, and the water may have to run across a plot of usar land. The banks of the chaunel along which it is conveyed are often made up of earth dug from the usar and containing large quantities of reh. The well-water, as it passes, dilutes this reh and carries it to the field which it is irrigating. In very many cases in which cultivators have complained that reh is appearing in their fields, it has been proved that it has been carried with water in this way, although the water itself when first drawn from the well or canal was perfectly pure.</p>
+<p>Lesson XV.</p>
+<p>The three requisites for successful cultivation.</p>
+<p>(3) Careful Protection.</p>
+<p>We have seen that, in order to obtain a good crop, it is first of all necessary to get good seed, and then care must be taken to sow this seed in ground where it will find all the substances which are needful for its food; that is to say, in gruund which has been well ploughed, well manured (unless naturally fertile), and well watered. But this is not sufficient. Justas s good father is not content with merely feeding his children, but. also educates them and keep them from all people or things which may do them harm, so a good cultivator must keep his field clear from weeds, keep it safe from birds or beasts which may harm the crops, and in many cases train the young shoots by pruning or in other ways. The different operations which are needful after the young plants have come up are compared to the education of a boy and form the subject of this lesson.</p>
+<p>The importance of proper weeding is so well known that nothing need be said here about it. Weeds feed on the same substances as plants, and a cultivator who does not’ keep his fields free from them is like a father who allows dogs to eat part of his children’s food. Most weeds can be got rid of by hand-picking, but there are some kinds which are much more troublesome, and which, from the length of their roots, it is ex+ tremely difficult to eradicade from the land. The kdéns grass, which occurs in Bundelkhand, has made a great deal of country quite uncultivable, since the native plough is unable to tear up its roots, and it is necessary to dig up the whole land with mattocks, at an expense of time, money, or trouble which cultivators rarely like to incur. Deep ploughing with the earth-turning plough would probably, however, be successful, and has actually been found in the BAnda district to be of great effect in reclaiming land infected with this grass.</p>
+<p>But it is not only necessary to uproot weeds if a good crop is wanted ; it is often found useful to thin out the crop itself by pulling up weeklylooking plants and leaving more room for the stronger ones to come to perfection. But weeding a crop in this manner by pulling up some of the plants is to some extent a waste of seed, and if especially fine plants are required, it is well to sow less seed than is ordinarily used.</p>
+<p>This is especially important when it is wished to produce good seed for sowing purposes, for which it is absolutely necessary that each plant should not be crowded by those around it. The good effect of “ dibbling ”’ wheat has been noticed in Lesson VII., and cases have been known of wheat-seed sown in this way producing 220fold instead of 11-fold, which is the return usually obtained in the country.</p>
+<p>Broad-cast sowing is as a rule to be avoided, since however carefully the seed be sown it is impossible to prevent unevenness, and in some places the plants will be unduly crowded, while in others they will be too thin. Great improvement can be effected in many of the crops ordinarily sown broad-cast (such as juar and cotton) if they be sown in lines, leaving at least 6 inches between the lines. Another advantage in sowing in lines instead of broad-cast is the great assistance it gives to weeding. In the North-West Provinces, in sowing indigo, it is the custom to scatter the seed about the field after watering it and then plough it in with the native plough. This is as bad cultivation as can well be. One ploughing with the native plough does little more than scratch the ground, and does not even tear up the roots of the previous crop. The seed being sown irregularly comes up irregularly, crowded in some places and thin in others. In Behar it is the custom with European indigo-planters to use a machine for sowing indigo, consisting of a box on wheels which is drawn over the field. The seed is placed in the box and runs down on the ground through a row of little pipes fixed in the bottom of the box, By this means the seed is sown in even parallel rows, and the plants come up regularly, each having its proper amount of room. But unless some sort of implement as this be used it is difficult to sow crops like indigo or cotton in lines, since if sown behind the plough, like wheat or maize, they are buried too deeply and do not germinate properly.</p>
+<p>In this lesson may be mentioned the method of improving trees by budding or grafting ; that is to say, by fixing on to one tree a bud or shoot taken from another. If this be done in the proper way the bud or shoot will go on growing and will fix itself on the tree it is fastened to, and the flower or fruit it beara will be as a rule much better than those which are produced by the tree from which’ it was taken or by the other branches of the tree to which it is fastened. There are many different ways of budding or grafting which cannot all be described here, and which as a rule require considerable skill and practice to be successful. It is important to remember that all kinds of trees cannot be budded on to one another, but that the bud must be of the same or nearly the same kind of tree as the one on which it is fixed. Tf, for instance, a mango bud be fixed on a lime tree, it will die because the trees are quite dissimilar ; but if any orange bud be fixed on a lime tree or a rose bud on a briar they will grow, becauee in both cases the trees are nearly alike. Budding is much used to improve the flowers of rose trees, but the chief way in which its practice would be useful to villagers is in the production of good mango trees. If young trees be grown from the seeds of the best Bombay mangoes, the fruit they give will not be nearly as good as that of the parent tree. To get good fruit it is necessary to graft on them. When the seedlings are a year old, they should be carefully dug up in the rains, a small ball of earth being left round the roots, which should be bound round with grass, 80 28 to be prevented from falling off. The seedling should then be slung on to the end of a branch of a Bombay mango tree (or of whatever kind of mango it is desired to make a graft of), its top should be cut off slantingly, a slit cut off one of the shoots of the branch it is slung upon and the shoot tied on to the cut top of the seedling, so as to join them firmly by their faces. They should be tied up with string and alittle mud stuck on round the join, so as to prevent the air getting to it. In a short time they will be found to have joined firmly, when the shoot of the tree should be cut off six inches above the join, so as to leave that length of it fastened to the top of the seedling. The seedling should not be allowed to grow any branches except from the shoot grafted on to it, and all buds coming out from any other place should be carefully picked off.</p>
+<p>Lesson XVI.</p>
+<p>On agricultural machinery and implements. - In this lesson it is intended to give a short account of a few of the implements or machines which are used in Europe and America for the production or preparation of agricultural crops, pointing out in the case of each one the advantages or disadvantages which it exhibits when used in Indian agriculture,</p>
+<p>Now in the first place it must be remembered that implements are of two kinds, according {i) as they merely take the place of human or cattle labour and render it possible to perform a work with either fewer men (or cattle) than would otherwise be required or without their aid at all, or (ii) as they enable the performance of a work which without them would be ultogether impossible. Implements of the first class are called “labour saving,” and a good instance is the windmill, which is a machine which, when worked by- the wind, will lift as much water in a day as four or five coolies would be able to do with the basket. Qn the other hand, a good example of a machine which enables men to do a thing which would otherwise be impossible is the flour-mill for grinding gruin into flour.</p>
+<p>So far asthe labour-saving machine is concerned, it is plain that the cheaper the labour is which will be saved by it, the less advantageous will the machine le, Lahour is extremely cheap in India. ‘In America a farm labourer is paid one rupee tight annas a day ; in England he is paid one rupee, while in India he is only paid two annas. Hence we find that America is the country in which labour-saving machinery is most used and India the country in which it is least used. It would be profitable to pay Rs. 540 in America for a machine which would do the work of four men and would thus save Rs. 6a day, even if the machine would not last more than a year. But in India the saving effected by using this machine would be only 8 annas a day, and it would not, therefore, be profitable to pay more than Rs. 180 for it,</p>
+<p>It is evident, therefore, that a large proportion of the machinery used in Europe and America which has for its object the saving of labour is totally unfitted for India. But there are nevertheless some simple implements which enable men to do what would otherwise require a very great amount of time and trouble which might be usefully introduced in India.</p>
+<p>(1) Lhe earth-turning plough.—The advantages which result from the use of this plough have been already described in Lessons XII. and XIII. But it must not be imagined that the sketch facing page 53 at all resembles the plough in use in either Europe or America. The plough there figured is one which has been specially altered so as to suit the Indian cultivator, and those used in Europe or America differ from it in many respects; the most important one being that they are not fitted with a long beam reaching to the yoke of the bullocks, but have ‘HONO Id NVOIMWIANY SHL PRESENT NATIVE PLOUGH. OLD ENGLISH PLOUGH. a short beam, as in the illustration, which is fastened to the yoke of the bullocks or the traces of the horses by a chain or rope. This method of attaching the plough has great advantages over the long fixed beam, since the plough is lighter, is more easily managed, and runs more steadily through the soil. But the plonghman is obliged to be at some distance behind his bullocks, and finds it therefore rather more difficult to drive them.</p>
+<p>It is an interesting fact that 900 years ago the plough used in Kngland was very similar to that now used in India, and a picture of one of these ancient English ploughs side by side of one of these now used in India is given opposite. If the English plough has so vastly improved, there would appear to be no reason why the Indian plough should not be improved also.</p>
+<p>(2) The harrow.—The harrow is a wooden or iron frame bearing on the underside a number of iron teeth or pegs, which tear up the soil to a depth of 2 or 24 inches when the harrow is drawn over it. A sketch of a light harrow is given opposite page 78, and it will be seen that the iron teeth are so placed that no one of them follows any other one in the same line, but that each passes over a different strip of soil when the harrow is drawn over the ground. In Europe the harrow is much used for collecting together weeds and grass which have been uprooted by the plough, and which, if not at once removed, would take root and grow again. It is also used for covering in wheat and other seed which has been sown broad-cast, and in this way saves a great deal of time and trouble, since, if the harrow is drawn twice over a field, the seed will be covered as completely as if it had been ploughed in with the native plough. Another useful purpose which the harrow might serve in this country is to open the surface soil of fields after the first fall of rain in June or July, and so enable the ground to rapidly absorb any subsequent rainfall. A bigha of ground which it would take a whole day to lay open by ploughing might be opened with a harrow in a couple of hours. In drawing the harrow a single pair or two pairs of bullocks are used according to its size. It is fastened to the bullocks in the same manner as the native clod-crusher (mat or patela). The cost of a small harrow suited for a single pair of bullocks would be about Rs. 15, and for a larger one suited for two pairs about Rs. 30.</p>
+<p>(3) The pump for raising water.—This will of course only be useful in places where it is necessary or advisable to use water for irrigation, and in some cases it will be found that a cheap form of pump will give better results than any of the native methods of lifting water. The principal methods of lifting water used in upper India are the swing basket (beri or bauka), which can be worked for 10 hours continually by four men ; the lever lift (dhenkli), which can be worked for 10 hours by two men; and the well bucket (pur or charsa), which can be worked for 8 hours a day by one pair of bullocks and two men. Each of<sup id="fnref:p87-1"><a class="footnote-ref" href="#fn:p87-1">3</a></sup> THE ENGIISH HARROW. depth of 5 feet or less, the dhenkli from a depth of &amp; to 15 feet, and the well bucket from 15 to 40 feet. If each lift is worked at the depth best suited to it, the number of hours which it will take to irrigate an acre and the cost of such irrigation (excluding the cost of the implement itself) will be as follows :—</p>
+<p>Depth fro, Number of surface o hours in Cost of such Name of lift. ground to which an “one Oo surface of acre will be watering.</p>
+<p>water. watered.</p>
+<p>Feot, Rs. a. p. Swing basket ... 5 21 10 0 Dhenkli see 15 112 212 0 Well bucket 30 53 510 0</p>
+<p>It will be seen that the cost of watering an acre of land increases rapidly as the water is farther from the surface.</p>
+<p>Each of these lifts is most effective when used at about the depths noted above. If, for instance, it were attempted to raise water from 15 feet by the owing basket instead of the dhenkli, the cost for irrigating an acre would be Rs. 3 instead of Rs. 2-12-0; and if the well bucket were used instead of the dhenkli for a depth of 15 feet, the cost would be Rs. 4-6 per acre instead of Rs. 2-12-0.</p>
+<p>For all depths more than 20 or 25 feet it is believed that the well bucket drawn by bullocks is the most effective lift known, taking into consideration the cost of the work done as well as its amount. Of course there are numerous machines which will left six or eight times the amount of water which a well bucket will give, but the cost of the machine is so great that the work done by it is extremely expensive.</p>
+<p>There can be no doubt, however, that for depths between 12 feet to 20 feet noither dhenkli nor well bucket are very satisfactory, and for depths between these limits there appears to be some need of a new method of faising water.</p>
+<p>The Persian wheel (or rahat) used in the Panjab is found to work well for depths between 12 and 20 feet ; but it is a clumsy machine, consisting as it does of two large wooden wheels so fitted into one another that when one wheel is turned round horizontally by a pair of bullocks the other wheel is turned vertically. The water is brought up by a long chain of earthenware or metal jars borne by the vertical wheel and turned round by it.</p>
+<p>Another form of lift which appears to be in some respects well suited for this depth is the double moth, in which two buckets are used instead of one. The buckets are attached one to each end of a long rope which is twisted round a large horizontal wheel or drum, so that when this drum is turned by a pair of bullocks or a buffalo, one bucket is lowered down empty into the well while the other bucket is brought up full. The buckets too are so constructed as to empty themselves when they reach the top of the well and not to require a man to empty them.</p>
+<p>But the form of lift which appears to be most advantageous in every way for depths between 12 Bs ih viplode ron: ere fh POS weorajoooeesooe ne! mo</p>
+<p>Pa a et rs eee el a aaa and 20 feet is a hand pump of the kind figured on the opposite page. It consists of (i) an iron pipe, one end of which is on a level with the surface of the ground, while the other end is im« mersed in the water, (ii) a chain running through the pipe bearing plugs or suckers at a distance of every 5 feet, and (iii) a wheel by which the chain is turned round. As the chain is turned, the plugs which are attached to it travel up through the pipe, each bringing up a column of water before it. To save unnecessary friction the plugs only fit tightly into the lower 5 feet of the pipe, which are of rather smaller diameter than the upper portion. The wheel is turned by two coolies, and four men can work the pump for ten hours a day. Its work at a depth of 15 feet is compared telow with that of the dhenkli and well bucket :—<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">4</a></sup><sup id="fnref:p94-2"><a class="footnote-ref" href="#fn:p94-2">5</a></sup></p>
+<p>(4) The winnower for separating the bhusa from the grain of corn which has been thrashed out and also for separating the small grains from the large ones.—In this country the bhusa is separated from the grain by the simple method of exposure tothe wind. A basketful of mixed grain and bhusa is taken and emptied out on to the ground from the height of 3 or 4 feet, and the wind blowing through it as it falls drives the light bhusa to one side, but allow the grain to fall straight down. If a tolerably strong wind is blowing, three men can in this way clean 25 maunds of grain in seven hours.</p>
+<p>The wind which is required must be strong enough to blow all the bhusa to one side, but must not be so strong as to blow it away altogether; and it often happens that for two or three weeks there is either no wind at all or too strong a wind, and the grain and bhusa has therefore to be allowed to lie uncleaned in the threshing-floor, exposed to the chance of rain and hail.</p>
+<p>When there is no wind and it is necessary to clean the grain in some way or other, cultivators make an artificial breeze by fanning the grain and bhusa with a sheet as they are poured out on the ground. But this is a very tedious and expensive process, six men being able to clean only 15 maunds in a day.</p>
+<p>In Europe and America the machine called a winnower is always used to clean the grain after threshing. It consists (see figure opposite) of a revolving fan, in front of which are two or more horizontal sieves of different-sized meshes. The fan is turned by a handle at the side, and at the +e wees “TUA-UVONS WIKIA JHL satne time the sieves are shaken from side to side by a rad connected with the handlo. When the mixed grain and bhusa is poured on to the topmost sieve in front of the fan, it drops evenly through the meshes and is thus exposed to the wind which the fan creates. The chaff is all blown away in front, while the grain falls down on to the lower sieve. This sieve is of too small a mesh to allow good-sized grains to pass through it, and it slants backwards, so that the good grain rolls down and falls off its hinder edge into a box or sack placed there to receive it. Small-sized or withered grains, together with any small seeds of a different sort, such as mustard or rape, fall through the meshes of the lower sieve instead of running down of it, and are in this way separated from the good rain.</p>
+<p>English-made -vinnowers cost as much as Rs, 200 in India, but a cheaper though very effective kind is made up in the Government Farm Workshop at Cawnpore which only costs Rs. 35. Working with this two men and a boy clean 24 maunds of wheat grain in a day, whether a wind be blowing or not.</p>
+<p>(5) Zhe roller mill for crushing sugarcane—aA. picture of this is given on the opposite page. It consists of two iron rollers placed side by side ina strong wooden frame, and so fitted together that when one is turned by a long beam from above, the other turns with it, but in an opposite direction. The cane is placed between the rollersthree stalks at a time—and is thoroughly well crushed. If the rollers get loose, so that the cane is not sufficiently well crushed, they can be screwed tightly together again. Only one bullock is required to work the mill. . Compared with the ordinary country kolhu this roller mill has the following advantages :—</p>
+<p>It crushes the cane evenly and does not grind it as the kolhu does. In consequence the canejuice is clean, is free from vegetable acids, and gives clearer and better granulated sugar.</p>
+<p>It saves the labour of cutting the canes into strips, since the stalks are put in whole ; and there is also less danger of the juice acidifying, since it is not so much exposed to the air as when the canes are cut into short strips.</p>
+<p>It can be worked by two men and one bullock instead of three men, two boys, and two bullocks, which the kolhu requires.</p>
+<p>Its price is high—Rs. 90 ; but its advantages have been so much apprcciated that over 5,000 have been sold in Behar and 2,000 in these provinces during the last four years, and the sale is rapidly increasing. The mill is the invention of some English landholders in Behar, but can be obtained on application to the Department of Agriculture and Commerce.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0058.jpg" alt="Page 58 of the scan: a picture, a plate or a page with little text." loading="lazy" width="449" height="636">
+<figcaption><strong>Scan page 58.</strong> Page 58 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0059.jpg" alt="Page 59 of the scan: a picture, a plate or a page with little text." loading="lazy" width="449" height="636">
+<figcaption><strong>Scan page 59.</strong> Page 59 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0084.jpg" alt="Page 84 of the scan: a picture, a plate or a page with little text." loading="lazy" width="449" height="636">
+<figcaption><strong>Scan page 84.</strong> Page 84 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0085.jpg" alt="Page 85 of the scan: a picture, a plate or a page with little text." loading="lazy" width="449" height="636">
+<figcaption><strong>Scan page 85.</strong> Page 85 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0088.jpg" alt="Page 88 of the scan: a picture, a plate or a page with little text." loading="lazy" width="449" height="636">
+<figcaption><strong>Scan page 88.</strong> Page 88 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0089.jpg" alt="Page 89 of the scan: a picture, a plate or a page with little text." loading="lazy" width="449" height="636">
+<figcaption><strong>Scan page 89.</strong> Page 89 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0092.jpg" alt="Page 92 of the scan: a picture, a plate or a page with little text." loading="lazy" width="449" height="636">
+<figcaption><strong>Scan page 92.</strong> Page 92 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0093.jpg" alt="Page 93 of the scan: a picture, a plate or a page with little text." loading="lazy" width="449" height="636">
+<figcaption><strong>Scan page 93.</strong> Page 93 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0096.jpg" alt="Page 96 of the scan: a picture, a plate or a page with little text." loading="lazy" width="449" height="636">
+<figcaption><strong>Scan page 96.</strong> Page 96 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0097.jpg" alt="Page 97 of the scan: a picture, a plate or a page with little text." loading="lazy" width="449" height="636">
+<figcaption><strong>Scan page 97.</strong> Page 97 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0100.jpg" alt="Page 100 of the scan: a picture, a plate or a page with little text." loading="lazy" width="449" height="636">
+<figcaption><strong>Scan page 100.</strong> Page 100 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 46–100 of the <a href="https://www.indianculture.gov.in/rare-books/title=An_Agricultural_Primer:_For_Use_in_Indian_Eleme.../nid=2547031">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p46-1">
+<p>there is a preat deal of reh, and very little of other things which the plants need more : so that a plant&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>Khari,” or “ bitter,’ is the term applied in some parts of the N..W. P. to earth and water containing certain fertiizing salts which make thew bitter to the tuste, but extremely useful as Manure.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-1">
+<p>these lifts is fitted for a different depth: thus the swing basket is only suited for lifting water from a&#160;<a class="footnote-backref" href="#fnref:p87-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-1">
+<p>Number of hours in</p>
+<p>Cost of watering</p>
+<p>which one acre is</p>
+<p>watered. one acre.</p>
+<p>Rs. a. p.</p>
+<p>112 2 12 0 Dhenkli</p>
+<p>coo&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-2">
+<p>4 60 Well bucket</p>
+<p>vee</p>
+<p>3l 1 80 Hand pump</p>
+<p>ace</p>
+<p>Not only does it irrigate much more rapidly than either the dhenkli or well bucket, but the cost per acre is considerably less.</p>
+<p>Such a pump as the ono described can be obtained for about Rs. 45, so that its cost is considerably less than that of a pair of good bullocks. 6&#160;<a class="footnote-backref" href="#fnref:p94-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lesson-v.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. Lesson V">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. Lesson V
+</div>
+</div>
+</a>
+<a href="../lib-ic-2547880-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
