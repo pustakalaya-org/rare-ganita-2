@@ -1,0 +1,726 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-406050-text/madhyagativasana.html">
+<link rel="prev" href="golaswarooprashnaadhyaya.html">
+<link rel="next" href="jyotpatti.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. Madhyagativasana - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-madhyagativasana" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. Madhyagativasana
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Siddhanta Siromani (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="siddhanta-siromani.html" class="md-nav__link">
+<span class="md-ellipsis">
+Siddhanta Siromani
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhoomika.html" class="md-nav__link">
+<span class="md-ellipsis">
+Bhoomika
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="golaadhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Golaadhyaya
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="golaswarooprashnaadhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Golaswarooprashnaadhyaya
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. Madhyagativasana
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="madhyagativasana.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. Madhyagativasana
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-madhyagativasana" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 Madhyagativasana
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="jyotpatti.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Jyotpatti
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chhedyakadhiikaarah.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Chhedyakadhiikaarah
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="golabandhadhiikaarah.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Golabandhadhiikaarah
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="triprashnavasana.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Triprashnavasana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kiranavakreebhavan.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Kiranavakreebhavan
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="grahanavasana.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Grahanavasana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yantraadhyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Yantraadhyaya
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-madhyagativasana" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 Madhyagativasana
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-madhyagativasana">Chapter 3: Madhyagativasana<a class="headerlink" href="#chapter-3-madhyagativasana" title="Permanent link">&para;</a></h1>
+<h2 id="31-madhyagativasana">3.1 Madhyagativasana<a class="headerlink" href="#31-madhyagativasana" title="Permanent link">&para;</a></h2>
+<p>भूवायु, आवह, प्रवह, उइह, संवह, सुबह और पगवट् ये सात वायस्वन्ध आकारा में उत्तरोत्तर प्रसिद्ध हैं । प्रश्वी से वारह योजनतक भूवाय है, वहां मेघ. त्रिजली आदिको स्थिति है । उसके ऊपर प्रवहवायु है, जो नित्य पश्चिमाभिमख एकाकार गति से चलती है। यह भपजर ग्रह, नचत्रकत्ता, और ग्रहकत्ता के स- हित प्रवहवाय द्वारा हमेशा अमण करता है।</p>
+<p>उपपत्ति ।</p>
+<p>(भुभ्रमण)</p>
+<p>सांप्रतमें वैज्ञानिक विचारों से निर्निवाद सिद्ध है कि मुमि अमण करती है --- और सूर्य आदि प्रह भचक्रके साथ स्थिर है । यहां संत्तेप से यह सिदान्त दिख- लाया जाता है ।<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">1</a></sup></p>
+<p>प्रथिवी में दोप्रकार की गति है। एक दैनंदिन दूसरी वार्थिक गति कहलातीहै। "प्रदोरात्र मे अपने अत्तपर पश्चिम से पूर्व की तरफ जो अमएहै वह दैनंदिन गति है.। श्रीर सूर्य के खास पास एक वर्ष में एकबार प्रदृत्तिणा करने की वार्षिक गति है। प्रतिदिन सूर्य व्यादि प्रह और नदत्रों का उदयास्त जो देखने मे आता है यह प्रथित्री की नित्यगति से होता है । वह इसप्रकार है-कल्पना किया ‘ जवकग ' ष्ट्रधिनी और ‘स’ सूर्य और ‘तसनप’ खगेलीयवृत्त है। अन माना कि प्रथिवी अपने अत्तपर 'ज' बिन्दु से 'ब' बिन्दुकी छोर छार्थात् पश्चिम से पूर्व की छोर घूमती है श्रोर कोई मनुज्य 'ज' स्थान में है, यों देखना चाहिए सूर्य उदय होते, हुए कैसे दिखलाई देता है।</p>
+<p>जिसप्रकार 'ज' स्थान 'य' विन्दुवा चाफ छावेगा उमीप्रपार उस मनुग्य वो सूर्य उठताहुआ शेख पड़ेगा । और जब 'ज' स्थान 'व' स्थानपर झालायँगा नव उस मनुष्य को, शिरपर सूर्य आने से मध्याह होगा । यों ‘ज’ स्थान के ‘व’स्थानपर आने से मनुष्य को संध्या और ‘प’ स्थान में जो नत्त्व हे यह उडय होगा दिरालाई देगा । इमप्रकार जब 'म' ' विन्दुपर जायगा उम्ममय आधी रात श्रीर 'प' स्वानवा नस्तर शिरपर श्राने में नस्तर पूर्व में पश्चिम.पी तरक लाने हुए रेग्वेने में जावेंगे। इसीम ममे 'ज' म्यान को खावने पटने 'ज' म्यानपर जाने में द्मेर दिनका स्वींद्य होगा और 'थ' स्थान के नहाप्र पश्चिम हिमा में आस होगे।</p>
+<p>हिमी थाप के सामने सोतवरन रयकर उमडी चारे। नरक घुमाने से भी यह कार की व्यवस्था स्पष्ट सिद्ध होती है । इस गति को मानने से प्रवहवाय की कल्पना नहीं करनी पडती अन वार्षिक गति जानना आवर्यक है वह यह है कि क्रान्तियूत्त में मर्यका जो स्थान परिवर्त हुआ करता है अर्थात समय समय पर उटय और अस्त विन्दुओं में जो अन्तर देखने में आया करता है, वह इस गति के कारण से ही है। इसको रनगति समझनी चाहिए । पर यह स्वगति भी प्रथिवी के ही अमण से उत्पन्न होती है।</p>
+<p>आ कर्ष एशकि का यह नियम है कि यदि दो पदार्थ एक टूमरे के पास फिरें तो केन्द्राकर्पणशकि से वे दोनों एक साधारण केन्द्र के आस पास धुमेंगे। यह भी है कि किसी दुडे के दोनों छोरों में यदि दो समान परिमाशके पदार्थ लगाके बह दडा किसी दूमरे दडेपर आडा करके घुमा दियाजाय तो उन दोनों के वृत्ता- कार मार्गका केन्द्र समान खन्तर पर होगा अर्थात् उस वढे के सध्य विन्दुके आसपास वे होनों पदार्थ बुत्ताकार मार्ग में फिरा करेंगे । परन्तु वे पटार्थ जैसे छोटे या बडे होंगे बैसेही उनके फिरने के मार्गका साधारण केन्द्र बडे पदार्थ के पास और छोटे से दूर होता जायगा। यहा तक कि उडे पदार्थ के केन्द्र मे उनका माधारण केन्द्र होगा।</p>
+<p>तैसा, 'अग' एक आडे वडे के दोनों जन्तों में 'ज्र' और 'ग' दी तुल्य पदार्थ हैं, तो 'सन' राडा दहा उस आडे दहे के 'स' मध्यविन्दु में व्याधार हागा। छीर उस आडे वडे को युमारे तो 'अ' और 'ग' ये दोने। पदार्थ एकही 'स' केन्द्र के आस पास ( गपशन ) इत्तमें घूमेंगे। परन्तु यदि दूसरा पदार्थ 'क' केसमान वड़ा मानाजाय तो 'ग' पदार्थ की अपेक्षा वह आधार 'क' के पास लगेगाऔर यह यड़ा पदार्थ 'तकच' एत्तमें घूमेगा। परन्तु तीमों दोनोंके एताकार मार्गीका श्रीर ‘ग’ पदार्थ उसी एकही (स) अन्दुके आस पास घूमेंगे, अर्थात् ‘स’ पदार्थश्रपने ही केन्द्र के चारों तरफ और ‘ग’ इस के आस पास घूमेगा । इसप्रकार प्रथवी और सूर्य को उक्त दोनों पदायों के स्थान में कल्पना करके यहे विषय समझना 2011 आर पूल का उक्त दाना पदाया क स्यान म कल्पना करक यह विषय समझनाभाहिए। यों यदि प्रथ्वी स्थिर और सूर्थ किरता हुआ मानें तो सूर्यकत्ताक केन्द्रप्रथ्वी के केन्द्र में होने के लिए, सूर्य के परिमाएस प्रथिन का परिमाण बहुतहीय</p>
+<p>गति विद्याके नियमों से यह ज्ञात हुआ है कि सूर्य, प्रथ्वी आदि प्रह अपने परस्वर-आकर्पण से, या सो एक स्थान में होजाने चाहिए, या साधारण गुहत्व केन्द्र में अमग्र करना चाहिए। परन्तु सब महां की व्यपेना-पूर्य का मान व्यधिकहोने से जनका साधारण गुरुत्व केन्द्र सूर्य के करीब में रहता है, इसलिए सब प्रह डतीके चारों तरफ अमण् किया करते हैं। जब सूर्य, इहरपति आदि महापिरडआपने चार्चों अमण् करते हैं दो उनकी अपेला छोटापिरड प्रथित्री का भी घूमता हुआ मानाजायतो क्या आश्चर्यकी बातहै १प्रइगीएतमें इससे कोई आपति नहींहै।</p>
+<p>यदि कोई मनुष्य जहाज की कोठरी में बैठा हो और जहाज कमसे चलाया जाय तो उस मनुष्य को जहाजकी गतिका अनुभव न होगा । यही हाल भृष्टा- वासियों की मीहे, जिससे इमलोगों को इसकी गति का झान नहां होता । यही आयभट ने पहला दृष्टान्त दिया है।<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">2</a></sup></p>
+<p>यान्तो भचके लघुपूर्वगत्या</p>
+<p>खेटास्तु तस्यापरशीघ्रगत्या । कलालचकभ्रमिवामगत्या</p>
+<p>यान्तो न कीटा इव मान्ति यान्तः ॥ ४ ॥</p>
+<p>मभा । भचके भमग्रडले खेटाः लम्बी या पूर्वी गतिस्तया यान्तो वजन्तः तस्य।परशोघगत्या तस्य भचकस्य अपरा परिचमा या शीघगतिनीक्षत्र- षष्टिघटीरूपा तया यान्तो गच्छन्तः कुलालचकभ्रमिवामगत्या दएडेन आम्यमाणस्य कुलालचकस्य या अमिर्भमणं तस्या वामगत्या द्एड- कृतं यदिकं चकभ्रमणं तदिपगेतगत्येत्यर्थः । कीटा इव यान्तो न भान्ति । अयमर्थः । यथा किल कुलालचके पश्चिमदिशि भामिते सति तत्र पिपोलिकाया पूर्वगतिर्ने लद्दयते किन्तु परिचमैव । एवं त्र- हाणामतिलघुः पूत्रीगतिरपि न लच्यते । विन्तु प्रवह्छता पश्चिम- गतिः । सातु सूद्रमदशाऽनुसंधातव्येति तत्त्रम् ।</p>
+<p>भाषाभाष्य। मद अपनी लगु-पूर्वगति से भवत में गमन करते हुए प्रवहणन्य शौध पश्चिमगति से नई। लचित होते । जैसे कुभार के चाकमे चोटी विलोम दिशामें जातीभी चाकके भ्रमखवश उसकी वह गति नहीं सालूम होती ॥ 8 ॥ इदानीं मध्यगतिवासनां विवक्षसदौ तावद्वदिनपूर्वकं खेः स्फुट• सावनदिनमाह— समं भसूर्यायुदितौ किलार्क्ष्या</p>
+<p>पष्ट्या घटीनामुदितं पुनर्भम् । रविस्ततः स्वोद्यभुक्तिघातात्</p>
+<p>लाभ्राष्टभू १८०० लब्धसमासुभिरच ॥ ४ ॥</p>
+<p>स्फुटं सुगत्रमुद्गमाद्युमुक्तितरच तचलम् ॥ ६ ॥</p>
+<p>पछ्वा घटीनां भदिनं सदार्क्ष्या</p>
+<p>तन्द्रक्षिनुल्यासुयुतं खर्गशोः ।</p>
+<p>स्यान्मध्यमं सावनमेवमब्दे</p>
+<p>तरसंख्यका भन्नमतो निरेका ॥ ७ ॥</p>
+<p>यदा किमपि नक्षत्रं मूर्यश्च किल समकालमुदितः नह्यकों--- दयवेलायां किमपि नक्षत्रमुगलभ्यते किन्तु केवलात्र युक्तिरुच्यत इति किलसब्दः प्रयुक्तः ।तस्मारकालादनन्तरं नाक्षत्राणां घरीनां पट्या ६० तन्नक्षत्रं पुनरुदेति । ततोऽनन्तरं रविरुदेति । सच किय- ता काळेन । तदर्थमनुगतः । रविः कित कान्तिष्टत्ते स्फटगत्या प्रीतो गतः । यद्यरादशशतानि राशिकलाः स्वोद्यामुभिरुद्रच्छ- न्ति तदा स्फ़टगतिकलाः कियद्विरिति । एवं लब्धामुभिर्भोदया- नन्तरं खेरुद्यः। अन एव नाक्षत्राः पष्टिघटिकास्तैर्रुच्धासुभिरधिका रवेः स्फुरं सावनमहोरात्रं भवति । तचाहोरात्रं चलम् । मत्यहम- न्याहक् । प्रत्यहं गत्यन्यन्तगन्ध्रतिमामं राष्ट्रयुद्यान्यत्याज्ञ । रापट्रचन्द्रमितेग्लुभि १६७० रुद्रच्छन्ति । अन्यस्यान्येसितिगति कलानामनुपातेनासवः कर्तुं युज्यन्ते । एवं कृते सति स्फुटमहोरात्रं भवति । यत्तेरक्तं तन्मध्यमभेव । एवं वर्षमध्ये यावन्ति स्कुटसाव- नानि तावन्त्येवं मध्यमानि स्युः। तत्संख्यका भघमतो निरेकेति यावन्तो भभगा जातास्तत्संख्यकैकोना सती सावनदिवससंख्या भवति । यतो रविः पूर्वतो गच्छन्नेकं परिवर्तं गतः अतस्तस्योदय- संख्येकोनेत्युपपद्यते ॥</p>
+<p>त्रमा । र्म स्रथयेपा आर्ज्ती तया घटीनां पण्टवा नाक्षत्रपष्टिघटिकयेत्यर्थः सममेककालावच्छेदेन।</p>
+<p>মাথামাথে ।</p>
+<p>सूर्य और नक्तत्र एक समय में चितिज में उदित होकर दूमरे दिन फिर न- इन दे० घटी में उमी स्थान में तत्तव उठित होता है। सीर रवि, स्तोदयधीटका स्रोर गति घटिका के गुएगन १८०० का भाग देने से जो असु उपलब्ध हो, उस प्रमाण से पीछे उदित होवाहै । उक्तरीति से जो यसु भिद्ध हुए हैं उनकी साठ घड़ी में जोड़टने से रविका स्फुट सामन अहोरात्र होता है । प्रतिमास उदय और प्रविदिन की गति के भेद से यह सावन-छहोरात चल होता है । नाचन छहोगात मदा साठ पड़ीका होता है । उसमें रविगति के तुल्य अमुखी को जोड़ देने से ररि का मध्यम-सार्वनाहीराज होता है। इमन्नकार सार्वनाहीराज संख्या नात्त्व्याहीराज संख्या में एक कम होती है।</p>
+<p>उपपत्ति ।</p>
+<p>रवि आदि महाँ में दो गति हैं। एक पूर्वगति जिसे स्वगति एहते हैं। दसरी परिचनगति, जिनको प्रवहजन्यगति कहते हैं । इसी गति से प्रतिदिन सूर्य आहि महोका उदयारत होता दिगालाई देता है । पूर्वमति रपष्ट नहीं दीखवी यह बेच से बात होती है। नक्तों में केवल प्रवहजन्य परिचम गविही है, पूर्वगति नहीं है। उद्यकाल में गर्भ जितिन में यदि एव समय में सूर्य और किसी नज़न का उदय कल्पना किया आय और फिर दुमरे दिन नाचन माठ घटी में उसी मगय वन होनों को देखा आग तो वेधद्वारा साफ मालुम होगा कि नाचत्र साठघटी में वह नचत्र ठीक उसी स्थान में श्रागया, जहां पूर्वदिन देखागयाथा । परन्तु रवि ठीक उस विन्दु से कुछ नीचे को दवा मालुम होगा जिस विन्दु में पूर्वदिन देखा गया था। यही कारण है कि महा की पूर्वगति भी है जिससे ये चालित होकर नच्चनोदय के वाद कुछ काल में उदित होते हैं। उस वाल के जानने के लिये व्यनुपात-एक राशिकता १८०० में उदयास मिलवे हैं तो रफर गतिकला में कितने आस मिलेंगे ?</p>
+<p>१८०० : उदयासु . : गतिक : उद्मु ×स्फुटगतिक = अमु ।</p>
+<p>8200</p>
+<p>इसप्रकार जो असु आर्थे उतने काल के बाद नच्छ्योद्य के अनन्तर रवि उदय होगा उन असुओं को नातन्न पष्टिपटिका अर्थान् २१६०० असुओं में जोड़ देने से रनि के स्फुट सायन-अदोरात्रामु होंगे। यों रविका सावनाहोंरात्र स्पष्ट होता र राग के रगुर गांव के भेदसे यह प्रतिदिभ भिन्न भिन्न सिद्ध होगा ।है। प्रतिच्रेण में स्पुटगति के भेदसे यह प्रतिदिभ भिन्न भिन्न सिद्ध होगा ।</p>
+<p>रतिकी मध्यमगति के जितने व्यसुदों उनको ६० घटी में जोड़ देने से मध्यमसापन दिन होता है। गति और उदयों की घटती बढ़ती बर्पभर में तुल्ब होगाती है। इसलिये वर्पान्त में स्फूट और मध्यम रथिसावन समान होजाते हैं। रथि अपनी गति के पूर्व में इटते हटते वर्ष में एक भगए अधीन् हादरा राशि में अन्तर पर दीगाता है। इसलिये नास्त्र संरया में एक घटाने से रत्रिमावन दोता है।</p>
+<p>राज्ञाचार्यने चपने शिज्यधी गुढिद-में िरास है कि रत्मिति कला के ममान अयु नाचत्र ६० घटा में जोड़ देने से सावन दिन दोवा हे 🕇 परन्तु यह युक्ति ठीक नधी दे। यदि रथि विषुवन्मण्टल में अमरापरे तप विषुवन्मण्डल की एक बला एक भम के समान उदिन होने । उसी स्थिति में रश्मिति बला के समान आम होमके हें । परन्तु रवि मान्निग्रच में अमदा बरना है, उस स्थिति में नेपराशि की पत्ना १८०० खीपा उदय १६७० इगने चमुचो में दोना है। इत्याहि। इमलिये राहाना मत एक देशी चमाय है ॥ ५-७ ॥ इदानीं वर्षमच्ये मावनसंख्यामाह----</p>
+<p>पत्राहरामास्तिधयः खरामाः</p>
+<p>सार्धदिदमाः कुदिनाद्यगव्दे।</p>
+<p>अस्यार्कमासोऽर्कलवः प्रदिष्ट-<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">3</a></sup> विंशति २२। ३० विंपलानि । एपामुपपत्तिर्मध्यगतिभाष्ये थितैव । अस्यार्कवर्षस्य दादशांशोऽर्कमासो भवतीति युक्रम् । अवनमासरतु सावनानां त्रिंशतेव भवति॥</p>
+<p>भाषाभाष्य। एक सौरवर्ष में ३६५ दिन, १५ घडी, ३० पल छौर २२ । ३० विपल होतेहैं । इसका वारहवां हिस्मा सूर्यमास कहलाता है । छौर सापन गास ३० दिन</p>
+<p>उपपत्ति । युरोपियन मत से सौरवर्ष का मान हमारे यहां से कुछ मिन्न है। यह ३६५ दिन, ५ घंटा, ४८ मिनद और ४६.०५४४४ सेकरड है। सूर्यसिदान्त और व्याधुनिक सिद्धान्त के व्यनुसार सातों महाँ का सध्यमवर्ष सान इसप्रवार है---</p>
+<p>सर्यसिद्धान्त ।</p>
+<p>आधुनिकसिद्धान्त । হরি,</p>
+<p>&#36; 54.74.644</p>
+<p>282.22830 चन्द्र, २७.३२१६७</p>
+<p>20.22855 भोम, ६८६-९९७५</p>
+<p>&#36;68.EX04 व्य, ८७.६५८५</p>
+<p>5323.03 गुरु, ४३३२.३२०६</p>
+<p>8332.4680 XIR. 338.4854</p>
+<p>2000.855 शानि, १०७६५.७७३०</p>
+<p>0395.38009 याँ संख्या में अन्तर उपलच्ध होता है। युरोपियन भवानुमार नाएनदिन- संख्या वर्षे में ३६६ई होती है। यह मध्यम सावन दिन ३६५ई के समान है। वरि 'म' मध्यमसावन दिन पा अन्तर छोर 'न' नात्तप्र हिन का अन्तर गत हो तो--</p>
+<p>३६९ई : ३६६ई :: स : न इमप्रकार निष्यत्ति समान होवी है। और यदि 'म' झान हो से 'न' संग्या ज मान ज्ञात होसता है। भारकराचार्य्यने रविमास ३० दिन, २६ घड़ी, १७ पल लिखा है यह उक्तत्रिवर्ष का द्वादशारा है। सावन सास ३० सावन दिनों का होता है। उद्दय से दय पर्यन्त काल को सावन कहते हैं।। = ॥ इदानीं चान्द्रमासमाह-</p>
+<p>कालेन येनैति एनः शशीनं</p>
+<p>आमन्भचकं विवरेण गत्याः ।</p>
+<p>मासः स चान्द्रोऽङ्कयमाः कुरामाः</p>
+<p>पूर्णेपुच २६ । ३१ । ४० स्तत्कुदिनममाणम् ॥ ६ ॥</p>
+<p>दर्शान्ते किल राशी रविणायुको भवति । ततो दावपि पूर्वतो गच्छतः । तयोः शाशी शीधगतित्वात् मत्यहं गत्यन्तरेणायनी याति एवं गच्छंश्चककला २१६०० तुल्यमन्तरं यदाग्रतो याति- तदा रविणा योगमेति । तयोः काल्योरन्तरालं चन्द्रमासः । तत्रमाणमनुपातेन । चन्द्रार्कयोर्गध्यमती आदी सम्यक् सावयवे कृत्वा यदि गत्यन्तरेणेकं कुदिनं लभ्यते तदा चक्रकलातुल्येना- न्तरेण कियन्तीत्यनुवातेन चान्द्रगासे कुदिनानि लभ्यन्ते । एको नत्रिंशहिनान्येकनिंशद्घटिकाः पत्राशारपलानि २६ । ३१ । ५० इत्युपपन्नम् ॥</p>
+<p>গ্ৰম। ।</p>
+<p>गत्योः स्वस्वगस्योविंवरेणान्तरेण भचकं काान्तिवृत्तं कामन्गच्छन् शशी चन्द्री येन कालेन यावता समयेन इनं रविषेति प्राप्नोति सगा- जन्मान्द्रीमासः ।</p>
+<p>भाषाभाषत्र ।</p>
+<p>गत्यन्तर में क्रान्तिपूत्त में भमए परता हुआ चन्द्र जितने समय में रवि में मंयुक्त होगा है उस समय यो चान्द्रमास बहने हैं । उसका प्रमाण २१ हिन, ११ घई। जीर १० पल है। डदानीं चान्द्रमासमाह-</p>
+<p>कालेन येनैति पुनः शशीनं</p>
+<p>कामन्भचकं विवरेण गत्याः ।</p>
+<p>मासः स चान्द्रोऽङ्कयमाः कुरामाः</p>
+<p>पूर्णेपव २६ । ३१ । ५० स्तत्कुदिनप्रमाणम् ॥ ६ ॥</p>
+<p>दर्शान्ते किल राशी रविणायुको भवति । ततो दावपि पूर्वतो गच्छतः । तयोः शाशी शीघगतित्वात् प्रत्यहं गत्यन्तरेणांग्रनो याति एवं गच्छंश्चककला २१६०० तुल्यमन्तरं यदाव्रतो याति/ तदा रविणा योगमेति । तयोः कालयोरन्तरालं चन्द्रमासः । तत्वमाणमतुपतिन । चन्द्रार्कयोर्मध्यगती आदौ सम्यक् सावयवे कृत्वा यदि गत्यन्तरेखेकं कुदिनं लभ्यते तदा चककलातुल्येना- न्तोण कियन्तीत्यनुपातेन चान्द्रमासे कुदिनानि लभ्यन्ते । एको नत्रिंशहिनान्येकाभेंशद्घटिकाः पद्याशारपलानि २६। ३१। ५० इत्युपपन्नम् ॥</p>
+<p>গ্ৰম।</p>
+<p>गत्योः स्वस्वगत्योर्विवरेणान्तरेण भचकं काल्तिवृत्तं कामनगच्छन् शशी चन्द्रों येन कालेन यावता समयेन इनं रविभेति प्राप्नोति सका'' जश्चान्द्रोमासः । andianea 1</p>
+<p>गत्यन्तर से कान्तिवृत्त में अमरण करता हुआ चन्द्र जितने समय मे रवि मे संयुक्त होता है उस समय की चान्द्रमास कहते हैं। उसका प्रमाण २१ हिन, ११ पहां और ४० पत है।</p>
+<p>उपपत्ति ।</p>
+<p>आमा को सूर्य और चन्द्र का योग होता है। किर वे अपनी गति के अन्तर से चलते हें और जन दोनों का चक्रकला २१६०० अर्थान् बारहराशि का अन्तर होजाता है तो पुनः जापस में सिलते हैं । यो एक ध्यमान्त से दूसरे अमान्त तर्क जो काल है उसकी चान्द्रमास कहते हैं । उस चान्द्रमास के साधनार्थ अनुपात~</p>
+<p>काल ६००० सा राज्यशत्रं : सुदिन : : चकर्थ : चकर्थ × कुदिन कुदिन । ये कुदिन अर्थांग मा. 🛌 एवं त्रिगुणचतुर्गुणादिभिः कर्कटादिसंकान्तयो भवन्ति। एवं संका न्तिरमतोऽमतो याति । पुनर्दर्शान्तं प्रामोति तदा गतचान्द्रमासे- भ्यः सौरा एकोना स्वन्ति । यदा संकान्तिर्दर्शान्तमतिकम्यायतो याति तदानपातेन यावन्तः सौरा अवन्ति तावद्गिरेकोऽधिमासः । तत्रानुगतः । यद्यनेन सौरचान्द्रान्तरेण कुदिनात्मकेन ०। ५४। २७। ३१ । ५२ । ३० एकः सौरोमासो अवति तदा चान्द्रमासा- न्तः पातिभिः कुदिनैः २६ । ३१ । ५० कियन्त इति । फलं सर्य मासाः ३२ १५ ३१ २= ४७ अथच युगादिमासेर्धुगसीर- मासा लभ्यन्ते तंदैकेन किमिति । फल मेतावन्त एव सौरमासा लभ्यन्ते । एतावद्भिः सौरामासरेकश्चान्द्रमासोऽधिको भवति । श्रत- एवाधिमासस्य चान्द्रत्वम् । कल्पेऽपि कल्प्या व्यत्नुपाततोऽत इति सुगमम् ।</p>
+<p>गमा।</p>
+<p>चान्द्रोनोयःसौरस्तेन इताइकाचान्द्रादवासा लब्धा ये सौरामासा- रतैर्द्शनैर्द्ताढये ३२ ) १६ स्टियर्थः । मासेश्रान्द्रमसोऽधिमासः मस्यते परिमीयत इति मासः मासाद्रविसंकान्ति मासादधिक इति मयूरव्यंस कादित्वारसमासः स्यात् । असंकान्तिमासोऽधिमासः स्कुटं स्यादिति तल्खाग्रम् । तथाच तैचिर्गयश्चतिः । ‘ द्वादश नासाः संवरसरः । अस्ति त्रयोद्शो मासः, । सौरान्मासादैन्दवश्चान्द्रोमासो यरमाहवी- थाँछचुतरस्तरमाचे मासाः संख्ययाधिकाःस्यः । सौरमासा पेत्तवेत्यर्थः । शेषं रफुटम् ।</p>
+<p>भाषाभाष्य ।</p>
+<p>चान्द्रमास और सौरमास के अन्तर का चान्द्रमास में भागदेने मे जे। फल मिने वह अधिमास होता है। वह ३२ई सौरमास के अन्वर पर होताहै। इससे</p>
+<p>चान्द्रोनसीरेण हतात्तु चान्द्रा-</p>
+<p>दवाप्तसोरिर्दशनेर्दछाढयेः ३२। १६।</p>
+<p>मासैभवेचाद्रमसोऽधिमासः</p>
+<p>कल्पे-ऽपि कल्प्या अनुपाततोऽतः ॥ १०॥</p>
+<p>सौरान्मासादैन्दवः स्यालवायाच</p>
+<p>यस्मात्तस्मारसंख्यया तेऽधिकाःष्ट्यः ॥ -</p>
+<p>चान्द्राः कल्पे सौरचान्द्रान्तरे ये</p>
+<p>मासास्तज्ज्ञैश्वधिमासाः प्रदिष्टाः ॥ ११ ॥</p>
+<p>अत्र दितीयरलोकस्तावत्मधमं व्याख्यायते । सौरान्मासादे- न्दवोमासो यतोलघुातः कारणात् कल्पे सौरमाससंख्यायारचान्द्र- माससंख्याधिका भवति । यथा धान्यसरिामानेऽष्टसेतिकाहारमितेः पर्सेतिकाहारगितिरधिका भवतीति वालेरपि वुध्यते । यावन्त- रचान्द्रमासाः कल्पेऽधिका भवन्ति तत्संख्याधिमाससंख्या तज्ज्ञेः कल्पिता । तत्र कियद्रिः सौरेरेकोऽधिमासो भवतीति युक्तिरुच्यते। चान्द्रोनसौरेण हताचु चान्द्रादिति। सौरमासङ्घदिनेभ्यश्चान्द्रमास- क़दिनेषु शोधितेषु, शेपं दिनस्याने पूर्णमधरचतुष्पद्याराद्यटिकाः सप्तविंशतिपलानि सावयवानि ० । ५४। २७। ३१ । ५२ । ३०: एकस्मिन्सौरमास इदं सौरचान्दान्तरं कुदिनात्मकम् । युगस्यादे- रुपर्येकस्मिन दर्शान्ते प्राप्त एकरचान्द्रमासः पूर्णस्तदनन्तरं चतु- प्पत्राराद्धटिकाभिः सावयवाभिर्मध्यमार्कस्य वृषभसंकान्तिस्तत्र रविमासः पूर्णस्ततोऽन्यस्मिन् दर्शान्ते प्राप्तेऽन्यरचान्द्रमासान्तः। ततो दर्शान्ताइपरि दिगुणामिस्तामिरेव घटीभिर्मियुनसंक्रान्तिः।.</p>
+<p>राशाइमासोनितसावनेन ०। २=। १०</p>
+<p>त्रिंशद्रधता लब्धदिनेम्तु चान्द्रैः।</p>
+<p>रदांशकोनाच्छिरसैः ६२ । ५४ । ३२ क्षय.हः</p>
+<p>स्यात्सावनोऽतरच युगेऽजुपातात् ॥ १२ ॥</p>
+<p>युगे चान्द्राणां सावनानां च दिनानां यरन्तरं तान्यवमतने। अत एकरिमन मासे चान्द्रसावनान्तरं कुदिना महं गृहीतम् । तत्र दिवसाः पूर्णमटाविंशतिर्घाटका दरा पानीयपलानि च ०। २८ । १० इदमेकस्मिन्मासे त्रिंशत्तिथ्यात्मके कुदिनात्मकमवम- खरडम्। यद्यनेन त्रिंशचान्द्राणि दिनानिलभ्यन्ते तदा संम्रूणेनेके- नावमेन कियन्तीति त्रैराशिकेन लच्चेरुदांशकांनाव्यिरसे ६२। 48 ३३ रेकः क्षयाहो भवति सच सावनः व्यखण्डस्य रूपस्य सावनेच्छाकल्पनान् । झतोऽनुपातात्कल्येऽपि ।</p>
+<p>जभा ।</p>
+<p>शशाङ्कमासश्चान्द्रमासरतेनोनितो यः सावनमासरतेन हता भक्ता- सिशत् । लव्यदिनैश्चान्द्रैरुदांशकोनाव्धिरसैः ६३ । ४४ । ३३ चयाहः सावनः स्यात् । अगोऽनुपाताद् युगेऽपि साध्य इत्यर्थः ।</p>
+<p>भाषाभाष्य ।</p>
+<p>चान्द्रमास में सावनमाम को घटाकर होपका तीस में भागदेने से लब्ध ६४ है, भान्द्रदिनों में एक मावन अवम होता है। उसमे अनुपात से युगावम भा सिद होत हैं।</p>
+<p>उपपत्ति ।</p>
+<p>कला युग की आदि में साउन ओर चान्द्रदिनों की प्रदृति एकवारमी हुई है। पग्न्तु चान्द्रदिन मावनदिन को अपेदा छोटा होने से, सावनदिन के अर्थान् मुयों- टय से पूर्वकाल में ही चान्द्रदिन पूरा होजाना है । इस स्थिति में चान्द्रदिनान्त और सूर्योदय के मध्य में जो कप्ल रहता है उसको अवमराप कहते हैं । वह सावन दे, होता है इसलिये सौरमास से चान्द्रमास की संख्या श्राधिक होती है। कल्प्य में, सौर, चान्द्रमासों के अन्तर में जो चान्द्रमास होते हैं, उनको विद्वान लोग श्रधि- मास कइते हैं।</p>
+<p>उपपत्ति ।</p>
+<p>कल्प में जितने चान्द्रमास सौरमास से व्यधिक होते हैं ने श्रधिमान कहताते हैं। अन यहां यह जानना आवश्यक है कि कितने सौरमासों में एक अधिमास पड़ता है। एक इप्रथिमास जानने के याद अनुपात से करूप घाल में भी सुगमता से सिद्ध होमका है। सौरमास के कुदिनों में चान्द्रमास सम्प्रनिध कुदिनों को घटाने से शेप दिन, घटिकादि ० । ४५ । २७ । ३१ । ५२ । ३० । यह एक सौर मास में सौरचान्द्र का व्यन्तर है। व्यमा से दूमरे व्यमान्त तक चान्द्रमास श्रीर एक रविसंक्रान्ति से दूसरी सकान्ति तक सौरमास होता है। यों समझना चाहिये कि युगारम्भ के बाद खमा को एक चान्द्रमास पूरा होगया। और खमान्त के बाद उत घटिका में रविकी युव संकाश्ति हुई और उसी समय सौरमास परा भया। इसीप्रवार दूसरे खमान्त पर पुनः चान्द्रमास प्राभया और उसके याद द्विगुणित उक्त घटिया में मिथुन संकान्ति भई और सौरमास पृराभया । यों क्रमसे अमान्त के बाद रविमं- कान्ति दूनी, तिगुनी, चौगुनी के हिसाव से खमान्त के याद पड़ती आयगी थौर रशीन्त का अतिकमण करके आगे होगी । इस स्थिति में अनुपात से जितने सीर- मास मिलें उस हिमात से एक अधिमाम पड़ेगा । अर्थात् सौरमास से एक चान्द्र- मास अधिक होजायगा, जिसमें कि संवान्ति नहीं हुई है। अब अनुपान सी प्रवृत्ति गई-<sup id="fnref:p103-1"><a class="footnote-ref" href="#fn:p103-1">4</a></sup> र्यवमत्रमशेषस्यापि तुल्यलयेव । एकत्र चान्द्रदिनान्यन्यत्र कुदि- नानि छेदः । अधिमासावमरोपयोरिष्टजातित्वं प्रकल्य मतिमद्भि- रचन्द्राकीनयनानि कृतानि । तत्र ये जडास्ते वासनां पर्यालोच- यन्तो अमन्ति ।</p>
+<p>प्रमा ।</p>
+<p>सौरेभ्यः साधितारते चेदित्यादि पद्यदयमपि रफटमेव।</p>
+<p>सापामाण्य क</p>
+<p>सौरमास से अधिमास साधन करने से यह चान्द्र होता है । शौर चान्द्रसे साधन करने से सौर होता है । और रोप भी उसी के अनुसार आन्द्र और सौर होता है। यदि चान्द्र दिनों से अवम का साधन हो तो वह सावन होता है। और सावन दिनों से साधन करने से चान्द्र होता है। और उसी के भनुसार शेष भी होते हैं।</p>
+<p>उपपति ।</p>
+<p>सीरमास और चान्द्रमास से आधिमास साधन करने से यह कममे चान्द्र सौर होता है और रोप भी उसी के अनुसार होता है। अनुपात इसप्रकार होते हैं---</p>
+<p>(१) कसौदिः कथिमाः : इसौदिः कथिमा × इसौदि ज्याताथिमास, शेव छ-कसौदि ज्याताथिमास, शेव छ- धिरोष चान्द्रात्मक होता है।</p>
+<p>कसौदिः कचामा : : इसौदि कचामा × इसौदि ।</p>
+<p>कचां=कसौ +कधि । दोनो मण्डा को अलग अलग इष्टसौरदिन से गुणा और कल्प सौर दिनका भाग देने से हजा-</p>
+<p>कसौ × इसौदि कुछाधि × इसौदि । हर छौर घंद्य ये करूप सौर पा अपवतेन देने से फल और शेष चान्द्रात्मक होता है । क्योंकि मध्यराशि चान्द्रसण्ड है । इसप्रकार ‘ सौरेभ्यः साधिता .-- तच्छेपं तडवात्तथा, यह उपपन्न हुआ।</p>
+<p>(२) क्यां: कपि : . इयां. . इयां =गगाविमाम, पौर रेाग अधि- शेष सौरात्मक रहेगा । ६० घटिका (२४ घएटे) तक बढ़ जाता है तथ एक अवमदिन पूरा होता है उसके पूरे होने मे जितने चान्द्रदिन लगते हैं उसके साधन के लिये एक माम स- म्बान्धि सावनचान्द्रान्तर ० दिन, २८ घटी, १० पल सिद्ध करके, अनुपात यों हन्ना--</p>
+<p>0ं। २० । १० . ३० च न्द्रदिन :: सामदिन: ६४ हे तिथि ।</p>
+<p>इस प्रकार ६४ है, इतने चान्द्रदिनों में एक पूरा चयाह होता है । वह सावन है, क्योंकि इन्छा जातीय फल होता है ॥ १२ ॥</p>
+<p>इदाचीमधिमासस्य चान्द्रत्वमवमस्य सावनत्वमभिधायाहः गणान् कल्पगतमानेतुं विलोमविधिना यान्यवमान्यानीतानि ये चाधिमासास्तेषां विशेषमाह-</p>
+<p>सोरिभ्यः साधितारते चेद्धिमासारतदैन्दवाः ।</p>
+<p>चेश्वान्द्रेग्यस्तदा सौरास्तच्छेपं तद्वशात्त्रथा ॥ १२ ॥</p>
+<p>सावनान्यवमानिस्युश्चान्द्रेभ्यः साधितानि चेत्।</p>
+<p>सावनेभ्यस्तु चान्दाणि तच्छेपं तदराात्तया ॥ १४ ॥</p>
+<p>यथाहर्गणानयने सारेम्यरचान्द्रान् साधयितं ये ऽधिमासा झानी यन्ते ते चान्द्रास्तच्छेपं च चान्द्रम् । यदि चान्द्रेभ्यः सौरान् साधयितुं तदा सौंगास्तच्छेपमपि सीरम्। एवं चान्द्रेभ्यः सावनानि सार्थ्यतुमवमान्यानीयन्ते तदा तानि सावनानि । यदि सावने- भ्यरचान्द्राणि कर्तुं तदा चान्द्राणि स्युः । साध्यत्वं भजन्तीत्यर्थः । तच्छेषमपि तदरात् । अभिमतद्यगणादवमेईतादित्यादिनाहर्ग णात् कल्पगतयानीतं तदा सावनेभ्योऽवमान्यानीतानि । तानि चान्द्राणि । चन्द्रदिवसेभ्योऽधिमासाः साधितारते सौंगस्तच्छेपं तदशादित्यर्थः । अधिमासरय चान्द्रत्वे सौरत्वे चाधिमासरोपं हु- ल्यमेग रयात्। किंत्वेकत्र रगिदिनानि छेदः। अन्यत्र चान्द्राणि ! इदानीं विशेषः प्रश्नाध्याये---</p>
+<p>अहर्गणस्यानयनेऽर्कमासा-</p>
+<p>रचैत्रादिचान्द्रैर्गणकान्विताः किम ।</p>
+<p>कुतोऽश्मिासावमरोपके च</p>
+<p>त्यक्ने यतः सावयवोऽनु रातः ॥ १५ ॥</p>
+<p>प्रमा ।</p>
+<p>हे गण् रु ! अहर्गणग्यानयने साघनेऽर्कमानाः सौरमासाश्चेत्रादिग• तचान्द्रैःकिमन्विताः ? विजातीययोः कथं योगः कृत इत्यर्थः । अधि- मामावमगेपके च कुतः करमादेतोरत्यक्ते, यतोऽनुपातः सावयवो भव- तीति प्रश्नः।</p>
+<p>भाषाभाष्य ।</p>
+<p>अहगैण के साधन में सौरमास चैत्रादि चान्द्रमासों में क्यों जोडे गए हैं अभि- मान और अवमरोप को क्यों छोड दिया १ क्योंकि अनुपात सापयप होता है, यह प्रश्न है ॥ १५ ॥ अस्य प्रश्नस्योत्तरमाह----</p>
+<p>दर्शावधिश्चान्द्रमसो हि मासः</p>
+<p>सीररत संकान्त्यवधिर्यतोऽतः ।</p>
+<p>दर्शायतः संक्रमकालतः प्राक्</p>
+<p>सदेव तिउत्यधिमासरोपम् ॥ १६ ॥</p>
+<p>दर्शान्ततो याततिथिप्रमाणेः</p>
+<p>से.रेग्तु सौरा दिवसाः समेता।</p>
+<p>यतोऽधिशेषोत्यदिनाधिकारते</p>
+<p>त्यकं तद्रमाद्विमासशोपम् ॥ १७</p>
+<p>तिथ्यन्तसूर्योदययोग्तु मध्ये</p>
+<p>सदैव तिष्ठत्यवमादशेषम् ।</p>
+<p>त्यक्रेन तेनोद्यकालिकः स्या-</p>
+<p>ति यन्तकाले द्यमणोऽन्यथातः ॥ १= ॥</p>
+<p>क्षेत्रां : कसौ : : इचां : कसौ × इचां -</p>
+<p>कती=कवां-कथि। दोनों खरहों को छालग छालग इप्रचान्द्र से गए।कर कल्पचान्द्र का भाग देने से हुआ----</p>
+<p>कचां X इचां । कथि X इचां । यहां कल्पचान्द्रसित गुएक व्यौर भानक में अपवर्तन देने से फत और रोप सौरात्मक रहेगा। मध्यम सारी के सौरसम्बन्धि होने से । इसलिये ' चेश्वान्द्रेभ्यस्तदा सौरास्तच्छेपं तद्वशात्तया- यह उपपन्न हुआ ।</p>
+<p>(३) कचा: कघ :: इनां: क्य × इनां = गतावम और दोप भवमशेप सावनात्मक होगा।</p>
+<p>क्योंकि, कचां: कसा : : इचां: कसा × इनां । फल्पचान्द्र का भाग देने से हुआ---</p>
+<p>कचां × इचां , कव × इचां । हर श्रेश से कल्पचान्द्र का अपवर्तन दूने में फल श्रीर रोप सावनात्मक होगा । इसप्रकार ‘ सावनान्यवमानिस्युरचान्द्रेभ्यःसान विवानि चेत् ' यह उपपन्न हुआ--</p>
+<p>(४) कसाः कवः : इसाः ग्रेम्य × इमा नगतावम और होप खबगरोप चान्द्रात्मक रहेगा ।</p>
+<p>क्योंकि, कसाः कचां : : इसाः क्वां × इमा ।</p>
+<p>कवां≈कमा-†कब। दोनों राख्डों को अलग अलग इष्टमारन में गुएकर क. ल्पसानन का भाग देने के हुआ-</p>
+<p>. फसा × इमा कव × इमाकसा . कमा । इर खेश में कल्पसावन का व्ययवर्तन हेने में भग और राप चान्द्रसम्बन्धि होगा । इसप्रकार 6 साउनेम्पस्तु चान्द्राणि तच्छेर सद्रशासधा ।' यद् उपपन्न हुआ।।</p>
+<p>""" रामनाधारय ? का भाद स्पष्ट होगा है । १३--१४ । र है। तिथ्यन्त और सूर्योद्य कालके स॰यमें जवमरोग घटिकासक रहता है।उसको छोड़ देने से अहंगेल सूर्योदय समय में होता है। अन्यथा तिथ्यन्त काल का ही होता है।</p>
+<p>उपाति ।</p>
+<p>अमान्त में चान्द्र और संकान्ति में सौरगाम पूरा होताहै । उन दोनों के मध्य भे जितनी तिथि रहती हैं ने अधिमाम शेप विथि कहलावी हैं। क्योंकि सौर श्रीर चान्द्रेंका अन्तर अधिमाम कहताता है। अदर्गेण के साधन में गतमास में चेत्रादिगत चान्द्रमासों को सौर मानकर ओड़ देने से सकान्ति तक मास गत होते हैं। फिर उन में गत तिथियों को सौर दिन मानकर जोडने से इष्टदिन तक आहोग्ए होता है । परन्तु यह आइगेण सौरचान्द्रान्तर अर्थात् अधिमास शेष दिनों से अधिक होता है इम लेवे घटाना चाडिये । और अधिमास के साधन में अनुपात से लच्य अधिमास और उस के रोप को सौर दिनों में युक्त करने से भान्द्राइ होते हैं । इस स्थितिमें अधिमास रेापटिनों को जोडना प्राप्त होता है स्रोर पूर्व घटाना इमलिये 'धनर्णयोरन्तरमेवयोग -, इस नियम से स्रधिमास रोष मो छोड़ दिया।</p>
+<p>तिथिकी समाप्तिके बाद जितनी पड़ी में मूर्योज्यदी उस घड़ी को अवमरोप घटिका कहते हैं क्योंकि चान्द्र और सावन का अन्दर अवम होता है । अनु- तत से लब्ध अप्रम को तिथियों में घटादेने से तिथ्यन्त में मावनाइगेण होता । यदि सुर्योदय में खहाँगए सिद्ध करना हो तो तिप्यन्त में अवमरोप घटिका तोड़ देने से उदयकाल में होगा । इस प्रकार जोड़ना प्राप्त होता है । परन्तु यहां It भी 'धनर्छयो ---' इस नियम से व्यवमरोप घटिकाओं को छोड़ दिया तो वस स्वीर्य का आहर्भण होगया । ये सत्र उपपत्ति बहुत स्फुट हैं । १६-१८ ॥ मथोदयान्तरकर्मोंपपत्तिमाह----</p>
+<p>अहर्गणो मध्यमसावनेन</p>
+<p>कृतश्चलत्वातम्फुरसावनस्य ।</p>
+<p>तद्वत्यलेग उदयान्तराख्य-</p>
+<p>कमें द्रोनोनयुताः पत्तेन ॥ १६ ॥</p>
+<p>लड्रोदये म्युर्न कृत. रतथाद्ये -</p>
+<p>र्थतोऽन्तरं तचलमल्पकं च।</p>
+<p>योऽयमहर्भण आनीतः स मध्यमसारनेनेव । कुतः । रफु सा- मध्यमपानेन यावत्यगावास्या तदन्ते चान्द्रमाखान्तः । मध्य- मार्कस्य यरिमन् दिने संकान्तिस्तत्र संकान्तिकाले रविमासान्तः। तयो रविचन्दमासान्तयोरन्तरे यावत्यरितथयः सावयवास्ता अधिमासरोपतिथयः । यतः सौरचान्दान्तरमधिमासः । अहर्भणा नयने गताव्दा रविगुणास्ते सौरामासा जाताः । अतग्तेपु चैत्रादिचान्द्रतुल्याः सौरा एव मासा योजिताग्ते संकान्त्यवध्यो जातास्तेषु त्रिंशद्गुणेषु गततिथितुल्याःसौरा एव दिवसा योजिताः। इगतः सोरचान्द्रान्तरेणाधिका जातारतदन्तरमधिमासशेपदिनानि भवन्ति । सोरचान्द्रान्तरत्वात् । अतोऽधिमासशेषदिनान्येभ्यः शोध्यानि । अथ चाधिमासानयनेऽनुपातलच्धेरी मासेदिनी हते स्तच्छेपदिनेरचयुक्ताः सोंसहारचान्दाहा भवितुमईन्ति । एरमत्रा धिमासरोपदिनानि क्षेप्याणि । तत्र शोध्यानि । व्यतः कारणादधि मासरोपं त्यक्तम् । व्यथावमरोपत्यागकाःणमुच्यते । तिथ्यन्ताः नन्तरं यावतीभिर्वटीभिः सूर्योदयस्ता व्यवमरोपवटिकःः । यतः</p>
+<p>श्चान्द्रसावनान्तरमवमानि । यद्यवमरोपं न त्यज्यते लञ्याश्मेर</p>
+<p>वमरोपचटिकाभिरच तियय ऊनी कियन्ते तदा तिथ्यन्ते</p>
+<p>सावनोऽहगणो भवति । व्यथच सूर्योदयावधिः साध्यः । तिथ्य</p>
+<p>न्ताहर्गणोऽवमरोपवरीभिर्युक्तः सञ्चदयावधिर्भवति । व्यतोऽवमरोपे</p>
+<p>त्यक्ने स्वतः सूर्योदयावधिर्भवति ।</p>
+<p>भाषामाध्य ।</p>
+<p>श्रमान्त सक चान्द्र श्रीर संकान्ति तक सौर मास होना है। इसलिये भ्रमान</p>
+<p>के आगे रवि संकान्दि कालतक अधिमासरोप रहना है। दर्शान्तक याद जितनी</p>
+<p>निधि बीती हैं उनको सौर मानकर सौरदिन उनमें जोड़ देने में यह चान्द्रदिन</p>
+<p>सपूर अधिरोप दिनामे अधिक होणाता है इमलिने अधिमास रापना छोड़ हिन तिररचीन होने से उसके टुकड़े समानकाल में जदित नहीं होते, इसलिये विषुगद् धुत्तका मध्यमगीत कछोत्पन्नासु चिह्न जव चिविज में लगैगा उस समय मध्यम गति कलातुल्यासु चिंद्र नहीं लगता । किंतु उन चिह्नों का जो अन्तर है उसके तुत्य चितिन से नीचे रहता है और कभी ऊपर । इसी कारण मध्यम साबनाहर्गण से जो मह सिद्ध होते हैं वे ठीक चितिज के नहीं होते, किन्त उक्त अन्तर से अन्तरित रहते हैं यही अन्तर उदयान्तर है अर्थात् मध्यम और स्पष्ट सावनों का अन्तर काल है। इसलिये मध्यम सापन से सिद्ध महों में उनको ठीक चितिजस्थ करने के लिये उदयन्तर-संस्कार आजस्यक हुआ । केवल रविवर्पात में मण्यम और स्पष्ट सायन तुन्य होते हैं, इसलिये वहां उक्त संस्कार का अभाव होता है। परन्तु फिर अन्तर पड़ता है। यो पदादि में आरम्भ, उन के मध्य में परम और खन्त में शून्य होता है । इस प्रकार चारो चरणों में ष्मभाव होने से वर्ष में चारदका शून्य होता है। इम संस्कार के तिनाही बग्न- गुत्र ने जो ‘लड्डानमयाम्योत्तररेगायां भास्करोद्ये मध्या.’ मध्यमाधिकार ३४ यह लिखा है यह रासइत है ॥ श्रयोदयान्तरमाह---- मध्यार्कभुका असवो निरक्षे</p>
+<p>ये ये च मध्यार्ककलासमानाः ॥ २० ॥ तदन्तरं यत्रफुरमध्ययोस्तर-</p>
+<p>द्यपिएडयोः स्यादिवरं गतिन्नम् । हतं द्यरात्रासुभिराप्तलिसा-</p>
+<p>हीना ब्रहारचेदसवोऽच्वकाः स्युः ॥ २१ ॥ तदन्यथाब्बारतु निजोदयेश्चे-</p>
+<p>दुक्रासुपूर्भं विहितं तदानीम् । कृतं तथा स्याचरकर्ममिशं</p>
+<p>कर्म ग्रहाणासुद्यान्तराख्यम् ॥ २२ ॥ युगादेरारभ्य वर्तमानरविवर्पादेः प्राय्यावान् मध्यमसावनस्तावानिव स्फुग्सावनः स्यान् । किंतु रविनपदिरुद्धं यात्रान् मध्यमनावन- रतावात्र रफुरः । अत्रतदृत्यखेरा उदयान्तराख्यकर्मोद्ववेन फले- नोनयुताः सन्तो लङ्गोदये स्युर्नान्यया। लङ्गायां भाष्करोदये मध्या इति यदन्येरुक्नं तदसत् ।</p>
+<p>प्रसा ।</p>
+<p>रफुटसावनस्य चलत्वात्प्रतित्तण्मन्यादृशरवाददर्भणो मध्यम• सावनेन कृतः । तदुः थर्खेटा मध्यमाहर्भशोत्पादितग्रहा उदयान्त- राख्यकर्मोज्रयेन फलेनोनयुताः सन्तो लङ्कोदये रयुर्नान्यथा। उदया न्तरसंस्कारमन्तरा लङ्कायां भ स्करोद्ये मध्या न भवन्तीत्याचार्थाभिन- तम् । तथाचैः पूर्वाचार्येनं कृतम् । यतरतदुद्यान्तराख्यकर्मान्तरं</p>
+<p>चलमस्थिरमल्पकं चेत्युपेतितमिति भावः ।</p>
+<p>भाषाभाष्य ।</p>
+<p>स्तप्टमायन के प्रतिच्छा भिन्न होने से आइगेछ सध्यम सावन मे किया गया है।</p>
+<p>इसलिये आहर्भण से साधित महा में उदयान्तर संस्कार करने से वे ठीक लहोर्य</p>
+<p>रणाजन जराज के सामज नवान व्युपायर सरकार करना से ठाव रहे।में माध्यम होते हैं, अन्यथा नहीं । पूर्वाधार्थों ने इम उदयान्तर संस्कार को खं-स्थिर और स्वल्य होने से प्रहों में नहीं किया है ।</p>
+<p>स्पट सावन के प्रतिचण भिन्न होने से आदगेण का साधन गावम सावन</p>
+<p>त्रपर्चि ।</p>
+<p>ट्या है। इसलिये मण्यम अहमेख से अदमेख में साथम मण्यम सिंहनहीं होते। कभी मुर्योदय के पूर्व और कभी पीछे होते हैं। सपान में लामही होते। कभी मुर्योदय के पूर्व और कभी पीछे होते हैं। सपान में लामुत्त में मण्यम सूर्यके प्रदेशक<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">5</a></sup> निरत्तरेश में मध्यार्कभुक्तासु और मध्यार्ककलातुल्यासुओं का अन्तर स्पष्ट श्रीर सध्यम अहरोए का अन्तर है। उस अन्तर को गति से गुएकर आहोराजातका भाग देने से लब्धफल को आसुवों के न्यून होनेपर प्रहमें घटादेना अन्यया जोड़देना अर्थात् विषमपद में फल ऋए और समपद में धन करना । इमप्रकार मध्याके भुकास सिद्ध होते हैं । यदि स्वदेशोदय से मध्याके मकास सिद्ध कर के यह जदयान्तर कर्म कियामाय तो प्रहों में चर संस्कार स्वतः होजाता है ।</p>
+<p>सप्रपति । पूर्व श्लोकमें उद्यान्तर-संस्कार का कारण वतलाकर अब उसका साधन प्रकार मतलाते हैं। मेपादि से लेकर सायन सूर्यकी जो भुक्तराशि हों उनके निरच्देशीय उदयोंका योग करना । और जिस वर्तमान राशे के मुक्त खेराई। उनको भी उस राशिस-म्वन्वि बदयासुओं से गुएकर और उसमें सीस का भाग देकर जो असु मिलें । जनको भी निरचदेशीय उदयों के योगमें जोड़देना। इसप्रकार सध्यार्कभुक्तास सिद्ध होंगे । इतने असुओं के समान, कालमें नाक्त्रदिन के अन्तर लड्डामें मध्यम सुर्य दोता है। प्ररन्तु अहर्गण से जो मह मिद्रहुए हैं वे मध्यार्थकता के समान असु कालमें नाच्यदिन के अनन्तर के हैं। इसलिये मध्यार्रभुकासु और मध्यार्कनला- तुल्यासुओं का जो अन्तर है वही राष्ट्र मध्यम अहर्गणों का अन्तर है। वही सूचीं- स्यों का अम्तर है। वही उदयान्तर है। वही जनके साधन के लिये अनुपात किया?---</p>
+<p>गतिक × अन्तरासुगतिक × अन्तरासु = उद्यान्तर । यह अहोरासुः गतिकःः ः धन्तरासुः ≕-</p>
+<p>श्वहोराभ फल, यदि कलासे असु अधिक हो अर्थात् समपद में, मह में धन करना चाहिये । और यदि असुओं से कला अधिकडो अर्थान् विषमपद में ऋण करना चाहिये । यहांपर यदि स्वदेशोदय से मध्यार्क के भुषतसु सिद्द कियेनायें नय महों में चर संस्कार स्वयं होजाता है । और योद स्पष्टसूर्य के मुकास महत्विये जायें, तत्र उदयान्तर-भुजान्तर-चर ये शीनों संस्कार स्वतः होगाते हैं। यह उ-दयान्तर-संस्कार † सरनान्तर होने से प्रहीं में पूर्वाचार्यों ने नहीं किया, यह मामार्यको कथन है। २० - २२। t इस उदयान्तर-सरहार को अधेभी गोलम यों में इक्षेशन आए टाइमस् ( Equation of time ) के नाम से लिखा है। इंसवा अर्थ वालममीवरण है। मुसापिया रीते क चड़मार इमता वपपादन सहेप से इमप्रकार है --</p>
+<p>साथनांशेन रविणा मेपादेरारम्य ये अक्ता राशयस्तत्सम्वन्धिनीः ये निरक्षेदयासवो गगनभुण्यपट्कचन्दा ९६७० इत्यादयस्तेर्ण- मैक्यं ऋत्वा अञ्चयमानराशीर्यं सुका भागारतांरतदुदयासुगिः संगुएय त्रिंशता ३० विसज्य लच्धासवोऽपि तत्र क्षेप्याः । एवं मध्यार्कभुक्रासवः स्युः । भदिनान्तादूर्धं तावत्यस्वात्मके काले लङ्कायां मध्यमार्कस्योदयः । तत्कालोहि ग्रहाः साध्याः । अथ चाहर्गणेन चे सिद्धास्ते मध्यमार्ककलामितेऽस्वात्मके काले भदि- नान्तादूर्ध्व जाताः । अतोऽछूनां फलानां च यदन्तरं तेनाकोंद- योऽन्तरितः । अतस्तदुदयान्तराख्यं कर्मोच्यते । तेरन्तराखभिर्भ- हगतिं संगुपयार्कसावनाहोरात्रासुमि २१६५६ विभज्य लब्धकला इहे ऋएं क.र्याः । यदि कलाभ्योऽसवोऽल्पकाः स्युः । अन्यया धनम् । यदि तु स्वदेशोदयेर्मध्यमार्कभुक्वासूनानीयेदं कर्म कृतं तदौदयिकानां श्रहाणां चरकर्मापि कृतं स्यात् । यदि तु स्फुगर्क- अकानसून् स्वोदयासुभिरानीयेदं कर्म इतं तदोद्यान्तरभुजान्तर- चरकर्माणि त्रीरायपि इतानि स्युः । तहिं कथमिदमुदयान्तराख्यं कर्मांदीने कृतं तदाह । यतोऽन्तरंतनलमल्पकं च । वर्षचरणान्तेषु चतुर्ण्वप्यन्तराभावः । तन्मध्येप्वन्तररय रुद्धिक्षयो ।</p>
+<p>2711</p>
+<p>गिरचे ये मध्यार्कमुक्ता अमवः येच मध्यार्ककत्तात्रच्यासवरतेपां यदन्तरं तत्म्फुटमध्ययोर्थ्विएडयोग्हर्भेखयोर्थिवरमन्तरं स्यात् । तह तिमं चुरात्रासुभिर्हनं विभक्तं विधेयम् । आत्ततिताम्यो ग्रहाहीनाः कार्याः । यदि असवोल्पकाः । यद्राधिकारतद्। आढयाः कार्याः । शेपं ग्फुटमेव ।</p>
+<p>185</p>
+<p>1.23</p>
+<p>1200 48</p>
+<p>गीन्तृतू. अब इतहेर म बन्दना किया राष्ट मुर्व ' स ' हे । तब उत्तरा चरणान I क होगा. क्योंकि श्रा- श्रीतव्रत नाधीवत्तपर सम्बन्ध हे. इसलिये क चिम से सपात I तक नाधीवत में वर्धना चारतत ही होगा। से मध्यम सूर्य है. अर्थात् T से नाहो इतगत मध्यम सूर्य है। के गही इत म स्पष्ट हेये स्थान है। T स क गालीय नियुत्त में, T स क्ये होन से T क से अधिक है। इसलिये स्पट सूर्य T क, मध्यम T से से पश्चिम होने से प्रतिदिन पहिलेही उदय हो प्राप्त होगा । व्योंकि पत्तभावाल घही र ज स देत हे । इससे यह काल समाकरण का भाग ऋष हागा । इसका परममान--- १ • कला होगा । रसीप्रकार यह निश्चित होता है कि अपनान्त स सपात निंदतक पत्तमाहाल घडीवाल से मद होने से, कलिसमीवरण का भाग घन हागा । उसका भाग परम +१ के कला होगा ।</p>
+<p>अन (१) कारण=' क ' भार (२) नारण=' य' करनना करने से उपर जो लिखागया हे उसना साराश या हवा --</p>
+<p>(१) के मानजा वर्ष में सूर्य के नीचस्थान और उबस्थान में अभाव होता है। अर्थात् २१ रिमम्बर घोर १ उलाई हो । चौर परम धनमान + ेक्ला मार्च मास ने चात से- केकला सिनग्तर क धाननक बदलता ह।</p>
+<p>( &lt; ) ' य ' मार्रा वर्ष में चार दका अमार होता है । दोनों सपतों में घोर दोनों सपना ना में । सपान से अपनात तक " य " अग थोर अपनात से सपान तक धन होता है । और घन + १ • कवा अपने प्रसमान मे---१० तक बदखता है।</p>
+<p>( ३ ) क आर य का योग वा च नर, उनके एक वा निपर्शत राशियों के चतुमार, करने से, बान- समीकरण का मात्र मिड होता है । इसप्रवार क और य का बाजगडिवातुमार जा यांग हागा वही वाल- स रापरण होगा। य' वा परमगा यह हे - य गत्तानी रत्य रपष्ट थीर मध्यमहात या धातररूप होता है। जन राएवाल से मध्यमवान अभिर. होता हे उस रुमय थाता धन होगा है। ओर जब मध्यमबाल से राष्ट धरित होता हे तब दोनों पा बन्तरण्य होता है। पलभायन्त्र से की बाउझान होना हे यह रपष्ट और जेवयहां ( natch ) मे तो कालजान हाना हे पढ़ मध्यम होता है । इसलिये यदि इनदोनों के कालों का व्यन्तर कियाजाय तब बहभी बालसमीराण रूप है।</p>
+<p>( स्पष्टवाल )=नालसमीकरण । इस्त्रवार, (मप्यमवाल)</p>
+<p>(पलमाकात)=कालसमीगरण। অথবা,</p>
+<p>( प्रशेषाख )</p>
+<p>माछ स्री कातिष्टत में भगण करता है आहे मणम सुर्य ५६'। =" इसगति से नाडीहत में भमण बरता है। परन्तु मान्निइस में स्टल्य थी गति बदला करती है और नाईातृत में एकाकार रहती है। इसलिय यह प्रतीत होगा हूँ कि कलममावरण दो कारण से उलन हांना है।</p>
+<p>( ! ) भूपरायत के उतीन्द्र से, बातियूत में स्पैधी अनुहरगाने ।</p>
+<p>(२) परमवाति।</p>
+<p>थव प्रथम इनदानों , शारणों का चलग चलग रिचार वरके हिर हनकी तयोगगालि से, वर्ष में वान शमीतरण कर परम और कर उसना सभार होगा है, इसना विचार कियानायमा।</p>
+<p>(१) देपलर के दूसरे नियम से यह तिय हुया है कि जब पृथ्वी चपने खतमें अमय करताई सर्गक पास वर्षात उसके नीचरयान में पहचती है, तर उसका बेन बहुत होजाता है । यह प्रायः ३१ दिमन्तर ही पहचा करती है । इसलिये प्रथी जिसगति के नियन से जातिहन में अमण हिया करती है उह गति उगतमय में बहत बदनानां है । प्रधी अपने यत्रमें पश्चिम से प्रार्थने घमती है, इस अमय से स्पष्ट साब ने दिगमध्यम सारनदिन से बडा होगा। ग्रीर रविगेवस्थान में पृथ्वी के पहुंचन पर अर्थ तु ३१ दिगम्बर में यदि पत्रमा धौर घड़ीको एक साथ हा चला दियानाय तन रपटराल मध्यमराल के चतर्गत होना है। यह स्पष्टकाल को घटती मायः तीनमासनक होती है, जबतक कि पृथ्वीकी स्पष्ट और मध्यम्मनि समात क होनाय अर्थात् वह पदान्त यो न पहुंचे । इसप्र हार पृथ्वी वी अतुल्यगति से जो वालसमीहरण वी भाग उत्पत्र होता है, वह मार्च मासतक परम होवर प्राय धन ७ कला, य मिनट होता है । उसके माद फिर पलमाकाल घड़ीराल से बढ़ता है और बत तीननास में जितना कम था, वह पूथी के उचमें पहुंचने पर पूरा पड़ार किर मध्यम और स्पष्टवाल समान होनाते हैं । यह माथ १ जलाई को होनावा हे । उस समय, पृथ्वी भी अनुल्यगति से जो कालमर्मावरण उत्पन्न होता है उसवा अभाव होजाता है ।</p>
+<p>रेसी प्रकार देखने में चाता है कि उछ रवि उच से उसके नीचत्यानतक कालसमीकरण चपने पर- ममान भरण ७' वला सितम्बर वे अन्ततक होता है।</p>
+<p>(२) कान्ति के वशसे चर में सदा अतर पड़ा करताहै। कल्पना निया, नीचे लिखे चेत्रमें, 'स' स्पष्टमूर्य ग्योर 'स'' मध्यम स् रे है । वे दोनों सायन मेपादि से स्पष्टवान्तिवृत्त भीर मध्यम नाईव्हन म चले थीर सायनतुल≓में जावर दोनों एक होगये। उस समय चरका घभाव हुवा। घोर दोनों अपनी में घर परमहुचा । चर्यात् सायन मेपादि और साप्तनुत्तादि में चोर कर्ठादि मनरादि मे कम से झा"त भाय और परम उत्तर वा दविय होने से चरभी शन्य और परम हुआ। इन चार स्थानों म झानके पशम जो बालसमी रेए या माग उलाज होना है, यह ग्रन्थ होता है । इमयजार वर्षमें चारवार उनका चगत मिद्र त्या। जो प्रह उदयान्तर के संस्कार से लड्डोदयकाल के सिद्ध होते हैं वे देशान्तर संस्कार से निज देश के उदयकालिक सिद्ध हो जाते हैं। देशान्तर दो प्रकार का है। एक पूर्वापर। दूसरा दत्तिगोत्तर जिसे चर कहते हैं। तत्र तावत्पूर्वापरमाह--- यल्नद्वोजयिनीपुरोपरि कुम्बेत्रादिदेशान् स्पृशत् सत्रं मेरुगतं बुधेनिंगदिता सा मध्यरेखा अवः। आदौ प्रायुदयोऽपरत्रविषये परचादि रेखोदयात् स्यात्तस्नात्मियते तदन्तरभवं खेरेष्वृणं स्वं फलम् ॥ २४ ॥ लङ्काया मेरुपर्यन्तं नीयमाना रेखोजयिनी कुरुन्नेत्रादिदेशान् स्प्रशन्ती याति सा मध्योखेत्युच्यते । रेखायां यदार्कोदयस्तत्का- लान् पूर्वमेव पूर्वदेशे भवति । रेखोद्यकालादनन्तरं पश्चिमदे- शेऽकोंदयः। तदन्तरकालस्तदन्तरयोजनेः स्पष्टभूवेष्टनादनुवातेन ज्ञायते । यदि स्फुरवरिधियोजनेः पष्टिवटिका लभ्यन्ते तदा रेखा स्व रुर्योरन्तायोजनैः किमितीति त्रेराशिकेन देशान्तरवटिका लभ्यन्ते । मध्यगत्याथचानीता नाड्यग्ताभिरनुपातः । यदि घ- ्रदीपथ्या ग्रहस्य गतिकला लभ्यन्ते तदा देशान्तरघटीमिः किमिति।</p>
+<p>योजनेरेवानुपातः । स्फुरपरिधियोजनेर्गतिः प्राप्यते अथगा तदा देशान्तरयोजनैः किमिति । फुलं कुलाः प्रागृणं यतुरुतत्रा- दाबुदयः । पश्चाद्धनम् । यतस्तत्र रेखोदयादनन्तरमर्कोदय इत्युपपत्रम् ।</p>
+<p>येऽनेन लद्बोद्यकालिकास्ते</p>
+<p>देशान्तरेण स्वपुरोद्ये स्यः।</p>
+<p>देशान्तरं मागपरं तथान्यद</p>
+<p>याम्योत्तरं तचासंब्रमुक्रम् ॥ २३ ॥</p>
+<p>य उदयान्तरकर्मणा लड्डायामोदयिका ग्रहाजाताग्ते देशान्तर- कर्मणा स्वयुरोदयिकाः स्युः । तच देशान्तरं दिविधम् । एकं पूर्वा- परमन्यद्याम्योत्तरम् । तचरसंज्ञमुक्रम् ।</p>
+<p>प्रभा ।</p>
+<p>ये ग्रहा अनेनोदयाग्तरसंस्कारेख लङ्कोदयकालिका जातारते हि देशान्तरसंस्कारेण संस्कृताः स्वपुरोदये स्यु : ।</p>
+<p>यह कम से , परवरी , में , अगरत और नवम्बर में होता हे । ओर " क " वा माल ± " से कमी यधिक नहीं होतका । इसलिये यह तिद्ध होता है कि जपर ात्तले महीनों में वालसमीवरण (क+य) उसी राशिसम्मधि होगा जिस राशिसम्बधि ' य ' है । चाहे ' क ' का मान श्राय ही व्यथना धर ।</p>
+<p>वर्षे में घालसमीकरण के समाव के दिन यह है-आग १६ एप्रिन १५ जून, १ सिनम्बर और<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">6</a></sup></p>
+<p>रेचप</p>
+<p>रगशास</p>
+<p>01 TR 87</p>
+<p>म्पंट,</p>
+<p>11= -11</p>
+<p>1-1-6</p>
+<p>11-11-17</p>
+<p>राबाजर देशान्तर का साधन कई प्रकार में होता है। येथ में भी होता है। मिझान्त- अस्वविवेक में कमलाकरभट्टने मुलांश साधन वरके देशाग्तर निवाला है। निरस्- रेला में रोगवपतन से २० श्रारा पर स्मालवात्ता नगर की कल्पना थी है। उस क और रेमापुर का मध्यपरिधियत जन्तर ११९ सिंह किया है। इमीको सूर्णम स्तेर्ते । इमप्रपार रेगापुर और स्वरेशने मुनाशोंको सिदकरने अनुपान विमा-</p>
+<p>६० : गर .: मुना:</p>
+<p>3500 × 7 = 10 × 7= 111.</p>
+<p>360</p>
+<p>\:३६०० ३: सः</p>
+<p>। इमयकार 'तिथी सु दरागव्र "न्" उत्तरन हो ग्र हे । ( देगी तरब ALL WE REAL विवेड, मध्यमाधिकार )। २४ ॥</p>
+<p>प्रभा ।</p>
+<p>रेखोदयादादौ पूर्वदेशे प्रागुदयः । अपरत्र पश्चिमदेशे तु पश्चा- दिति देशान्तरं प्रागृगं पश्चाद्धनं कियत इत्यर्थः ।</p>
+<p>भाषामाच्य ।</p>
+<p>लद्धा से मेरतक कुरुत्तेत्र, उज्जयिनी--आदि देशों में होती हुई जो रेखा है डस को भूमि की सध्यरेखा कहते हैं । रेखापुर से पृत्रे देशों में प्रथम सूर्योदय और पश्चिम में पीछे से होता है। इसलिये देशान्तर संरकार पूर्व में उछा पश्चिम में धन किया जाता है।</p>
+<p>उपपति ।</p>
+<p>रेखापुर में जब सूर्योदय होगा उस समय से पहिले ही उस के पूर्ववर्ति देशों में सूर्योदय होगा । और रेग्येहय के वाद में पश्चिमवर्ति देशों मे होगा। मध्य रेता और स्वदेशान्तर स्पष्ट भूपरिधि में योजनात्मक होता है उसी की देशान्तर योजन फहते हैं। रेखोदय फाल के किनने काल पूर्व या प्रधान स्वदेश सूर्योदय होगा, उसके साधनार्थ अनुपात-</p>
+<p>स्यपयो : ६० : : देयो : फल रेग्यापुर और स्त्रपुर के सूर्योंडय पटिकाओ का अन्तर होगा। इसी को देशान्तर घटिका कहते हैं। यह लदाने पूर्व किंवा पश्चिम मेलनात्यालिक भुषांश.के समान.हे. !.</p>
+<p>णयना प्रकारान्तर से अनुपात-<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">7</a></sup> में घटा देने से लम्पांश रहते हैं। वह स्ववेश और मेठ का योजनात्मक अन्तर है। मेच को केन्द्र मानकर ८०ं से जो वृत्त होगा वह निरच्चदेश में होकर जायगा, उसी को मध्यमपरिधि कहते हैं। और जो वृत्त लम्यज्या तल्म व्यासार्ध से बनेगा वह स्पष्टपरिधि स्वदेश की होगी । यह परिधि मध्यमपरिधिके समा- नान्तर होती है और उस से छोटी होती है। यहा पर मध्यमपरिधि से स्वदेशीय रपष्टपरिधि का साधन करते हैं---</p>
+<p>मप×लज्या</p>
+<p>⇒स्पष्टपशिधि ॥ २५ ॥</p>
+<p>ल च्या</p>
+<p>मध्यगतिवासना समाप्तहई। इदानी गोलंविवक्षुरादौँ ज्योत्पत्तिकथने कारणमाह—</p>
+<p>पटो यथा तन्तुभिरूर्ध्वतिर्य-</p>
+<p>ग्रुवेर्निवद्धोऽत्र तथैव गोलः।</p>
+<p>दोःकोटिजीवाभिरमं प्रवक्तं</p>
+<p>ज्योत्पत्तिमेन प्रथमं प्रनद्ये ॥ १ ॥</p>
+<p>स्वदेशमेर्वन्तरयोजनैर्य-</p>
+<p>जम्वाशजेमेंहगिरेः समन्तात् ।</p>
+<p>वत्तं स्फुटो भूपरिधिर्यतः स्यात्</p>
+<p>त्रिज्याहतो लम्वगुणः ऋतोऽस्मात् ॥ २४ ॥</p>
+<p>स्वपुरस्य भेहगर्भस्य चान्तरे यावन्ति योजनानि तावन्ति लम्बांशजानि । यतो निरक्षदेशस्वपुरान्तरयोजनान्यक्षांशजानि । भागेभ्यो योजनानि च व्यस्तमित्युपपद्यत इत्यर्थः । तैर्लम्त्रांश- जैयोंजनैभेंग्रीगरेः समन्ताद्यदृबत्तमुत्पद्यते स स्फुरो भूपरिधिः । यो मध्यपरिधिः पठितः स निरखदेशोपरि। अयं तु स्वपुरोपरि। अतः किंचिन्न्यूनो भवति । अय तदानयनम् । मध्यमपरिधेरभीष्टं त्रिज्यातुल्यं व्यासाधं प्रकल्प तरिमन् व्यासाधं स्वयुरे यावती लम्बज्या तावत् स्फुटपरिधेर्च्यांसार्धं भवितुमईति । अतस्तेन त्रेग शिकम् । यदि त्रिज्याच्यासाधें मध्यमः परिधिर्त्तभ्यते तदा ल- म्वज्या मिते क इति । फलं स्फुटपरिविरित्युपपनम् ।</p>
+<p>इति गोलभाष्ये मध्यगतिवासना । अत्र ग्रन्थसंख्या १७५ ।</p>
+<p>प्रभा ।</p>
+<p>स्वदेशस्य मेरोध्य यान्यन्तरयोजनानि तैर्लम्वांशजैर्लम्बांशोरपन्ने- मेंशगिरेः समन्ताद् यद्वृत्तं स रफुटो भृषरिधिः ।</p>
+<p>इति प्रमायां मध्यगतिवासना ।</p>
+<p>आपामाध्य । ें स्वदेश और मेरुका जो लम्बांश तुल्व व्यन्तर बोजनहे उम व्यासार्ध में मेरु गिरि के चारों तरफ जो उत्त होगा उस को स्पष्टपशिधि कहते हैं । इसलिये उस को सम्बज्या से गुरएकर त्रिज्या का भाग दिया है।</p>
+<p><em>Scan pages 89–121 of the <a href="https://archive.org/details/in.ernet.dli.2015.406050">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p89-1">
+<p>आर्यमट ने चपने ' चार्यभटाय ' में सबने पहल यह निद्धात जिला है । जैमा ---</p>
+<p>श्वत्लोमग्रतिनारिय प्रयायचल विसामग् यहन् ।</p>
+<p>खचलानि भानि तबस्तमपरिचमगानि लडाराम ॥</p>
+<p>इसका भाव यों है • जैसे नावपर चडेहुने मतुन्य को जिनर यह जाती ह उसस विपरांत दिशा म तीरके अचल बुत थादि चलने हुए मतान होने है, इसी मकार निरंत देशमें अचल नवन प्रेंसे परिच दिशामें जानेहुये मनीत होते हूँ । ' इसले भूमिका परिचम से पूरीदिशा में गति सिद्धईई है । यहां मिद्धान भाजवत विज्ञान से इदहोकर सर्वमाय हथा है। परन्त हमारे देशमें चार्वमट के पांचे एल, श्रीपति चारि त्रावायें। ने इस सत्ररूप सिद्धातपर निचार न परके उलटे खण्डन है। दिया है । इस लिये इस सिद्धान की सबसे पहले यहा उत्पति होने पर भी युद्धि नहीं हुई। श्रीर यहभी कारण हे कि जिन प्राष्ट्रतिक नियमा से रस मुझमण थे। उपपति होनी है, वे नियम भी प्राचीनकाल में निरोप सीतिसे झात न थे।</p>
+<p>नुअम सिदान का खण्डन शापति न इसप्रकार किया ह -</p>
+<p>नीरयोऽनसीमगमनादचल यथा न चापन्धते चलाने नैवमिलाअमेग ।</p>
+<p>सहारम्प्रार्थ्ययन्तद्भवस्यायग्रंतं सुरिधरम्पानि वर्शन् अन्तिन् ॥</p>
+<p>यथनमगरवरा विद्या खनीडमामाइयन्त्रिन सल् जमये धरिन्या ।</p>
+<p>हिथाम्प्रदा ग्राप न मुरिषयोपुच खुर्देशस्य पूर्वमयनेन विगय हान् ॥</p>
+<p>भगीखवेगमनिवेन समारणन केन्वाइग्रेज्यपरादिग्यतत्र सदा स्थ ।</p>
+<p>मामादभ्यसीरात्यपि मपनति तत्माद्धम मुह्रगजन्त्र चताऽचले ।</p>
+<p>यांग राजाचार्य के रखीक ये है---</p>
+<p>थ्यदि च अमति कमा तदा स्वतुमाय कथमान्यु स्वता ।</p>
+<p>इपराजमान महाइम्सना तपनान म्युरवापनेहियाँ॥</p>
+<p>पत्रीभियते अप भवा बरणासाभियांची जजडन ।</p>
+<p>अग्र सादगगात्रधा भाग् तथावेना दिवा परिभज्ञ स&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-1">
+<p>और श्रीपति, लझ आदिकों ने जो शहुाएं को हैं कि ष्ट्रथियों के चलने परभूपृष्ठ के पद्र्धि गिरपहेंगे, पद्तियों को अपना घोंसला न मिलेगा, यह सब सा*'' मान्य राष्ट्राएं हैं । क्योंकि सब पदाये अपने गुक्तर के अनुसार श्रियों के तरफबसके केन्द्राक्र्ययाक्षि से खिये दुए हैं। और यह आकर्षण श्रियों के वारॉतरफकई मीलतक होता है। इसलिए जो भूप्रष्ठ के पड़ाये दें, वे सब जहां के तहां इसी भांति कितनेही राद्धा, समाधान हैं । यहां मूछमए की मोटी वातें संवेपसे लिसी गई हैं । बास्तव में इस विषयका विचार यहा गहन और उनका सम- मना भी कठिन है । यहां केवल दिग्दर्शनमात्र किया गयाहै ।) १ 1 २ ॥&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>सिंशदिनः सावनमास एव ॥ = ॥ ىلۇردىيىتە ، كەلەرەلەت بارتىتىد دىيەرىكىرا، 4&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-1">
+<p>। ५४ । २७ इत्यादिः १ सीरमासः : २१ । ३१ । ५०.</p>
+<p>इसप्रकार चान्द्रमास में ३२। १५। ३१ इत्यादि सौरमासादि प्राप्नदुये। इत्री सौरमासों मे एक चान्द्रमास वा व्यथिमास पड़ता है यह सिद्ध हुआ। यों युग सौरमाम और परुप सीरमामों से युवाधियाम और प्रन्याधिमाम भी गए हैं। जाते हैं।। १० 1 ११।।&#160;<a class="footnote-backref" href="#fnref:p103-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-1">
+<p>न गल्पन पुर्वत वन्सारक ाजपना वला ठाता इ उन पा व्यागयएक इत करने पर बर बाड़ी इत्तक जिम विद्व पर संवातहरे यहां में संवतनाही एत से मध्यमगतिरहालूल्यायु होते हैं। इन को ताहत ६० वहीजोड़ने मे रविका मध्यम सावनराख होता है। ऐन ओ झान्तियुत्त में प्रवेश है उस पर घ्रुर प्रोतहत्त परने से यह जहां नाडी. संपान परे उस विन्दु से गंभात तक मध्यम गांत यलोत्यलामु होने हूँ। ह&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-1">
+<p>दिसम्बर । स्वोर परम धन कल १४' । २० इतना ११ करवरी को स्वोर परम अध्यप्रल १६' २१", ३ मनम्बर को हुवा करता है । यह उक्त दानों कहों के याग से सप्रत पत्त इ । यह वात गय में इसप्ररार स्पष्ट प्रतीत होती हे -</p>
+<p>चेर,</p>
+<p>इस क्षेत्र में "ो। मध्य में सी प्रीरिला है उस में वालसमीऋत्य वा चयाव दिललाया गया है चौर उस रेला से जा च'गा राइ छेत्र का दो स्थान में खम्ब रेला से व्यत्तर दिखलाया हे यह भियत दिनों में भा पाण गणहरा है। यह सिपय अति महम है। उपयोगी होने से. सचप में यहा लिखा गया है।&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-1">
+<p>गकः देघः इस प्रकार क्लात्मक पत को महों में संस्कार करने ने स्ववेशोदय के होते हैं । अथवा एकटी अनुपाठ में साधन किया-</p>
+<p>स्यपयो : गइ .: देयो</p>
+<p>इस प्रवार फल गमान जाता है। चेत्र स्थिति यों है। स्पष्टम् । जमा । वथा अर्ध्वतिर्यप्र्येस्तन्तुभिः स्त्रैःपटो वस्त्रं निवरो भगति तथैवात्र गोलोऽप्यूर्ध्वाधो दोःकोटिजीवाभिर्निबद्धः । अर्मु गोलं प्रवक्तुमाख्यातुं प्रथमं गोलारम्भइत्यर्थः । ज्योत्पत्तिभेव प्रवच्ये व्याकरोमि । भाषाभाष्य । जैसे चड़े बेडे सूत्रों के सयोग से वस्त बुना हुआ होताहै उसी प्रकार यह गोल भी भजज्या कोटिज्याओं से वेष्टित है इसलिये पहिले इस गोल को स्वरूपझानार्थ क्योत्पत्ति का निरूपए करताहू ॥ १ ॥&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="golaswarooprashnaadhyaya.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. Golaswarooprashnaadhyaya">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. Golaswarooprashnaadhyaya
+</div>
+</div>
+</a>
+<a href="jyotpatti.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. Jyotpatti">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. Jyotpatti
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

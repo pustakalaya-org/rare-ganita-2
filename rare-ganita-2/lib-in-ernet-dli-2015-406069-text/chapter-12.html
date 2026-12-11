@@ -1,0 +1,557 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-406069-text/chapter-12.html">
+<link rel="prev" href="chapter-11.html">
+<link rel="next" href="chapter-13.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. नवमविनोदः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. नवमविनोदः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Siddhanta Devagya Vinod (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+देवज्ञविनोद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+दैवज्ञविनोदस्थविषयानुक्रमः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अथ प्रथम विनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीयविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीयविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चमविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. षष्ठविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. सप्तमविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अष्टमविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. नवमविनोदः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-12.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. नवमविनोदः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 नवमविनोदः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. दशमविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. एकादशविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. द्वादशविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. त्रयोदशविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. चतुर्दशविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. पञ्चदशविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. षोडशविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. सप्तदशविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. अष्टादश विनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. एकोनविंशतितमविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. विंशतितमविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. एकविंशतितमविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. द्वाविंशतितमविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. त्रयोविंशतितमविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. चतुर्विंशतितमविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. पंचविंशतितमविनोदः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 नवमविनोदः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9">Chapter 9: नवमविनोदः<a class="headerlink" href="#chapter-9" title="Permanent link">&para;</a></h1>
+<h2 id="91">9.1 नवमविनोदः<a class="headerlink" href="#91" title="Permanent link">&para;</a></h2>
+<p>लब्ध १८ तन्मितखंडज्या ३१७७ यह गत संज्ञक है. और गम्य संज्ञक ३२५६ इन दोनोंका अंतर ७९ इस्से शेष १९१। ५४ इस्से गुणके ५१ ६० । ६ तत्त्व छोचन २२५ के भागसे लब्ध ६७ । २२ को गतभुजज्या ' पिंडमें जोडे स्पष्टज्या ३२४४ । २२ यह हुई अथ स्पष्टपरिधि लानेकी विधिः--पुग्मांत रविमंदपरिष्यंश १४३७ ओजांतपरिष्यंश १३ । ४० ओजयुग्मांत २० से भुजज्यागुणके ६४८८७ । २० त्रिज्याके भागसे . लब्ध कलादि १८ । ४२ ओजवूत्तयुग्म वृत्तसे अधिक होनेके कारण युग्म- वृत्तमें झण किये स्पष्ट परिधिः १३१४ १।८ गुजज्यागुणके४४० १ भगणांशके भागसे लब्ध भुजफल १२३। २० यही धनु और यही कलादि मंदफल कहलाता है यहां मेपादि केंद्रवशते मध्यमरवि में योगते स्पष्ट रवि • । ८। ४०। १६ अथ गत्यानयनम्-रवि केंद्रगति ४९ । ८ दोज्योंतर ७९ से गुणके ४६७१३२ तत्त्वनेत्र २२५ के भागसे टब्ध २०। २४५ को स्व- ' मंदपरिथिसे १३ । ४१०८ गुणके २८३५९ भगणांशके भागसे लब्ध कलादि गतिफल० । ४७ मकरादि केंद्रवशसे मध्यगतिमें झण करनेसे रवि स्पष्टगतिः ५८ । २१ अथ चन्द्रः-मध्यम चन्द्रः २ । १३ । २२ । ४५ मंदोच ८ । ३३ । ४६ । २६ मंदकेंद्र ५ । २८ । २३ । ४३ भ्रज ० । १ । ३६ । १९ भ्रजच्या ९६ । १९ भ्रजज्यांतर २२५ स्पष्टमंद- परिधिः ३१ । ५९ । २६ मंदफल कलादि ३ । २५ मेपादि केंद्र होनेसे मध्यम चन्द्रमें धन किया जब स्पष्टचंद्रः २ । १३ । २६ ।१०अथ गतिः चन्द्रमध्यमगतिः ७। ०। ३५ में उचगति १६ । ४१ हीनकिया मंदके- न्द्रगतिः ७८३ । ५४ को स्पष्ट परिधि ३ । ५९ । २६ से गुणके २५० ८८ मगणांशके भागसे लब्ध कलादि '१९ । ४२ कर्कादि केन्द्रवशसे. मध्य गतिमें धनकिये चंद्रस्पष्टगतिः ८६० ।१६ अथ भौमः--भौम मध्यमः १० । २५ । ० । ४० भुजज्या २२८१ । ४० शीघोचं० । ६ । ३४ । कोटि १ । १८ । २४ । ४२ भुजज्या ३२८१ । ४० दोज्यींतर १६४ कोटिज्या २२७१ । ४२ कोटिज्यांतर १५४) स्पष्टशीव्रपारेषिः २३३ । • भुजज्या कोटिपरिधिसे गुणके भगणांशके भागसे लब्ध भुजफल १४७ ६२३ एवं कोटिफल १६६५। ३१ मकरादि केन्द्रों त्रिज्याधन ५१० २ । ३१ हुवा इसका वर्ग २६०३५६७६ । २० ज़ुजफलके वर्ग २ । ७९६०९ । १९ दोनों वर्गी के योग २८ । २१५२८५ । २९ इसका मूल चलकर्ण ५३११ । ४८ यह हुवा त्रिज्यागुणित भुजफल ५०७५६९०। १८ के चलकर्णके भागसे लब्ध १५५। ३३ इसका धनु, वही शीघ्र फल कलादि १६८। ३६ इसका आधा ८४। १८ मेपा- दिकेन्द्रसे मध्यम औममें धन किये प्रथम कर्म संस्कृत भौम ११। ३। ४ । ५८ अथ दितीय कर्म मांदसंज्ञकः प्रथम कर्मसंस्कृत भौमः ११ । ३। ४ । ५८ मंदोच० । १० । २ । २२ मन्दकेन्द्र ५। ६ । ५७ । २४ भुज० । २३ । २ । ३६ भुजज्या ९३४४ । ४१ भुजज्यांतर २०५ स्पष्टमंदपरिधि ७३ । ५० परिधिसे गुणके भुजज्याको फिर भगणांशके भागसे लब्ध भुजफल २७५। ४७ इसका आधा १३८ मेपादि केन्द्र वशसे प्रथम संस्कृत भौममें धनकिये द्वितीयक० सं० भौमः ११ ( ४ ( २१ ) ५८ अथ ततीयकर्ममांदसंज्ञकः द्वितीय कर्मज भौमः १९ । ५ । २२। १८ मंदोच ४ । १० । २ । २९ मंदकेंद्र ५ । ४ । ३९ । २४ भुज० । २५। २०। ३६ गुजज्या १४७०।२६ गुजज्यांतर २०५ स्पष्टमंदपरिधिः७३। ४३।परिधिसे गुणके भुजज्याको भगणांशके भागसे लब्ध भुजफल ३०१। ५ इसीकी धनु यही लिप्तादिमंदफल ३०९ । २३ को मेपादि केंद्रवशसे मध्यम सीममें धन किये मंद स्पष्ट सौमः ११ । = । २।३ अथचतुर्थ कर्म- शीवसंबक्तमंदरपष्टभौमः १९ । ० । २ । ३ शीघोच ० । ६ । ३४ । ५८ शीघ्रकेंद्र १।६। ३२। ५५ भुज १।६। ३२। ५५५ कोटि ३ २३ २७ ५ भुजज्या २४६ ३४ दोर्ज्यातर १८३ कोटिज्या २७६१ । ४१ कोटिज्यांतर १३१ स्पष्टशीघ्रपरिधि २३३ । ३ भुजफल १३२५४८ कोटिफल १७८८ । ४७ मकरादिकेंद्रवशसे त्रिज्यामें धन- किये ५२२६ । ४७ इसका वर्ग २७३१९२६४ । ३ भुजफलवर्ग १७ ५७७४५ दोनॉके योग २९०७७००९ । ३८ इसका मूलचलकर्ण ५३ ९२ । १८ इस्से धन किया जब कलादिशीधफल ८५४ । ४ मेषादिकॅंड- वशसे तृतीयकर्मजभौममें धन किये स्पष्टभौमः १९ । १४। ९६ । ७ अथ भौमगतिः-मध्यमगतिः ३१। २६ शीघ्रोचगतिः ५९।८ में जनकिये प्रथम केन्द्रगतिः २७ । ४२ शीघ्रफलकोटिज्या ३३०१ । १० चलकर्ण ५३ । ४८ इनके विवर २०१०३३ से गुणके ५५६९४५ फिर चलकर्णके भागसे लब्ध १० । २९ आधा ५ । १० यह शौग्रफलके अर्खकर्णको- टिज्याके अधिकता वशसे मध्यगतिमें धनकिये प्रथम कर्मगतिः ३६ । ४१ इस्को मंदोचगति०।० में हीनकिये मंदकेन्द्रगतिः ३६ । ४१ यहां द्वितीय- मंदफलावसरमें दोर्ज्यातर २०५ से गुणके ७५२०। ५ फिर तत्त्वनेत्र ३२ ५ के भागसे लब्ध ३३ । २५ को स्वमंदपरिधिः ७३ । ५० से गुणके २४६७। 10 भगणांशके भागसे लब्ध कला ६। ५१ इसका आधा ३। २५ वहां कर्कादिकेन्द्र बशसे जोडनेसे प्रथम द्वितीय कर्मगतिः ४० । ६ इस्को मंदोचगति ०।० में हीनकिये तृतीय मंदकेंद्रगति ४० । ७ इस्को रोज्यातर २०५ से गुणके २२०० । ३० तत्त्वनेत्र २२५ के भागसे लब्ध १६ । ३२ इस्को स्वमंदपरिधि ७३ । ४३ से गुणके ३२०४४७ भगणां- राके भागसे लब्ध कला ८५४ इसको कर्कादिकेन्द्रके कारण मध्यम गतिमें धनकिये मंदरपष्टगतिः४०।२०अथ चतुर्थकर्म इस्को शीघोचगतिः५९।८में हीन्किये १८ । ४८ हुये शीघ्रफल कोटिज्या ३३३१ । २४ कर्ण ५३ ९२। १८ इन्होंको विवर २०६० । ५४ से गुणके ३८७४५ चलकर्णके भागसे लब्ध ७ 1,9 9 यहां शीधफल कोटिज्याकर्णसे अधिक होनेके कारण कर्म १९ । २५ । ५६ । १३ अथ द्वितीय कर्मः-प्रथम कर्म १९ । २९ । ४६ । ९३ मंदीच ४ । २१ । २१ । ४ मंदकेंद्र ४ । २५ । २४। ५१ भुज । १८। ३५ । ९ भुजज्या २७ । ४। ५५ दो- र्ज्यातर २२४। स्पष्टमंदपरिधि ३२। ५५ स्पष्टमंदपरिधिसे गुणके भगणांशके भागसे लब्ध २५।८इसका धनु वही मंदफल २५।८ इसका आधा १२।३४ मेपादिकेंद्रसे मथमकर्ममें धन किये द्वितीय कर्म १९।२६ । ८ । ४७ अथ तृतीयकर्म दितीयकर्म ११। २६ । ८ । ४७ मंदीच ५ । २१ । २१ । ४ मंदकेंद्र ५ । २५ । १७ । १७ भुजन् । ४ । ४७ । ४३भ्रुजन्या २८ । २६ दोज्यॉतर करके जिसका चाप ? गावही मंदफल २६। १७ को स्पष्टमंद परिधिसे गुणके भगणांशके भागसे लब्ध २६ । १७ इसको मेपादि केंद्रसे मध्यम गुरुमें धनकिये तृतीय कर्म ११ । २५ । २५ । ५१ अथ चतुर्थं कर्मे वतीयकर्म १९ । २५ । २५ । ५१ शीघ्रोच ० । ६ । २४ । ५८ शीघ्रकेन्द्र ० । ११ । ९ । ७ भुज० । ११ । ९ । ७ कोटि २ ११८ ५० । ५३ भ्रज्ञ्या ६६५ । १२ कोटिज्या ३३७२ । ५८ स्पष्टशीघ- परिधिः ७० । २३ गुजफल १३० । ४ कोटिफल ६५९ । २० मकरा- दिकेंद्रसे त्रिज्यामें धनकिये ४०९७। २७इसका वर्ग १६७८९०९६ भजफलवर्ग १६९१७। २० दोनोंका योग १६८०६०१३ । ५० इसका मूल चलकर्ण ४०९९ । ३० त्रिज्याभ्यस्तभुजफलके चलकर्णको भागसे लब्ध २३३ । २९ इसका धनु वही शीघफल १३३ । २९ मेपादिकंद्रते मंदस्पष्टगुरुमें धनकिये गुरुस्पष्टः ११। २७। ३९। २० अथ गतिः गुरुम ध्यमगतिः ४ । ५९ शाधोचगतिः १५।८ शाधकेंद्रगतिः ५४।९ शीधफलको टिज्या ३४।३५।२८ चलकर्ण ४०९८ । ५१ दोनोंका विवरसे ६६४ । २ ३ गुणके ३ ५९९ ७६। २ १ चलकर्णके भागते लब्पटा ४७इतका आधा ४।<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">1</a></sup> दपरिधिसे गुणके भगणांशके भागसे लब्ध० । ५१ इसका आधा ० । २५ कर्कादिकेन्द्रसे प्रथमकर्म गतिमें धनकिये द्वितीय कर्मगति ९। ४७ अथ तृतीय कर्ममंदकेंद्रगति ९ । ४७ को दोर्ज्यातरसे गुणके तत्त्वनेत्र २२५ के भागसे लब्ध ९ । ४४ को स्पष्टमंदपरिधिसे गुणके भगणांशके भागसे लब्ध १ । १० कर्कादिकेंड्रसे मध्यगतिमें धनकिये तृतीय कमगति ६ । ९ अथ चतुर्थ कर्म मंदस्पष्टगति ६।९ शीघोचगतिमें शाधस शाघकेंद्रगति ५३ । ० शीधफलकोदिज्या ३४३३। ४० चलकंण ४०९९३०२ दोनोंका अंतर- को ६६५ । ४० णके ३५२८०। २० चलकर्णके भागसे लब्ध ८१३५ कर्णवशत्ते मंदरपष्टगतिमें धनकिये स्पष्टगरुकी गति १४ । ४४ अथ शुक्र स्पष्टः शुक्रमध्यम् ० । ६ । ३४ े। ५८ शीघोच ८ । १८ । ४२ । ० शीघ्रकेंद्र ८ । ३२ । ७ । २ भुज २ । १२ । ७ । २ कोटि ० । १७ । ५२ । ५८ भुजज्या ३२७१ । ० कोटिज्या १०५५ । १७ स्पष्ट शीघ- परिधि२६०।३भुजफल्ट८५२६५।४०दोनॉका योग १२७४३८।३३।२८ ६०५।३३इसका वर्ग ७२५८५६७४८ भजफलवर्ग५८५२६५ । ४० दोनोंका योग१२७४३८३३२८इसका मलचलकण ३५६९।५१ त्रिज्या- भ्यस्त भुजफलके चलकर्णके भागसे लब्ध२२७६।४इसका धनु वही भुजफल २४८७।३०इसका आधा १२४३।४५तुलादि केंद्रसे मध्यम शुक्रम जण- किंये प्रथम कर्म १९ । १५ । १९ । १३ अथ दितीय कर्म मंदोच २ । १९ । ५१ । ३१ मंदकेन्द्र ३ । ४ । ०१३८भुज २ । १५ । ५९ । ४२ भुजज्या ३४२९ । ३० दोर्ज्यातर २१ स्पष्टमंदपरिधि ११ । ० स्पष्टमंद- परिधिसे गुणके भगणांशके भागसे लब्ध १०४। ४७ इसका चापकिये वही मंदफल ३०४। ४७ इसका आधा ५२। २४ मेपादिकेन्द्रसे प्रथम • कर्ममें धनकिये द्वितीयकर्म ११। १६। ४३।३७ अथ तृतीयकर्म मंदोब २ । ३९ । ५१ । ३१ मंदकेन्द्र । ३ । ७ । ५४ भ्रुज २ ।२६ ।५२ । ६ भुजज्या ३४।३२।९ दोर्ज्योतर ७ स्पष्टमंदपारेथि ११ भूज- मंद स्पष्टगतिमें धनकिये भौमकी स्पष्टगतिः ४७ । ३१ अथ बुधस्पष्टक- - रनेकी विधि--बुधमध्यम ०। ६ । ३४ । ५८ शीघोच ८ । ० । ५३ । ३२ शीवर्केंद्र ७ । २४ । १८ । ३४ भ्रुज १२४ । १८ । ३४ कोटि १। ५। ४१। २६ भुजज्या २७९२। १३ कोटिज्या २००४। ४२ स्पष्टशीघ्रपरिधि १३२। १२ ग्रुजफल १०२५। ० कोटिफल ७३६। १० कर्कादिकेन्द्र होनेसे त्रिज्यामें ऋण किये २००१।७० इसका वर्ग७२९ ९९०३। २९ भुजफललर्ग १०५०६२५ । ३ दोनोंका योग ८३५०५२ ८२३ इसका मूल वही चलकर्ण २८८९ । ३४ त्रिज्यात्र्यस्त भुज फल ३५२३९५० । ० के चलकर्णके भागसे लब्ध १२१९२८ इसका धनु वही लिप्तादि शीघफल १२४७।३८ इसका आधा ६२ शा४९ तुलादिकेंद्रसे मध्यम बुधमें ऋणकिये प्रथम कर्म १९।२६।११। ९ अथ द्वितीयकर्म प्रथम कर्मज बुधः ११।२६।११।९ मंदोचे ७।१०। २७।४९ मंदेकेंद्र ७।१४।१६।४०भ्रुज ११।४।१६।४० भ्रुजज्या १३ ९९।२४ दोर्ज्यांतर ३६४ स्पष्टमंदपरिधिः २८।३५ भुजफल १९०।३० इस्का धनु वही कलादि मंदफल १९।३० इसका आधा ९।४५ तुलादिकें- इसे प्रथम कर्म में ऋणकिये द्वितीय कर्म ११।२४।३५।५४ अथ तृतीय कर्म दितीयकर्म ११।२४।३५।५४ मंदोर्च ०।१०।२७।४९ मंदकेन्द्रं७। १९।९९।५९ मंदपरिधि २८।३४ भुजफल १९।४७ इसका धनु वही मंद- फल १९५।१० तुलादिकेन्द्रसे मध्यमबुधमें ऋणकिये तृतीयकर्म ०।३। १९।४७ अथ चतुर्थ कर्म ०।३।१९।४७शीघोच ८।०। ५३।३२शीघ- केन्द्र ७।२७।३३।४५ कोटि १।२।२६।१५ भुजज्या २९००।३९ कोटिज्या १८४३।८ स्पष्टशीघ्रपरिधिः १।३२।१० भ्रुजफल १०६४। ५४ कोटिफल ६७६।४०कर्कादिकेन्द्रसे त्रिज्याझण २७६१।२० इसका बर्ग ७६२४९६१।४७ भ्रजफलवर्ग ११३४१०२ दोनोंका योग ८७५८ ९७३।४७ इसका मूलचलकर्ण २९५५९।३३ त्रिज्याभ्यस्त भुजफल ३६ दिशीघफल १२६६।२८ तुलादिकेन्द्रसे मंदस्पष्टमें कणकिये स्पष्टबुधः ११। १२।१३।९। अथ बुधगति लानेकी विधि--बुधमध्यमगतिः ५९।८शीघोचग- तिः २४५।३२ शीघकेन्द्रगतिः १८६।२४ शीघफल कोटिज्या ३२१२। ५६ चलकर्ण २८८९ 18३ दोनोंके अंतरके चलकर्णके भागसे तब्ध २० ५ इसका आधा १०१२५ कर्ण वशसे मध्यगतिम ऋणकिये प्रथम कर्म गति ४८।४३ अथ दितीय कर्म मंदोचगतिमं० हीन प्रथम कर्मगतिको कि- ये मंदकेन्द्रगति ४८।४३दोर्ज्यांतरसे गुणके तत्त्वनेत्र २२५ के भागसे लब्ध ३५।३० स्वमंदपरिधिसे गुणके भगणांशके भागसे लब्ध २।४९ इसका आधा १।२४ केंद्रवशसे प्रथम कर्ममें धन किये. द्वितीय कर्म गतिः ५०। ७ अथ तृतीय कर्म द्वितीय कर्म गति ५०। ७ को मंदोच गतिमं हीनकिये ५०।७ इसको दोर्ज्यांतरसे गुणके तत्त्वनेत्रके भागसे उब्ध ३४।१७ कों फिर स्वमंद फरिधिसे गुणके भगणांशके भागसे तृतीय कर्मगति ६१।५१ अथ चतुर्थ कर्म इसको शीब्रोच गतिमें हीनकिये चतुर्थ शीधकेंद्रगति १८ ३।४१ शीघ्रफलकोटिज्या ३२०६।१९ चलकर्ण १२९५९।३३ इसका विवर करके फिर उक्त शीव्वेकेंद्रगतिको गुणके चल कणके भागेस लब्ध १५ । १९ चलकर्णवशसे मंदस्पष्टगतिमं कणकिये बुधस्पष्टगतिः ४६।३२ अथ गुरुः स्पष्टगुरुमध्यम् ११५९।५९।३४शीघ्रोच् ०।६।३४।५८ शीघ- केन्द्र ०।११।३५।२४।ग्रुज ० । ११ । ३५२४ कोटि २ । १८। २४। २६ भुजज्या ६९०। ५६ कोटिज्या ३३६७ । २२ स्पष्टशीघ्रपरिधि ७०२४ भुजफल १३५ । ७ कोटिफल ६५९ । ३० मकरादिकेंड्से त्रिज्यादि धनकिये ४०९६। ३० इसका वर्ग १६७८२३२२। १५भूज- फलवर्ग १८२५६। ३१ दोनोंका योग १६८००५६८। ४६ के चल- कर्णके भागसे लब्ध ११३। १९ इसका चाप धनु शीघ्रफल ११३। १९ इसका आधा ५६ । ५९ मेपादि केन्द्रसे मध्यम गुरुमें धन किंये प्रथम इसे मध्यम शुक्रमें धनकिये तृतीय मंदरपष्ट शुक्र कर्म ०।८। १९ ।५० अथ चतुर्थकर्ममंदस्पष्ट ० । ८ । १९ । ५० शीग्रीच ८ । १८ । ४२ । ० शीघ्रकेंद्र ८ । १० । २२ । १० भुज २ । १० । २२ । १० कोटि ० । १९ । ३७ । ५० भुजज्या १२३७ । २७ कोटिज्या ११५४ । १८ स्पष्ट शीघ्रपरिधिः २६०। ७ भुजफल ३३३९ । १२ कोटिफल ८३४। २ कर्कादि केन्द्रसे त्रिज्यामें ऋणकिये २६०४ इसका वर्ग ६७ ००८१६ भुज फलवर्ग ४४७१८४६ । ३८ दोनॉका योग ७१२६२६ ७२५४ इसका मूल चलकर्ण ३५०० । २२ त्रिज्याभ्यस्त भुजफल ७१ ८५८०४२१६९। ३६ चलकर्णके २२९७।३१ भागसे लब्ध २२९७। ३१ इसका चाप वही शीघफल कलादि २५१६ । ५२ तुलादिकेंद्रसे मंद स्पष्टशुक्तमें कणकिये स्पष्टशुक्तः १० ।२६ । ५२। ५८ अथ गतिः मध्य- मगतिः ५९। ८ शीघ्रगतिः ९६ । ८ शीघ्रकेंद्रगतिः ३७ । = शी- भूफल कोटिज्या २५७६ । ४० चलकर्ण ३५६९ । ५१ इन्हेंकि विव- रसे शीघकेंदगतिको गुणके २३०७। ३४ चलकर्णके भागसे लब्ध ०। ३८ इसका आधा • । १९ कर्णवशसे मध्यगति में धनकिये प्रथम कर्म गति ५९ । २७ अध- द्वितीयकर्म इसको मंदोचगति ० । ० में हीनकिये द्वितीयमंदकेंद्र गति ४९ । २७ दोर्ज्यातर २२ से गुणके १३०७ । ५४ तत्त्वनेत्र २२५ के भागसे खब्ध ५। ४८ को स्वमंदपरिधिसे गुणके ६३। ४८ भगणांशके भागसे लब्ध ०। ११ इसका आधा ०। ५ कर्कादि केंद्र से प्रथमकर्म में धनकिये द्वितीयकर्म गति ५९। ३९ अथ तृतीयकर्म मंद केंद्रगति ५९ । ३२ को दोर्ज्यातरसे गुणके तत्त्वनेत्र २२५ के भागसे लब्ध को लब्ध परिषिसे गुणके भगणांशके भागसे लब्ध ०।३. मध्यगतिमें धनकिये तृतीय कर्मगति ७९ । १९ शीघोच गति में शोधित किये चतुर्थ शीघ्रकेंद्रगति ३६ । ५७ शीघ्रफल कोटिज्या. २५५६ । १५ चलकर्ण ३५००। २२ इन्होंका पूर्वोक्त कर्म करनेसे शुक्र स्पष्टगतिः ६९ । १५ अथ शनिःस्पष्टः-- मध्यमरानिः ११ । १७ । २९ । ५७ शीघोच ० । ६ ।३४ । ५८ शीघकेंद्र ० । १९ । ५ । १ भुज० । १९। ं ५ । १ कोटि २ । १० । ५४ । ५९ भुजज्या ११२३ ।४० कोटिज्या ३२ । ४८ । ५८ स्पष्टशीघ्रपारेषि ३९ । २० भ्रुजफल १२२।४६ को- टिफल ३५४। ५८ मकरादिकेंद्रसे त्रिज्यामें धनकिये ३७९२। ५८ इसका वर्ग १४३८६५९ँ६ ।८ भुजफलत्वर्ग १५०७१। ३९ इन दोनेॉका योग १४४०१६६७।४७ इसका मूल चलकर्ण ३६५४। ५७ त्रिज्या- भ्यस्त भ्रुजफलको चलकर्णके भागसे लब्ध १९४। १३ इसका धनु स एव शीघफल ११४। १३ इसका आधा ५७। ६ मेपादिकेंद्रसे मध्यमशनिमें धनकिये प्रथम कर्म १.१ । १८ ।०।३ अथ दितीय कर्म, मंदोच ७ ।२६। ३७ । ३० मंदकेंद्र ८ । ८। १०। २७ भूज २ । ८। १० । २७ भूज- ज्या ३१९७ । १२ दोर्ज्यातर ७९ स्पष्टमंद परिधि ४८ ।५ उक्त प्रका- रसे भुजफल ४२६ । १४ इसका धनु वही मंदफल ४२७ । ८ इसका आधा २१३। ३४ तुलादि केंद्रसे प्रथम कर्ममें कणकिये द्वितीय कर्म११। १४ । ५३।१९ अथ तृतीयकर्म मंदोच ७ । २६ । ३७ । ३० मंदकेन्द्र &lt; । ११ । ४४। १ भुज २ । ११ । ४४ । १ भुजज्या ३२६४ । २३ दोर्ज्यीतर ६५ स्पष्टमंदपरिधिः ४८ । ४ ते गुणके भगणांशके भागते खब्ध भुजफल ३४५ । ५१ का धनुपएव मंदफल ४३६ । ४७ तुलादि केन्द्रसे मध्यमशानि में ऋणकिये तृतीय मंदकर्मज शनिस्पष्टः १९। १०।९३। ० अथ चतुर्थकर्म तृतीय कर्म ११।१०। ३। १० शीघोच ०। ६।३४।<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">2</a></sup> २७९३९।७दोर्नोका योग१४२८२०८७।४०इसका मृलचलकर्ण ३७७ ९।९ त्रिञ्याभ्यस्त गुजफलके कर्णके भागसे लब्ध १ ४२। ४इसका चाप वही शीघ फल १ ५२।४ मेपादि केंद्रसे मंदरपष्टमें धनकिये शनि स्पष्ट ११।१२। ९९।१४अथ गतिः शनिमध्यगतिः२।० शीघोचगति ५९।८शीघकेंद्रगतिः ५७।८शीघ्रफलकोटिज्या३४३४।२६ चलकर्ण३६९४।५७इन्होंके अंतर २६।३१से गुणके१४८७४।११चलकर्णके भागसे लब्ध४।०इसका आधा २। ० कर्णके वरासे मध्यगतिमें धनकिये प्रथमकर्मगति ४। ० अथदितीय . कर्म मंदोचगति ० । ० में हीनकिये द्वितीयमंदकेंद्रगति ४ । ० दोर्ज्यातर ७९ से गुणके २ । ६० तत्त्वनेत्र २२५ के भागसे लब्ध १ २४ स्वमंदपरि- थिसे ४८। ५० गुणके ६७। १९ मगणांशके भागसे लब्ध ०। ११ इसका आधा ० । 'अ कर्कादिकेंद्रसे प्रथम कर्ममें धनकिये द्वितीय कर्मगति ४ । ७ अथ तृतीयकर्म मंदोचगति ० । ० में हीनकिये तृतीय मंदकेंइगति ४ । ५ दोज्यींतरसे ६५ गुणके २६५ । २५ तत्त्वनेत्र २२५ के भागसे लब्ध १। १० को स्वमंदपरिधि ४८। ४ से गुणके ५६ । ५ भगणां- शके भागसे लब्ध • । ९ कर्कादिकेंद्रसे मध्यमगतिमें धनकिये तृतीय कर्म- गति मंदरपष्ट २ । ९ अथ चतुर्थकर्म मंदरपष्टगति २ । ९ से पूर्वोक्तगणित करके चलकर्ण ३७७९ । ९ इसके अंतरसे ३४४ । २० गुणके १९६२ थ । ज चलकर्णके भागसे लज्य ५ । १० कर्णके वशसे मंदरपष्ट मलिमें धन- किये शनि स्पष्टगति ७। १९ सब इकडा ग्रहस्पष्ट यहां लिखेहें. सूर्य ०। ८ । ४० । १६ गति ५८ । २१ चंद्र २ । ३० । २६ । १० गति.८६ ०। १८ मंगल ३९ । ३४ । १६ । ७ गति. ४०े । ३३ बुध ३९ । १२ । १२ । १९ गति ४६ । ३२ गुरु ११ । २७ । ३९ । २० गति.<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">3</a></sup><sup id="fnref:p59-2"><a class="footnote-ref" href="#fn:p59-2">4</a></sup></p>
+<p><em>Scan pages 50–59 of the <a href="https://archive.org/details/in.ernet.dli.2015.406069">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p53-1">
+<p>चलकर्णवशत्ते मध्यगतिमें धनाकिये प्रथम कर्मगति ९।१ १अथ दितीय- कर्म प्रथमकर्मगतिको मंदोच . ० । ० गतिमें हीनकिये मंदकेन्द्र ९ । २९ इसको दोज्यींतरसे गुणके तत्त्वनेत्र २२५ के भागसे लब्ध९ 19९को स्वमं-&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>शीघर्केंद्र ० । २६ । २१ । ४८ धुन, ० । २६ । २१ । ४८ कोटि २। ३।३८। २ भ्रजज्या १५२६। ० कोटिज्या ३०८०। ४७ स्पष्ट शीघ्रपरिधि ३९ । २६ भुजफल १६७१९ कोटिफल ३३७१२८ मकरा- दिकेंद्रसे त्रिज्यामें धनकिये पीछे इसका वर्ग १४२५४ १४८। ३३भ्रजफलवर्ग&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>। ४४ शुक्र १० । २६ । २२ । ५८ गति ६९ । ७ शनिः ११ ।&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-2">
+<p>। ५५ । १४ गतिः ७ । १९ ॥ इति श्रीमनुरचिते दैवझविनोदे स्वभाषाविभूषिते यहस्पष्टी-</p>
+<p>करणं नाम नवमविनोदः ॥ ९ ॥&#160;<a class="footnote-backref" href="#fnref:p59-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-11.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. अष्टमविनोदः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. अष्टमविनोदः
+</div>
+</div>
+</a>
+<a href="chapter-13.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. दशमविनोदः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. दशमविनोदः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,604 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-406069-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. तृतीयविनोदः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. तृतीयविनोदः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Siddhanta Devagya Vinod (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+देवज्ञविनोद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+दैवज्ञविनोदस्थविषयानुक्रमः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अथ प्रथम विनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीयविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. तृतीयविनोदः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. तृतीयविनोदः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 तृतीयविनोदः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चमविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. षष्ठविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. सप्तमविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अष्टमविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. नवमविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. दशमविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. एकादशविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. द्वादशविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. त्रयोदशविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. चतुर्दशविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. पञ्चदशविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. षोडशविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. सप्तदशविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. अष्टादश विनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. एकोनविंशतितमविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. विंशतितमविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. एकविंशतितमविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. द्वाविंशतितमविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. त्रयोविंशतितमविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. चतुर्विंशतितमविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. पंचविंशतितमविनोदः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 तृतीयविनोदः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3">Chapter 3: तृतीयविनोदः<a class="headerlink" href="#chapter-3" title="Permanent link">&para;</a></h1>
+<h2 id="31">3.1 तृतीयविनोदः<a class="headerlink" href="#31" title="Permanent link">&para;</a></h2>
+<p>इस त्रसांडको पैचास कोटि योजनके विस्तारमें पुराण शाम्रकारोंने जिसा है जिसमें भूभुवः स्वः महः जनः तपः सत्य यह सप्त लोक आर तल, नेतल, वितल, सुतल, तलातल, रसातल, पाताल यह सप्त पाताल मिलके .तुर्दशलोकों की स्थिति है और इसी ब्रह्मांडके बीच यह भूगोल ( पृथ्वी ) गैरंगीसदृश गोल है.जिसका गोले। ज्योतिपके मतसे४९६ ज्योजनोंके लग- गग है,परंच शास्त्रकारोंने रेखामापसे जो पृथ्वीका माप लिखाहै वही यहां लि- लाजाता है. उक्त पृथ्वीके चार्रिशामें चार पुर प्रथम वसे हैं. जिसमें पूर्व यम- कोटि, १ दक्षिण लंका, २ पश्चिम रोमकपत्तन, ३ ंउत्तर सिद्धपुर, ४ इनमें दक्षिण लंकासे उत्तर सिद्धपुरपर्यंत जो दक्षिणोत्तर सूत्ररेखा है वह भूमध्य- रेंखा कहलाती है और पूर्व यसकोटीसे पश्चिम रोमकपत्तनके सूत्रकी पूर्वा- पर रेखा है जिसे विपुवति रेखा कहते हैं.जिसका वर्णन सविस्तर आगे होगा यहां तो भूमध्यरेखाका वर्णन होरहा है. छंकासे उत्तर १२५ योजन कुमारी कन्या इससे उत्तर८०ंयोजन कांचीपुरी, एवं ३६ योजन किष्किंधा जिससे उत्तर ९ योजन परेल ग्राम, जिससे उत्तर १० योजन बासिंब गांम. जिस्से उत्तर ४० योजन उज्जैनपुरी, उज्जैनसे उत्तर १०८योजन कुरुक्षेत्र जिस्से े उत्तर ८२४ योजनपर सुमेरु है. अब यह दक्षिणीचर सारे १२४२ योजन<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">1</a></sup><sup id="fnref:p19-2"><a class="footnote-ref" href="#fn:p19-2">2</a></sup><sup id="fnref:p19-3"><a class="footnote-ref" href="#fn:p19-3">3</a></sup> त्सलांट, लाद, घेत्सलेब, अपावास्का, विंतिस, आकेगान, वगलानदी, कारि- एतेसकेप, ज्वालापहाड, कार्लिंगाज्वलत गालपा गासवेटतक १२४२योजन सिद्धपुर है और सिद्धपुरसे उत्तर सालाईगोमेथ, आल, अलेकसांदवेट, और समुद विक्टोरिया लांदसें. ८४०मेल आगे दक्षिण ध्रुके ठीक अधस्थ १२४२ योजन असुरस्थान है जिससे ऐदर्विछांद, साक्दानल्दसवेट, करग्वे- लनलांद, आमस्तरदामबेट, सेत पालवेट, सेन्ट्रीवेट, और चागास वेटके सूत्रतक घूमके १२४२ योजन फिर वही ढंकातक एवं सर्व मिलके भूगोल- योजन ४९६७ के विस्तारमें है और उक्त शहरोंका नाम लिखे वे ठीक मध्य रेखांके समीप वसते हैं. और इन शहरों के सूत्र बीच जो शहर वा शाम है उन्हींको भी मध्यरेखाके बीचही समझना चाहिये. जिनका योजनात्मक परिमाण मुझको ठीकठीक नहीं मिला जिससें वे यहां नहीं लिखागया अतएब ज्योतिर्विदोंको उचित है कि, जो मध्य रेंखांके माम पूर्वापर जो कि अपने समीप है उसीकी मध्यरेखा बहणकरे दूरकी न करे. जैसे कि, ढोसी गर्गराट, वैराट इत्यादि वामोंकी इनके समीप वसनेवाले बहण करते हैं अब ‘ ध्यान देना चाहिये कि, यह पृथ्वीका भ्रमणहोना आर्यसिद्धांतमें लिखा है और ‘‘आयंगी’’ इत्यादि वेदमेंधी डिखाहै, नाकी और सिखांतोंमें पृथ्वीको अचलही मानाहै.लेकिन चल वा अचल जो हो सो हो ज्योतिर्विदको चल वा अचलते कुछ भयोजन नहीं. महगणित तो दोनोंसेही समान आसकेगा. उक्त पृथ्वी सूर्य के आकर्षणसत्तासे वसांडके वीच ठहर रही है नीचे आधार इस्के किसीकाभी नहीं. यदि आधार मानोगे तो फिरभी उसके नीचे किसी काभी आधार मानना होगा.आसिर थकते थकते पीछे यही कहोगे कि पृथ्वी<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">4</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">5</a></sup> चन्द्रादिकभी तो अपनी अपनी सत्तासे ठहर रहेहें वैसे पृथ्वीभी ठहर रही है. और कितने शास्त्रकारोंने चारों दिग्गज चारों दिशावोंमें लिखेहें वे यथा- र्थ हैं.परंच वह दिग्गैज भूगर्भके अधोभागमेंही हैबाह्य नहीं.और सप्त पाता- लरचनाभी उक्त पृथ्वीके उदरमेंही है. जो पृथ्वीके बाह्यके विवर ( दरार ) हैं वे उन पातालवासियोंके आनेजानेके मार्ग हैं.और शेष वा कूर्मभी डक्त पृ- थ्वीके उदरहीमें होंगे. वस्तुवः अनेक शास्त्रोंमें जो लिसाहै उसे सत्य नहीं कहना-यह एक अस्मदादिकोंकी भूल है क्योंकि शास्रोंकी एक संगति लानी बडी कठिन है. इन बातोंमें बडे बडे आदमी चक्कर खाजातेहैं. तो अ- स्मदादिलोक तो किस बागकी मुली है. अब आगे देखिये कि, इसी पृथ्वैकि 🚽 चौफेर पशु पक्षी मनुष्य समुद्र, नदी, बन, पर्वत इत्यादि बसरहहैं. और उन पर्वतों के बीच जो पृथ्वीहै उसीको खंड बोलते हैं. अब यह दक्षिण समुद्रसे उत्तर समुद्रपर्यंत और पश्चिमसमुद्रसे पूर्वसमुद्र पर्यंत पृथ्वीके अर्धभागकोही शास्त्रवेत्ता जंबुद्वीप कहते हैं. उक्ते समुद्रके जल खारा होनेके कारण इसका नाम क्षारसमुद रक्खागया.उक्त जंबुद्वीपके नव खंड हैं.और जिसमें अस्मदा-. दि वसते हैं. यह भारतवर्ष कहलाता है. और भरतखंडभी इसीको कहते हैं. जिसकी सीमा पूर्व पश्चिम दक्षिण यह तीन और तो समुद्रसे घिरा है.और उत्तर- सीमा इसकी हिमालय पर्वत है.यह हिमालय और सब पर्वतोंसे ऊंचा है. वस- पुत्रनद इसकी पश्चिम सीमारे निकलके तिब्वतके देश हो आया है इन पहाडोंमें हिम अर्थात् वर्फ अधिक रहनेके कारणसेही इसका नाम हिमालय रक्लागया र्वाल्मीकीयरामायणे–खन्यमानेततस्तस्मिन्दृहर्युः.पर्वतोषमस्॥दि्वागजविरूपासं घारयंतं महीतऌम्॥ महाकि एकदिनमें पृथ्वीके चौफेर एक योजन उंचेतक मुत्तिका चढतींहै. और महााकी रात्रिमें यही मृत्तिकाकी हानि होतीहै इसका ममाण आर्यसिद्धाते बहादिवसेनभूमेरुपारेष्टाद्योजनभवतिष्टद्धिः ॥ दिनतुल्ययैयराज्यामृट्यचितायास्तदिहहानिः ॥<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">6</a></sup> इस पर्वतपर पशुपक्षी भी नहीं जासके तो मनुष्य क्योंकर जायगा. आका- शके रहनेवाले वादलती कटिमेखलासे अधोत्तागमेंही लटकते रहते हैं. किसी दिन आकाश निर्मलमें बर्फ विनाके ऊँचेंसे पहाडचढनेसे चित्तको वडा आनंद आता है. पूर्व पश्चिम दक्षिण यह तीन ओर तो पहाडही पहाड दृष्टिआते हैं कि, जहां अपनी दृष्टि टिंके और कितने कितने हाथ लंबे और मोटे जंगली वृश्लोंको हरियाली के मानो उन पर्वतोंको हरित वस्त पहनाये हैं. और अच्छी अच्छी नदियोंका पानी इन वृक्षोंकी जडोंमें सर्यके तेजसे ऐसा चमकता है मानो उन वस्तोंको किनारीगोटा लगाये हैं. और समुद्रके तरंगकी तरह ऊंचे नीचे दिखाई देरहेंहें. इन्हीं शिखरोंके उत्त- रकी तरफ अर्धचंद्राकार अपनी दृष्टि टिके जहांतक बर्फहीके पहाड दीख पडतेई वे पर्वत इतने ऊँचे हैं मानो ईश्वरने आकाशके सहारेके लिये खंभे बना- थेहैं. सूर्यके तेजसे ऐसे चमक रहेहैं कि, मानो पृथ्वी अपना हाथ निकालके हारांके जटित कंकण दिखलारहीहे. और अपने पेरॉकी तरफ देखी तो हारेत वनस्पती और फूलांके मानो गालिचे बिछ रहेहें. इन पहाडोंमें सबसे ऊंचे र्थंग धवलगिरीके हैं जिसमेंसे गंडकीनवी निकलीहे जमनीत्रीके पहाड इनसे कुछ उत्तर है. जिसको वहाँवाले पुरगिढनामसे वोलाकरते हैं.और सतलज वा दौली यह दोनों नदियाँ वदरीनाथके पश्चिमपहाडोंसे निकलीहै. और इन पहाडोंकी श्रेणी सिंधुनदसे ब्रह्मपुत्र नदतक चलीगई है.उक्त पहाडों पे सढिछ- हजार हाथ ऊंचेतक वृक्ष या खेतीवारियां उत्पन्न होतीहें. इसके ऊपरवर्फही मर्फ हे शीतकतुमें तो छःहजारहाथ नीचे भी कुछ कुछ वर्फपडतीहे. परंच गर्मकि दिनोमें नहीं पहती. यहांतक मनुष्य पशु पशी पहुँच सक्तेहें. यह अ- जय महिमा सर्वशक्तिमान् जगदीअरकी है कि, एकऋतुमें एकही जगह तीनों झतु दरशा रहेहें पृथ्वीके समीप तो गर्म ऋतुके वृक्ष और जिससे ऊंचा वर्षाकतुके वृक्ष और उससे ऊंचे पहाड चटदेखी तो शरदतुके वृक्ष दिखलाई देरहेहें और चर्फकी हहके समीप जनिपर भोजपत्रके सिवाय कोईमी युक्ष दि खलातानहीं. उक्त हिमादि पर्वतोंसे छोटा विंध्याचल इसी भारतवर्ष के मध्यमें ्हें.यह पर्वत खम्भातकी खाडीसे नर्मदानदीके उत्तर जीले भागलपूर्रमें गंगाके किनारेतक गयाहै. और सह्याद्री विंध्याचंठके पश्चिम शिरेसे ठेके समुद्रके निकटही निकट कुमारी अंतरीपतक ँचला गयाँहे इसी सह्याद्रीके दक्षिण भागका नाम मलयागिरीहै. और बंगालेकी खाढीके निकटही निकट कावेरी से विंध्यके पूर्वसिरेतक पहाडोंकी छोटी एक श्रेणी है जिससे पूर्वधांट बोलतेहैं. और पूर्वघांटके बीच दक्षिणकी तरफ और जो पहाड है उसीका नाम नीऌगिरी है. और शेखावारीमें मालकेतुकी श्रेणियाँ कितनीही दूरतक चलीगई हैं.और पुष्करतीर्थके चौफेर जो पहाडहे वे अर्बली वा अजयमेरु के नामसे बोले जातेहैं. और उक्त पर्वत अर्बुदाचलकी श्रेणियाँही जानपडतीहैं.आर छोटे छोटे पहाड तो शेखावाटीमें कितने स्थानॉपर हैं लेकिन ग्रंथविस्तृतिभयसे वे यहां नहीं लिखेगये उनके नाम उनके समीप वसनेवाले कहकर पुकारतेहें. वही ठीक हैं.अव जहां इतने बडे बडे पहाड हैं वहां नदीभी जरूर होना चाहिये सो नदी इस भरतखंडमें इतनी मुख्य हैं. जिनका नाम गंगा, यमुना, सरयू, गंडकी, शोण, कोसी, तिठा, चम्बल, सिंधु, झेलम, चनाव, रावी, व्यामा, सतलज, ब्रह्मपुत्र, नर्भदा, तापी, महानदी, गोदावरी, रूप्णा और कांवेरी इन्होंमें इस देशकी प्रधान नदी गंगा है यह गंगा गंगोत्रीके पहाडसे चलके और अनेक नदियोंका पानी अपने साथ लेतीहुई पांचकोसके पाटसे कपिलमुनीके आश्र- म होके समुद्रसे मिलीहै. जिमको गंगासागरसंगम कहते हैं. और ब्रसपुत्र- नद हिमालयके उत्तर अलंग मानससरोवरसे निकलके गंगासे मिलाहे. और यमुना जमनोत्रीके पहाडसें बहके प्रयागमें गंगासे मिलीहै. सरयू और गंडकी कौशिकी और त्रिस्नोता, वा तिष्ठा यह चार नदियां हिमालयके बर्फी पहाडों- से निकलंके पहली छपरेके समीप दूजी पटनेके सामने तीसरी भागलपुरके नजदीक चौथी करतोयाने लेतीहुई नवावगंजके पासही गंगासे मिलीहै. और कर्मनासा एक छोटी नदी काशी और बिहारके जिल्लेके वीच बहकर गंगासे मिलीहै. चर्मण्वती वा चंवल और शोण यह विंध्याचलसे चलके पहली इटावेके नजदीक जमुनामें खपीहै.दूसरी सरयू और गंडकीके वीच जाके छपेरेकेपास गंगासे मिली है. सिंधू नदी जिसको नापामें अटक कहते हैं यह नदी हिमालयके पार गरु शहरके पास कैलासपर्वतकी उत्तर अलंगरें निकलके हजार उन्मान कोश बहके पश्चिमसमुद्र में मिली है और झेलम चनाव ज्यासा रावी सतलज यह पांचों नदियां हिमालयसे निकलके सब इक- हीहो पंचनद के नामसे मिटनकोटके नीचे सिंधुमें मिली है. इन पांच नदि- योंके देशका नाम पंजाब कहलाता है उक्त पांच नदियोंमें सतलज नदी हिमा- लयके उत्तर भागसे मानससरोवरके पास रावणहदसे निकली हैं. और वाकी रही वे नदियां हिमालयकी दक्षिण अलंगसे आई हैं झेलम वितरता जंग- सियालेसे दशकोशनीचे चनावमें मिली है. और रावी जिसका नाम शुद्धऐरा- वती है वह मुलतानसे धीसकोस ऊपर चलके चनावहींमें मिली है. व्यासा वा विपासा अभयकुंडसे निकलके हरिपत्तनके समीप सतलजमें मिली है. और सतलज जिसका शुद्धनाम शतद्व है यह नदी मिटनकोटके नीचेही सिंधु में मिली है. चंनाव वा चंदशागा हिमालपसे निकलके मिटनकोटसे थोडी दूर जांके खपी है. और नर्मदा शोणके उद्रमस्थानके उत्तरसे निकलके भडो- चके पासही खंभाहतकी खाडीमें मिली है. और तापीभी सतपुडा पहाडसे निकलके सूरतसे दसकोस पर पश्चिम समुद्रसे मिली है, महानदी नागपुरके इलाकेसे निकलके कटकके पास अनेकधारा होके समुद्रसे मिली है गोध- वरी पश्चिमघांटमें त्र्यंवकसे निकलके बरदा और बाणगंगासे मिलके इनको साथ लेके राजमहेंद्रीके नीचे समुद्रसे मिली है.रुप्णाभी सह्याद्रीके पहाडोंसे सितोरेके नजीक मालपूर्व गतपूर्व भीमा वा भीमरथी तुंगझडा इन पश्चिम घांटसे निकली हुई नदियोंको साथ लेके मछलीबंदरके पास समुदसँ मिलीहै और कांवेरी नीलगिरीस निकलके तिरूचीसे थोडी दूर आगे समुद्रमें मिलीहै. ओर क्षिप्रानदी उज्जैनके पश्चिम तरफ वहनी हुई आगे चलके और नदि- योंमें मिलेक समुद्रमें मिली है ॥ इति नयुत्पत्तिः ॥ देश हैं वे कमसे यहां लिखे जाते हैं. पूर्व और पश्चिम समुद्रके हिमाचल और विंध्याचलके चीच जो देश वसताहै वह आर्यावर्त कहलाताहै.उक्त आर्यावर्तमें कुरुक्षेत्र पांचील मत्स्यदेश और शुरसेन इन देशोंको ब्रह्मऋषि देशके नामसे बोलते हैं. और भद्र,अरिपेद,मांडव्य,शाल्वनीक उज्जिहान.संख्यात मॉंडवार वर्त्सघोप यामुन सारस्वत मत्स्य माध्यमिक माथुर श्रूरसेन. उपज्योतिप. धर्मारण्य, गौरमुख,उद्देहिक पांडुगुड अश्वत्थ पांचाल.साकेत कंक कुरु काल कोटि कुक़र पारियात्रपर्वत औदुंबर कापिठैल हस्तिनापुर यह देश जंबूद्वीप- के मध्यमें है।। और अंजन वृषभध्वज पम माल्यवान. व्याघ्रमुखजन, सुझ- देश, कर्वटासहर चांद्रपुर शुर्पकर्ण खेंस मगध शैबेरगिरि मिथिलै समतट उड् अश्ववदन दंतुर प्रार्थ्योतिप लौहित्यनद क्षीरोदेन पुरुषभक्षक उदयादि भइ गौडपौंडु उंत्कल काशि मेकल आंवष्ठ एकपद तामलिप्तिक को- रील वर्धमान यह देश पूर्वके हैं ॥ और दक्षिणकोशल कैंलिंग वंग अँदु उपवंग जठरांग श्रुलिक विर्दर्भ वत्स औंन्ध्र चेदिकै ऊर्ध्वकंठ वुप- स्थान, नारिकेल, चर्मद्वीप विंध्यपर्वत त्रिपुरीलोक श्मश्रूधर हेमकूट व्यालग्रीव महाग्रीव किष्किन्धीदेश कंटकस्थल निषाद राष्ट्र पुरीद दशौँर्ण शबर पर्णशबर यह अमिविदिशांके हैं।। और लंकी कालाजिन सौरीकीर्ण- तालिकट गिरिनगर मलयाचैंल दर्दुर माहेंद्र मालिंग भरु कच्छ कंकट टंकण बनवासी शिबिक फणिकार कोंकणें आभीर आकरस्थान. वेणानदी आव- तर्के दशपुरे गोनैर्द केरल कर्णाटक महाटवी चित्रकुट नाशिक कोछगिरी.<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">7</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">8</a></sup><sup id="fnref:p25-3"><a class="footnote-ref" href="#fn:p25-3">9</a></sup> चौल कौंचद्वीप जटाधर कांवेरीनदी ऋष्यमूक पर्वत मोतीखांन अत्रिकपीक आश्रम वारिचर धर्मपत्तन गणराज रूप्णवेछर पिशीक शुपीदि कुसुमनगर त- ब्बन कार्मण्येक दक्षिण समुद्र तपस्याश्रम कांचीपुरी मरुचीपत्तन चेर्यायक सिंहलै ऋपभ बल्डेवेपतन दंडकवन तिमिंगिलासन. भडकच्छ कुंजरदरी ताम्रपणीं नदी यह दक्षिणके देश हैं॥और पल्हन कांनोज सिंधु सौवीर वडवा- मुख अर्द अंवष्ठ कपिछनारीमुख आनर्त फेणगिरी यवन भाकर कर्णप्रावेय पारंशव शूद्रव्वेर किरांतुसंड कव्याश्य आधीर चंचुक हेमगिरि सिंधुनद का- लक रेवताचल सौराँट्र बादर इविडमहार्णव. यह देश नैर्कत्यदिशाके हैं ॥और मणिमानपर्वत मेघवान वनौध क्षरार्पण अस्तादि अपरांतक शांतिक हैहय प्रणस्तादि बाक्वाण पंचनद स्मठ पारत तारक्षितिजंग वैश्यकनक शक निर्म- र्याद म्लेच्छ यह पश्चिमके देश हैं।। और मांडव्य तुखार तालहल मद्र अश्मक कुलूत लहड खीराज्य त्रसिंहवन, खैस्त, वेणुमतीनदी, लूंका, गुरुहा मरुक- इछ चर्मरंग एकलोचन शुलिक दीर्घमीव दीर्घास्य. दीर्घकेश यह देश वाय- व्यके हैं॥और केलासगिरि हिमाचल वसुमान धनुष्मान कौंचमेरु उत्तरकुरु क्षुइमीन कैकेय वसति उत्तरयामुन ग्रोगप्रस्थ अर्जुनायन आम्रीध आदर्श अं- तर्दीप त्रिगतं तुरगानन अश्वमुख, केशधर, चिपिटनासिक, दासेरक, याटधान शरथान,तक्षशिल, पुष्कलावत, कैलावत,कंठेघान, अंबर, मदक,पीरव,मालेव, कच्छदंड, पिंगलक,माणहल,हूण, कोहत; शीतक,मांडव, भूतपुर,गांधार, य- शोर्वता, हेमताल,राजन्यसचर,गव्य, योधेय,दासेय,श्यामाकक्षेम,धूर्त,यह उत्त- रके देश हैं॥और मेरुक,नप्टराज्य,पशुपालकीर,काश्मीर,आभिसार,दरद,तंगण, कुलुथ, सैरिध, वनराष्ट्र, ब्रह्मपुर, दार्ब, डामर, वनराज्य, किरात,चीण,कोणिद</p>
+<p>जरासुर कुनट सस घोप कूचिक एकचरण अनुविश्व भ्रह्यपलोल<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">10</a></sup> यह देश भारत वर्षके ईशानदिशाके हैं ॥ अब शास्त्रीय नामके देशोंका अपमंशनाम हुवा सो लिखते हैं जिसमें दो लीटीके बीचका शुद्धनाम और साली रहे सो अपभंशनाम समझना चाहिये. ( अश्वकांत. ) युरोप ( रथकांत सूर्यारिको ) आफ्रिका ( रमनक ) आह्रेलेशिया, (स्वर्णप्रस्थद्वीप.) पालिनेशिया ( आवर्तन ) त्रिटन ( इंद्रद्वीप ) इंदुद्दीप. इंग्लंड ( पशुशील भावकच्छ ) पोर्तुगाल, ( सैनिक, कुकुट ) हार्लेंडचेलजियम ( अश्वक, आश्विया ) आस्ट्रिया ( तामसदेश, ) रपेन ( विष्णुक्रांत, आसेचनक ) एशिया ( कुमारद्वीप, महिय, स्वरसाभ्रमि) अमेरिका ( रोमपडचेर ) रूम ( रोमांतःपातिरेश ) इटाली ( कमथ कामला कौंच ) जर्मनी (मुलिया) कुहक, फ्रान्स (मारक) डेन्मार्क (माठक) स्केनडीनेभिया ( अणिकतुरस्क ) युरोपियन टरकी, (शशिलीना ) सिसिली ( रथकांत ) आफ्रिकालंडके मुलक ( मिश्र ) मिसर,इजिप्त, ( बर्बर ) वार्वरी, (बारुण उपद्वीप राक्षसावास) वोरवना ( विष्णुकांत ) एसियाद्वीप ( शक ) मुशल (तुरुष्क) टरकी( यामिकतुरुष्क) एसियाइर्रंस ( नैकपृष्ठयुगंधर ) लापलेन्ड<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">11</a></sup> नैपाल. ( मरु ) मारवाड ( स्थल ) स्थली; विकानेरराज्य ( दरद ) भुटान ( दरदलिंग ) दार्जलिंग ( वैराटनाभिवर्ष,मत्स्यदेश ) जयपूरराज्य ( पंचनद ) पंजाब ( पांचाल ) कान्हपुरपदेश ( गौरिक,काश्मीर ) काश्मीर ( कोशल ) कोशलदेश अयोध्या ( उत्तरकोशल ) फयजावाद ( शूरसेनमाथुर ) मथुरा ( काशी ) काशी ( वाराणसी ) बनारस ( कुरुजांगल ) कुरुक्षेत्र, थानेश्वर (इन्वप्रस्थ) दिल्ली (गंगाद्वार) चदिकाश्रम ( माया) हरिद्वार ( अवंती, विशाला, पुष्करवर्तिनी, उज्जयिनी ) उज्जेन ( गुर्जर ) गुजरात ( कांची ) कर्णाटक ( माहिपिक) म्हैसूर ( कॉकण ) मुंबई ( वर्चर किष्किन्धा ) तुंगत- डाकिनारे ( केरल ) विध्यसे पश्चिमदेश ( मलय मोरिया ) मलवार(उत्कल) उडीसा, अक्षित्र ( औडू कटक ) कुलिंगमाईंद्र उडीसकिसमीप ( सौराष्ट्र ) अहमदाबाद,सोमनाथ (महाराष्ट्र) पूना ( दाविङ ) पूर्वघांट ( सिंध)सिंधुदेश ( महोदय,कान्यकुञ्ज ) छखनौसमीपवर्तिदेश ( पाटलपुत्र,बोखराजधानी ) पटना ( अंग ) राजमहल ( कर्णराज ) चंपा भागलपुर कर्णराजधानी आरा- प्रभृतीदेश ( पैंहि ) मेदिनीपुर ( उपवंग ) मैमनसिंहप्रेरेश ( वर्खमान ) वर्दमान (वंगे) मालदह मुर्शिदाबाद, नदिया, कलकचा (गौड) ढांका, पावना, बगुडा, राजशाही, फरीदपुर ( सुझ ) चाटगांव (प्राग्ज्योतिप, कामरूप) आसाम चेदी टिपुरा. (कुमारहीप) अमेरिका ( उत्तरकुमार ) उत्तर अमेरिका ( दक्षिणकुमार ) दक्षिणअमेरिका द० अ०७८ ( तरुह ) धाजीरु (हिरण्यपुर) पेरु (मुनिदेश,तावसदेश,ताम्नद्वीप) मीनलेन्ड ॥अब जानना चाहिये कि“विषाशैरावनीतीरे” और "रेवापूर्वगंडकीपश्चिमे” और "आविन्यामुदितः केर्तुहन्यात्सलंकपालकम् ॥भरण्यांचकिरतिराम्” इत्यादि वचनौंके प्रयोजन सिद्ध होनेकेलिये नदी पर्वन और देशोंका नाम यहां लिखागया जिससे अमुक- देरा अमुक ठिकाने है ऐसा ज्योतिर्विंद सहजही जान टेवेंगे. शेष और देश नदी पर्वत समुद्र चँगेरे न लिखा सो भूगोलका नकसा देखके ज्ञान लेवंगे इति देशव्यवस्था ॥ ज्योतिर्विंद सूर्यके उदयास्त होनेका मार्ग जानता होगा क्योंकि पूर्व पश्चिम दक्षिण उत्तर यह दिशा और आम्रेय नैर्ऋत वायव्य ईशान विदिशावोंका ठीक- ठीक मालूम सूर्यउदयास्तसेही हो सक्ताहै अतएव सूर्यके उदयास्त मार्गोका यूनांत यहां लिखा जाताहै.उक्त सूर्य जिस मार्गसे आकाशमें घूमताहै उसीको नाम क्रांतिवृत्त है यह क्रांतिवृत्त पृथ्वीकी पूर्वापरकी सूत्रकी विषुवती रेखासे चौवीस अंशतक दक्षिणोत्तर झुकरहा है और सायन मेप तुलाकी संक्रांतिमें तो विधुवती रेखाके सूत्रही सूर्य घूमता रहता है परंच मकर और कर्कमें चौवीस अंश उत्तर दक्षिण विपुवती रेखासे दूरपर जाता है अतएव जिधर रवि उदय हो वही पूर्वदिशा अस्त होवे वही पश्चिमदिशा और सूर्योदयके सन्मुख मुँहकिये दहना हाथ जिधर हो वह दक्षिणदिशा और वामभागकी तरफ उत्तर दिशा है. और इन दिशावोंके बिचले भागोंको विदिशा जानना, जैसे उत्तर पूर्वके बीचका नाम ईशान यैसेही पूर्व दक्षिणके बीचका नाम आद्मेय और दक्षिण पश्चिमके बीचका नाम नैर्कत,पश्चिम उत्तरके बीचका नाम वा- • यव्य विदिशा है.॥जानना चाहिये कि,जैसे दिशावोंका झान सूर्यसे हो सकाहै वैसेही दिन रात्रिके घटबढका और सरदी गरमीका ज्ञान भी सूर्यसे ही हो- सकाहै क्योंकि विपुवती रेखासे चौवीस अंशके अंतरसे सूर्य घूमताहै यही उनका कारण है. और इन अंशोंका नामही कांति है.॥यहां विपुत्ती रेखाके पूर्वापरसूत्रका देश वगैरे कुछ लिखाजाताहै. ( कोलंबो ) लंकामाले मंगदो- रको, वारिगाम, विक्टोरियागाम, धाकटालूत जिगम् (रोमकपत्तन.) सानलोमें बेट, मारानावो, गोआस्म, नेग्रानदी, मादा, पिचित्राज्य, ( सिद्ध- पुर ) पानामायेव, पिचिंचाज्वलित, गालपागासबेट, नाकरबेट, वक, जाविंस ( यमकोटी ) वैरन. इमंदबेट, मातेवर्दावदीवेट, दामपीर, सामुद्रधुनी, जिलांसे बेट, मेसकापास, तार्मिंग; वार्निवो, शिंगापुर, सुमोच और निवास टॉकसे चलके बस वही लंकामें जा मिली॥उक्त विपुवती रेखासे तिरछा होके रवि को जानेसे उत्तरायण कहलावेगा. अयननाम घरका है. यह सूर्यके घूमनेकी सडक मेप और तुलामें तो विपुवती रेखासे मिली हुई है और उक्त राशियोंसे आगे चल कुछ कुछ तिरछी चलती चलती दक्षिणकी तर्फ मकरके ठिकाने २४ अशंके अंतरमें है और-कर्कके ठिकाने २४ अंशतक उत्तरकी ओर तक दूरगई है. अब यहां ध्यान देनाचाहिये कि, आकाशमें नलिकासे वा दुर्चीनोंसे देखो तो यह सारे गह सायन दीख पडते हैं. और संसारमें व्रतो- पवासादि बैदिक धर्म साधनेके लिये निरयन गणित लेना पडताहै. क्योंकि सूर्यसिद्धांतादि जो सिद्धांत बंथ हैं उन्हीं में निरयन गणितको ही सबिस्तर लिखा और मानाहै. इन्हों में अयनगति अलग दिखलाई गईहै अतएव गणित दो प्रकारसे है. दृश्य १ अदृश्य २ जो दृश्य गणित है सो सौंयन कहलाता है. और अदृश्य है वह निरयन गणिन कहलाता है जब किसी दिन बहोंका उदया- स्तादि अपने आँखोंसे देखनेकी इच्छा होवे तब सायन गणित करना पडता है. नहीं तो निरयन गणितके पंचांग बने हुये प्रचलित सब होही रहेहें कितने भोलि भाले मनुष्य कहाकरते हैं साहब सिद्धांतके गणितमंभी अंतर आने. लगगया. क्योंकि पंचांगवालोंके शुकादि यहाँके उदयास्त और यहण अब ठीक ठीक नहीं मिलता परंच वह यह नहीं जानते कि,सिद्धांतका गणिततो जो पहिले था सोई अब है परंच बहकी अयनगति ठीक होनी चाहिये क्योंकि अयनैगति सदा एक नहीं रहसकी काले पाके अयनगतिमें कुछ अंतर आजाताहै इसलिये यहां अयनगतिके प्रत्यक्ष लानेकी विधी लिखते हें, अयनांश देखनेवाला मनुष्य सहरके बाहिर कहीं भी जहां किसी यस्तुकी<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">12</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">13</a></sup><sup id="fnref:p30-3"><a class="footnote-ref" href="#fn:p30-3">14</a></sup> शाकारसे वृत्त निकालके उसमें दादश राशिके समान चिह्न निकाले और एक ईंकेराशिके बीच तीस तीस अंशोंके चिह्न करे फिर उस वृत्तके मध्यतागमें हादशांगुल शंकु जो कि, अधोभाग जिसका पुष्ट और ऊर्ध्वभागसे तीखा जब रात्रिदिन बराबर हो उस दिन रक्खे फिर उक्त शंकुकी छाया प्रतिदिन देखता रहे. छः मासके लगभग जिस दिन छाया चलती पीछी हटेगी वही अयनका स्थान शुद्ध है. और उसके देखनेकी दूसरी विधि यह है कि,नलिकायंत्रसे स्पष्ट किया हुवा ग्रह और सिद्धांतसे स्पष्ट किया जो ग्रह इन दोनोंका अंतरका जो गणित है नही शुद्ध अयनांश कहलाताहै. अयनांश चीज क्या है.१ बहकी स्थिति र्विव और प्रकाश विवके अंतरका नामही अयनांश है॥इति दिग्व्यवस्था॥ अब जानना चाहिये कि, सूर्य उत्तर गोलपर जानेसे विपुवनी रेखाके उत्तर के देशोंमें क्षितिजंके समीपताके सवबसे जल्दीही उदय होता दीख पडताहै. और पश्चिममें अस्त होनेके समय क्षितिजके निकटताके कारण कितनी देरीतक दीखताचलाजाताहै. इसीसे सौयन मेष संकांति भारंभसेही दिन बड़ा और रात्रि छोटी होने लगती है.जितना विपुवती रेखासे उत्तर देश दर होगा उत्तनाही उत्तर गोलमें दिन जियादह बढेगा जैसे लंका विपुवती रेखाके ऊपर होनेसे वहां तो दिनरात्रि समानही ३० घडीका संदैव होगा. फिर ढंकासे उत्तर उज्जैनमें ३३ घडी और राजपुतानामें ३४ घडी और पंजाबमें ३५ घडी आगे फिर जहां जहां उत्तरके मूलक वियुवती रेखासे दूर पडता जाय- गा त्योंत्यों दिन बढता चलाजायगा.और रात्रि घटती जायगी. कितने अंग्रेजी भगोल जाननेवाले लोग कहतेहैं कि, रूसके राज्यके उत्तरभागमें कितनेदिनों- तक सूर्य आपाढ महीनेमें दिखलाई देता रहताहै.रात्रि नहीं होती.और जिस-<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">15</a></sup><sup id="fnref:p31-2"><a class="footnote-ref" href="#fn:p31-2">16</a></sup> है. वहां कितने महीनोंतक दिन होते चले जाते हैं. उस समुद्रको आतिक नामसे वे छोग पुकारतेहें. और अस्मदादिकोंके शास्त्रोंमें उत्तर धुवके नीचे सेमेरु लिखाहै वहां उत्तर सूर्य में छः महीनेका एकदिन होना. यह एक शाख- सिद्ध चात तो हैही परंतु अत्यक्ष प्रमाणसे भी ठीक</p>
+<p>मिलताहै. और ऐसेही जब दक्षिणगोल ( सायनतुछ ) का सूर्य होगा तब उक्त मुल्कॉमें दिन घटता जायगा और रात्रि बढती चली जायगी जहां छः महीनों तक दिन दिखलाई देताहै वहां छः महीनोंतक रात्रि ही बनी रहेगी सूर्य न दीख सकेगा. सूर्य दक्षिणायनमें लंकासे दक्षिण धुवके ठीक नजदीक छः मही- र्नोका एकदिन होना शास्त्रकारोंने लिखाहै सबब कि, उस स्थानको असुरस्था- न मानाहै अबके इंग्लिश भ्रुगोल जाननेवाले लोगभी कहा करते हैं कि, दक्षि- णध्रवसे ८४० मेल ओला विक्टोरिया ल्यांडमें पूस महीनेमें सूर्य कितने दिनोंतक दिखलाई देतारहताहैं. रात्रि नहीं होती परंतु सूर्य दूरपर जानेके सवन वहां का समुद्र ठंदुसे जमा रहता है, वहां पासिफिक समुद्रकाही नाम भेरसे दक्षिण महासागर वोलाजाताहै. फिर जब सूर्य दक्षिण अयनको त्यागके उत्तर अयनको आवेगा तो वहां भतिदिन रात्रि बढती जायगी. ,दिन घटता घटता जब रवि उंत्तर गोलपर पहुँचेगा तब तो दिगरात्रि समान ३० घडीके होजाँयेंगे. ऐसेही जिन मुल्कोंके समीप सूर्य आदेगा वहां गरमीं. अधिक पडेगी. और डन मुल्कोंसे सूर्य दूर पर जानेके सबयसे वहां शरदी विशेष पडेगी. और इसी कारणसे वहां पानी का वर्फ होजायगा. यह शरदी गरमीके न्यूनाधिज्यका और दिन रात्रि छोटा वडा होनेका मुख्य कारण एक केवल सूर्य है और उसी के श्रकाशसे सब विश्व श्रकाशित होरहा है<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">17</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">18</a></sup> है. वहां कितने महीनोंतक दिन होते चले जाते हैं. उस समुद्रको आर्तिव नामसे वे छोग पुकारतेहैं. और अस्मदादिकोंके शाखोंमें उत्तर धुवके नीरे सुंगरु लिखाहै वहां डत्तर सूर्य में छः महीनेका एकदिन होना. यह एक शास्र सेंद्ध चात तो हैही परंतु श्रत्यक्ष प्रमाणसे भी ठीक</p>
+<p>मिलताहै. और ऐसेही जब दक्षिणगोल ( सायनतुल ) का सूर्य होगा तब उक्त मुल्कोंमें दिन घटता जायगा और रात्रि बढती चली जायगी.जहां छः महीनों तक दिन दिखलाई देताहै पहां छः महानोंतक रात्रि ही वनी रहेगी सूर्य न दीख सकेगा. सूर्य दक्षिणायनमें ढंकासे दक्षिण ध्रुवके ठीक नजदीक छः मही- नोंका एकदिन होना शास्त्रकारोंने लिखाहै सबब कि, उस स्थानको असुरत्या- न मानाहै अबके इंग्लिश भूगोछ जाननेवाले लोगभी कहा करते हैं कि, दक्षि- गैधुवसे ८४० मैल ओछा विक्टोरिया ल्यांडमें पूस महीनेमें सूर्य कितने दिनोंतक दिखलाई देतारहताहै. रात्रि नहीं होती परंतु सूर्य दूरपर जानेके सबय वहां का समुद्र ठंड़से जमा रहता है, वहां पासिफिक समुद्रकाही नाम भेरसे दक्षिण महासागर बोलाजाताहै. फिर जब सूर्य दक्षिण अयनको त्यागके उत्तर अयनको आवेगा तो वहां प्रतिदिन रात्रि बढती जायगी. दिन घटता घटता जब रवि उत्तर गोलपर पहुँचेगा तब तों दिनरात्रि समान ३० वहींके होनायँगे. ऐसेही जिन मुल्कोंके समीप सूर्य आवेगा वहां गरमी अधिक पडेगी. और उन मुल्कोंसे सूर्य दूर पर जानेके सवयसे वहां शरदी विशेष पंडेगी. और इसी कारणसे वहां पानी का बर्फ होजायगा. यह शरदी गरमीके न्युनाधिक्यका और दिन रात्रि छोटा वडा होनेका मुख्य कारण एक केवल सूर्य है और उसी के प्रकाशसे सब विश्व प्रकाशित होरहा है<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">19</a></sup></p>
+<p><em>Scan pages 19–33 of the <a href="https://archive.org/details/in.ernet.dli.2015.406069">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p19-1">
+<p>अंडमध्यगतःसूर्योः द्यायाभूम्योर्थदंतरं॥मूर्यांडगोलयोर्मध्ये कोटयःस्युः र्थवविज्ञातिः॥इति भागपते, * ष्ट्रप्पी सांहकटाहेन पंचाझत्कोटिविस्तरा इत्यत्रिपुराणे । योजनानां च पंचाझत्कोटिसंख्या प्रमाणतः ।. मझांडस्पेंग विस्तारी मुनिभिः परिकीर्तितः । इति महाझिवपुराणे ।&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-2">
+<p>प्रध्वीका गोला २५ इलार मैलका सूर्यके गिरद घूमरहाँदे. ऐसे इंग्लिकभूगोलों में लिखाँहे. और भाखकाराने गीसहजार कोइने लगभग सारी पृण्वी लिखी. निसरें दोनोंका मत एक मिलताहे. वयाकि मीलके मापसे शास्त्रके कोशकुल बहेई,परंच पंचसिद्धातिकाचार्य वराइमिइर कहताई की पृथ्वी घूमे तो पशियों के अपना ठिकाना कहांसे मिळे. वयौकि वे तो हमेजा आकाज़मेंई। रहाकरतेईं. इससे प्रण्वी अचला है।&#160;<a class="footnote-backref" href="#fnref:p19-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-3">
+<p>पुरीराक्षमीतत्वभूदेवनन्याततो नयकाचीतुसाष्ट्रवमाणेः ॥ सितः पर्वतोमगरामेश्व संख्याततीयोज- नैनेन्दभिः पर्यहीस्यात् ॥ ततोयोजनैःस्त्रिंभिर्वत्सगुल्मंस्तवाणैः मुद्देरवंतिषमाणम् ॥ कुद्देत्रमष्टोत्तरेयाँ ननैःसजिनैर्नाग्युक्तैः प्रमाणैः सुमेहः इति सिद्धांतसारे, शोक्तो योजनसंख्ययानुपरिधिःसप्तांगनंदाव्ययः इति शिरोमणी।&#160;<a class="footnote-backref" href="#fnref:p19-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>आर्यभट्टः अमुलीमगतिनीरंभः पद्यत्यचलं विलीमगं यदत् ॥ अचलानिभानितद्वासमप्रभिम-&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>प्रमानानिग्नोदाणारपुष्पीमुतदामित्रः इष्टीरनिमित्राभिषष्टे । २६ प्रमाण करवेदसंदितांभे तामरेअष्टक और चौपी अध्यायके पंषमयगेमें द्वे ।&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>भुगताब्धिजलंझारंलवणार्णवसंज्ञकम् ॥ तद्वेलावलयस्थानांसमंताधत्रकुत्रचित् ॥ इतितत्ववियेकः सिद्धांते। ततः समंतात्परिधि' क्रमेणायं महार्णवः इत्यादिसिद्धांतवावयों से इसी समुद्र अनेक समुद्र भेद हुयेहै ।&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>कानपुरप्रदेश.२ जयपुरराज्य.३ कोसी मयुराबगेरे. ४ जोषपुर जेसलमेर राजधानी. ५ हरि- गाणा. ६ पूर्वयमुनावासी. ७ सरस्वतीके समीपवासी. ८ कुरुक्षेत्र. ९कैथल. १० खसिपालोक. ११ पटनेमे दक्षिणवैराडतक. १२ बंगाळेकी ईज्ञानसीमातक. १३ आसाम. १४ ब्रह्मपुत्र. १५ अयोध्या. १६ अयो- ध्यासे दक्षिणराज्य, १७ वंगालो. १८ भागलपुरसे वंगालेतक. १९ नागपुरका जिला. २० तैलंग.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>चंदेरी, २२ हीसरपात, २३ कोलीराज्य,२४ विध्याद्रिके दक्षिण देश. २५ मालदीवनेटसे पूर्व. २६ मलवार. २७ सूरत सुंबई वीचमें. २८ उज्जेणवासी. २९ मालवसारीनदीसे उज्जेनतक.&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-3">
+<p>तंजलीकी जन्मभुमी,&#160;<a class="footnote-backref" href="#fnref:p25-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>सठकोवनी तपीमूमी. ९ आपैमटनी सन्ममुगो. ३ सिलोनमेट ( लेगासमोपायरिंश )४ सिंधनर्दस उत्तरदेस- ५ अर्थनामुळ ( मकायदीना ) ६ पार्वियोगा मुठफ. ७ नाडिपाणह. / अहमदाषादसे सोमनाधमहादेवतक. ९ संदार. १० विमागर.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>(तुखार) बुखारा ( तालतोपक, तीर्वर्त) तिब्बत (शैलराज्यपार्वत) तार्तार ( खस) इरान( हौरव) साइविरिया (पारद, चीन) महाचीन चीन ( कांबोज,आवर्त ) आरब ( पारस्य,पारसिक ) पारस,फारस ( शूद्रयवन ) मक्का ( अपवाह,अप- रांत ) मस्कत ( केकय ) हिरात ( सुमित्रादीप ) सुमात्राद्वीप ( सिंहलद्वीप ) गांधर्व ( स्कलावास ) लंका,सिलोन (चंद्रशक) सौम्प, तारकट, मारीचावास न्युहालंड ( ब्रह्मोत्तर, ब्रह्मदेश ) बर्म्मा ( कुमारिका, भारतवर्ष ) हिंदुस्थान; इंडिया ( नार्द्धिनाश,काररकार ) मदीना ( पल्हव ) काबूल ( गांधार )कंधार ( मणिद्वीप ) जापान ( पंचजच्यद्वीप ) हेनानद्वीप ( गभरितमान,मरीचिद्वीप ) मिरचदीप ( नाुकद्वीप ) नाकरद्वीप ( उपमल्वका )मलाकाद्वीप ( पाविंजया) जंतिया ( शुर्माश्टङ्गदेश ) सिंगापुर (कुमारिकानाभिवर्ष) हिंदुस्थान( नेपाल.)&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>ओट न हो तहाँ जलवत्समान भूमि शोघके प्राची साधन करे.फिर उक्त भूमिमें&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>अगमानिययेअचक्र्याश्रिमतईश्वरेच्छयामयमतः कृतिचिद्रागेश्वळतिततः पराष्ट्राय थपास्थितंभय- तित्ततोपितद्रागेः रूमेणपूर्वतश्वरुतिततो प्रीपरावर्त्यं यथास्थितमित्ये गेविद्रक्षणोभगणः.&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-3">
+<p>त्रिंशरहत्वोयुगेभानांचर्कत्राउपरिहेनते. इति सूर्यमिद्धति । के आगे ध्रुवके वृत्तमें शीतें अधिक होनेके कारणसे समुद्रका पानी जमारहता&#160;<a class="footnote-backref" href="#fnref:p30-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>सायनरविसे अपन और गोलमेद जानाजातीह मकरके रविसे उत्तरायण. कर्करविसे दक्षिणायन और मेकके रविसे उत्तरगोल तुलाके रविसे दक्षिणगोल कहलाताहै।&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-2">
+<p>उत्तरअक्षाज्ञ ८२ और दक्षिणअक्षाज्ञ ७८ के आगे ज्ञीतअधिकताके कारण मनुष्य नही जासका मस यहांतक मुल्क मसताहे ।&#160;<a class="footnote-backref" href="#fnref:p31-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>मेहपें गनमात्रः बभावतो दियवसा परिसिप्तः । नंदनवनस्य मध्ये रानमयःसर्वते। एतः." इति आर्यभट्रः ।&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>भूमिके पश्चायैगोल्टों गल वियादह है. और ज्यालायुक्ता पर्वतों में आग धनक रही है वेमेरत्पलमध्ये गरको बढवामुलब जल्मध्ये' इति आर्यभटः ।&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>मेहयोंजनमात्र, प्रमाकरो हिमवता परिक्षित । नदनवनस्य मध्य रत्नमय सर्वतो युत्त ' इति आर्यभद्र । भूमिके पश्चार्यगोल्टमें जल नियादद है. और न्तालमुखी पर्वतोंमे आग धनफ रहीहेवर्षमस्यलमध्ये नरको मडवामुखस्य बलपष्ये' इति आर्यमटः ।&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. द्वितीयविनोदः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. द्वितीयविनोदः
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. चतुर्थविनोदः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. चतुर्थविनोदः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
