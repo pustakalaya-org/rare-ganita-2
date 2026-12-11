@@ -1,0 +1,731 @@
+
+<!doctype html>
+<html lang="hi" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-263977-text/chapter-23.html">
+<link rel="prev" href="chapter-22.html">
+<link rel="next" href="chapter-24.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>21. वुध - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#211" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+21. वुध
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Grih Nakshatra (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ग्रह-नत्तत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+सूचीपत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ग्रह-नक्षत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. मह-उपमह
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. सूर्य्य
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. सूर्य्य का कलङ्क
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. सूर्य-म्रहण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. सूर्य्य का वर्णमगडल
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. सूर्य्य का छटामगडल
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. सूर्य्य का म्रालेाक त्रीर ताप
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. महा प्रलय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. चन्द्रमा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. चन्द्रमा का ज्वालामुखी पर्वत
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. चन्द्रमा के ऊपर की श्रवस्था
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. चाँद का कलङ्क
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. चाँद की कला
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. चन्द्र-महण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. क्या चन्द्रमा के ऊपर स्रादमी हैं?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. चाँद में दिन-रात
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. चन्द्रमा की मृत्यु
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. ष्टथिवी का मृत्यु-भय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. सूर्य का छेाटा यह
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+21. वुध
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-23.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+21. वुध
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#211" class="md-nav__link">
+<span class="md-ellipsis">
+21.1 वुध
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. युक
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. मङ्गल
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. मङ्गल का चाँद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. सूर्य के बड़े ग्रह
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. ग्रह-कणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. बृह्तस्पति
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. बृह्नस्पति का चाँद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. शनि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. शनि के चक्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. शनि के चाँद
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. युरेनस
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. नेपचुन
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. धूमकेत्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. हेली का धूमकेतु
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. धूमकेतुओं की आकृति-प्रकृति
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. उल्कापिगड
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. नत्तत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. नचत्रों की संख्या
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. नज्ञत्रौं की दूरी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-43.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. तारों की दशा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-44.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. यमल नत्तत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-45.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. तारों का प्रकाश घटता-बढ़ता क्यें है ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-46.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. तारों का जन्म
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-47.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. नीहारिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-48.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. सूर्य के साम्राज्य की उत्पत्ति
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-49.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. नज्तत्रों की पहचान
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-50.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. हमारा ज्येातिष
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#211" class="md-nav__link">
+<span class="md-ellipsis">
+21.1 वुध
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-21">Chapter 21: वुध<a class="headerlink" href="#chapter-21" title="Permanent link">&para;</a></h1>
+<h2 id="211">21.1 वुध<a class="headerlink" href="#211" title="Permanent link">&para;</a></h2>
+<p>वुध ।</p>
+<p>१२६ जाता ते। उसकी रत्ता नहीं थी। पृथिवी जैसे चाँद को पास रखकर अपने चारों ओर घुमाती रहती है, वे भी शायद छोटे भाई बुध को इसी तरह चिरकाल तक घुमा-घुमा कर मार डालते।</p>
+<p>बुध सूर्य के पास ही है; इससे यह मत सममो। कि वह टस-बोस कोस या से। कोस के फ़ासले पर होगा। दुध सुर्य से पूरे तीन करोड़ साठ लाख मील दूर है। प्रह-नचत्रों की दूरी के हिसाब से यह दूरी बहुत थोड़ी है । इसी कारण वुध को सूर्य के पास कहा है। पर इम लोगों के लिए ते। यह फासलाबहुतबड़ा हुन्रा। यदि तुम बुध पर जाकर एक रेलगाड़ी में सवार हो सूर्य-लोक को जाना चाहो, और गाड़ी फो घण्टे पचास मील के हिसाब से चले ते। तुम तिरासी वर्ष के बाद सूर्य पर पहुँचेागे । अर्थात् यदि बारह वर्ष की उम्र में तुम गाडी में जा बैठा ता पंचानवे वर्ष की उमर में वहाँ पहुँचोगे। तुम्हारे ये भैार से काले केश तब पककर काश- पुष्प की भाँति सफ़ेद हो जायेंगे झौर ये सुन्दर-सुन्दर दाँत भी; सब गिर जायँगे।</p>
+<p>पृथिवी का जैसा एक उपप्रह चाँद है, वैसा चुध के एक भी नहीं। बुध ग्राप ही चन्द्रमा के बराबर छोटा है,--फिर इसके उपग्रह रूपी चाँद कैसे रहेगा ?</p>
+<p>तुमको पहले ही बतला दिया है कि पृथिवी बुध से कितनी बड़ी है। शायद तुम यह नहीं जानते कि ज्योतिषी लोग दृरस्थ प्रहेां का फ़ासला ग्रीर ग्राकार आदि कैसे ठीक करते 830</p>
+<p>ग्रह-नत्तत्र। हैं। हम यदि वतावें भी ते। तुम कुछ भी नहीं समभोगे। ज्योतिषियों ने बुध का वज़न कैसे ठीक किया था, अभी केवल इसी के विषय में कुछ कहेंगे।</p>
+<p>तुमने कभी धूमकेतु देखा है ? बड़ो पूँछवाला धूमकेतु कभो पूर्व कभी पश्चिम द्याकाश में दिखाई देता है । १-६१० ई० के वैशाख-जेठ महीने में ऐसा ही एक बहुत बड़ा धूमकेतु देखा गया था। क्या तुम्हें याद है ? घूमकेतु के सम्बन्ध की वात फिर कहेंगे। अभी इतना ही समझ रक्खो कि इनमें से कितने ही पृथिवी और बुध ग्रादि प्रहों की भाँति एक निर्द्दिष्ट समय में सुर्य को घेर द्याते हैं। ऐसे ही एक धूमकेतु का नाम एनकी (Encke) है। एनकी नामक ज्योतिषी ने इसे खोज निकाला था, इसलिए इसका यही नाम रक्खा गया है। यह धूमकेतु सुर्य के बहुत समीप रहकर तीन वर्ष तीन महीने में सूर्य को घूम त्राता है। रेलगाड़ी स्टेशन पर पहुँचने में देर कर जाती है, तुम भी कभी-कभी स्कूल जाने में देर कर देते हो, किन्तु श्राकाश के प्रह-नचत्र देरी करना नहीं जानते। जिसका जेा समय मुक़र्रर है, वह उसी समय के अनुसार चलेगा। घड़ी सुस्त-तेज़ हो जाती है, किन्तु प्रहें। की चाल में तेज़ी-कमी नहीं होती।</p>
+<p>बहुत दिन पूर्व सहसा एक चिन्ता की बात उपस्थित हुई थी। जिस दिन एनकी धूमकेतु देखने की बात थी उस दिन वह दिखाई नहीं दिया। इससे ज्यातिषियां का बड़ी</p>
+<p>बुध ।</p>
+<p>232 चिन्ता हुई। सब भूठ हो सकता है, किन्तु गणित ते। भूठ नहीं हो सकता ! उन्होंने सोचा कि शायद गणित में ही भूल हो। गई हो। इसलिए वे फिर गणित करने लगे। दस में से हेा घटा दिये जायेँ तेा वाक़ी आठ बचेंगे, तुम अङ्कगणित करकें इसे जाँच सकते हो। अप्रव यदि किसी दिन सहसा देखा जाय कि दस पैसे में से देा पैसा ख़र्च करने पर छः पैसे बचते हैं तेा तुम ग्राश्चर्य मानेगे या नहीं ? तुम ज़रूर ही कहोगे कि हिसाब में भूल हुई है। ज्योतिषी लोग एनकी को आते न देख इसी तरह अचम्भा कर साच रहे ये कि शायद हिसाव में ही ग़लती हुई है, किन्तु दुवारा गणित करने से भी कोई भूल नहीं निकली।</p>
+<p>पण्डित-मण्डली में खूब तर्क-वितर्क होने लगा। कोई कहने लगा, एनकी को सूर्य ने खींचकर जला डाला है; कोई कहने लगा, अमण-मार्ग में जब वह शनि के साथ मिला था तब शनि ने ही उसे रोक रक्खा है।</p>
+<p>ज्योतिषी लोग बड़ी कठिनाई में पड़े। आकाश में एनकी को खोजते-खोजते उनकी रात की रात जागरण में बीतने लगी। त्रप्रकरमात् एक रात को एनकी दिखाई दिया। इससे जनकी चिन्ता दूर हुई सही, किन्तु ‘एनकी ने रास्ते में इतनी देरी क्यों कींग् इसका पता लगाने के लिए उन्हें फिर विचार करना पड़ा। रेलगाड़ी जब स्टेशन पर पहुँचने में लेट हो जाती है, तब स्टेशन-मास्टर समफ जाता है कि या ते। रास्ते</p>
+<p>ग्रह-नत्तत्र । 832 में उसकी कल बिगड़ गई है, या उसे किसी बीच के स्टेशन में नियमित समय से कुछ भ्रधिक ठहरना पड़ा है। एनकी की कल तेा बिगड़ने की नहीं, ---- अतः निश्चय हुआ कि मार्ग में उसको किसी ने रोक रक्खा था।</p>
+<p>विद्वान् लोग नकशा खींचकर देखने लगे कि जिस पथ से एनकी सुर्य के चारें। ग्रोर घूमता है उसके पास कोई प्रह या उपग्रह था या नहीं। देखा तो इस समय बुध ग्रह एनकी के नज़दीक था। तब कहीं पण्डितेां की जान में जान आई। सभी ने समफा, छोटे धूमकेतु एनकी को बीच रास्ते में पाकर बुध ने उसे ज़रा ग्रपनी ग्रेार खींच-खाँचकर कौतुक किया था। इसी से धूमकेतु को लौट ग्राने में इतनी देर हुई ।</p>
+<p>जा हो, इस खोंचा-खींची से एनकी के। कुछ कष्ट होने पर भी ज्योतिषियों को बड़ी सुबिधा हो गई थी।</p>
+<p>उसने जितने दिनेां की देर की थी, उसे ज्योतिषी जानते थे । डन्होंने गणित करके यह भी निश्चय कर लिया कि कितने ज़ोर से स्तींचने पर इतना विलम्ब हे। सकता है। इसके साथ-साथ यह भी जाना गया था कि बुध का शरीर कितना बड़ा है।</p>
+<p>हम देखते हैं, मोटे मनुष्य के शरीर का बल छोटे डील डील के मनुष्य के बल की अपेचा सब समय में अधिक नहीं होता। कुश्तीगीर पहलवान प्रायः मोटे नहीं होते । ृखूव मोटे लोग इन पहलवानों के साथ लड़ने जाकर प्राय: हार जाते हैं। प्रह-नचत्रों का नियम और ही तरह का है । इनमें जेा ज़्यादा</p>
+<p>बुध । मोटा होता है उसका ज़ोर भी उतना ही अधिक होता है। इसलिए किसी प्रह के खिचाव का परिमाग जो मालूम हो जाय तेा उसके वज़न को जान लेना कठिन नहीं है।</p>
+<p>इसी तरह ज्योतिषियों ने पता लगाया है कि इक्कीस बुध ग्रह एक पृथिवी के बराबर हैं ।</p>
+<p>एनकी की बात कहने में बहुत समय लग गया; अब दुध ग्रह के ग्रन्यान्य विषय तुमको बतावेंगे ।</p>
+<p>सभी प्रह सूर्य के चारें। ग्रेार घूमते हैं । हमारी पृथिवी एक ग्रह है, सूर्य के चारों क्रोर एक बार घूम त्राने में इसको तीन सौ पेंसठ दिन अर्थात् एक वर्ष का समय लगता है। यह वात तुमसे पहले ही कह दी गई है। बुध भी एक प्रह है। बताग्रेा, वह कितने दिन में एक बार सूर्य के चारों ग्रेार घूम ग्राता है ? ज्येातिषियां ने निश्चित किया है कि अठासी दिन में वह एक बार सूर्य की प्रदत्तिणा कर ग्राता है; इससे समभा जाता है कि ब्रुध पर यदि प्राग्ती हें। ते। उनका एक वर्ष श्रट्टासी दिन का होगा। अर्थात् हमारा एक वर्ष प्रायः बुध के चार वर्ष के समान होगा। बुध का राज्य क्या बड़े कुतृहल का नहीं है ? अभी यदि तुम्हारी उम्र बारइ वर्ष की है तेा युध- लोक के रहनेवाले हिसाब करके बतावेंगे कि तुम्हारी डम्र ग्रड़तालीस वर्ष की है।</p>
+<p>ग्रठासी दिन में एक बार सूर्य के चारों ग्रेगर घूम ग्राना बड़ा सीधा काम नहीं है । बुध पृथिवी की अपेचा सूर्य के</p>
+<p>प्रह-नचत्र। पास है, इस कारग जिस गेलाकार पथ से वह सूर्य की प्रद- चिणा कर आता है, वह पृथिवी की कचा से छोटा है। फिर भी अठासी दिन में सूर्य की प्रदत्तिया कर आने में बुध को बड़े वेग से चलना पड़ता है। एक वर्ष में सूर्य की परिक्रमा करने में पृथिवी को कितने वेग से चलना पड़ता है, शायद तुम यह नहीं जानते । भी सेकेण्ड उसको उन्नीस मील की गति से चलना पड़ता है। विचारेा तेा, क्या ही भयानक वेग है। तुम खूब ज़ोर से दैाडने पर भी एक सेकेण्ड में दी-तीन हाथ से अधिक नहीं जा सकोगे, किन्तु पृथिवी डस थोड़े से समय में ही सूर्य की परिक्रमा के लिए उन्नीस मील दैाड जाती है। बन्दूक़ के मुँह से जेा गोली निकलती है, वह इतने वेग से चलती है कि आँख से नहीं देख पड़ती। बन्दूक और तोप की गोली की अपेचा भी पृथिवी ज़ोर से चलती है। बुध की गति प्रथिवी की चाल से भी तेज़ है। वह प्रति सेकेण्ड प्राय: तीस मील रास्तें को तय करता है झौर इसी तरह चलकर त्रठासी दिन में सूर्य को घेर त्राता है। सूर्य के चारेां क्रेार जितने छोटे-बड़े प्रह-उपप्रह घूमते हैं, उनमें कोई भी इतने वेग से नहीं चलता। इसी कारय प्रीक लोगों ने बुध का नाम रक्खा है (Mercury) भ्रर्थात् ‘‘सूर्य का दूत’’।</p>
+<p>यह तुमको पहले समफा चुके हैं कि व्यमावास्या के बाद चाँद कुछ-कुछ वड़ा होकर अन्त में पूर्णिमा तिथि को सम्पूर्ण गोल क्यों हो। पड़ता है। बुध ग्रीर शुक्र का अमण-पथ पृथिवी</p>
+<p>बुध ।</p>
+<p>834 की कचा के भीतर है, इस कारण बुध ग्रीर ग्रुक दोनों की चय-वृद्धि चाँद की भाँति देखी जाती है।</p>
+<p>मालूम होता है, शायद यह वात तुम्हारी समझ में नहीं श्राई। इसलि यहाँ एक चित्र दिया गया है। चित्र देखने</p>
+<p>शुक श्रीर बुध की कला की हास-वृद्धि। ही से समभ जाग्रोगे। चित्र के वीच में सूर्य स्थिर खड़ा हुग्रा है ग्रीर उसके चारेां ग्रीर बुध घूम रहा है। पृथिवी इसके भ्रमगा-पथ के बाहर है। तुम अब चित्र देखने से भली भाँति समफोगे कि सूर्य का प्रकाश बुध पर पड़ने से डसकी कला का हास और वृद्धि कैसे होती है।</p>
+<p>प्रथिवी में दिन-रात का परिमाए चैाबीस घण्टे का है। यह तुम जानते ही हो । वह चैाबीस घण्टे में अपनी कील को ऊपर चारों स्रोर एक बार घूम जाती है, इसी से दिन-रात १३६</p>
+<p>प्रह-नत्तत्र । का परिमाग ऐसा हुआ है। प्राचीन ज्योतिषियां की समभक यह थी कि बुध ग्रह भी चैाबीस घण्टे में एक बार अपनी कील पर घूम जाता है; इसी से उनका कथन था कि पृथिवी पर जैसे चैाबीस घण्टे का रात-दिन होता है वैसे ही बुध पर भी होता है, पर श्राधुनिक विद्वान् इस बात को नहीं मानते । वे बहुत बड़ी दूरबीन से बुध को देखकर कहते हैं कि चाँद जैसे अपनी एक पीठ को चिरकाल से पृष्टिवी की ग्रीर घुमाये रहता है, उसी तरह बुध भी अपनी देह का एक भाग सूर्य की श्रोर रखकर घूमता है।</p>
+<p>इससे जाना जाता है कि बुध की एक पीठ पर सर्वदा डजेला रहता है ग्रीर बाक़ो ग्रंश हमेशा के लिए ग्रन्धकार में डूबा रहता है। इसलिए बुध पर प्रथिवी की तरह दिन-रात नहीं होती। उसके एक ग्रीर चिरकाल के लिए रात है ग्रीर दूसरी ग्रेगर चिरकाल के लिए दिन बना रहता है। बुध पर सबेरे-साँभाका भौंभट नहीं। वहाँ सुर्यंका उदय-ग्रस्त नहीं होता ग्रीर न जाड़े-गरमी ग्रादि ऋतुओं का परिवर्तन ही होता है। क्या भयानक स्थान है!</p>
+<p>बुध पृथिवी की अपेत्ता सूर्य के बहुत नज़दीक है, इस कारग्रा सूर्यका ताप् और प्रकाश भी उस पर बहुत अधिक पड़ता है। हम लोग रसोई-पानी करने के लिए कितना लकड़ी. कोयला जलाकर आग करते हैं, किन्तु बुध पर सूर्य का ताप ही इतना अधिक है कि वहाँ उसी से पानी खौल सकता</p>
+<p>बुध ।</p>
+<p>830 है। वहाँ ग्राग जलाने की ज़रूरत ही नहीं। वहाँ से सूर्य का स्राकार भी बहुत बड़ा दिखाई देता है। बुध का सूर्य हमारे सूर्य से प्रायः नौ गुना बड़ा होता है।</p>
+<p>कहना न होगा कि जहाँ इतनी गरमी है श्रीर जहाँ दिन- रात, तिथि-मास, ऋतु-वर्ष कुछ भी नहीं होता, वहाँ न पानी हैन इवा, न वर्षा हैन मनुष्य, ग्रीरन पशु-पत्ती की भाँति जीव-जन्तु ही हैं। चाँद की ही भाँति बुध भी जीव-जन्तु- विहीन सुखा ग्रह है।</p>
+<p>ज्योतिषियों ने बुध का चित्र खींचा है। चित्र के स्थान- स्थान में फटे हुए दाग दिखाई देते हैं। ज्योतिषियों के मत से ये बुध के ऊपर की फटी हुई दरारें हैं। इज़ारों वर्षों से सूर्य की श्राँच खाते-खाते बुध के मिट्टी, पत्थर, त्रादि संभवतः इस तरह फट गये हैं। दूरबीन से बुध की ये दरारें चाँद के संमुद्र की भाँति, स्पष्ट दिखाई देती हैं। इसी कारय ज्योतिषी लोग कइते हैं कि बुध पर हवा या ग्रन्य किसी तरह की भाफ नहीं है और मेघ भी नहीं है। अगर ये सब रहते ते। डसके ऊपर की फटी हुई दरारेां के दाग इस प्रकार कभो स्पष्ट दिखाई न देते।</p>
+<p>सूर्य के इतने नज़दीक होने पर भी बुध खुब उजला दिखाई नहीं देता। उसकी उज्ज्वलता चाँद की ही तरह है।</p>
+<p>तुम समभू गये होगे कि बुध का प्रकाश इतना कम क्यों है। काली मिट्टी या काले पत्थर काे धूप में रख देने से क्या वह</p>
+<p>प्रह-नत्तत्र । १३८ कभो उजला दीखता है ? किन्तु सफ़ेद कागृज़ या काँच पर धूप पड़ने से वह चमकने लगता है। बुध का ऊपरी हिस्सा प्रायः काली मिट्टी या काले पत्थर के सदृश किसी पदार्थ के द्वारा निर्मित है, इसी से वह्त सुर्य का प्रकाश पाकर भी विशेष प्रकाशमान नहीं होता।</p>
+<p>য্রুক্স</p>
+<p>बुध प्रह की चर्चा हो चुकी। अप्रव शुक्र के विषय में कहेंगे। शुक्र को ग्रॅंगरेज़ी में (Venus) कहते हैं। वुध प्रह के बाद ग्रुक का अमग्रमार्ग झौर ग्रुक के बाद इस पृथिवी की भ्रमग-कचा है।</p>
+<p>इससे जान पड़ता है कि शुक्र पृथिवी के बहुत नज़दीक है। बतलाग्रो, कितना नज़दीक है ? हिसाब करके देखा गया है--- ग्रुक घूमते-घूमते किसी-किसी समय पृथिवी से ढाई करोड़ मील की दूरी पर आ जाता है। तब पृथिवी से चाँद जितनी दूर रहता है, शुक्र उसको सैंग्गुनी दूरी पर रहता है। तुम साचते होगे कि जो इतनी दूर है, वह नज़दीक क्यों कर कहा जा सकता है। यह बात तुमसे पहले ही कही जा चुकी कि यह महाकाश छोटा नहीं है, यह अनन्तानन्त बड़ा है; इसी से इसके भीतर जेा प्रह-नचत्र रहते हैं वे बहुत ही दृर-दूर पर रहते हैं। इसी कारण दस-पाँच मील की दूरी से इनके फासिले का हिसाब नहीं किया जाता, किन्तु लाखों-करोड़ेां मोलों का हिसाब करना पड़ता है। इस हिसाब से ग्रुक पृथिवी के समीप का ही पदार्थ कहा जाता है।</p>
+<p>शुक्र पृथिवी के इतने समीप रहता है, इसलिए उसके सम्बन्ध में बहुतसी बातें हमें मालूम है। गई हैं।</p>
+<p>हमारे</p>
+<p>ग्रह-नत्तत्र । 880 देश के प्राचीन ज्योतिषो इसे खूव ग्रन्छो तरह जानते थे। इस कारण हमारे पुराण ग्रीर ग्रन्यान्य धर्म-प्रन्थों में इसके ग्रनेक उल्तेख पाये जाते हैं । किसी पुस्तक में शुक्र का डस्त्रेख पुरुष मानकर किया गया है, तेा किसी पुस्तक में डसका वर्णन स्त्री कहकर किया गया है। डड़ीसा में कणारक के भग्न मन्दिर में शुक्र की एक मूर्ति पत्थर पर खुदी हुई है। डसमें ग्रुक को स्रो का ही त्र्याकार दिया गया है ।</p>
+<p>शुक के जन्म-सम्बन्ध में हमारे यहाँ पुराग्र में एक बड़ो मज़ेदार कथा लिखी है। श्रीक्रब्ण के पुत्र प्रद्युम्न का नाम तुमने सुना ही होगा। यह बात निश्चित थी कि जन्म लेकर यह सम्बर नामक दैस को मारेगा। यह असुर वड़ा ही म्रत्याचारी था। स्वर्ग, मर्त्य ग्रीर पाताल के सभी लोग इसके डर से थर- घर काँपते थे। प्रद्युन्न के हाथ से मृत्यु होने की बात सुनकर सम्बर श्रधिक चिन्तित हुग्रा। बहुत सेाच-विचारकर उसने स्थिर किया कि प्रद्युम्न को जनमते ही मार डालने के सिवा ग्रपनी रत्ता का ग्रीर उपाय नहीं। श्रीऋष्ण के घर में प्रदुम्न ने जन्म लिया। श्रीकृष्ण जानते हो ये कि उनके छोटे बच्चे प्रदुम्न को मार डालने के लिए सम्बर विशेष प्रयत्न करेगा। इससे उन्होंने घर के चारों ग्रोर कड़ा पहरा बिठा दिया। फिर भी सम्बर के हाथ से प्रदुम्न की रत्ता नहीं की जा सकी। मै।का पाकर छः दिन के छोटे बच्चे प्रद्युम्न को चुराकर सम्बर ने समुद्र में फेंक दिया। डसने</p>
+<p><em>Scan pages 138–149 of the <a href="https://archive.org/details/in.ernet.dli.2015.263977">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-22.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 20. सूर्य का छेाटा यह">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+20. सूर्य का छेाटा यह
+</div>
+</div>
+</a>
+<a href="chapter-24.html" class="md-footer__link md-footer__link--next" aria-label="Next: 22. युक">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+22. युक
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

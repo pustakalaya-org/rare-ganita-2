@@ -1,0 +1,1900 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-303470-text/chapter-8.html">
+<link rel="prev" href="chapter-7.html">
+<link rel="next" href="chapter-9.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. জাতক / পেন্দীৰ্ণক নিপাক - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. জাতক / পেন্দীৰ্ণক নিপাক
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Jataka Part-iv (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+বিজ্ঞাপন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+স্থচীপত্র
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+ল্বজিপদ্র
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. জাতক / দশ নিপাত
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. জাতক / একাদশ নিপাত
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. জাতক / চারশ-রিপাত
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. জাতক / আয়াদম নিপাত
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. জাতক / পেন্দীৰ্ণক নিপাক
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-8.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. জাতক / পেন্দীৰ্ণক নিপাক
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 জাতক / পেন্দীৰ্ণক নিপাক
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. জাতক / বিংশতি নিপাত
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 জাতক / পেন্দীৰ্ণক নিপাক
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5">Chapter 5: জাতক / পেন্দীৰ্ণক নিপাক<a class="headerlink" href="#chapter-5" title="Permanent link">&para;</a></h1>
+<h2 id="51">5.1 জাতক / পেন্দীৰ্ণক নিপাক<a class="headerlink" href="#51" title="Permanent link">&para;</a></h2>
+<p>পেন্দীৰ্ণক নিপাক</p>
+<p>৪৮৪-শালিকেদাব-জালক।</p>
+<p>িশাপা বেতমৰে অংগিতিকালে জনৈক মাত পাদল বিকলে উপনক্ষা করিয়া এই কথা বলিংচিলেন। रेशेव रहेरांव रह गांर बांडरक ( es- ) गरित्रत बना बाहेरवा जाखा तह हिन्दर ठांकारेवा हिम्पाना कविशाहितान, 'कि एर किक, उनि प्रेटिवनाक (गांधन का &amp; कवा नटा कि ?' किकू टेंडद निः दिलन, नठारे स्वय ?' "वांधांत (कार्यात क ?" -'वांठा क गिठा !" "रान कतिरुह ! लाहीन गविरुहा दिशंनररांतिरज चकतार्ग सथ ग्रहर करिडां र का वांवाणि डाटक कगांदा डा दिहा करेंग प्रतिहा आहात आतरतगर्भक लेकाग्व পোষ্য করিতেম।" অন্যায় গাঁহা দেই অহীত কথা বলিতে লাগিলের :--- 1</p>
+<p>পু।কি.লে রাগ্যাহনগরে মগমগর নামক এক ব্যক্তি রাজহ করিতেন। তখন ঐ নগবের বাহিরে পূর্কোভরকোণে শাণিন্দির নাবে এক ব্রাহ্মণগ্রাম ছিল। ইহার আবার পর্কোতর হোগে ছিন মাধসেত । • সেধানে খানিকিত্যায়ী ভৌশিক্ষ্যান্ত এক ব্যস্ত সহঅকরীষ † পরিধিত কেশ্র লটরা তাহাতে বাঞ্জ বপন করাইয়াঙিলেন। যথন শত জন্মিন, তখন खाइन क्लावर कटुकिल मुह दुठि निर्दान कराहेलन अब निलव लाक कानत छेनत. दांशांदर अर्थान कडीयित, कांशांदर कडी कडीयित, बहेइरम नक्षन्ठ कडीयत तफ्तांदर स्पन ন্তার বিবেম। আংশিই পঞ্চনত করীয়ের রক্ষাঃ ভার তিনি একরন ভতিভক ব্যোক নিয়ন্ত তরিয়া তাছার হয়ে সমর্পণ করিলেন। সে বাজি সেগানে করিব নির্মাণ করিয়া বিবাহার অবস্থিতি করিতে গাগিণ। এই ধান্তলেত্রের পূর্ণ্বে তর কোনে পর্বতের সায়াদলে এক ইংৎ শান্দলিবন ছিগ, তাঙাতে বহু গুৰুগক্ষী ব গ করিত।</p>
+<p>ঐ সময়ে বেখিনত উক্ত ততনাজ্যর মধ্যে গুরুরাজের পুত্ররণে জন্মগ্রহণ করিয়াহিলেন। বয়ঃগ্রাপ্তির সঙ্গে সঙ্গে ভিনি গুরুণ ও বদবান হইলে ভাঁহার দেহ শকটনা6িপ্রমাণ হইন। छीहांत्र जिठा छथन दुछ हरेडाहित्वन, टिनि दनित्वन, "यापि अथन पूत्र पहित्य ययम, ভূমিই এই গুড়গৰ্জ্য রক্ষ্যাবেশন কর " ইহা বলিয়া তিনি বোধিগরকে গুড়রান্য দান করিলেন। এই ঘটনার পরদিন চটতেই বোধিসম তাঁহ র মাত্রাণিতাকে আর আহারণগ্রেহার্থ খাহিবে মাইতে হিলেন না : তিনি নিজে গুড়গণে পরিষ্ঠ হইয়া হিমানহে ঘাইতেন, সেখানে গরংষ্ণাত শানিখনে প্রয়োজনমত শানি ভক্ষণ করিয়া হিরিবার কানে মাতাপিতার অস্ত পর্যাপ্ত- পরিমাণ শানি লইয়া জাসিতেন। এই রপে তিনি মাতাপিডার পোষণ করিতে গাগিলেন।</p>
+<p>এক দিন শ্রুকেরা বোধিসতকে বলিল, "পর্ব্বে এই সময়ে মগৃব,ক্ষত্রে শানি গাকিত। এখন মন্মে কি ?" বোধিসত ধলিলেন, "জানিয়া এস ৷" অনন্তর ভিনি ইহা জানিবার<sup id="fnref:p199-1"><a class="footnote-ref" href="#fn:p199-1">1</a></sup> হন দইটা গুৰু প্ৰেৱণ ৰৱিলেন। ইহারা মগধক্ষেত্রে গেল এবং যে অংশ দেই ডতিডক ব্যক্তি শাক্ষণিবনে ফিরিয়া গেল এবং উহা মহাসন্থেব পাদমলে রাখিয়া বলিল “মগধক্ষেত্র এইরপ শালি অনিয়াছে ." মহাসত প্রদিন শুকগণে পরিয়ত হইয়া মগু-ফেন্ডে গিছা ঐ ভানে खरफरन कतिरमन । सारक मालि बांडेरजर्छ (बरिया मंडे लाकिकी हेखन्नजः धाविज हडेया জাজায়িতে হাগিল, কিন্দ্র খাওয়া বন্ধ করিছে পাবিল না। অভাব্র শুক শালি থাইয়া ধালিমধে ফিরিয়া থেন , কিন্তু গুকরাফ অনে গণ্ডলি শীব সবে নইয়া রেলেন এবং মাতা शिकांगक जिल्लास । केवांग अवस्थित कडेरल साखवा ले रकारत शिवांडे भांत प्रायस कविरफ লাগিল। তথন দেই লোকটা ভাবিশ, 'ইহারা যদি এইভাবে আরও কিছদিন থ'ন, তাচা #ইপ্ল সময়েই ড নি খেষ চুইবে। আলগ তথন শালির খান ধরিয়া আমোকে দায়ী কংবিদ। ষাই ভাঁচাকে গিয়া এ কথা জানা? হা হাখি।' সে এক ষষ্টি শালি এব॰ উপযক্ত উপদৌষন ল'য়া ব্ৰাহ্মগের দিকট গেল তাঁহাকে দেখিয়া প্রদায় কবিল এবং একায়ে দাঁভাটয়া হুছিল। ব্ৰান্ধণ জিন্তাসা করিলেন, "কি হে বাগু। কেছে বেগ শানি করিয়াছে ত ?" "#া ঠাকর, বেশ জন্মিয়াছে'' এই উত্তর দিয়া সে গ্রইটী গাবা বলিল :--</p>
+<p>১। জনিচাতে শালি জালা বিদ্য সহবিদ</p>
+<p>লমগ্ৰৰ আমি কাৰ্বা প্ৰক্ৰিয় ধাৰ। furena wit mis nut viferen</p>
+<p>চইগ্রার অসমর্থ ইড়া নিজায়িত্ব</p>
+<p>২। শীৰ চেছে যে ৩০০টা ছেখি জ অন্যয় cefa mia une ceta atte premie i</p>
+<p>ধেয়ে হায় পেট পুরে, জারও বায় নিয়ে</p>
+<p>চকুতে পুরিশ শালি (ধাধি স্বিশ্বরে।</p>
+<p>এই কথা গুনিয়া আন্দের মনে গুরুরায়ের প্রতি নের সঞ্চার রহন। তিনি রিজ্ঞান। করিলেন, “বাপ তমি ফাঁল পাতিতে জান কি 🕫</p>
+<p>“៖ঁ.ঠাকর, জানি।” ভালণ তথন তাহা ক এই গাখায় বলিলেন,</p>
+<p>ও। যে কাগ এন্তত হয় অবপুক্তলোবে, তেইি গাঁতি আন গিয়া সেই বিষয়মে ।মাহিওবা আগে গাঁৱে জীবিচাবহায় আবিয়া এখ নে ভাবে হাও হে আনায়।</p>
+<p>ব্ৰালগ ৰে শালির লাম ধরিয়া ভাহাকে ধাই করিবেন না ইহাতে লোকটা বত সন্তই ছইল। সে গিয়া অখলে ম পাকাইয়া ফঁল প্রস্তুত করিল, এবং ভকেরা কোন দিন ভোম ধানে সময়তঃ অবত ১০ কবিৰে ইহা জানিয়া এবং প্রকরাজের অবভরণের স্থান লক্ষা করিয়া পরদিন প্রাতঃকালেই চাটিপ্রমাণ পঞ্জর প্রস্তুত করিন, এবং ফ'ান পাহিয়া ও কটারে বসিয়া শুক দিগের আগমন প্রতীক্ষা করিতে লাগিল। তুক্বাপত তুকপুণসহ উপস্থিত হইলেন। তিনি লোভী ছিলেন না এজ পর্বদিন বেখানে চরিয়াচিলেন, আলও সেখানে অবতরণ করিয়া ফাবে শা দিলেন। দিলে পালে বন্ধ হইয়াছেন ইহা ৰবিশা ভিনি ভাবি লন, 'আমি বন্ধ হইয়াছি, ইহা যদি বন্ধরব • মারা ব্যক্ত করি তবে আধার জ্ঞাতিগণ ভয়বিহবল হইয়া আদার গ্রহণ না করিয়াই পশাইয়া যাইবে। অত এব যতকণ ইগাৰের আহার শেষ না হয়, ততকণ মামাকে নীয়ৰে যন্ত্ৰণা ভোগ করিতে হইবে * জনস্কুর বধন ববিদ্যেন, তাহারা পর্যাপ্তগরিষাণে আগার করিয়াছে ডখন ধরণভন্ম তিনি তিন বার বছরব করিলেন। তাহা শুনিয়া তাঁহার অহচরেরা সকলেই পদারন করিল। ক্রকরান্ত ভাবিলেন, ‘আমার এক জ্ঞাতির মণ্যে একটা<sup id="fnref:p200-1"><a class="footnote-ref" href="#fn:p200-1">2</a></sup> বলাপ অবিধে কবিস্কে ভলিবের</p>
+<p>বেরে, সিংই ষ্ণাস্থা বি, সম্পর্</p>
+<p>দে বাঁহাৰ স্থানে দেখ কহিল পথন ।</p>
+<p>कि नारण गडिल हाब त्वन प्रदेशाह ?</p>
+<p>এবা আহি গাঁহে বহু সহচি বেয়ায</p>
+<p>এদিকে সেত্রপাল গুরুরাজের বছরের এবং অ, আলে পলাছনগর বিঃলগণের পক্ষধনি গুনিরা ব্যাপার 🖗 জা'নবার জন্তু করীর চইতে অবতংশ ক রণ এবং হেখানে হ'ার পাঠিয়াছিন, সেখানে গিয়া শুকরাফকে দেখিতে পাটন। যাহার উদ্বেশ্যে ফাঁল পাতিয়াহিল, সেই ধরা পাঁডয়াছে দেখিয়া দে বড খনী হইল, গুক্ষাগুকে পাশ হইতে মক্ত করিয়া তাঁহার পগা। একসঙ্গে বাহিল এবং তাঁহাকে নইয়া দিয়া শান্দিক্ষক গ্রামে সেই গ্রাহণকে দিল। ব্রাহণ গাড় গ্ৰেহৰণে উভয় হতে মহাসম্বকে স্বচভাবে ধরিলেন এবে জোচে বগাইবা হুহটী গাধাৰ জাঁহাৰ হাত আঁলাপে প্ৰথম চইকেন :--- e i Gre natfe wirs, fam meters cele ba. awata cite (F celeie I</p>
+<p>থেয়ে যাও হত ইচ্ছা আয়ে ৰাও নিয়ে</p>
+<p>তাও গরিশাল ত'ব . শুনি স্বিক্রায়।</p>
+<p>«fastes co 24 /41 /14 (111 7</p>
+<p>• । शांतांचर भग्न कि (३ ? जिल्हा त ज कांच</p>
+<p>भा न गाड ब'ल खरि हाल्डि (कांबाह ?</p>
+<p>थन, त्रोग, तण कति, किस्तानि खोसांग.</p>
+<p>ইহা তনিয়া তকরাজ মহয্যভাবার মধুরখরে সগুম গাথা বশিশেন : --</p>
+<p>গ্রস্তা ভোষাঃ প্রতি, খন, হে ত্রাগণ।</p>
+<p>গ) মাই মোর গে ল ময়, মা করি পোশে</p>
+<p>হৰ পোধ থিয়া করি নাতুলি ভাননে,</p>
+<p>बर बान कति, खात्र हाथि मयहाम nor oftet for un mfentes wal sen Anair eifer pfrite.</p>
+<p>অপন হাজা জিজাসা করিলেন :---</p>
+<p>দ। ধণহাম, ধণহুকি কীবুল তোমার ?</p>
+<p>ষ্ঠীৱৰ্ণ সহায় তথ ধন কৰি আছে।</p>
+<p>বল সভা কথা কিছ না হয় গোগন.</p>
+<p>এখনি এ পাপ হ'চ হারিবে মোচন।</p>
+<p>প্ৰান্থগৰুৰ্ত্তক এইদ্বপে জিজাসিত হইবা নহাপৰ চাৰিটী গাগাৰ তাঁহাৰ অভিপ্ৰাৰ ৰম্বাইয়া দিলেন ঃ---</p>
+<p>कारबताहें) त्यांपत काप्ति कति बन पान । a : State watens es ne neit.</p>
+<p>sein minifernt matalif fangenten.</p>
+<p>Sisters as cete will E 444</p>
+<p>আংরিয়া শালি ভুঙে বত আবি পারি.</p>
+<p>बन्दगांव अब नान, त्वर्थ रह रिठाहि ।</p>
+<p>३३ । कोगगक, दत्रीन गको द्वटड</p>
+<p>বহু করে আছে সেই খনের ভিত্তা.</p>
+<p>का' त्यां पूरि पूरी कांत्रक चार्छन ।</p>
+<p>APS 341 221 112 21144</p>
+<p>देवन तरुप्र पादि कहि, दिवरप्र । at 1 41917, 49 414 974 21418.</p>
+<p>ব্ৰাহ্মণ মহাগন্থের ধর্মকথা তনিয়া প্রদারচিত্ত হইলেন এবং ছাইটা শাধা বলিশেন :--</p>
+<p>প্রম বালিক এই বিষয়মায়।</p>
+<p>১৬। শুদ্র এই গণী, এর চরিয় প্রশান</p>
+<p>अपन केतर पर्य परंत चांडरा ?</p>
+<p>মাগদের মধ্যে, হার্য বল কত জন</p>
+<p>১০ I খত হ'তে নিরন্যেশ সহ আতিগণ</p>
+<p>थठ रेखा नांगि इति महर कम्रा।</p>
+<p>त्तनि छन क्या चालि श्हे हत बने।</p>
+<p>(बना दिव गुनकी)?. 🖬 थिश्वर्मन.</p>
+<p>প্রাহণ এইরপে মহাসংহর নিষ্ট নিজের প্রার্থনা জানাইবেন. লোবে থেমন প্রি। প্রের দিকে দুটিপাত করে, সেইরণ সম্লেহে ওাঁহাকে অবলোকন করিতে করিতে তাঁহার পাদ চইতে বছন গুলিয়া বিলেন, কতহানে শতপাক তৈৰ + নাথাইলেন, তাঁহাকে দত</p>
+<p>सटनाक टेटल, IE टेग्ल पटवाब लाक कहा घरेशाए । प्रहातांडळ अवर देवता कटरवत बरेवन टेटलव Erze afra I গীঠে বস্টেয়া কাঞ্চনপাত্রে * মধমিল্রিত লাজ ভঙ্গণ করাইলেন এব শর্কবোদক পান কলাইলেন । অনুত্রব অবহাজ ভাঁহাকে অপ্রমত্ত গাঁকিতে উপদেশ দিবার সময় নিয়লিথিত ধাথা সলিচের • –</p>
+<p>স্বাহিন ভোজন পান আগারে তোসার</p>
+<p>প্ৰদ্বা জীতি তথ প্ৰতি ভগ্নিল অপায়</p>
+<p>হিৰীই ধান্মিকে + দান করহ সজন</p>
+<p>হও নহা বন্ধ হাডাপিত সেধাঃত ।</p>
+<p>ইঙা গুনিষ্কা ব্রাহ্মণ প্রবন্ধ পরিভোষ লাভ করিলেন এবে মনের আবেগে নিম্নলিখিত উদ্যাহটি গাহ করিলেন :---</p>
+<p>১৬। অংচা কি সৌতাগা আলি তইগ ঘটৰ।</p>
+<p>গাউলার বিহক্তরমধের মর্পম।</p>
+<p>काम बहीक हिंद ईसील बजाय</p>
+<p>ক্ষিৰ প্ৰচয় এবে পুগোয় আৰ্জন।</p>
+<p>ব্ৰাহ্মণ মহাসন্থকে দেই সহজ্ঞকরীয় প্রমাণ পন্যক্ষেত্র দান করিডে চাহিলেন, কিন্তু মহাসত তাহ। না লটয়া আই ক্ষীয় মাত্র গ্রহণ কবিলেন। ব্রাজণ সীয়ানিদেশক আজ পোথিত বহিহা জাঁচাকে সেই আই কহীস ক্ষেত্র দান করিলেন</p>
+<p>এবং তাঁচাকে বিয়ায় রিবার কালে কডাঞ্জলিপটে বলিলেন , প্রভো আপনি স্বচ্চান্দ প্রথান তবিষা সংশ্ৰময়ন মাতাপিতাকে আখন্ত বক্ষন। "মহাসত স্তইমনে শানির শীৰ মথে লইয়া চলিয়া গেলেন এবং মাতাপিতার সন্থখে উহা নিক্ষেপপর্ব্বক বলিলেন, ‘মা, বাবা, আপিনারা উঠন। এই কথা শুনিরা তাঁহাদের অঞ্চমাবিত্যথেও হান্য দেখা দিল ‡ তাহার। উঠিরা বসিলেন। এদিকে ভাবগণ সেধানে সমবেভ হটল এয় ভিজ্ঞাসা করিল. প্রভো আপনি কিরপে মুক্তি লাভ করিলেন ?" মহাগন্থ তাহাদিগকে স্বিন্তর সমন্ত হতান্ত খলিলেন। কৌশিকও ভকরাজের উপদেশ মত চলিয়া ই ঐ সমর চইতে ধার্মিক অমণ ও আন্দণদিগকে মহাদান করিতে প্রবত্ত চটলেন।</p>
+<p>এই ভাব স্থম্পষ্ট ভাবে ব্যাইবার জন্য শান্ধা শেষের গাখাটী বলিলেন :---</p>
+<p>১৭। কৌশিক প্রস্তইগনে প্রচয় প্রমাণ</p>
+<p>এন্তত কয়ান অকাশয়ে অৱপান।</p>
+<p>অৱশান করি দাব ত এসর সরে</p>
+<p>তৰিছেন সগ তিনি প্ৰমণ্য জৰে। ি কথাতে পান্তা বনিলেন "ভিন্দগণ মাতাশিতার ভারণ পোষণ পথিসভানের চিরতন কার্ব্য। অনহার তিনি সভাসমত ব্যাথা। করিয়া আজকের সমবধান করিলেন। ( সভাব্যাথাবিসালে সেই ভিক্ত শ্রোতাগত্তি ফলে ধৰিটিত হহলেন। সমংখ্যন--- ৫খন বছলিযোৱা ছিলেন সেই সকল প্রকপক্ষী মহাবালের খ নীয় গুই ব্যক্তি চিকেম সেই खक्रांत ७ यहणितां हत् । हितन गरे फ्यानांत आनम हित्यन गरे ताखन वर आदि हिताब गरे 1 B) 2 4 2 • মনে কাঞ্চন খট ক আছে। ভটক (বাহানা) টাট। প্ৰচী হা বাতুক কি ।</p>
+<p>+ पूर्ण निर्दायतराजद स्वाहि शान " आहि । विकृतिउत्तक बबिल याशांता गर्राविय अनिहाडांत्र छाग करिशाइन छोटानिगरक ( अर्थाद अमन अलडिरक) वृथाह।</p>
+<p>‡ এখাবে আমি ধসমানে গাঠই গ্রহণ করিলাম। § মুব ? মা আছে। খোষ হয় ইহামুয়াকলের এম। করা এই পাঠ ধরিলে অর্থিযোগ ঘটে মা।</p>
+<p>গ হয় বা হলক মহানিজমণের রাজিতে রাজভবন হ'তে বুদ্ধবের সঙ্গে গিরাহিলেন এবং তাহার প্রস্থা প্রহণের পর কণিলবস্তুতে কিরিচাছিলেন ।</p>
+<p>( শান্তা কশিশপ্রার নিকটবর্ত্তী প্রারোধারাকে ধ্ববিত্তি কান্যে ভাল্পকার্বে হিয়া ভাতলয়াতার সহজে এই ৰুখা ব্যৱহায়িছেন।</p>
+<p>এই बांठक मुर्दानगंत + हरेंडि बांदच कविदा श्रीतित हरेता। म्हेजीरान सेहरियलांगरक माला तिःहनांदर बांहा वनिशाहन, छर्थां छ विवायकरां चार्यक लांटाक बना उहेशाहा । छांहांत नव कलितरछ प्रवय Ting Mafes ania faras mitta (esa) eine nora শাহা পিততৰৰে ৰসিংা আহাৰ কৰিবাৰ কালে সহায়প্ৰণাল-ভাতক (১০৭) বলিলেৰ . অনহায় আহায়াছে हिनि हिइ कांदरमन रद, बाहनबाहाड बामगरह छेगरमनगर्शक छर्रोड क्षप्र-नार्थ इल्लाहजूड बाहक दलिरात। टिनि राषांत २८४ भाव वरानगर्शन पहलाननगरह र'त प्राहनगरांत करान परन परि त्या प्रथ बांहरतां होय मिनटी ह हम प्रायाय नर्तनी थान कडित. टाहारबर बरधा अन प्रायाय नरहे अब किम कलिय- হয়। পাতা আগবন করিয়া আ জানিয়া ব চলচাতা ভাইকীরিপকে আবাইংয় পরিধান করিছে বলিলের मईकोडा छारारे कहिना। भाषा दिया, ठीहात सक दर बागन मच्चित उहेगांधन, छाराटठ छेपरमन कहिल्लन करने बरीबा नेकरन अन्तरक कालिया ठति.लन्. १ व्य प्रसा प्रदा गविण्डरन-नस अविक व्येन। वादनपाठा পরিদেবনারে পোরাপের চনপ্রক লাঙাকে প্রধান করি মন, এবং লোকে এলার মত ব বেমন সমস্থাবে utfes eiter, erterte sofet etera : water sini Citis stalife wite aft na i fe'n afrena. "ara, wiris 9244 444 GAcen er. winfe sitis ane eist efstiten. eta afes fre witte as viero mift en . winfe aler cole +ferin wissiese aifesi sien atenife nissiff পূৰ্বাৰ জাৰণাৰ জাৱত ব্যালন। আগনি এপ্ৰজা এছৰ কাৰলে হবি বিংবা হইলেন, কিয় মতাত tieini b'eire to nan Bortin (Man Blema, Ba traffe dan wirters all ein winnis alle अप्रमे मिरबहितां!' प्राश अहे के गं मांचा चारव रामांग्याव अग्योदिन कहिता मांचा गॅन्टान, "महाप्राण, आवान (मेर स य हैनि (र सामांत प्रयक्त १४ केना, निरक्तिता अर' अन्यात्म्या स्टेर्ग्स, देश मान्द्र्ग्रात दिरर म.र : गूर्'स ठिरांग्रहानिटा बच थहन कडिशांत हवि चापांत प्रपत्त निरव्छिती च बननान्वर्ध हहेशहिल्ला ।' want erniten eifeinnite fals tes anim an minm aftenet !- 1</p>
+<p>পুরাকালে বায়াগনীরাজ এক্তগতের সময়ে মহাসত হিমালর পর্বতে কিরহযোনিতে শব্দ ग्राहन कविदाहित्तन । † छन्देव छार्यात्र नाम हिन हला । छोटांदा छेडाव हलनामक दमठ পর্রুতে যাস করিছেন ।</p>
+<p>একরা ধারাগগীরাজ অধাত্যনিগের উপর রাজ্যরকার ভার দিয়া কাষায় বন্ধ পরিধানপূর্ন্নক পঞ্চায়ুধে ‡ অন্যচ্চিত হইয়া একাকী হিমানন্বে প্রবেশ করিলেন। ভিনি মুগমা স ধাইতে ধাইতে একটা কৃত্ত নগাঁও পথ অহসরণপূর্বাণ্ট টেছলিকে অধিরোহণ বরিলেন। চন্দ্র পর্যাতবাসী বিষয়গণ বর্ধাকালে সেখানেই অবস্থিতি বরে , বিশ্ব গ্রীম্ববালে অধ্যেশিকে শ্বতরণ করিয়া থাকে। যে সমধের কথা ইইতেছে, তথন চন্দ্র কিন্নর নিষ্ণের ভার্য্যার সহিত ম্বতরণ করিয়াছিলেন। তাঁহার। গাত্রে গন্ধ বিনেগন করিয়া পুষ্ণগটের § অন্তর্শাস ও<sup id="fnref:p203-1"><a class="footnote-ref" href="#fn:p203-1">3</a></sup><sup id="fnref:p203-2"><a class="footnote-ref" href="#fn:p203-2">4</a></sup> দোগ ধাইতেন। তাঁহাৱা সে দ্বিও মধ্যগ্ররে গান করিতে করিতে সেই কন্তু নদীর তীরে द्रभन्निত इडेरलन, छेडाइ এक निर्दर्छन चारन • बल नामित्र छल इफ़ाहेश खलरकनि कविरलन, পঙ্গপটের অন্তর্বাদ ও বহির্ব্বাদ পবিলেন এব রফ্রতপট্টনিন্ড বালকার উপর পুষ্পশয্যা রচনা করিদেন । চন্দ্রকিমর এ গটা বেণুদণ্ড † হত্তে লইয়া ঐ শযায় উপবেশন কবিনেন উচা বাজাইরা মধ্বস্বরে গান আবন্ত করিলেন . নিকটে ওঁহোর ভার্যা। চন্দ্রা কৃত্ব হৃত্বমূর্তমার ষান্তমন্ত্র সঞ্চালন করিতে করিতে দ্রত্য ও গান করিতে লাগিলেন।</p>
+<p>কিঃবছয়ের গীড ধানি তানিরা বাজা মতপাগবিক্ষেপে তাঁচালের নিকটবর্জী ছইলেন এব ন্ধান প্রক্রিচন স্থানে থাকিয়া ভাগান্বিগতে দেখিতে নাগিনেন। তিনি কিমরীর রূপে মোহিত চটবা দিব করিলেন, 'শরাঘাতে বিশ্বরের জীবনার কবিৎ এবং কিয়রীকে নিজের কলত কবিরা লটব।' এই স বল্পে ডিনি ফিররকে শরবিদ্ধ করিলেন . চক্র হারণ বাখার অভিভত হটবা দাবিটা গাথাৰ নিজেব জাৰ্থ আনাইলেন •--</p>
+<p>১। যথি বাৰিচ্চেৰ চক্ৰে</p>
+<p>চিরগরে ঘটন এবার ammitte ante fate</p>
+<p>পঠাগত চহল আ হাত</p>
+<p>স র অ র অগর বেরসা।</p>
+<p>21 W225 27 (95</p>
+<p>ভাৱে পাছে গেব বৰু,</p>
+<p>ভিত আমি সে মধা আৰি না।</p>
+<p>এই বড র খ মনে</p>
+<p>যাবে আরি যাটব চলিয়া</p>
+<p>লোকে যোৱ তমি</p>
+<p>চল্লে কতাই না বেগাবে কাৰ্বিয়া।</p>
+<p>•। ভিয় তণ চিয়মন</p>
+<p>ভক কি বাসলী মলচীয়া----</p>
+<p>সেই মৃত বহু মোর</p>
+<p>শুৰাইল সে কথা ভাবি মাঃ---</p>
+<p>এই বচ তাথ মমে</p>
+<p>মবে আ মি মাইৰ চলিয়া</p>
+<p>শোকে মোর হমি চলে</p>
+<p>বতই না বেডাবে ৰাম্যি।</p>
+<p>8) খরিতেরে আল সোর</p>
+<p>গিরি পাছে বৃষ্টিধারা হলা</p>
+<p>এ অঞ্চা হেড বির</p>
+<p>-র জিরে পরাবাত বাবা।</p>
+<p>কান্দি গুৰু ৰ কথা ভাৰিয়া</p>
+<p>নাই অভ চ খ বার etter ente ufe som</p>
+<p>ৰণ্ই না বেডাবে কান্দিগ্ৰ।</p>
+<p>মহাসত এই চারিটী গাথার পরিদেবন করিয়া পুষ্পশব্যার শুইরা পড়িলেন এবং স জাহীন হইয় পার্শ্ব পৰিবর্ত্তন করিলেন। রাজা সেই স্থানেই গাঁডাইয়া রহিলেন। চল্লা নতাগীতে মত্ত হইবাছিলেন , মহাসত্ত বখন পরিদেবন করিলেন তখনও তিনি বন্ধিতে পারেন নাই যে ওাহাঃ প্রা পখর শর্বিছ হইরাছেন। কিন্তু খখন মহামত্ত নি সুজ্ঞ হইরা পার্খ পরিখর্ত্তন করিলেন. তথন চল্রা স্বামীর কটেব কারণ জানিতে ব্যগ্র চটনেন। তিনি দেখিলেন কতমুথ হইতে শোণিতলাব হইতেছে। প্রিন্ন পতির এই দারুণ বিপত্তিতে তিনি ধৈষা হারাংয়া মহাশব্বে বিলাপ করিতে লাগিলেন। এ ছিকে রাজা ভাবিলেন, কিল্লর মরিয়াছে . তিনি নিক্ষান্ত হইয়া দেখানে দর্শন দিলেন। তাঁহাকে দেখিয়াই চন্তা বুঝিলেন, 'এই চোরই আমার প্রির পতির প্রাণান্ত করিয়াচে।' ডিনি কাঁপিডে ঠাপিডে পলারন<sup id="fnref:p204-1"><a class="footnote-ref" href="#fn:p204-1">5</a></sup> हित्वन :--- &lt;। ত ব দ্রহাচার স্বোকলালার</p>
+<p>बि दरंड विक्रिति हा (त न कांग्रांव ?</p>
+<p>শগান্ধতে হোর খনতত ম'ল</p>
+<p>জনাধার গদি গাঁচত ভালা ৷ • 1 বিশ্বর রিছে বে দ্র বে জামার</p>
+<p>ফাট হার বৃক গুর ভরাচার</p>
+<p>र्गार राज प्रच सबसी त्य त्यांच</p>
+<p>विक रहे यह स स प्रकारपंद । । कित्राविहाइ (य ह त्व आंवाह</p>
+<p>कोंगे बाह रक चात्र प्रतांतांत</p>
+<p>* व त्यन बांडा चडिता ता त्यांव</p>
+<p>क्रिक टलडे ज छन्द प्रशाहरात्र । ৮। চলি উয়োচক যে ধহা আহাতে</p>
+<p>দিয়া হোবে জাই মনিশি জিলাৰ</p>
+<p>এই পাগে পাপী যা যেন যে হোৰ</p>
+<p>গতিশস্পের গার বহাবোর। ৯। হলি বাহাসক মেৰিয়া আমা হ funiteits mit afafat funce</p>
+<p>अहे था थ शांगी सार्ध (यह cata</p>
+<p>পতিপু''দেক পার মণথেয়ে ৷ পর্বন্যেরাগরিত্বা বিষয়ী উক্ত পাঁচটা পাথার পরিদেবন করিতে রাজা আঁহাকে<sup id="fnref:p205-1"><a class="footnote-ref" href="#fn:p205-1">6</a></sup><sup id="fnref:p205-2"><a class="footnote-ref" href="#fn:p205-2">7</a></sup></p>
+<p>• । स्थि इंटर्डाह अंकट्रम्'त्रांव</p>
+<p>ৰি হেড বিশ্বিলি প্ৰ'ণে প মানায় স</p>
+<p>Witt'te cels aver Th</p>
+<p>অনাধার পলি গরিত ভাতলে ?</p>
+<p>(a) [833]-115 (8 9.14 &#36;1573</p>
+<p>कडि र'ह रक. ल'र प्रश्नात</p>
+<p>र्गा त्यत गण्ड कन्ती ता त्यांच</p>
+<p>बिन १३ वह इ:र वहारात्र।</p>
+<p>11 किम्राविहार (रे प्र १९ प्र'ताह wiß tit an mit unfite.</p>
+<p>*'s un alt sfeis ce ente</p>
+<p>किंक तरहे या कार्य प्रशासका</p>
+<p>FI S'S SIS'ZZ (S'SI S'S'Z)</p>
+<p>fent enten mit allefe farera ..</p>
+<p>এই পালে, পানী, যা বেন বে বোর</p>
+<p>» : : : fa wint ? ? (1 fri mini'r.</p>
+<p>fanitates mit afefa furra.</p>
+<p>at min min, atti cen ceta</p>
+<p>পতিপদলোৰ পাৰ মহাংবাৰ ৰ</p>
+<p>পর্বতমন্থবোপরিস্থা বিষয়ী উক্ত পাঁচটা শাধাধ পরিদেশন করিলে যাবা তাঁচাকে স্মাহাস দিয়ার প্রস্ত বলিলেন :---</p>
+<p>3+1 # ferent wis, seri greisen ....</p>
+<p>তি হৰ পাইৰে হ’ৰি এই মাৰ দ</p>
+<p>ভাগা হবে তাঁৰ আমাৰ, লগৰে,</p>
+<p>এই কথা ভুলিয়া চন্দ্র' ব্রিলেন, "দ্রই আমার কি ব্রিকি স" তিনি সিঃসালে গর্মের করিরা ৫ট পাধা বলিলেন :--</p>
+<p>३३। स्टॉबर न्टॉन, डॉबर्ड्स रव,</p>
+<p>तन् धारी रण्डात्र मा हव मबन । nfer minterer enfert winfert.</p>
+<p>fent cette mit ufefer forte</p>
+<p>চল্লার ভর্ষসনায় রাষ্যার অন্তরাগ বিলুগু হটল। তিনি বলিলেন :--- गुरा प्रदितित्रमुक् हि ८३ वर्ष सण्ड । इकामांत हेशांव यर्द कडिताप्तन प्रतरितित पूर्ण करवांवक्से । प्राहिति गुण दिन् लक्ष र वह नायगालकांद्यावह लक्ष्म लागाहक को निरामती त्या गान cheite Delais atra instefat -fat affet' fefe cafetieteret, at ettere fertitet cuffetta-mitges minis erte er af eit soltas terrife aleralatetes fafet mire Bine illest farite</p>
+<p>ক'লচগবে পাতা বাবা ধাব,</p>
+<p>হেন গ্ৰন্থ তথ বনে ক্ৰথ গায়। * ইর বলিয়া বাল্লা বীতায়ুরাগ হটয়া দেখান খইতে চলিয়া গেলেন। ডিনি গিয়াছেন দেখিয়া চন্দ্রা পর্বতশিখর হইতে অবতবে করিলেন, পতিকে কোলে নটধা আবার সেধানে wiraten warna, Gister feriore a fau ferian, dat feina Bea Bela bista মন্ত্র বাধিয়া হাদপটা গাঁখায় মহা গতিদেবন করিবেন :----</p>
+<p>মখলি খলিবে wai zražuv.</p>
+<p>এ সহ কলায়,</p>
+<p>ক্ষেয়ৰে মাহিৰে গ waters and</p>
+<p>चवर्मग्र छ.व.</p>
+<p>সম্পর্যাই,</p>
+<p>त्रवृति प्रहिट्य.</p>
+<p>द्या दत्रको.</p>
+<p>রাগর-৫মহিত, † গরবে আন্ত হ।</p>
+<p>54.4</p>
+<p>कार्थरह छन्</p>
+<p>অনাথ্যৰ গ্ৰাণ</p>
+<p>जनगरहरू.</p>
+<p>খনা খনখনী</p>
+<p>মম্বলি হ'য়াৰ</p>
+<p>গাপখ-স্বিত</p>
+<p>কন্তাৰ আৰু জ</p>
+<p>54.1 curra n'ils u s</p>
+<p>অনাৰাত্ৰ প্ৰাণ</p>
+<p>कार्यरत प्रष.</p>
+<p>582225.</p>
+<p>axfa chifata.</p>
+<p>(sfaai)111</p>
+<p>খমল ভূষ্থে</p>
+<p>কাৰ্ধন য আৰ</p>
+<p>BREED.</p>
+<p>অহাৰাৰ প্ৰাৰ empter 3 ffere a</p>
+<p>&gt;&gt;) भोग कुउँशेषि</p>
+<p>গরিয়া গাখার ay forine nei fautfaca curre a'tfrin a</p>
+<p>অপ্নৰ্ণৰে তব্</p>
+<p>5778920 waista die</p>
+<p>তি ম'তি শিখন</p>
+<p>ৰণৰ ছাতিৰে</p>
+<p>খাও’নর মত</p>
+<p>भर्म न कर,</p>
+<p>5788811 B walets cit contra afterna</p>
+<p>টিয়াছিলিগর</p>
+<p>বৰন সংক্ৰিৰে, an i fent wanten</p>
+<p>হজিয় বহুৰে</p>
+<p>CT TC T T T T T T T T T T T T T T T T T</p>
+<p>অংগৰি শ্বৰ,</p>
+<p>অনাগার প্রাণ</p>
+<p>BARRER.</p>
+<p>ৰধন পরিবে,</p>
+<p>২০। তুর পুরুয়ারি</p>
+<p>পতি মনোচন sitere, sit.</p>
+<p>81423 88</p>
+<p>অনাধান প্রাণ</p>
+<p>(1872 8 1613 7</p>
+<p>283367.</p>
+<p>Catasies</p>
+<p>তত বৃটমাৰি</p>
+<p>PRMIN, Ett.</p>
+<p>ৰধন পডিবে,</p>
+<p>জন্দানে তথ.</p>
+<p>हरारहर,</p>
+<p>WAINIA CIA</p>
+<p>(&#36;10) 315(3 ?)</p>
+<p>tt i festfes erint alle schitnint gente ein</p>
+<p>रपत्र भरित्य.</p>
+<p>গুৱৰ্শ ন তথ</p>
+<p>F 2572'E</p>
+<p>ব্যেমনে মার্টিবে গ</p>
+<p>খনাধ র গ্রাণ</p>
+<p>कारि लां चिठ पर्श्वाग्ववि fern mimibrt</p>
+<p>44.1</p>
+<p>প্ৰমায়নের</p>
+<p>অহর্ণনে ভয়,</p>
+<p>전 2 1 1 1 1 1</p>
+<p>93191 (9333 atface witfett ?</p>
+<p>thi utfretting fangerfan</p>
+<p>বিশ্ব ভাষাইয়া</p>
+<p>গৰ্মাধনের</p>
+<p>আপনি ৫৫</p>
+<p>871178.</p>
+<p>93141 (7553</p>
+<p>ধাৰিবে ম'৷চিমা গ</p>
+<p>ধাৰ-টা গাঁথাৰ এইবল বিলাপের পদ চল্ল। হত যাতা মহাসম্বের বক্ষাবল ন্দার্শ করিয়া (ब्रिटिन उहा टरनव गड्य पांह । देह'ठ टिन व्याहन, 'हल उरनव ठोविठ पांहन ।' fola Bifera, 'mifi ana certiferce wfebitte wu wifal beiter পুনমীৰিত কৰিব ।' এই উদ্বেত তিনি ৰণিতে লাগিলেন, "এখন লৈ কোন লোমপাল নাই, গৰৰা তাঁহাতা মৰ'নে গিৰ'ছেন, কি মাত্ৰা সিহাছেন, লে তাঁহাতা আমাত মিৰ পতিতে বলা यरिरम्हन मां ?" उन्हां (ग्रहाविश्वाय बहेदन छेनहान यहित्य छेहाह लाव टाल अक्राज्य उठ्य होग मक हिन्न क'रता हेहाड कारन दुविट्ठ माहित्मन करा आवत्मह ररान कार्ट्सिक<sup id="fnref:p207-1"><a class="footnote-ref" href="#fn:p207-1">8</a></sup> হারা বনগুলু ।ইতে জল এহেণপূর্গ্নক উগ মহাস রয় দেছে প্রাক্ষণ করিলেন। আমনই বিষ তাং। পর্যন্ত আর বরিঙে পারা গেল না। মহাসর স্বক্ষবে পায়া হইতে উটিলেন; তাঁহাকে युउ दिशिहा हलाद ध्यमात धानन शतित हिनि नत्यह हद्दान अपिनात करिहा दरिएलन :-- at 1 49's barn on feisian, fas nis wir farn watere.</p>
+<p>WAS-CRSTA SIDIER GILL WOR fana ceista zeites</p>
+<p>শক্ষ ৰিয়ন্নম্পাতকে উপদেশ থিলন, "তে নয়া এখন হটতে চক্ষ পৰ্যন্ত হটাৰ শৰতবে করিও না. মন্থবাগথেও বাইও না। চল্লপর্মতেই সর্মারা অবস্থান করিও"। তিনি আৰও একবার এই কৰা খদিরা স্বহানে প্রতিগমন করি লন। তথন চন্দ্রা খলিলেন, "স্বায়িন आभाषित्रिय अरेडन विद्यनक न श्वांतन थां कव,ड कि वादांकन ? हनून, आभडा हळनर्श्वरहहे दिविश बाहे 121</p>
+<p>২। কন্ত্রকারে প্রশ্বেতিত কত</p>
+<p>ৰহে চোষৰতী</p>
+<p>সেই থিয়িবনে.</p>
+<p>891's 56</p>
+<p>হল্প্যিয়ালে</p>
+<p>হচ'র বর্ণ</p>
+<p>2343 268</p>
+<p>চন্দ্ৰ ছইৰৰে</p>
+<p>বিচরি দেখানে,</p>
+<p>যান্থৰের পথ</p>
+<p>कतिहां पर्यात</p>
+<p>ৰাগিৰ জীৱন</p>
+<p>771 4244.</p>
+<p>ভাৱি প্রশাস ferrautes [ बरेडान पर्याननगर्भक मांडा प्रशितन, "रक्षण अपन नरह, गुर्सिक देवि चाराव त्याच विषय fant o wanten farme P</p>
+<p>ग्रद्दान-कथर हाइग्रांडा हित्तन इक्षां अदः आणि हिताव इक्तक्रित । ।</p>
+<p>০৮৬–মতোৎত্যোগ জাতক [পাছা বেচৰৰে অংহিতিকা'ল নিত্ৰপথক-নাৰক জলৈক উপাদকের নগতে এই কথা বলিয় हित्तन। এই राष्ट्रि क्षांग्यू नगरहर रहान को रेन कप्रद लंद गयान। थना यात्र रनि मा कि रहान कुन कत्रात महित बिरा हत अर्थाय कडियांत खेना अरु रक्ताक (अत्र कडिराहितन। अ कना बिछाना कडिशहिराम "(कान दिशन बर्टेग लाहा हहे'ठ ठेकार कडिराठ गांदा, हे हांव अपम कान न्हांव चारह fe : ' une fale clauferen, 3 went us ane coin pais nit, une fale eferiferen, 'ure হায়াকে অগ্রে মিত্র লাভ করিতে বলিংগে।</p>
+<p>क्रम्मत এই উপরেশ হত চলিরা সর্পালবর চারি অব ব্যাহবাশের সহিত বয়ুছ করিদেন। আরণের हिनि अमाराप मर्गद्रमान, गर्गम, महामाज अफ्राहिइ अपन कि रमनागठि छ देगप्राण्यक महिम्स देव्योणामा महिरागन अस निप्रक देंहा वह गरव गरन माहिता ताबावत मिल्लाब स्टेरण्य । अहिण्यस दिवि क्योडि मान इतिराह तरः प्रतिष्ठ चानःत्वत्र दोठितावन दर्गता ठारारव माराग्रा ध्यांतग्रहा दिय स्टेरण्ने। अगंवह Binie aneinin a bienn a alefte warna, atet binice Atti feres . mite fister fauter<sup id="fnref:p208-1"><a class="footnote-ref" href="#fn:p208-1">9</a></sup> সংগ্রু বছৰিং জব্য হাল করিবেল। আহার পেয় হইলে শান্তা যে অনুযোগন করিবেন, তার লহিং। জানাতা</p>
+<p>দর্শনার ভিকরের মধ্যে এই মধুছে কর্যোগকগন হইতে জাগিল। উচ্চারা বলাবলি ভরিতে লাগি লেন "দেখ ভাই, মিত্রগৃত্ধক উছোর ভাই্যার উপখেশসত সকলের সঙ্গে স্থাতাপনপ্রহাক রাজা। নিষ্ঠ সংগ্ৰহণ পাইরাচেন, পান্ধার সহিত বিভাতা করিয়া এখন ব্যসিত্রী উভয়েট তোতাপতিগলে প্রতিটিক *रेग्लन ।" di प्रतरह भोखा स्पर्वारन छे नेष्ट्रिक क्ट्रेंग के दारगढ चालाकामान दिवस स्वानितक नाहित्य dat ৰনিলেন, "ভিন্নগণ কেংল এখন নয়, গুলেও এ ব জি এই রমণীয় পরামর্শমত চলিতা মহাসন্থান লাভ ভাগে। চিতা। পাৰে এ যখন ভিটাগ খোনিত ভাগ আৰু হুছাছিল তখনও এই রমনীর পর'মর্শে বত আলর সরিজ যক্তা ৰৱিয়া গভলোৰভৱ হটতে খুক্তি গাইহাছিল।" অনন্তর তিনি নেই অতীত কথা বনিতে লাগিলের :--- 1</p>
+<p>পরাকালে বায়াগনীয়াজ ত্রন্দ্রদন্তের সময়ে ক্তিপয় প্রভান্তবাদী যেখানে যেখানে প্রচর মাংগ পাওয়া যাইত. দেখানে সেখানে (কিয়দ্বিনেব জয়) যা বাড়ী প্রস্তুত করিত। তাহারা বনে বনে বিচবণ করিয়া মুগানি মারিত এবং মাংস আহরণ করিয়া পুত্রদারানি পোষণ করিত। তাহাদের হামের অ তিদরে একটা প্রকাণ্ড হব ছিল। এ হদের দক্ষি তীরে এক প্রেনপক্ষী, পশ্চিম তারে এক জেনগলিণী, উত্তর তারে এক পণ্ডমাজ সিংহ এবং পর্ব্ব তারে भन्नोतित्यात्र द्राव्रहामीय करु के तक में ब थादिन । खेरात स्थामांत्य करे योत्य दान कहिल একটা কচ্চপ।</p>
+<p>এক্যা তেন তেনীকে বলিল, "তুমি আমাৰ ভাষ্যা হও।" তেনী জিল্পানা করিল, "তোমার খোন মিত্র আছে कि ?" "না, ভতে, আমার কোন দিত্র নাই।" "এমন কোন যিত্র লাভ করা আবশ্যক, বিনি আমাদের ভারব কারণ উপস্থিত হউলে বা বিপদ ঘটলে তাল হরণ করিতে সমর্থ। অন্তঞা আগ্রে ধিত্র লাভ কর।” “কাছরি নক্ষে দিত্রতা করিব, ভল্তে।” ' পৰ্ব্বতীয়বাদী উৎজ্ঞোগরালের, উত্তরতীরৰাদী দিংহের এবং ত্রদমধ্যবাদী কচ্চপের দলে মিল্রভা ম্বাপন কৰ ৷’</p>
+<p>ভোনীর প্রস্তাহে সন্মত হইয়া জেন তাহাই করিব। জনভর ওাহায়। পরিবহুস্তরে বছ হইল, এব' হ্রমধ্যন্থ একটা বাপে চতুৰিকে অপবেষ্ঠিত কোন কর্মবুক্ষে ক্রলায়নিশ্বাপ- পূৰ্ব্বৰ একত্ত বাদ ৰাগিত ।</p>
+<p>কিরৎকাল পরে তাহাদের এইটা শাবক করিল। শাবকগরের পক্ষ সঞ্চাত হইবার भूर्त्सरे धक्ता थे जनगण्ड काइकहन लाक दिराखात नवजरत युरिश पुत्रिय कि नायह করিতে পাধিন না। তাহার। ভাবিশ, 'ধানি, হাতেও ত ঘরে ফিম্রিতে পাবি না, মাছ হউক, ৰাছিম হউক, একটা বিছ ধরিতেই হইবে।’ হতা দ্বির করিয়া ভাচাবা সরোবরে অবতরণ- পূর্বক এ গীপে গমন করিল এবং দেই কদম্বব্রক্ষের মূলে শাবন করিব। এখানে মশকাদির দংশনে উ*জত হইয়া উহাধিগকে আভাইৰাৰ অৱ তাহাৱা অৱণিধৰণ কৰিয়া আগ্ৰন আলিল এবং তাহ, হইতে ধন উৎপাদন ক বল ধন চণিত হইয়। পন্দীদিগকে উদবোধিত করিল.<sup id="fnref:p209-1"><a class="footnote-ref" href="#fn:p209-1">10</a></sup> শাবক গ্রহটী আর্ত্তরৰ কণ্ডিতে লাগিল। জনগধবাসীরা তাহা ভ্রনিয়া বলিন ‘ এ যে পশ্চীশায়কের খাইনা শোওৱা হাইবে ,” ইণ্ডা বলিরা তাহারা আগুন জ লিল ও উর্বা বাছিল। তাহাদের শন্দ শুনিয় খেনী ভাবিন. ‘ইহারা আন দের শাবক ছইটাকে খ ইতে চায়, এইরপ তারে হবপার্থ ই আমরা বন্দু স গ্রহ করিয়াছি, আমার খামীকে উৎক্রোশহান্দের নিকট পাঠাইতেছি। সে বলিল "স্বামিন, যাও, উৎক্রোশরাজকে উপস্থিত বিপদ্ধের কথা বন গিয়া।</p>
+<p>১ । জীলে আমি উন্থা ব জি জানপদগৰ</p>
+<p>পাৰত দুইনী চাৰ কৰিছে চালকৰ ।</p>
+<p>গিয়ের নিকটে বার</p>
+<p>Ster a s ste ste</p>
+<p>PERSON FARING AND PROVIDE AND AND AND AND AND AND AND AND AND AND</p>
+<p>না হজিলে জিনি ভাব প্রচের মধ্য।</p>
+<p>খেন জতবেগে উৎজোশের বাসহানে গেল তেনহবে আপনার আগমনরার্চা ভানাইল এব অভয়তি পাইয়া উৎক্রোপের নিকটে গিরা তাহাকে বন্দনা বরিন। উৎক্রোপ প্লিতাহিন, “তদ্বি বি কল আলিয়াচ ?” তেন উত্ত্য দিশ,</p>
+<p>গর্কিকলে রাজা তমি । ছ বিশ্ববর কইন্দু উৎজ্ঞেপির জ পরণ লোহার।</p>
+<p>आयात्र नावक हुछी उक्त रह दा न। enta brat cora Bill ata Pipula</p>
+<p>উৎক্রেশ্বরাজ তেনকে বলিল, "কোন ভর নাই।' সে ভতীর গাথায় তাহাকে আখাদ দিশ :--</p>
+<p>•। অধের আশার জানে অভাবে সতত অধীৰণ হয় মিত্রজুলাতে রত।</p>
+<p>साहित बिन्दर राजन अ कांचा ट्रांबीर मांप रन मांपड राजे यहत छेनकार ।</p>
+<p>জনস্তর উৎক্রোশ জিল্লাশ করিন, "ভাই জানপদেরা বি গাছে উঠিয়াতে ?" তোন হলিল "এখনও উঠে নাই , উতা বান্ধিডেছে।" "তবে ১দি পীয় গিয়া আধার স্থীকে আবাদ দান হল যে আমি আদিতেছি।” প্রেন ায়াই করিব উৎক্রোপরার রিয়া ভারপদেয়া রখন আরোহণ করে তাহা দেখিবার তার থ্র ক্ষমবুলের অবিদরে অত একটা ব্যক্ষর উপর বসিন এবং বখন একজন আরোহণ কংগ্রা কুনাথের নিকটে গেল, তথনই সরোবরে ভব দিয়া মথে ও পক্ষে হত পারিণ জল লইগা উজার উপর বর্ষণ করিব। তাচাতে উদাট নিবিয়া গেল। আনপ্ৰের বলিল, এটাকেশ খাইব বাজটার ছানা ভুটাকেও খাটব।" ভাহারা বক্ষ টোতে অবগ্ৰহণ করিয় আধার টবা আলিন, আধার আহোধণ করিন এবং উৎজোশ দ্রাহা জাবার নিয়াইন। তানগদেহা এক এক বার উত্ত বান্ধিয়া আগুন আলে, আর উৎক্রোশ থার। নির্মাণ করে – এইরপে কর্মরাত্রি গত হইন । তথন উৎকোশ নিতার ক্লায় ধইরা भागत, अद्वित छेलात्म छाहात छेम्द्रद कर्मा गांग् (त्राम + जमाठमात हहेत, इस घुहेंगे রতবর্ণ হচন। ইহা দেখিয়া খেনা তাহার খান কে খলিল, "বামিন উ জোশরাজ অতিরাখ हरेगारहम विद्युः कर्ग विश्वांत्र विद्यात क्य एमि कछर्गताक्षाक शिवा वन् । ' शहात करा कृतिवा দ্রেন উংক্রোশরাজের নিকটে গিয়া বলিল,</p>
+<p>तावत हिटांग्र्ड मांव कार राष्ट्रे कांव</p>
+<p>দগৰাৰ ভবি তাবা কলিয়াৰ আৰে।</p>
+<p>তথানলে মথ্য নিম্ন পরীর ডোমার।</p>
+<p>খাহ্যসাকর এবে করিওনা ভার</p>
+<p>শাৰত আবাৰ পাৰ কিন্ত ভোষা সৰ</p>
+<p>যিত্রশান্ত ভাগ্যে আর হটবে না এম।</p>
+<p>(द 15 थांक e कामना कत्रि चापि साहे मनक गांवक थात ह च साहे।<sup id="fnref:p210-1"><a class="footnote-ref" href="#fn:p210-1">11</a></sup></p>
+<p>द विग्रे भावक कर (स्टर्गाल देशि हर).</p>
+<p>জযালি আঙাকে আহি পাইৰ না কোন জয়।</p>
+<p>সাধর উচাট বর্ত্ব, সধার ভিতের তবে</p>
+<p>অহানবহুনে সেই ভিত্ন প্রাণ ডাগা করে। अगला जनिवार क कडे हा यह आंधांत छेपाठारांगत कर दर्वना करित्वन :---</p>
+<p>। উৎক্রোণ বিচলমাত্র, অ'ত লগু তার, ছরিল ব্রছর কার্যা কিত্র চমৎকার.</p>
+<p>মসমৰ নিদীখ না হল সমাগস</p>
+<p>লোনের গাঁরক সেট হ ক এট হল।</p>
+<p>খেন বলিগ, "উৎক্রোপ, ভবি, ভাই, একট বিস্তাম কর।" জনস্তর সে কল্পপের নিকট গিয়া তাহালে ডলিল এবং কচ্ছণ তাহার আগমনের কারণ জিল্লানা করিলে তাহার বিপদের ত্রপা কামাটল। দে বলিল, 'উৎজ্যেশবাজ প্রথম যাব হটতে অ রস্ত করিয়া এ পর্যায় পরিশ্রম স্তরিষাদ্যের। এখন তিনি ক্লান্ত হইয়াছেন দেখিরা তোমাব নিকটে আদিয়ারি।</p>
+<p>১। কৰ্তহোৱে ধন, বল যদি ৰায়ো হায</p>
+<p>পদং সে প্রতিষ্ঠা লভে হিত্যে তপায়</p>
+<p>শাবৰ বিগন্ন মোয় , গইত পাৰণ.</p>
+<p>মিত্রকরা জলচর কর সম্পাধন।"</p>
+<p>ইচা হাইবা বচ্চণ একটা গাখা বলিন :---</p>
+<p>। दिहा यन विगा थाछ, दिहा निक टान वित्याद गर्हाया गरा यह यहियांग।</p>
+<p>সাধিত নিশ্চয়, তেন এ কাৰ্যা জোমায় সাধ ব, সাধৰ সেই করে উপকার।</p>
+<p>কল্পগের পুদ্র নিকটে শুইয়া গিতার কথা শুনিয়াছিল। বে ভাবিল, 'বাবাকে কই পাইতে ছইবে মা. আমিট তাঁহার ভত্য সম্পাদন করিব।’ ইহা দ্বির করিয়া সে নবম গাখা থলিল :---</p>
+<p>&gt;। ধাৰ্ম নিকিন্ত হেধা ক্ষমক আগাৰ,</p>
+<p>পুত্রের বর্ত্তবা পিত ১টি সম্পাদন.</p>
+<p>आंगिटे नावित हरे कांवा जाननात्र.</p>
+<p>জেনের পাবক আনি করিব ৫কণ ।</p>
+<p>তাহার পিতা তাহাকে এই গাখা বলিন :---</p>
+<p>১০। খরিবে পিডার কার্যা পু ত্র সম্পাদন,</p>
+<p>সাধদের ধর্ম, বধক্ত ইহাই নিল্চয়</p>
+<p>জিত জামগগণ করিবে ভর্মত</p>
+<p>আহায় বিশাস মণ পেতে গাবে তথ ৷</p>
+<p>লা বৰি লাবক ছট বেন্তে তাৱা গা হ</p>
+<p>সে কাৰণ যে ত চৰে নিজেই আমায়ে।</p>
+<p>অনম্বর মহাকচ্চ শ খেলকে আখাদ দিয়া থবিল, "ভাই, তম নাই, তুমি মত্রে চল, আমি এখনই ডোমার অনুগমন করিতেছি"। গ্রেনকে প্রেরণ করিয়া সে জলে গভিন, কিচ কর্ষম একত করিয়া সঙ্গে লইন এবং সেই খাঁগে হিয়া আগুন নিবাইগা থির হইয়া হহিন। জানগংহের ৰলিল, “ক্ষেম্পাবকে প্ৰয়োজন কি ৷ এই ক্ষণ্ধ কচ্চগটাকে উণ্টাইয়া মাব্য যাউক, ইংার মাংসেই আমাদের সঞ্চলের পন্যাগু তোজন হইবে।” তাহারা কতকগুলি লতা ছিড়িগ আনিয়া ডাহাতে রক্ষু প্রস্তুত করিল, কেছ কেছ নিধের কাণড় ছিড়িয়া ৰচ্ছ পর শরীরের নানা গইয়া গেল এবং গভীর জলের মধ্যে গিয়া পদ্ভিত। জানপদ্বেরাও কচ্চপমাংসের লোভে তারার गल गण करन गहिन बिद्ध बांड्यु थांग्या छाहात्मत छेम्ब कनमूर्थ हरेन। छाहाता हाह- (माह डेमेरा डेरिन बन: बल्लि नाजिन, "ताथ लि. छाई, छेराव्हामरी यर्तदावि महाय बांशास्त्र छेवां न र नार निनारेन, अथन आवांड अरे नळगठा बांधास्त्राल हल (छतिन, सन খালৈ আমাদের পেট ফলির উঠিয়াছে। আদ, আমরা আবার আগুল জ লি, বধন তুর্য্য উটিবে, তখন জেনের চানাগুনির নাংগ খাওর যাইবে ।” অনস্তর তাগারা জারার তাধন আলিতে প্রের হলৈ। তাহালের কথাবার্ত্তা শুনিয়া প্রেমী ধনিল, "প দিন, লোকগুলা, ষত বেলাই চউক না কেন, আমাদের ভাষক গুইটী না খাইয়া যাহবে না । তমি এফবার আম দেব বন্ধ সিংচের নিকট ব ৫”।</p>
+<p>(अम प्रथमडे मि रहर मि रहे (गंग) निगर खिछांगां कदिन, "अबि खरम व्यवसार वाजिल কেন ।" তেন তাহার নিকট আয়াত সমত ব্রাত নিবেষন করিয়া একাদশ গাধা বদিল :---</p>
+<p>১১ ৷ মগকলে প্লেষ্ট তমি নিঞ্চ বীৰ্ণাবলে.<sup id="fnref:p212-1"><a class="footnote-ref" href="#fn:p212-1">12</a></sup></p>
+<p>ধ্যক্তিকজনের ছারা, গুন গরে তায়</p>
+<p>জগৰনী কাৰ বাজ কৰ আগৰাৰ---</p>
+<p>বন্ধদের ঋণ থেন করিয়া প্রবণ.</p>
+<p>সকিলেন খাঁচায়া, না করি পলায়ন।</p>
+<p>1.0.1 farre farma ates atstat is vit.</p>
+<p>ধন, পত্র, পশ্ত সেই ভঞ্চে নিয়ন্তর।</p>
+<p>(13 कि रही कांग्र रहात प्रियत वर्गाव</p>
+<p>শতিগমের আমি কবিছে রি যা।</p>
+<p>১৬। হালা ভাৰ বীৰ চাই কৰিতে ৰক্ষণ।</p>
+<p>জনত হিৰেতা হাজ কৰে যেই মন vin en afren unt eiferen wurft</p>
+<p>ষ্ঠত হোজে নগা ছাব মৌতাগা প্রকটে।</p>
+<p>চাও হয়ি করী হতে, হও মিত্রমার fommint min can farme nete i</p>
+<p>মিত্ৰ ৰাজ কৰে যেৰ</p>
+<p>১৭। খ্রিত্র বে, সেও, তেল,</p>
+<p>খধানাথা করিয়া ধরর</p>
+<p>লভিয়া পাৰ্বৰ দ্ৰটা</p>
+<p>মিত্রের মহার আজ</p>
+<p>তথী যোহা হইত কেমৰ।</p>
+<p>১৮। শবের, বলীর সমে</p>
+<p>সধান্সৱো যন্ত্ৰ যেই 🖿</p>
+<p>যে তথে আমধ্য তথী</p>
+<p>সে তথ সে পাইবে নিক্তৱ । শ্রেনী এই রুপে ছন্ননী গাখার মিরধর্মের গ্রণ বর্ণনা করিন। দেই মিত্রতাবদ্ধ প্রাণিচড়ার মিত্ৰধৰ্ম অহুগ্ন মাধিয়া চিন্নজীবন দেখানে বাস করিল এবং তাহার পর কর্মায়ুরুপ গতি প্রাপ্ত स्हेल (</p>
+<p>[ এইরপে ধর্মদেশন ভরিগা শাধা বলিবেন, "ভিতুগ- এই ব্যক্তি কেবল এখন মহে, পূর্ব্বেও ভাষাার হজির গ্রাপ তথ গাইরাছিল।"</p>
+<p>সমৰ্থন -- তখন এই দল্পতী ছিল সেই ভেন ও সেই জেনী রাহল ছিব সেই ৰদ্ধণপত্র, মোগ ষ্যাগ্রন ছিলেন সেই নহাকচ্ছণ , সারিপত্র ভিনেন সের উৎজ্যেশ এবং আমি ভিন্নাহ সেই বিংর। 1</p>
+<p>81-9-Grama-510001 [শান্তা লেতাৰে মনছিতিজালৈ অনৈক প্ৰচায়কের সম্বরে এই কবা বলিয়াছিলেন। ঐ ব্যক্তি নির্মাণগ্রহ শাসনে এরজা মহণ কৰিয়াত ভিক্তমন ব্যবহাব্য চতুর্বিং জবোর অক্স * ঝিবিং প্রতারণায় + খাসল<sup id="fnref:p213-1"><a class="footnote-ref" href="#fn:p213-1">13</a></sup> fent werse dafte forsi taftois beis wet date aferi ariale afers niferna. " (te mit. यम् दिन् वर्श्वर विर्लागम पुर्वागन माउला वान कहिरांव वर्ताहना चरत्रव गर्भक होविका विर्लाह afar ater i" at yate mint (Matica Bafaro stat Gisters michistale fare milars efferne dar र्यतालन, "दिक्रमन, (करन क्षम माह, गार्क्ष करे लाकों वाहाक हिन।" करका हिति (मेरे करोब चर्या प्रसिटित भांतम कहिटलन :-- 1</p>
+<p>পর্বোলান ব বাগসীরাজ রক্ষরতের সমরে যে ভিষত জাঁচার পারাভিত জিলেন । তিনি শ্বপথিত এবং বছপারগায়দ্বী ছিলেন। এক দিন তিনি আযোগগ্রেয়াদের হল উলাবে গখন করিয়া দেখ নে এক রগবতী গণিকা দেশিতে পাইলেন এব তাহায় প্রতি মাসজ रहेडा छा।देहे मात्र योग पहिल्ल न गिलना। (बाधिन यह खेरान के रहनी नाईदली प्रदेश) अर्डवादन चहिताक रथिता हा राभिगतरक वन्ति, ' वायिन , चायात अर्डनकात स्टेताराज । प्रसान ন্তৃদিষ্ঠ হলৈ যখন তাহায় নামকরাপর সময় আসিবে, তথন আমি তাহাকে তাগার পিতামহের নাম দিব।" বোবিসৰ ভাগিলেন, বর্ণবাশীর গর্ভছাত সহান সংস্তুলের নাম ধারণ করিবে, ইহা হইতে পাৰে না। িনি বনিলেন, "ভাত্রে, ঐ বে বাতগাতক বৃহ্ণ ০ দেখিতের, উরার মার এখটা নাম উদ্ধান। এখানে গ্রন্থ চটবাছে বলিয়া তোগার ঐ সন্থানটার উদ্ধানক নাম খাধিবে। অসমত তিনি এ রমগ্রকৈ নিজের নামা হত অসুরীয়ক ধিয়া থনিলেন, “ধন্দি সন্তানটা व छा १इ. उटर এই अङ्गीहरू विक्रा दक्षि जानाद (शारन कदिर, आंत्र दृष्टि गुद्ध हह, उटद দে বঃপ্রাপ্ত হইলে তাহাতে আনার নিকট সইয়া বাইবে।"</p>
+<p>रमनी रक्षावारत अवही मन त्याप वृत्ति अपर देशां 'देशांन क' अहे साम राश्ति। ইলালক বেঃপ্রাপ্ত হটয়া মাতা'ক জিজাসা করিল, "জামার বাবা কে?" রমন্ত্রী বলিন, "রাজপরোছিত তোমার জনক।" বালক ভাবিল, 'বহি তাহাই হয়, খবে আদি খেদসময মধ্যায়ন করিব।' দে ন'তার ২ন্ত হইতে দেই মন্ত্রা ও মাচার্ব্যকে বিবার অস্ত হলিশা লাইয়া छक्तवितां ग्रंथम कृतिन, धदः त्रथात (कान श्वरिशाठ कांठार्यात निकटे दिशा निका कृतिन । মধায়নকালে এফ দল তলম্বী দেখিয়া দে ভাবিন, 'ইহারা নিল্ডিত কোন উৎচুই বিশ্বাহ अधिकांद्री। आमारक छांहां के निथित्व कहेरन !' त्य वियाद नाएक अञ्चला तहन कहितां ते যোগীটিগের পরিচর্য্যা করিতে লাগিণ এবং প্রার্থনা মারিল, "আচার্যাগণ, আগনাগা হে বিশ্যা হানেন, দগা পরিয়া আমার তাহা হান করন।" তগন্থীরা তাগকে যথান্দান শিক্ষা দিতে রাসিলেন , কিন্তু ঐ পঞ্চপত তপথীর মধ্যে কেন্দ্র গ্রদানক অপেক্ষা অধিকতর প্রায় চিলেন मा। जिमानकठे छथन (म्हे मण्डानारात मीर्वजानीत कहेंग. देहा (हर्षित उपयोग ममराठ बरेहा জারাকেট জাচার্যের পদে বরণ করিলেন ।</p>
+<p>এক দিন উদ্ধালক তপন্দীদিগকে বশিল, "মারিবগণ, আপনারা বভ্রমকমল আহার জরিয়া চির্ছিনই বনে বাস করিডেছেন । আপনাধা লোকসমাজে বাব না কেন দ' তপস্থীরা উত্তর দিলেন, "মারিব, লে'কে দান করিবা অনুমোদন প্রত্যাশা করে, ধর্ষকথা বলাইতে চায়, মানারপ প্রের জিজাসা করে। আ মরা সেই করে নোকালরে ৰাই না।" "মারিবস্থ, আপনারা হয়ি আমাকে লইয়া বান, তবে চক্রবর্তী রাজা হটন না কেন, তাঁহার जात &amp; यानारगढ जांद कांगाव, जांगनांदा जर गहिरदन ना ? । हेरा वरिवा छेवांगक ये जवन</p>
+<p>বার্হারক - ক্রিকার সোণালি। বা ভাষানে অবস্থিতি করিয়া পরদিন সমস্ত অস্তুচরসহ নগরহারন্দ্রিহিত গ্রামে ভিন্দা করিণ। লোকে তাগদিগকে প্রচর দান করিল । ইহার গরদিন তাঁহারা নগরে তিক্ষা করিলেন। সে দিনও লোকে উচ্চাছিগকে প্রচর ডিফা ছিল্। তিক্নালাডের সময়ে উদ্ধানক অন্তমোদন ত্ত বিত দাতাদিগকে দাশীৰ্মাদ করিত এবং তাহাদিগের প্রশ্নের উত্তর দিত। ইহাতে লোকে প্রদন্ত চটা হাশি হাশি ভিক্ষাবধার্যা দ্রব্য দান করিত। সমত্র নগরে প্রচার হটল যে, একজন গণশাল্পা মহাপঞ্জিত ধার্ম্মিক তপন্থী আসিয়াছেন। এ কথা বাজার কর্ণগোচর চটল। রাজা 'জজাসা করিবেন, "তিনি থাকেন কোখা ৮ লোকে ব'লল "উন্যানে ।' তথম হাজা বলিলেন "বেশ আমি আরু &amp; তগন্ধীধিগকে দেখিতে থাবে " এক ব্যক্তি পিয়া উদ্যালককে জামাইল, প্ৰিমতেডি ব্ৰাহা না কি আজ আপনাহিগকে দেথিতে আসিবেন।27 উদ্যালক তাপসগণকে গ হ ধন 'করিয়া হলিল, ' মারিবগণ, রাজা আসি বন : এক দিন মাত্র ২ড লোকের আরাধনা ত হৈছে পাছিলে যাবজ্জীখন নিশ্চিম প্রাকা যাব। ' তপশ্বীবা বলিলেন, "আচার্যা, জারালিগতে কি করিতে ছইবে. আজ্ঞা করুন।' উদ্ধাগক উত্তঃ দিগ, 'আপনারা কেহ কেচ বন্ধলির৬ গ্রহণ করিয়া অং-শিয়ে ঝুলিতে থাকুন কেহ কেছ উৎকটক আসনে থ্যাননিয়ত ছউন কেহ ( 4 চ কাট কল যায়ে খাহন করুন, কেচ কেচ পাঞ্চ হপের e অল্পরান করুন, কেচ কেচ লগে নামিয়া ৰূপ করিতে থাকন, কেচ কেচবাইতঃস্তেও বেডাইয়া বের মন্ত্র আবেরি বর্মন।” উদ্ধাপক বাহা যাগা খলিল, তপস্বীয়া সমন্তই করিলেন। সে নিজে আট দশ ফন তর্ককশল পণ্ডিতসং উপধানযুক্ত 🔶 স্থুইচিত আসনে উপবেশন করিল , তাহার সন্থথে মনোহর আধাবে এব ধানি ক্ষমত্ব পুত্তক হাইল এবং অন্তেহাসিগণ ভাহাকে বেষ্টন করিয়া বসিল। এ সমরে রাজা রোহিতকে স্ট্রা অন্নচরবন্দস্য উদ্যানে উপন্নিত হটলেন এব তপন্থীদিগের মিথ্যাতপন্থা দেখিয়া ভাবিলেন 'অংগা। ইগান্নাই অগতির ভয় হইতে মক্ত হইগ্রাছেন।' তিনি প্রণম হইগ টদ্বালকের নিকট গমন ক্রি। তাহাকে অভিনন্দ্রন করিবেন এব॰ একাত্রে উপরিষ্ট হটরা মনের আনন্দে পরোহিডের সঙ্গে আলাগ করিবার বালে এখন গাখা বলিলেন---</p>
+<p>&gt;। কর্বশ অভিন বাস<sup id="fnref:p215-1"><a class="footnote-ref" href="#fn:p215-1">14</a></sup><sup id="fnref:p215-2"><a class="footnote-ref" href="#fn:p215-2">15</a></sup></p>
+<p>राषांत श्रेत्र छनिहा श्रेवाशिङ डारिलन, 'ब्राषा पर्शन थ्येयत रहेशोहन, ध प्रदर्श আমি নীয়ৰ থাকিলে চলিবে না' জিনি চিতীয় বাগা খলিলন •--- a padatis stand wer mere</p>
+<p>शीली २.स. इल्लोरक क्षेत्र मां जनन</p>
+<p>স্থাটার দেই জন না পারে পানিতে 🔹 সহস্র বেদেও ভাগের না পারে বজিলে।</p>
+<p>পরোহিতের কথা শুনিয়া উদ্দালক ভাবিল, ‘যে ভাবেই হউক, ব্রাহ্মা প্রয়িগণের প্রতি প্রদন্ন হইয়াছেন , কিন্তু প্রবোহিত ক্রন্তগ্যমী ব্যক্তের তন্ত্রে আয়াত করিতেচেন, বাড়া ভাতে ছাই ফেলিয়াডেন, ইঁহাকে বিছ বলিতে হুইতেছে।' ইহা ভাবিয়া সে পরোচিতের সঙ্গে আনাপে করিবার কালে ততীয় গানা বলিল : -</p>
+<p>সগল বেৰেও বলি মা পাৰে ছমিতে সগচাৰ তটেগৰে অপথ হটতে,</p>
+<p>177 WILLE #18 [abim farm mat neiste ute a un cuen t</p>
+<p>ইহার উত্তরে প্রোহিত চতুর্ব শাবা বলিলেন : –</p>
+<p>6) निएल मां इह कछ त्वर सशाय.</p>
+<p>নত্য যে শ্বৰ, স্থিৰ, ইহাও নিত্য</p>
+<p>(11-21)228 12 8 141 3158.</p>
+<p>শীল ম হ হয় জলে নাজি লোকে গাঁহ।</p>
+<p>ইহা ভনিয়া উদ্দালক ভাবিল, 'এই ব্যক্তির সহিত প্রতিপশভাবে থাকা যদ্ভিয়ক মতে, আমি ই হার পত্র, এ কথা বলিলে ইনি আমাকে মের না করিয়া পারিবেন না। অঙএব আমি ইঁহাকে নিজের প্রস্ত জানাইতেছি।' ইহা যির করিয়া সে পঞ্চম গাথা বলিল : –</p>
+<p>1 4181, [95], 93, @1634811,</p>
+<p>করি'ব এঁলের বহুলে পোষ্য</p>
+<p>মহেধাতা ধনি পত্ৰ ও জনম.</p>
+<p>स्थादिशरालय चाहि हेकां १२ ।</p>
+<p>পরোহিত জিজাসা করিলেন, "তৃমি কি প্রায়তই উদ্ধানক।" উদ্ধানক ধনিস, "আমিই উদ্ধানক।" "আমি তোমার গর্ভধারিণীকে একটা অভিজ্ঞান দিয়াছিলাম, তাহা কোধাৰ ?" "তাহা এই।" ইহা বলিয়া উদ্ধানক নেই অনুরীয়কটা আদদের হতে ম্বাপন কৰিল। পরোহিত উঠা চিনিলেন এব' বনিলেন "তৃমি প্রকৃতই ভাগা. বিষ<sup id="fnref:p216-1"><a class="footnote-ref" href="#fn:p216-1">16</a></sup> । हिन्छि देवरता कांद्रि, सोवटा . निर्स्तान- गंद कि अ गय त्य त्व कही निराधांत ? ইচা জনিয়া উদ্ধালক বলিল, "বদি এহ স্ব করিলে আক্ষণ না হওয়া যায়, তবে আক্ষণ টকার কি উপায় আছে ?” সে নবম গাখাব এট প্রশ্ন করিল।</p>
+<p>১। প্রমন্ত ব্রাহ্মণ লোকে হয় কি প্রকারে ? পূর্ণ খন্রহার পেঁচে কি উপা ধ পারে f far aret তিকাৰ প্ৰাৰ্থি হয় স ঘটন ? প্ৰবন্ধ ধইস ভাৱি বল কোৱ জন ? পরোহিন্দ এই প্রশ্নের উত্তবে অপর একটী গাখা বলিলেন ঃ---</p>
+<p>১০। অভিকল অবাহন ব্যস্সায়চিত</p>
+<p>অগন নিৰোজ, সৰ্বাপাপ বিৰ্ভিত</p>
+<p>মীক ক্ষমহাণ্ড কি বা ধৰে কি জীখনে প্রকণ্ড ভাঙ্গণ তাঁরে বলে সম্বস্থনে।</p>
+<p>জিমিট ভগনংখেঁ সহা এতিটিচ wartfates fafe atlace fafers জনস্বৰ উদ্ধানক এই পাথা খলিল : ---</p>
+<p>শুন্ত এই চারি লাজি</p>
+<p>১১। সহিয় ত্রাঙ্গণ, বৈষ্ঠ</p>
+<p>চঙালাছি অন্তাভ বাহায়</p>
+<p>নির্মাণ বজিতে পাতে</p>
+<p>মা হটি কাল্প দাব</p>
+<p>নি,স শর সমাই ভাহারা</p>
+<p>.esৰ অচঁন ৰ বো</p>
+<p>Cisters ster enteit</p>
+<p>ৰাতিগন থাছে বি আছে গ</p>
+<p>ৰেঃ উচ্চ খেচ মীয</p>
+<p>এরণ মর্থায়াডের wice fore wie nates মৰ্ছতপ্ৰাধির পরে হীনতা বা উৎকৃষ্টতা থাকে না. ইহা বুঝাইবার বস্তু পুরোহিত বাদশ গাধা বলিলেন :---<sup id="fnref:p217-1"><a class="footnote-ref" href="#fn:p217-1">17</a></sup><sup id="fnref:p217-2"><a class="footnote-ref" href="#fn:p217-2">18</a></sup></p>
+<p>শ্বর পান সৈর পার</p>
+<p>চলাৰ বাৰণ সম —</p>
+<p>SE 2/2 20 40 40 30 11 গরোহিত তখন উপমা প্রয়োগ খারা উদ্ধালককে বয়াইবার মন্ত চুইটা গাথা বলিলেন :--- se : बोरामीजासाहितानि विविहनतन</p>
+<p>হয় লাহ করে লোভ মধ্য গাঁব। stat বিহু মণ্ডগের এক বর্ণ হয</p>
+<p>বৰ্ণদের বিভয়াব তাচাতে রা হয়।</p>
+<p>&gt; । इतिप्रद राल त्वारक लक्ष को बो हन.</p>
+<p>ৰণচেত উচ্চাদের থাকে না কৰন।</p>
+<p>গণগ্রাম উহোমের ভাবি মনে মনে</p>
+<p>(रान बाठि, व वद ना करब करीगल । •</p>
+<p>উদ্দালক ইহার প্রতিবাদ করিডে না পারিয়া নীরব বহিল। তথন পরোহিত রাম্বাকে বলিলেন, "মহাবাজ, উচারা সকলেই প্রভাৱক। ইহাদের মর্মডার সময় ভ্রম্বীপ বিনট হটবে। আগনি উদ্ধালককে প্রব্রন্না ত্যাগ করাইয়া উপপরোহিতের পদে নিযরু করন. মন্তার ডগুদিগকে প্রব্রজ্ঞা পরিয়ার করাইয়া অসিচর্মারি রিন এবং নিজের সেবকলেণ্ডিক করিয়া লউন। "উত্তম বাবস্থা করিয়াচেন, আচার্ধা" ইনা বলিয়া ব্যান্ধা তার্চাই করিলেন. ধর্মগণ বাজাব সেতার জীবন যাপন ক্রিল । [ এইডাগে ধৰ্মদেশন করিচা লান্তা বলি লয় "ভিকুপণ, এ ব্যক্তি কেবল এবন বহে, পূৰ্ব্বেও ধুই হিল ৷" मयरगान-छन्म और धर्त हिन हिन हेमालक, फालन हिरतन रही रांचा तरा चाहि हिताय रही পৰোহিত । ট</p>
+<p>০৮৮--বিঙ্গ-ডাঙ্গেক দারা ভেরবরে অধ্যিতি বালে কোন উৎকৃতিত ভিতর নগুতে ঐ কথা বলিচারিলের। ইয়ার বর্তমান रण बन झांडरक (cos) दरा हहेरर । जांचा &amp; टिकरफ बिझांगा कविशांडरणन, "उनि कि अनुवहे हेरकहिंद्र रहेताइ !" जिक् छेठत हिताहित्मन, "री छन्नदन ।" "कि निमित :" "तिगूनरल ।" + "कृति अक्रम निर्मानझन भागरत अवस्था अहर कडिशां हिगवरण हे १ कहि क इडेटलक रकत ? यथन यक्षणांगरवड के भावि देव मार्डे. छर्थन क्षांग्रेन गणिग्छन्। (रोएइहन गांगान वाउला बरलपन कतिनांक गांगां क रणकायना वर्षार लाजयम रजमन महायमा चाएर, (महन हे नेएक हेह) दुवियांगांव भाष्य हात्रा छाहा भहितात कतिराहित्यन / स्वत्रत्र दिवि तहे জনীয় কথা আছে কয়িয়েন :---]<sup id="fnref:p218-1"><a class="footnote-ref" href="#fn:p218-1">19</a></sup><sup id="fnref:p218-2"><a class="footnote-ref" href="#fn:p218-2">20</a></sup> তাঞ্চণ মহাগারের • পুত্রেরণে থন্মগ্রহণ করিয়াছিলেন। তাঁহার নাম ছিল মহাকাঞ্চন কমার। জি ল খখন হাটিতে শিখিলেন, তখন ঐ আগগের আব এ &gt;টী গত্র জন্মিল । ত'হার নাম চটন উপকাখন কমার। এইর'প একে একে ব্রান্ধণের সাতনি পল্র ফরিল। তাঁচার সর্বা- কনিষ্ঠ সন্তান হইল একটা কন্তা , ইহার ন ম কাঞ্চনদেবা।</p>
+<p>মহাকাঞ্চনকমাত্র বন্ধগ্রোথির পব তক্ষশিলাম গিয়া সর্ববিশ্বাবিশারল চইলেন এবং সেধান ১টতে গছে ফিবিলেন। তথন আঁহার মাতা পিতা আঁহাকে পার্হ জাবদ্ধনে বন্ধ করিবার অতিপ্ৰাৱে বলিলেন, "আমানের সমান জাতি ও কল হইতে কন্তা আনিৰ এবং তোমাকে গ্রহত্বলে প্রতিষ্ঠিত করি। বোধিনত্ত বলিবেন, "বেখন, আমার গাহ তা ধর্ম্মে ক্লচি নাই, আগ্রার নিকট ভবত্রর 🕈 অপ্রিবং ভীবণ, কারাগারবং বাধাদায়ক, মলভমিবং নার্ভারেরনক। আমি প্রপ্নেও এচ কাল মিখনধর্ম অন্তু ছব করি নাই। আপনাদের অন্ত অনেক পুত্র আছে , তাহারিগতে গৃহরধর্ম-পান্তরে জন্ত আদেশ দিন"। বোধিসতের মাতাপিতা পন: পন: তাহার সমতি যাচ জা করিলেন, উাহার স্থাদিগকে পাঠাইয়া তাহাদিগের যারা অচরোধ করাইলেন, কিন্তু তিনি কিছতেই গৃহত্ব হইতে ইচ্ছা করিলেন না। স্থারা জিল্লাসা করিলেন, "ভাই, তমি কি চাও, বল ত, যে কাম ডোগ করিতে ইচ্চা কর না?" তিনি তাহারিগতে নিজের নিজমণের অভিপ্রায় জানাইলেন। ইয়া শুনিয়া তাঁহার মাতা- পিতা অপর পত্রদিগকে গহধর্ম গ্রহণ করিতে বলিলেন, কিন্তু তাঁহারাও অনিচ্ছা প্রকাশ করিলেন । এমন কি কাঞ্চনদেবীও মাতাপিতার প্রধাবে দলত হইলেন না।</p>
+<p>কালসহকারে বন্ধ আন্ধণ ও তাঁহার পন্থী, ভুইক্সেরই মৃত্য হইল। মহাকাঞ্চন পণ্ডিও তাঁহাদের উদ্ধদেহিক রত্য সমাপন করিশেন, মহায়ানে প্রবন্ত হইয়া অশীতিকোটি ধন দরিন্দ্র ও পাছদিগকে বিতরণ করিলেন, এব ছয় ভাই, ভগিনী, এক দাস, এক দাসী ও এক সধা মঙ্গ লইয়া মহা'ডিনিজনগ-পূর্বাঞ্চ হিমবন্তে প্রবেশ করিলেন। তাঁচারা সেখানে এক পদ্মসরোবরের জীবে রমগ্রি ভূতাগে আশ্রম নির্মাণপূর্বক প্রবন্ধা গ্রহণ ক'রলেন এব বগ্রধনমূলে জীবন ধাবণ করিতে লাগিলেন। ব'ন প্রবেশ করিবার কালে তাঁহারা এক এক জনে এক এক দিকে যাইতেন, কেহ কোন ফল বাপত্র দেখিলে তিনি অপর সকলকে আহ্বান করিতেন এবং নিজে যাগা দেখিয়াছেন, বা গুনিয়াছেন, ভাষা বলিতে বলিতে উহা চরন করিবেন। ইহাডে ঐ ক্লান পল্লীগ্রামের বাজাবের রাষ্ট্র প্রতীয়মান হইত।</p>
+<p>এক দিন আচাৰ্য্য মহকোঞ্চন গণ্ডিত চিন্না করিলেন, ‘আমরা অণীতি কোটি ধন ত্যাগ কবিয়া পাঁৱলা। লইয়াছি। আমাদের গক্ষে বন্তু ফলেব জন্তু এরুণ লোভবলে বিচাপে বড়ই বিষদশ । এখন হটতে কেবল আমিই ফলমল আহরণ করিব।' তিনি আপ্রমে ফিরিয়া সায়ংকালে সকলকে এক স্থানে সমবেত করিলেন এবং নিজের সভর জানাইয়া বলিলেন. "ডোমরা এখানে থাকিয়া প্রামণ্য ধর্ম গালন কব , আমি ডোমানের জন্ম বন্তুফল আহরণ कतिर ।" देश छनिया छेगवांकन अवः चत्र मकत्व यतित्तन, "आधार्या, च्यायदा घांगनांद<sup id="fnref:p219-1"><a class="footnote-ref" href="#fn:p219-1">21</a></sup><sup id="fnref:p219-2"><a class="footnote-ref" href="#fn:p219-2">22</a></sup> यन बहेर्ड यन चानवन कडिव, चाननांडा दिन बन राडनक बाकिर्यन।" महान्य दे প্রস্থাবে সন্নত হটলেন।</p>
+<p>তগন হইতে আই মনের এক এক মন এক এক বারে হণা আনরন করিতে প্রায়িদেন। অপর সবলে খ খ ভাগ গ্রাপ বরিয়া আপনালের বাদঙানে ঘাইতেন এবং নিম নিম পর্ব- স্কৃটারের মাধাই গাকিতেন , অব্যারণে সকলে এক স্থানে সমূহতে হুইতে পারিতেন না। मांदाय अरुकी दान इनि चांडा दिवा दिन । दा रिन पैग्हाय दांड चार्मत, हिनि सन चार्रहन করিয়া উহার মধ্য একটা পাষাপকলকের উপর সেন্তলি এশার ভাশ করিছেন, কটা वाबारेबा गवनरक कामांदेर्टन, + निर्मन ठाग गरेवा वाग्यास तारन व दिटान. चभव সকলে স'ঞ্জা শুনিয়া নিঃশব্দে বাহিত হইতেন, খারভাবে স্ব স্থাণ প্রচণ করিয়া স্বাস্থ স্টারে सिरिया रहिरान थरा हैश काहात वहिता जायगार्थ लालन वटिएउन । अहेहाल विरावाल Terfer the Bitig sein Wiras afen Gri Gina Gers efferen, Pase ইত্যাদি কঠোৱা তপস্থাৰ প্ৰাৰ্থৰ চইলেন এবং ইন্দিয় সাত্মপৰ্কত তৎপপাৱস্থা হাৰিতে মারিদের ।</p>
+<p>এই তগম্বীদিশের মুলতেছে শেবে সফরুবন কল্পিত হগৈ। লক্ষ ভাবিলেন, "ইংারা কি প্রতেই কামবিদ্রজ, না নাগাঃণ কবিদার ৷ ইংাবিশকে এক বার পরীকা করবা বেশা যাউক।' তিনি নিজের অন্তচাবহলে উপযাগরি দিন দিন মহাসহের ভাগের र्मात फाईटि दहितान । बहातन लाग्य कि निर्माद साग स्विट वा गाहेरा साहितान. '(बार इर, समझर आधात ठाग दारब नाहे / विठीय वित्न टीवात प्रत रहेत. "बर ठ हेन आधाद माराहे परिशान्छ . आमि १९ लाग कडिशाहि, छाहाइ क्षत्रान्यवन, रहां हा, আমার ভাগে বিছু রাখে নাই। তৃতীয় বিনে তিনি তাথিলেন, 'কি কারণে আমার ভাব ষাৰে মা ? হয়ি আছি বোন অপ্ৰাধ কৰিব। থাকি, ভবে কমা প্ৰাৰ্থনা কৰিব।' हेरा दित कहिश हिनि महाकाल प्रकेशिहहारा मध्या गिलन थरा देश अनिहा यह नवल म्प्राद्य हरेश विकाल कडिलन, "रक लका लिन ?" प्रशाल्य रनितन, "दश्मान, आहिरे शिराष्ट्रि।" "चाठारी, चालूनि कि चहिलाता शाला शिराया ?" "बरम्पन, अस दरेटा उर्छ"। हिरान (क यन माहहन कहिताहिन ?" अब बन मन्द्राय छेडेहा दरितन, "(म हिन মাহিট ফল মানিষ্ঠাইলাম।" ' টুরি বধন তার কবিব ছিলে, তথম জামার ভাগরাখিরাছিলে বি ?" "নিল্ডা, আচার্য। আবি জ্যেতের জাশ রাখিরাছিলাব।" "কাল en un unfattfern er mit " mit en an erten Eftit eferen, "affe minite [हराम = "सम्मार करा मान हिर कि ?" "सामि सामनात का खाररत कार करिर"हराम" "মাল বে মানিছ হ, বল।" ভূঠাৰ এক ব্যক্তি উঠিয় প্ৰশংক প্ৰশম করিলেন। THEFT REPT OFFT, 'BIT DESIG AND WHITE AN THE TO THE TO " "मान्तार यह तरान कात्र रार्थााहिनाम।" "बरमान, कावि आक आप और हिन हित रवान दान गारे मारे। जपन हिन दान रहतिहरू मा लहेवा चारिता हिनाय, . afe no or er 'ad a est vertera ettis</p>
+<p>29-5 রুরিয়াছি , আজ ভাবিলাম যদি দোষ করিয়া থাকি, তবে ক্ষমা প্রার্থনা করিব। এই জন্ত দ্বনৈগজ্ঞা ছাবা ভোষাদিগকে সমবেত করিয়াছি। তোমরা বলিডেচ. আমার জন্ত মণালের এই সকল ভাগ বাথিয়া দিয়া ছলে, আমি বিদ্ধ কিছুই পাই নাই। কে এ সকল দ্ধার অপেরবণ করিয়া আহার করিয়াছে, তাহা জ্বানা আবর্জন। মৃণাল অতি তৃচ্ছ বস্তু। তিত মাহারা বিষয়ভোগেচ্ছা পরিহারপূর্বক গুরজ্যা গ্রহণ করিয়াছে. তাহাদের পক্ষে ইঃা অপহরণ কয়াও বড় বিসদশ। ' মহাসত্বের কথা তনিয়া সকলেই একবাব্যে বলিয়া संगितन, "आहा। कि ज्यानेक वाला' छाराया नकरनरे निखास छेविध रहेतना।</p>
+<p>৯ আঞ্চান্নর সর্ক্ষাপেমা বৃহৎ বনস্পতিতে এক দেবতা জন্মগ্রহণ করিয়াচিলেন। তিনি ক্ষরীয় বিয়ান চউতে অবতরণ কবিয়া ওপন্থীদিশের নিকটে উপবেশন করিলেন ।</p>
+<p>លាងដៃវ হলদের ধশ কবিবার বালে সে ডাখ সভা করিতে অসমর্থ হইয়া আলান ভালিয়া পলায়ন ক্রিয়াছিল, সে বনে প্রবেশ ক্রিয়া কথনও কখনও অধিদিগকে বন্দনা করিত। সেও জ্ঞাসিয়া ঐ সময় সেখানে উপস্থিত হইল এবং এবায়ে অবন্ধিতি করিতে লাগিল । এতটা মর্কট সাপ লটহা খেলা করিতে শিথিয়াছিল। সে অহিতণ্ডিকের হত হটতে মক্তিলাত হুরিয়া অব্যণা প্রবেশপর্ষক ঐ আশ্রমে বাস করিত সেও ঐ দিন গুয়িলিগকে প্রণায় করিয়া একান্তে বনিয়া বহিল । শত্রু অবিদিশের পরীলার্থ অন্তখ্যান দেহে তাঁহাদিগের নিকটে রচিলেন। অনস্তর বোধিসত্বের কনিষ্ঠ উপকাঞ্চন কুমার আসন হটতে উথিত ছটয়া বেধিসন্তকে বন্দনা ববিলেন এব অপর সকলের প্রতি বধাযোগা সন্মান দেখাটয়া &lt;লিলেন, "আচাই্য অন্তের কথা বলিতে পারি না আমি নিজের নির্দ্ধোষ্ঠাব প্রতিপদ্ধ করিতে পারি কি ?’ 'নিশ্চর পাব।' তথন উপকাঞ্চন ক্রয়াব ধ্ববিগণের মধ্যে রাড্রাইয় 'আমি যদি মণাল থাইয়া থাকি, তবে আমি যেন এইরূপ এইরূপ হই.' এব বিধ শপথ করিবার উদ্দেশ্যে প্রথম গাথা বলিলেন :---</p>
+<p>১) আছ গো জেত খৰ্ণ ভাৱ্যা হলোংক</p>
+<p>খরাবাবে আর প্রিয় বল্প জ্ঞানে বস</p>
+<p>গ্রী পুত্র ৰাইয়া তোগ বরুদ গে জন</p>
+<p>বে করিল বিচ তব মর্ণাল চরণা #</p>
+<p>হয় ভনিয়া গুয়িবা কালে হাত দ্বিয় বলিলেন ‘মাবিষ আপনি এমন কথা বলিবেন না. আগপনি অতি ভয়ানক শগথ কবিয়াছেন বোধিসম্বও বলিলেন "বৎস, ডোমার লপথ অতি ভীষণ, তুমি নিশ্চয় আধার মৃণাল খাও নাই তুমি তোমাব পর্যাসনে উপবেশন কর।' उनकाकनक्यांत नगवारा देवरिष्ट इटेरन विछीय वाणी देविश प्रहामकरक बमाना कटिरलन এখে শপথ দাখা আঅভচ্চির জ্য থিতীয় গ থা থলিলেন :--- a । शांका 6 हम्बन नड नांडार्थ देशक अन्तर हा रहांक छांड रूज नड नड</p>
+<p>বিষয় ৰামনা ভীৱ থাকে খেন ভার সুগাল হাইল ছিল বে জন চোমার।</p>
+<p>তি'ন উপৰিষ্ট হইলে অপ1 সৰলেও স্ব স্ব মনোভাৰ ব্যক্ত করিবার নিমিত্ত প্রত্যেকে এক একটা গাখা বলিলেন :-- এইটা এখ পরবর্ত্তী পশবর্তনি হুল ভূঠিতে আধীব্যার হইলেও অন্তর্গকে অভিপাপ কায়ণ গ্রিহন্তবতই তোগ করা বার তাহার বিপ্রয়োগে ৩০৫ ছ.খ ঘটে। এই গাধার ব্যবদায়ে নিন্দা করা afeite 1</p>
+<p>জাসক বিষয়জোগে থাকি আজীখন হয় খেন গহবাসে ভাহার মরণ ৷</p>
+<p>সকাৰ লগধ বুদি মিখা৷ ভাব মনে, ডোমাৰাও এ অগতি পাবে সৰ্বব্যাহন</p>
+<p>গ্রমি শপথ করিলে শত্রু ভাবিলেন, 'ভয়ের বারণ নাই , আমি ইহাদের পরীক্ষার নিমিত্ত মণালগুলি অন্তর্হিত করিয়াছিলাম। ইঁহারা কাম্যবস্তুসমুহ বহিনি ক্লিপ্ত দেমাপিওবৎ খণার্চ মনে করিয়া এবং তাহাদের দোষ কীর্ত্তনপূর্বক শগথ করিলেন। কাম্যবস্তুতনি এত নিন্দ্রীয় কেন তাহা জিজ্ঞাস। করিয়া দেখি।’ এই সঙ্গল করিয়া তিনি দশ্যমান দেহ পরিগ্রচ করিয়া যোধসন্তকে বন্দনপর্ব্বক একটা গাথায় প্রশ্ন করিলেন ঃ---</p>
+<p>&gt; । इद्रोइडे क्या (लारक</p>
+<p>ৰাহা পাইবাৰ তৰে.</p>
+<p>(#321 2981 2151</p>
+<p>ইইকার মনে বাবে</p>
+<p>প্ৰিয় মনোচর যাহা</p>
+<p>ভীবলোকে, ভবিগণ,</p>
+<p>ষয় নিন্দা কি কায়ণ।</p>
+<p>চেন কামা বস সব</p>
+<p>র ্যামত চইটী গাথায় এই প্রশ্নের উত্তর দিলেন :---</p>
+<p>১৬। ভার রঙাহাতে ভীহ দলা বাখা পার্ কারপার্পে বন্ধ হয়ে সুগঠি চারার</p>
+<p>कारम स'थ. कारम छन्न, बरद्र कृत्रिवह करत्र कोव छटनांथ, प्रदानांश कठा *</p>
+<p>১৭। পাপে গাপ বছি পার, দেহাতে গাপীর নিক্তা হটবে প্রাবি নরক গন্ধীর।</p>
+<p>कांग्राव &amp; तब लांघ कहि लिदीयन. कांग्रावण अगरतां में करब छरी कम ।</p>
+<p>মহাসম্বের কথা ছানিয়া শক্ষের চিরোম্বেগ জারিন এবং ডিনি আর একটী গাঁথা খলিলেন :---</p>
+<p>১৮। গরীকিতে ধবিষের চরিত কেমন,</p>
+<p>ষণাল তেষোর, থবি, করির হরণ।</p>
+<p>সংহায়ত্বহাছে ভাষা আছিল পভিয়া.</p>
+<p>রেখেরি নিডত স্থানে আমি ভড়াইয়া।</p>
+<p>িল্পাপ বিজ্ঞমতি এই ভাষিগৰ.</p>
+<p>ৰমত তোমাহ এই মণাল প্ৰচৰ।</p>
+<p>ইহা হুনিয়া ব্যোধিসৰ ব'লালন :---</p>
+<p>১৯ । নহি বেরা গট—পাত্র ঠাটা ভাষাসার, নহি যেরা বছু কিংবা লগা হে তোরার</p>
+<p>দি নাধ্যন তবে বল, সহলনগন,</p>
+<p>क्षांस्पन वविश गरिशालन वाजन ?</p>
+<p>শক্র কমাপাইবার জন্ত বি শ গাথা বলিলেন,</p>
+<p>भागांश आवाड पुनि, शिटात शानीत , त्य रहछ आवात এই रहाव मार्थ्यमोड ।</p>
+<p>করেছি, একটা নোব আনি বহাগত , কর কমা , গণ্ডিত না কোধবণ হব ।</p>
+<p>মহানৰ বেৰৱাল শব্ধক নিজে কথা করিয়া ভবিলিগকেও ক্যা করিতে অভবোধ करिशतन :---</p>
+<p>২১। ধৰিয়া অ'ৰ এ নিশি করিশ থাপন, পুতপতি ব'গবের পাইলা কর্ণন।</p>
+<p>धीमत, करवारीन, इस मर्सचल -</p>
+<p>গাইলাৰ অগহত সুণাগ এখন।</p>
+<p>শক্র গবিধিগকে বন্দনা করিয়া দেবলোকে প্রায়ান করিলেন : গবিয়া ধ্যানবিদ্ধি ও ষ্ঠিঅ'সমূহ লাভ কৰিয়া ভ্ৰমলোক প্ৰাপ্ত হইলেন।<sup id="fnref:p222-1"><a class="footnote-ref" href="#fn:p222-1">23</a></sup> শভাৱি এখন নিশ্চর ভগবানের নিকট বর প্রার্থনা করিব।’’ ভগবান বলিলেন ‘বিশাংগে, তথাগতগণ অকিছাত্রৱৰ ( অধীৎ লোকে কি চায়, তাহা ৰথে না জানিলে তাঁহারা বর দেব না)। “এমব্য, আৰি (मंडे जरूल बहु हाँहे, रह खुन्द कांग्रेजवड, रद्शति खनिम्पनीब = "रत, एरत, कि होब।' एक्रारन. कालि का स्ट्रांग्रिय में। कि जिन्द्र गर्भा कर गर्भा के स्ट्रांग कर कि का का का कि का का कि का कि कि का कि कि का sistat catete बाहेरम्म, छोडाविश्वरू छोछा जवा पिव, यादांता श्वीिछ, छोडाविश्वरू शथा तिव, यादांता পারিমার দেবে করিবেন জাঙালিগ’ক ভোজন করাইব, পীডিতদিগকে ঔষধ দিয়, অবিরত যাগ দান कवित अत्रः यात्रकीयत सिक्षणीत्रियं क जानवक पिता" इंगा रानिहा मोखा सिर्छामा कडिराजन "दिनार्थ তমি কি কলের বিকে লক্ষ্য করিয়া তথাগণের নিকট এই আটটা বর আর্থনা করিতের ?” বিশাধা তাঁহার দ্ধিকট আটটা ব্যের জন্দল নিংখনন করিলেন। তথন বাতা বলিলেন, ‘সাধ, থিশাথে, সাধ। তমি বে এই জকলের দিকে লক্ষা হাশিয়া হখাগাওের নিকট আটটা বহু চারিচাছ, ইতা উত্তম sönics । আমি তোমাকে এই সকল হয় দিলাম " অনহয় বিশাখাকে আচটা হয় দিয়া এব তাহায় কণ্ডকাৰ্ণ্যের অভযোগন করিয়া শান্ধা জেন্তবন্দে প্রতিগমন করিলেন।</p>
+<p>শালা বধন পৰ্যায়ামে বাস কৰিলেওলৈন, তথন এক দিন ভিক্তৱা ধন্মসভাৱ বলাবলৈ করিতে কালিলেন, und, wid, साठोगांतिका विगाधा मात्री कडेहाल प्रगयत्वत्र निकटि आहेति यह काल कडिशास्त्रत ( आठा ) হিশাবা কি অপবস্তী ।" এই সমার শাতা উপ ি চটবা উচাচের আলোনাযার বিষয় আনি.জ পারিলের এবং বলিলেন. "ভিত্পণ, কেবল এখন নতে পর্কেও বিশাখা আধার নিকট বর চাত করিয়াছিলেন।" খনখন ভিনি সেই অঠীত কথা থলিতে লাগিলন :--- ।</p>
+<p>পুরাকালে মিথিনার স্রহ্ন'চ নামক এক রাজ্রা ছিলেন। ডিনি পত্র লাভ করিয়া তাহার মাম রাথিয়াছিলেন জরুচি কুমার। বয়:প্রাপ্তির পব জুরুচি কুমাব বিভাশিশা করিবার উদ্ধেন্তে তক্ষশিলায় গমন কবিলেন এবং নগবের ছারদেশত পাস্থশালায় বিশ্রাম করিতে লাগিলেন। ঘটনাক্ষমে বারাণদীরাজপুত্র ব্রহ্বগত্রুমারও দেখানে উপস্থিত চইলেন এবং স্নফচিত্রমার যে ফণকাদনে উপবিষ্ট ছিলন, ডাহাতেই গিয়া বদিলেন। কিয়ং হণ আলা- পের গর তাঁহাদের মধ্যে বন্ধত্ব জন্মিল। তাংগা এক সম্বেষ্ট কোন আচার্য্যের নিকট গেলেন এবং আচার্য্যভাগ † প্রধানপক্ষক বিভাগী চইলেন। তাঁহারা অভিরে সর্ববিভাগ পার- দর্শিতা লাভ করিলেন এবং আচার্ব্যের অন্তমতি লইয়া গৃহাভিমুথে যাত্রা করিলেন। তাঁহারা বিষয়ন্দ এক পলে গমন করিলেন, পরে যেখানে উপস্থিত চইলেন সেখানে পথ চুই- खारग दिखक हरेंग्रे जाँहारमत हरे बरानव वाक्याजिम्राथ नियाछिन। जाँहांत्रा ये ज्ञातन माजारेग्रा পরম্পরকে আলিঙ্গন করিলেন এবং খাহাতে তাঁহান্দের মিত্রতা চিরস্তাহী হয়, সে জন্ত অসীকার করিলেন, 'ধনি আমাব পুত্র ও ডোমার বন্তা জন্মে, অধবা আমার কতা এবং তৌমার পত্র হারে, তবে আমরা তাহাদিগকে পরম্পর পরিণয়স্তরে বন্ধ করিব।*</p>
+<p>রামকুমারম্বর ধর্থাকালে রাজপথ পাইলেন। স্বরুচি মহারাজের এক পশ্র জন্মিল , ওঁচার ‘হঞ্চি হুমার’ এই নাম রাধা হইল। মহারাজ এঞ্চন্ডের জন্মিল এক বক্তা, তাগার নাম হইল স্বমেধা। স্বস্নচিত্রমার বয়:গ্রাপ্তির পর ডক্ষশিলার গিয়া বিদ্যাশিকা করিলেন এবং রাজ- ধানীতে ফিরিয়া আসিলেন। স্রক্ষচি মহারাজ গুত্রব্বে ধৌবরাজ্যে অভিষিক্ত করিবার হৈছা করিগা ভাবিলেন, ‘আমার বন্ধু বারাণসীরাজের নাবি একটা কল্পা আছে; তাহাকেই</p>
+<p>ব্থিতে হইবে উপচৌবন সহ বৃতিপন্থ আমাতা প্রেরণ করিলেম। ট'রাদের গৌচিরার পর্কেট রারাগমীরায় ucri ofiria चग्रभारियोव् विखाना कडिलाम. 'टाम. जीत्नारका शत्क नर्सालका चारिक ছাৰ ঘটে বিবে ?" মহিৰী উত্তর দিলেন, "আর্থাপুত্র, দপত্রীবেশ্বেষ্ট নারীজাতির পক্ষে गर्साालका पश्चिक इरायेत्र कार्थ्य ।" "यदि जाहारे देव, जतव चारत्ता त्वरीत्क छ अहे महाइर्थ হইডে আগ করিতে ম্ইবে। সে আনাদের একনাত্র করা। যে কেবল রম্যোকেই বিবাহ করিবে এবং পতাষ্ঠত গাঁহণ করিবে না। তাহাতেই মানবা কর্যা দান করিব।"</p>
+<p>জন্তঃপৰ মিথিনাৰ অধান্তোবা বাহাগনীতে উপনীত হইবা স্তম্বোৰ সঙ্গে স্কুচি কমাৰের विवार-शाराव छेथाभन कतितन्त । बादागमीदांघ वलितन, "च्छार्था। गर्रवारे कण गणा- माम खरित हरिना चामात रजन जिटहे श्रीत्रका दरिनामि रहे. दिव चामाद हेका माडे যে ইচাকে মধ্যবরোধের মধ্যে নিশ্বেপ বরি। থিনি কেবণ ইথাকে বিবাহ করিয়াই সম্বষ্ট পাকিবেন, তাঁহাকেই জানি এই কন্তা সন্তাৰান কৰিব।"</p>
+<p>মলালোগে চিভিনাৰ গিতা বাজাতে এই তথা চানাইলেন। বিদ্ধ মিথিলাৰ বাজা ইহা छनिद्रा चन्द्रहे इहेरलन् । डिलि बलिरनन्, "यादांत यह द'का विश्वान, विश्वित्रा मगवी नथ- राजनदाशिमी धरः मिदिला हात्मात शत्रिंव डिलटग्राजनदाशिमो : धक्रग दात्मात्र অধীপন্থের নামকল্লে যোডশ সংগ্র ভার্য্যা না থাবিলে চলিবে কেন ?"</p>
+<p>বিশ্ব স্বস্নতি কুমার স্বন্দেধার ভ্রপনাবধ্যের কথা গুনিয়াছিলেন এবং কেবল চনিয়াই তাঁহার প্রতি আসরু হইয়াছিলেন। তিনি মাতাপিডাকে বণিরা গাঁঠাইলেন. "আমি কেবল স্তমধাকে বিবাহ করিয়াই সহাই থাকিব, আমার বহু গন্ধীর প্রায়াদন নাই। আপনারা রমেধাকেই আনমন কজন।" রাজা ও রাজনহিনী পুরের ইড্ডার বাধা দিলেন না। তাঁহারা &lt;ছ মণিমুক্তা উপহার দিয়া এবং ২ছ অহুচর গাঠাইয়া অমেখাকে মিধিলার আনাইলেন. তাহাতে ভুমারের অগ্রমহিনী বরিলেন এব এক সঙ্গে উভয়ের অভিষেত-ক্রিয় সম্পাদন হুবিলেন ।</p>
+<p>অতংগর ক্রমার ত্রকচিমহারাজ এই নাম ধারণপর্ব্যক মধাধর্ম রাজহ করিলেন। অয়েখার সচরাসে তিনি পর্যস্তার কাল যাগন করিতে আগিলেন। কিছ রমেরা দশসংজ বংসর রাজভবনে অব্যিতি করিবাও প্রম্ব বা বল্পা লাভ করিসন না। ইয়াতে মগরবাসীরা বিচলিত হইয়া রাজায়ণে সমবেত হইল এবং আপনাসের মন্দ্রের জনেইল। রাজা জিন্তাসা বরিলেন, "ব্যাগার বি ?" নাণারিকেরা থলির, "এরারাজ, আপ্রার আর (कान (गांव मारे : किन्न जांगनांव गुंध नाहे (८, २१९ इक्ष) कोंदा। जारतांड अवने याद गरी : दिश्व बांबदल नामकहा लाखन मध्य डांग्री शब्द डेंडिट । कर्ण्ड रह रही हहा ৰমন : তাহাদের মধ্যে কোন না কোন প্ৰাৰ্থই পত্ৰ লাভ কলিকে ? আজা বলিকে, "उप्रभेग, ट्यामदा थ कि कथा बेलिएक र माहि महाका दार बहिद ना, की दालम বরিয়া অনেধাকে আনিয়াছি, এবন আরি জিলেই রাইতে পরিব লা আন भडीत थातावन नारे ।" वांबा बहेवर काग्रहान करित नहतित्वत च र रा मेरे হু বিল ।</p>
+<p>इरम्स थरे इंडाब बालिट गरिंडा वर्षस्टन, अब, न्द्रान्व सक्रमें গ্রহণ করিতেছেন না, কিন্তু আমিই তাঁহার মন্ত্র বহুগন্ধী আনম্বন করিতেচি ,' এট সংগ্র ক্রিয়া ডিনি যগপৎ ব্যক্তার মান্ডস্থান ও পত্নীস্থান অধিকার করিলেন এবং সহস্র ক্ষতিয়বন্তা. সমস্র আমাতা কলা, সহল গৃহপতি কলা এবং সহল সর্ববিধ নর্ত্তকীকলা, সর্বহুদ্ধ চতংসহল কলা আনহন করিলেন ( এবং রাজার সহিত ই হাদের বিবাহ দিলেন। ) ই হারাও দশসহয রংসর রায়ান্যপরে বাস বঙিলেন, কিন্তু কেহই পুত্র বা কর্তালাভ করিলেন না। ইংার পদ টক্ষে উপায়ে হুমেধা প্ৰতিবাবে চতঃসহস্ৰ কৰা আনাইয়া আৰও তিন বাব বাজাকে দ্বান স্বায়ালন কিন্তু ই হালের মধ্যেও কাহারিও পদ্র বা কর্তা জারিল না।</p>
+<p>অসমধা উক্তরশে রাজাকে যোড়শ নহল রম্বী দিয়াছিলেন , এবং একে একে চল্লিশ চালার খৎসর কাটিয়া গিয়াছিল— কেবল স্থলেধাকে লারা রাজা যে এখা হাজার বৎসর গুর ধ্য এরিহাছিলেন, তাহা ধৰিলে ত পঞ্চাৰ হাজার বৎসরই থলা যায়। রাজা ৫ত কাল ছপলক থাকার নাগবিকের। আবার সমবেত চটরা অপেনারের অসমোধ বিজ্ঞাপন ভবিন। হাজা ব্যাপার কি ভিজাসা করিলে তাগারা বলিল, ‘‘মহার জ, আগনি ব্যণীধিগতে পদ্র প্রার্থনা জনিকে আকা দিন।"</p>
+<p>রাজা খলিলেন, “বেশ, তাহারই ব্যবহা বরিতেচি।” অনস্তর তিনি রাজীদিগকে পত্র প্রার্থনা করিতে বলিলেন । তদবধি দ্বাজীরা গুরুকাযনার নানা দেবতার নিকট প্রার্থনা করিতে লাগিলেন, নানা এডের অমুষ্ঠানে নির্ভ ফইলেন । কিন্তু কেচ্ট পুত্রবর্তী হইলেন না। তথন রাজা লমেধাকে বলিলেন, "ভত্তে, ত'ষ দেবতাগণের নিকট পুত্র গ্রার্থনা কর।" জ্বেধা "যে আজ্ঞা" বলিয়া পঞ্চদ্দীয় দিন অষ্টাল + পোষধ গ্রহণপূর্বক জীগর্ভে প্রবেখ করিলেন এব' সেখানে তৎকালোচিত আসনে উপবিষ্ট হইয়া শীল চিন্তা করিতে লাগিলেন। অন্তান্ত রাণীরা কেহ ছাগবলি কেহ যা গোবলি দিয়ার জন্ত 🕂 উদ্যানে গমন করিলেন । স্রমেধার শীলতেকে শক্রভযন বন্দিগত হইল । শক্ত চিন্তা করিচা দেখিলেন, স্থামধা পত্র প্রার্থনা করিতেছেন। তিনি ছির করিলেন, 'হমেধাকে পুত্র দিতে হইবে, বিস্ত ভাঁহাকে যে 🖉 পুঁল দিলে চলিবে না।' তাঁহার উপযুক্ত পুশ্র কোধার পাওয়া যায়, ইহা অগ্রসন্ধান করিয়া শক্ত নলকার বেবপুত্রকৈ দেখিতে পাইলেন। এই পুগাত্ম কোন প্রকলিয়ে বারাগসীতে বাস করিডেন। একদা বীজবপনকালে কেত্রে যাইবার সময়ে ভিনি কোন প্রত্যোষ্বয়ন্দে দেখিয়া দাস ও ভূত্যদিগকে বপনের জন্স পাঠাইয়াছিলেন, নিজে প্রতি মন পর্যক প্রত্যেকবন্ধকে গৃহে লইয়া গিয়াছিলেন, এবং তাঁহাকে ভোজন করাইয়া পুনর্বার গলাতীয়ে আনমন করিয়াছিলেন। সেখানে তনিও তাহার গুত্র একটা পর্ণশালা নির্মাণ করিয়াছিলেন। উৎার ভিত্তি প্রস্তুত ইইয়াছিল উদুম্বরণাষ্ঠ দারা এবং বৃতি প্রস্তুত হইয়াছিল মল ধারা । তিনি উহাতে একটী ধার যোগ করিয়া দিয়াছিলেন এবং চহু মণের অন্ত একটা পথ প্রস্তুত ক'রহাছিলেন। ডিনি প্রত্যেকবৃদ্ধকে এই পর্ণশাপায় ডিন মান রাখিয়া বর্ষাস্কে বিদ্যায়ের সময়ে পিতাপুত্রে মিলিত হইয়া ত্রিচীবর দ্বারা তাঁহার দেহ আঞ্চানিত করিয়াছিলেন। এই রপে ওঁহোৱা ঐ পর্ণশালায় একে একে সাত জন প্রত্যে ৰবছের সেবা করিয়া তাঁচানিগকে</p>
+<p>, অর্থাৎ তিনি জট্টীণ গ্রহণ করিলেন। সাধারণের গক্ষে প্রকালরহণের বিধি আছে। প্রধন্ন খণ্ডেছ ২ছ পুঠেৰ পাৰটীকা জ্ঞাইব্য।</p>
+<p>া পুৰাবালে মজাৰ্থ গো বলি দিবাৰত প্ৰবা ছিল। ত্রিচীবর দান করিবাচিলেন। আবার বের কের বলেন বে. পিতাপুর, উচতেই নলভার ছিলেন এব “গাভীৱে বেগু সংগ্রহ করিবার ঝালে এক প্রধ্যেকবছকে দেখিতে পাইচা ঐ হপে তাঁহার সেখা করিয়াছিলেন। দেহত্যাগের পর তাঁহারা উভয়েই ত্রয়স্ত্রিশ ভবনে মন্মান্তর কাভপূর্ণন বট বামপূর্ণে অন্তলোম-প্রশিলোমক্লমে লেবৈশ্বমা তোগ করিয়া বিচরণ कडिराउडिर्णन । * डांशांगत देखा हिन रव. काम्प्यार्थ (प्रदेशीना म्यार्थानयत छांहाता देखेल्य ধেবলোকে জন্মগ্রহণ করিবেন। শক্র দেখিলেন ওঁচাদের এক জন উন্নবঙালে দেখাগন হইবেন। তিনি ঐ দেবতার বিমানছারে উপস্থিত চটলেন . দেবতা প্রাগর চটরা উচ্চাতে নমন্বার করিবেন। শুক্ত উঁচাকে খলিশেন, "মারিব, আপনাকে এখন মন্দ্রালোকে হাইকে हहेरव।" हेरा च निहा थे स्वरूत दलितन, "प्रशंहाल, म्रहगुलांक थ उ ग्राह ४ व्यथवित. যাগাহা দেখানে থাকে, তাহারা খানারি পুর্বকর্ম ভুরিয়া দেবলোকপ্রাণ্ডির আবাজ্ঞা করে. আহি সেখানে গিয়া কি করিব ?” খুদ্র বলিলেন, “মারিষ যে এখব্য কেবল দেবলোকেট দোগ ভয়া হাছ, আপত্রি মত্যলোকেও জানা ভোগ ভয়িকের , আপনি পঞ্চ'বংশতি যোলন উচ্চ ররমর প্রাসাদে বাদ করিবেন , আগনি আমার প্রাণাবে দণ্মতি দিন " এই কথায় দেবপুদ্র সন্থত ভটলের ।</p>
+<p>দেবপুশ্ৰের অস্বীকার বাভ করিয়া শরু গবিবেশ ধারণপুন্দক রাজার উত্তানে প্রবেশ ফরিলেন এব এ সলা রণীর উপরিত্ত আকাশে চহামণ করিতে করিতে পামপ্রকাশ कविरातम । हिसि वन्ति काशित्तन, "काशांद मेलवत + जिव म तक मेलवत अहब कविरत !" हेटा चनित्रा थे प्रमीशन, "उमा, आमांव मिन, आमांव हिन, चनिहा खरुमान नृदय हछ উड्डानम করিলেন। তখন শক্র দিন্দাসা করিলেন, ‘ থাঁহারা দ্বীনবতী, আমি কেবল তাঁহারিগকে পুদ্র দান করি, তোমাদের কাহার কি শীল, কাহার কি আচার, তাহা আমায় বন।’ এই তথাৰ স্বান্তীয়া তথপণাথ সেই সহয় হস্ত খবনত করিপেন, এবং শত্রুকে বলিলেন "যদি কোন দীলবতীকে বহু দিতে চান, তবে অনেশার নিকটে যাব।" শক আকাশপথেই প্রমনপক্ষক স্থামধার শহনগতের রাতায়নের নিকটে উপন্থিত হইলেন। দান দানীয়া গিয়/ হামধাকে জানাইল, "চন্তন, ছেবি, ছেখিবেন গিরা, এক দেবচন্দ্র 'তো"ালিগকে পুদ্রবর দিতে আসিয়াছি,' বার বার এই কথা বলিতে বলিতে আফাশ পথে বিচরণ করিয় এখন আপনার বাতারনের নিকট উগস্থিত হই রাছেন।" এই কথা শুনিয়া হমেধা গেখানে মগ্ৰমায়োহে পমন করিলেন এবং বাতাহন উদ্ঘটনপূর্বাক জিজানা করিলেন, "তনন্ত, আগনি गठारे कि नीगवजी नांतीक ग्रेम्चवत प्रिवन ?" मेक बलिलन, 'हा, आमि मिर !" “তবে আমাকে এ বরটা দিন।” “বল দেখি. ভোমার শীশ কি কি ? খৰি দে গুলি আমার গ্রীচিত্তনক হয়, তবে ডোমাকে প্রত্রবন্থ দান করিব।”</p>
+<p>শক্রে কথা তনিয়া হুমেধা উত্তর দিলেন ‘‘তবে অবণ কল্পন’’ ইয়া বলিয়া তিনি নিমলিখিত পনবুটী গাখায় নিজের শীলগুণের গরিচয় দিলেন :---</p>
+<p>&gt;। মর্মাথে মহিনী করি আনিলেন হকতি আঁশার:</p>
+<p>হাপির অবস্তবন arungi Sinia (Range<sup id="fnref:p226-1"><a class="footnote-ref" href="#fn:p226-1">24</a></sup> ) বিয়েন্ডের পরি ভিনি.</p>
+<p>हेला ता होते शकि</p>
+<p>অপ্রদার ভাব মনে ময</p>
+<p>মনে, থাকেঃ ইণ্ডৈছে কৰাৰ,</p>
+<p>সমকে, গরোক, কালে,</p>
+<p>সঙা বুলি, বিপ্লবন</p>
+<p>কেন কথা না হয় পাৰণ।</p>
+<p>চট যেন প্ৰত্যে জননী - - সমা সলি বলি আমি</p>
+<p>রিখা যদি বলি, পিত</p>
+<p>চৰ্ণ হোৰ পত্ৰধা এখনি<sup id="fnref:p227-1"><a class="footnote-ref" href="#fn:p227-1">25</a></sup> যলতঃ এইরপ শত কি সংস্থ গগো ছারাও ত্রমেধার গুণরাশির পরিমাণ পাওরা ধরেশালক তিনি মখন কেবল পনবটী গাখায় আত্মন্তণ বর্ণন করিতে লাগিলেন, তথন শব্রু নিষ্ণের कदभीव पछ वह दिशव शांदित्तल छांहारक दांश हिलान ना । चनवद छिनि दलिसन. “তোমার গুণগুলি অহত ও অপ্রমের”। তিনি স্রমেধার প্রশংসা করিয়া দুইটা রাধা र नामन :----</p>
+<p>১৬। বশদিনি রাদ্রপ্রি,</p>
+<p>নিজমুখে করিলে কার্ত্তন</p>
+<p>IN 348 1501.</p>
+<p>।গণই তথ চরিত্রভখণ।</p>
+<p>বিশুদ্বক্ষিয়কলোমৰ</p>
+<p>১৭১ পার এক ভগরান</p>
+<p>चरित्र करियो लाग अनेकांव गुर्भ हत्व छन्।</p>
+<p>शांशित्व विराह दांसा वर्षांवर्ष क्रमा cuture.</p>
+<p>গাইংৰ 'এলোকে, ছাত্ৰ, জীৰ্নিবাৰ্যা সৰলে জাহায় ৷ পর্কের কথা মনিয়া স্নমেধা অপার আনন্দ লাভ করিলেন এবং ঘটটী গাঁধার তাঁচার প্রবিচয় জিজাসা করিলেন :---</p>
+<p>১৮। কে তমি মতি গ্রহণ সংঘতি বির তথ</p>
+<p>ধনি-গড়ায় হ কলেন্য.</p>
+<p>115 244 214</p>
+<p>তৰিকে আবাৰ হন.</p>
+<p>শনি তথা চইল অৱর।</p>
+<p>381 (842) fo ca. 47. 47 2'18 des cest ?</p>
+<p>किरवा बक्तिशांस उरणांश्व १</p>
+<p>স্বে তরি বন বিদ্যা ern fam vifere</p>
+<p>মর হোর প্রান্ত পঞ্চন। শঞ্জ চয়টা পাথাৰ আযাগরিচয় ছিলেন :---</p>
+<p>২০। স্বর্ণ্য প্রানাবে হবে</p>
+<p>ममरबा शब्दत्तन</p>
+<p>কাৰ ব'ৰ মাজৰ জৰ্মন, rminia farth wife Sufes dit. um.</p>
+<p>সেই শহ সংবর্গাচন। +</p>
+<p>আচারে সমস্ত গ্রহা, বৃদ্ধিনতী, পশিরতা,</p>
+<p>দীৱৰচী ৰচ আছে নায়ী,</p>
+<p>NOT CHARTER</p>
+<p>(गरंद मन्द्र) प्राईसहर.</p>
+<p>মাত্ৰী ভাষা, ইয়া বা বিচাৰি, be Por article tee</p>
+<p>হৰ সহা দেবপণ</p>
+<p>সচরিত্রকাল গুরি পার</p>
+<p>মৰ্ত্ৰা হয়ে অসমেয়</p>
+<p>ধরপন, প্রারপুত্রি,</p>
+<p>এই সহা গৰিন্দ্ৰ নিশ্চয়।</p>
+<p>२०। देश उन डोववला</p>
+<p>स्टाइ अ बजीबांट्य</p>
+<p>পূৰ্বান্দিত ভুৰান্দ্ৰৰ থলে,</p>
+<p>मर्थ कांश्रमांत रेज अन्द हा जीइते हर.</p>
+<p>বে কেবল পর্বা পুণাবলে। বৌৎমতে 'দতললোচন' পদের অর্থ, থিনি মূগপৎ সহত অর্থ বা হিম্ব বেধিতে বা বুর্বিতে পারেন;</p>
+<p>.अतिर ३ क गण्डत श्वर्रक्तब</p>
+<p>গেমান্ডাৰ বন্ধ পৰা</p>
+<p>ইচলোৰে স্বীর্ত্নি লাভ,</p>
+<p>চাৰ যৰে এ প্লেচ পছল।</p>
+<p>হও স্বথী, এইরুপে</p>
+<p>২৫। নিয়ত স্থামাৰ, তমি</p>
+<p>ধৰ্মপথে কৰি বিচরণ</p>
+<p>গাইন অগার জীতি.</p>
+<p>পেশিবা দোষাৰ আৰু</p>
+<p>অন্থ আয়ি চাইর এগন।</p>
+<p>"দেবলোকে আমায় এখন অনেক কাজ করিতে । ইবে , সেই জন্স ঘাইতেছি । তুমি অপমত চটযা চলিবে. ' অমেধাকে এই উপদেশ দিয়া শাব্র প্রথান ক্রিলেম। নলকার দেব প্রতাহকালে দেবদেহ ত্যাগ কাঃরা হুমেধাঃ গভে ভন্মান্তব গ্রহণ করিলেন। ইহা বরিতে পারিহা স্রয়েধা রাজ কে জানাইলেন । রাজা গর্ডরক্ষার্থ সংহারসমূহ যথারীতি সম্পাদন করিলেন। সশম মানে হুমেধা একটা পুগ্র প্রাপব করিলেন, এ পুল্লের নাম হইল মহা প্রণান। বিদেন ও বারাগদী উভয় রাজোর শ্বিবাসীরাট, 'প্রাভ আমরা আপনার প্রজের বহু চথেব মনা আনিয়াছি" বলিয়া প্রয্যেক রাষাপণে এক একটা কার্বাপণ নিষ্পে করিতে লাগিল. ইচাতে সেখানে এক প্রকাণ্ড কার্ধাপণপুঞ্জ হইল। ব্রান্ধ উহা গ্রহণ করিতে চাহিলেন না, চিত্র প্রভাবা উগা প্রতিগ্রহণ কবিগ না. 'মহায়াজ, আপনার পর্র যখন বভ হটবেন, তখন এট গনে জাঁচার শিক্ষাবিধানের বাছ নির্ম্বাহ চুইবে.” হলা বলিয়া চলিয়া গেল।</p>
+<p>বাৰতমাৱ মহায়তে ৰচিত চহতে লাগিলেন এবং বহুপ্ৰাপ্তিৰ পৰু অৰ্থাৎ যোড়শবৰ্ষ ষয়সেই সক্ষ্যিয়ায় পাবলপিঁডা লাভ করিলেন। পুরের বয়জেম দেখিয়া রাজা অমেধাকে प्रसिद्धनन, "(प्रवि, আমাঃ পুদ্রের রাজ্যাভিয়েক কালে ভাহার বাসের লক্ত একটা রমণীর প্রাসাদ নিৰ্মাণ কথাটাৰ, সেখানেট ডাচাৰ অভিযেক চৰীৰে।" অমেধা এট প্ৰস্তাব অভযোগন তরিলেন। তথন হাজা বাস্তবিভাচার্যাদিগকে ডাক্ষাইয়া আবেশ দিলেন, "বাপ সকল, একজন বর্মকী লইয়া ৷ আমার বাসভবনের অবিদরে আমাছের প্রচের জন্ত একটা প্রানাদ নির্মাণ কর , আমি তাহাকে রাজ্যে অভিযিক্ত কারব। ' ভাঁহারা 'বে আজ্ঞা' বলিয়া প্রাসাদ- নির্ম্বাণের ভন্ত কোন ভয়ি প্রশন্ত, তাহা দেখিতে লাগিলেন। সেই সময়ে শক্ষের আসন উত্ত হইন। ইহার কারণ বরিয়া শত্রু বিখকগাকে সংঘাধন করিয়া বলিলেন, "যাও, বৎস, মহাপ্রণাদের জন্স দৈর্ঘো ও বিস্তাবে অর্জনোজন পরিমিত্ত এবং পঞ্চবিংশতি যোজন উচ্চ এক রত্মন প্রাণাদ নির্মাণ কর। ' বিশ্ববর্ণা বর্ষকীর বেশে বর্ষকীদিগের নিকটে উপস্থিত হইয়া বলিলেন, “ভোষহা প্রাতহাশ সমাপন করিয়া আইন।” ওররপে ডাহাদিগকে পেথান হইতে পাঠাইয়া ডিনি দওয়ারা ভয়িতে আঘাত করিলেন, অর্থন উল্লপ্রকার সপ্ত ভয়িক প্রাসাদ উথিত হইন।</p>
+<p>মহাপ্রণাদের প্রাসাদ-প্রবেশোৎসব, রাজচ্ছত্র গ্রহণোৎসব এবং পবিণয়োৎসব, এই তিন উৎসব একসঙ্গেই সম্পাদিত হইল। উৎসব ক্ষেত্রে উভয় রাজ্যেরই অধিবাসীরা সমবেত হইয়া সগুবধকাল আমোদপ্রযোগে অভিবাহিত করিল , তথাপি স্থক্ষ6ি তাহাদিগকে বিদার দিলেন না। তাহাদের বস্নাভরণ, খাদ্য ভোজ্য ইত্যাদি সমন্তই রাজসংদার হুইতে প্রদন্ত</p>
+<p>এখানে বর্ছকী' শব্দে বোধ য়য় এখান ছণ্ঠিকে বুরাইতেছে। ग्रही है। दि काइन विष्ठांमां कडिरन ठाहाता बल्नि, ‘‘महाबाज, डेरमरव रुग्न थानिहा धारहा সপ্তবংসর অতিবাহিত করিলাম, করে এ উৎদবের অবসার হটবে ৫লন ।" তাজা উত্তর मिलन. "बान मदम. এटकालाइ न्दश धक्वाइल खानांद गाख माथ शत्र प्रांत नाहे। থখন তিনি হাসিখেন, তখন তোম্বা খ খ গহে প্রতিগমন করিবে।"</p>
+<p>তখন বহু লোকে ভেরী বাগন খারা নটলিগকে সময়েত করিল। সংস্র স্থার নট আসিল, তাহাগ সাতনী দলে বিভক্ত হইয়া নৃত্য করিতে লাশিন, কিন্তু হোহাকে হাসাইতে পারিশ না। মহাপ্রণার পর্বজন্ম দিব্য নটলিশের নতা বেবিগাছিলেন , জাছেট हैशामत मुखा औरांत मताक रहेन मा। जनवत छट्टवर्ग ७ भा वृदर्ग नामक इटेवन जनितून মট খলিল. "আমহা রাজাকে হাবাইব।" ভণ্ডবর্ণ র জগরে অতুলন্মক এক বিশিষ্ট আদ্রহণ উৎপাদন পর্বাক প্রত্রগুটিকা নিক্ষেণ করিবা তাহার পাধার সংলগ্ন করিল এবং ঐ राख व्यरम्थन करियां वाडलांड राज व्यासारंग करित । वाउमाइ माकि देवजराव रक्ष। বৈশ্রবদের দাসেরা ভগুন্দের অবপ্রত্যাক ছেবনগুর্বান নিলেপ করিল, অন্ত নটেরা ঐ সমত ধ্থাতানে সাজাইয়া সেগুলির উপর জন ছিচাইয়া দিল, অমনি ভগুৰণ পুশাৰাস পরিধান পরিয়ে এবং পুলাজ্যানে বেং ভাষ্টত বরিয়া নৃত্য বিত্তে করিতে উরিতে ইইবা ।মহাপ্রণাদ এই কাও দেখিরাও হাসিলেন না। গাওুকর্ণ রাঘাবধে কাঠের চিতা প্রস্তুত করাইল এবং অন্তত্তরিগের সহিত সেই অগিতে প্রবেশ বরিন। ধংন অগ্নি নির্বাপিত হইন, তংব লোকে ভহুৱাশির উপঃ জন ছিটাইয়া দিল। অমনি পাগুহুৰ্ণও পুপ্ৰময় অন্তর্জাস ও বহির্ফাস পরিধান করিয়া নত্য করিতে করিতে উথিত চইব। কিন্তু ইহাতেও রাছার মুথে হাজ দেখা দিল মা। লোকে খখন বিচুতেই মহাপ্রণালকে হালাইতে পারিলনা, তখন তাহারা মসভই হটল। ইয়া দেখিয়া শক্ত এক দেবনলৈ বলিদেন, ‘‘বাও, বাগ, মহাপ্রণাসক হাস্টেরা মাইস।”</p>
+<p>(मदन्डे चान्द्रिश राष्ट्राव्रत कावाल करविशि वहिलन थरा उलाईरन • स्वाहेल्म । छाहार এक चानि हत्र. এक चानि भाव, এक्डी हरू अ बक्डी वन्न नुटा कहिएए, इनिए उ म्लूसन कडिरिड मागिन, चरनिडे चन्द्रधान्छनि सिन्डा ब्राइग। देश मिगा महा- ধানার ঈবং হার্যা করিবেন। উপস্থিত অন্ত সমস্ত দেশক বিস্ত অবিহত হাজ করিতেলাগিল, তাহারা কিছুতেই হাজ প্রবর্ণ করিতে গারিল না। হান্যপ্রভাবে তাহারা উমন্তৰৎ হইল , তাহাদের হাত পা শিশিশ হইল, তাহারা রাজাঙ্গণে পড়াগাড় দিতে লাগিল। এইহুপে তখন উৎসবের অবসান হইল।</p>
+<p>এ আৰাংরিকার অবনিষ্ট আল.</p>
+<p>' এলার মারক ছিলেন ভূপতি.এলানার ঘাঁহার জব্ব নিস্নিচ,'' ইত্যাবি</p>
+<p>महालगात साउटक १२७९ वर्षिट इट्रेबाइन डाना यहालगान मनानि मुग्रायहानमूर्गक আহ্বান পূর্ণ হইলে দেবলোকে গমন করিয় হিলেন।</p>
+<p>* 4* 4 418 781-11:15 4218 4644 1'8-4* 118 4* ". 4* 114 2214 151 म.स. भगराई दिन्डन बराज ।</p>
+<p>। •র্বরণৰ করিয়া শান্তা বলিলেন, 'ভিস্থণ বিশ্বগা পুর্ব্বেও এটরণে আমার নিষ্ট বর লাভ · fattfstera i"</p>
+<p>।।হেলেন।সংবর্গন— এখন ভয়জিৎ ছিলেন বহারগাঁদ , বিশাব্য ছিলেন ব্যবেগা দেবী : আনন্দ চিলেন বিগকর্ণা এবং আমি চিলাব গত ৷ 1</p>
+<p>০১০– পাৰ্থণসহা-জাতক * ালাবা বেডবংন ব্যায়তিকালে প্ৰপত গোষ্যীকে লগ্য করিয়া এই কথা বলিংছিলেন। [শ্বার কেউবংশ ক্রেয়তমন্দ্র বেংমত বেগেমের পার তারহা বাব ব্রিয়িটেবনি করে পারগ করেচনা চতুংহেবার বাবিগণর নথা আপজত কুর্জনিক বিগরি ইংইর রোইটিরে বচ্রিবিরেকরি যুটপার করিব বেখিলেন, “জ্জ, উপাসকবিরে কথা ব্যৱস্থা ব্যবস্থা করে কর তাবালা তথ্য ব্যবহাৰ হ'ব বা বা বা বা বা বাবেলা বাব ব্যবহাৰ বিশ্ব হয় বা হাইছে। বো বা বা বা বা বা বা বা বা বা বা বা বা বা गुरारगाच्छारणम् इग्वनाग् जनाः जनाग् गण्याः गण्याः वन् र्वतम् कार्यम् कार्यम् वन् विद्युत् म्य</p>
+<p>পরাকালে মগধ প্রভুতি ডিনটা রাজ্যের সাধারণ দীমার একটা বন চিল। বোধিসন্ত মগদের এক আহা ত্রান্দণকলে জন্মগ্রহণ প্রদ্ধিক বয়: প্রাপ্তির পর বিষয়বাসনা ত্যাগ ভবিয়াছিলেম এবং নিজমণানন্তর সেই খনে গিয়া আশ্রম নিম্মাণপ্রধাক বাস করিতেছিলেন। জাঁচাৰ আপ্ৰায়ের অদুরে কোন বেগগুলে এক কলোত তাগার ভাষাসৈত বাস করিত, কোন রহ্যাকে একটা সর্প, কোন গুলের ভিতর একটা শগাল এবং অগর কোন গুলের ভিতর একটা ভলুক থাকিত। এই প্রাণিচতুটয় সময়ে ব কমিব নিবটে গিয়া ধর্মকথা জনিক ।</p>
+<p>এক দিন কপোন্ড ভাষার ভাষ্যাকে গইয়া আহারাবেধণের অস্ত কুলার হইতে বাহির চটল। কপোতী কপোতের পশ্চাতে যাইডেছিল। এবটা ঞ্চেন তাহাকে ধরিবা লইবা পনাবন করিল। তাহার আর্তনান তনিয়া কপোত মুখ ফিরাইল এবং দেখিল তেন তাহাকে লইয়া মাইতেছে। ৰুগোড়ী আর্ত্তনাদ করিতে লাগিল, প্রেন সেই অধন্ত'ডেট ছাচাকে মারিয়া উদ্বয়ত করিল। তাহার বিরহে কপোত কামানবে ধন্ধ হইতে লাগিল। সে তখন 5 ছা করিল, 'এই কামরিপু নামাকে বডই যহণ। দিতেছে, এখন ইয়াকে লমন না করি। আনব চাঁতে যাইব না।’ অনস্তর দে চবা বন্ধ করিয়া তাপসের নিবটে গেল এবং কাম্যমনার্থ পোষধ গ্রহণ করিয়া এক পালে অটার, ব্রচিল।</p>
+<p>সপঁও খাছান্দ্ৰখনে যাইবার ৰস্ত ঐ দিন তাহার বগ্রীক চইতে বাহির চইয়া কোন প্রত্যস্ত গ্রামে গোচারণ-ক্ষেত্রে খাবার খুঁদ্বিতে লাগিল। এ সমরে গ্রামভোজকের এক সন্ধালহন্দর ও সর্বাখেতবর্ণ ব্রহ ঘাস খাইয়া একটা বন্দীকের মূলে জাতুর উপর ভর দিয়া শঙ্গবা মৃৎখনন-ক্রীড়া করিচেছিল। ১পা গ্রন্থজার পারেব শব্বে ভীত ৰইয়া এ বন্দীকে প্রবেশ করিবার জন্ত ছটিয়াছিল; সে বন্ধীকের মলে উপন্থিত হইলে<sup id="fnref:p231-1"><a class="footnote-ref" href="#fn:p231-1">26</a></sup><sup id="fnref:p231-2"><a class="footnote-ref" href="#fn:p231-2">27</a></sup> সকলে এক সঙ্গে সেখানে উপস্থিত হইল, বান্দিতে লা'ণল, গন্ধমালাদি ৰাৱা ভাষাব मराप्र शका कतिन এवः देहा अवठी शार्ख शूटिया ठनिया (शन। छार'ता आयान कतिल সর্প ৰত্নীক হইতে বাহির হইয়া ভাবিল, ‘আ’ন কোখবলে ইহার প্রাণহানি করিবা रह'नांदर्द्ध (गांदगन्न के प्रे के प्रे के प्रे के प्रे के प्रे के प्रे के प्रे के प्रे के प्रे के प्रे के प्रे के प्रे के प्रे के प्रे के प्रे के प्रे के प्रे के प्रे के प्रे के प्रे के प्रे के प्रे के प्रे के प्रे के प्र না। ইথা দির করিয়া দে ফিরিশ এবং জালনে গিয়া ফোখনমনের জত পোষষ গ্রন্থ পৰ্ব্যক এক পাশে শুইয়া বহিল।</p>
+<p>পগালও খাছালেগণে বাহির হইয়াছিল। সে একটা মৃত হত্তী দেখিয়া ভাবিল... "আহো। আমি কি প্রচর খাছই লাভ কঃলাম। সে হুইচিত্তে উৎার নিকটে দিরা প্রথমে তাটা ম'শন করিল . বিশ্ব বোধ হইল, যেন সে অন্তে মংখন করিতেছে । তাও কোন আহাদ না পাইবা সে দত্ত দেশন করিল, ইহাতে তাহার মনে হই শ যেন পাবা ব লগেন করিয়ে। । তাহার পর সে কৃক্ষি দ'শন করিল, উহা শতভাওে দ'শনের ন্যায় বোধ চটল, লামলে দ'শন করিল, কিন্ধ বেবিল, উহাও লৌহস্তাধিতে দ'শনের মত। সর্বলেষে সে মলমারে ম'শন করিন-দেখিল, যেন দে ভৃতপক পিঠকে দ'শন করিতেচে। তখন সে নোভবণে থাইতে খাইতে মত হন্টটার হুদির ভিতর প্রবেশ করিন। দেখানে সে গৃহার সময় মা'স খায়, পিগাসার সময় রজপান করে, শুইবার সময় আর ও চুপ্তৃসের আত্তঃগের উপর শুইয়া থাকে। সে ড বিল, 'বেশ ড, এখানেই আমি অন্নগান পাইডেছি. এখানেট আমার শহন নির্জাচ চটতেছে, খন্যত্র বাইয়া কি করিব ?’ ইহা ছিব্ন করিয়া সে হাহিরে না গিয়া পরম শ্রীডির সহিত গম্বত্রদির ভিতরেই অবস্থিতি করিন । বিরৎকান পরে ৰাতাতপে হজীটাৰ মতদেহ ডম্চ হইল এবা মনমাৰ ক্ষ হইয়া গেল। লগাল তখন কুলিৰ ভিততে থাকিঃা মহাযন্ত্রণা ডোগ করিতে লাগিল-ভাহার রক্তমান্দ কমিয়া গেল, শরীর পাগ্রহণ হটন. যে নির্গম নর পর্ধ পাইল না। আন্তঃপর এক জিন আকালে মেলবেশি নাৰ বিধায় বিশ্বাহাৰ জলসিক ইইয়া কোমেল হইন এবং বেধানে বিধয় দেখাপ্ৰেল। ছিন্তু ৰেখিয়া খুণাল তাবিল, ‘বহুকাল কট গাইয়াছি। এখন এই বিষয় দিয়া গৰায়ন করিব।’ সে মত্তক্ষারা হত্তীর মণহারে আধাত করিন , কিন্তু ছিন্রটা গন্ধীর্ণ ৰশিষা (दर्श निर्गमनदात्न छाटाव यत्रारू मंत्रीरवत नगढ (लांग न्वर्यात काविया थावित. त्र यथन বাছির হইল, তখন তাহার দেইটা তালয়কের ন্যায় নির্ণোধ হইয়াছে। 刘 দেখিল, লোতবদেই ভাহাকে এত দ্রাব পাইতে হহরাছে। এখনা দে বির করিব থে, লোভ সমন লা কবিয়া আর আহোরাবেষণে যাইবে না। সে আইমে গিবা লোভনমনার্থ পোষধ গ্রহণ- গর্মক এক গালে ভইয়া রহিল।</p>
+<p>ভন্নকটাও বন হইতে বাহির হইয়া খাঁচলোভে যলরাজ্ঞার 🕇 এক প্রত্যন্ত গ্রামে ত্যুবনাও দা বহুতে বাবে বহুৰ অভয়েত নামবন্দা বিভিন্ন জানে।গিয়াছিল। ভন্তুৰ আনিয়াছে জনিয়া গ্ৰাহণানীয়া ধক্ষ, পত গ্ৰন্থতি কাইৰা বাহিৰ হইব,এবং সে বে গেলে প্ৰবেশ করিয়াছিল তাহা থিয়িমা গাঁডাইন। সে বেখিল, বহুলোবেতাহাকে বে • ১ম বতের শৃগাধ ভারক (১০৮) এটবা। । पत्रवाना कि १ ফাটিয়া গেল, স্ব্ৰণগীৱ বক্তপাৰিত হইল। এইৱপে অতি কষ্টে নিৰেব বাসহানে ফিরিয়া দে ভাবিল 'অভি লোভবশতঃ আমি এই দ্বংগ পাইলাম। এখন এই লোভ দমন না কৰিছা আৰু চৰিতে যাইৰ না।’ দেও ঐ আধ্ৰমে গিয়া অতিলোভ দ্মমার্থ পোষধ গচন করিল এবং একপাশে জইয়া বহিল।</p>
+<p>পরিশেষে সেই ভাগদের কথ বলা যাইভেচে। তিনি উচ্চ জাতিতে জনিয়াছেন. এই গর্মবশক্ষা ধানসমাপল্পি লাভ কবিজে পাবেন নাই। ভানস্কর এক প্রত্যেক্বর ক্লীচাৰ গৰ্জিত ভাৰ লক্ষা কৰিয়া ভাবিদেন, ‘‘এই ৰাক্সি নাধাৰণ প্ৰাণী ন'চন, ইনি গছাল্বর, বর্তমান কল্লেই ইনি সর্বজ্ঞতালাভ করিবেন, অতএব যাহালে ইনি গর্বদমন পর্বক সমাপস্থিনময় প্রাপ্ত হইতে পারেন, তাহার বাবন্তা করিছে হই তন্তে।’ এই উদ্দেশ্রে, বোধিমখ থখন পর্বশালায় উপবিষ্ট ছিলেন সেই সময়, উষ্ণ প্রত্যোকযন্ধ উত্তর হিমবস্ত হাতে সেখানে গমন করিংলন এবং বোধিসন্থেরই পাবাণফলকে উপবেশন করিলেন। বোধিসন্থ বাহিরে আদিলা প্রত্যেকবুদ্ধকে নিম্লব আসনে উপথিষ্ট দেখিয়া গর্বজন্ব আত্মসংবরণ কবিতে গারিলেন না। তিনি প্রত্যেকবদ্ধের নিকটে গিয়া অস্থনি ছোটন করিতে করিতে বলিলেন, "নিশাত যা, বৃষল, অরে হল বিশ, ষুণ্ডিত মন্তক প্রমণক, তুই কি ভাবিয়া আমার বসিং ব আসনে বসিয়াছিদ 🕫 প্রত্যে কবন্ধ উত্তর দিলেন, ‘হে সাধো। আপনি কি কারণে অহডারে এত মন্ত হইয়াছেন ? আমি প্রত্যেকবোধি লাভ করিয়াছি। • আপনি এই কার্ট সর্বাজ বুদ্ধ চ্টাৰেন এখন আপনি বুদ্ধান্থব , পারমিতাসমূহ পূর্ণ করিয়া এত দিন ( একটা নির্দিষ্ট কাল, এখানে তাহাব উল্লেখ নাই ) অভিবাহিত করিলে আপনি বন্ধ হটবেন। বন্ধগ্রপ্রাপিব জন্মে জাপনার নাম চটবে সিঙার্থ 🕫 টচাব পব প্রৱেয়ক दृष छांदी दुर्द्धत मांग, लांख, कृत अश्रधाव कांक्ट्रि नाम श्रांचछि प्रमुख दिखांशन कदिलन. এব তাপনকে উপদেশ দিলেন, "কেন আগনি অহহারে মত্ত হইয়া এত রচ্বভাব হইয়াছেন ? ইহা সর্বতোভাবে আপনার অযোগ্য। কিন্তু তিনি এইরণ বলিবেও তাপস জাঁহা’ক প্রণায করিলেন না, কখন বা কোথায় তিনি বৃদ্ধ হই বন, এরণ কোন কথাও জিল্লানা করিলেন না। তথন প্রত্যেকবৃদ্ধ বনিলেন, "দেখ, তোমার জাতিই ৰড, না আমাব খাব বড। যদি সাধ্য থাকে, তবে আমার মত আবাশে বিচৰণ কর।" ইহা বলিয়া তিনি আকাশে উৎপতন পূর্বক তাপদের জটামগুলে নিজের পদ্ধূলি বিকিরণ করিলেন এবং উত্তর হিমবস্তে ফিরিয়া গেলেন। তাঁহাকে এইজ'বে যাইতে দেখিয়া তাপসের মনে অহতাপ জলিল। তিনি ভাবিলেন, 'এই শ্রমণ এমন গুরু শরীব লইছা বায়ুমুখে তুলাখণ্ডের ভায় আকাশা বিচরণ বাবিনা, অংশনা নাম ব্যায় বিষয়ের পাদবন্দনা করিলাম না। কখন যেমামি বুদ্ধ হইব, এ কথাও জিআসা করিলাম না। বিস্তু আমার জাতিতে কি লাভ ? ইংলোকে শীলাচারই শ্রেষ্ঠ, আমাব এই বর্ক্ব ব্রদ্ধি পাইয়া লেবে আম বে নিরুগামী করিবে। এই অবহার মন্দন না বরিয়া আমি আরে বজলমন্ব আ হেবে মানুহে না।এই প্রতিজ্ঞাবরিয় ডিনি পর্বণালায় প্রবেশ করিলেন এব' অহহারদমনের জন্ত পেবধ গ্রহণপূর্বক কোষ্টাসনে উপবেশন করিলেন। সেখানে এই মহাত্যাগী কুলগুত্র খহন্ব সমন<sup id="fnref:p233-1"><a class="footnote-ref" href="#fn:p233-1">28</a></sup> বরিয়া রুংশ্র ভাবনা করিলেন, অভিজ্ঞা ও সমাপত্তিসমূহ প্রাপ্ত হইয়া কুটারের বাহিরে শাসিলেন এব' চহু মণ প্রাস্থস্থ পাধাগদলকে উপরিষ্ঠ হইলেন।</p>
+<p>অনন্তর বপোতারি আণিচত্তর তাঁহার নিকটে গিরা প্রণাম করিব ও এক পাশে বদিন। মহাগর কপোতকে জিজাসা বরিলেন, "তমি ত অন্ত দিন এ সময়ে আস না, এ সমৰে তুমি ৰাত্ৰাখেৰণে নিয়ত থাক। আৰু বি তুমি গোষ্ঠী চইয়াছ ?’ কলেত খলিল, "হা, ভাৰত ।" মহাসত দ্বিজাসা করিদেন, "ইয়ার কারণ কি ?</p>
+<p>১। আলি বে বিদেই তমির রচ, কণোত ল</p>
+<p>FILE (4. (1277 colar a (115 )</p>
+<p>वहिन्दह च्यातका त्वांत कि कार्य ?</p>
+<p>fo fafag wfeste ente des ?"</p>
+<p>ইহার উত্তরে হুপোত গুইটা পাথা বলিশ :--</p>
+<p>। গোষালে শক্তে হেখা কপোষ্ঠীর সহ</p>
+<p>कतिठांग विद्यांत करुटे जहपुछ.</p>
+<p>(धन साहि काम जाव करिल को रव fatte mitta main and of faren utete ete mara mara</p>
+<p>বিষয় বেহনা পাই জলেম প্রাকারে</p>
+<p>ডাই এবে কহিশান গোৰৰ প্ৰচৰ</p>
+<p>कांश्वल कांश त्यत हरे का करते ।</p>
+<p>ৰপোত নিম্নের পোষরকার্শ্বর কারণ ধর্বনা বহিলে স্থাস্ত সর্পান্নিকেও একে একে পোষধের কারণ জিজাসা করিলেন। তাহার ও থোক্রমে উত্তর নিব:---</p>
+<p>1 "सहर देश्य गर्भ (घाइविषणा</p>
+<p>विकिश स्थनावर, चठि चावर,</p>
+<p>করিসের কথাতকা ভোগ কি কারণ গ</p>
+<p>र्ष विविध कतिशाह त्यारम अहते ?"</p>
+<p>et "ateretacas fen an anata</p>
+<p>MAR 27 W 27 YE BYL WARTE efen minte vite . e fen viete</p>
+<p>তথনি সে ভাজে প্রাণ বিশ্বর আলার।</p>
+<p>•) গের সে স হার লোকে কালিতে কালিতে</p>
+<p>आरब शहिता का रश.क (प्रथित )</p>
+<p>ets ere #fente ettre mes</p>
+<p>লেখিৰণ আৰু ধেৰ চই না ধখন।°</p>
+<p>লগ দেৱ পৰ্যে হাই থায় প্ৰথম ।</p>
+<p>1 "welte strant a state and.</p>
+<p>fe faftis wfasts eriter ane !"</p>
+<p>হুখাতকা থোগ তথে কয় কি কাৰণ</p>
+<p>म। "च गराति था म यह बीरवड वाहेरठ.</p>
+<p>(अनु शह हुठ म्हांश्रेस द मिठ</p>
+<p>शहर माना क शहर उजराव दा</p>
+<p>250 2018 48 (3 (4 84117.</p>
+<p>BI faf. 23 N/#12 21 9/8 CRAIE alle wen riget. &amp;fett</p>
+<p>इल्हांड हिन्द हे ये ता क्षेत्र प्रदेश।</p>
+<p>चलदार तथा प्रथ कडिल वरन</p>
+<p>545) [244 R3 8 555 5815 4C</p>
+<p>6 55 2 212, 312 327 237;</p>
+<p>Bis a e aferta ertes att</p>
+<p>(गावरण कांश (१न ३२ ना मधन "</p>
+<p>111 "कडि" कहा पुति थ १९ २५ स्मि</p>
+<p>৫শ হ পিশীলিকা হলা বিদ্ব পহায়ের fo fafan oferis conte ate ?"</p>
+<p>कडिटनह संशटना दहान कि मातन न</p>
+<p>141 "als (*) @ * [sein vin faute,</p>
+<p>1973 + crette चाबि पाछडे चॉम ह</p>
+<p>ধাধির হবৈ লেংকে নানা অন্ত হতে.</p>
+<p>हमाह हत १०३ स्वाह कोपिटे हे sol eifen sinte afer entitele wird</p>
+<p>क्रीत बाटे जाग्तिताय कि's निवासा.</p>
+<p>कति (त व कांस (रन मा व) करने;</p>
+<p>काई द व कडिता ह रणारंग उदय uरेबन biss बढर प द लागायत दुए र'न कडिन बर लागा बाम्न रहेरठ छेत्रिय ম্যামবাকে অধিগতেপুর্বক হিজালা করিল, "ভাষ্য, আগমিও তামতার দিন এই বেশা रत्र ग्रेगाहि काइड्रन कडिवाड कछ वाहिट्ड लिहा लाएकन। अछ ना दिशा लगरहो दहिराहन কেন গ<sup id="fnref:p234-1"><a class="footnote-ref" href="#fn:p234-1">29</a></sup></p>
+<p>Ciagio cuis. Buz. fa atas</p>
+<p>আিক লৈপানখ বন্ত কবিচা গ্রহণ ?" মহাসর ইহা বঝাটবার জন্স বলিলেন.</p>
+<p>১০) জালায় প্রাত্ত। করম আলি একজন</p>
+<p>बिरलन जन्म फान (प्रांत करमंत्रे.</p>
+<p>ভজ ভবিষাৎ হোর বলিলা সকলি-</p>
+<p>সর্বাগাগ বিনিখ জি. জাৰবলে বলী,</p>
+<p>নিরপ চহিত পরে চটার আয়ার।</p>
+<p>দোর গোতে, কি নামে জারিব পুনর্বার,</p>
+<p>১৯। দেখালি না বনিংলাম চৰণ তাঁচাৰ</p>
+<p>না ক্ষরিক সন্ধারণ-- চের অত্যাই !</p>
+<p>অহঙার আর বেশ ঘটে ন। কখন। wis এবে করিয়ান্নি গোবন গ্রহণ.</p>
+<p>হতাসত এইরপে নিজের পোষরের কারণ থলিলেন এবং তাহাদিগতে সতপদেশ দানপূর্বক বিষয় দিয়া পর্বশালার প্রবেশ করিলেন। প্রাণী চারিটাও আ আত্মনে চলিহা গেল। অতঃগর মহাসত অগরিহীন ধ্যানবলে ব্রশ্বলোৰ পরায়ণ হইলেন , ইতর প্রাণী কয়টাও তাঁহার উপদেশমত চলিয়া তথ্যবাদের উপযক্ত হটন। [ এইর প ধর্মদেশন করিয়া শান্তা বলিলেন, "উপাসকগণ, পোষধপালন পুরাণ পণ্ডিতদিগের চিরাচরিট अञ्च जकरतवडे श्लोधन लोलन व दो कर्सवा ""</p>
+<p>সমবধান— ভথন জিনিরভ ছিলেন । সই কলোত, কলপ ছিলেন সেই ভর ক্ মৌদ্বলাধন ছিলেন সেই শগাল , সারিপত্র হিলেন সেই দর্প এবং আমি ভিলাব সেই ভাপন । ]</p>
+<p>৪৯১-মহাময়,র-জাতক।</p>
+<p>াশান্তা জেডবনে অব্যিতিকালে কোন উৎক্ষিত ভিত্তে লগু ভাৱিয়া এট কথা ব্যিয়াহিলেন। শাখা &amp; চিকুকে মিজানা করিবেন, "কি হে ভিকু ভাব কি নতা সভাই উৎকৃ ঠিত হইয়াহ ?' বিশ্ব छेत्र हितम, "दी, छएछ . अक्यां मिथा। माद ।" देहा छनिशा माचा परित्यान. "अहे हेल्लिप्रदर्थण्डा छामान মত লোক ক বিচলিত না করি’ব কেদ গ যে বাৰ্থবাহ জ্যেককে উৎপাটন করিতে সমর্থ, তাহা কি হথনত গুছপত্রের কাছে লক্ষা পাছ ? পুরা হালে ঘাঁহারা সপ্রসম্প্র বৎসম আগমিত রিপখর সমস করিছা অবস্থিতি कविराडित्वम. (गरे मक्स विश्वच मचल कांग दिगत अडारत विठलित उडेवाझिलान !" व्यम्खद्र ठिनि (गरे</p>
+<p>পুথাকালে বারাপনীবাজ এক্ষদন্তের সংয়ে বোধিসন্ত প্রভান্ত প্রদেশে এক মহারীর গর্ভে রমগ্রহণ কবিয়াছিলেন। মধুরীর ধখন গর্ভপূর্ণ ১ইরাছিল, তখন দে বিচবণপেরে একটা অত পাত করিয়া চলিয়া গিগছিল। প্রস্তির যদি কোন রোগ না থাকে, তবে না কি ( সপাদি কোন প্ৰ ণী বিষ্ণমান না থাকিলে ) অগু বিনষ্ট হয় না। এই নিমিত্ত দেই মণ্ড জমে কণিকার মুকুলের ভাষ অবর্ণবর্ণ হইগা ষ্থাকালে আপনা হইডেই ভিন্ন হইন এবং তাহার অভ্যন্তর হইতে হবর্ণবর্ণের এক মধুরশাধক নির্গত হইল। ইহার চন্দ্র দ্রইটী হইন গুঙ্গা ফলেঃ মত, তুগু হইল প্রখালবর্ণ, এবং তিনটা বক্তবর্ণ রেখা ইহার গ্রীবাদেশ বেটন- পর্বক পৃষ্ঠের মধ্যভাগ পর্যস্ত বিরাজ করিতে দাগিল। শাবকটা বখন বয়ংপ্রাপ্ত হইন, তখন তাধার স্থন্দর তেংটী পণ্যবাহিশকট-পরিষিত হইণ। নীল মন্বর সকল এই গমরে তাহার নিকটে উগস্থিত হইয়া ভাহাকে রাম্বপদে বরণ করিন।</p>
+<p>এক দিন মহুরব্রপী বোধিসন্থ নির্বারে জলগান করিবার কালে নিজের রূপলাবণ্য দেখিয়া (दान स्ताहर बाद धकाकी बांग कहिब।' धहेलग मकल कहिश बाहिताल बचन पल प्रवन्तरन च य क्नांध सीन हहेशांहन राहे नप्रान, कांशात्मक ना कानावेब जिनि हिम्पता প্রবেশ বরিলেন এবং একে একে তিনটা পর্যতশ্রেণী অনিক্রম করিয়া গেলেন। চতর্ব পর্ম চখে টাতে কোন অরণ্যে পরশোভিত এক রুগ্য হলের অবিদূরে একটা পর্মত ছিল। जे गर्मराउइ निवारे धकरी खवात राउदाका नावात दिनि चयठाव करितना छेळ • # তের মধাভাণে এখনী অন্দর গাহা রিল বোধিসর আডংপর জ চার মধা রাজ স্বরিবার ইচ্ছার ঐ গুরার পুরোভাগে পর্যতহলে পিয়া অন্তহণ করিলেন। কাছারর সাধ্য ছিল নাথে এ স্থানে নিয়পে চইডে অংরোচণ করিতে, কি’বা উর্জেশ চটকে খ্বতরণ করিতে গারে। গেখনে ""ী, বিডান, দর্শানি সহীত্য এব" মাগত - তোম প্রানী इरेट्टरे उदाइ महादना हिल मा। द्यादिमत छाविल्लन, ज्यापांत वाल्मत कल तहे जामहोडे পরমত্র গুরু হটবে। ছিনি সে দিন দেখানই বাদ করিলেন, শ্রণিন পর্বতগ্রহা र टि उँचि हहेलन खवा शर्साठनलाक शृर्साछिमून खबदानशू सेक हेनीयमान एवामछन দেৰিয়া বিধাতাণে আয়ুরকার বন্ত "চক্তরান একরাজ উদিশ্যে আই" ইত্যাদি গাখার আপনাহে নিরাপন করিলেন। • অতঃপর তিনি বিচরণ-ক্ষেত্র অবতরণ করিয়া চরিতে লাগিলেন এব চরা ৫ ব হটলে সাহংকালে সেই গর্কতমন্ত্রকে পশ্চিমাভিমধে উপবেশনপূর্বক অতেগমনোমুখ স্টোনওল হেখিয়। রারিকাপে আ অরকার্ধি তিল্লান একরাল অত হান আইকইত্যাদি গুধায় আপনাকে নিরাপর্ করি’লন। তিনি এইরপে দেখানে বাস করিতে লাগি’লন ।</p>
+<p>কাল্ফ্রনে এক দিন এক ব্যাধপুদ্র অবগ্যে বিচরণ করিতে করিতে পর্বাচমন্তকে আগীন খোধিসকত দেশিতে পাইল। সে গৃংহ ফিরিয়া মৃত্যক লে পুল্লকে বলিন. "ৰংস, থিমালয়ের চতুৰ পৰ্বতরালিতে বনমধ্যে এক ক্ষব-বর্ণ ময়ুর আছে। রাজা কখনও এ সহছে दिहू विद्याना कडिल छोटाक धरे क्यो सामाहेरवे"</p>
+<p>ইয়ার পর একছিন বারাগসীরাজের অগ্রমহিষী ক্ষেমা প্রভাবখনে এব ক্ষরত পপ্ন দেখিলেন। খল্পটা এই : - এক জ্বাহণ হয়ে ধর্ম দেশন করিন, তিনি সাধুকার প্রমান পৃথ্যক তাহা অবণ করিলেন। অবস্থার, দেশনাকে মৃষ্র হখন হাইবার ভক্ত উঠিল, তখন তিনি বশিলেন, "ময়ুঃবাজ ৰাইতে হন, উঁহাকে ধর।" এই কথা বলিতে रनिएटे हिनि सांगिया छेठिलन. अर सांगियात ११ दुवित्यत रा डिनि चथ दिरि- ছিলেন। কিন্ধ তিনি ভাবিলেন, ‘আমি যদি বলি বে খপ্র দেবিয়াছি, ওবে য়ালা হয় ত ইয়া श्रीतृश উठाইश शिरन। दिन्द्र देश सामाव (शहर, अबन सानित रिनि चायाद रेखा गूर्इतिरन।' अहेबन ठावियां जिनि गठिवीहराव जाव गा रह ठाव (श्वादेश छहेरा इहिरन। রামা তাঁহার নিবটে গিগা জিজাগা করিলেন, "চল্লে, তোমার কি অর্থ করিয়াছে ?" ফেমা ব'গলেন, “নাৰ, আৰাৰ হোহৰ অবিয়াছে।” ‘তুমি কি চাও ৰণাত ৮” “হবেৰ্বৰমহুৱেৰ মুৰে বৰ্ষকৰা ভনিতে চাই।” “বেয়ণ নযুৱ কেংবাৰ গাইব, ভল্লে ৫’ “নাৰ,<sup id="fnref:p236-1"><a class="footnote-ref" href="#fn:p236-1">30</a></sup></p>
+<p>মহিধীকে এইরপে আখাদ দিয়া রাজা সভায় গমন করিলেন এবং সি হাসনে উপবেশন করিয়া অনমাত্যদিগকে জিজ্ঞান। করিলেন, ‘ও’হ, দেবী অবর্ধবর্ণ মন্বরের মধে ধর্মকথা অনিকে চান, মথৰ কি অবর্ণবর্ণের হয় ?" অমাত্যেব। উত্তর দিলেন, "মহারাজ, প্রান্ধবেরা এ লগদের উত্তর দিকে পারের।" বাজা তথন প্রাদেশদিগ ক জিল্পাসা কবিলেন। তাঁহার। হলিলেন, 'মহাবাজ, আমাদের লগগশাস্ত্রে বলে বে, জলজ প্রাণীদিগের মধ্যে মৎস্ত, কচ্চপ ও কর্কট, স্থলজ প্রাণী দিগের মধ্যে মগ, হ'স, মহব ও তিত্তিব-তির্যাগজাতীয় এট কাটী প্রণী এবং মহবা কুহর্ণবর্ণের হইতে পারে।গা ইহা তনিয়া বাজা বীয় অধিকারত বাধে দিগকে সমৰেত করিয়া জিজাসা করিবেন, "তোমরা কেহ কি স্থবর্ণবর্ণ মহুর পেথিয়াছ ?" একরুম বত্তীত আব সকলেই বলিন, “না, মহাবাজ, আমহা কখনও দেখি নাই।” যে वाारवर लिखा अवर्धवर्शत मग्रदेव कथा बलिका शिकाहिल, म छेडत हिल, "आमिश प्राथि नाहे, কিছ বাবা বলিয়াছিলেন, অমুক স্থানে অবর্ণবর্ণ মধুব আছে।" তথন রাজা বলিলেন, "ভদ্র, উগ আনিতে পারিলে আমাবে ও দেবীকে প্রাণগান করা হইবে। তমি গিরা উচাকে ধৰিয়া আন ।” অনসৰ তিনি তাহাকে বত ধন দিয়া ঐ মহব আনহনেৰ জন্ম প্ৰেৰণ क तिरसम् ।</p>
+<p>ব্যাধ ভাহার স্ত্রীপগুকে ঐ ধন দিয়া হিমবন্ধে গেল এবং মহাসহকে দেখিয়া জ্বাল পাতিল। সে প্রতি দিনই ভাবিত, আল ধরা পঞ্চিবে, কিন্তু মহাসত্ব ধরা পতিলেন না। এই ভাবে ব্যাধের সমস্ত জীবন কাটিয়া গেল। কালক্রদে মহিধীও অতৃগুবাসনা লইয়া প্রাণত্যাগ করিলেন . ইহাতে রাজার কোধ জন্মিশ , তিনি ভাবিলেন, ঐ ময়বটার জয়ই আমার প্রির পত্নীর প্রাণবিয়োগ হইল। তিনি স্থবর্ণপটে লেখাইলেন যে, চিমবয়ের চতৰ্থ পৰ্যতহাৰিতে যে অবৰ্ণবৰ্ণ মনুৰ বিচৰণ কৰে, তাহাৰ মাণস খাইলে লোকে অভৱ ও অমর হটবে। ডিনি এ ক্রম্পট একটা দারুময় পেটকার ভিতর বাথিয়া দিলেন এব' কিয়ৎকাল পরে দেহত্যাগ করিবেন। ইহার পর আর এক ব্যক্তি বাজা হইলেন। তিনি ঐ স্বর্থপট্টের লিপি গাঠ কবিয়া অজ্ঞরামর ২ইবার অভিনায়ে উক্ত হয়র ধবিবাব ৰুদ্র এব ব্যাধকে পাঠাইলেন। এই ব্যক্তিও হিমবন্ধে গিয়া যাবজ্ঞাবন চেষ্টা কলিল কিন্ত इंडकांचा इहेन ना धवा चवानाव क्षांगेडाांग कविल। धहेकाल ध क धाक हा जन बाला दाखण द्रिलन अर भानवत्रीना न'दत्र' कविलन, इब कन बााध हिमदरस जिहा शदा গেল পিরিশেষে সপ্তম রাজাও আবার এক ব্যাধ পাঠাইলেন। এই সপ্তম ব্যাধও আজ ধরিব, আজ ধরিব এই আশার সাত বংসর অতিবাহিত কবিল, কিন্তু ধরিতে পারিল না। তথন সে ভাবিল, "এই মযুররাজেৰ পা যে ফাদে পডে না, ইহাৰ কারণ কি !" সে সাবধানে ঐ ময়রের গতিবিধি গখ্যবেক্ষণ করিতে লাগিল, সে দেখিল, মহাসত্ব প্রতি। দল সন্ধাকালে ও প্রাতকোলে আত্মবক্ষাব অত্ত মহাগঠ করেন , সে স্থির কবিল, ‘এখানে বখন অত্ত মযুর নাই, তখন এ মহুব নিশ্চয় ব্ৰহ্মচাৰী, এই ব্ৰহ্মচৰ্ব্যের এবং এই রক্ষাম লব প্রভাবেই ইহার পাদ পাশবদ্ধ হইতেছে না ৷’</p>
+<p>মহাহ'ন সাতকে [ (৩০) বে সৰল অংশবৰ্ণ আ'ীর উল্লেখ আছে তাহাগের মধ্যে তিরিবের নাম নাই ।</p>
+<p>উলিখিত সিম্বান্তে উপনীত হইয়া ব্যাধ প্রত্যন্ত জনগদে গিয়া একটা ময়ণী ধরিল रिलिरे नृत्य कतिरु। अक तिन स्वीधिगत बन्ध्यंत्र शांठ कतिवाव शृत्संहे, (म के भग्रदी सहेश দেখানে গেণ এবং গাণ বিন্তার করিয়া ভূঞ্জি দিতে লাগিল। তাহা শুনিয়া ময়্রীটাও কেকারব আবন্থ করিল। বোধিসর মন্থ্রীর খর ভনিলেন, অমনি প্রহত স্প বেষন ফণ বিন্তার করে, সেইড্রপ বে গাপপ্রবৃত্তি মগু সহল বংসর প্রস্নগু ছিল, তাহা এখন তাঁহার মনে প্রবন হইয়া উটিন। তিনি কামাতর হইলেন রাচামর পাঠ করিতে পারিনেন না. क्र उत्तरा मग्रीद मित्र गाविक हदेलन अब आकान हहेटि चवठतन कतिवामाक काल গা দিদেন। যে পাশ সপ্তদাহত বংস্ব তাঁহাকে আবদ্ধ করিতে পারে নাই, আল তাহাতেই তাঁচার পাদ বন্ধ হইন। তিনি গাঁপনেরে অগ্রতাগে ঝুনিতেছেন দেখিয়া ব্যাধ ভাবিল, "একে একে ছয় জন ব্যাধ এই মনুররাঙ্গকে ধরিতে পারে নাই, আমিও সাত বংসর (5है। कदिशोहि, कि के उपार्थ रहेएक गांव नाहे, चाल कि उहे मगरीत लग कामांजर হইয়াছে বলিরা এ রক্ষামন্ত্র পাঠ করিডে পারে নাই , কাজেই আসিয়া পাশবন্ধ হইয়াছে এবং অধঃশিরে র’লিতেছে। হায়, আমি এইরণে এক শীশসম্পন্ন সরকে জাধ দিসাম। এরপ পুণাযোকে পুরস্বারলাভের আশায় অক্সের হতে সমর্পণ করা মবিধের। রাম্বা আমাকে পরস্থার দিবেন বটে. বিস্তু তাঙাতে আমার প্রান্ধন নাই। আমি ইহাকে চাডিয়া দিব।' সে আধার ভাবিশ, 'এই ময়ুর বলিষ্ঠ--- এ হত্তীর দ্রায় বলবান: আমি ইহার নিকটে গেল মনে করিবে, আমাকে মারিতে আদিয়াছে।' তথন মরণভাৱে পাশ চিভিবার মন্ত চেষ্টা করিলে ইহাব পাদ বা পশ্চ ডাঙ্গিতে পারে। অতএব উচার নিকটে না গিয়া কোন প্রচ্ছ স্থানে থাকিয়া শরনিক্ষেপপূর্বক ইংগর পাণ ছেলন করিব, তথন এ নিবের ইচ্ছামত উড়িয়া ৰাইতে পারিবে। ইহা বির করিয়া ব্যাধ প্রচ্ছে স্থানে থাকিয়া ধহুকে ছিলা পরাইল এবং শরসন্থান করিয়া জা আকর্ধ করিল।</p>
+<p>এদি.ক বোধিসত ভাবিতেছিলেন, 'এই ব্যাধ আমাবে কাগাডুর করিয়াছে। আমি পাশে বন্ধ হইগাছি জানিলে এ বিষ্ণু নিশ্চেষ্ট থাকিবে না। লোকটা এখন কোথায় আছে ?' তিনি ইতত্তে দলিপাত করিয়া দেখিলেন, ব্যাধ ধন্থকে শর যোজন করিয়া ইাজাইয়া আছে। তখন তাঁহার মনে হইল, ব্যাধ বোধ হয় তাঁহাকে মারিয়া লইয়া বাইবে। এই বিশ্বাদে তিনি মহণতহে ভীত হইয়া প্রথম গাথায় নিজের প্রাণভিন্টা করিলেন :--</p>
+<p>না মারিয়া ধর গুটে, জীবিতাবস্থায়।</p>
+<p>১। ধন হেতু হরি তুনি ধরেছ অংযায়,</p>
+<p>5# cates ata of a faeth ateis . mile. crei nice sie ve navia !</p>
+<p>ইহা তনিয়া ব্যাধ ভাৰিল, 'মন্থুয়রাজ বোধ হয় মনে করিয়াছেন, আমি তাঁহার প্রাণবধের মত পর সন্ধান করিয়াছি। ইহাকে আখান দেওয়া যাউক ।’ সে তাঁহাকে আখান,দিবার মত দ্বিতীয় গাথা বলিন :---</p>
+<p>ন। করি নাই আর তব বৰিবারে প্রাণ</p>
+<p>এই চাপৰিৱে আৰি ল'ৱৰ নথান।</p>
+<p>পরাধাঠে পাগ ভব করিব ডেম্ব.</p>
+<p>বৰা ইচ্ছা, লিবিরায়, কণ্ডিবে গমন গ</p>
+<p>তথন বোৰিসত্ব দুইটা গাগা বলিলেন :---</p>
+<p>কৎপিশাসা সহ করি</p>
+<p>৩) সংগ্ৰহ পিৰাৰাত্ৰ.</p>
+<p>তুমি মোরে অন্নসরি</p>
+<p>ভসিলে এ বনে, বাধি</p>
+<p>भाग भाग शिक्षाहन ह</p>
+<p>कवितन जनन वहे atfisset sits with</p>
+<p>সমৈল কি বিষয় * was colute &#36;15</p>
+<p>গেন আছি প্রাণী যন গ</p>
+<p>কেন না —জাবছ জায়ি----</p>
+<p>ক্তর ডারি মহাবশে</p>
+<p>अतिशास केल्ला त्यांटन</p>
+<p>দ্বিবে মন্তি ডেবি পালে। টহাৰ পৰ ডিনটা গাথায় উভয়েৰ উত্তৰ প্ৰত্যন্তৰ প্ৰদন্ত হটন 🔶</p>
+<p>প্রাণিহত্যা হ ডে কেচ চইবে বিষয়</p>
+<p>সৰ্বান্তছে হান কেহ করিলে অন্তয় un fefetato u co sucatava</p>
+<p>যি অভয় কয়ি নাল করী সেই সমায</p>
+<p>প্রাণি স্তা হে জন করেতে পরিচার</p>
+<p>সব্যস্ততে অস্তর যে করিয়াছে হাম</p>
+<p>উচলোকে করে মধে হব জার গার</p>
+<p>দেহাতে নিশ্চিত য ট স্বৰ্গপ্ৰাপ্তি ভাৰ</p>
+<p>৭। জনেকের মধে আমি গুনিহারে পাই দেবতা কর্তনাহাত্র —পরচোক মাষ্ট</p>
+<p>जीत्यर वा विक स्थ केस्टवांटक पटि जानननावल प्रथ (प्रथाने सकटी</p>
+<p>একথা কেবল না কি মর্থের প্রমাপ ----</p>
+<p>ৰুৱি হায় ছলে তাৰ হবে খগলাজ</p>
+<p>গ্রহৎ প্রাক্সেণে বহি বলে চেন কথা</p>
+<p>হইতে কি গারে কড় ডাহার অন্তথা 🕫</p>
+<p>এ উচ্চেম্বাদে প্ৰদ্ধা কৰিয়া স্থাপন</p>
+<p>পাগী ধৰি কৰি আৰি নাইিমা অৰ্জন। ইচা শুনিয়া মহাসন্থ স্থিৰ কৰিলেন পাৰলোক যে আছে ব্যাধকে এ কথা বলিতে চটবে। তিনি পাশহণ্ডে অধ শির হটয়া প্রবলম্বিড অবস্থাতেই বলিলেন</p>
+<p>৮। বহি পশী জি তন্দৰ। উল্ফল প্ৰচাৰ</p>
+<p>ৰক্ষমীক্ষণথে দেখ আহে আৰু মাৰ</p>
+<p>कांग्र कि अर्थात्व कांशा ? कि यो (कांकांकार्य ? अ प्रयुक्त यस (कांटक कि किशास अरह ) ব্যাধ বলিল a) * ভরি শনী সমর্শন উল্লেল প্রশ্রার</p>
+<p>অন্তরীক প ধ দেখি আসে জার হ র</p>
+<p>লোহাস্তরবাসী তারা প্রতাক্ষ হেবডা</p>
+<p>শাসনের হবে হেখা শুনি এই কথা। ডখন মহাসন্থ বলিলেন.---</p>
+<p>১০। তাংই ত নিরন্তর বালিক তোমার।</p>
+<p>কশ্বের হেন্ডব বারা হয়ে অথ্যকার</p>
+<p>পাগগ্ৰহত গুৰ ইহজোকে হয়</p>
+<p>একৰা ধলিয়া যায়া লোকেয়ে ভুলাঃ</p>
+<p>ষ্থেঁৱাই দানশীল এ শিক্ষা যাহায়।</p>
+<p>দের ব্যাব জেন ভুনি বিধ্যাবাসী ভারা। মহাসন্ত থখন এইরণ বলিতেছিলেন, তথন ব্যাধ চিস্তা করিতেছিল। অনস্তর 🖪 দুইটা গাথা বলিল :---</p>
+<p>১১। ৰদিলে যা শিৰীতুৰি সত্য ভাৰিকয় হান যে ৰিছল ইহাবলামাহি হায়।</p>
+<p>গুৰু ইহলোকে যটে গাপপুণ্যকল</p>
+<p>ইহাই বা কি একেরে বলা যায় খল গ</p>
+<p>দানধন্মবলে লোকে করে বর্গলাভ</p>
+<p>এ নহ কেংল দখ জনের প্রদাপ। set कि जाग कि कड़ि गांगि कि बंग चांत्रोंत कि छगछा छान कांद्र रगरित्रा चांदात</p>
+<p>দাহৰে দরৰ প্রাপ্তি থেছ পরিছল্তি</p>
+<p>ৰাৰ হবে পিথিৱাজ ? বল মন্না ভৱি। ইয়া ভনিয়া মহাগত ভাৰিলেন 'আমি যদি এই প্ৰৱেষ উত্তৰ দেই, তবে নৱলোক যাউক। ইয়া প্লির করিয়া ভিনি ছইটী গাখা বশিলেন : --</p>
+<p>২০। পৃথিৰীতে আছে চেন যে সৰ ভাগ আৰাগানী পৰিচিত্ৰজালায়ন্ত্ৰ</p>
+<p>व्यादि कात शिष्टार्थ । व्याकाल योगी, कल का विकारत १४२ प्रांत किक काला।</p>
+<p>38 1 INTRICT DISING ALL STATE ra ratata aratan, familan at ra</p>
+<p>হুইবনে ৰখাংগ যে থিৰে বৰান্দ্ৰান</p>
+<p>उहकीर परवासरहजा (उरांड १२ व</p>
+<p>অনস্তর তিনি ব্যায়কে সংকের ভয় দেবাইয়া তর্জন করিতে লাগিনেন। এই ব্যায প্রত্যেকবোধিনত ছিল, বেনন গরিণত পল্নকেরেক প্রাফটিত হইবার জন্ত সৌরকরন্সন প্রতীক্ষা করিয়া থাকে, এই ব্যক্তিও সেইত্রণ জ্ঞানের পরিগতিপ্র শীশ্যার বিচরণ করিতেছিল। সে যেখানে পাঁডাইয়া মহাগৱের ধর্ম গ্রা ওনি'ডছিল, সেই খানেই সম্বায়তত ব্যাতে गाहिल, म'बारमसरह म्म्यां ( कमिठाठा, मुख क बनाया कर्दार बमाइला) উপদর্ভি করিন এবং প্রশেহবোরি প্রাপ্ত হইন। ব্যাধের প্রত্যেকরোধি লাভ এবং ম।াস, বর পাশমর্কি এক সময়েট সম্পাদিত হটন। প্রত্যেকার সর্প্নরেশ প্রালমপর্বাভ অব্যের শেষ সীমাই উপনীত হটয়া • এই উদান গান কণিলেন ঃ ~</p>
+<p>১৫ । সর্গ বধা জীপ ভক জন্যে পরিচায়,</p>
+<p>বিটপী বসন্থাগনে পাত পত্ৰ বৰা, attente enter valle verte ptitun unte mim n fem Refet i</p>
+<p>এই উদান গান করিবার পর প্রত্যেকর্ত্ব ভাবিলেন, 'আমি ত স্ক্রিধ ক্লেন্বছন হুইতে মুক্ত চুইগাৰ। গৃহে বে আৰি বহু গক্ষী বন্ধন করিবা বাৰিয়াহি, তাহাদিগকে কিয়পে মজি দেওয়া যায় ?' তিনি মহাগতকে ভিজাসা করিলেন "ময়রহাজ, আমার গতে বচ পথী আবদ্ধ বুটিয়ান্ডে, ডাহানিগ ক কিরণে মক্তি দিব বলৰ ত ?" বর্কজ বোধিসবেরা প্রত্যেত্বরনিগর অপেন্না অধিক হর উপারপ্রারাগকশণ। সেই ব্যারপ মহাসর ধলিলেন, 'वमि द नाथ हिन् अपननन्त्रीक अठाकद दिनन्त्रे हरेल, जाहाहे चरनपन भद्रिश गगकिया क्यू, जाहा कडिल नवत व्युद्धेम (कान आंगेहे आरद वरशेव शावित ना।" (र्गाष्त्रय এरेडल चाह उल्लाहेन कविलन, अध्यक्ष डाहाटाई अस्तनपूर्वक मठाविदा ষ্ঠবেদ ৬২: এই গাথা বলিবেন :--</p>
+<p>शिष्ट पुळि छो म्रसंग ; कोन म मारोग अदानि जड्क छोन मानम मगार i</p>
+<p>अटिाबरक रामन मछादियां कडिालन, ध्यत्रति मनछ शक्ती भ नमुरू वहेशा आंधन्यश्वनि করিতে করিতে হ হ রা'ন চলিহা গেল। তথনি সমায় জহুছাপে কাধ্যাত গৃহে বিড়ালারি কোন প্রাণীট আবদ্ধ অবস্থায় হালি না। অত্যপর প্রত্যেকবন্ধ হাত তলি। নিবের মাশার रनाहेटठ माझिल्म, अमेबि छांहात शृहिहित्र अधुहित हरेग, छांहात तरह दाताबवहित्र थादिर्क् इटेगा किनि यथिवर्षवाक अलाकाकाठिछ-दब्धी पहेगदिकादबादी परिराद</p>
+<p>· Wite at mur rent einis fattigette usta আকার প্রাপ্ত হইখেন এব ক্রতাঞ্জলিপুটে ময়ব্যাজকে প্রদক্ষিণপর্বাক আগাপে উৎপতন করিরা নন্দমণগুহার চলির। গেলেন। ময়ররাজও পাশয়ন্টির অপ্রভাগ গুইতে উচ্ডয়ন করিরা কিয়ংকণ চরিবার পর মন্তানে প্রস্তান করিলেন । ধ্যাধ সাত বংশর পাশহজে বিচরণ করিয়া অবশেবে বয়রবাজের ম্রারা ভ্রাবা হাব হাঁটে মক্রিলাভ করিয়াছিল। ut दिवा प्रमन जराप वसादेवांत सक्ष भावां (मंद गांवांने बनित्वन .---</p>
+<p>বপশ্বী ময়ররাজে করিতে বন্ধন।</p>
+<p>১৭ । পাগচন্তে করে বাগি বনে বিচরণ</p>
+<p>অহনি ন্রিল নিরে, আগুড়াওজান</p>
+<p>ধয়ি আছে দিন ছাড়ি ব খ চতে আগ</p>
+<p>আনি ধৰাৰ বসফ চবেচি এখন।</p>
+<p>লজিবা অবিল তবৰ্মন চেচন ে কথাতে শাতাসভাসমূহ ব্যাথ্যা করিলেন। তাহা তানিয়া সেই উৎক্ঠিত ভিক্ অর্থর প্রারে হইলেন।</p>
+<p>সমৰধান-তথন আনি চিলান সেই মহায়াজ। ]</p>
+<p>৪ঃ২--তক্ষকশুকর-জাতক।•</p>
+<p>[ৰাজা লেডবলে অবহিতিকালে ছইজন বুদ্ধ ছবিয়কে লগ্য করিয়া এই কথা বধিয়াছিলেন মহাকোপন হথন বিশিসারের সহিত কন্তার বিবাহ নিরাছিলেন তথন না কি কন্তার অনোগারের ব্যারদির্বাহার্থ ৰাণীগ্রাম দান করিয়াছিলেন। অভাতপক্ত পিতগতা। করিবে অধেষরিও ঐ গ্রাম কান্ডিয়া লইয়াছিলেন। ওজেও উভয়ের মধ্যে যন্ত ঘটে এব এখনে অঞ্চলকেই জন ধাত করেন। কোশলযাল প্রালিত হইয়া অহা স্থিত বিজ্ঞান ভৱিলেন "কি উপাতে অভাতপদ্ধ বন্ধী কথা বাব ? অহাতোহা উল্লু দিলেন, "মহারাল ভিলুনা গুৰিয়াছি মন্ত্রসুণল। জাপনি চর পাঠাইলা ভিল্ডা বিভাবে এ সবলে বি বলেন তাহা জানিলে তাৰ হয় " হাজা ভাষাৰের এই প্রস্তাৰ অপ্রযোগৰ করিয়া চর পাঠাইবার কালে বলিয়া দিলেন "ratusi fasire fet unatin uffern an unredife aten misi mifter i</p>
+<p>তগন বহু মালপুরুষ জেতবনে গিয়া প্রব্রগা গ্রহণ করিতেন 🛛 তাঁহালের মধ্যে দ্রইজন বুদ্ধ ছবির লেডবনের date vifin fastente enten ale aftese .- stetes an ment ale stat ton for काइ अववानत नाम इतिह मणितता त्य हिन जातांता मयत बाहि निया विता खात मयत कार्थिप्रहित्यमा ধন্দ্র হ তিবা আগণ আলেরা ৩নত মতঃবিয়কে ভাকিলেন। দরঙাবির জিজাসা করি লম. "বি বলিতেছেন</p>
+<p>"আগদি হুমাইতেংহৰ কি t° "আ স এখন মুমাইতেছি বা কি করিতে হই ৰ বলুন।" "বেধুন 99972 2</p>
+<p>আবাদের এই কোশবরার অতি এডবৃদ্ধি তি ব কেবল চাট + চাট খাভ উদরত করিতে জাদেন।" ভাৱত এরপ মলিবার কারণ কি ভগত ৷ অজ্যাতপঞ্জ উচ্চার উগরজাত বুনিবৎ হেয় অধ্যচ এই অঞ্চাতশক্রই তাঁহাকে পরালিত করিল। এখন তাঁহায় কি করা কর্ত্তবা অদস্ত দত্তত্বির লকটবাছ চমবাছ ও গাহবাং এই তিবিধ ৰাহরচনাতেদে হছও তিথিখ। অজাতশক্ষকে বন্দী করিতে হালে প্রকটবাহ রচনা করিতে হাব। কেপিনরাক অধুৰ পৰ্বতের স্বন্ধে নি মর উভয়গার্থে লৌধানপার বোদ্ধাদিগ ক স্থাপন কর্মন এব বশপুর্বক সম্থুধ থিকে অগ্ৰদায় হটন। ধখন ব্যিবেন যে তিনি অভাগ্লক্তর কটকে থাবেশ করিপ্রচেন তথন ভাষণ নিনাদ ফয়িতে করিতে গাবিত হইবেন। সাছ জালে পদ্ধিলে লোকে বেমন তাহাকে মৃষ্টা মধ্যে ধরিয়া কেলে এই উপান্নে তিনিও অমাত্রশক্রকে সেইরগে ধরিকে পারিবেন। ' বেশপরাজ 🖬 পরুব দা পাঠাইয়াছিবেব, তাহায় এই কথাবার্তা তনিতে গাইল এব তাঁহাকে গিয়া জানাইল। এসেনছিৎ মহণী সেনা লইয়া যাত্রা করিলেন উক্ত কোঁশল এবোগ করিয়া অগ্নতেশক্র বন্দ্রী করিলেন এব জাচা ক করেকদিন পরাগাবন্দ্র রাখিরা কট দিলেন । : ইইার<sup id="fnref:p241-1"><a class="footnote-ref" href="#fn:p241-1">31</a></sup> गर "डिनि चार करवत कत्रत कतिवमा" दनियां चताठगळ्क पदनपुष्ट कतितन अदः धांहार ताय मार बण बङ्गक्रोगोदी निर्वद क्लांटक छोटांड रुट्ट मण्डलेगश्चर्क रहशांत्रशांगीतत प्रशंह प्रति रिरांड शिल्ल । Tits und tiber in nico effetitene, ott witaus afatit eninate watenme an करिप्राहित्तक, किम्प्रितिक वृत्या अहेबन कर्णानक्षक हलिति गानित। वर्णनचारतत उर्णपत्र अकरिन পালোচনা হইল। শালা সেখানে উপরিত হইয়া ইয়া জানিতে পারিলেন এবং বলিলেন, "লিক পন, কেবল वरन नाह, गर्सल रम्प्र रहिया बुद्दम:क्रांस यागांदा प्रतिगृत हिल्लन।" अनला ठिनि त्मदे कटीड क्या बारम</p>
+<p>প্রবিদ্যলে বারাপনী নগরের খারগ্রাম্বাসী কোন প্রথার কাঠ আছরণ করিয়ার জন্ত বনে গিয়া দেখিতে পাইয়াছিল যে, একটা পুৰুত্বশাবৰ গৰ্ব্বে পড়িয়া গিয়াছে । সে উগকে নিষ্ণের গতে লইবা গেল এবং উহাকে 'তক্ষক পুৰুৱ' এই নাম দিয়া পুথিতে লাগিল : পুৰুৱশাবৰু এই সত্রধারের বচ উপকার করিত , সে তঞ্জ বারা গাচ উপ্টাইরা দিত, সে দাতে ভালো राजा दाहिया छेहा होनिया लहेहा बाहेज. मध्य कतिहा वांगी, बाहोंगि, मधद अझलि वांगियां দিত ।</p>
+<p>শুকরশাবক ক্লমে বড় হইয়া মহাবল ও মহাকায় ছইল। স্বরখার তাহাকে পুদ্রবং সেহ করিত। সে ভাবিল 'এই শবর এখানে থাতিলে, না জানি, বখন কে ইয়ার প্রাণ বধ कतिरव।' এই सम्र त जोशांदक गरेशा वान झाडिशा हिन। नवदनावक मान करिन, 'आसि এই বনে একাকী বাস করিতে পারিব না , আমার আডিণগুরু অন্তসন্থান করা বাউক, আমি জাতিগণপরিবত হটয়া বাস করিব ।" ইয়া প্লির করিয়া সে বনে বনে প্রবন্ন খুঁ জিতে খু জিতে একস্থানে বহু পুৰুৱ ছেখিতে পাইল এবং পূৰুৰ সন্তোষ লাভ কৰিছা জিনটা গাধা বলিব : --</p>
+<p>১। পর্বতে, অঃগ্যে বত<sup id="fnref:p242-1"><a class="footnote-ref" href="#fn:p242-1">32</a></sup><sup id="fnref:p242-2"><a class="footnote-ref" href="#fn:p242-2">33</a></sup><sup id="fnref:p242-3"><a class="footnote-ref" href="#fn:p242-3">34</a></sup><sup id="fnref:p242-4"><a class="footnote-ref" href="#fn:p242-4">35</a></sup><sup id="fnref:p242-5"><a class="footnote-ref" href="#fn:p242-5">36</a></sup></p>
+<p>৮। মনোরর বাকা তব গুনিরা হডাল কাণ</p>
+<p>যদি পলাৱন</p>
+<p>করিবে শুরুর কোন, আমরাই শেবে ভার</p>
+<p>যদিৰ জীৱন ("</p>
+<p>তৎক শৃক্য দুকল শৃক্রকে একচিত করিয়া জিজাসা কবিল, “ব্যান্ত কথন আসিবে ?” অন্ত শুৰুৱেৱা উত্তর দিল, "আজ সন্থাল বেলা একটা লইয়া গিয়াছে, কাল সন্থালবেলা, বোধ হয়, আবাব আসিবে । তক্ষক শুকব যুদ্ধৰূপন ছিল, কোন স্থানে থাকিলে জয়লাভ কথা ৰাইতে পাবে, ভাহা সে জানিত। সে একটা স্ববিধাৰৰ ভভাগ দেখিতে পাইয়া বাঞ্জিলেই শকরদিগকে আহার কবাইল এবং পরদ্বিন অতি প্রত্যুগ্ব সমন্ন হইতে তাহাদিগকে বুঝাইতে नांगिन, भंकठोतिवृाहरकमारझ्ल युद्ध छि । खेकांव । जनखर दा भग्नवाह रठमा वरिन । दा সবল শকরশাবক মাতৃত্তত পান করিত, সে তাহাদিগকে ঐ ব্যাহের মধ্যভাগে বাথিয়া দিল, তাहालर अग्र किता कोशानिशक राहेन कविहा दृष्टिन . बच्चा मेकवीवा आवाद अग्र किराद হতস্থিকে থাকিল। বন্ধ্যাদ্বিপের বাহিরে থাবিল অপেক্ষাক্ত অধিকবছর পৃহবশাবক ণণ ; তাহাদের বাহিরে ডরুণ শুকরসমূহ-যাহাদের দন্ত কেবল উদ্গত হইরাছে , তাহাদেব বাহিবে বড় বড় দাঁতাল শুকর এব সকলেব বাহিবে বন্ধশকবগণ। ইহা ছাড়া সে কোথাও দশটা. কোথাও বিশটা, লোখাও ত্রিশটা কবিয়া বাছা বাছা শুকবেৰ ওম রাখিয়া দিল, নিজের অবস্থানের মন্ত একটা গর্ভ এবং ব্যায়ের গতনার্থ একটা শূর্ণাকার গর্ভ খনন করাইল এখ এই গঠৰায়ের মধ্যে নিজে গাঁভাইবার জন্তু একটা পীঠ প্রস্তুত করাইল। ইহাব পর সে ংলবান যুদ্ধক্ষ শুক্তরদ্বিগকে লইয়া ইতপ্রতা গিয়া শুক্রদিগকে আখাদ দিতে লাগিল গ</p>
+<p>তক্ষক শকর হতক্ষণ এই সবল কাঞ্চ করিয়াছিল, ততক্ষণে ক্ষ্য উদিত হইল। বা)জ এক ধন্ত জটিল তপশ্বীর আশ্রমে থাকিন্ড। লে বাহির হইয়া একটা শৈশশিধরে গিরা দাঁডাইল। তাহাকে দেখিয়া শুকরেবা বলিন, "ভদন্ত, ঐ আমাদেব শত্রু আসিয়াছে।" তক্ষক শুকর খনিল, ‘‘ভন্ন পাইও না, বায় যাহা কবিবে, তোমরাও টিক টিক তাহাই করিও।” বায গাঝাডা দিশ এব থেন চলিগা বাইতেছে এই ভাব দেখাইয়া প্রশ্বাব করিশ, শুকরেরাও ডাহাই করিল। ৰাম শুকবদিগের দিকে তাকাই॥ মহাগর্জন কবিল, শুকরেরাও সেইকপ कतिन। गुक्तरिशित कोथ ८१थिश वाघ छाविन, ‘अहे गुकरधनाज कात भूरसित मछ नाहे. ব্দল ইহারা প্রতিশক্র হইয়। গুলে গুলা অবস্থান করিতে ছ, ইহানিশকে শ্রেণীবদ্ধ করিবার ষত দেনাবাহক । আজ উহাদিগের কাছে যাওয়া বৃদ্ধি কাজ হইবে না ।' সে এইরপে মরণস্যে ভীত হইয়া প্রতিবর্তনপূর্বক দেই কুটছটলের নি ছটে গে।। তাহাপে রিজমুখে ফিরিতে দেখিয়া কুট তপথ্বী নথম গাখা বলিল :---</p>
+<p>»। আশিহগা পরিত্রাগ</p>
+<p>করিয়াছ তৃশি কি হে আস গ</p>
+<p>অভয় কৰিলে মান</p>
+<p>নৰ্বচুত কি বা সুগৱাৰ গ</p>
+<p>গেয়ে গৃৰুৱেৰ মন বিজনুপ এপৰ কি কাৰণ গ</p>
+<p>नाई कि रह मछ रग । जाई बेनि डाबिइ अबन १</p>
+<p>ইহার উত্তরে ব্যাজ তিনটা গাখা বলিন :---<sup id="fnref:p243-1"><a class="footnote-ref" href="#fn:p243-1">37</a></sup></p>
+<p>ইহা ত্রনিয়া বট ছটাধর বলিল.</p>
+<p>১৩: এব্বেগর পুরলার করেন অস্তর মার,</p>
+<p>बहाको दिवार रोदा मंट्रमक्तिता होत.</p>
+<p>अक् राजि कात्र रह (हरिटल जनिव-सल.</p>
+<p>ৰাহি বাহি খড় ২৪ , ছেহে তার এত বশ ।</p>
+<p>তখন ব্যাপ্ত হলিল,</p>
+<p>১৯। জাতিপণ একমান</p>
+<p>দ্বিলিন্ত বন্ধপি সাথে গহ.</p>
+<p>ইল তেন, ব্যায়,---বেচ</p>
+<p>ডল্যৰুক্ ভাগবের নয়।</p>
+<p>জটিগ তাহাকে উৎসাৎ দিবার জন্ত আষার চুইটা গাথা বলিগ :----</p>
+<p>&gt;41 "#3 कारि कड़ कड विष्ठवर्गन.</p>
+<p>একসভে বহু জাৱা ব্যাহ বিচাৰণ,</p>
+<p>BIF. 414 48717, MIALW (828 1</p>
+<p>ভাঙ কি হইবে তেন, বশ, না কাৰণ ?</p>
+<p>101 @ Sais wire Mai Jell (423</p>
+<p>গণচাত হয়, জেন আমিয়া জগন</p>
+<p>হোঁ দানি ধৰিয়া তাৰে বিজয়ানে বাব</p>
+<p>वार्यत निवास करत हति अ लेगरा ।</p>
+<p>দেখ, ব্যাল্লহাজ, তুথি নিজের বন জান না। ভয় কি / তোমাকে কেবল গর্জন বরিয়া লক্ষ দিতে হইবে , তথন ছইটা শুকরও বে এক সঙ্গে থাকিবে, ইহা হলে হয় মা।” জটিলের উৎসাহে ব্যান্ত তাহাই করিন। এই কাৰ প্ৰকৃতিত কৰিবাৰ মন্ত শাহা বলিলেন :---</p>
+<p>১৭। নহনে লোগগহট লোভী অটাধয়</p>
+<p>এরণে উৎসাহ নাত্রে দিল বার বার।</p>
+<p>ভাবে যায়, পৰ্বাৰৎ জাইী হব হবে.</p>
+<p>গাই'বৰ আক্ৰমিশ গাইাবধাৰে।</p>
+<p>বান্দ্র হিরিহা বিষ্ণুশে পর্বততলে অবস্থিতি করিল। শৃৎরেরা তক্ষক শৃকরকে বলিন, "বামীন. সেই চোর আবার আসিয়াছে i" তণ্যক শুকর তাহাদিশকে 'ভয় নাই' বলিয়া আখাদ দিন এবং নিলে উঠিয়া গঠেষরের মধাবন্ত্রী সেই গীঠের উপর গাঁডাইল। ব্যায় গবেগে তলক শকরের অভিমুধে লক্ষ দিল, তক্ষক নিজের দেহ বিপর্যান্ত করিয়া অধ্যশিবে প্রথম গাইটীর মধ্যে পছিল, বেগ সংগ্রণ করিতে না পারিয়া ব্যাম্ডাও সেই শৃপাঁকার গর্ব্বে অন্থিমাংসপুথবং পতিত হইন। তক্ষক লুকব অঃনি সবেগে উথিত চ্টল, ন্যাত্মের चेकालान निराव मन अध्यम कताहेन आक्षेत्र करत भर्याख दियोर्थ करिया मारन थोहेन. দশেনে আহার সন্ধান শত বিশ্চত করিল এবং তাহাকে গর্তের বাহিবে ফেলিমা দিমা বলিল, "তোমরা এই দাস ব্যাটাকে ধর।" যে সকল শুকর প্রথমে ব্যাঘটার কাছে বাইতে পারিল, তাহারা এক এক গ্রান মাংস পাইন : বাহারা পশ্চাতে পেন, তাহারা বলিতে লাগিল, “হাঁগা, কাথের মাংগ কেম্ন গু</p>
+<p>তক্ষকগৃকর গঠ হইতে বাহির হইয়া পুরুরনিগের প্রতি দুঠিপাতপূর্বাক বণি", "কেমন হে, তোমরা খুব খুদী হও নাই হি ?” শুকরেরা বলিল, “আমীন্, ব্যাচাঁকে ত নিকাশ করিলেন, বিস্ত এই দাসীপুল্লের বে এক জন নারক আছে।" "কে সে ?" "বাধ সময সময় যে মাংস লইয়া বাইত, দেই মাংদের বাসক এক কৃট ভপরী।" "তবে এস, সে দ কি কা ব এমিকে কৃঠ ওপন্থী ঝামে। বিলখ দেখিয়া তাহাঁৱ আগমলগথের হিকে দুষ্টিপাতকাইতেছিল। সে শুকরদিগকে আদিতে বেবিগ ভাবিল, “ইহাঁরা বাঘটাকে মারিয়া, বোধ কাংডেছেন। বে শ্ৰুৰালগৰে আগতে যোগত যোগে আৰক, হৰায় বাংচাৰে মাহয়, মোহয়, এখন আমাকে মাধিতে আদিতেহে।’ দে পৰাখন কৰিয়া এক উভুখৱ বৃক্ষে আবোচণকৰিন। প্ৰবয়ো বনিয়া উঠেশ “তৰখাটা একটা গাছে উঠিয়াছে।” বেলানু পাছে ?’“উভুমৰ যাছে। শকরদিগের দারা মুখ পূর্ণ করাইগা গল আনাইল , এইর প কিয়ৎখণের মধ্যে গাঁচটার সমস্ত নিকডগ্রনি বাহির হইল, দেখা গেল গাঁছটা ঐ শিক্ডগুলির উপর সোজা ভাবে দাঁডাইয়া আছে। তথন তক্ষৰ অৰ্থিষ্ট প্ৰবৃদ্ধিগকে দৰে যাইতে বলিন, নিম্বে আছৰ উপত্ৰ ভয় দিয়া নাহে। এনা বাবে বুলটায় ৰূপে ৰজাগতি কৰিল। বেন উঠাতে বেৰু হুঠায়োগত ক্ষিৰাটিল,এই ভাবে মুন হিন হইণ, গাহটা উন্টিয়া পড়িয়া বেল। কুট ভপৰী ভূতৰে পৃথিত रहेवात कालहे जेक्यता जाशत पह बंध विषय कडिंग थव" जाबात मान्य बहिता किता এই বিষয়তত যাগের দেখিয়া বক্ষদেবতা বলিলেন।</p>
+<p>১৮। খনম বিটগিগণ এক্ষাক রহে</p>
+<p>নহাঁবাত ৰেখ ভাই ধৰায় দে সচে।</p>
+<p>(तडेबन काठिनन शाकिल निति ह,</p>
+<p>অয়াতির ভয়ে করু নাহি 🖬 ভীত।</p>
+<p>একাহাড়ে বিবালির ব্যার মহাবন।</p>
+<p>44311 8(1, (21 14144</p>
+<p>হায় ও ভাগন, এই উপয়েহ বৰষ্ঠাত হাপটঙাগে বুৱাইবাৰ এজ পাঁতা আৰ একটা গাঁধা ব্যিদেন :---</p>
+<p>&gt;&gt; 1 31%1 শার্ম বার</p>
+<p>উভয়ের বহিয়া জীবন aptare offera</p>
+<p>পুৰুৱেহা ক্ষিণ পথৰ। তক্ত শূৰুর আবার বিজ্ঞাসা করিব, "তোমাবের আরে কোন শহল মাছে কি।"শূরহেরা বনিয়, 'না, গ্রন্থ আবাগের আর বেগন শঙ্গ নাই।" অবরর তাহারা তক্ষশূরহকে মতিবিক করিয়া আগনাবের রাজা করিবার উক্ষেতে জন আবেংশ করিতেসেন। তাহারা মটিনের পানীর ই শগ্রহ পূর্ণ বহিছা জন আনিছা দেই উতুবর রক্ষের বুলেই ওক্ষকের অভিষেক্রিয়া মন্পর করিন। তাহায়। তক্ষ কর মন্তকোগরি অভিযেশকারক চালিয়া বিন এব একটা শুকরীরে তাহার প্রমামহিয়ী করিল। রাজাবিগকে উচুম্বর কাঠের পীঠে বসাই।। দদিশাবর্ত माध बाल कठिराक कतिरांत रा थाना थाह, छाहा थहे नमा इहेराइटे स्वर्दिठ হইবাছিল।</p>
+<p>अहे रागांव दर्शन कहियांव काल गांधां त्यत प्रायांत वर्तितन :------------------------------------</p>
+<p>4+1 Bart gungen</p>
+<p>গৰণৰ চাৰ আৰি</p>
+<p>সৰুল পুৰুছে;</p>
+<p>"সাৰা তুদি আৰা ৰয়" বলি তাৱা অপকেল</p>
+<p>ৰ্ষতিৰেক কৰে</p>
+<p>गपररात-- वर्षन रहतरस हिल राहे कडेल, रहत हटिया हिलन कल्फरनका अर: काह दितांग সেই বন্দদেবতা। ]</p>
+<p>০৯৩--মহাহালিক-জ্যানক। িপাঁথা খেতবনে অগন্ধিতিকালে প্রাবতীয়ানী কলিগর বর্ণিককে উপলক্ষা করিয়া এই অধা বলিয়ানিদেন। ইহারা না কি বাণিলার্থি থাতা করিবার কালে পাতাকে মহায়ান দিয়া ত্রিশারণে ও শীদসমূহে এটি 🕏 Etsifen att finsifen. "ere minsi murte fefate minis miris mirais miras firs gri गरेंगे " ममन्त्र राहाता भवनठ मकटे कडेता बादा पतिन तरा वित्र भव भाव तक काम'त आपन कतिहा পথ হায়াইল। দিগতাত পথিমেখা তথন অন্ত্রীর থাত্রীন অংগো বিষধ করিতে ভারিতে মারপরিংকিত अवहें। माओर उक्त राशिए गाहेल। छांहांता ताढ़ी बांबरा ये नत्कत छल डेगरनन कहिल बयर हेहाह भक्त (शीगा) मान कहिन, १९ कलि राज कलगित बहेर रह, गांध गलिक कलगर्भ प्रतिश अजीव्यांत दहेत । यहारादा चारिल, 'aह इत्का मत्या त्यांव इक समन्त्रकात कहेत्वरह , देशांत गुर्कायत्वन अस्थानि मांग तावम कहिता त्यरा रहिय , र्राथ १४, खांहरा छात्रा हटेटा लागाई सह गाउँन।" खरन अवस्थर-पत्क खार्था। गर्भले अवस्ति भाषा रहणन कदिन : चाननि दिव हान प्रदेति धानप्रक्रमनां बनशांश वि.एठ प्रदेश । प्रनिर्ण्या देशांठ जान कविम, समनाय कविम छुट्टा विहेरिन अपर कारांत गर दक्षित शिरकत अस्त्री नांग रहम्ब सदिन। মধন মানাবিধ সহল থাক মাজির চটল। উচা জোরন করিয়া তালারা পশ্চিমণিকের একটা পাথা হেবব<sup id="fnref:p246-1"><a class="footnote-ref" href="#fn:p246-1">38</a></sup> ৬। পর্ণাচ্চর তলে তার</p>
+<p>হচিম হাৰিছপ্ৰ</p>
+<p>পধহালি সপকাল নিৰাৰণন্তৱে. কিন্ত, হায়, মৰ্গ তাঁৱা ।</p>
+<p>মোহৰাৰ প্ৰস্পাৰ</p>
+<p>খনি সেখা এইরপ বধা বলি করে :--- । "রলমিক এই জল</p>
+<p>দেখি ভাই মনে লয়,</p>
+<p>হইতেছে মধ্যে এর ধলের সঞ্চার. ৰাটিয়া পৰ্ব্যের নাথা</p>
+<p>মেথি মোৱা গাই কি না</p>
+<p>খান্ত,বান্নি, নিৰায়ণ ৰাইজে ভক্তার।' কটিল পংশ্যি গাঁৱা</p>
+<p>ৰচ্চ ক্ষাৰিল জন</p>
+<p>ধারাকারে সেখা হতে হইল নিঃস্ত.</p>
+<p>সে জল হয়িয়া পাষ দে কৰে ভৰিয়া তাৰ.</p>
+<p>যত উল্লা, ৰণিকেরা হল পুলকিত। •। কিন্তু, হার, মূখ তারা ।</p>
+<p>মোচবলে প্রন্পন্ন</p>
+<p>এইকণ বলা বলি করে পুনর্বায় :-- "এস মোৰা ভাটি গিবা</p>
+<p>চলিংগর পাগা এবে,</p>
+<p>८वथी यां क लक्षि किना चल्ल शबद्धांदु " &lt;। কাটিন মলিগ লাখা</p>
+<p>অস্বনি নির্গার চ'ল</p>
+<p>भौति इन्द्र स्वत्र मह, मार व वन्द्रहरू, আন ক, হুন্মাৰ, গাচ</p>
+<p>রিচার পারসসম</p>
+<p>ৰকাতৃণ আছি আৰু উষা স্বমাৰ। দ। টেপি এই সব লবা</p>
+<p>বণিকো চটাৰনে</p>
+<p>থাইল, করিল পান ইচ্ছা ৰত যায়, কিন্ত, হার, মর্থ তারা !</p>
+<p>সোহৰশীয়ত হয়ে</p>
+<p>মতন সহয় এক করিল আহাব। শকিসের শাধা এর</p>
+<p>চল ভাই, কাট এবে"</p>
+<p>বলি তা হা দেই শাৰ্ষা করিল ছেমন, ম্পনি সেখান চতে</p>
+<p>বাহির হইয়া এল</p>
+<p>বিষ্যাধন্তীগণা সালকারা মারীগণ। &gt; । আয়ংক প্রশা তাখা,</p>
+<p>বিচিত্র বসন পরা.</p>
+<p>গত গত নারী হেন দিল দরশন, গ্ৰহোৰ ব্যবহু পায়</p>
+<p>চোগহেত নাহী এক,</p>
+<p>ৰেষ্টা পাঁধ গাঁচিশটী বসগীৱতন। ১১। মায়ে এ রম্মীপণ</p>
+<p>ন্যগ্ৰোগে করি বেটন</p>
+<p>খণিক্ষেরা করে কেনি শীতশ হায়ায়, শনের উরাসে সবে,</p>
+<p>বচৰণ হিল ইচ্ছা,</p>
+<p>গুৰ্ণাছতি থেয় ডা'রা ভোগের ভৃঞ্চায়।<sup id="fnref:p247-1"><a class="footnote-ref" href="#fn:p247-1">39</a></sup></p>
+<p>গানিচা কৰল আৰি *</p>
+<p>বছসলা জবা ক ড</p>
+<p>পত্তিশ চৰ ভক্ততে না ধাৰ গণন।</p>
+<p>১০। পডিল স্বাণিক বস্ত</p>
+<p>উল্লাৰহাৰ আৰু ১</p>
+<p>ৰম্বণ গভিল সেখা বহু ও পাৰুৱে.</p>
+<p>চেথিয়া বাণিখন্নৰ</p>
+<p>ৰান্তিতে নান্তিন মৰে</p>
+<p>বোৰাই ৰবিতে গাঁচী লৈ হৰ বা পাৰে।</p>
+<p>२९। जिन्ह, हात्र मन खाता।</p>
+<p>যোহলাৰ পরব্যর</p>
+<p>ৰশা বলি এইয়প ৰুদ্ধ যায় ব'য় :--</p>
+<p>"এন কাট হল এয়</p>
+<p>ৰাইদে সম্বাদ পৰ</p>
+<p>নিশিষ গ্ৰহত শাল হাৰ সৰাৰায়।</p>
+<p>১৬। চরি এ চাতণ ভগা</p>
+<p>সাৰ্যবাহ পায় কথো.</p>
+<p>ইট কুচাঞ্চলিপটে ৰশিন সৰাধ.</p>
+<p>"এলাগৈ ছাত্র হব</p>
+<p>তোময়া বণিষ্যাৰ</p>
+<p>কি বোৰ করিশ ডক্ত বন ত আয়াৰ ?</p>
+<p>১৭। শহলশাবা বিল বচ্ছ সলিল অচুর, তুলিগ করিল ভান থায় সুমধুর,</p>
+<p>পশ্চিম রগণী বিহা তুবিল অরত, বলাকান্য বস্ত ধাব করিশ উত্তর।</p>
+<p>मार्थां कि व्यनहां कहिडाक, रस ? स्वी इत, सनि मन कसान प्रकत</p>
+<p>১৮। শৌও মনোবে চরুর গীতণ রায়ায়, নাবালেছৰ তাহার কি উপযুক্ত হয়;</p>
+<p>এখন গুলুর শাঁশ যে করে হেমন অকুচক্র থিত্রছোহী হর সেই মন 🕫</p>
+<p>১৯। সার্ববাহ একা বরিকেয়া বহু জন, না মানিশ কেছ ভায়া ভাষার বারে।</p>
+<p>गहेत महात हाड निनिठ कुठेवि, चार्राडन कुण्यूल कडिटन थहार। ২পিফেরা ছেদনের ভত সুস্ফুলে শিগাছে, দেখিয়াই লাগরাল চিন্তা করিয়াছিলেন, ইংগা তকাতর হইলে আশি জন দেওয়াইয়াছি , তাহার পর দিবাভোলন পথন ও পরিচারিদা দিয়াছি. শেবে পঞ্চৰত শৃকট পুৰ্ব বরিয়া বহু ব্যব্ধ দিয়াছি, এখন ইহারা বলে কি না যে, আমার এই গাছটাকে সমূলে ভেগন করিবে। ইহারা অতিলোডী, এক সার্ধবাহ বিমা चड मकरतहे आगमताई ? हेश काविश हिनि, "এह बन रर्फ्या दांचा, अह कन छी रमांच, এত জন অনিচর্মগর ছটির' যাঙ" বলিয়া নেনা সমবেত করিলেন। 4रे उठांड माठा विश्तिथित नाथात चारक विगर कतित्वत :------------------------------------<sup id="fnref:p248-1"><a class="footnote-ref" href="#fn:p248-1">40</a></sup><sup id="fnref:p248-2"><a class="footnote-ref" href="#fn:p248-2">41</a></sup></p>
+<p>বাজ, সাঁৰ চট্টগণে ফিলি খেব নাচি যাত প্ৰাণ লাভ কেত zidata fant mia</p>
+<p>जन प्रम प्रशंहांद</p>
+<p>জনীতত দেহ। নাগগণ ডাহাই করিল। অনস্তর তাহারা উত্তর শাখা হইতে পতিত কখলাদি পঞ্চশত শকটে স্থাপন করিয়া সার্থবাহকে সঙ্গে লইল, নিজেরাই সে সমস্ত বারাগসীতে লটবা গেল উল্লেখ গতে সে গুলি স্থাৰিয়া দিল এখ তাঁহাৰ নিকট বিষয় নইয়া নাগগোৰু প্ৰত্যা সর্বন করিল। च्यतस्त माला देशराम विवाद त्या हरती थांथा ववितम ----</p>
+<p>২৬ ৷ এ ভাষণ স্থীয়ৰ</p>
+<p>আভানিত লকা ক’ব</p>
+<p>লোভৰণীসত বেষ চা না কথন</p>
+<p>স্তুতি চোল স বয়গ</p>
+<p>চলৰ সে ৰমুখৰ</p>
+<p>হবে না প্ৰকল তাও গুৱাতিৰ মন ৷</p>
+<p>২০। চাধের ভাষনী তঞ্চা</p>
+<p>বেৰি ভাৰ হেন লোৰ</p>
+<p>ৰীউড়ক, অনাসক হও ভিছপৰ</p>
+<p>ণালিলে এ বিহু২গ্র</p>
+<p>হৰ ধানিপথাংগ fame miner was a care o</p>
+<p>( এই लाभ धर्मरामय कड़ियां मांछा प्रशिशम "छेभावकवर्ष शृदर्श व्यांसर्गशांधन प्रतिकहा प्रहारिमान आश Retifen waat wirten enterteint sant wart aco. আনহার তিনি সন্তালয়ত ব্যাখ্যা করিলের। জাতা প্রিয়া সেই হণিকোঁ তোভোপরিষক প্রাথ চটল। f NERTA-BER Nifers feine int ainain at mifs fente int nieter i 1</p>
+<p>৪১৪–স্বাধীন-জাতক। [w[248 Brite eritesso ates afasiftena disterne Brems afat with cabere खर्राइठि स्रांत औ क्यां दनिशाँह तन । यांडा दनिशहित्यन डेमानक्षेत्र शाहीन मलिर्डश योग मान्यप्रदेश बाल मान्यपार्थ्व प्रप्रताः जमनगुर्खक त्मचात्व वीर्यकाल यात्र कत्रिधाहित्यन् । अन्यत्र উगानकहित्यन वार्ष्या हिनि गरे कठीड कथा यगिताहन - ]</p>
+<p>পরারানে মিধিলার স্বাধীন নামক এক বাজি বধাধর্গ রাজম্ব করিতেন। তিনি চতমারে, নগরমধ্যে ও প্রানায়ছারে চরটী দানশাগা স্থাপন করিরাছিলেন এবং এমন মহাদানে প্রবৃত্ত ररेशहितन १४, मण्ड व्यूपील चात्र इतिगाता थालाभगम्लन खातावन हिन ना। अरे দানে তিনি প্রতিধিন ছগ্ন গত মৃত্রা ব্যয় করিতেন। তিনি গঞ্চশীগ রক্ষা করিতেন এবং গোষধ গাদন করি তন রাষ্ট্রানীয়াও উঁহার উপদেশমত চলিয়া মানানি পুণ্যাস্ট্রান করিত এবং মৃত্যুর পর দেবলোকে মন্মলাত করিত। ইগাতে দেবরালের অধর্থ নামক দেবসভা পরিপূর্ণ হল। দেশপুনেরা দে দে আসীন হটরা দেশরা লর নিকট মিধিলারালের শীলাচারাদি ওণ কীৰ্ষন কথিতে লাগিলেন। তাহা শুনিয়া অক্ত দেবতাৱা মিথিনাৱালকে দেখিবাৰ ইদ্ধা করিবেন। বেগ্যাল পুরু তাঁহাদের মনের ভাব ব্যাতি পারিয়া বিজ্ঞাসা করিলেন, "रणमदा यागीन बामारक स्वित्त काल कि ?" छांडांडां डेखड जिलन " हा स्वरहास।" এখানে আনহন কর।" নাতলি "বে আজা ' ৰলিয়া 📰 বোজনপর্বাক মিথিনা নাদ্য উপস্থিত इंडेरनन ।</p>
+<p>দে দিন পূর্ণিয়া তিথি। লোকে সায়নাশ সমাপনপ্রস্কিক আরাদের জ্বা য হারদেশে বসিরা আছে এমন সমরে মাতলি চন্দ্রমণ্ডালর সাঙ্গ সাঙ্গ রাও চালাইতে লাগিকে। সোকে প্রখনে শনে করিন, ধরি দুইটা চন্দ্র উনিত হইয়াছে। কিন্তু হখন হওখানি চল্লাগের মতিক্রম করিয়। আসিতে লাশিন, তথন তাহারা বলিন, “এড চন্দ্র নয়। এ বধ, ইয়াজে এক জন দেবগাঁভ আছেন ৰণিয়া দলে হয়। তুনি কাহার জন এপ প্রথক হিলে, সৈয়তাক निया तथ आमरम कवित्याकन ? (११४ वर, आगारनद दावाद कारहे , अत्यार का तरा । আমাদের রাজা ধার্মিক, তিনি পর্মরাজ।' ইহা বলিতে বলিতে ভাহারা আনন্দে প্রকৃতিত হইল এবং ক্লুডাঃনিপ্ৰাট আৰ্শ্বিত হইয়া প্ৰাপম থাপা ৰলিল ----</p>
+<p>১। আছোকি আছত মতা! সংগ মত মান শ শিলাৰ.</p>
+<p>দিবাহৰ প্লাভত ত</p>
+<p>ৰপথী মিথিলায়ায় তবে।</p>
+<p>মাত্রণি রংখানি ভতবের আরও নিকটে আনয়ন কটিলেন , লোকে শক্ষ্যালা/ি হাবা প্রস্থা করিতে সালিল , মাতলি নিবিদা নগরী তিন বার আধলিণ করিয়া স্বায়ন্তবনের হার দেশে গিয়া রথ যিত্রাইনেন এবং পশ্চিমরিকের বাতারন-বেহলীর নিকটে জর্মারোচন-সম্ভায় অবরিত চইলেন। এ দিন রাজা দানশাশাগুদি পর্যাবেলণ করিয়া কি নিয়মে দান করিতে হটবে কর্মচারীদিগতে আগ বলিয়া দিয়াচিলের এব পোষ/গ্রহণাত্তে সমন্ত দিয়ালাশ অভিবাহনপূর্ব্বক অমাতাগণসহ অলহত নহাবেদিলে পুর্বনিবের বাতাহনাতিমধে আসীন रहेता भर्यत्रक कथ्थानरूथन कतिगणहिता । अहे नमगढ माटनि पाँहारू तथारदाराभंत मह পণ্ডাগ স্বরিলেন এবং অন্তরোধান্তে তাঁহাকে নইয়া প্রস্তান করিলেন। এই সনাম্ব বিশন করিবার রক্ত শাল্য নিঃলিখিগ প্রাযাগুলি বলিলেন :---</p>
+<p>त्मापालव शहरित संघटित</p>
+<p>১১ বেবসুল গৃছিলান sterns feare fernen (mit 42 4fe -</p>
+<p>খয় তবি দৃগতি ধাৰ</p>
+<p>•1 "42 314 413164</p>
+<p>দেল হয়'হ শ বেৰ</p>
+<p>গেখিতে হোমার সমে চান।</p>
+<p>SUR CITY'S ALL</p>
+<p>হ'বাছৰ তথ প্ৰত্যিকাৰ</p>
+<p>53(33 8'5 763</p>
+<p>त शालन संरक्ष गणाता"</p>
+<p>যাতশিৱে করিয়া হলৰ</p>
+<p>&lt;। शिरादेश प्र चुग</p>
+<p>× 3 93113</p>
+<p>12212 4 414 81/21/4</p>
+<p>का राजि (म निराहाय</p>
+<p>(प्रराह) क कड़िण गड़त ।</p>
+<p>দেবপুলগণ হাইমান er Enfan (aft etra</p>
+<p>कहिला क विस्वयन</p>
+<p>2221 11"E-T"- -</p>
+<p>ব্য প্ৰ পা≥লাৰ আৰ<sup id="fnref:p250-1"><a class="footnote-ref" href="#fn:p250-1">42</a></sup></p>
+<p>“যোগলোকে তথ আগমন</p>
+<p>। বালেন গেবেন্দ ডাবে</p>
+<p>মাজিলার ম্যার্থার কারণ।</p>
+<p>চৰেচ্চ ৰাজাৰ্থ আয়</p>
+<p>মমন্ত্রই দেবের আহন.</p>
+<p>ব্যাক ভাষা হয় আছে</p>
+<p>কর ভোগ দিবা স্থ নিতা।”</p>
+<p>ত্ৰহাঁৱ ল জোৱে থাকি দেবরাজ শক্ত দশসহত্র যোজনব্যাপী দেবনগব, সার্দ্ধ ছিকোটি অপসবা এবং বৈ। প্রাদাদ, ঠিক ছই সমান ভাগ করিয়া মিথিলারাজবে এক ভাগ দান কবিলেন দেবসম্পত্তি ভোগ কৰিতে করিতে বাছা স্বাধীন মন্ত্রমাগণনায় নগ্রশাত বংসব অ হ বিদেন। কিন্তু লেখনো কে এই ভাবে অবন্ধিতি কৰিতে কৰিতে ক্ৰমে তিনি হটলেন, ভিনি দিয়া চথে আৰু প্ৰীতি পাইলেন না। এই বস্তু একদিন তিনি সন্থে জার্রাপ করিবার কালে বলিলেন,</p>
+<p>৮। স্বর্ণে আনি এক দিন নতাব নাগীতে</p>
+<p>গৱৰ আৰন্ধ আৰি পাইডাৰ চিতে</p>
+<p>এবে বিস্তু এ মন্ডলে চই না প্রসর</p>
+<p>চটল কি আহিঃগণ্ড ? মহণ আগয় ?</p>
+<p>অথবা কি মচ জ্ঞায়ি চংযতি এখন</p>
+<p>এ দখা জেৰেশ মোৰ চল কি ভাষণ ?</p>
+<p>শক্র উত্তর লিলেন :---</p>
+<p>»। इह मार्टे जांब्राच्च . चरत महा छर.</p>
+<p>হত নাই মৃদ তদি অথবা বারপ্রপ্র ।</p>
+<p>পণা ও পরিত্রা * তব হয়েছে নিঃশেষ এবে,</p>
+<p>হুতল ভাহার আর কেমনে গাইবে তবে ?</p>
+<p>১০1 জল্বাপি এখানে থাকি ত্রহরি শ দেবসর</p>
+<p>ভঞ্জ মম অন্তর্গ্রহে দিবা স্থপ অহবহ।</p>
+<p>শক্তের অন্তর্গ্রহ প্রত্যাখ্যান করিয় মহাসন্থ বলিলেন ঃ---</p>
+<p>১১। যাচঞালত মান কি যা যাচঞালত ধন--অপরের মতা হার হৈ মতন।</p>
+<p>১২। পর্যন্ত স্থথ আমি ডপ্রিস্তে না চাই</p>
+<p>নিছকত পৃথাললে তথ খন পাই।</p>
+<p>তাহাই প্ৰায়ত কথা নিজৰ আগায়</p>
+<p>গর অভগ্রহ বিবা আজি ঘটে যার।</p>
+<p>১৬। তাই আৰি নয়লোকে ফিরিয়া এখন</p>
+<p>হুৱিৰ স্থালকণ বহু সম্পাদন।</p>
+<p>ছইৰ সূব্বী লাত, দান্বীস জাৱ</p>
+<p>গেট তথা হয় বেই ছেন সহাচায়।</p>
+<p>গরে না এমন হাবা দে হন কথৰ</p>
+<p>অনুতাপনিবে হয় হয় যাতে মন।</p>
+<p>বাজার কথা তানিয়া শত্রু যাতলিকে আজ্ঞা দিলেন, "বাও, ব্যক্তা স্বাধীনকে মিথিনার গইর। তত্ততা উন্থানে রাথিয়া আইস। গাঁডনি তাহাই করিলেন। বাজা উদ্ধানে পাদ’বচরণ করিতে গাগিলেন। উ'ংয়ক দেখিয়া উদ্ভানপাল পবিচয় লইল</p>
+<p>1078 নারৰ রাজা ক গিয়া সংবাদ দিল। আধীন আসিগাছেন জনিয়া নায়দ উদ্যানপালকে বলিলেন, ' তুদি অগ্যে গিয়া তাঁহার এবং আমার জন্তু ডুই গানি আহন সাদ্ধাইয়া রাখ।" উপ্লানপাল ফিরিয়া থিয়া থাছাই কবিল স্বাধীন জিজ্ঞাসা বরিলেন, 'কাহার জন্ত চই খানি আসন সক্ষিত করিলে ?' উদ্ভানশাল উত্তব দিল, ‘‘এক খানি আপনার হুত এবং একধানি আমাদের রাজার জন্ত।” ইহা তনিয়া ঝাধীন ংশিলেন, “এবন কোন প্রাণী আছে যে, আমার সপ্থপে অধ্যনে বসিতে পারে।” অন্তর তিনি এক খানি আসনে উপবেশন করিয়া অপর<sup id="fnref:p251-1"><a class="footnote-ref" href="#fn:p251-1">43</a></sup> খানির উপর পাদ স্থাপন করিলেন। এই সমরে রাদ্রা নাবদ দেশানে উপন্থিত হালেন এবং श्वतिमाद रक्तमा कतिया अक गांद छेगदगन कतित्तन। अना दांब (य. अहे नावम घ धोत्मय অধন্তন সপ্রম পুরুষ। তখন নাকি বোফের পরমায় একশ্ত বংসর ছিল। মহাসর নিছপণবেলের এত কাল জীবন ধারা করিতে পারিয়াছিলেন। জিনি নারদের হাত ধরিয়া উন্নানে বিচরণ করিতে করিতে তিনটা গা । বলিলেন :---</p>
+<p>১৯। এই ক্ষিক্ষেত্র নগ এই মলনালি</p>
+<p>সন্দর নির্গমপথ মহেছে তাগায়</p>
+<p>মল বিঃদরণ তবে . চই পালে তার</p>
+<p>সবল তথের বাজি লোচে মনেগ্রা।</p>
+<p>এই মোতৰতীপৰ কৰা কৰ ড'নে</p>
+<p>ষণ্ডিকে পাৰ্বে জাৰা বহিত বেষন।</p>
+<p>&gt;* ! यहि इम्मीह अटे ग्राहहिगी जब ebuic terraisen mer fansen</p>
+<p>চন্দ্রখাক থিপু'নর মধয় ব্রহনে</p>
+<p>গণা হৃণরিত , ছের পোতে ভটগেশে</p>
+<p>হকার বহুর হারি হযোগে বেশে ।</p>
+<p>১৯। সের কের সেই ভান, সেই উপবন</p>
+<p>(मन मनी, अपनिये बाहाक मजति !</p>
+<p>fan alsi Miffes milen mais</p>
+<p>কোধা তারা ? এক ভ্রন(৬) বেণিতে না গাই।</p>
+<p>किरन सां मांगी। रण्ड अन रम अपन</p>
+<p>শশুৰৎ চক্ষে সৰ আৰু, আমাৰ।</p>
+<p>নারণ ব্লিলেন, "আপনি দেবলোকে প্রজান করিবার পর সপ্তশত বংগর অতীত হইয়াছে , আমি আপনার অর্তন গণ্ডম গুরুষ। আপনার সেবকগণ সহলেই মতামধ্যে পতিতে চুইয়াছে। এই আগনাৰ বুলক্ৰমগত থাৰা, আগনি ইংা ভোগ কলন।" ইংবাৰ উমবে প্রাধীন বলিলেন, "বংস নারদ, আমি এখানে রাজ্যশান্ডের অভ আসি নাই। আমি এখন পণ্যামন্টান করিব।</p>
+<p>১৭। বেবিহাছি ক'ট আদি বেৰতা তৰন,</p>
+<p>চহার্দ্বিক উদ্ধানিক জভার বাধার</p>
+<p>হালিয়াহি কর কার দেবতা সমা’ল</p>
+<p>প্রেয়ারি সেবরায়ে ব্যায়া সন্থথে।</p>
+<p>১৮। দেবলোকে দীৰ্ঘৰাল বাপিলাভি আনি</p>
+<p>দ্বিয়ন্থৰ সৰ্ক্ষণিৰ কৰিয়াছি ভোগ।</p>
+<p>সক্ষরমাংসাশামী ত্রহারিশা ছেব.</p>
+<p>োহাৰেৰ মঙ্গে প্ৰথ পেৰেছি প্ৰচুৰ।</p>
+<p>181 दिशि आ मेकन लुदि आ मकन देव</p>
+<p>कितिय (इथांत भूग) छेगार्थन उना.</p>
+<p>চরিব ধ শ্বর গাবে বাঁচি বত ধিন।</p>
+<p>इक्ता त्यांत नांदे यांत त बद कतिगठ।</p>
+<p>২০। যে পথে চরিলে জীৰ মণ্ড মাহি পায়</p>
+<p>বছ প্ৰত্বৰ্শিত মেট স্থপৰে এখন</p>
+<p>5 Tora a an an an asistans en পাৰে চলিপ জাত ভাৰেন নিৰ্মাণ ।"</p>
+<p>মধাসব নিষ্ণের সর্বক্ষতা বলে এই গাথা করেকটাতে সমন্ত সক্রমণে বলিলেন। তথন মারদ বণিলেন, "দেব, আপনি রাজ্য শাসন করুন।" আধীন ব্রিলেন, ' বৃৎস, রাজ্য कांसांत व्यासावन नाहे। अहे मधनंज दश्मत जाभि य मान कत्रित्राम, अधन अक मधारहत्र মধ্যে আমি তাহা বান করিতে ইচ্ছা করি।" নারদ বলিলেন. "ইহা আত উত্তম সবর।" তিনি মহাদৰের প্রস্তাবে সন্মত হইয়া মহাদানের আয়োজন করিলেন। স্বাধীন প্রাহ কান দান করিয়া সপ্রম দিবলে দেহত্যাগপর্মক তরপ্রিশ ভবনে জন্মান্তব প্রাপ্ত হটলেন। [ধর্মবেশনাতে ≓াতা বলিলেন পোবৰতত এই র পই পালন করিতে হয় ৷ ° অত পর তিনি সতাসৰু হ বাবা कहित्यम, তাহা তদিয়া উপাদকবিগের কেছ কেছ লোতাগরি-ফল কেত কেছ বা সভুবাবাল কা প্রান্ত হইলেন। নমবংগন—তথন আনন্দ হিলেন নারত রাজ) অনিক্লছ ছিলেন সক্র এব আমি হিবাব বাধীন রাজী। }</p>
+<p>৪৯৫ দশ্যব্যহাপ হাওক। [পাতা লেতবন্দে অংভিতিকালে অসমুপ দান্যগুৰু ° এই কথা খণিয়াছিলেন। ইহায় স্থিতব হুৱাত অঃনিশাতে হুচিয় জাতকে † বশা হইরাছে। তবা বাগ এই খাব করিয়ার কালে যাল বুদ্ধপ্রবুধ এমন পৃঞ্জত ভিন্ন খাছিল। নইঃছিলেন বাঁহালে সংবোচাৰে পাপলল ই হইগছিল। তিনি কেবল र्णहारितरकरे रात्र हिराहित्वन् । এकहिम जिक्त्री बर्फ्रनातांत अटे सारमद अम्पना कोईन कहिन ৰলিতে হিলেন "দেখ ভাই হালা এই অসমল হাবের লভ থবন ভাব পাত্র নির্বাচন করিয়াছেন যে বাহা হিগকে হিলে হাতার মহাফল প্রাতি হইবে কেবল ওচিরোই হাব পাইটারেন।" এই সময়ে পাতা সেখান উপরিত হাঁর। টোরাবের আলোচামান বিষয় আনেয়া বনিলেন "বেশ আমরা প্রার বুক্ষের সেবক হাঁরা জোপনরাজ বে পারাণার ছির করিয়া ধান করিবেন ইয়া আকর্মের বিষয় মহে। বখন বুছের শাবিচাৰ হটে নাই তপনও আটান পণ্ডিতেরা উচিত্যামেটিতা বিচারপূর্ব্বক বাব করিতেন।" অগস্তর তিনি নেই অহীত কথা হলিতে নাগিবেন :---]</p>
+<p>প্ৰাবালে তুল্হাছো ইশ্ৰঞ্জৰ নগৰে যুধিষ্ঠিয়-গোত্ৰজ কেৰিবা নামে এক বাজা বাজৰ ইরিতেন। বিদুর নামক এক ব্যক্তি তাঁহার ধর্মার্থাহশাসক ছিলেন। কৌরবা এমন মহাৰান করিতেন যে, ভাহাতে সমত অন্থলৈর অধিবাদী বিশ্বিত হইয়াছিল 15 বিস্ত মাহারা এই দান নাত করিয়া তোণ করিত, তাহাদের মধ্যে এক ব্যক্তিও, অত্তবধা দুরু ধাহুক, পঞ্চনীৰ প্ৰযন্ত পাৰন ব্যাতি না। তাহারা স্বলেই দ্রুণ্ডীস ভিল কাজেই বাজা<sup id="fnref:p253-1"><a class="footnote-ref" href="#fn:p253-1">44</a></sup><sup id="fnref:p253-2"><a class="footnote-ref" href="#fn:p253-2">45</a></sup><sup id="fnref:p253-3"><a class="footnote-ref" href="#fn:p253-3">46</a></sup></p>
+<p>ৰোগানয় গ ইতে সন্থান. ১০। "ইচারা রাজণ্যহীন জীৱশাসক্রানয়ক কর</p>
+<p>ধান্ত ব্যস্তৰ সমাহ বাসকাম বিপ্রগণ</p>
+<p>গুরুময় করন ভোজন 201 হুপাত্রে করিয়া দান</p>
+<p>গহাপণা করিব আর্চন।” হতে পছে দীৰ্ঘ নগ</p>
+<p>গ্রথ আর কক রোমারত 111 br 1</p>
+<p>গতৰুটী খলি ধসন্নিষ্ঠ মাল আজানিত দল্</p>
+<p>গঠাৎ দেখিৰে মাত্ৰ আ ধনিন্দলে অহ মাৰ্বা---</p>
+<p>কোখা হতে চইল উদয় ৷ যেন কোন কাঠরিয়া</p>
+<p>প্রাক্ষণ বলিয়া পরিচিত। क्षमत अवरिज असे হানি এ লগণ খগ</p>
+<p>নিমন্তৰ কৰা কি বিচিম্ন #</p>
+<p>যোগা মর গাইতে সন্মাৰ ইচায়া ত্রান্সগাহীন 1.67 নী ধশাও জানবত</p>
+<p>কর অক্ত প্রাহ্মণ সন্থান গ ২০। জীতভাষ বিপ্রগণ</p>
+<p>অগ্ন মন কক্সন ডোৱন</p>
+<p>সহাপণ কৰিব অৰ্জন “ স্পাতে ক্ষিয়া হাৰ</p>
+<p>আস আম বহেডা লকচ চরীজন্তি আমলবি 45.8 দার্ডন বছরি বেল</p>
+<p>শিয়ালের ক্ষ ক্রমধর 44.1 ইন্দুপুট ধ্যমেত্র *</p>
+<p>পদ্মমধ্যিত্রিত অপ্তন এজপ বিধিষ পণা</p>
+<p>ৰেচি হায়া কৰে অৰ্থাৰ্জন</p>
+<p>তৰ বিগ্ৰ নাবে পরিচিত্র। ২৩। ব'ণক্ষমান ভারা</p>
+<p>নিমস্থ করা কি বিচিত স হানি এ লক্ষণ ভূপ<sup id="fnref:p254-1"><a class="footnote-ref" href="#fn:p254-1">47</a></sup></p>
+<p>"afastaf@ att tarites alaista new stérieure stat</p>
+<p>451 PLA 4218'S SEB. ett este at fautana-</p>
+<p>कर विश्व मार्य महिडित ह atfa 4 891. 89.</p>
+<p>fange wat fo fefen ?"</p>
+<p>•रेरारा उ'चराकेन.</p>
+<p>(राजा नह माहेरक महान</p>
+<p>47 CH 3151 7817. ann alle win famite</p>
+<p>रत्ते वय कड्ड (etga.</p>
+<p>तभ ८४ कडिया सन</p>
+<p>सारित महिर महत्वा ! 4+1 68"17 #Baafe</p>
+<p>খাঁহ পাঠি তর'ৰ বন্ধন</p>
+<p>लनक, बिडात (१ था</p>
+<p>যাত কৰ্ম আৰি ভাল্পৰ. 150 (115 Feire 1 40</p>
+<p>EN (12) ATTA #12(5%)</p>
+<p>হানি এ হলগ, ভগ, f-325 #31 f# fafes ? "</p>
+<p>"रेशना उचिनाधीन.</p>
+<p>(र शे नर शीरेट मद ब.</p>
+<p>ৰৰ হল বাছৰ সহাৰ i 151 BEBIE fenne</p>
+<p>মন্ন মন করুন জোঙন 🕫 enten pfest nin</p>
+<p>महायुग महित आफ ता"</p>
+<p>TRIFER BENGAM</p>
+<p>শধোমবর অগ্রাহা 42.1</p>
+<p>জীর্থদ্বর চারি বেরে</p>
+<p>ষয়ে নিয় পাপ প্ৰস্থাময esterne fare erre</p>
+<p>TRIFICE CHE CH REE. না সাপিলো বনি ইয়া</p>
+<p>বিচারিয়া বেশ্ব, মহাপদ.</p>
+<p>তৎ পি সম জে সেই</p>
+<p>হান্তৰ বহিছা পৰিছিল ৷</p>
+<p>#ানি এ লম্প, তপ,</p>
+<p>ৰিমহূৰ কয়া কি বিচিত গ' BEE / देशांश डांचनांशेन</p>
+<p>ধোগা নয় পাইতে লগান.</p>
+<p>দী দাহতানমত</p>
+<p>মন অন্য প্ৰায়ণ মন্দ্ৰি। 10) &#36;'2014 (42.91</p>
+<p>51 33 493 (EIGH</p>
+<p>স্থপাত্রে বহিহা হাব</p>
+<p>বহাপথা করিব আজন।" মাহাহা কেবল সমাজের ব্যবহারাত্রপারে ত্রান্থণ বলিহা গণা, এইরণে তাহাদের প্রততি প্রদর্শন করিয়া, যাঁহরো প্রস্তুট আন্তণপদ্বাচ্য, নিয়ের গাগাঁহয়ে বিদর উথোদের চরিত্র বৰ্ণন করিলেন :--- । ১। শীদ্বাদ পারাতির</p>
+<p>গণিয়, ধেৰ, গানক প্ৰায়ণ</p>
+<p>বর তথ করিংউ তোহন।</p>
+<p>ষ্টা হ ক বি , বোগ্য বাৰা ৫৭। একাহারী, হবা তারা</p>
+<p>আগও মা গাংশে তথন</p>
+<p>ঈহণ হাজণ, ভগ,</p>
+<p>धानित कहिरा जिन्नभग বিষুরের কথা তনিয়া রাজা জিজ্ঞানা করিলেন, ‘‘সে’ন্য বিদূর, এবৃংবিষ অগ্রদানাহ टा पराया द्वावाय था दन !" विषुव छेछा वित्यन, "ग्राताख, छाराया छेठत्र विषयरछ নলমুলগুংার অবস্থিতি করেন : “গণ্ডিতবর, বদি এইরুগ হয়, তবে তুমি নিজের প্রভাববলে াঁহানিশের সন্ধান কর। পদন্তর রাজা মনের আনন্দে থলিলেন. । একত রাক্ষণ উরি;</p>
+<p>গান্তাস্কি তারা পীলমান.</p>
+<p>অতিশীয় ৰায়িঃ সন্ধান 1</p>
+<p>নিষ্ঠিয়া আন হেখা মহাসত তাহার আবেশনত কার্য্য করিতে সঙ্গত হইয়া বণিলেন, "বে আজা নহা রাজ। আগনি ভেষী ৰাজাইয়া নগৰৰাসীদিগকে বলন যে, ভাহাৰা সমন্ত নগৰ সুসজিত কলক, দান দিউক পোষ্ধ পালন করুক, এবং শীলপালনে প্রাইজ্ঞাবদ্ধ হউক। আপনি নিদ্ধেও পরিজনসহ পোষধগালনে রত ২উন। অনস্তর, প্রত্যায় ভোজনসমাপনান্তে শীলগ্রহণ- পর্বের তিনি একটী জাঙীগঙ্গপর্ণ বরুও আনাইলেন এবং বাজার সহিত পঞ্চালে • প্রধিপাতপর্বক প্রত্যেকবন্ধদিগের গুণ স্বরণ করিতে কবিতে ঝলিলেন, "যে পঞ্চশন্ত প্রদোকর্ম উত্তর হিম্বত্তে নন্দমণগুহায় বাদ কবেন, তাঁহারা থেন আগামী কলা আন্নাদের জিলা গ্রহণ করেন।’ এই রপে নিমলণ করিয়া তিনি আকোশে আই মটি পূষ্ণ নিক্ষেপ করিবেন। পঞ্চশত প্রতে কযুদ্ধ যেখানে বাস করিতেন প্রশাগুলি সেখানে দিহা ভাহাদের গায়ে পড়িল। তাঁহারা ধ্যানবলে ইহাব বারণ বস্তিতে পারিলেন এবং রদারলি করিডে দাগিলেন, "মারিবগণ, বিদুরপণ্ডিত আমাদিগকে নিমন্ত্রণ ক্রিয়াছেন। ইনি যে সে লোক নতেন, খয় ব্যাছর .- এই করেই ব্যক্ত লাভ করিবেন। ই হার প্রতি অন্তগ্রহ প্রদর্শন করিতে ৼইবে।’ এই বলিয়া তাহাবা নিমল্রণ গ্রহণ করিলেন। পপ্থলি ফিরিয়া আসিল না দেখিয়া নহাসত ও ব্যিবেন যে নিসন্ত্রণ গহীত হইয়াছে। তিনি বলিলেন, "মহাবাজ, প্রভোকবঙ্গণ আগানী বল্য আগমন বরিবেন। তাঁহাদের সংকার ও সন্থানের আয়েজন করন।»</p>
+<p>পশ্বদিন রাজা মহাসংকারেব আয়োজন করিয়া মহাবেধীর উপর মহার্চ আসন সজ্জিত করাইর। বাথিলেন। প্রত্যেকবন্ধগণ অনবতপ্ত হদে স্থানাদি করিয়া যখন দেখিলেন, প্রাণরক্ষার জন্ত আহারাছির বেলা উপস্থিত হইয়াছে, তখন তাঁহায়া আবাশপথে গমন পর্বক বাঙ্গাদণে অবতীর্ণ হইলেন। রাজা ও বোধিযুব প্রসরচিত্তে তাঁহাদের হন্ত হইতে পাত্রগুলি গ্রহণ কণিলেন, তাঁহাদিগকে প্রাসাদের উপরি ডলে লইয়া গেলেম এবং উপবেশন তবাইয়া দশিশোষক-প্রদানান্তে থান্ন ও ভোজা পরিবেষণ করিতে বাগিলেন ।</p>
+<p>প্রত্যোকবদ্ধদিগের ভোজন শেষ হটলে ব্রাক্তা উচ্চাদিগকে পর দিনের জয়ও নিয়ন্ত্রণ করিলেন। এইরপে উপর্যুগরি সাওদিন মহাধান চলিল। সপ্তৰ দিনে ৰাজা সর্ব্বপরিষ্ঠার দান করিলেন। অনন্তব প্রাত্যকবুছগণ বাজার দান অন্তমোদনপূর্বক আবাশপথেই স্বস্থানে ফিরিয়া গেলেন, পরিছাবগুলিও তাঁংাদের সলে সলে গেল।<sup id="fnref:p256-1"><a class="footnote-ref" href="#fn:p256-1">48</a></sup> र्वाडरन। हिनि अव हिन स्पंतलन "द"म डाग्र "रहहे (ण व) र एसरब रिग र्युम्प्युत ७ मझ्प्युत मेरामरकांत्र महिरा मार्गक देशोंने मण्डाप्रदेश मरकांत कहिर किंत स्ट्रीसाइट मरकांच कहिरांद क्य दि अग्रहेति स'रहेक । अन्यव हिनि अग्रह वेदमानानि लहेश क्रण्टरन त्रमन कडिंग्वन अह भाय'रक अनिमांग भूर्गक बिज्र मा कहिग्यन तरह वर्षमाहद मध्यांद वहिगठ आवांद राग्ना ग्राग्ड तरे प्रद्रणगरर बन्न कि बर्डरा बडा दहिडी रनून ;" मांग्र दन्मिन्न "दरि हर्ममन्त्र मरवांत्र दक्षित क्रिया हो करेदा बाक তাৰ আৰাজ্য সংখ্যায় হয় কাৰণ জিনি ধৰ্শতাঙাগালক। ভাষানী বে আতা ৰনিগা তাগাই अधीवांत वहिल्लन कर गांदनित आवत्याक विवद्रा वहिता लड्यनगावात कि बह लाप स्टेश (तालब) हिन्दि s'es क arif mirra Erreta कहारेलन प्रक 'enfetist's is गूमा करिण्यत Giste to प्रायद स्व भागरित केरहरे दे रहे में के अप महिशायन सक सिठीरत मलाह गई में जी हे अहे महिन न राज्य रहा कांत कहिरणना प्रतिष्ठ को र भन हे अध्याद समझात्रा कछ कहि हराइ दिस्रम सह वारमाहक धर्मरम्याणहिष्टे हरे। महिराव रणेगाः हेरेग दिव वहिता पिति छत्तांद्रिपत यह त रहे दिर रह झांद्रियां परिव माहिमुला क शेन कहिल्लन । &gt; हिम्रेल क रिलान अहे अधकांद्र धर्मजाइड कथा - रनि शनकांदी रकरत रहे स्थान प्रबंधे गई। माहेराव दांगा। नेना दिव कवि । दिनि ने न्यप छेन्छ द रम्प्रम्पक हान कडि त्य। শ সানি মহ আপকা উৎস্টাময় পাল বোপাল পাল পৰা আগা কৰি সেই আৰু পোৱৰ কৱিশেৰ होरहम देवल जहन वहिग्यन । ि यहां कडे यन च ध्यप्रणांड वर्र्धानंतरम वहिग्ठ तो गायन। डांगांडा वनिग्यम "বেৰ ভাই অমৰ ভাষামী ধৰ্ণদানৰ সংখ্যা ভাষিয়া চলা ধৰ্শদান বাহিত পাৰৰ আমনাকে অনমৰ ধান করি গ্রাননা কিত্র আনন্য ভাবিয়ানিশসন জিনি এই বাশনর বেগা পাত্র নন একারণ দিনি সাত্র সব ধৰ্শসমাপতি ৰ বিয়াহিলেন সিনিও আপনাদক সদায় অনুসদক বি ৭৪ 1 করিয়া বে সম্বায় তথাসস ৰ হাৰ ৰুৱিয়া হলেব । স্থাপত বেখিলন উ লা আপাড়া খেপালৰ ব জি নাই দিনি ধৰ্মখানী অভগ্ৰ দি নই d रांग्र हेन्द्र नांद। का कहे शिव (गे वनांग्रहेक यह रहांहन कहिशाधन होराजाउँक8 मान भेडा ग्रम। अरेड ग म्परे यह हिन छहार "शरक ठारावरे कार्य रागा परिव ग रागारे गठिठ रर्डाण्ड।" हिल्हा •हेडन बणारणि कडिरन्डल दबन गरण नामा (मर्पन देन तठ हहेरा गांहापत बांदगंडा אות לנוז מויחים אולוריה מז גוירים "נוא ושייזי נפניו מיאל נו ליפיוז אוביייניוב छेगरक माखा मारा हरेग ह अपन मारा चम्म शाखा चार्चित हह बाहे जरनत अहेवर्ग पहिनानिन। খনছা হিৰি সেই অঠাস কথা আরম্ভ করিস্পন ------------------------------------</p>
+<p>পুরাঝানে ধারাণদাল প্রমন্তরামক এক রাজা দর্পাংব পাশাচার ২ইলে বিরত পারিলা পশ্দিশ হাজধন্দ প্রতিপাশনগর্ষক ১ দিছ রাজ্য শাসন কার ন। রাজার হবাদন বিচারালর একপ্রকার জনগ্রীন হলন। ব্রফর নেগের বোষ বেদ গ প্রবন্ত হবৈর গহার। ঠাঁহার নিক' মধ্যি ত করি গলে এ ক ।হালি কে জিজালা করিলেন । কছ দি আৰু পুত্ম দি ন "হায় ন ধা কি নগাহহাবন হতি আ মনাচে তুত্রাণি হোর অভগবানী দেশিত পাইদেন না। অনগর জনপদবাগীরা তাঁহার স্তরে দি বলে, ইহা জানিবার • ज िन कर्राणाह गत डेशव डाखादणाव नांव विद्या श्रेग्वाहित्य मदन कडा-दरम्म ধ দীরাজ্যে বিচরণ করিতে লাণিলে। বিস্তু হার লোম্বর কথা বলে বেগগেও এখন লোক বেধিলে গাইলেন না।</p>
+<p>একদিন ব্ৰম্বন্ধ সীমান্তছি কোন গঙগানে উপন্দি হইৱা হোৱ খান্দ্ৰৰ ৰ ংশ্বিত ধর্মনাশার বনিয়াহিলেন এখন সমায় তেন্ডো ক্ষনীয়েলেটি বিভবস্পার জীনক ভূবামী বহু অত্যুচরুগড় মান কারতে বাইতেছিলেন। ধখনাশাগিত প্রবর্ধনা স্বকৃৎারদের রান্নাব দেখিয়া তাঁহার মনে মেহের উদ্রেক হইন, নি ধর্মশাল'র প্র'বন করিয়া রাজাকে ৰলিলেন, ‘‘আপনি এখানেই কিছক্ষণ অবস্থিতি কঞ্চন।’ অনন্তৰ তিনি গহে গিয়া নানাবিধ ক্ষাদ খাদ্য প্ৰহত করাইলেন এবং ২৬ লোকের দ্বাবা মল্লবাঞ্জনাদির পাত্র বহন করাইয়া ঠ আদম দিবিয়া আসিদেন। এই সময়ে হিমালয়বাসী পঞ্চাতিজ্ঞাসম্পদ্র জনৈক তাপস এবং নময়লগৃহা চটতে জনৈক প্রত্যেক্বদ্ধও আগমন করিয়া ঐ স্থানে উপবেশন করিদের। ওখামী বাজাকে হত্ত প্রফালনের ভল দিয়া নান বিধ স্কুস্বান তপ্রাজনাদিস্য অর- পাত্রগুলি সাঙ্গাইখা তাঁহাব সন্মথে স্থাপত কবিলেন। বাজা দে সমন্ত গ্রহণ করিয়া নিজের eration সাজগতে দান কৰিলেন, ব্ৰহণ গ্ৰন্থ কৰি ঘাল ভাপথকে দিলেন , ভাপস প্রস্তোকরছের নিরুটে গিয়া বাষ হল্তে অরণাত্র এবং ছলিণ হল্তে কমগুণ ধারণপূর্বক দক্ষিপোদ দিলেন এবং প্রাত্যকররের পারে অর নিক্ষেপ করিলেন। প্রথ্যেতবদ্ধ আবাহাকে নিয়য়ণ না কৰিয়া এব কাহাবেও কিচ ভিজ্ঞানা না কৰিয়া আচাৰ কৰিতে লাগিলেন। ওঁহোৰ ভোজন শেষ ইউলে ভস্বামী চিন্তা কবিতে লাগিলেন, ‘আৰি যাচা হাজাকে দিলা। তিনি তাহ আগণ ক দান করিলেন, আগপ দিলেন তাহা তাপসকে, আহার ড পস দিলেন প্রডোব্যন্থকে। প্রডোকংক কার্যকেও কিন্তু 'রজাসা না ব্যবিয়া এই সময় মাগ্র করিলেন। এ সকল ব্যক্তির এরণ ভাবে দান করিবার চেত কি ? এডোৰবন্ধই বাবেন কাহাকেও কিছুনা ধৰিয়া ভোজন করিশেন ? থিজাসা করিয়া দেখি, ব্যাপার কি /' অনন্তব তিনি এক এক জনের নিকটে চিয়া ভাঁচাকে প্রদিপা ১ শর্মক রিজাগা ব্রিতে লাগিলেন , তাঁহারাও একে একে উত্তর লিবেন : --</p>
+<p>1 *eren stehten nin</p>
+<p>शंशो व वि मध्य प्रत</p>
+<p>থের যার অতি ভক্ষার</p>
+<p>এমন প্রত্য এক</p>
+<p>দেখিলায় এই বান</p>
+<p>এসেন্ডৰ ব্যস্তা হোডে তাৰ i</p>
+<p>डेरव्र हे उछ्टल साबि</p>
+<p>) রেখি উপলিয় প্রেম.</p>
+<p>चत सिन् रहांहरत्व छत्त.</p>
+<p>998 St 233 79</p>
+<p>যাঞ্চরালি মারারণ</p>
+<p>নিত আহে বৰসৰকাৰে।</p>
+<p>1) Wferm atse uns.</p>
+<p>ৰিত্ৰ নি চা না থাইগ</p>
+<p>রান্ধ ৭ করিলা হার সব। witen Beis cates</p>
+<p>ষাও ডাম বুঝাইহা</p>
+<p>কোটি ৬ মগ্ৰার পলে তব ,"</p>
+<p>। “একে ড রান্ধণ হলি</p>
+<p>RE INTER RITTER</p>
+<p>সহাবিধ কর্তব্যে মিপুণ.</p>
+<p>07 31229 (1191-</p>
+<p>โคโลวิ มนลง ฟเส.</p>
+<p>". Por sta an antino.</p>
+<p>গৌতমপোত্ৰজ বিপ্ৰ।</p>
+<p>পুজেন নৃপ্তি যাবে</p>
+<p>গুলাই ডোমার এই বার</p>
+<p>হাল্লা করিলেন দাব</p>
+<p>संरक्षे संदर्धाक्षत</p>
+<p>274 Al*Co3 77 418.</p>
+<p>61 313CH 3154 316.</p>
+<p>প রাগার না বিচারি</p>
+<p>কিন দিনা তাপনেৱে নৰ।</p>
+<p>কাৰণ উচ্চাৰ যে যে</p>
+<p>গাৰ তুমি বুৰাগয়,</p>
+<p>খেটি নমন্বায় গছে তথ,"</p>
+<p>"वार्ति कांगि गृह] लाग</p>
+<p>পৃথি দাৱাস্তমণে</p>
+<p>डेनावन पहे बाहे जान,</p>
+<p>বাবিত জনের সম</p>
+<p>অ হি আমি অজ নায়কৃ,প।</p>
+<p>ৰিস্ত কাৰসেবাৰত</p>
+<p>। ইनि क्षि दलदात्रो</p>
+<p>ঙগঙ্গায় দিবা নিশি</p>
+<p>গীৰ্বকাল আছেন নিয়ত</p>
+<p>ধাৰ্শ্বিক, পরমজানী,</p>
+<p>দাবের হুপাও খনি,</p>
+<p>আৰু কেছ নয় নাঁৱ মন্ত ।”<sup id="fnref:p258-1"><a class="footnote-ref" href="#fn:p258-1">49</a></sup><sup id="fnref:p258-2"><a class="footnote-ref" href="#fn:p258-2">50</a></sup> ইনি কিয় অনাসক</p>
+<p>খণাকা, সময়টাৰ</p>
+<p>গান্ন এ'বে দিন্দ সে কাৰণ।" ১০। "নীয়ৰে আছেন ৰসি</p>
+<p>হাৰে বিভাগ.</p>
+<p>#বি উাৰে জিল্লাসা এখন. তাপৰ করিশ্য দান</p>
+<p>থিনছ তোধন স্তথ্য-</p>
+<p>चन्न, माध्म, शिविष बाक्षत. ১৫। মীয়ৰে খাইলা একা</p>
+<p>ৰ্বনেধ হা কাহাকেৰ</p>
+<p>রউজে একটি হবা দেবে।</p>
+<p>ৰল দেখি ৰম্বাইণা গ a caste Stente</p>
+<p>शाव कर त्यादि जन्मां ।" ১৯। “নাক্রি রখন নিজে -</p>
+<p>ৰলি হা তগৰে কজ rata per afara ana fate atfs wfa ferni.</p>
+<p>NO COLORES NO</p>
+<p>জিংমার না হরি প্রমান 391 बित्रदा वहिकत.</p>
+<p>ৰৰ্কাশাপ ৰিন্দি জ</p>
+<p>হেরি মোহে গরি সাধনীল त ८३ दोर शत्म जिल्ला.</p>
+<p>মাংস্যাক আৰু আৰি ভিজ। swi B'stei ferer unt.</p>
+<p>গাঁৱাপাঁৱ বৰি দাঁৰ<sup id="fnref:p259-1"><a class="footnote-ref" href="#fn:p259-1">51</a></sup></p>
+<p>জাতক</p>
+<p>বিংশতি নিপাত</p>
+<p>৪৯৭-- মাতজ-জাতল।</p>
+<p>শিল্পা রেতের ম অব্রিতিভালে বংগ( **গ )-চার উদ্যবের স্বতে * এই করা হলিংছিলেন। অংখাদে অগ্বমান পি ৩াণ ভারমান জেতান ংইতে আকাপপণে পিছা সচয়াচত দিবাবিংাতার্থন জৌৰাটা মগতে উদ্ধন সাহায় দ্বাবে অবাচতি করি, চন। এই প্রিয় না জি পর্যলগে যালা</p>
+<p><em>Scan pages 199–259 of the <a href="https://archive.org/details/in.ernet.dli.2015.303470">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p199-1">
+<p>'দগগকে' বলিলে কি বুৰাইবে ? ইয়া কি পজোংশাহনের ভূমি-বেগানে রাজগৃংহর ও শানিন্দিকের লোকে চাৰ করিত স&#160;<a class="footnote-backref" href="#fnref:p199-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p200-1">
+<p>रफरर-रफ रहेता लांगीता ता बत कात ।&#160;<a class="footnote-backref" href="#fnref:p200-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p203-1">
+<p>বিষ্ধি কথা ও উত্তাবহুকাজগনেত্র'ছ প্রথম পরে উপদ্রন পৃষ্ঠা ১৪ ও ২০০ চিহিত পৃষ্ঠ মই য়।</p>
+<p>† কিমৰ বা কিল্পেন-সংকৃত সাহিত্যে কিমৰগণ বেৰবোগিৰি পথ-ভুৱলৰবৰ এবং সহাতৰিপুৰ। भाषित हेशारी हेंटर कोर (टियाक) र्गता बनिछ।&#160;<a class="footnote-backref" href="#fnref:p203-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p203-2">
+<p>गकाइर-ठावावि "कि, बहु", भावत क बर्द ।</p>
+<p>[Skt.] पूर्णाण्डे- स्न-रहाता काण्ड वरीर मा कागड़ रही वाहा नांबाराइव क्षम रहाला वारक : हिक बवारन, (बांग रा, गूर्णा-विंठ ना, बहे वर्षहे द्वनक।</p>
+<p>20-5&#160;<a class="footnote-backref" href="#fnref:p203-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p204-1">
+<p>বিষতট্টান-দিশ্ৰানহান । এটা স্ব ক টহা বাকের মাধা দেখাঁৎ বেধান হটতে শ্রোত হিপলবে গিগাছে) বুৰায়। † বেশুৰও -- এবাবে এই পন্থটা বাপের বাণী এই অর্থে এহব করিডে চইবে।&#160;<a class="footnote-backref" href="#fnref:p204-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p205-1">
+<p>1 * frechtigte went menteren</p>
+<p>তি তথ গাইবে থাতি এই বনে।</p>
+<p>ভাষ্যা গৰে ক্লি আগায় অবৰে</p>
+<p>পাবে পঞ্চা সহা হাত্রার ভববে।</p>
+<p>এই কথা শুনিগা চন্দ্রা বনিগলন ভুই আমার কি বলিলি " তিনি দি হলাদে গৰ্জন কৰিয়া এই গাথা খনিবেন —</p>
+<p>১১। তালিব পরাণ রালকলাখম</p>
+<p>তবু ভাষ্যা শেৱ দা হৰ কথৰ।</p>
+<p>হবি ৰাশসক দেবিয়া আমারে,</p>
+<p>ৰিনা হোবে ডাই ৰখিলি কিম্ব্ৰে।</p>
+<p>চন্দ্রার ভর্ষ সনায় রাজার অত্রাগ বিলুগু হইল। িিনি বলিলেন ---&#160;<a class="footnote-backref" href="#fnref:p205-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p205-2">
+<p>মলে 'বনতিমিৰসতত বি এই গদ আছে। টাঙালাৱ ই ার অর্থ কচিচাছেন 'বনতিনিৰ পুণ তবমাৰক্ষী। रनहिवित पूर्ण कि ? गक्य य छत्र यूंबल्टराय सांग्यकत गक्ष्मन जावाटक अहे विरन्दर्गी सारी रात ! সেশাৰে টাগাৰাৰ বালেন, বনাঃবিয়-গৈ কিথিকা তিনি কোগিছাত্তখকৰী এই পাঠাছৰও দিনছেন। কো বিশার-আবপুপ। আবার বোগ হয় এই পাঠই সমীটন। ইত গুর্বে কাতবর আতবেও তিবির গুলের [Skt.]&#160;<a class="footnote-backref" href="#fnref:p205-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p207-1">
+<p>भई ६ ट्रायपाड यक प्रधार: ट्रायमा डांवकरण्यत प्र पड यर्ड पूर्णिप रकत भाषरार्थन करेगा कि क्या कोटक मागा ।&#160;<a class="footnote-backref" href="#fnref:p207-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p208-1">
+<p>ats fen 1</p>
+<p>রামা বিরব্রককে একট বৃহৎ অটানিডা বান করিরা সেবাবে উচ্চার বিধারোৎসা সম্পাবে क्वारेरात् । अट्यूनंग्ला, बांबा प्ट्रेटक नावांना नवत्रवांनी श्वीच कानाकहे जानादिव छेन्दात गांधहेत्त्व। titta eifi siecafen Beste, Beste ales Bette erairfs-cafes Beste teufe æra गहन बन्दरगानेन्द्रे ठेनहात अहन कतितां कांशनिगरक चांधीप्रकांत्राया यस कडिग्णम । रिपोर्टन नधर हिरन नररणाठी बराजब राज स्पर्यतरङ निवटन कविडा कहेता द्वारान अवर दक्ष प्रमाटगांडविड कियू-</p>
+<p>· देशंटक दुवित्व घरेटन मा बानाव नंद दिशाक हिन।&#160;<a class="footnote-backref" href="#fnref:p208-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p209-1">
+<p>এক একার শিকারী পক্ষী। ইয়ারা cagle আভীর। পরে বেখা যায়, ইয়ার আর একাট নাম ছিল শবে 'বিলাচা' এই পদ আছে। ইয়া'য়েজ্ব' নৱ কি গ সকাকায় কিন্ত ইয়াৰ অৰ্থ করিসাহেন 'सन्गप्रयात्री'।&#160;<a class="footnote-backref" href="#fnref:p209-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p210-1">
+<p>(हार (१) म रहिटगायका ), परिण टकत्र निरत थवा माध्यमत छेणात १व गर्फा शारक ह&#160;<a class="footnote-backref" href="#fnref:p210-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p212-1">
+<p>(8ई (43, था हि कात चाहर 254.</p>
+<p>आहिन (2.साह है।हे आहि (त आहर)</p>
+<p>mite fens (sis . &gt; 20 mas.</p>
+<p>রামা তরি , মন প্রথী ডিতেরে এখন ।</p>
+<p>ইহা তনিয়া দিছে বঁলিল :---</p>
+<p>১২। 'সাৰণ এ কাৰ্যা তেন নিতৰ হোৱাৰ, চল কৰি গিয়া ভৰ বজৰ সহায়।</p>
+<p>विध्य व दिग्म साहि, देवाविटक का दस दिख गावि निरफते कि रकान कारत बारक ?</p>
+<p>হিংচ, ভোনকে আগ্ৰে গিয়া শাৰত দুইটাকে আলান মিতে ৰলিল এব° তাহাকে পাঠাইহা পার: শুটেখপাজ জন মন্দন করিতে করিতে মাইতে লাগিল। তাহাকে দেখিনা জানপদেরা ভাবিল, ‘’উৎক্রোশ আমাদের উক্সা নিবাইরাছে , কছেণ আমাদের পরিছিত বন্থ পর্যায় লইবা দিয়াছে, এখন দেখিতেরি আনহা আল পর্যায় হারাটব , সিণ্চ আহাদের জীবনায় করিবে।" হৈ। ভাবিয়া ভাঁছার। মরণ গম থে, যে বিকে পারিল, পশামন করিল। বিংহ ব্রহ্যবে সিম আয়াতে ও থিতে গাইল না।</p>
+<p>অমগৰ উৎক্ষোৰ, সচ্চণ ও প্ৰেম দিং ১৫ নিকটে পিশা তাহাকে প্ৰথম কৃত্যি , সিংহ তাহালিগকে মিত্রহার উপযোগিতা ব্যাইয়া খনিল, "ভোমরা এখন হগতে ক্পমত্রভাবে মিত্রগর্ম মন্থুর হাখিবে।’ এই উপদেশ নিয়া দিশ্চ প্রহান ক রব। তাহারাও ম ম হানে চলিয়া গেন।</p>
+<p>প্রেনী নিষেত্র শাবকরিগের প্রত্তি দ্রষ্টিপাত করিয়া বলিল, "বন্দ্রবিধের সাহায্যেই আমরা পুদ্রহয়ের জীবন লাভ করিলাম।" সে এই প্রথের সময়ে তে. নর সহিত আলাণ করিতে করিতে बिरवर्ष वांचा कडिया हरती गांधा बल्लि :---</p>
+<p>&gt; । গত মিত্র সম্বতনে গায় বস্থাপ</p>
+<p>ধাৰ হে নি.গমচিছে নিজেৰ মালয়ে.</p>
+<p>গত ঠারে সিয়ত্র'ণ, মহৎ বে জন</p>
+<p>भारत बिन्डर कर होशंद यांग्टर।</p>
+<p>रेट्य बना गर्शनक क्षेत्र जाव्हारन</p>
+<p>2131</p>
+<p>হুহিৰত কয়ে কোকে কয়া তব্ব বাগ,</p>
+<p>থিতের সাহায্য পেরে আমরা তেমন</p>
+<p>আছি প্ৰথ বন্ধি দুটা শাৰকে হ থাব।</p>
+<p>২৬—চ&#160;<a class="footnote-backref" href="#fnref:p212-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p213-1">
+<p>চতুশ শচ্চর অর্থাৎ চীবর পিগুপাত, শব্যা ও তৈবন্য।</p>
+<p>t जिरिथ अखारश, अर्थाद (&gt;) গাডেরগটিসেখন* ( निष्कत्र निला कडा (प्रथांदेहा आखत निकडे रबनी উপहात গাইবাং অভিথানে চীৰবাদি প্ৰভাৱ গ্ৰহণ করিতে অনিচ্ছা প্রদর্শন, (?) সামত্রমন- ( গরোকতাবে অর্থাৎ মুৰাইগা ভিন্নাইয়া এমন ভাবে কথা থলা বে, তাহাতে নিজের গুণাই একাশ পারা) , (০) ইরিয়াপথেন বি'বাপনং চোলচললে অন্তেম ডাক লাখাইনা বেওয়া।।&#160;<a class="footnote-backref" href="#fnref:p213-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p215-1">
+<p>त्रस्टक क्रोडेर सांव</p>
+<p>বহাভাবে পঙ্কে লিপ্ত ৰন্দ্ৰ</p>
+<p>ৰঙ কই সহি ৰ গা</p>
+<p>খগতগে জাভেন নিয়য</p>
+<p>মান্থবের কার্ব্য বাহা</p>
+<p>সমন্তই সাৰধাবে</p>
+<p>মরিয়েন সহা সম্পাদন</p>
+<p>ধাৰ্গনি ইইডে ব্যক্তি</p>
+<p>an fir minister</p>
+<p>গহিৰেৰ এ বা সে কাৰণ ±&#160;<a class="footnote-backref" href="#fnref:p215-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p215-2">
+<p>উপরে পূর্ব। ছারিছিকে এখ্যজিত অগ্রি। ইয়ার মধ্যে ব্যয়া তগভার নাম পঞ্চপা। সাধারণত গণখীয়া বে সকল অনুষ্ঠান করিয়া লোকের মন তলায় উদ্ধালক অন্যচরনিগকে সেই সমন্ত করিতে বলিতেছে। ততীয় গণ্ডে ১০৮ৰ পাঠের পাদনিকা ভ্রাইয়া। বল্পলি নাজনা। বল্পলিবার বলিকো বাছেডের মত আংগানগ হইয়া সুলা বুঝার।</p>
+<p>† ৰুলে সাশস্বরে আছে। বোৰ হয় ইয়া সপস্বরে ত্টাবে-সপস্বর কর্ণাৎ ধার্যবহুত সাবামাণা क्षेत्र विश्वेष मध गांतिभ वा जांतियाक त्यांय रह शालव नगां गांहता गांत्व। शृत्स प्रणेषनेयांव जशाला গুইবার কথা ভাষে।</p>
+<p>া অধন হইতে চতুৰ্থ গাগা ভূতীয় ব ওয় খেতকেতু জাতকেও ( ৬৭৭ ) দেখা যায়। তুমি ত্রাঙ্গণ ধর্ম জান কি গ" পরোহিত ষষ্ঠ গাথায় ত্রান্ধণ ধর্ম জিজাসা করিলেন :---&#160;<a class="footnote-backref" href="#fnref:p215-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p216-1">
+<p>\: कुछ ठाक्र ( site se fe ateita : पूर्व प्रयुदायां (गरंड कि देगांव गांत ?</p>
+<p>बिकाम दिल्लान शांशि हत मार्च्यत ? शहर वर्ष्य प्रति पन (गान पन ? উদ্যানত সগম পাথাৰ ইতাৰ উত্তৰ দিল :---</p>
+<p>৭। আরি সংখ লয়ে বেই পৃহ হাটি চলি বায়</p>
+<p>विश्व लोगस सहा बोब (बहमन क्षेत्र हैं।</p>
+<p>व्यक्षत्वर व्यहि नहांबछ कडि जन्मांहन</p>
+<p>चर्ष्यू ममुछि उ कार वह राष्ट्रे थम,</p>
+<p>ধারত থারিক সেই তনি, সকলেই সুখে,</p>
+<p>कतित त मर कई उज्जन शायन मूग्न। চরণ: অগডা'--ইল্রিয়ন:মার, মিতাচার ইত্যাদি পঞ্চাপরিষ গণাচার চরণ নামে বিদিত ১৭। ক্ষরিয় আক্ষণ বৈশ্ব শত এই চারি জানি, চঙাবাদি অন্তান বাহায়।&#160;<a class="footnote-backref" href="#fnref:p216-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p217-1">
+<p>বদি কাল যাত</p>
+<p>নিৰ্ব্বাৰ হাজিজে পাৰে</p>
+<p>ৰি স শয় সৰাই ভাৱাৰা।</p>
+<p>এয়গ অহম যায়।</p>
+<p>ভাচামের মধ্যে জল</p>
+<p>ভাতিগত ভেম্ব কোন নাই</p>
+<p>ৰেহ উচ্চ ৰেহ নীগ</p>
+<p>dan afileicur</p>
+<p>নাই কিছু অর্ধবের ঠ াই।</p>
+<p>উদ্ধালক এই যতের নিন্দা করিয়া দুইটা গাথা বলিল :---</p>
+<p>&gt;&gt;) **/27, 3184 (48)</p>
+<p>শত্ৰ এই চাৰি ৰান্ধি</p>
+<p>গুৱানাদি অন্তায় বাহারা,</p>
+<p>ne nfo mich vie</p>
+<p>নিৰ্মাণ লডিজে গাৰে</p>
+<p>নিঃসম্পন্ন সৰাই তাহাৱা।</p>
+<p>&gt;8: अञ्चल पहन् गांध</p>
+<p>উহিলের মধ্যে কন্ত</p>
+<p>ৰাতিগত ডেম কোন নাই —</p>
+<p>ৱান্ধা হইয়া ওমি</p>
+<p>কোন মৰে চেৰ কৰা</p>
+<p>ৰমিয়ে যে ভাৰিয়া সা পাই।&#160;<a class="footnote-backref" href="#fnref:p217-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p217-2">
+<p>পুরোহিত এই গাখায় উদ্দালক বর্ণিত উপায় শুলির সন্য কেবন একটাব ছোব হেবাইলেন: ইয়াতে रुवित्व हरेरन, रद छात्रांत चल्ररवांगिक चल्र छेनात्रकृतित रहांपरतना रगोजना-( "गील रतांत्रक हा ) नहां वा নহাত্রভাবি।&#160;<a class="footnote-backref" href="#fnref:p217-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p218-1">
+<p>प्रशाहा क्वीप्रत प्रशिटित.</p>
+<p>সাধহ 🗣 জান্তি খোল 🛛 এ ঞিজাসা হয়ে মৃত জন.</p>
+<p>অচিতাল সকলেই</p>
+<p>লগনীলে করে অপেশ।</p>
+<p>তাৰ সান্ধী ভটৰাস</p>
+<p>हर्ष कांत्र कृत्व स य भीत,</p>
+<p>পথিনে চরিকেবলে</p>
+<p>খযিতল্য পুন্না স্বাৰ্কার।</p>
+<p>कि हिन्द, कि मगलगांग, मारा सार लाउ उदछान</p>
+<p>ধাকে না তখন তেয়.</p>
+<p>সাধানন সবাই সমান।&#160;<a class="footnote-backref" href="#fnref:p218-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p218-2">
+<p>गाहित'ठ 'किरनग' (जून) नच बड दिन वराणां e रात्रे बुवांत । बाहारठ रेवटिक जवबठि प'डे अस ceica +if ata, visit ferini i ferin anfer-ceie, ces, cais, sia, es (laut ers min). विहि किरता (तरनह), जान (होन') वर्षाद काठा, छेकटा, निव कठा (बहिकिर) अतर बानोठांगा वर्षाद निहे रहा। देरकडिंट ब्लिम अल्बी या दिना, वरेंक्रम वर्ष ब्यांग ।&#160;<a class="footnote-backref" href="#fnref:p218-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p219-1">
+<p>মহাসার বা মহাপাল--- এতেত এখরাসম্পর। রাজপ. খবির ও গৃহগতি ডেলে বহালার তিন একার। ধনীতি কোটবি চহসপাত্র ব'ললে ধবন মহাচ্য বুখ্যা, খবন মহাসার প্রচী পুনক্রিমাত্র।&#160;<a class="footnote-backref" href="#fnref:p219-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p219-2">
+<p>कामजब, ज्ञगंछव, अक्षणछव वर्षाद कांग्रलारिक, अर्थालारिक छ प्रक्रणलारिक मधा ! अर्थरांत्रा कवनांत्रगं পৰ্থাৎ তাঁহাই। তৎসাগর পান চইরাছেন , তাঁচালিগের আর জন্ম চটবে না।&#160;<a class="footnote-backref" href="#fnref:p219-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-1">
+<p>[ লায়া এই বর্মারণন ভারিয়া বলিমেন, "ভিত্রার আজীন পণ্ডিত হা এইজপ প্রপ ভারিয়া পাল পরিয়াঃ करिशा हित्य ।" अनेवह दिनि मठामन्द्र शांशा कहित्यन, छारा छन्ति। तन्द्र देवकदित दिक दाठा गतित्य म दर्शित हरेताम । अरे काट/कह मध्यशंत व नावा हिन? नांचा प्र'त्टम् :--</p>
+<p>'हरुनाव (दोषव'ठ देख रा मध्यत न'नांतत ।&#160;<a class="footnote-backref" href="#fnref:p222-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p226-1">
+<p>আহাৎ কৰমণ উন্নিতৰ দেবলোক ছাইতে অধায়ৰ দেবলোকে কথনত বা তাহায় বিগমাটলৰে। বে ধরে পদ্র লাভ করি'ত পারা যাব।</p>
+<p>31-5&#160;<a class="footnote-backref" href="#fnref:p226-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p227-1">
+<p>। पञ्च मालवी त्यांत.</p>
+<p>লাপেপৰ পিহামানা যাঁযো</p>
+<p>ការតែរ ភ្លាំតែភ នំនេះស.</p>
+<p>চিলেন ৰ মন্ত্ৰা থায়ে</p>
+<p>ৰিখালেন বিষয় আম য</p>
+<p>লেট্যারে স্বরুরে</p>
+<p>মা† ৰিয় আয়াতে ভাব</p>
+<p>মৰই তথ ওঁথের বপায়।</p>
+<p>ভঞ্জি ধন্ম আপন ইজোৰ</p>
+<p>অভি•লাব পাই তথ</p>
+<p>fontate ninutes</p>
+<p>an fon Stera (nate )</p>
+<p>मा सला परि पति चात्रि</p>
+<p>চট খেন পত্রের জননী.</p>
+<p>য়িখ্যা থমি যদৈ পিন</p>
+<p>চৰ্গ হোৰ পতথা এখৰি ।</p>
+<p>চটরাছে নগতী এবনে</p>
+<p>৭। ধোতন সহল মোর</p>
+<p>ৰিখ কায়ো প্ৰতি কত</p>
+<p>ইয়া ক্লোম কৰেনি ৰ মায়।</p>
+<p>🖌 । সভত সগভীগণে</p>
+<p>আন্তৰৎ ৰবি আনি জান 🛛</p>
+<p>সবাই তৃগার পাত্র,</p>
+<p>মোর কাড়ে সবাই নহাব।</p>
+<p>দেখিলে তালের হুখ,</p>
+<p>ষম কৰা গাঁই আছি মনে.</p>
+<p>সভলেই প্রিৰ মোর</p>
+<p>অগ্ৰিয় না ভাবি কোন জনে।</p>
+<p>৯। সম্যায়ি বলি জায়ি.</p>
+<p>ab राज प्राणा समनी.</p>
+<p>মিখা যদি বলি, লিয</p>
+<p>চৰ্ণ হোৰ পৰ্যথ। এখৰি।</p>
+<p>&gt;। হাস, তৃত্য প্রেষ্য + আছি</p>
+<p>আছে যত অসমীবিগৰ</p>
+<p>ৰখাগৰ্গ করি হে পোৰণ।</p>
+<p>npice ance net</p>
+<p>১১। সভা যদি বলি আমি,</p>
+<p>চট বেন প্রের জননী.</p>
+<p>faun 18 9m. fes</p>
+<p>চৰ্ণ চোৰ পত্ৰণা এখনি ৷</p>
+<p>AD 1 20194, 31554 [Skt.]</p>
+<p>ভিহ্না হেড় আসে যন্ত জৰ,</p>
+<p>지장은[경 : 백양이]지</p>
+<p>দিগা ভবি ধৰুবের মন।</p>
+<p>১৩। সঁচা যদি খলি আৰি</p>
+<p>হই বেন প্রত্যের জননী</p>
+<p>মিধা বহি মলি পিয়</p>
+<p>চৰ্গ হোৰু পতথা এখনি ৷</p>
+<p>দা। বফাচতর্দ্বনী তিথি</p>
+<p>गूर्निया, जडेयी कहे हात 1</p>
+<p>টেলোমখ, জিমে পালি</p>
+<p>ভটনীর থাকি ওডাচার।</p>
+<p>त्याजिहार्यानाम 6 खावि</p>
+<p>অইশীল পান্বি সৰচনে,</p>
+<p>শীলে স্বরন্ধিত সহা</p>
+<p>থাকি ভাই পাশ নাই মধে।</p>
+<p>১০। সত্য যদি ৰ'ল আমি.</p>
+<p>হুই যেন পুত্রের অথনী</p>
+<p>যিখা যদিবলি শিষ</p>
+<p>চৰ্ণ হোক শতগা এখনি। গ লগৰা 'বেতিহতে ৷ অইমী-তরা ও কুকা 1 [Skt.] প্রাতিযাহাপক - (১) বর্ধার তিনমান। এই সমত্রে নিয়ত অষ্টাক্রশীল শালন করিতে হয়; (২) বর্ধাব নাৰেৰ অধ্যৰহিত পরষ্ঠী খাগ, (০) ঐ বাসেরই 💵 ছিল। এই সকল সময়েও অইলেপীল পালনীয়। ত হমেধার গুগাবনী তনিলে গতিগৃহ গবলোভতা শতুস্তলার অতি কণ্ডের উপদেশের কথা বনে MG5 :--</p>
+<p>'তত্ত্ৰবৰ ভহৰ, কুৱ সৰীবৃত্তিঃ সগতীন্ধৰে' ইত্যাদি।&#160;<a class="footnote-backref" href="#fnref:p227-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-1">
+<p>বুষটা হঠাৎ ত হার গান্ধে গান্ধগ্রের করিল , ইয়াতে ক্রন্ধ হইয়া দর্প তাহাকে দংশন করিল&#160;<a class="footnote-backref" href="#fnref:p231-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-2">
+<p>অর্থাৎ ৰংগাত, সর্গ, সুগান, তন্ত্র ৬ গুয়ি এই গড় প্রাণীর উলোসবের কথা।</p>
+<p>। किन, टिन्गूरी, छेगानक च छेगानिका।&#160;<a class="footnote-backref" href="#fnref:p231-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p233-1">
+<p>পর্ণাৎ 📧 জান ব্যর্জন করিলে গোকে প্রত্যেক হয়, আনি তাহা গাইয়াছি।&#160;<a class="footnote-backref" href="#fnref:p233-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-1">
+<p>मण्ड प्रति प्रक्षेत्र दुवार वि र&#160;<a class="footnote-backref" href="#fnref:p234-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-1">
+<p>বিতীয় পণ্ডের মহুর জাতক (১০০) প্রটব্য।&#160;<a class="footnote-backref" href="#fnref:p236-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p241-1">
+<p>খিখীয় গণ্ডের বছরিপুরুর জাতক (২৮০) এইব্য। উণাথানো পে উত্য জাতকই এক। t ठाउँ दा ठाड़ि दाशा । া পাঠ নিমখনঃ , পাঠান্তর "নিগ্রদ। ইহার অর্থ হইবে-জাহার দর্ণ চুর্ণ করিলেব। ৰিচৰিত্ৰ জাতিগণে খনি পথেংগ. ধক্ত আহি . হ'ল আজি সাৰ্থক জীৱন। নজি সেই আডিগণে PR&#36;8. 47(33 আৰ পাড় ৰস;&#160;<a class="footnote-backref" href="#fnref:p241-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-1">
+<p>[Skt.] (341 7415)</p>
+<p>बरा जित्रियगीला.</p>
+<p>करि बात्र और शाल</p>
+<p>প্ৰ পাৰ কট।&#160;<a class="footnote-backref" href="#fnref:p242-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-2">
+<p>BIC271173 (24)</p>
+<p>ৰুদিৰ ৰমতি আৰি</p>
+<p>ใจระชาใจเฮ.</p>
+<p>রাং বা ভরিছে ।*</p>
+<p>faste faitente.</p>
+<p>(*)#319 912 93 তাহার কথা শুনিয়া পুৰুরেরা চতুর্থ গাখা বশিল :---</p>
+<p>नक उन पार्ट (हन)</p>
+<p>। पत्रा वात्रा लीम.</p>
+<p>चडि हत्रांडार.</p>
+<p>থানি চা ডাংম, ময়ে</p>
+<p>যান্দ্ৰ বাছি বচ বচ</p>
+<p>748 7.8121 ( देशा गहरती हाहिने गांधा जकक गुरुरता र चक्र गुरुरत गुरुरता दायाता)</p>
+<p>“শক্ত কে যোগের হেখা ? একগলে মিরি খনি</p>
+<p>গাকে আভিগণ,</p>
+<p>দিনাৰ চাম্বর, বন্দ</p>
+<p>नदा रहान मन ?"</p>
+<p>[Skt.] uteisi. [Skt.]&#160;<a class="footnote-backref" href="#fnref:p242-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-3">
+<p>"Số tra attifft #</p>
+<p>নিচিত্র রোমের রালি</p>
+<p>erce mire ate.</p>
+<p>ৰ-টাহৰ, ভীক্ষনগ</p>
+<p>31118, 42140.</p>
+<p>[Skt.] Satzte)</p>
+<p>শানি নে, তহুদ, দৰে, বাহি বাহি, বয় বয়</p>
+<p>[Skt.] I"&#160;<a class="footnote-backref" href="#fnref:p242-3" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-4">
+<p>"बारे कि नहीदा पत ? जारे कि दर पत्र म</p>
+<p>um mintere e</p>
+<p>একগতে যিলে সংঘ</p>
+<p>कृतित कान त्यांग</p>
+<p>(गई गांधरतत ?"&#160;<a class="footnote-backref" href="#fnref:p242-4" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-5">
+<p>अञ्चरात्र-साटरण्ड ( १०३ ) यहे गांगांत त्यंगांद राया याय।&#160;<a class="footnote-backref" href="#fnref:p242-5" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p243-1">
+<p>। হ শে নাম্পন আগ্র, বেশ্হ নাই বব ।</p>
+<p>একনাস মিনিরাছে পুরুর সমল।</p>
+<p>ধেধি এ নুতন কাও ভাবি বলি বনে</p>
+<p>তারা বহু আমি একা বুলিব কেমৰে ? &gt;&gt;। (रदि प्रांटन च्हत गांग कोलिक इतिहा</p>
+<p>শ্ব ৰ বাসয়ানে পুৰে বেত পলাইয়া</p>
+<p>এবে ডায়া এক সঙ্গে করিয়াড়ে জোট</p>
+<p>एकहिंडी सिंग गोल करत (ब te rate)</p>
+<p>ম্বিতে এখের স স্থ নাথা যোর নাই</p>
+<p>রিস্তমূৰে হেখা আৰু কিরিগাম ডাই&#160;<a class="footnote-backref" href="#fnref:p243-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p246-1">
+<p>हिन्दा: (तथान क्रमेटक नालकांचा प्रस्तितन निर्णत प्रकेश । जातात्मक महित जात्माप थात्माप कहिता प्रतित्वकां केविद्देशियम अबदी मांथा (स्टब्र करिका) (तथान प्रदेश तथान पर्दर प्रदेश) पूर्विगण्डा में तथन हाइ र्शक्षणंठ भक्छे पूर्व करिश आवश्रीत्व कितिण, वर्षाप्रात्व कम तका कहिता अख्यांगारिश्त्य (सठरात ग्रेयन कहिन अपर मांग्राह प्रस्था ७ मार्झ्या कहांद्रा এकांद्र हेणदिहे प्रदेश दर्प्रकथा अपिता। यहां दिन Gietat प्रहारांग *fasi affen, "oren, er gerraas minifente na fraiten, de etens ventife dietre mit कतिय।" देश प्रतिश छाशांश (तहे उत्राव्यठाइक शत्रकत अर्थन कविता: "राहाताख मांचा विक्रांत कतिरात, "(कान् युप्राहत्तठा (क ट्यादेवा शावक कानं कविरत !" परिएका धरन ध्यागटक निके तरे মামোৰ বুক ষ্টতে ধ্ৰদাতসুৱাত বলিদ। পাতা বলিগুৰ "হোৰহা যাতাজ, ভুজাৰ বৰ 💵 ৰাই বলিচা मन नाक करिशाह, गुरस्र किछ शांदानल्डि छकारन राल्डिश बन थे कोरन हेल्डे हाशहेशहिन।" अनवन ভাহাবের অপ্ররোধে তিরি নেই অভীত কথা বলিতে লাগিলেন :--]</p>
+<p>পুরা । পে বারাগনী নগ রর নিকটে এই কান্তার ও এই জলোখ রক ছিল। বণিকেরা দিগ প্রায় ১ইয়া ঐ নার্রোধ বক্ষ দেখিতে পাইয়াছিন।</p>
+<p>খনতঃ শাতা অভিনগু হ ইয়া এই গাধাওলিতে নূর্গা ইতাত প্রথ ট করিলেন :---</p>
+<p>হিছিহা বাণিমগণ</p>
+<p>১। ভালা ৰায়া হতে আলি</p>
+<p>त्न्रूगात अब सान कहिन बाग.</p>
+<p>111 713 49717</p>
+<p>नकडे परिश गरना</p>
+<p>করিশত বাশিষ্য যায়া ধন আহবণ।</p>
+<p>গুৱ স্বধ নাই সেখা.</p>
+<p>২: পপে দে বায়ারে ভারা.</p>
+<p>কোন পাৰে ৰ'বে তাহা ব্ৰিতে বা পাৰে.</p>
+<p>প্ৰশন্থ নাজোৰ এক</p>
+<p>বেছিল্ড লাইন লে ব</p>
+<p>nazer stet wis net" fetten&#160;<a class="footnote-backref" href="#fnref:p246-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p247-1">
+<p>। विद्य, होत, मर्थहोतां ।</p>
+<p>মেহিবণে পরম্পর</p>
+<p>এইকপ থলা ৰলি ৰৱে পুনৰ্মায় :---</p>
+<p>'চল যোৱা ৰাট গিছা</p>
+<p>चेहरबब माना अरब,</p>
+<p>দেখা বা ব পাই বিনা অস্ত পুরহার ৷’’&#160;<a class="footnote-backref" href="#fnref:p247-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p248-1">
+<p>। आहित्र पहिंश न न</p>
+<p>প চিলটা, বর্গারত ক'ব,</p>
+<p>হিন পত ভীংস্বায়,</p>
+<p>অসিঃর্প্রন শাস হয়। খাত:পর নগিরা জাক গাবা :---&#160;<a class="footnote-backref" href="#fnref:p248-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p248-2">
+<p>কুলা 'সুটিছো পৃটিবানি চ' বা ছে। চীকাকার বালন, ' কুটিছো চববয়াবার, পটিবানি টয়াবর পাল বরবানি (मठ कप्रणानि नि यहाद्रा' (सांव इड, देशांठ माल का लाशांड यम यक्ष (कांव वहप्रण गर्मनी पट्ट पुश्चि a Ber 1 t नात "टेविशास्तर करात " चगह । हीकांकांश राग्य "ठेविशा नांव कथनां चरि ।" किंड देशांठ उसकी स कि, दांश युवा रात्र था। "ठेवित्र र्नको मायुड ठेव नवब कि ह केव दनित्न हेर्नरात किरता वरनरन रकार रहिल्डे कह रहा दाईटट लाइन&#160;<a class="footnote-backref" href="#fnref:p248-2" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p250-1">
+<p>[Skt.] C131</p>
+<p>(कारालाइ गाला महादांस ("</p>
+<p>থাতৰ প্ৰাপৰ</p>
+<p>uferen ftfer star</p>
+<p>मन विषय दलाई ।</p>
+<p>আর যত স মণী জোগের।</p>
+<p>হিন্দৰ আগৰ উাব্ৰ</p>
+<p>ۍ د دې&#160;<a class="footnote-backref" href="#fnref:p250-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p251-1">
+<p>গরিমা- (শালি পরিস্তা) বাহা গলা করে অর্থাৎ অপায় বা বিপদু হইতে আগ করে।&#160;<a class="footnote-backref" href="#fnref:p251-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p253-1">
+<p>🔳 गान्त पुरुष नाहे ख्वीर दांहा ध्रणांगांव हे&#160;<a class="footnote-backref" href="#fnref:p253-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p253-2">
+<p>अमाग्य (कांत सांत क रबती यांव नां। आशिथ सांगरकत (करक) अनुवर्णत दल क देहांव छेट्राव यांग. कि त्रभातन देश चहि मालागरे वर्ति बहेहाव । यदिण्ड निवड १व वक्त वर्शातादिम प्राडड अर्दवथा ariter ( इ रोट' दे रहा की नायत कितन कर्याद व (मादव कार को रनांकाज्य) के करिया लाग गारेहा हिन।&#160;<a class="footnote-backref" href="#fnref:p253-2" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p253-3">
+<p>wiwles worte wfern afres es " fema" ets fen&#160;<a class="footnote-backref" href="#fnref:p253-3" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p254-1">
+<p>শইছারা ব্রাহ্মণ্যহীন</p>
+<p>বোগা নয় পাইতে সন্থান</p>
+<p>শীলশারজানয়ত</p>
+<p>কর অস্ত ব্রন্ধণ সন্থান।</p>
+<p>ee। যীতকাম বিপ্রগণ</p>
+<p>আর খন করুন কোজন</p>
+<p>ভগাতো ব্যৱহা দান</p>
+<p>গহাপুণা করিৰ আন্দ্রন।</p>
+<p>ছাগমেৰ কৰ্ম হেকু পাৰে</p>
+<p>৯বি ও বাণিয়া ৰুৱে</p>
+<p>201</p>
+<p>ৰক্তাৰেচে কৰাকেৰে</p>
+<p>তনহের বিবাহের কালে ---</p>
+<p>২৭। বৈশ্য বাজ্যখঠসম</p>
+<p>তব বিপ্ল নাথে পরিচিত।</p>
+<p>হানি এ বহুণ ভূগ</p>
+<p>নিমন্নণ করা কি বিহিন্ত ?’</p>
+<p>२४। "हेहात्र उक्तगाशीन</p>
+<p>যোগা নয় গাইতে সন্মান</p>
+<p>শীলশারজানহত</p>
+<p>কর অন্ত রান্মণ সন্ধান (</p>
+<p>বীত্তকাম বিপ্ৰগণ</p>
+<p>অস্ত্র মম করুন কোঙন</p>
+<p>হুপাত্রে করিয়া দান</p>
+<p>ৰহুপুণ্য করিব অর্জন।</p>
+<p>গ্রাম্য পুরোহিত সাধি</p>
+<p>ষ্ক্ষমানগত তোজ্য গায়</p>
+<p>341 351</p>
+<p>গুম্পণ নির্দ্ধারিতে</p>
+<p>ৰন্ত লোৰু সদা আদে ধাৰ</p>
+<p>খাসী করে দাগা দেয়</p>
+<p>গোঁ মহিবে অৰ্থেন্ন কাৰণে</p>
+<p>ৰথি মা দ বেচে স গোপৰে</p>
+<p>মহিৰ শুকর ছাগ</p>
+<p>তব ৰিগ্ৰ নামে পরিচিন্ত ।</p>
+<p>গো ঘাতক সম এরা</p>
+<p>নিমন্নণ কয়া কি বিহিত গ</p>
+<p>হানি এ লক্ষণ ভূগ</p>
+<p>"ইহারা ব্রাঙ্গণ্যহীন</p>
+<p>যোগ। নয় পাইজে সন্থান</p>
+<p>শীলশাস্মজানবৃত</p>
+<p>ৰুৱ অন্ত হ্ৰান্তণ সন্থান। ধুমনেতা এক প্রকার নাগিকা। আগুনে ঔষধ নিম্পেণ করিয়া খাসের সহিত তাহার ধুম টানিয়া লইবার ষম্ভ ইয়া বাবলও চইত।&#160;<a class="footnote-backref" href="#fnref:p254-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p256-1">
+<p>( এইরণে ধর্ম দেশন করিয়া লান্ডা বলিলেন "ভিতুগণ কোশলয়ার আমার ভক্ত তিনি যে গাঁরাণাঁর বিচার করিয়া থান করিবেন ইতা আন্চর্য্যে বিষয় নতে। থখন বছের আবির্ভাব 💷 মাই তথনত প্রাচীন পণ্ডিতেরা এইরপ হান করিহাছিলেন।</p>
+<p>সমৰ্থান— তথন জানল ছিলেন সেই রাজা এবং আমি ছিলাম বিদয় পণ্ডিত । ]</p>
+<p>৪৯৬-ভিক্ষাপারম্পর্য্য জাতক।</p>
+<p>শাতা দেতমৰে অৰত্বিতিকালে বনৈৰ ভূষামীকে উপনখ্য করিয়া এই কথা বলিগাছিলেন। গেই ব্যক্তি মা কি এক মন গ্ৰহাবান ও নিষ্ঠাৰান উপাসক ভিলেন। তিনি নিয়ত তথাগঠের এবং চিক্ষাত্মের মহাসংকার</p>
+<p>কণাল কটলেণ ক্ষুই, ভাতৃ ও পা, এই গত আৰু ছাৱা নাট লগ্য করিয়া প্রণাম করাকে গতার প্রণাম ৰহে। "সাঙাৰ গণাম" ৰলিলে কণাল, ছই হাত বুৰু ছই আৰু ও গ্ৰই গা ছাৱা মাটি শপৰ্প ৰহিবা প্ৰধাম কলা ৰুখাছ 1&#160;<a class="footnote-backref" href="#fnref:p256-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p258-1">
+<p>ৰাছিৰ হইতে সৰ</p>
+<p>গারা যায় ক্ষায়িচে গগন.</p>
+<p>কে.শ থলি, দণ্ডে মল,</p>
+<p>ক্রিট ই ই রখ, রোস---</p>
+<p>चविनरत छराहे उ.धन :---&#160;<a class="footnote-backref" href="#fnref:p258-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p258-2">
+<p>। একাৰী বিচর বনে,</p>
+<p>মায়া কি নাই জীবনে গ</p>
+<p>কেৰ খাত্ত দিলা ড দি খাঁৱে.</p>
+<p>বন হেবি খমাইয়া</p>
+<p>কি কাৰণে কোন ভাগে</p>
+<p>লেষ্ঠ বলি মানিলা ডাচারে "</p>
+<p>331</p>
+<p>"ৰদ্দমূল নৰে পদি</p>
+<p>নীবার কডাগে স্পানি</p>
+<p>বাড়ি, বাছি হোয়েতে ভৰাই,</p>
+<p>য়াখি তুলি যয় কৰি</p>
+<p>নিখের গোগন গুরে.</p>
+<p>লকরের ইচ্ডা বার নাই।</p>
+<p>341 [Skt.] वित्रविमनात.</p>
+<p>ষধ্যা•ম, আমেল(ক</p>
+<p>বংৱিকা আছি বনষ্ঠ</p>
+<p>আনি তোগনের তরে.</p>
+<p>এই যোগ নিশ্য কর্ম.</p>
+<p>এই সৰ আমাৰ মথস।&#160;<a class="footnote-backref" href="#fnref:p258-2" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p259-1">
+<p>31 A 193 [Skt.] #124.</p>
+<p>Rits of, minta pra</p>
+<p>Nak: 338 9/8.</p>
+<p>pinica in aca fange if e</p>
+<p>र्थारगवर्षत्र कथे क्षत्रियां जवामी (गरवत करेंगे गंधा रहित्वन :---</p>
+<p>101 0BWC9, 3 948.</p>
+<p>কারিলার চেগা স্বায়ি ।</p>
+<p>হ’ঃহিল আৰু তুগ্ৰহাত,</p>
+<p>गार्थ नाहि का नियाय.</p>
+<p>কৰিলে ভিৰুণ হয়ে</p>
+<p>X5174 III 591/2 (</p>
+<p>২ৰ্থপথ থাজন ভালা -</p>
+<p>२. ] प्रायाग्रें रोक्पेन.</p>
+<p>বভাৱন আহি বুতো</p>
+<p>यतपूत्रगृह करि,</p>
+<p>সপ্রপাপ থিনিস জ</p>
+<p>দেবল সহত দিলগণ।</p>
+<p>প্রত্যেকবন্ধ ভত্বামীকে ধর্মতত বশিয়া স্বরানে প্রতিগমন করিলেন। হাছার উটার নিকটে কতিপন্ন দিন অভিযানেপর্বাক বারাণসীতে ফিরিয়া গেলেন। [ কৰাতে সাগ্ৰ বনিজেন, "ভিজুগণ, পিওপাত বে কেবল এগৰই উপযুক্ত সাত্ৰ অধিগত হইয়াছে তাংগ וו פוזיזש בצמי בצווף וו ग्रद्रश्य-एपन এই श्यः इ ग्रह छ्याने दिलन गरे छ्यांनी, जानच दिलन गरे हाना, महिगुव हिल्लन रगहे भाषाहित हरे कामि दिलान रगहे दिनवछरानी करि। ]</p>
+<p>ग्राहत हही (गरी) (गल जाऊ)। प्रच कीनो, छन्गत मुरा ७ छा करना, अरे गांगी 'प्रमा' मा'म অ'তিহিত। ইহারা আশন আপন কারো নিরোগিত হইলে তন্থানা কাটালিছীবহিংশা হয় এব ভারতে গহ'যের गांग घटि । गुराइव गार्क बरेकन शांग वागविशांग व निमा देश्व आग्र-कात्वव रुक छाशार म महारक करिट কাৰাছিকে বলি দানকরা এব নুযুক্ত (মঙিপি সধা)। যিনি অগাকী ১০বন ভিশালত অংগ জীবন ধাৰণ শবেন তিনি প্ৰ বোৰ পিন্ত হৰ না। "পঞ্জ প্ৰা গৃহতত চুলী পৰণাগভৱ: কৎনী চোগৰুতত বৰাতে বাত बाइडन्। छात्रा' अभ्य त्रकांगां: निकुडार्थ प्रहिंडिः १४ कृडां नशरकाः अठाइः गृहायदिनाः। बाराम्प्य बक्षरकः लिएरकात्र उर्मन, ११ ना दिवा न निर्को ना सुराजार्शि विष्कृत्व। असू ०। अन, ०, •।</p>
+<p>† সাঠাকে তদত বস্তঃ অ'ৰ দাৰ বৰিলে পিওপ্ৰতিপিও দোৰ ৰপ্ৰে।&#160;<a class="footnote-backref" href="#fnref:p259-1" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-7.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. জাতক / আয়াদম নিপাত">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. জাতক / আয়াদম নিপাত
+</div>
+</div>
+</a>
+<a href="chapter-9.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. জাতক / বিংশতি নিপাত">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. জাতক / বিংশতি নিপাত
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
