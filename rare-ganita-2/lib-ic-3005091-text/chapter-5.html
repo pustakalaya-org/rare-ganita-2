@@ -1,0 +1,641 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-3005091-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. अथ नवमाध्यायः प्रारभ्यते - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. अथ नवमाध्यायः प्रारभ्यते
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">रेखागणितम् (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rekhaganita-geometry-in-sanskrit.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE REKHÂGANITA / GEOMETRY IN SANSKRIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+रेखागणितम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+अनुक्रमणिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अथ सप्तमोऽध्यायः प्रारभ्यते
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अथाष्टमोऽध्यायः प्रारभ्यते
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. अथ नवमाध्यायः प्रारभ्यते
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. अथ नवमाध्यायः प्रारभ्यते
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 अथ नवमाध्यायः प्रारभ्यते
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. अथ दशमाध्यायः प्रारभ्यते
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. अथकादद्वोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. अथ द्वादशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अथ त्रयोदशाध्यायः प्रारभ्यते
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अथ चतुर्दशाध्यायः प्रारभ्यते
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अथ पञ्चदशोऽध्यायः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 अथ नवमाध्यायः प्रारभ्यते
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3">Chapter 3: अथ नवमाध्यायः प्रारभ्यते<a class="headerlink" href="#chapter-3" title="Permanent link">&para;</a></h1>
+<h2 id="31">3.1 अथ नवमाध्यायः प्रारभ्यते<a class="headerlink" href="#31" title="Permanent link">&para;</a></h2>
+<p>अथ नवमाध्यायः प्रारभ्यते ॥ ९ ॥</p>
+<p>तत्राष्टत्रिंशत् क्षेत्राणि सन्ति ॥ ३८ ॥</p>
+<p>तत्र प्रथमं क्षेत्रम् ॥ १ ॥</p>
+<p>द्वयोः सजातीयघातफलाङ्कयोर्घातो वर्गो भवति।</p>
+<p>यथा अबो सजातीयघातफलाङ्को कल्पितौ । अबघातो जः क- ल्पितः । आसौ वर्गे जातः ।</p>
+<p>अ, ६, ब, ५४.</p>
+<p>अस्योपपत्तिः ।</p>
+<p>द, ३६. ज, ३२४.</p>
+<p>यदि अवर्गो दं कल्पितस्तदा अबनिष्पत्ति- द्वजनिष्पत्तितुल्या भविष्यति । तत्र प्रत्येकाङ्कयोर्भध्ये एकाङ्कस्तथा पतिष्यति यथा त्रयोऽङ्का एकनिष्पत्तौ पतिष्यन्ति । दं वर्गोऽस्ति । तसात जं वर्गोऽपि भविष्यति । इदमेवेष्टम् ॥</p>
+<p>अथ द्वितीयं क्षेत्रम् ॥ २ ॥</p>
+<p>ययोरङ्कयोर्घातो वर्गो भवति तावङ्कौ सजातीयघातफ- लाङ्को भविष्यतः ।</p>
+<p>यथा अवयोर्घातो जवर्गः कल्पितः । एतौ सजातीयघातफलाङ्कौ भविष्यतः ।</p>
+<p>अस्योपपत्तिः ।</p>
+<p>अवर्गो दः कल्पितः । दजवर्गयोर्निष्पत्तिः अबनिष्पत्तितुल्यास्ति । एतौ सजातीयघातफलाङ्कौ भविष्यतः॥</p>
+<p>अनेन क्षेत्रेणेदं निश्चितम् ।</p>
+<p>द, १६. ज, ३६.</p>
+<p>वर्गो वर्गगुणितो वर्गें भवति । अवर्गगुणितो वर्गोऽवर्गो भवति । येन गुणितो वर्गो वर्गो भवति स चाङ्कोऽपि वर्ग एव भविष्यति । यदि वर्गो न भवति तदा सोऽप्यङ्कोऽवर्ग एव ॥</p>
+<p>अथ तृतीयं क्षेत्रम् ॥ ३ ॥</p>
+<p>घनवगों घनो भवति।</p>
+<p>यथा अ! घनः कल्पितः । अस्य वर्गो बः कल्पितः । जः भजः कल्पितः । अजवर्गो दः कल्पितः । रूपअप्रमा-</p>
+<p>87. 6. णयोर्मध्ये जदौ तथा पतितौ यथैते चत्वारोऽङ्का</p>
+<p>च. १६. एकनिष्पत्तौ पतिष्यन्ति । रूपअप्रमाणनिष्पत्तिः</p>
+<p>क, ३२.</p>
+<p>ब. ६४. अबनिष्पत्तितस्यास्ति । तसात् अबयोर्मध्ये तथा वकौ पतिष्यतो यथैते चत्वार एकनिष्पत्ती भविष्यन्ति । अं घनोऽस्ति । तसात बमपि घनो भविष्यति । इदमैवासाकमिष्टम ॥</p>
+<p>अथ चतुर्थ क्षेत्रम् ॥ ४ ॥ घनयोर्घातो घनो भवति। यथा अबो घनौ कल्पितौ । अनयोर्घातो जाः कल्पितः । असा- वपि घनो भविष्यति । कुतः । अवगों दः कृतः । अयं घनो भविष्यति । अबघनयोर्निष्पत्तिर्दजनि-</p>
+<p>ब. २७,</p>
+<p>द, ६४. ज, २१६. ष्पत्तिसमाना भविष्यति । दः घनोऽस्ति । तस्मात जोऽपि घनो भविष्यति । इत्यसाकमिष्टम् ॥</p>
+<p>अथ पश्चमं क्षेत्रम् ॥ ५ ॥ घनः केनाप्यङ्केन गुणितः सन् घनो भवति तदाऽसावङ्को- ऽपि घनो भवति । यथा अ: घनो बगुणितो जं घनो जातः । तसात ब: घनो भविष्यति ।</p>
+<p>अस्योपपत्तिः । अप्रमाणस्य वर्गो दं धनो भविष्यति । अबयोर्निष्पत्तिर्दज्ञधन- योर्निष्पत्तितुल्या भविष्यति । अप्रमाणं घनोऽस्ति । त- सात् बः घनो भविष्यति । इदमेवासाकमिष्टम् ॥</p>
+<p>अ, ८. व. २७.</p>
+<p>द, ६४. ज, २१६. अनेनेदं निश्चितम् । धनोऽधनगुणोऽधन एव भवति । यदि घनः केनाप्यङ्केन गुणोऽघनो भवति तदा सोऽप्यक्कोऽघनो भविष्यति ॥</p>
+<p>अथ षष्ठं क्षेत्रम् ॥ ६ ॥</p>
+<p>यस्याङ्कस्य वर्गो घनो भवति स घनो भविष्यति ।</p>
+<p>यथा अं अङ्कः कल्पितः । अस्य वर्गी बं घनः कल्पितः । तसात् अमपि घनो भविष्यति ।</p>
+<p>अ, ८. ब, ६४. ज, ५१२.</p>
+<p>अस्योपपत्तिः ।</p>
+<p>यदि अं बेन गुण्यते जं घनो भविष्यति । अबयोर्निष्पत्तिर्बज- घननिष्पत्तित्तत्या भविष्यति । तसात् अं घनो भविष्यति । इदमे- वासाकमिष्टम् ॥</p>
+<p>अथ सप्तमं क्षेत्रम् ॥ ७॥</p>
+<p>योगाङ्कः केनचिदङ्केन गुणितः सन् घनफठाङ्को भवति ।</p>
+<p>यथा अं योगसंज्ञाकः कल्पितः । एनं दः हतुल्यं निःशेषं क- रोति । तसात् अं दहघातफलं भविष्यति । एतत् बेन गुण्यते तदा जं भविष्यति । अ, ६. व, ७. ज, ४२.</p>
+<p>द, ३. इ. २. इदं जं घनफलाङ्को भविष्यति । कुतः । दं हगुणितं अं जातम् । पुनर् अं बगुणितं जं जातम् । तसात् जः घनफलाङ्को जातः । इदमेवासाकमिष्टम् ॥</p>
+<p>अथाष्टमं क्षेत्रम् ॥ ८ ॥</p>
+<p>रूपादयोऽङ्का एकनिष्पत्तौ यावन्तः स्युः रूपादेकान्त- रितास्तृतीयादयोऽङ्का वर्गाः स्युः । रूपाद् झ्वन्तरिताश्चतुर्था- दयो घना भवन्ति । रूपात्पञ्चान्तरिताः सप्तादयो वर्गा घनाश्च भवन्ति ।</p>
+<p>यथा रूपादयः अबजदहझा एकनिष्पत्तौ कल्पिताः । तसात् बः वर्गों भविष्यति । कुतः । यतो रूपं अं तथा निःशेषं करोति यथा अं बं निः १, अ, ३. ब, ९. ज, २७.अं तथा निःशेषं करोति यथा अं बं निः द, ८१. इ, ९४३. झ, ७२९. शेषं करोति । तस्मात् अवर्गी बः भवि- ष्यति । अनेनैव प्रकारेण दं वर्गे भविष्यति । पुनर्जीः घनोऽस्ति । कुतः । अबचातोत्पन्नत्वात् । एवं हि झोऽपि घनः । कुतः । यतो रूपनिष्पत्तिर्जन तथास्ति यथा जनिष्पत्तिर्झनास्ति । तस्मात झः वर्गो जातः घनोऽपि जातः । एवमग्रेऽपि । इदमस्तदिष्टम् ॥</p>
+<p>अथ नवमं क्षेत्रम् ॥ ९ ॥</p>
+<p>रूपादयोऽङा यद्येकनिष्पत्तौ भवन्ति तत्र यदि रूपाद द्वितीयोऽङ्को वर्गो भवति तदा सर्वेऽङ्का वर्गा भवन्ति । यदि रूपाद्वितीयाङ्गे घनो भवति तत्र सर्वे घना भविष्यन्ति ।</p>
+<p>यथा अबजदा रूपाद्यः कल्पिताः । यदि आः वर्गी भवति बश्च वर्ग एवास्ति । तसाज्जोऽपि वर्गो भविष्यति ।</p>
+<p>१. अ, ४. ब, १६. यतो बजयोर्निष्पत्तिः अबयोर्निष्पत्तित्रत्यास्ति।</p>
+<p>ज, ६४. द, २५६. एवमग्रेऽपि ।</p>
+<p>१. अ. ८. ब. ६४.</p>
+<p>ज, ५१२. द, ४०९६.</p>
+<p>पुनरपि यदि आः घनो भवति । तस्य वर्गो बः घनो भविष्यति । रूपाचतुर्थो जः घन एवास्ति । दोऽपि घनः । यतः जदनिष्पत्तिः अबनिष्पत्तितुल्यास्ति । इदमेवासाकमिष्टम् ॥</p>
+<p>अथ दशमं क्षेत्रम् ॥ १० ॥</p>
+<p>रूपादयो यावन्तोऽङ्का एकनिष्पत्तौ भवन्ति तत्र रूपाद्रि- तीयोऽङ्कश्चेद्रगों न भवति तत्र द्वितीयस्थानं द्वितीयस्थानं विना वर्गा न भवन्ति । यदि च रूपाद्वितीयोऽङ्को घनो न भवति तदा तृतीयतृतीयस्थानं विना घना न भविष्यन्ति। यथा अवजदहझा एकरूपनिष्पत्ती कल्पिताः । यदि अं वर्गी न भवति तदा जमपि वर्गो न स्यात्। यदि वर्गो</p>
+<p>१. अ, २. ब, ४. ज, ८ भवति तदा बजनिष्पत्तिः अबनिष्पत्तिसमा-</p>
+<p>द, १६. ह, ३२. झ, ६४. नास्ति । तस्तात् जं वर्गश्चेत् अं वर्गो भवि- ष्यति । इदमशुद्धम् ।</p>
+<p>अनेनैव प्रकारेण हमपि वर्गो न भविष्यति ।</p>
+<p>पुनरपि यदि अं घनो न भवति तदा बमपि घनो न भविष्यति । यदि बं घनो भवति तदा बजनिष्पत्तिः अबनिष्पत्तिसमानास्ति । तस्मात् अमपि घनो भविष्यति । इदमशुद्धम् । एवमग्रेऽपि । इदमे- वासादिष्टम् ॥</p>
+<p>अथैकादशं क्षेत्रम् ॥ ११ ॥ रूपादयोऽङ्का यद्येकनिष्पत्तौ भवन्ति तदा तेषु लघ्वङ्क- स्तदङ्कतमाङ्कतुल्यं महदङ्कं निःशेषं करिष्यति ।</p>
+<p>यथा अवजदहा एकनिष्पत्ती कल्पिताः । जः हं निःशेषं करो- तीति कल्पितम् । तस्मात् जः हं बतुल्यं</p>
+<p>१. अ, ३. व, ९. ज, २७. निःशेषं करिष्यति । कुतः । जदहास्त्रयोद्धा</p>
+<p>द, ८१. ह, २४३. एकनिष्पत्ती तथा सन्ति यथा रूपं अं बं च एकनिष्पत्ती सन्ति । रूपं बं निःशेषं तथा करोति यथा जः हं निःशेषं करोति । तस्मात् जः हं बतुत्यं निःशेषं करिष्यति । एतदेवेष्टम् ॥</p>
+<p>अथ द्वादशं क्षेत्रम् ॥ १२ ॥</p>
+<p>रूपादयोऽङ्का एकनिष्पत्तौ भवन्ति तत्र यदि प्रथमाङ्को- sन्त्याङ्कं निःशेषं करोति तदा स एवाङ्को रूपाद्वितीयाङ्कं निः झोपं करिष्यति ।</p>
+<p>यथा अवजदा एकरूपनिष्पत्तौ कल्पिताः । हं प्रथमाङ्कः क- ल्पितः । अयं दं निःशेषं करोति । तस्मात्</p>
+<p>१. अ. ४. व. १६. हं अमपि निःशेषं करिष्यति ।</p>
+<p>ज, ६४. द, २५६.</p>
+<p>यदि हं अं निःशेषं न करोति तदा ह, २. त, ८. व, ३२.</p>
+<p>झ, १२८. अहो भिन्नाङ्को भविष्यतः । अस्यां नि- ष्पत्ती च रुघ्वङ्की भविष्यतः । पुनईः दं झतुत्यं निःशेषं करोतीति कल्पितम् । तस्मात् हझधातो दं भविष्यति । अजघातोऽपि दमस्ति । तसात् हअनिष्पत्तिर्जझनिष्पत्तितुल्या भविष्यति । हंअं जझं कमेण तुल्यं निःशेषं करिष्यंति । पुनईं जं वतुल्यं निःशेषं करोतीति क- ल्पितम् । हअनिष्पत्तिर्बवनिष्पत्तिसमानास्तीति निश्चितम् । तस्मात् हं बं निःशेषं करिष्यति । हं बं ततुल्यं निःशेषं करिष्यतीति कल्पि- तम् । पुनईअनिष्पत्तिः अतनिष्पत्तिसमानास्तीति कल्पितम् । तदा हः अं निःशेषं करिष्यति । इदमशुद्धम् । असदिष्टं समीचीनम् ॥</p>
+<p>अथ त्रयोदशं क्षेत्रम् ॥ १३ ॥</p>
+<p>रूपादयो यावन्तोऽङ्का एकनिष्पत्तौ पतन्ति तेषु यदि रूपाद्वितीयोऽङ्कः प्रथमों भवति तेषु मध्ये महदङ्कं तैरङ्के- विना कोऽपि निःशेषं न करिष्यति ।</p>
+<p>यथा अबजदम् एकरूपनिष्पत्तौ कल्पितम् । अः प्रथमाङ्कः कल्पि- तः । तदा दं महदङ्कम् अवजं हित्वा कोऽपि निःशेषं न करिष्यति ।</p>
+<p>यदि करिष्यति तदा हः करिष्यतीति कल्पितम । हः प्रथमाङ्को न भविष्यति । यदि भविष्यति तदाऽसौ अं</p>
+<p>१. अ, ५. च, २५. निःशेषं करिष्यति । इदमगुद्धम् । तसात्</p>
+<p>ज, १२५. द, ६२५. हः योगाङ्को भविष्यति । तं प्रथमाङ्को इ- निःशेषं करिष्यति । स प्रथमाङ्को आदिनो भविष्यति । असौ कं भविष्यतीति कल्पितम् । कं दं निःशेषं करि- ष्यति । तदा अमपि निःशेषं करिष्यति । इदमशुद्धम् । तसौत्सोऽङ्कः अ एव भविष्यति नान्यः । कल्पितं च हः दं झतुल्यं निःशेषं करोति । तसात अजघातो झहघातसमानो भविष्यति । अहनिष्पत्ति- झैजनिष्पत्तितुल्या भविष्यति । अः हं निःशेषं करोति । तसात् झं जं निःशेषं करिष्यति । झं च अबजाझित्रमस्ति । कुतः । यतो हः दं झतुल्यं निःशेषं करोति । हं च अबजादित्रमस्ति । पुनर्झः प्रथ- माक्वी नाम्तीति निश्चितम् । झम् अं विना कोऽपि निःशेषं न करोति । पुनर्झ: जं वतुल्यं निःशेषं करोतीति कल्पितम् । वं वं निःशेषं करोतीति निश्चयः कार्यः । वम् अबाद्धित्रमस्ति । प्रथमाङ्को नास्ति । आदिलोऽइसं निःशेषं न करिष्यति । कल्पितं वं वं ततुल्यं निःशेषं</p>
+<p>HIO U करिष्यतीति । निश्चितं तं अं नास्ति । वतयोर्घातो बमस्ति । अ- वर्गोऽपि बमस्ति । तसात् अवनिष्पत्तिस्तअनिष्पत्तिसमाना भवि- ष्यति । अं वं निःशेषं करोति। तम् अं निःशेषं करिष्यति । इदमग्र- द्धम् । अस्तदिष्टं समीचीनम् ॥</p>
+<p>अथ चतर्दशं क्षेत्रम् ॥ १४ ॥</p>
+<p>यावन्तः प्रथमाङाः कल्प्यन्ते तैर्विनान्येऽपि प्रथमाङ्का भविष्यन्ति ।</p>
+<p>यथा अबजाः प्रथमाङ्काः कल्पिताः । एक इष्ट लघ्वङ्को प्राद्यो यं अबजा निःशेषं कुर्वन्ति । स हदं कल्पितम् । असिन् रूपं संयो- अ, २.</p>
+<p>हद, ३०.</p>
+<p>झद, ३१. ज्य झदं कल्पितम् । यदि झदं मथ- झ.ह.<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">1</a></sup> तसात हैं निःशेषं न करिष्यति । झं निःशेषं करिष्यति । एवं जदा- वपि । तस्मात् वजदा झं निःशेषं करिष्यन्ति । झं आत न्यूनमस्ती- त्यशुद्धम् । असदिष्टं समीचीनम् ॥</p>
+<p>अथ षोडशं क्षेत्रम् ॥ १६ ॥ त्रयो ऌघ्वङ्का यद्येकरूपनिष्पत्तौ भवन्ति तदा तेषां मध्ये द्वैयोर्द्वयोर्योगस्तृतीयाङ्कात् भिन्नो भविष्यति ।</p>
+<p>यथा अवजा लघ्वङ्का एकनिष्पत्ती कल्पिताः । पुनर्दहहझौ रूष्वङ्कौ अस्यां निष्पत्तौ गृहीतौ । एतौ भिन्नौ स्तः । दहवर्गश्च अ- मस्ति । हझवर्गों जमस्ति । दहहझघातो</p>
+<p>अ, ९, ब, १२, ज. १६. बमस्ति । प्रत्येकं दहदझौ हझाद्विनौ स्तः । व... इ.... झ. तसात् दहदझघातः अबयोगतुल्यो हझा- द्भिन्नो भविष्यति । तस्य वर्गादपि भिन्नो भविष्यति । एवं बजयोगः आद्वित्रोऽस्ति । पुनर्दहहझौ दझाद्वित्रौ स्तः । दहहझघातश्च दझाद्भिन्नो भविष्यति । तद्वर्गोदपि भिन्नो भविष्यति । तस्य वर्गश्च द्विगुणद्हहझ्घातदहवर्गहझवर्गयोगतुल्यश्चास्ति । तसात् दह- हझघातो दहहझघातदहवर्गझहवर्गयोगाद्भिन्नो भविष्यति । त- सात् बतुल्यो दहहझघातः अजयोगतुल्यात् दहहझवर्गयोगाद्विन्नो भविष्यति । इदमेवासाकमिष्टम् ॥</p>
+<p>अथ सप्तदशं क्षेत्रम् ॥ १७॥</p>
+<p>रूपार् व्यतिरिक्तों यों भिन्नाङ्कौ भवतस्तयोस्तृतीयाङ्क- स्तन्निष्पत्तौ न भवति।</p>
+<p>यथा अबौ भिन्नाङ्की कल्पिती । अनयोर्निष्पत्ती तृतीयाङ्को न भवति । यदि भवति तदा जस्तृतीयाङ्को तस्यामेव नि-</p>
+<p>अ. ५. ब. ८. ष्पत्तौ कल्पितः । तसात् अबनिष्पत्तिर्बजनिष्पत्ति- तुल्या भविष्यति । अबौ अस्यां निष्पत्तौ रुष्वक्कौ स्तः । ۹ K. has one द्वयोः.</p>
+<p>23827 तसात् बजं निःशेषं करिष्यतः । तसात् अः बं निःशेषं करिष्यति । इद्मशुद्धम् । असदिष्टं समीचीनम् ॥</p>
+<p>अथाष्टादशं क्षेत्रम् ॥ १८ ॥</p>
+<p>तत्र यावन्तोऽङ्घा एकरूपनिष्पत्तौ भवन्ति तेषामाद्यन्ताङ्घौ यदि भिन्नौ भवतस्तयोर्भध्ये कोऽपि रूपो न भवति तदान्त्या- ङ्काद् द्वितीयोऽङ्कोऽग्रेऽस्यां निष्पत्तौ नोत्पत्स्यते।</p>
+<p>यथा अवजा एकरूपनिष्पत्ती कल्पिताः । अजौ भिन्नौ यदि भवतोऽनयोर्मध्ये कोऽपि रूपो न भवति</p>
+<p>१२. ज. १६ तदा जाद द्वितीयोऽङ्कः अबनिष्पत्तौ न भवि- ष्यति । यदि भवति तदा जदनिष्पत्तिः अब- निष्पत्तितुल्या कल्पिता । तसात् अजनिष्पत्तिर्बदनिष्पत्तितुल्या भवि- ष्यति । अजो लध्वक्की अस्यां निष्पत्ती स्तः । तस्मात् अः वं निःशेषं करिष्यति । जमपि निःशेषं करिष्यतीत्यशुद्धम् । असादिष्टं समी- चीनम् ॥</p>
+<p>अधैकोनविंशतितमं क्षेत्रम् ॥ १९ ॥</p>
+<p>द्वयोर्निष्पत्तौ तृतीयाङ्कनिष्पादनमिष्टमस्ति यदि संभवः स्यात् ।</p>
+<p>यथा अबो अभिन्नाङ्की कल्पितो । बवर्गो जः कल्पितः । यदि आः जं निःशेषं करोति दत्तव्यमिति</p>
+<p>अ, ४. ब, ६. द, ९. ज, ३६. कल्पितम् । तसात् दस्तृतीयाक्को भ- अ, ६. ब, ४. दे- ज, १६. विष्यति । कुतः । अद्घातो बवर्ग- तुत्यजसमोऽस्ति । तसात् अवनिष्पत्तिर्वदनिष्पत्तितुल्या भविष्यति ।</p>
+<p>यदि आः जं निःशेषं न करोति तदा तृतीयाङ्कोऽस्यां निष्पत्ती न भविष्यति । यदि भवति तदा दतुल्यः कल्पितः । तसात् अदघातो जतुल्यो भविष्यति । तसात् अं जं निःशेषं करिष्यति । इदमग्रु- द्धम् । असदिष्टं समीचीनम् ॥</p>
+<p>अथ विंशतितमं क्षेत्रम् ॥ २० ॥</p>
+<p>यत्राङ्कत्रयमेकनिष्पत्तावस्ति तत्र निष्पत्तौ चतुर्थाङ्कोत्पा- दनमिष्टमस्ति यदि तदुत्पादनं संभवति ।</p>
+<p>यथा अवजा अद्वाः कल्पिताः । अजौ भिन्नाद्वौ न भवतः । तसात् बं जेन गुणितं दं जातम् । आः दं</p>
+<p>अ, ८. व, १२. हत्रव्यं निःशेषं करोतीति कल्पितम् । तसात्</p>
+<p>ज, १८. ह. २७.</p>
+<p>द. २१६. हः चत्रशीङ्को भविष्यति । यतः अहवातो बजघातत्रत्योऽस्ति । अबनिष्पत्तिर्ज्ञहनिष्पत्तितुल्या भविष्यति ।</p>
+<p>यदि आः दं निःशेषं न करिष्यति तदा</p>
+<p>अ, २०. व, ३०. चतर्थाक्को न भविष्यति । यदि भविष्यति तदा</p>
+<p>ज, ४५ इq, 9340. हः कल्पितः । तस्मात् अहघातो दतुल्यो भवि- ष्यति । तसात अः दं निःशेषं करिष्यतीत्यग्रद्धम् । असदिष्टमेव समीचीनम् ॥</p>
+<p>अथैकविंशतितमं क्षेत्रम् ॥ २१ ॥</p>
+<p>यावन्तः समाङ्कास्तेषां योगः समाङ्को भवति ।</p>
+<p>यथा अबं बजं जदं समाज्ञाः कल्पिताः । एतेषां योगः अदोऽपि समाङ्को भविष्यति । कुतः । प्रत्येकस्य समाङ्क- स्याई भवति । अर्द्धाङ्वानां योगो योगाई भवति । तस्मात् अदस्यार्द्धे जातम् । इदमेवासाकमिष्टम् ॥</p>
+<p>अथ द्वाविंशतितमं क्षेत्रम् ॥ २२ ॥</p>
+<p>समत्र व्यविषमाङ्कयोगः समो भवति ।</p>
+<p>यथा अबं बजं जदं दहं विषमाड्वाः कल्पिताः । एतेषां योगः समाङ्को भविष्यति । कुतः । यदि प्रत्येकविषमाङ्कात् रूपं पृथक् कि- यते तदा समाड्नः शेषो भविष्यति । रूपाणां योग एकः समाड्रो अवि- ष्यति । समाङ्कानां योगश्च समाङ्क एव भवति । तसात आहं समाङ्को भविष्यतीत्यसाकमिष्टम ॥</p>
+<p>अथ त्रयोविंशतितमं क्षेत्रम् ॥ २३ ॥ विषमतुल्यविषमाङ्कयोगः विषमाङ्को भवति ।</p>
+<p>यथा अवबजजदा विषमाङ्कतुत्या विषमाङ्काः कल्पिताः । एतेषां योगो विषमाङ्को भविष्यति । कुतः । यदि जदात् दहतुल्यं रूपं पृथक् कियते तदा जहं समाङ्कोऽवशिष्यते । अजं समाङ्कोऽस्ति । कुतः । समतुत्यविषमाङ्कयोगत्वात् । तसात् अहमपि समाङ्को भविष्यति । दहं रूपमस्ति । तसात् अदं विषमाङ्को भविष्यति । इदमेवासाक- मिष्टम् ॥</p>
+<p>अथ चतुर्विंशतितमं क्षेत्रम् ॥ २४ ॥</p>
+<p>यदि समाङ्कात् समाङ्कः पृथक्रियते तदा शेषः समाङ्को भवति ।</p>
+<p>यथा अवसमाझात् बजं समाझः पृथक्रियते । तदा अजं स- माङ्कोऽवशिष्यते । कुतः । यदि बजार्द्धे अबार्द्धात् अस्तर जस्त व शोध्यते तदा अजार्द्धमवशिष्यते । तसात् अज- स्यार्द्धे जातम् । इद्मेवासाकमिष्टम् ॥</p>
+<p>अथ पञ्चविंशतितमं क्षेत्रम् ॥ २५ ॥</p>
+<p>यदि समाङ्कात् विषमाङ्कः पृथक्रियते तदा शेषं विषमाङ्को भवति ।</p>
+<p>यथा अबसमाङ्कात् बजविषमाङ्कः पृथक्रियते । तदा शेषं अजं विषमाङ्को भविष्यति । कृतः । बजात् जदं रूपतल्यं पृथक्रियते । शेषं दवं समाक्कोऽवशि- ष्यते । अचात् दवं शोध्यम् । अदं समाङ्कोऽवशिष्यते । जदं च रूपमस्ति । तसात शेषं अर्जं विषमाङ्को भविष्यति । इदमेवासाक- मिष्टम् ॥</p>
+<p>अथ षड्विंशतितमं क्षेत्रम् ॥ २६ ॥ विषमाङ्कात् समाङ्कः पृथक्रियते तदा शेषं विषमाङ्कोऽव- शिष्यते । यथा अबविषमाङ्कात् जबसमाङ्कः पृथक्रियते तदा अजं शेषं विषमाङ्को भविष्यति । कुतः । यदि बदरूपं अवे योज्यते तदा अदं समाङ्को भविष्यति । दजश्च विषमाङ्कोऽस्ति । तसात् अजः विषमाङ्को भविष्यति । इदमेवेष्टम् ॥</p>
+<p>अथ सप्तविंशतितमं क्षेत्रम् ॥ २७ ॥ विषमाङ्कात् विषमाङ्कः पृथक्रियते तदा शेषं समाङ्को भ- विष्यति ।</p>
+<p>यथा अबविषमाङ्कात् बजविषमाङ्कः पृथक्रियते । तत्र अजः शेषं समाङ्कोऽवशिष्यते । यदि अबबजयोर्बदरूपं पृथक्रियते । रोषः अजं समाक्रः स्यात् । इद्मेवा- स्ताकमिष्टम् ॥</p>
+<p>अथाष्टाविंशतितमं क्षेत्रम् ॥ २८ ॥</p>
+<p>विषमाङ्कसमाङ्कघातः समाङ्को भवति ।</p>
+<p>यथा अं विषमाङ्को बं समाङ्कः । अनयोर्घातो जः समाङ्गो भविष्यति । कुतः । समतुल्यविषमाङ्ग- योगः समो भवति । इदमेवासाकमिष्टम् ॥</p>
+<p>अथोनत्रिंशत्तमं क्षेत्रम् ॥ २९ ॥</p>
+<p>विषमाङ्कयोर्घातो विषमाङ्को भवति।</p>
+<p>यथा अबयोर्विषमाङ्कयोर्घातो जः विष- माक्नो भवति । कुतः । विषमतुल्यविषमाङ्कयोगो विषमो भवति । इदमेवेष्टम् ॥</p>
+<p>अथ त्रिंशत्तमं क्षेत्रम् ॥ ३० ॥ विषमाङ्कः समाङ्कं समतुल्यं निःशेषं करिष्यति । यथा अं विषमाङ्को बसमाङ्कं जतुल्यं निःशेषं करोति । तदा जं समाड्रो भविष्यति । यदा न भविष्यति तदा विषमाङ्को भविष्यतीति कल्पितम् । तसात् अजयोर्घातो बतुल्यो विषमाङ्को भवतीत्येतदग्रद्धम् । अस्तदिष्टं समीचीनम् ॥</p>
+<p>अधैकत्रिंशत्तमं क्षेत्रम् ॥ ३१ ॥</p>
+<p>विषमाङ्को विषमाङ्कं विषमाङ्कतुल्यं निःशेषं करोति ।</p>
+<p>यथा आः बं जतुल्यं निःशेषं करोति । तदा जः विषमाङ्को भविष्यति । यदि न भविष्यति तदा समाङ्भः कल्पनीयः । तस्मात् अजयोर्घातो बतुल्यः समाङ्को भविष्यति । इदमशुद्धम् । अस्तदिष्टं समीचीनम् ॥</p>
+<p>अथ द्वात्रिंशत्तमं क्षेत्रम् ॥ ३२ ॥</p>
+<p>विषमाङ्कः समाङ्कं चेन्निःशेषं करोति तदा तस्यार्द्धमपि निःशेषं करिष्यति ।</p>
+<p>यथा आः बजं निःशेषं करोति । तदा बदतुल्यं बजार्द्धमपि निः- शेषं करिष्यति । क़तः । अः बजं हझतुल्यं निःशेषं करिष्यतीति कल्पितम् । तसात् हझं समाङ्को भविष्यति । अस्य अर्धे हवं कल्पितम् । तसात् अः बजार्धे हवसमं निःशेषं करिष्यति। इदमेवासाकमिष्टम् ॥</p>
+<p>अथ त्रयखिंशत्तमं क्षेत्रम् ॥ ३३ ॥</p>
+<p>यो विषमाङ्क इष्टाङ्काझिन्नो भवति तदा तद्दिगुणाङ्काद- पि भिन्नो भविष्यति । यथा अः जदाद्वित्रोऽस्ति । तद्विगुणात् हजादपि भिन्नो भवि- ष्यति ।</p>
+<p>यदि न भवति तदा कल्पितं बम् उभयोरपवर्तनं करोतीति । अयं च विषमाङ्कोऽस्ति । जदमपि निःशेषं करिष्यति । तसात् अं जदं च मिलिताङ्कौ भविष्यतः । इदमग्रुद्धम् । असादिष्टं समीचीनम् ॥</p>
+<p>अथ चतुस्त्रिंशत्तमं क्षेत्रम् ॥ ३४ ॥</p>
+<p>व्यादिद्विगुणोत्तरा अङ्काः समसमाङ्का भविष्यन्ति ॥</p>
+<p>यथा अः द्यङ्कः कल्पितः । द्विगुणा बजदाः कल्पिताः । एते समाङ्काः सन्तीति प्रकटमेवै चास्ति । एतेषामादिः अः द्विमि- तोऽस्ति । स एव प्रथमाङ्कः। एतसादधिकाङ्क एनं कोऽपि निः- शेषं न करिष्यति । योऽङ्क एतेष्वन्यतमाङ्कं निःशेषयत्यसा-</p>
+<p>द, १६ वेतेष्वन्यतमाङ्कतुल्यमेव निःशेषं करिष्यति । तसात् प्रत्येकं समसमाङ्को जातः । इद्मेवेष्टम् ॥</p>
+<p>अथ पञ्चत्रिंशत्तमं क्षेत्रम् ॥ ३५ ॥</p>
+<p>यस्याङ्कस्यार्द्ध विषमाङ्को भवति स समविषमाङ्कः स्यात् ।</p>
+<p>यथा अबस्यार्द्धम् अजं कल्पितम् । अजं अबं वार- द्वयं निःशेषं करोति । अयं समसमाङ्को न भविष्यति । यदि भविष्यति तदाऽस्याई समाङ्को भविष्यति । तस्मादयं समविषमा- क्को जातः । इदमेवेष्टम् ॥</p>
+<p>अथ षट्त्रिंशत्तमं क्षेत्रम् ॥ ३६ ॥ योऽङ्को ह्यादिद्विगुणेषु मध्ये न भवति यस्यार्द्ध विषमाङ्कश्च न भवति सोऽङ्कः समसमः समविषमश्च भवति । 9 वास्ति K.</p>
+<p>सा० ८ यथा अवम् । अस्यार्धम् अजं कल्पितम् । अयं सम इति प्रकटमेवास्ति। अर्धभावात । समसमः क़तोऽस्ति । अर्द्धस्य सम- त्वात् । समविषमः कुतोऽस्ति । यतोऽस्यार्द्धार्द्धकर- णेनान्त्यार्द्ध रूपं विना विषमो भवति । स विषमो रूपातिरिक्तोऽस्ति यतो द्यादिद्विगुणाङ्केभ्यो नोत्पन्नोऽस्ति। स विषमाङ्क एनं कल्पितं सम- तुल्यं निःशेषं करिष्यति । इदमेवाऽसाकमिष्टम् ॥</p>
+<p>अथ सप्तत्रिंशत्तमं क्षेत्रम् ॥ ३७ ॥</p>
+<p>यावन्तोऽङ्का एकनिष्पत्तौ भवन्ति प्रथमतुल्यं द्वितीया- द्यदि प्रथक्रियते अन्त्याच प्रथक्रियते तदा द्वितीयशेषस्य प्रथमाङ्केन तथा निष्पत्तिभीवेष्यति यथान्त्यशेषस्य अवाद्य- इयोगेन यथास्ति।</p>
+<p>यथा अबं जदं झवं तनम् एते एकरूपनिष्पत्तौ सन्तीति कल्पि- तम् । अबत्रस्यं जदात् दहं पृथ- कार्यम् । पुनरबतुल्यं मनं तना- त्प्रथकार्यम् । तसात् जहअ- बयोर्निष्पत्तिस्तमस्य झवजदअ- बानां योगेन या निष्पत्तिस्तत्तुल्यास्ति ।</p>
+<p>अत्रोपपत्तिः ।</p>
+<p>जदत्रल्यं छनं तनात्पृथकार्यं । झवतुल्यं कनं च पृथकार्यम् । तसात तनकनयोर्निष्पत्तिः कनलननिष्पत्तितुल्यास्ति । लनमनयोरपि निष्पत्तितुत्यास्ति । तककनयोर्निष्पत्तिः कऌलननिष्पत्तिसमानास्ति । लममननिष्पत्तित्ल्याप्यस्ति । तसात् लममननिष्पत्तित्रल्यजहअब- निष्पत्तिस्तमस्य कनऌनमनयोगतुल्यझवजदअबयोगेन निष्पत्ति- स्तत्तल्या भविष्यति । इदमेवेष्टम् ॥</p>
+<p>अथाष्टत्रिंशत्तमं क्षेत्रम् ॥ ३८ ॥</p>
+<p>रूपादयोङ्का द्विगुणोत्तरा द्विमितनिष्पत्तौ यदि भवन्ति सरूपाणामेतेषां योगः प्रथमाङ्को यदि भवत्यस्य योगस्यान्त्या- ङ्करय च घातः संपूर्णाङ्को भवति । यथा रूपादयोङ्का अबजदा द्विमितनिष्पत्ती कल्पिताः । एतेषां योगो हतुल्यः प्रथमाङ्कः कल्पितः । तसात् हदयोर्घातो झवतुल्यः संपूर्णाङ्को भविष्यति ।</p>
+<p>अस्योपपत्तिः । हादयो अवजदनिष्पत्तितुल्याः तकलमा अङ्गा ग्राह्याः । तस्रात् अद्निष्पत्तिईमनिष्पत्तितुल्यास्ति । तसात् हद्योर्घातः अमयोर्घात- तुल्यो भविष्यति । तसात् अमयोर्घातो झवतुल्यो भविष्यति । अः द्विमितः । तसात् झवं मात् द्विगुणं भविष्यति । तसात् मं झवम् एत- योनिष्पत्तिर्छमयोनिष्पत्तित्रल्या भ-</p>
+<p>१, अ, २. ब, ४. ज, ८. द, १६. विष्यति । पुनईतुल्यं कसं तकात्</p>
+<p>8. 39. प्रथकार्यम् । पुनईतुल्यं वगं</p>
+<p>झव, ४९६. झवात् पृथकार्यम् । तसात् त-</p>
+<p>8, 39. 42.</p>
+<p>तइन्सइन्क. ल, १२४. म,२४८. सहनिष्पत्तिर्झगस्य निष्पत्तिर्मलत-</p>
+<p>४९ हग-३२-व</p>
+<p>889 कहयोगेन या भवति तत्तल्या भविष्यति । तसं हतुल्यमस्ति । तसात् झगम् एतदङ्कयोगतुल्यं भविष्यति। हतुल्यं गवं रूपअवजद- योगेन तुल्यं भविष्यति । तसात् झवं रूपअबजदहतकलमयोग- तुल्यं भविष्यति । अङ्केषु प्रत्येकं झवं निःशेषं करोति । तसात् झव- मेतद्भागतुल्यं भविष्यति । एतैर्विनाऽन्येन विभागो न लभ्यते । यदि लभ्यते तदा नविभागः कल्पितः । अयं फतुल्यं निःशेषं करोति । त- सात् फनयोर्घातो झवो भविष्यति । एवं हदघातो झवतुल्यो भवि- व्यति । तसात हफनिष्पत्तिनदनिष्पत्तितुल्या भविष्यति । अब- जदमध्ये नो नास्ति । तसात् दं निःशेषं न करिष्यति । हः फं निःशेषं न करिष्यति । हः प्रथमाङ्कोऽस्ति । तसात् हफौ भिन्नाङ्कौ भविष्यतः । तसात फः दं निःशेषं करिष्यति । आः प्रथमाङ्कोऽस्ति । तसात दम अबजं विना कोऽपि निःशेषं न करिष्यति । तसात फः तन्मध्ये कोऽपि भविष्यति । स च बः कल्पितः । पुनर्बदयोर्निष्पत्ति- ईलगोर्निष्पत्तितुल्यास्ति । हदयोर्घातो बलयोर्घाततुल्यो भविष्यति झवतुल्यश्च । तसात वं ऌतुल्यं झवं निःशेषं करिष्यति । वः झवं नतुल्यं निःशेषमकरोत् । तसात् नलौ एकरूपौ भविष्यतः । क- ल्पितौ तु भिन्नौ । इदमग्रुद्धम् । तस्मात् झवं विना कोऽपि विभागो न भविष्यति । अयं स्वर्सवविभागयोगतुल्यो जातः । संपूर्णाङ्कश्च जातः । इदमेवासाकमिष्टम् ॥ ३८ ॥</p>
+<p>श्रीमद्राजाधिराजप्रभवरजयसिंहस्य तृष्टचे द्विजेद्रः</p>
+<p>श्रीमत्सम्राड् जगन्नाथ इति समभिधारूढितेन प्रणीते ।</p>
+<p>अन्थेऽसिन्नाम्नि रेखागणित इति सुकोणावनोधप्रदात-</p>
+<p>र्यध्यायोऽध्येत्रमोहापह इह विरतिं नन्दत्तत्यो गतोऽभूत ॥ ९ ॥</p>
+<p>इति श्रीजगन्नाथसम्राड्विरचिते रेखागणिते</p>
+<p>नवमोऽध्यायः समाप्तः ॥ ९ ॥</p>
+<p>अथ दर्शमाध्यायः प्रारभ्यते ॥ १० ॥</p>
+<p>॥ तन्न नवोत्तरशतमितानि क्षेत्राणि सन्ति ॥</p>
+<p>तंत्रादौ परिभाषा । १ रेखाणां क्षेत्रफलस्य घनफलस्य वा योनि प्रमाणानि निःशेषकार-</p>
+<p>काणि प्राप्यन्ते तानि मिलितप्रमाणौन्यच्यन्ते । २ यानि प्रमाणानि निःशेषाणि न भवन्ति तानि भिन्नप्रमाणानि स्यः । ३ यासां रेखाणां वर्गाः केनचित क्षेत्रफलेन निःशेषा भवन्ति ता</p>
+<p>रेखा मिलितवर्गाभिधाः स्यः । ४ यासां रेखाणां वर्गा एवं न भवन्ति ता रेखा भिन्नवर्गाभिधाः स्युः । अथैकेष्टाँ रेखा कल्पनीया तद्यतिरिक्ताः कल्पितरेखास्तास काश्चि-</p>
+<p>त्तस्याः सकाज्ञात् केवॅळभिन्नाः स्युः काश्चिद्भिन्ना भिन्नवर्गाश्च स्युः</p>
+<p>सा रेखा तन्मिलिताश्च रेखास्तस्या वर्गो यत्क्षेत्र फलं तद्वर्गमिलित-</p>
+<p>मँसौ मूळदराशिरित्युच्यते । १ या रेखा तद्भिना भवति यत्क्षेत्रफलं तद्वर्गोद्भिनं भवति यद्रेखा-</p>
+<p>वर्गस्तत्क्षेत्रतुल्यो भवति ते करणीईाब्दवाच्या भवन्ति ।</p>
+<p>॥ इति परिभाषा ॥</p>
+<p>अथ प्रेथमं क्षेत्रम् ॥ १ ॥</p>
+<p>बहलघप्रमाणद्वयमस्ति । तत्र बहत्प्रमाणे किंचिदधिकमर्छ शोध्यं यच्छेषं तस्मात् किंचिदधिकमर्द्धं पुनः शोध्यमेवं मुहुः- करणेन यदन्तिमं लघुखण्डमुत्पन्नं तलघुराशेन्यूनं भविष्यति ।</p>
+<p><em>Scan pages 56–72 of the <a href="https://www.indianculture.gov.in/rare-books/title=रेखागणितम्,_द्वितियभागात्मकं_सप्तमाध्यायमारभ्य_.../nid=3005091">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p62-1">
+<p>माड्रो भवति तदासादसदिष्टं सि- द्धम् । यदि प्रथमाङ्को न भवति तदा कोऽपि प्रथमाङ्क एनं निःशेषं करिष्यति । स च वः कल्पितः । वं च अबजमध्ये नास्ति । यद्येत- न्मध्ये भवति तदा हदं निःशेषं करिष्यति । दझमपि निःशेषं करि- ष्यति । तसात् झहं रूपमपि निःशेषं करिष्यति । इदमशुद्धम् । तसात् वं अवजादिनः प्रथमाङ्क उपलब्धः । इदमेवास्नाकमिष्टम् ॥</p>
+<p>अथ पश्चदशं क्षेत्रम् ॥ १५ ॥</p>
+<p>कल्पितप्रथमाङ्का यदि कमपि लघ्वङ्कं निःशेषं करिष्य- न्ति तदा तं लघ्वङ्कं तदन्यः प्रथमाङ्को निःशेषं न करिष्यति।</p>
+<p>यथा अं लघ्वङ्कः कल्पितः । बजदाः प्रथमाङ्कास्तं निःशेषं कु- र्वन्तीति कल्पितम् । तदान्ये प्रथमाङ्का एनं निःशेषं न करिष्यन्ति । यदि करिष्यन्ति तदा</p>
+<p>अ, ३०. हः झत्रव्यं निःशेषं करोतीति कल्पितम् । तसात हझघातः अतुत्यो भविष्यति । बः प्रथमाड्वः अं निःशेषं करोति। तसात्तस्यैकभूजमपि निःशेषं करिष्यति ।&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. अथाष्टमोऽध्यायः प्रारभ्यते">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. अथाष्टमोऽध्यायः प्रारभ्यते
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. अथ दशमाध्यायः प्रारभ्यते">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. अथ दशमाध्यायः प्रारभ्यते
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

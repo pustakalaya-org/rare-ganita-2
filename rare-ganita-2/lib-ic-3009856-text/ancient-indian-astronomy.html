@@ -1,0 +1,480 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-3009856-text/ancient-indian-astronomy.html">
+<link rel="prev" href="notes-ahura-mazda-etc.html">
+<link rel="next" href="the-chinese-calendar-with-some.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. ANCIENT INDIAN ASTRONOMY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-ancient-indian-astronomy" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. ANCIENT INDIAN ASTRONOMY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Ancient Calendars and Constellations (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-accadian-calendar.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE ACCADIAN CALENDAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-constellation-aries.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE CONSTELLATION ARIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-eleventh-constellation-of-the-zodiac.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE ELEVENTH CONSTELLATION OF THE ZODIAC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-median-calendar-and-the-constellation-taurus.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE MEDIAN CALENDAR AND THE CONSTELLATION TAURUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="astronomy-in-the-rig-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ASTRONOMY IN THE RIG VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-ahura-mazda-etc.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. NOTES. AHURA MAZDA, ETC.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. ANCIENT INDIAN ASTRONOMY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="ancient-indian-astronomy.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. ANCIENT INDIAN ASTRONOMY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-ancient-indian-astronomy" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 ANCIENT INDIAN ASTRONOMY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-chinese-calendar-with-some.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE CHINESE CALENDAR, WITH SOME
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="plates.html" class="md-nav__link">
+<span class="md-ellipsis">
+PLATES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-ancient-indian-astronomy" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 ANCIENT INDIAN ASTRONOMY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-ancient-indian-astronomy">Chapter 7: ANCIENT INDIAN ASTRONOMY<a class="headerlink" href="#chapter-7-ancient-indian-astronomy" title="Permanent link">&para;</a></h1>
+<h2 id="71-ancient-indian-astronomy">7.1 ANCIENT INDIAN ASTRONOMY<a class="headerlink" href="#71-ancient-indian-astronomy" title="Permanent link">&para;</a></h2>
+<p>important place, in researches connected with Biblical Archeology.</p>
+<p>On Talmudic authority we are told that, as a protest against the sun-, moon-, and star-worship of surrounding nations, the Hebrews were not permitted to calculate in any way beforehand, or by scientific methods based on the movements of the heavenly bodies, their days, their months, or their years.</p>
+<p>The end of the day and beginning of the night could only be definitely ascertained when three stars were visible to the observer. The moon must</p>
+<p>162 have shown its pale sickle to some watcher of the heavens, before the first of the month could be announced. The beginning of the year, we are also told, was dependent on the earliness or lateness of the agricultural season, for three ears of corn, in a sufficiently advanced state of growth, were to be presented to the priest and waved before the Lord oz a fixed day of the first month of the year.</p>
+<p>This is what some passages of the Talmud!</p>
+<p>l Bible Educator, edited by Rev. E. H. Plumptre, M.A, vol. iii, pp. 239 and ago. “It may have been with a view to render astrology impossible, that the Jews were forbidden to keep a calendar in the Holy Land, .. . as the length of the lunation, or lunar month, is, roughly speaking, twenty-nine days and a half, it is easy to know, fram month to month, when to expect the crescent to become visibla. Six times in the year the beginning of the month was decided by observation of the new moon.... On two months of the year the determination of the new moon was of such importance, that the witnesses who observed the crescent were authorized to profane the Sabbath by travelling to give information at Jerusalem. ‘These occasions were the months Nisan and ‘Tisri, ... ‘The Mishna records that on one occasion as many as forty pairs of witnesses thus arrived on the Sabbath at Lydda, Rabbi Akiba detained them, but was reproved for so doing by Rabbi Gamulicl. . ... When the evidence was satisfactory, the judges declared the month to be commenced, and a beacon was lighted on Mount Olivet, from which the signal was repeated on mountain after mountain, until the whole country was aglow with fires,” seem to teach; but from Old Testament Scriptures, it is not possible to infer these calendrical restrictions with any degree of certainty. On the contrary, there is much in the Scriptures to lead us to an opposite conclusion.</p>
+<p>On the very first page of the Bible we read of “the greater and the lesser lights,” and of “the stars also” set in the heavens, to be ‘‘for signs, and for seasons, and for days and years.” And scarcely have we turned this first page, when we meet the statement that “in process of time it came to pass, that Cain brought of the fruit of the ground an offering unto the Lord. And Abel, he also brought of the firstlings of his flock and of the fat thereof. And the Lord had respect unto Abel and to his offering.” In the margin the words “‘in process of time” are rendered ‘‘at the end of days.” In considering this passage we seem to be brought into touch with a definitely established year; and at once archeology and astronomy enter into the field of Biblical research, to tell us of a remotely old calendar—astronomic indications would date the origin of this calendar at about 6,000 B.c.—and from this calendar we learn that at “the end of PART 1] ASTRONOMY IN THE BIBLE 165 days’’—the end of the dark days of the yearthere followed a month of “the sacrifice of righteousness”: a sacrifice, we may well suppose, of the firstlings of the flock, as the stars in conjunction with the sun during this first month were imagined by the institutors of the calendar under the form of a lamb or ram ready for sacrifice. To this calendrical first month our attention is again drawn when we read, in the book of Exodus, of the institution at God’s command of the Hebrew festival, to be held on the 14th and 15th days of the month Abib.</p>
+<p>This month Abib, it is generally assumed, is the equivalent of the month Nisan, spoken of in some of the later books of the Old Testament.</p>
+<p>Astronomy and archeology again claim a hearing on this point. The month Nisan, the Semite equivalent of the Accadian month Bar zig-gar (the month of the ‘‘sacrifice of righteousness”), we may gather from the evidence of the cuneiform tablets, had been the first month of a calendrical year in Babylon for many centuries—for millenniums, perhaps—before the date of Moses; and therefore archeology would teach us that the children of Israel were being recalled, from strange Egyptian modes of reckoning, to the observance of an ancient and patriarchal year and festival, when they were told that for them Abib was to be the first month of the year, and that on the r4th of that month, ‘‘a night to be much observed,” they were to sacrifice of the firstlings of their flock, and were to hold the great festival of the Passover on the fifteenth day.</p>
+<p>If “Abib,” “Nisan,” and “ Bar zig-gar” are names used by various nations to designate one and the same month, Abib could not have been, as has very generally been supposed, a month varying according to the uncertain ripening of agricultural crops, and one taking its name from the ears of corn presented to the priest, and waved before the Lord on some fixed day of that month; but rather it must have been (as we know, from Babylonian sources that Nisan was) a well calculated soli-lunar and sidereal month. Now, if we adopt this view, we must find some alternative derivation for the month name Abib. Nor is it by any means difficult so to do.</p>
+<p>On the fourteenth night of the first month— Bar zig-gar, Nisan, or Abib—‘“a night to be much PART 1.) ABIB REFERS TO SPICA 167 observed,” or rather, according to the marginal reading, “a night of observations”—the bright star Spica, which marks the ears of corn in the Virgin’s hand, rose above the eastern horizon as the sun set in the west, and at midnight must have shone down brilliantly on the Hebrew hosts; for Spica is so bright a star, that even the beams of the full moon riding close at hand could not have obscured its lustre.</p>
+<p>The Indians of to-day name their months from the stars in their lunar Zodiac which are in opposition to, not from those in conjunction with, the sun. The close resemblance of the Arab and Indian lunar Zodiacal series suggests the thought that the Arabs may have followed the same system of month xomenclature as the Indians; and if this were the case it would furnish a reason why Moses, who had so lately returned from his forty years’ sojourn in Arabia, should—in recalling the Hebrews to the observance of such a year as that which was presumably followed by their forefathers Abraham, Isaac, and Jacob—have yet spoken of the first month of the year according to a xon-Babylonian method of nomenclature, and should have called it Abib, after the star in opposition to the sun.</p>
+<p>If now we adopt the opinion that an astronomic method of counting the year did in reality obtain amongst the Hebrews, a great difficulty must present itself to our minds in regard to the generally accepted theory that only on a fixed day of the first month of the year might the first reaped handful of corn be waved before the Lord.</p>
+<p>The seasons in Palestine are not more punctual than in other countries. To restrict a husbandman to a fixed day of a year (even such a year as ours) before which he might not begin to put his sickle into the corn, would be felt as a hurtful and arbitrary regulation; but to restrict the husbandman to a fixed day in a luni-solar year would be a still more hurtful regulation. The beginning of a soli-lunar year may vary to the extent of a whole month. A late beginning of such a year might coincide with a very early agricultural season, and vice versa an early calendrical year might occur in a late agricultural season,</p>
+<p>Considerations of this nature may incline us to inquire carefully whether the “generally accepted theory” (concerning the waving of the ears of corn before the Lord during the Passover week) rests upon Scriptural authority or on Talmudic and traditional teaching. As against an almost unbroken array of commentators, it is possible in this connexion to quote from the work of a learned Hebrew scholar a clearly expressed opinion that from the Scriptures themselves, it is not possible to infer directly a connexion in date between the<sup id="fnref:p198-1"><a class="footnote-ref" href="#fn:p198-1">1</a></sup><sup id="fnref:p198-2"><a class="footnote-ref" href="#fn:p198-2">2</a></sup></p>
+<p>But if our enquiries should lead us to accept, as at least a probability, the existence in Mosaic times of an astronomically counted Hebrew year, and if this admission should require us to change long-held opinions regarding the right observance of Hebrew festivals, on the other hand, the fact that we might then trace Avadzan rather than Babylonian influence in the name of Abib would have its weight on the conservative side of the controversy concerning the post or pre-exilic date of the books of Exodus and Deuteronomy.</p>
+<p>The fact that in India the months are named after the stars in opposition to the sun suggested the above proposed explanations of the Hebrew month name Abib as that of the month when the sun was in conjunction with the constellation Aries, and in opposition to the star Spica, marking the Zodiacal ears of corn. But there is a further point &amp; jour fixe. Mais une fois ouverte, elle se continue sans interruption; et comme les froments, en Palestine, sont coupds sept semaines aprés, les prémices du froment doivent étre offertes au bout de sept semaines. L’Omer et la Pentecdte sont done mobiles par exception, mais cette derniére est relativement fixe. Maintenant de quel ‘Sabbat’ est il question? Puisque tout ici est subordonné &amp; Zouverture de la moisson, ce sera naturellement le Sabbat qui suit cette ouverture.” of connexion to be observed between Indian astronomy and Biblical archeology, namely, that the first month of the Indian year is at the present date the month during which the sun is in conjunction with the constellation Aries. This month is called Chaitra, which is the Sanscrit name of the star Spica, and it is in fact the same sidereally marked month, which, according to the opinions here advocated, was the first month of the ancient Accadian, Babylonian, and Hebrew years.</p>
+<p>It must, therefore, be a question of interest to Biblical students to determine, if possible, whether this Indian first month has only so been counted (as some scholars tell us) since about 570 a.D., or whether it has so been counted from the same remote time as was the Accadian month Bar zig-gar, that is, possibly, from about 6,000 B.c.</p>
+<p>This question as to the month Chaitra forms part only of a larger controversy which has been long waged concerning the antiquity, or otherwise, of the whole science of astronomy in India.</p>
+<p>To this larger controversy I have drawn attention in my Paper, Astronomy in the Rig Veda, read before the Congress of Orientalists assembled at Rome in 1899. In that Paper, arguments are put forward in support of the opinion that the Vedic bards possessed an acquaintance with the science of astronomy, and that much of the imagery of the hymns bore reference to the constellations of the Zodiac. For the gods Indra, Soma, Agni, and the Aswins, astronomic interpretations are proposed; and finally the question, which as it seems to me is one specially deserving the attention of the Society of Biblical Archeeology—the question of the position of the month Chaitra as first month of the Indian year in Vedic and pre-Vedic times is discussed, and the claim that it was, and throughout remote ages had ever been, virtually the same month as the Accadian Bar zig-gar is insisted upon.</p>
+<p>Pursuing further the controversy concerning the antiquity of astronomy amongst the Aryan races, in the note on “Ahura Mazda” (p. 152), I proposed an identification of the Vedic Rudra with the Median god—the god who presided over the Median equinoctial year, marked by observation of the full moon in the constellation Sagittarius.</p>
+<p>Continuing then our enquiries into the astro. _ nomic myths of ancient India, let us turn our attention to the sons of Rudra—the Maruts. They are a group of gods very prominent among Vedic deities, and it is to be noted that Rudra is oftener alluded to in the Rig Veda as the father of the Maruts than in almost any other capacity. Now the Maruts—the stormy troop of Maruts—are celebrated as the companions and friends of Indra. They are “associated with him in innumerable passages.” Here, at first sight, it might seem that the proposed astronomical identification of Indra and Rudra as solstitial and equinoctial personifi-. cations must break down; for how should the sons of the equinoctial Rudra always appear as the devoted companions of the solstitial Indra?</p>
+<p>On further examination, however, a very interesting explanation of this difficulty presents itself. From a hymn (quoted at p. 157) to Siva, the Hindu representative of the Vedic Rudra, we learn that the crescent half-moon blazes on the forehead of Siva. Now the crescent half-moon, in the western degrees of the constellation Sagittarius, would, 4,500 B.c., have marked the month of the summer solstice; for the moon, in its “first quarter” in the first degrees of Sagittarius, must attain to ‘full moon” seven days later, either in the constellation Aquarius or Pisces, and the full moon in one or other of those two constellations marked the season of the summer solstice somewhat earlier than 4,000 B.c. The Maruts are often spoken of in the Veda as a troop, seven in number, or aS seven troops of seven, or as three times seven in number. The astronomical thought therefore suggests itself, that the seven Maruts represent the seven days that elapsed between the crescent half-moon, blazing on the brow of Rudra, and the full moon of the summer solstice, or Soma pavamana—Soma purified in the celestial waters (see Plate XIII.). And this explanation of the Maruts does not contradict, but rather agrees with and includes the usual non-astronomic explanations held regarding them, namely, that they are storm winds; for we know that the days which accompany the setting in of the solstitial rainy season in India are the days in which the fierce tropical hurricanes or monsoons prevail.</p>
+<p>Now let us turn from the Maruts to another, as<sup id="fnref:p204-1"><a class="footnote-ref" href="#fn:p204-1">3</a></sup><sup id="fnref:p204-2"><a class="footnote-ref" href="#fn:p204-2">4</a></sup> PART 1.] TRITA APTYA 175 it seems to me, lunar and solstitial myth, namely, that of Trita Aptya.</p>
+<p>Trita Aptya is a friend of the Maruts, and is said to have appeared on the same car with them. He is constantly, in the hymns, associated with Indra, and feats recorded in one passage as performed by Indra, are in another passage of the same hymn attributed to Trita.</p>
+<p>Trita is also often spoken of together with Soma; and in the ninth Mandala, again and again we read of the ten “ maidens, or fingers,” of Trita preparing the Soma juice for Indra.</p>
+<p>All these attributes of Trita, and others to be mentioned later, are easily explainable on the astronomic theory already propounded in the ' identifications of Indra, of Soma, and of the Maruts.</p>
+<p>In the name Trita there is certainly a suggestion of the number ¢hvee, and Macdonell, in his Vedze Mythology, brings proof to show “that it was felt to have the meaning of the third”—that is, in order of sequence.</p>
+<p>But though the third, in this sense, does not</p>
+<p>1P. 69. actually carry with it the meaning: of third of a whale: yet, to any ene inosearch of an astronomical esphunition of the “Trita myth, the reiterated mention af the ten fingers of ‘Prita quickly sus. pests the thought of a whole divided inte three chief parts, each part containing: ten lesser divisions Ca whole therefore of thirty parts,</p>
+<p>Now the lunar menth in reality consisting: of twenty nine and ao half solar days (with nome fractions aver) ois in Hindu calendrical usage divided inte thirty erpiel peurtions af tine called eithia’: which are considered as hienar days) and here, as dt weuld seem, we ative at the physical basis of the brite myth, Trite Aptys, or Trite in the waters (ar ab the wothetsh appears ats the third part of the lunar mead: the part during: which the mam ci te be sern in the celestial waters; and an Trita in se closely connected with) Indra and Some pavers, that third part tit have been the ten Tunar days (five before and five after “ the fall’) cduiring, which the meen dy at its brightest, and in the constellation Aquarins.</p>
+<p>liwe think of ‘Lrita Aptya aa a personification of the triumphant third of the moan’s course through PART 1.) TRITA AND FULI. MOON 177 the constellations of the Zodiac at the season of the summer solstice (sec Plate XIII.), and if we remember that the moon during the ten lunar days contained in that “third” came to its full in Aquarius or in Pisces, sometimes indeed at the juncture of these constellations, we shall be able to understand much of the figurative language of. the Veda, which associates Trita with the stormy Maruts, with the victories of Indra over Vritra, and with the effulyence of Soma pavamana.</p>
+<p>There is a legend concerning Trita not related but alluded to in the Rig Veda. This legend tells us that Trita was one of three brothers (Ekata, Dvita, and Trita), and that he was pushed into a well by his brothers, and over the mouth of the well a circular covering was placed with intent to keep Trita down and drown him. But through the circular covering the ever-triumphant Trita burst. Here there can be little doubt is a mythic description of the temporary disaster of eclipse overtaking the full moon of the summer solstice in the celestial waters of Aquarius or Pisces. The circular covering can be nothing clse than the circular shadow of the earth covering the disc of the full moon, and Trita’s triumph may well remind us of the serene victoriousness of the moon when it has emerged from eclipse and rides unharmed along the sky.</p>
+<p>In the Zend Avesta Thrita corresponds in many points with the Vedic Trita. Thraetona also represents Trita under some of his other aspects, and mention is made of Thraetona’s “ two brothers who seek to slay him on the way.”? From these facts it may be inferred that the Trita myth is pre-Vedic. We need not, therefore, be surprised to find traces of it in European mythologies. The name of Trita, with only a change of termination, appears as the Greek Triton, and we may guess at an allusion in the sculptured forms of Greek and Roman Tritonshalf men and half fish—to the two watery constellations, Aquarius and Pisces, in which the Vedic Trita Aptya (son of waters) made his abode. The Roman rendering of these composite figures, especially, may recall to our minds the Zodiacal basis of the myth—the two fish of Pisces appearing in Italian art, as the two fish-tails</p>
+<p>1Macdonell, Vedic Mythology, p. 69. which terminate the human-headed figure of the Triton. Again Hecate, as has been pointed out by scholars, bears a close resemblance in name to Ekata. Hecate was a lunar divinity; she was worshipped and sacrificed to at the close of the month, We may therefore suppose she represented the waning moon. She is further said to have been the daughter of Perseus and Asteria, Looking at the figures of the celestial sphere (see Plate), we may trace the third part of the moon’s course—the ten days of its waning appropriated to E-kata—and observe how this portion of its course began close to the constellation Perseus. Thus the Sanscrit Trita myth may explain the name and parentage of the Grecian Hecate.’</p>
+<p>A. study of ancient European calendars may, on the other hand, cke out our knowledge concerning the astronomic scheme in which Trita and his<sup id="fnref:p209-1"><a class="footnote-ref" href="#fn:p209-1">5</a></sup> brothers played such important parts. We read that in the Attic year ‘each month was divided into three decades,” and the statement may confirm us in the opinion that, following an almost too mathematically imagined calendrical method, the ancestors of the Aryan race in remote ages counted their months, not as containing twenty-nine-and-a-half solar days, but as a portion of time containing three great equal divisions, the first, the second, and the third—Ekata, Dvita, Trita—each of these three parts being again subdivided into ten equal tithis. If this should have been the case, it would be interesting to note that the Greeks (and the Romans also, as shown by their cumbrous system of Kalends, Nones, and Ides) retained the plan of a threefold division of the months, but lost the originally concomitant arrangement of the ten equal divisions of each part into tithis, whence much difficulty ensued for Greeks and Romans alike in counting lunar months of alternately thirty and twenty-nine days. Indian astronomers, on the other hand, who retain the accurate and elaborate division of the month PART 1.] ATRI AND THE NEW MOON 181 count each month as composed not of three periods of time, but of a Zght and a dark half.*</p>
+<p>To one more lunar Vedic personage let us direct our attention: namely, to Atri—Atri who, unlike the conquering and ever-victorious Trita, is chiefly celebrated for his misfortunes. Agni, Indra, and especially the Aswins, moved by his misfortunes, come to the help of Atri, and by means of a hundred acts, a hundred devices, they extricate him from captivity, whether from a dark cavern or from a burning chasm. They make the time of his captivity even pleasant to him, giving him refreshing drink.</p>
+<p>One of our own poets may help us to understand the Vedic metaphor of Atri’s darksome cave. In the Samson Agonistes of Milton, the hero, describing his blindness, says—<sup id="fnref:p211-1"><a class="footnote-ref" href="#fn:p211-1">6</a></sup> Moon, and thus we may understand how he is sometimes described as hidden in a dark cave, while at other times he is spoken of as in a fiery chasm, when the uppermost thought in the Vedic poet’s mind is the close conjunction of the moon at that time with the burning sun. From his dark cave, or burning chasm, Atri is delivered by the “hundred acts” of worship and sacrifice which it was the custom in India, as in many other countries, to offer up at the time of New Moon, especially at the marked festivals of the winter and summer solstice, or the beginning of the calendrical year. On one occasion’ we hear of<sup id="fnref:p212-1"><a class="footnote-ref" href="#fn:p212-1">7</a></sup> Atri coming to the assistance of the sun, which had been hidden by the demon Swarbhanu. This darkening of the sun is generally understood to refer to a solar eclipse. A solar eclipse can only take place at the time of new moon. It is a little puzzling to find Atri, if Atri personifies the new moon, saving the sun from eclipse instead of being the cause of the disaster; but as in the Rig Veda Atri always appears as a friend, not an enemy, of the gods of light—Agni, Indra, and the Aswins—we may suppose that the Vedic bard chose to represent him as being present at, rather than causing the sun’s eclipse. It may also be that a certain number of divisions of lunar time were considered as personified by Atri, and that an eclipse terminated in the third or fourth of those divisions; so that it could be said that Atri “by his fourth sacred prayer” discovered the sun. The passage is no doubt a difficult one; still the fact that Atri was present at the eclipse of the sun seems to tell rather in favour of than against the supposition that Atri was a personification of the time of new moon.</p>
+<p>The four astronomical interpretations here proposed for Rudra, the Maruts, Trita Aptya, and Atri, are all harmonious with and supplemental to the four discussed in my Paper read at Rome, and entitled Astronomy in the Rig Veda. They must to a great extent all stand or fall together. They have been very briefly stated, but if indeed an astronomic basis does, as suggested, underlie Vedic imagery, Sanscrit scholars, with the science of etymology at their command, will easily be able to follow up and pronounce upon the value of the clues here hazarded.</p>
+<p>Vill</p>
+<p><em>Scan pages 191–214 of the <a href="https://www.indianculture.gov.in/rare-books/title=Ancient_Calendars_and_Constellations/nid=3009856">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p198-1">
+<p>waving of the first fruits and the Passover festival.*&#160;<a class="footnote-backref" href="#fnref:p198-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-2">
+<p>Pentateugue, Traduction Nouvelle, par Rabbi Wogue (Lazare), tom. 3. Discussing an important difference of. opinion which exists amongst Jewish scholars and commentators as to the exact day of the Passover festival, on which the priest was to wave the sheaf before the Lord, the writer says: “Le texte porte: ‘Le Lendemain du Sabbat,’ indication quia donné lieu &amp; une dissidence importante entre les Pharisiens et les Saducéens. . . . Nous avons adopté le systeme talmudique, quia pour lui lautorité des Septante, des targoumim, de Josephe, et usage immémorial dela Synagogue; mais, &amp; ne consulter que les textes sans parti pris, nous ne souscritions &amp; aucune des deux doctrines. Nila cérémonie de !’6mer, ni le comput des semaines, ne sont mis par nos textes en rapport avec la Paque, mais uniquement avec les moissons, soit ici, soit dans le Deutéronome (xvi. 9). Dés la récolte de V’orge, le divin Législateur veut qu’on lui fasse hommage des prémices de cette céréale ; il n’indique point de date, parceque la moisson, pas plus que la vendange, et pas plus en Palestine qu’ailleurs, ne commence&#160;<a class="footnote-backref" href="#fnref:p198-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p204-1">
+<p>K ARES</p>
+<p>spas!</p>
+<p>[Skt.] [PU</p>
+<p>wiTiad Bourr.</p>
+<p>Is fo INDIAN ZoDInG Outer circle divided into 360 degrees. and circle. The names and extent of the twenty-seven Indian&#160;<a class="footnote-backref" href="#fnref:p204-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p204-2">
+<p>Nakshatras” or divisions of the Lunar Zodiac.</p>
+<p>3rd circle. Names and extent of the twelve Indian “Rashis” or divisions of the Solar Zodiac.</p>
+<p>4th circle. Proposed three-fold division of the Vedic Lunar Month at Season of Summer Solstice.</p>
+<p>Section of sth circle. Proposed identification of “ Maruts” with Moon’s course through seven “ Nakshatras” at Season of Summer Solstice.</p>
+<p>The Constellations here appear as drawn on the celestial globe; they have not been reversed as in the other illustrations, hence an apparent, though not real, contradiction ensues.</p>
+<p>[To face p. 174+&#160;<a class="footnote-backref" href="#fnref:p204-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p209-1">
+<p>It is not to be supposed that only the month of the summer solstice was divided into the three parts, personified by Ekata, Dvita, and Trita: the legend of Trita Aptya, that is, Trita in the waters (or, of the waters), is necessarily restricted to that season in which the moon came to its full in the constellations Aquarius or Pisces. Some interesting indications in Indian and Greek mythology seem to point to a similar division of other months, but the subject is surrounded with uncertainties and difficulties. into equal tithis, must have long ago lost the thought of its originally threefold partition, for the Indians “The sun to me is dark And silent as the moon When she deserts the night, Hid in her vacant interlunar cave.”&#160;<a class="footnote-backref" href="#fnref:p209-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p211-1">
+<p>“The Luni-Solar year is used for the regulation of festivals and domestic arrangements; it commences at present at the instant of conjunction of the Sun and Moon in the Sidereal month Chaitra, ‘The Hindu Lunar months invariably consist of thirty Tithis, or Lunar days; and the whole month is divided into two equal parts of fifteen Tithis each, the one called Shukla or Shuddh Paksha—the bright half or increase of the Moon; the other Krishna or Vadya Paksha—the dark half or decrease of the Moon.” (Zhe Indian Calendar for the year 1892.)&#160;<a class="footnote-backref" href="#fnref:p211-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p212-1">
+<p>Wilson’s Rig Veda, vol. iii, p. 297, Mandala, V. xl. “se, When, Stirya, the son of the Asura Swarbhanu_overspread thee with darkness, the worlds were beheld like one bewildered, knowing not his place. 6. When, Indra, thou wast dissipating those illusions of Swarbhdnu which were spread below the Sun, then Atri, by his fourth sacred prayer, discovered the Sun concealed by the darkness impeding his functions. 7. (Stirya speaks) Let not the violator, Atri, through hunger swallow with fearful (darkness) me who am thine; thou art Mitra, whose wealth is truth ; do thou and the royal Varuna both protect me. 8. Then the Brahman (Atri), applying the stones together, propitiating the gods with praise, and. adoring them with reverence, placed the eye of Stirya in the sky ; he dispersed the delusions of Swarbhd4nu. 9. The Sun, whom the Asura, Swarbhanu, had enveloped with darkness, the sons of Atri subsequently recovered; no others were able (to effect his release).”&#160;<a class="footnote-backref" href="#fnref:p212-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="notes-ahura-mazda-etc.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. NOTES. AHURA MAZDA, ETC.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. NOTES. AHURA MAZDA, ETC.
+</div>
+</div>
+</a>
+<a href="the-chinese-calendar-with-some.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. THE CHINESE CALENDAR, WITH SOME">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. THE CHINESE CALENDAR, WITH SOME
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

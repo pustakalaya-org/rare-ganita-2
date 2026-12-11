@@ -1,0 +1,665 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-3009856-text/astronomy-in-the-rig-veda.html">
+<link rel="prev" href="the-median-calendar-and-the-constellation-taurus.html">
+<link rel="next" href="notes-ahura-mazda-etc.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. ASTRONOMY IN THE RIG VEDA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-astronomy-in-the-rig-veda" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. ASTRONOMY IN THE RIG VEDA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Ancient Calendars and Constellations (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-accadian-calendar.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE ACCADIAN CALENDAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-constellation-aries.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE CONSTELLATION ARIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-eleventh-constellation-of-the-zodiac.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE ELEVENTH CONSTELLATION OF THE ZODIAC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-median-calendar-and-the-constellation-taurus.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE MEDIAN CALENDAR AND THE CONSTELLATION TAURUS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. ASTRONOMY IN THE RIG VEDA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="astronomy-in-the-rig-veda.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. ASTRONOMY IN THE RIG VEDA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-astronomy-in-the-rig-veda" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 ASTRONOMY IN THE RIG VEDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="notes-ahura-mazda-etc.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. NOTES. AHURA MAZDA, ETC.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ancient-indian-astronomy.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ANCIENT INDIAN ASTRONOMY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-chinese-calendar-with-some.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE CHINESE CALENDAR, WITH SOME
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="plates.html" class="md-nav__link">
+<span class="md-ellipsis">
+PLATES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-astronomy-in-the-rig-veda" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 ASTRONOMY IN THE RIG VEDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-astronomy-in-the-rig-veda">Chapter 5: ASTRONOMY IN THE RIG VEDA<a class="headerlink" href="#chapter-5-astronomy-in-the-rig-veda" title="Permanent link">&para;</a></h1>
+<h2 id="51-astronomy-in-the-rig-veda">5.1 ASTRONOMY IN THE RIG VEDA<a class="headerlink" href="#51-astronomy-in-the-rig-veda" title="Permanent link">&para;</a></h2>
+<p>[Reprinted from the Report of the Actes of the Twelfth Oriental</p>
+<p>Congress held at Rome] Not much more than a hundred years ago the Sanscrit language began to yield to the study of Europeans some of its literary treasures. Almost on the moment, a controversy arose as to the antiquity of the science of astronomy in India; for scholars were amazed to find in this already long dead language many learned astronomical treatises, besides complete instructions for calculating, year by year, the Hindu ‘calendar, as also for calculating horoscopes.</p>
+<p>Some then proclaimed the wonderful facts revealed, and extolled the antiquity and accuracy of this Indian science, while others, noticing the many points of resemblance between European and Indian methods, supposed, and warmly advo- PART 1,] GREEK V. INDIAN SCIENCE 89 cated the opinion, that much of the astronomy contained in Sanscrit works had been borrowed from the Greeks.</p>
+<p>Sir William Jones was amongst the first to enter the lists against this Grecian theory; and he thus throws down his glove in defence of the antiquity and originality of the science of astronomy in India.</p>
+<p>“I engage to support an opinion (which the learned and industrious M. Montucla seems to treat with extreme contempt) that the Jndzan division of the Zodiack was not borrowed from the Greeks or Arabs, but, having been known in this country (India) for time immemorial, and being the same in part with that used by other nations of the old A/imdw race, was probably invented by the first progenitors of that race before their dispersion.” ?</p>
+<p>Since Sir William Jones wrote this challenge, and supported it with whatever linguistic and scientific resources were at his command, volumes of heated controversy by many authors have been devoted to the same subject.<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">1</a></sup></p>
+<p>Just at present, however, an almost indifferent calmness has taken the place of the excited interest formerly manifested. The majority of scholars, both European and Indian, appear to have accepted, as an axiom, the opinion that much of Indian astronomy, and certainly the Indian acquaintance with the twelve-fold division of the Zodiac, is to be attributed to Grecian influence.</p>
+<p>A minority of writers still hold the view advocated by Sir William Jones about a hundred years ago, and thus reiterated by Burgess (the translator of the Indian standard astronomical work the Strya-Siddhinta) in 1860. “The use of. this (twelve-fold) division, and the present names of the signs, can be proved to have existed in India at as early a period as in any other country.”?</p>
+<p>The minority who hold this view are so few at present that, as has been said, the majority rest in their opposed opinion in all the calmness of conviction,</p>
+<p>I will now as briefly as possible state the chief arguments put forward, for and against, this conviction.<sup id="fnref:p112-1"><a class="footnote-ref" href="#fn:p112-1">2</a></sup> PART 1.] SOLAR ZODIAC GRECIAN 7</p>
+<p>I. In favour of the comparatively late intro. duction into India of the twelve-fold division of the Zodiac, it is contended that the divisions of the Indian Solar Zodiac so closely resemble those of the Grecian (the Zodiac which we to this day depict on celestial globes), that it is not possible to believe that two nations or two sets of astronomers could independently of each other have imagined the same fanciful and apparently inconsequent series.</p>
+<p>History does not tell of communication between Greece and India, sufficient to account for this similarity of astronomical method, till after the date of Alexander's conquest—about 300 1c. ‘The Greeks could not at that late date have first become acquainted with the figures of the Zodiac, for in Grecian literature of a much earlier age the figures of the Zodiac and other constellations are alluded to as already perfectly well known. As the Greeks therefore could not have learnt all their astronomic lore from the Indians, the Indians must have learnt theirs from the Greeks at some date later than Alexander’s Eastern conquests.</p>
+<p>A corroboration of this opinion is drawn from the consideration that, in the most ancient Sanscrit work in existence—the purely Indian Rig Veda, containing no Grecian taint—the twelve-fold divisions of the Zodiac appear to be unknown. This opinion as to the Rashis or constellations of the Solar Zodiac is so generally adopted, that the age of any Sanscrit work in which mention of these Rashis occurs is at once—no matter what its claims to antiquity may be-——set down as not earlier than the comparatively modern date of 300 B.C.</p>
+<p>II. As regards the Indian Lunar Zodiac. The Indians make use at present for calendrical purposes, not only of the twelve-fold Solar Zodiac, they have also a series of 27 Nakshatras, or Lunar mansions (this is for convenience sake designated by European writers as the Lunar Zodiac). It is admitted on all hands that the Nakshatra series was not derived from Grecian sources. But it is contended that the fixation of the initial point of this Lunar Zodiac (a point at the end of Revati and the beginning of Aswini, 10 degrees west of the first point of our constellation Aries) was due to an astronomical reform of the Hindu calendar, PART 1] HINDU CALENDAR 570 A.D). 3 probably carried out under Grecian auspices ata date not much earlier than 600 ap. / very clear statement of this opinion is thus given by Whitney (the editor of Burgess’ translation of the Svrya Siddhinta) :—</p>
+<p>“The initial point of the fixed Hindu sphere from which longitudes are reckoned, and at which the planetary motions are held by all schools of Hindu astronomy to have commenced at the: creation, is the end of the asterism Revati, or the beginning of Acvini. Its situation is most nearly marked by that of the principal star of Revati... that star is by all authorities identified with ¢ Piscium, of which the longitude at present, as reckoned by us, from the Vernal Equinox, is 17°54’. Making due allowance for the precession (of the equinoxes), we find that it coincided in position with the vernal equinox, not far from the middle of the sixth century, or about at. §7e, As such coincidence was the occasion af the paint being fixed upon as the beginning of the sphere, the time of its occurrence marks approximately the era of the fixation of the sphere, and of the commencement of the history of modern Hindu astronomy.” *<sup id="fnref:p115-1"><a class="footnote-ref" href="#fn:p115-1">3</a></sup></p>
+<p>In further corroboration of this view—deduced from the astronomical supposition (to which have drawn attention by italics) put forward in this extract—ancient Sanscrit literature is appealed to. Hymns and lists referring to the Nakshatras are to be met with in the Yajur and Atharva Vedas, in which Krittika, now the third Nakshatra, holds the first place.</p>
+<p>The Nakshatra Krittika contains the group of stars known to us as the Pleiades. The most brilliant stars in the Nakshatra Aswini are the two stars in the head of the constellation Aries (the Ram), known to astronomers as « and f@ Arietis.</p>
+<p>The vernal equinoctial point coincided about 2,000 B.C. with the constellation Krittika. It is considered to be most probable that on account of this coincidence, at the early date when the hymns and list in question were composed, Krittika was chosen as the leader of the Nakshatra series, and hence a similar reason for the later choice of Aswini as leader relegates it to a date not much earlier than 570 a.p.</p>
+<p>These very briefly, as far as I have been able PART 1] INDIAN V. GREEK SCIENCE 95 to gather them, are the chief arguments in favour</p>
+<p>(1) The Grecian introduction of the twelve-fold Zodiac into India about 300 B.c.</p>
+<p>(2) The date of 570 a.p. for the fixation of the initial point of the Indian Zodiacs, and for the commencement of the history of Indian astronomy.</p>
+<p>These propositions are based on cogent reasonings, and are maintained by very high authorities, The opponents of the modern theory have brought and bring forward the following considerations :—</p>
+<p>“The Bréhmans were always too proud to borrow their science from the Greeks, Arabs, Moguls, or any nation of Mééchch’has, as they call those who are ignorant of the V¢das, and have not studied the language of the Gods; they have often quoted to me (Sir William Jones) the fragment of an old verse, which they now use proverbially (na ntchd yavandtparah), or, ‘no base creature can be lower than a Yavan,' by which name they formerly meant an Jowiam or Greek, and now mean a Mogul.” +<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">4</a></sup></p>
+<p>Again the same writer points out that the resemblance between the Indian and the Greek Zodiac is— “not more extraordinary than that, which has often been observed between our Godhzck days of the week and those of the Azdus, which are dedicated to the same luminaries, and (what is yet more singular) revolve in the same order: avz, “the Sun; Séma, the Moon; Mangala, Tuisco; Budha, Woden; Vrihaspatz, Thor; Sucra, Freya; Sant, Sater; yet no man ever imagined that the Indians borrowed so remarkable an arrangement from the Goths or Germans.”</p>
+<p>These considerations put forward by Sir William Jones are further emphasized by the reflection that not only does the Grecian theory entail the improbability of the proud and jealous Brahmins adopting into their science and their mythology the teachings of foreigners; but that it also entails the greater improbability of the two rival Hindu sects, Brahmins and Buddhists, having at the same date and with equal enthusiasm adopted into their science and religious symbolism and calendars the same innovations, PART 1] WEEK-DAYS—OLD WRITERS 97</p>
+<p>Again the opinion of the Greek writers at the beginning of our era may be quoted as showing the high estimation in which, at that time of the world, Indian astronomy was held: as for instance in the life of Apollonius of Tyana (written about 210 A.D. by Philostratus), the wisdom and learning of Apollonius are set high above those of all his contemporaries; but from the sages of India he is represented as learning many things, especially matters of astronomy. * "This high opinion held by Greeks in regard to Indian astronomy may be contrasted with the very moderate praise bestowed on the Grecian yscience by Garga, a Hindu writer of, it is supposed, tthe first century B.c. He says :—</p>
+<p>“The Yavanas (Greeks) are Mlechchas (non- Hindus, or barbarians), but amongst them this science (astronomy) is well established. Therefore they are honoured as Rishis (saints); how much more then an astronomer who is a Brahman?”?</p>
+<p>Somewhat to the same effect speaks a Hindu author of a later date, Varahamihira, who wrote<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">5</a></sup><sup id="fnref:p119-2"><a class="footnote-ref" href="#fn:p119-2">6</a></sup> an astronomical dissertation treating of five different works known to him on the science of astronomy. He says :—</p>
+<p>“There are the following Siddhantas: The Pauliga, the Romaka, the VAsistha, the Saura, and the Paitamaha. Out of these five, the first two (the Pauliga and Romaka, which appear to have been European treatises) have been explained by Latadeva. The Siddhanta made by Pauliga is accurate, near to it stands the Siddhanta _proclaimed by Romaka; more accurate is the Sdvitra (Saura)' (Sarya Siddhanta, the Hindu standard work); the two remaining ones are far from the truth.” ?</p>
+<p>This moderate, and, as it reads, judicial opinion of Varahamihira, touching the superiority of the native Szrya Szddhinta over the Paulisa and Romaka Siddhantas, may be appealed to as not<sup id="fnref:p120-1"><a class="footnote-ref" href="#fn:p120-1">7</a></sup> PART 1] VARAHAMINIRA—BENTLEY 99 conveying the impression that when Varaha wrote his co-religionists and scientists were accepting, wholesale and with avidity, Grecian astronomic methods in place of their own already well-established native science. It is true that in Varaha’s work many words evidently of Grecian origin are to be met with; and some scholars have claimed that these “Greek terms occurring in Varahamihira’s writings are conclusive proofs of the Greek origin of Hindu astronomy.” That such terms should occur in a work professedly a vesumé of five astronomic treatises—some of them Indian, and some European—can scarcely be considered as conclusive proof that in the writer's time no purely Indian astronomic science existed. Varaha’s writings suggest an author interested in comparing the resemblances and the differences to be met with in home and foreign methods, rather than one introducing for the first time important astronomic truths to the notice of his readers,</p>
+<p>It may be further urged that the claims to antiquity in Sanscrit astronomical works are so well known, that those who adopt the Grecian theory must necessarily throw discredit in a very wholesale manner on all their authors. Bentley’s furious diatribes may be quoted as an extreme example of the way in which the evidence of such Sanscrit claimants to antiquity is sometimes dealt with; and it may be pointed out that such violent denunciation cannot be looked on as convincing argument.</p>
+<p>“The fact is,” writes Bentley, “that literary forgeries are now sO common in India, that we can hardly know what book is genuine, and what not: perhaps there is not one book in a hundred, nay, probably in a thousand, that is not a forgery, in some point of view or other; and even those that are allowed or supposed to be genuine, are found to be full of interpolations, to answer some particular ends: nor need we be surprised at all this, when we consider the facilities they have for forgeries, as well as their own general inclination and interest in following that profession; for to give the appearance of antiquity to their books and authors increases their value, at least in the eyes of some. Their universal propensity to forgeries, ever since the introduction of the modern system of astronomy and immense periods of years, in a.p. 538, are but too well known to require any further elucidation than those already given. They are under no restraint of laws, human or divine, and subject to no punishment, even if detected in the most flagrant literary impositions.” 1</p>
+<p>It is unnecessary now to further pursue the pros and cons of what has hitherto been said and written on the vexed questions as to the originality and antiquity of astronomy in India, and especially as to the Indian acquaintance with the twelve-fold divisions of thé Zodiac, and the date of the fixation of the initial point in their Zodiac. We have seen that by the majority the Grecian and modern theory is the favoured one.</p>
+<p>Within the last quarter of a century, however, an unexpected reinforcement has come into the field, in aid of the disheartened and nearly silenced minority, who still believe in a great antiquity for the science of astronomy in India.</p>
+<p>The researches of archzologists in Western Asia have of late brought to our knowledge vast hoards of information concerning the ancient inhabitants of Babylonia and Assyria, and the surrounding highlands and plains ; amongst other matters, concerning the science of astronomy possessed by<sup id="fnref:p123-1"><a class="footnote-ref" href="#fn:p123-1">8</a></sup><sup id="fnref:p123-2"><a class="footnote-ref" href="#fn:p123-2">9</a></sup></p>
+<p>In 1874, a Paper entitled Zhe Astronomy and Astrology of the Babylonians was read by Professor Sayce before the “ Society of Biblical Archzology,’ and since that date other Papers, by various authors, dealing with the subject have appeared in the same Society's Proceedings. Also in the Zeztschreft fir Assyriologze, articles have been contributed by such writers as Epping and Strassmaier, Oppert, Mayer, Mahler, Jensen, Lehmann, and others, in which the calendars and astronomical methods in use in Mesopotamia are discussed.</p>
+<p>Epping and Strassmaier’s Astronomusches aus Babylon and Jensen’s Due Kosmologie der Babyloniey, are important volumes devoted to these same matters.</p>
+<p>Whatever else concerning the subject of all these writings remains uncertain and open to discussion, some facts are clearly established. We now know that the inhabitants of Babylonia in a remote age (certainly as early as the fourth millenium 3B.c.) were acquainted with the twelve divisions of the Zodiac, and that these divisions were imagined under figures closely resembling in almost every instance those now depicted on our celestial globes. The calendar used by the Accadians, and later by the Semitic Babylonians and Assyrians, was indeed based on the observance of the Zodiacal constellations and of the journeyings through them of the sun and moon. The varying positions of the planets, Mercury, Venus, Mars, Jupiter, and Saturn are also noted by references to the Zodiacal asterisms: and not only Zodiacal, but several of the extra-Zodiacal ancient constelliations are represented on the monuments.</p>
+<p>All this information gained from the cuneiform tablets concerning the science of astronomy in Western Asia must undoubtedly affect the judyment of enquirers into the history of the same science in India.</p>
+<p>Now that it is clearly proved that 3,000 Re. and earlier the twelve-fold fanciful signs of the Solar Zodiac were known to the inhabitants of Babylonia, AREA HE ee it cannot any longer be asserted dogmatically that the inhabitants of India must have waited till 300 B.c. to learn this twelve-fold division from Grecian astronomers after the date of Alexander's conquest.,</p>
+<p>But again as regards the fixation of the initial point of the distinctively Indian Lunar Zodiac, or circle of the Nakshatras, at the ‘‘end of Revatt, and the beginning of Agvini,” that is to say, at a point not far from the first degree of Ariescuneiform tablets teach us the important fact that long before the equinoctial point coincided with any of the degrees of Aries, that constellation was the leader of the Zodiacal series—inasmuch as the month Bar zig-gar (Accadian) the “‘ Sacrifice of righteousness,” that is, the month when the sun was in conjunction with Aries, always in the tablets appears as the 1st month of the year."</p>
+<p>These late revelations of archeology seem to strike at the root of the main arguments relied on by the advocates of the Grecian and modern origin of astronomic science in India; and this being the case, it is possible to turn with unbiassed minds<sup id="fnref:p126-1"><a class="footnote-ref" href="#fn:p126-1">10</a></sup> PART 1.] ARIES LEADER, 3000 B.C. 105 to a consideration of the teachings of Sanscrit literature, and endeavour to learn from them what is the real truth as to the acquaintance of ancient Indian authors with the figures of the Zodiac and other astronomic phenomena.</p>
+<p>The opinion has been very generally adopted, as has been said, that in the Rig Veda there is no mention of any of the twelve figures of the Solar Zodiac. Some few writers have contended that occasional references to these figures are to be met with, and this question has been argued on etymological grounds. My entire ignorance of the Sanscrit language prevents me from at all following the arguments employed in this discussion. And here it may be said, and said with good reason, that for the discussion of points connected with Vedic literature, writers ignorant of the language in which the Vedas were composed are but ill equipped for the task. At every step I keenly feel my own disqualifications ; but many translations and commentaries on the Rig Veda are in existence; and without entering into etymological questions, it has seemed to me that broad astronomic explanations of some of the myths might be supplied, if only the possibility of the Vedic Rishis having been acquainted with the strange figures of the celestial sphere should be admitted. In this paper I am anxious to draw the attention of those who can study Vedic texts in their original language to these possible explanations. Those only who know Sanscrit are really qualified to judge finally whether the suggestions here made can be sustained on further enquiry into the Vedas. If the interpretations of Vedic myths here proposed are correct—no doubt corroboration will be found for them in the Sanscrit names and epithets of mythic personages. If no such corroborations are to be met with, the probabilities in favour of the correctness of the astronomic interpretations will be greatly diminished.</p>
+<p>But to return to our subject. It is sometimes argued that the Vedic bards could not have been acquainted with the twelve-fold division of the Zodiac, as otherwise these great constellations would surely have claimed at their hands clear and outspoken notice. With this argument I cannot fully agree. Even before pointing out the important place which I believe astronomical phenomena hold in the Rig Veda, I would draw attention to the fact that according to the generally received and non - astronomic explanation of the myths, it is necessary to suppose that still more striking and important natural phenomena than those connected with the constellations of the Zodiac — phenomena with which the Vedic bards must certainly have been acquainted——were almost entirely ignored by the authors of the Rig Veda. It is true that some great scholars claim on linguistic grounds a solar origin for much Vedic imagery and nomenclature; yet when the hymns are examined in translations, and the notes and commentaries which accompany these translations are studied, the impression left on the mind of any reader unacquainted with Sanscrit must be that very little attention or honour is given to sun, moon, or stars, in comparison to that so frecly lavished on the elements of fire, air and water, and on the mysterious properties of the juice of the Soma plant.</p>
+<p>The beauty of the dawn is almost the only celestial glory that appears to appeal with any insistence to the imaginations of the Vedic Rishis.</p>
+<p>If out of the more than one thousand hymns of the Rig Veda, not one is addressed to the moon, and on the most liberal calculation considerably less than a hundred to the sun, under any aspect, it need not be cause for wonder if the constellations of the Zodiac are not remembered. The poets of the Rig Veda, however ignorant of astronomy, and at whatever age they lived, must have sometimes lifted their eyes above the sacrificial fire and its smoke, above the rain and storm-clouds, above their altars and libations of Soma. ‘They must have often seen ‘the sun when it shined” and “the moon walking in brightness,” and if they so rarely hymned these great luminaries with whose appearance and existence they so certainly were acquainted, it would prove no ignorance on their part of the twelve-fold division of the Zodiac and its quaintly imagined figures, were it indeed the case that all mention of these figures is absent from the Rig Veda.</p>
+<p>But as has been stated above, my desire is to draw attention to possible astronomic interpretations of many of the Vedic myths, and the adoption of such interpretations would necessarily entail a reversal of the dictum that all mention of the twelve-fold Zodiac is absent from the Rig Veda.</p>
+<p>Those who have studied this wonderful and mysterious collection of hymns most constantly and deeply are obliged to confess that it is still very imperfectly understood, and though it is agreed unanimously that the Gods of the Veda are personifications of the phenomena of nature, yet as to the exact phenomena underlying the various Vedic myths there is among scholars much difference of opinion. It is impossible not to feel in reading the hymns and the many speculations, notes, and comments appended to them, that notwithstanding all the labour anc research bestowed on the work, much of this ancient Veda still remains a cypher, for the right understanding of which the modern reader does not possess the key.</p>
+<p>Guided by the teachings of archivology, I now make the suggestion that the key to this cypher may perhaps be found in crediting the authors of the Veda with a somewhat advanced knowledge of astronomy, and an acquaintanc© With the, to us, apparently fanciful constellations of the celestial sphere and Zodiac; and in assUITIn &amp; that the figures of the ‘ancient constellatiONs ”’ often supplied the basis of Vedic imagery.</p>
+<p>To pursue this possible clue towards the understanding of the myths, it were much to be desired that all students should be acquainted with the names and positions in the heavens of the forty five constellations—so well distinguished by the epithet “ancient ”—and that they should master sormI® of the more easily observed conditions of their diurmal] and annual apparent movements, as also thoS© of the sun and moon, and further that they SHOuld have learnt what changes in the scenery Of the heavens have been brought about by the Slow movement known to astronomers as the “‘precesSion of the equinoxes.”</p>
+<p>Classical and philological scholars have however so rarely time and attention to spare from their own intensely interesting and important studies that as a rule astronomical phenomena are not much observed or considered by them. “Che accompanying diagrams drawn from a celestial PART 1] INDRA IN THE RIG VEDA III precessional globe may, it is hoped, enable those, who have not as yet devoted thought to such subjects, to judge for themselves of the reasonableness or otherwise of the following astronomic suggestions concerning the most important of the Vedic gods.</p>
+<p>According to A. A. Macdonell — who in his late work Vedic Mythology has summed up clearly and compendiously the opinions of a host of scholars on the nature of the Vedic gods— Indra is the favourite national god of the Rig Veda; he is celebrated in 250 hymns, a greater number than that “devoted to any other god, and very nearly one-fourth of the total number of hymns in the Rig Veda.” ?</p>
+<p>What may be called the central myths related of Indra, stripped of all epithet and ornament, relate that, invigorated by copious draughts of Soma, Indra fights with, overcomes, and drives from heaven and earth a demon called Vritra or Ahi, who is represented under the form of a dragon, serpent or water snake. Indra also searches for, finds, and releases cows which had<sup id="fnref:p133-1"><a class="footnote-ref" href="#fn:p133-1">11</a></sup> been stolen from the gods (or according to some commentators, from the angirasas, or priests). Indra bestows on his worshippers all the blessings of plenty, especially he is the dispenser of rain.</p>
+<p>According to the usual non - astronomic explanations of these myths, Indra, an ‘atmospheric god,” 1 is ‘primarily the thunder god” who conquers “the demons of drought or darkness,” or again, “Indra? is a personification of the phenomena of the firmament, particularly in the capacity of sending down rain. This property is metaphorically described as a conflict with the clouds which are reluctant to part with their watery stores until assailed and penetrated by the thunder - bolt of Indra; ... the cloud is personified as a demon named Ahi or Vritra</p>
+<p>. a popular myth represents him (Indra) also as the discoverer and rescuer of the cows, either of the priests or of the gods which had been stolen by an Asuva named Pani or Vala.”</p>
+<p>Macdonell, alluding to the sare incident, ob-<sup id="fnref:p134-1"><a class="footnote-ref" href="#fn:p134-1">12</a></sup><sup id="fnref:p134-2"><a class="footnote-ref" href="#fn:p134-2">13</a></sup> PART 1] serves:1 These “cows released by Indra may, in many cases, refer to the waters, for we have seen that the latter are occasionally compared with lowing cows. Thus Indra is said to have found the cows for man when he slew the dragon.</p>
+<p>But the cows may also in other cases be conceived as connected with Indra’s winning of light, for the ruddy beams of dawn issuing from the blackness of night are compared with cattle coming out of their dark stalls. Again, though clouds play no great part in the Rig Veda under their literal name (adhra, etc.), it can hardly be denied that, as containing the waters, they figure mythologically to a considerable extent under the name of cow (go), as well as udder (#@har).. . thus the rain-clouds are probably meant when it is said that the cows roared at the birth of Indra.”</p>
+<p>At the close of the section devoted to Indra, Macdonell refers to the probably pre-Vedic origin of the Indra myths. He says:* ‘The name of Indra occurs only twice in the Avesta. Beyond the fact of his being no god, but only a demon,<sup id="fnref:p135-1"><a class="footnote-ref" href="#fn:p135-1">14</a></sup><sup id="fnref:p135-2"><a class="footnote-ref" href="#fn:p135-2">15</a></sup> his character there is uncertain. Indra’s distinctive Vedic epithet vvtrahan [Vritra-slayer] also occurs sn the Avesta in the form of verethraghna, which is, however, unconnected with Indra or the thunderstorm myth, designating merely the God of Victory. Thus it is probable that the Indo-Iranian period possessed a god approaching to the Vedic form of the Vrtra-slaying Indra. It is even possible that beside the thundering god of heaven, the Indo-European period may have known as a distinct conception a thunder-god, gigantic in size, a mighty eater and drinker, who slays the dragon with his lightning bolt.”</p>
+<p>In reading the Indra hymns in the Veda, and in trying to fit them to the explanation given in the passages quoted, a constant and very disagreeable strain is put on the imagination; it must, for instance, attempt to grasp and hold, at the same time, two very far apart opinions as to the nature of the demon Vritra. Vritra is to be thought of as a demon of darkness, and as a demon of drought; the cows are clouds, they are also ruddy beams of light!</p>
+<p>Darkness and drought are not to be easily bracketed together. Drought is in all lands, India not excepted, connected with a long. continuance of bright and stainless skies. The appearance then of a little cloud “like a man’s hand” is the joyously hailed precursor of “the sound of abundance of rain.”</p>
+<p>Again, the driving away of a snake-like cloud is no forcible simile by which to describe in myth the advent of rain in India—rain which to be of any use is no mere refreshing shower, but a long-continued downpour from clouds not hastily dispersed.</p>
+<p>Indra’s action first in driving away the clouddemon Vritra, and then in seeking for the beneficial cloud cows, is also contradictory.</p>
+<p>For the reconciling of many of these contradictions the astronomic interpretation of the Indra- Vritra myths is as follows :—Indra may still retain all his atmospheric attributes of sending down rain but—Jludra ts primarily and essentially a personi- Jucation of the summer solstice.</p>
+<p>_ The summer solstice in India is an all-important agricultural epoch; it brings with it “the rainy season,” the real spring of the Indian year. Before this season all the land is parched and arid, and vegetation is at a standstill.</p>
+<p>The punctuality of the rains in many parts of India is so exact that the farmer foretells their arrival not only to the day, but to the hour. In good years heavy and almost incessant rain lasts for two or even three months. Indra, as a personification of the season which so punctually brings the rain, is an atmospheric god, the enemy of the demon of drought. But Indra is more than this: many praises are bestowed on Indra in the Rig Veda for deeds which cannot easily be explained on the simple atmospheric theory. “ Indra is the highest of all” is the refrain of many Vedic verses ; “Indra placed the sun high in the sky,” “Indra tore off one wheel of the sun’ss chariot,” ‘Indra stopped the tawny coursers of the sun.” Now all these phrases are at once and clearly to be interpreted if we think of Indra as the personification of the summer solstice, and especially of the solstice in India, where at that season of the year the sun attains to the very zenith, and thus Indra associated with the szevzz under one figure of speech is spoken of as “ highest PART 1.] VRITRA AND HYDRA 117 of all,” and in a slightly varied figure associated with the season, is said to have “placed the sun high in the sky.” Or again translating into myth the very meaning of the word solstice or “the sun being made to stand,” we read that Indra “tore off the wheel of the chariot of the sun,” and “stopped his tawny coursers.” Indra is, I cannot but believe, not merely an atmospheric god; he is the god of the summer solstice. And if this should be the case, what then may Vritra be? Is the demon of the solstitial Indra _personified as only a snake-like cloud? It is impossible to think so. The astronomic interpretation of the myth I would propose is that —a snake-like constellation, not a snake-like cloud, is the representation of the demon Vritra.</p>
+<p>On the celestial sphere many serpents and dragons are represented, but the far - reaching constellation Hydra exceeds all the others in its enormous length from head to tail. No very brilliant stars mark the asterism, nor in the grouping of its stars is there anything especially snake-like. For some reason other than its appeal to the eye did astronomers of old invest with al]</p>
+<p>“N gov ‘yeT Ul faATesqOQ ‘O'a oo0‘r ‘201)S[0S AVMIUUNG Je SUOI}JEI[9ISUOD 94} jssuowe ung 92} jo uolyisog</p>
+<p>‘adIys[OG AeuItUNS jo 34 81a 2u} ysnoiy} I[® eIGistaul FEZ pue 7 Soul, 84} UssAKjoq SUOne][a}suO_D</p>
+<p>"gir g avwfoz) Waa SS yo7tsO#. oT y, O2TuOH fia XI ALVId "N OF 387 Ul JasasqQ ‘D'd Ooo’ ‘aonsjog aMUME Ie suOALYs;su0D amp ysSuouE ung ay jo woursog ‘SONS[OS JouUINS JO IyFIU ayy YFnoNp [je aqisiu: YZ pue ZH Sout] ayL aeanyaq suoNETaIsu0D</p>
+<p>‘srr Paros xorsok nr CYT XO soy ever again to be conquered by the victorious power of light. In astronomic myth this power was represented as that of the sun at the season of its highest culmination, the season of the summer solstice. For an observer in the temperate northern zone all through the long nights of midwinter, the whole length of the dreadful Hydra was at the date named visible above the horizon. The dark midwinter season was therefore the time of the Hydra’s greatest glory. At every season of the year, except at that of midsummer, some portion of the monster’s form was visible during some part of the night. But at the summer solstice no star in the constellation might show itself for ever so short a time.!</p>
+<p>The supposed latitude of the observer in Plate IX. is 4o° N., a latitude considerably to the north of any part of India; but it is to be remembered that the Indra-Vritra myth cannot be claimed with any certainty asa purely and originally Indian myth, for, as Macdonell points out (as quoted above), there<sup id="fnref:p142-1"><a class="footnote-ref" href="#fn:p142-1">16</a></sup> is a probability that “the Indo-Iranian period possessed a god approaching to the Vedic form of the Virtra-slaying Indra,” and that ‘‘it is even possible that beside the thundering god of heaven, the Indo - European period may have known as a distinct conception a thunder-god, gigantic in size, a mighty eater and drinker, who slays the dragon with his lightning bolt.” }</p>
+<p>For the origin of this world-wide myth, therefore, we should not look to the tropical Indian Zone; but it is in Indian latitudes that we should look for an explanation of the physical phenomena Aymned by Vedic bards in the distinctly Indian development of the Indva-Vritra myth. believe that in thus tracing the course of the Indra story from temperate to tropical latitudes, we shall find a reason for the contradictory attributes assigned to the demon Vritra, namely those of darkness and drought.</p>
+<p>In northern latitudes winter is distinctly the dark season; in tropical India there is little or no perceptible difference between the darkness of winter and summer. But in India winter is dis-</p>
+<p>LV. p. 114. Constellations between the lines HHZ and ZH H invisible all through the night of Summer Solstice. Portion of Sun at Summer Solstice, 3,000 B.c. Observer in Lat. 23° N.</p>
+<p>MORIZON [To face p. 121. tinctly the dry season. Midsummer is the all-important season of the rains. Indra’s conquest Over Vritra, or the arrival of solstitial rains, marked by the disappearance of the constellation Hydra from the sky, was mythologically in the Vedas described as Indra’s conquest over the demon of drought, but still traditionally—for the power of tradition is great—even in India Indra retained the attributes of the conqueror over the demon of darkness.</p>
+<p>At Plate X. a drawing is given of the southern heavens and of the constellations—invisible at midsummer and visible at midwinter, above the horizon of an observer in latitude 23° N. at the date 3000 B.c., a thousand years later than the date referred to in Plate IX. For reasons which will appear more clearly when we come to the cliscussion of the Soma myth, it is to about this date that would attribute the composition of many of the Vedic hymns.</p>
+<p>But if Indra is to be considered as representing the summer solstice, and Vritra as representiny’ the constellation Hydra, we must surely expect some astronomic interpretation for Soma— Soma. by which the mighty Indra is invigorated and enabled to triumph gloriously over the demon. According to non-astronomic explanations, “the concrete terrestrial plant and the intoxicating juice extracted therefrom” are considered to be the basis of the mythology of Soma. It is admitted that in post- Vedic literature Soma is a regular name of the moon, which is regarded as being drunk up by the gods, and so waning. Some writers point to the possibility that even in the Rig Veda, “in the Soma hymns there may occasionally lurk a veiled identification of ambrosia and the moon, . .. but on the whole, with the few exceptions generally admitted, it appears to be certain that to the seers of the Rig Veda the god Soma is a personification of the terrestrial plant and juice.” *</p>
+<p>One German writer, Hillebrandt, very strongly upholds the view that Soma in the Rig Veda ‘“‘often personifies the moon,”* and especially according to him is this the case in the 114 hymns of Mandala IX., all addressed to Soma<sup id="fnref:p148-1"><a class="footnote-ref" href="#fn:p148-1">17</a></sup><sup id="fnref:p148-2"><a class="footnote-ref" href="#fn:p148-2">18</a></sup> pavamana, or ‘ purified Soma,” prepared for and quaffed by Indra to invigorate him for the Vritra combat.</p>
+<p>That Soma in the Rig Veda is primarily the moon, and that the moon is symbolized and always more or less directly referred to in the Vedic hymns to Soma, fits in, as must be evident to the readers of this paper, with the astronomic theories advocated in it. If we consider that Indra’s conquest over Vritra represents the god of the summer solstice, with his bright weapons, conquering, and driving from heaven and earth the constellation Hydra, we can easily understand how in this contest Indra might be strengthened by copious draughts of Soma, ze. by the bright light of the full moon flooding the heavens with radiance and enfeebling all but the brightest stars.</p>
+<p>But a further confirmation of the lunar character of Soma, and an elucidation of the imagery of the Soma pavamana hymns of Mandala IX., are to be found if—still crediting the Vedic Rishis with a knowledge of the ancient constellations—-we study the position of these constellations at the diate 3,000 B.c. (see Plate XI.) At that date the full moon of the midsummer or solstitial season was always to be observed in the constellation Aquarius. With this thought in our mind as we read the mystical hymns of Mandala IX., in which Soma is so often described as rushing impetuously to the vase or pitcher, and as surrounded by celestial waters, with many other such expressions, we easily recognise an allusion to the mzdsummer full moon in the constellation Aguarius; and when further we read the legend so often repeated, that the eagle brought the Soma to Indra, or to the sacrifice, we have only to look at the celestial globe to see the eagle (Aquila) directing its flight towards the pitcher of Aquarius—and to remember that the very night before the moon attained the celestial vase, it would have been on the same meridian as the constellation Aquila; and the imaginative Vedic bard might then describe it as borne along by the eagle, — one of the most<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">19</a></sup><sup id="fnref:p150-2"><a class="footnote-ref" href="#fn:p150-2">20</a></sup> JayUIA ye UNG a4} Jo pue “soysjog JeWUINS je sUONETA}sUOD oY} JsBUOWIe UCC; Jo UONISOg ‘N .€Z ‘JET Ul JaAIasqgQ ‘D'a Ooo ‘soNs[oS IX ZLVId PART 1.] THE MOON IN AQUARIUS 125</p>
+<p>In one hymn especially devoted to the legend of the Soma-bearing eagle (or hawk), allusion to the small but well-marked-out constellation Sagitta (the arrow) may be detected. In Wilson’s translation of Mandala IV. 27 (vol. iii. Pp. 174), we read: “When the hawk screamed (with exultation) on his descent from heaven, and (the guardians of the Soma) perceived that the Soma was (carried away) by it, then, the archer Krisdnu, pursuing with the speed of thought, and stringing his bow, let fly an arrow against it.”</p>
+<p>Now to turn to another important Vedic deity, Agni.</p>
+<p>Agni is classed, according to Macdonell, amongst terrestrial gods, but he points out that in some passages he is to be identified with the sun. Wilson describes Agni as comprising? “the element of “tre under three aspects: 1", as it exists on earth, not only as culinary or religious fire, but as the heat of digestion and of life, and the vivifying principle of vegetation; 2", as it exists in the atmosphere, or mid-heaven, in the form of lightning; and 3", as it is manifested in the<sup id="fnref:p152-1"><a class="footnote-ref" href="#fn:p152-1">21</a></sup> heavens, as light, the sun, the dawn, and planetary bodies.” And—having enumerated various deities who in the hymns appear as manifestations of the sun—he adds, “still, however, the sun does not hold that prominent place in the Vazask liturgy which he seems to have done in that of the ancient Persians, and he is chiefly venerated as the celestial representative of Fire.”</p>
+<p>The classification of Agni as a terrestrial god, given by Macdonell, and the order of his “aspects,” as given by Wilson, are not in accordance with the theory here advocated, nor, according to Macdonell, is it the classification or order always adhered to by Vedic authorities.</p>
+<p>For some very puzzling myths concerning Agni, I believe an astronomic interpretation may be given, and thereby the position of Agni in the fs place, rather than in the Zast, as a celestial god, may be established.</p>
+<p>The Vedic deity Apam Napat—the son of Waters, is classed by Macdonell as an atmospheric god, and he says,’ “In the last stanza of the Apam napat hymn, the deity is invoked as Agni, and must be identified with him,” and again,’ “ Agni’s</p>
+<p>Vedic Mythology, p. 70. 2 Lbid., p. 92, PART 1] AGNI IN THE WATERS 127 origin in the aerial waters is often referred to, The ‘son of waters’ has, as has been shown, become a distinct deity.” Then turning to other legends regarding Agni he says, ‘In such Passages the lightning form of Agni must be meant. Some of the later hymns of the Rig Veda tell a legend of Agni hiding in the waters and plants, and being found by the gods..., In one passage of the Rig Veda also it is stated that Agni rests in all streams; and in the later ritual texts, Agni in the waters is invoked in connexion with ponds and water-vessels. Thus, even in the oldest Vedic period, the waters in which Agni is latent, though not those from which he is produced, may in various passages have been regarded as terrestrial. . . + Inany case the notion of Agni in the waters is prominent throughout the Vedas.”</p>
+<p>To explain this legend, Wilson makes other suggestions. Hewrites:! “The legend of his (Agni's) hiding in the waters, through fear of the enemies of the gods, although alluded to in more than one place, is not very explicitly related... . the allusions of the S#&amp;tas (hymns) may be a figurative intimation of the latent heat existing in water, or a misapprehension of a natural phenomenon which seems to have made a great impression in later times—the<sup id="fnref:p154-1"><a class="footnote-ref" href="#fn:p154-1">22</a></sup> emission of fame from the surface of water either in the shape of inflammable air, or as the result of submarine volcanic action.”</p>
+<p>It cannot but be admitted that these myths are puzzling, and that to account for the notion so prominent throughout the Vedas of “Agni in the waters,” the various suggestions of “lightning,” “Jatent heat existing in water,” “the emission of flame from the surface of the waters, either in the shape of inflammable air or as the result of submarine volcanic action,” are inadequate to explain the fact that Agni, whose very name ‘is the regular designation of fire”’ should in the hymns be so closely associated with water. Nor are the difficulties concerning “Agni in the waters” to be overcome by the tempting and poetic suggestion, put forward by some writers, that in these passages reference is made to the sun rising in the morning out of the ocean, and again hiding itself beneath the waves at sunset. The composition of the Rig Veda is attributed to Aryan settlers “scattered over the Punjaub and regions lying to the west of the Indus”: by such settlers the<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">23</a></sup> PART 1.] THE SUN IN AQUARIUS 129 sun could never have been seen rising out of the ocean, for no ocean bounded their horizon on the east. Even the phenomenon of the sun hiding itself at evening in the water, could only have been observed by those who lived on the western coast, and it is therefore not easy to imagine why sunrise and sunset should in India have been so closely and constantly associated with a sea horizon.</p>
+<p>But if once the acquaintance of the originators of the Agni myths with the Zodiacal figures is admitted, the astronomic interpretation of those relating to Agni in the waters is not difficult; it is as follows</p>
+<p>Agni is the personification of fire, but his chief personification is as the fire of the sun. “ Agni am the waters” 2s especially the fire of the sun tn the celestial waters of Aquarius. 3,000 B.c. the sun was in conjunction with Aquarius at the time of the wenter solstice.’ Those hymns therefore which dwell upon the myths of Agni hiding himself in, being born in, and rising out of the waters,<sup id="fnref:p156-1"><a class="footnote-ref" href="#fn:p156-1">24</a></sup> may be considered as hymns referring to the sun az the winter solstice im conjunction with the constellation Aquarius, and therefore as hymns especially suitable for use on the occasion of a great yearly festival held at that season of the year.</p>
+<p>European writers often describe the mid-winter sun as Aiding itself, or as every day withdrawing ‘tself more and more from view. In poetic similes, the snows of winter often crown the head of the aged out-going year, while the in-coming year is represented as a dade or infant. The appropriateness of such similes is due to the fact, that our calendrical new year is fixed within a few days of the winter solstice. Again, in sober prose, the sun at the time of the winter solstice is said, having attained its lowest point, fo vzse or begun its upward course on the ecliptic. It is therefore not difficult to understand how the Vedic Rishis, who appear to have combined the characteristics of poets and of scientific observers of the heavens, should have 3,000 B.c. described the five of the solstitial sun, as hiding in, being born in, and rising out of the celestial waters of the constellation Aquarius. parti] VEDIC IMAGERY OUT OF DATE 131</p>
+<p>In this Agni myth, as in that of Indra, we may perceive traces of a pre-Vedic origin. The latitudes in which the Rig Veda was composed are not those in which attention is forcibly drawn to the diminution of the strength and visibility of the sun at the winter season. In the Rig Veda, however, Indra’s conquest over darkness as well as over drought is celebrated, and the same traditional cause may be assigned for the description of Agni hiding himself at the time of the winter solstice in the waters of Aquarius.</p>
+<p>Indra, Soma, and Agni no longer hold the important place in the Hindu Pantheon which they appear to have held in Vedic times, and on the astronomic theory, this fact may partly be accounted for by noticing how slow but inevitable changes in the scenery of the heavens, produced by the precession of the equinoxes, gradually obscured more and more completely the meaning of the zmagery employed in the hymns to these deities. Indra, if he represents the summer solstice, is indeed still as powerful as ever, and still triumphs over the demon of drought, but no longer is that demon well represented by the snake-like constellation Hydra; for on the night of the summer solstice, after the sun has set, the whole of Hydra is still above the horizon. No longer does the mid-summer full moon bathe its brightness in the celestial waters of Aquarius, nor does the mid-winter sun hide itself in them. The hymns remain, the phenomena they referred to, exist no longer.</p>
+<p>But leaving now the subject of the “ancient constellations” and of reference to them in the Rig Veda, let us turn to the second section of the argument in favour of the modern origin of Hindu astronomy as stated above.’ It is a claim made for the very modern date of 570 a.D. as that for the fixation of the initial point of the Indian Zodiac at the ‘‘end of Revati and the beginning of Agvini.”—This claim I desire to oppose.</p>
+<p>It has been admitted by scholars, but almost with a sort of reluctance, that mention is made of some of the Nakshatras in a few of the Rig Veda hymns. The matter is rather avoided than cordially enquired into. It is, however, a question</p>
+<p>1 V. p. 92. of great and important interest to ascertain, if possible, whether the circle of the Nakshatras was known to the Vedic Rishis, and if it were known, whether the initial point was fixed there, where as we have read, ad/ schools of Hindi astronomy agree in declaring that the planetary mzOLTONS COM menced at the createon.’</p>
+<p>We have learnt from Babylonian archeology that we are no longer forced to assume that only at the date of about 570 a.p. could this initial point have been fixed by Indian astronomers. It therefore need no longer be looked upon as an unreasonable quest to search in the ancient pages of the Rig Veda for indications that this important astronomical point had been fixed, even before Vedic times, as the starting-point of a calendrical and sidereal year—-and if we should find such indications in the Rig Veda, they may well out-weigh arguments against the antiquity of this fixation, based upon passayres in later works, such as the Yajur and Atharva Vedas.</p>
+<p>From the Yajur Veda itself, arguments may be drawn in favour of a year beginning in the</p>
+<p>1 V. p. 93 month Chaitra,! at or before the date of the composition or compilation of that Veda.</p>
+<p>In the Taittiriya Sanhita (contained in the Yajur Veda) a passage occurs 2? which is translated and commented upon by B. G. Tilak (Zhe Orion, or Antiquity of the Vedas, p. 46 et seg.). In this passage is discussed the superior suitability of three different days on which worshippers might consecrate themselves for the yearly sacrifice. Not any one of these three days has any connexion with the spring equinox or the sun’s conjunction with Krittika. The choice of date for the yearly sacrifice appears to lie between, first, the “ Ekdshtaka (day)” of some month not named,® but one in the ‘‘distressed,” or ‘‘reversed” period of the year, ze. the mid-winter season; second, the full moon of Phalguni; and third, the Chaitra full moon. B.G. Tilak, after some pages of comment on the passage referred to, states in his summing<sup id="fnref:p161-1"><a class="footnote-ref" href="#fn:p161-1">25</a></sup><sup id="fnref:p161-2"><a class="footnote-ref" href="#fn:p161-2">26</a></sup><sup id="fnref:p161-3"><a class="footnote-ref" href="#fn:p161-3">27</a></sup> up, amongst others, the following conclusions which he has arrived at.</p>
+<p>“1 that in the days of the Taittiriy: Sanhita the winter solstice occurred before the eighth day of the dark half of Magha . . . and that throusshout the whole passage the intention of sacrificing’ aut the beginning (real, constructive, or traditional) of the year is quite clear: . . . . 2m, that the year then commenced with the winter solstice”: ‘' 3" that as there can not be three real beginnings of the year, at an interval of one month each, the passage must be understood as recording a tradition about the Chitra full moon and the Phalguni full moon being once considered as the first days of the year.”</p>
+<p>This is B. G. Tilak’s conclusion ; merely judging from the translation, the passage might, as it seems to me, be understood as unreservedly recommending the full-moon of Chaitra as the most suitable for the beginning of the sacrifice, for in the text of the Taittirtya SanhitA it is sid of it, “It has no fault whatsoever.”</p>
+<p>But in whichever sense the words are understood, this passage from the Yajur Veda may be set against the hymns and lists in the Yajur and Atharva Vedas, above alluded to,’ in which Krittika is celebrated in the frst, and Aswini in the twenty-seventh place.</p>
+<p>The fact that the evidence as to the beginning of the year “in the days of the Taittirtya Sanhita,” is, aS it seems, so uncertain, and so contradictory to the opinion based on the hymn in the Taittiriya Brahmana concerning Krittika being the leader of the Nakshatras, seems to add interest to the question whether there are, or are not, indications in the Rig Veda that the Indian year was counted from the same point on the ecliptic as at present ??</p>
+<p>And at once, as it seems to me, on turning to the Rig Veda, on page after page, such indications are to be met with.</p>
+<p>The first Nakshatra in the Indian series is named Aswini (Aswins). The two chief stars in that Nakshatra are the twin stars, as they may fairly be lV. p. 94.<sup id="fnref:p163-1"><a class="footnote-ref" href="#fn:p163-1">28</a></sup> PART 1] ASWINI, « AND 8B ARIETIS 137 called, a and f@ Arietis—stars of almost equal radiance. The joyous hymns addressed to the twin heroes, the Aswins, I would claim as newyear hymns composed in honour of these séars, whose appearance before sunrise heralded the approach of the great festival-day of the Hindu new year.</p>
+<p>The Hindu year is a sidereal year. It is counted at present in most parts of India from a fixed point on the ecliptic, not from a season. It is a calendrical not a cosmic year. Only one apparently small change in the method of counting the years would now require to be made, and again the Aswins might be hymned by the Hindus as the ‘‘wondrous,” and ‘not untruthful,” stavs, marking by their heliacal rising a new year’s festival—a festival to be held on the 15th, or full moon’s day.</p>
+<p>The Hindu year is now counted from the new moon immediately preceding the sun’s arrival at the initial point of the lunar Zodiac. The first of Chaitra (the first of the light half of Chaitra) never falls later than the 12th of April, and may arrive a month earlier. If the year were to be counted from the same initial point, but from the first new moon following instead of that preceding the sun’s arrival at that point, there would be the difference of a ‘whole month in the range of the month Chaitra. The first day of its bright half would then never arrive before the 12th of April, and might fall a month later.</p>
+<p>For the interpretation of the Vedic hymns to the Aswins I would make the provisional suggestion, that when these hymns were composed, the year was so counted from the new moon following and not from that preceding the arrival of the sun at “the end of Revatt and the beginning of Agvini.” In support of this provisional theory, let us first read the summing up of the Aswini myths, and of the difficulties and uncertainties surrounding them, according to the present modes of explanation; and then let us consider the astronomic method of interpretation above proposed.</p>
+<p>We read that! “ Next to Indra, Agni, and Soma, the twin deities named the A&amp;vins are the most prominent in the Rig Veda, judged by the frequency with which they are invoked. They are celebrated<sup id="fnref:p165-1"><a class="footnote-ref" href="#fn:p165-1">29</a></sup> PART I.] THE ASWINS IN THE VEDA 139 in more than fifty entire hymns and in parts of several others, while their name occurs more than 400 times. Though they hold a distinct position among the deities of light and their appellation is Indian, their connexion with any definite phenomenon of light is so obscure, that their original nature has been a puzzle to Vedic interpreters from the earliest times. This obscurity makes it probable that the origin of these gods is to be sought in a pre-Vedic period..... The Agvins are young, the T. S. (Taittiriya Sanhita) even describing them as the youngest of the gods. They are at the same time ancient. They are bright, lords of lustre, of golden brilliancy, and honeyhued... .. They possess profound wisdom and occult power. The two most distinctive and frequent epithets of the Asvins are dasra, ‘wondrous,’ which is almost entirely limited to them, and nasatya, which is generally explained to mean ‘not untrue... . Their car... . moves round heaven. It traverses heaven and earth in a single day as the car of the sun and that of Usas (the Dawn) are also said todo... . The time of their appearance is often said to be the early dawn, when ‘darkness still stands among the ruddy cows’ and they yoke their car to descend to earth and receive the offerings of worshippers. Usas (the Dawn) awakes them. They follow after Usas in their car. At the yoking of their car Usas is born. Thus their relative time seems to have been between dawn and sunrise. But Savitr (the sun) is once said to set their car in motion before the dawn. Occasionally the appearance of the ASvins, the kindling of the sacrificial fire, the break of dawn, and sunrise seem to be spoken of as simultaneous. The Aégvins are invoked to come to the offering not only at their natural time, but also in the evening or at morning, noon, and sunset.. In the A. B. (Aitareya Brahmana) the ASvins as well as Usas and Agni are stated to be gods of dawn; and in the Vedic ritual they are connected with sunrise... .. The Aésvins may originally have been conceived as finding and restoring or rescuing the vanished light of the sun. In the Rig Veda they have come to be typically succouring divinities.” . . . Again, at p. 51, the writer adds, “Quite a number of legends illustrating the succouring power of the Aégvins are referred to in the Rig Veda.” Here follows an enumeration of many miraculous “ protections,” and cures,—and then! “The opinion of Bergaigne and others that the various miracles attributed to the ASsvins are anthropomorphized forms of solar phenomena (the</p>
+<p>Macdonell, Vedic AZythology, p. 53partir.) A PUZZLE TO COMMENTATORS 14], healing of the blind man thus meaning the release of the sun from darkness), seems to lack probability. At the same time the legend of Atri may be a reminiscence of a myth explaining the restoration of the vanished sun. As to the physical basis of the Asvins, the language of the Rsis is so vague that they themselves do not seem to have understood what phenomenon these deities represented</p>
+<p>. what they actually represented puzzled even the oldest commentators mentioned by Yaska. That scholar remarks that some regarded them (the ASvins) as Heaven and Earth (as does the S. B.—Satapatha Brahmana), others as Day and Night, others as sun and moon, while the ‘legendary writers’ took them to be ‘two kings, performers of holy acts.’ Yaska’s own opinion is obscure.”</p>
+<p>In contrast to all these vague and often contradictory explanations, the astronomical suggestion made at page 137 may to some appear too matterof-fact and prosaic. But that a firm and scientific base should underlie mythical and imaginative similes does not in reality detract from their poetic excellence. Indeed, an added fitness, and therefore an added beauty, is to be recognized in the Aswin hymns, when we can think of them as addressed to well-known and beneficent deities presiding over the new year—deities who manifested themselves in the earliest dawn of the new year’s morning under the form of two beautiful and easily to be recognised stars, and to whom their worshippers appealed for “protection,” through the unknown dangers of the future year.</p>
+<p>I give two diagrams to illustrate the fact that the time of the rising of the stars « and 8 Arietis must necessarily, on such a new year’s festival as above proposed, have taken place in some years before the first intimation of dawn, in others a few minutes before the time of sunrise.</p>
+<p>It is of course to be borne in mind that the Vedic years were luni-solar. The actual point therefore on the ecliptic at which the conjunction of sun and moon—or new moon—took place, and from which each year was counted, varied in different years to the extent of nearly 30 degrees. The diagram, Plate XII. Figs. 1 and 2, represents the maximum and minimum distance between the rising of the Yoga stars of the Nakshatra Aswini, and of the sun on the 15th or full-moon’s day of the first month of a luni-solar year; counted from the first se “ ; ; es paaee® *e . [sal dO AVd «SI into ONINNIONG wt + f</p>
+<p>VuILIG 40 ONG BAS : “ oo ee + LAOWW. SISTA NOS rahe“ 20mf 05) ‘Tepug[ey UeIPU] ay) Pue SUIMSY PEA OWL</p>
+<p>INIHOU 30 ONE}? SLAM ¢ ONY 2 an, OK : NVH.L. UAL" SUNOH mos PCL rT PTET es Lae ots owe TIX ALVId</p>
+<p>HLINOW al JO NOOW MIN</p>
+<p>“age cans PART 1.] NEW YEAR DIVINITIES 143 conjunction of sun and moon following the sun’s arrival at the “‘end of Revatt and the beginning of Acvint.”</p>
+<p>It will be seen from the diagram that something more than two hours was the longest interval that, according: to the presumed method of counting the Vedic year, elapsed between the appearance of a and 8 Arietis and of the sun above the horizon.</p>
+<p>This astronomic interpretation accounts for the varying times noted in the hymns for the appearance of the Aswins. It also accounts, as it seems to me, for the general tone of the hymns, but as regards the long series of miraculous “protections ” of the Aswins, accorded by them to many sick, aged, and decrepit personages, it does not at first sight account,</p>
+<p>We have seen that Bergaigne and others have opined that the various miracles attributed to the Aswins are “anthropomorphized forms of solar phenomena,” and with this view the astronomic interpretation, when fully followed out to its logical end, agrees.</p>
+<p>But at first sight we wonder how the sun at the beginning of the calendrical year could, zx Vedic times, be described as in any way especially sick, aged, or decrepit.</p>
+<p>3,000 B.c., when, as we have seen, the winter solstice was in Aquarius, the Indian calendrical and sidereal year, such as has been supposed, would have begun at its earliest a month and a half after the solstice.? The sun a¢ the winter solstice, may be, and often is, described as pale, weak, sick and old; but at the beginning of a calendrical year, a month and a half after the solstice, the sun no longer could have been thought of as requiring the miraculous protection of the heralding Aswins.</p>
+<p>To help in solving this difficulty, recourse may again wisely be had to Babylonian astronomic lore. The fanciful legends regarding the Aswins, considered only by themselves, can scarcely yield a sufficiently firm foundation on which to build the far-reaching theory I now desire to bring forward<sup id="fnref:p173-1"><a class="footnote-ref" href="#fn:p173-1">30</a></sup> concerning them; a theory on all fours with one I ventured some years ago to propound in reference to Babylonian astronomy, in a Paper entitled the “Accadian Calendar.”? It was there suggested that the probable date for the origin of that Calendar was about 6,000 B.c. The fact was pointed out that Aries, in the most ancient Accadian and Babylonian astronomical works, always appears as leader of the signs and of the year, and stress was laid on the unlikelihood that this constellation should have been chosen for this leading post at a date when the sun’s entry into it did not correspond with any one of the four well-marked natural divisions of the year, ze. the solstices or equinoxes. But as on the cuneiform tablets Aries appears as leader long before the time when the sun sojourned in that constellation during the first month following the equinox, it was suggested that it was when the solstetial not the eguinoctial point coincided with the first degree of Aries, that the Accadian calendrical scheme had first been drawn up; namely about 6,000 B.c.</p>
+<p>A corroboration of the view then put for- Proceedings of Society of Biblical Archeology, January 1892. ward is to be drawn from a further study of the Accadian month names. The first three month names, in Accadian, referred, as scholars have pointed out, to the first three constellations of the Zodiac.</p>
+<p>(1.) The month of the “ sacrifice of righteousness” to Aries.</p>
+<p>(2.) The month of the “propitious Bull” to Taurus.</p>
+<p>(3.) The month of “the Twins” to Gemini.</p>
+<p>The twelfth and thirteenth names in the same series seem to refer equally clearly to a year originally counted as beginning at the wenter solstice. They are called respectively</p>
+<p>“rath. The month of sowing of seed.”—* 13th. The dark month of sowing.”</p>
+<p>For the sowing of most cereals, late autumn and early winter are the favoured seasons. Many crops however are sown in early spring. There might then be a doubt whether “the month of sowing of seed” more fitly described the spring sowing of seed in the twelfth month of a luni-solar year, counted from the eguinox,—or the winter sowing of seed in the twelfth month of a luni-solar year, counted from the sodstice. But when we find this twelfth month followed by a thirteenth, of which the especial and added epithet is dar&amp;, there can, as it seems to me, be little if any doubt that the winter month whose range in different years extended from 12th of December to 22nd January is better described by the epithet dark, than the rapidly brightening month whose range extended from r2th March to 22nd April.</p>
+<p>Very curiously, then, and accurately docs the Accadian calendar give us the date of its origin, and of the first naming of its months, as that when the wzxter solstice coincided with the sun's entry into the first degree of the constellation Aries’ —the date in round numbers of 6,000 n.c.</p>
+<p>To this same date it is, as I believe, that the miraculous protections accorded by the Aswins to the distressed solstitial sun and moon and earth appear to point, and fully does this view corroborate the opinion that the Aswin-legends took their rise in pre-Vedic times. They also,<sup id="fnref:p176-1"><a class="footnote-ref" href="#fn:p176-1">31</a></sup> as do the Indra and Vritra myths, refer us for their origin to a more northern latitude than</p>
+<p>In the tropics the sun is scarcely tropical India. less powerful in winter than in summer. The astronomers who drew up the Accadian calendar, and the myth-makers of the Aswin-legends, must, according to the astronomic theory, have dwelt in temperate zones and formulated calendar and myths about 6,000 B.C.</p>
+<p>NOTES. AHURA MAZDA, BTC. [ Ahura Mazda, a note reprinted from the /vaccedings of the Soctedy</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0141.jpg" alt="Page 141 of the scan: a picture, a plate or a page with little text." loading="lazy" width="574" height="809">
+<figcaption><strong>Scan page 141.</strong> Page 141 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0143.jpg" alt="Page 143 of the scan: a picture, a plate or a page with little text." loading="lazy" width="574" height="809">
+<figcaption><strong>Scan page 143.</strong> Page 143 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0145.jpg" alt="Page 145 of the scan: a picture, a plate or a page with little text." loading="lazy" width="574" height="809">
+<figcaption><strong>Scan page 145.</strong> Page 145 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0146.jpg" alt="Page 146 of the scan: a picture, a plate or a page with little text." loading="lazy" width="574" height="809">
+<figcaption><strong>Scan page 146.</strong> Page 146 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0151.jpg" alt="Page 151 of the scan: a picture, a plate or a page with little text." loading="lazy" width="574" height="809">
+<figcaption><strong>Scan page 151.</strong> Page 151 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0171.jpg" alt="Page 171 of the scan: a picture, a plate or a page with little text." loading="lazy" width="574" height="809">
+<figcaption><strong>Scan page 171.</strong> Page 171 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 110–177 of the <a href="https://www.indianculture.gov.in/rare-books/title=Ancient_Calendars_and_Constellations/nid=3009856">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p111-1">
+<p>On the Antiquity of the Indian Zodiack. Complete Works, vol. i. p. 333.&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-1">
+<p>Journal of the American Oriental Society, vol. vi. p. 477.&#160;<a class="footnote-backref" href="#fnref:p112-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-1">
+<p>Journal of the American Oriental Society, vor. vi. yp. 158.&#160;<a class="footnote-backref" href="#fnref:p115-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-1">
+<p>Sir William Jones, The Antiguity of the Indian Zodiack, Complete Works, vol. i. p. 345.&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-1">
+<p>Apollonius of Tyana, Book iii. chapter 13.&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-2">
+<p>Romesh Chunder Dutt, Ancient India, p. 136.&#160;<a class="footnote-backref" href="#fnref:p119-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-1">
+<p>This opinion of Varaha has been confirmed by modern European scholars. Burgess (from whose translations of the Siirya Siddhanta we have already quoted) remarks, “in regard to . . the amount of the annual precession of the equinoxes, the relative size of the sun and moon as compared with the earth, the greatest equation of the centre of the sun, the Hindus are more nearly correct than the Greeks.” (Journal of the American Oriental Society, vol. vi. p. 480.)</p>
+<p>? The Patchasiddhantika, Edited by G. Thibaut, ch. i. [Skt.] 3.&#160;<a class="footnote-backref" href="#fnref:p120-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p123-1">
+<p>these peoples.&#160;<a class="footnote-backref" href="#fnref:p123-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p123-2">
+<p>A Historical View of the Hindu Astronomy, etc., p. 181,&#160;<a class="footnote-backref" href="#fnref:p123-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-1">
+<p>This fact is admitted (see art. “Zodiac,” sub-heading “ first sign,” Encyclopedia Britannica). But it is a fact opposed to the hitherto received opinion touching the necessary connexion of the equinoctial point and of the initial point of the Zodiac. “A prehistoric reform” of the calendar is supposed, and corrections of the ancient texts to suit this reform, are suggested. Until traces of such reform and corrections can be shown to exist, the evidence of the tablets may still be cited as pointing to a year counted from the sun’s entry into Aries, in the earliest ages of Babylonian civilization.&#160;<a class="footnote-backref" href="#fnref:p126-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p133-1">
+<p>Macdonell, Vedic Mythology, Pp. 54-&#160;<a class="footnote-backref" href="#fnref:p133-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-1">
+<p>Macdonell, Vedic Mythology, p. 66.&#160;<a class="footnote-backref" href="#fnref:p134-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-2">
+<p>Wilson, 2ége Veda, Introduction, pp. xxx.-xxxi.&#160;<a class="footnote-backref" href="#fnref:p134-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p135-1">
+<p>Vedic Mythology, p. 59.&#160;<a class="footnote-backref" href="#fnref:p135-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p135-2">
+<p>[bid., pp. 66.&#160;<a class="footnote-backref" href="#fnref:p135-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-1">
+<p>Plate IX. represents the constellations above the horizon, but invisible at noon at the midsummer solstice. Ut therefore represents those above the horizon, aad wisible at midwtnter midnight.&#160;<a class="footnote-backref" href="#fnref:p142-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-1">
+<p>Macclonell, Vedic Afvthology, p. 113.&#160;<a class="footnote-backref" href="#fnref:p148-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-2">
+<p>Lbid.&#160;<a class="footnote-backref" href="#fnref:p148-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-1">
+<p>glorious constellations in that part of the sky.&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-2">
+<p>Lunar dates are variable. The full moon xearest to the summer solstice might have been observed somewhat to the east or the west of its position in the diagram, but always in the constellation Aquarius.&#160;<a class="footnote-backref" href="#fnref:p150-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-1">
+<p>Wilson, Rig Veda, Introduction, vol. i. Pp. xxvii.-xxviii,&#160;<a class="footnote-backref" href="#fnref:p152-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-1">
+<p>Wilson, Rig Veda, Introduction, vol. i. p. xxx.&#160;<a class="footnote-backref" href="#fnref:p154-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-1">
+<p>Macdonell, Vedic Mythology, p. 88.&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-1">
+<p>The position of the sun at the winter solstice 3,000 B.C, was identical with that represented at Plate XI. as the position of the full moon at the summer solstice.&#160;<a class="footnote-backref" href="#fnref:p156-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-1">
+<p>Chaitra is the month which begins, as closely as a luni-solar month may, at the sun’s arrival at the initial point of the Hindu Zodiac—the beginning of Aswini.&#160;<a class="footnote-backref" href="#fnref:p161-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-2">
+<p>Taittiriya Sanhita, vii. 4. 8.&#160;<a class="footnote-backref" href="#fnref:p161-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-3">
+<p>Atp. 48 he quotes authorities in favour of the EkAshtaka (day) in this passage meaning the 8th day of the dark half of Magha.&#160;<a class="footnote-backref" href="#fnref:p161-3" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-1">
+<p>At present the month Chaitra in most parts of India is the first month of the Hindu year. The beginning of the year is measured by the return of the sun to the same point in the Zodiac : at present the beginning of the Lunar Mansion Aswinf. (See Indian Calendar, p. 45.)&#160;<a class="footnote-backref" href="#fnref:p163-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-1">
+<p>Macdonell, Vedic Mythology, p. 49.&#160;<a class="footnote-backref" href="#fnref:p165-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-1">
+<p>If the Hindu year were now counted from the new moon following instead of that preceding the sun’s arrival at the initial point of the Zodiac, owing to the precession of the equinoxes, the year would begin at earliest twenty-one days after the spring equinox. Since 3,000 B.C. the seasons have advanced by more than two months, as regards their position amongst the stars.&#160;<a class="footnote-backref" href="#fnref:p173-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-1">
+<p>The winter ‘solstice now coincides very closely with the sun’s entry into Sagittarius. It precedes the sun’s entry into Aries by almost a third of the whole circle of the ecliptic.&#160;<a class="footnote-backref" href="#fnref:p176-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-median-calendar-and-the-constellation-taurus.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. THE MEDIAN CALENDAR AND THE CONSTELLATION TAURUS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. THE MEDIAN CALENDAR AND THE CONSTELLATION TAURUS
+</div>
+</div>
+</a>
+<a href="notes-ahura-mazda-etc.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. NOTES. AHURA MAZDA, ETC.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. NOTES. AHURA MAZDA, ETC.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
