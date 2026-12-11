@@ -1,0 +1,857 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-241918-text/theories-of-poetry.html">
+<link rel="prev" href="lyric-and-gnomic-verse.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. THEORIES OF POETRY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-theories-of-poetry" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. THEORIES OF POETRY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Classical Sanskrit Literature (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-heritage-of-india-series.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE HERITAGE OF INDIA SERIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-predecessors-of-kalidasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE PREDECESSORS OF KALIDASA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kalidasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. KALIDASA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="post-kalidasan-epic.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. POST-KALIDASAN EPIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="historical-kavya.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. HISTORICAL KAVYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prose-romance-and-the-campu.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PROSE ROMANCE AND THE CAMPU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-popular-tale.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE POPULAR TALE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-didactic-fable.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE DIDACTIC FABLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lyric-and-gnomic-verse.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LYRIC AND GNOMIC VERSE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. THEORIES OF POETRY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="theories-of-poetry.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. THEORIES OF POETRY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-theories-of-poetry" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 THEORIES OF POETRY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-theories-of-poetry" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 THEORIES OF POETRY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-theories-of-poetry">Chapter 9: THEORIES OF POETRY<a class="headerlink" href="#chapter-9-theories-of-poetry" title="Permanent link">&para;</a></h1>
+<h2 id="91-theories-of-poetry">9.1 THEORIES OF POETRY<a class="headerlink" href="#91-theories-of-poetry" title="Permanent link">&para;</a></h2>
+<p>(udaratva) in the sense of the expression of some high merit, or the use of poetic phrases such as a bracelet of gold; grace or beauty (kantz), and metaphorical expressions (samadhz). The last is said to be the whole of poetry. Natural genius, much study, and constant practice are the requisites for the highest art; but, if the first be absent, much may be done by the other two. These topics are followed in Books IT and III of the A@vyddarsa by an elaborate discussion of ‘the figures of sense and of sound, but there is no attempt to define figures beyond assigning to them the function of beautifying a poem. The question of sentiment seems’ thus neglected, but this is not wholly the case; the quality of sweetness is described as the permanence of sentiment in subject and expression, and certain figures are said to convey sentiment.</p>
+<p>Of historical interest is the treatment of the Gauda style by Dandin, for it marks a definite advance over the Wafya- §astra; the chief characteristics assigned to it are the, use of long compounds even in verse, love of alliteration,” readiness to admit harsh effects and intermingling of different classes of sounds, etymologising, bombast, and exaggeration. The doctrine of Dandin is carried out to a more complete result in Vamane, who doubtless lived under Jayapida of Kashmir. Style (rt/#) becomes the soul of poetry, that is, the element which distinguishes it from) such a lifeless thing as a philosophical treatise.) Style, again, is diction distinguished by the qualities, and is of three kinds: Vaidarbha which has all, Gaudiya which has strength and Wweaaty, and Pafhcala which has sweetness and gentleness. The qualities thus are made the causes<sup id="fnref:p133-1"><a class="footnote-ref" href="#fn:p133-1">1</a></sup> /charm (so64@) in a poem, a function ascribed by andin to the figures, and the latter are reduced to the function of heightening the qualities. A further change of importance is the finding of a new place for the expression of sentiment in the qualities; it is included under the elements of beauty, whereas Dandin found place for it under Sweetness and the figures Preyas, Rasavat, and Urjasvin. Again, Dandin incindes as a figure Bhavika, which is the poetic expression of any idea without the use of metaphorical terms (vakrokiz), and Vamana sensibly resolves this into the appropriate qualities. These he Classifies as qualities of sound and sense, and in this he is ‘undoubtedly pedantic, as he has to make unconvincing distinctions in order to have two sets each of ten qualities. An important step towards simplification was made in the doctrine of styles by Udbhata, when under the name of Vrtti, manners, he distinguished the elegant (wpandgarika), the ordinary (gramtya), and the harsh (parnsa), the distinctions being based on the sound effects only, thus ignoring other forms of qualities. Hence we have in Mammata’ the adoption of a threefold enumeration of qualities based only on sound effects as reflecting conditions of consciousness; all the other seyen of Vamana’s list are reduced to these three-sweetness, strength, and clearness, Sweetness arises from the use of nasals with the unaspirated mutes correspond - ing (save in the case of the lingual), y and #2 with short vowels, no compounds or short compounds; strength from the use of linguals, compounds of the same letter or of a letter and its aspirated form, r compounded, ¢ and 5, and ‘long compounds; clearness is when the mere sound suggests the sense. The qualities of sense are thua ignored,</p>
+<p>Bhamaha supplies us with a different conception of the e6sence of poetry, in that he lays stress on the element of<sup id="fnref:p134-1"><a class="footnote-ref" href="#fn:p134-1">2</a></sup> yperbole (atéSayokiz) lies at the bottom of all poetic expression. The distinction of quality and figure is obscured in him as in Dandin; he also has the figure Bhavika, which is a really striking presentation of an object through the exercise of the imagination. We have here the pregnant idea of a figure as resting on poetic vision, but the necessity of sentiment in a poem is not admitted. Neither Udbhata* nor Pratiharenduraja, who commented on him (a.p. 950), ° made any noteworthy advance on him. An important, if not entirely new, doctrine, however, was expounded about a.p. 820 by the Dhvanikara, whose 120 Karikas have come down to us with the Aloka of “Anandavardhana)written perhaps forty years later, and the further exposition of the philosopher Abhinavagupta (a.p. 1000). this doctrine, while not-without rivals, by its adoption by Mammata attained the premier position in Indian poetics; its otigin in close connection with grammatical studies is proved by the singular term Dhvani, tone, used to describe it. Lhe, grammarians, as opposed to the philosophers in general, assumed the existence of an ideal entity, Sphota, which was revealed by the uttering of the sound of a word, bringing to the mind the sense of the term.” Similarly, in a poem what is expressed brings up something unexpressed, and of much greater importance in true poetry, which then may be styled Tone. ‘The basis of the doctrine can be seen in the doctrine of the meaning of words, which was the object both of grammatical and philosophical study. The primary meaning of a word was obviously to convey a direct sense, but also obviously many terms in ordinary usage were metaphorical (/a¢sauiha), as in the phrase, ‘The tribunal is glad,’ where the people composing it are meant} or‘ A herdsmen’s station on the Ganges,’ which must denote</p>
+<p>) His apparent reference to sentiment (vi, 17) is explained away by Sovanl, thendor har Comm. Voi., p.301.. Ed. Bombay Sanskrit and Yeas. fekad "Topi and Alomism, p 163, a, 4; Jacobi, rit , No, 72. ' Z.).ALG,, Wi, 290; Liebich, 7.D.ALG., lxxvii, 208 f.;, Abo, deststheitl Windise&amp;, pp. 88. ‘The text is ed. Advyamdla, No, 25, Wh, No vortain renault as to the sotborehlp has been attalued ; of. A. San: Karan, Zhird Conterence, pp. 85 f.</p>
+<p>the Ganges’ bank. But such terms have no special grace for poetry; those appeat only which are chosen by the genius of the poet for his purpose (Jrayojana),and, if we investigate why phrases are chosen, as when wine is called the milk of the aged, we see that the poet thus intends, without actually expressing it, to bring to our minds the invaluable qualities of milk. Thesame power of suggestion (zyaiijana) is possible in the case of words which, without being metaphorical, have double senses, and of whole sentences or works. The theory, therefore, holds that the ; power of suggestion or Dhvani is the soul of a poem, and not . as did Vamana the style. It transferred, it may be said, the importance of a poem to the suggested matter or content, “not to the expressed content, which is regarded as of inferior value to the unexpressed. We must draw a distinction between esthetic pleasure and ordinary feeling. A man feels pleasure in thé ordinary sense if one says to him, ‘I shall give you a valuable gift,’ but that is not the feeling which is excited by true poetry. That is something supernormal (¢/avkike), an wsthetic pleasure (camatkdra), which we understand, because we actually experience it and are conscious of it, but which cannot be explained in any other terms. The pleasure is comparable to the appreciation of unity with the absolute attained in meditation by the adept; it is something which comes to the man of taste (sahrdaya), and if a man has not taste—as a result of misdeeds in a former birth—he cannot experience the feeling.</p>
+<p>What is suggested only, and not expressed, may be a thought or subiect matter (vesfw), or a figure (a/em- Ara), ot normally a sentiment (rasa). The importance of sentiment is now fully appreciated, and the mode in which poetry or a drama affects the reader or spectator can now be better understood. The appreciation of sentiment cannot come by any process of inference; it is possible only because a man has in the past had experiences, e.g, of love, which have left residues in tHe shape of impressions in his soul. When he comes under the influence of the factors which excite these emotions and their consequences, expressed in poetry or on the stage, he 5, Cag not regard them as external, as proper to the hero o @ work, nor as personal to himself; he appreciates them as universal, and he shares in them in this manner, enjoying a strange pleasure, even when the emotions of the hero in the work are painful.) The form given to the conception is sometimes obscure and difficult, but the attempt to express the essential character of the pleasure of poetry is daring and by no means ineffective. ( A threefold division of poetry is laid down. The first class is that in which the suggested sense is superior to the expressed content of the work; the second that in which, while suggestion is present, the expressed content is superior to that suggested, and suggestion is thus only a secondary element ( gunibhutavyangya) in the poem ; thirdly we have ‘ picture (cztra)’ poems, which have no element of suggestion at all, a concession made obviously to popular opinion, which gave the title of postry to works which relied on the expressed meaning only? The first class was variously sub-divided; the suggestion may rest on the figurative sense (laksana) of words, or on the literal sense, and in the latter case~we have a distinction between the cases where the effect of suggestion is immediate, as in a drama, or where the procedure which leads up to the suggestion is discernible. The further sub-divisions are unimportant, but it is to be noted that, in cases where the suggestion 4 immediate and it falls abort of the expressed; sense in beauty, we have the figures of speech known as Rasavat, Preyas, Urjasvin, and so on,’ and the poem belongs to the second class in which the suggested meaning is inferior to the expressed,</p>
+<p>The relation of the qualities and the figurta is now said to be that the qualities support the suggested content thich is the soul of the poem, while the figures perform a similar function for the body of the poem, since they adorn either the séuse or the sound. * It is clear on this view that there is an essential distinction between the qualities and the figures, which cannot be equated in any way. In the detailed discussion of style there are hwily remarks of<sup id="fnref:p137-1"><a class="footnote-ref" href="#fn:p137-1">3</a></sup></p>
+<p>est; qualities are reduced to three—sweetness, strength, and clearness—and an effort is made to lay down the principles on which compounds should be used. Where sentiment is to be suggested, it is necessary to be specially careful in the use of language. It is absurd to use long compounds in the drama, and, while such compounds befit the Akhyayika, they are out of place there in cases where pathos and sorrow in love are to be suggested, and in the Katha greater moderation in compounds is appropriate. An effort to simplify the theory of Tone is found in Abhinavagupta, where the matter suggested is reduced to sentiment alone, to the exclusion of figures or thought; that these can be suggested is true, but in the long run they rest on the suggestion of sentiment.’ So in’ Mammata’s Kauyaprakasa” we find the qualities and the figures related to the sentiment only, the frst as supporting it, the latter as embellishing the sense and sound, which make up the body of which sentiment is the soul. But this view, which .is also accepted by the author of the Sahityadar pana, Vi§vandtha, in the fourteenth century, did not prevail, “The great systematiser, J agannatha, in his Rasagangadhara, in the seventeenth century, insists that we must admit the existence of poetry where a figure or a thought alone is suggested, and the question of sentiment does not arise; poets have produced works in which the play, for example, of children or of apes is described, and in which it is idle to seek to find sentiment suggested, except on the same principle that any statement of fact may be regarded indirectly as producing sentiment. wHe falls back, then, on the definition of poetry as sound expressive of a delightful subject matter.» He also keeps the third class of poetry where suggestion is absent, and sub-&lt;iivides it as dependent on sense or on sound, making four great divisions in all.</p>
+<p>The doctrine of Tone, however, by no means secured tiniversal assent. About a.m. 900, Bhatta Nayaka’ developed a different theory in special conhection with the<sup id="fnref:p138-1"><a class="footnote-ref" href="#fn:p138-1">4</a></sup><sup id="fnref:p138-2"><a class="footnote-ref" href="#fn:p138-2">5</a></sup><sup id="fnref:p138-3"><a class="footnote-ref" href="#fn:p138-3">6</a></sup></p>
+<p>a and the nature of sentiment. He denied that ‘could either be perceived or produced or revealed, and instead insisted that three factors co-operated; the first is the expression in words (aéhidha@), the second the power of generalising and making real to others which lies ina poem (bhdvakatva), and the third the power of the spectator or reader to enjoy (é/ojakaiva). For him the real essence of a poem lies as for the Vaf/yasdstva in the sentiment. On the other hand, Kuntaka or Kuntala before A.p. 1050 revived the doctrine of Bhamaha, which makes the essence of poetry depend on the poet’s skill in speech; the Vakroktijivita evidently attained classical rank as the detailed expression of this view. Mahiman Bhafta, on the other hand, developed, following the doctrine of the earlier Sankuka, the principle that inference was sufficient explanation of the enjoyment of poetry, a subject which he treated at length in the V yaktiviveka,* refuting the views of Kuntaka no less than those of the Dhvani school, and being refuted energetically in return by Mammata, whose AG@vyaprakasa was written in conjunction with Allata about a.p. 1100, by Vidyadhara in his Zkéva/z* (A.D. 1300), by Visvanatha in the Sahityadarpéna, and by Vidyanatha, in his Praidparudrayasebhisana’ (A.D. 1300). ¢Other writers remained on the basis of the sentiment théory of the N@tyasésive, as do Rudrata in his Kavyalamkara,* written before 900 A.D., Rajasekhara in his Aa@vyamimamsa, written about A.D. 900, and Bhojadeva in the Sarasvatikanthabharana,® which was written for him in the first half of the eleventh century. Hemacandra’s A@vyanusasana’ with his comment on it, the Alamkiracadamani,is a mere compilation which uses Mammata, but shows no personal attitude of consequence. The sentiment theory prevails in Rudra Bhatta's S7agdra-<sup id="fnref:p139-1"><a class="footnote-ref" href="#fn:p139-1">7</a></sup><sup id="fnref:p139-2"><a class="footnote-ref" href="#fn:p139-2">8</a></sup><sup id="fnref:p139-3"><a class="footnote-ref" href="#fn:p139-3">9</a></sup><sup id="fnref:p139-4"><a class="footnote-ref" href="#fn:p139-4">10</a></sup><sup id="fnref:p139-5"><a class="footnote-ref" href="#fn:p139-5">11</a></sup> léka,* probably in the eleventh century, in the famous asarapa® of Dhanathjaya and the Avaloka of Dhanika, which deal with the drama, and date from the last quarter of the tenth century, and in the Rasamafijar? and the Rasatarangini of Bhanudatta, before a.p, 1400,. Throughout the literature the importance of figures, especially, as the time passes, of those of sense, is recognised, and elaborate efforts are made more precisely to define the various figures. For a really systematic treatment, however, we must go to Ruyyaka of Kashmir, who, in addition to commenting on the Kauyaprakasa of Mammata and Allata in the Kavyaprakasasamketa, wrote 4 number of other works, of which the chief is the Alamkarasarvasva,® a treatise which was not seriously challenged until the appearance of the Rasagangadhara’ of Jagannatha. One chief merit lies in his application to the matter of the s@ientific form of exposition and examination, which is found applied to the general question of poetics in the Dhvanydloka of Anandavardhana, and the effort scientifically to classify and explain the bases of the figures. According to the Kashmirian tradition, preserved in the commentary of Jayaratha, written in the early part of the thirteenth century, less than a hundred years after the work, both the rules and the Vrtti on them are by Ruyyake; in the southern tradition, preserved in the comment of Samudrabandhu, the Vrtti is by Mankhuka or Mankhaka, the poet and pupil of Ruyyaka. We need not disregard the tradition, which dates before A.p. 1300, or take it too literally; what is meant is doubtless that Mankhaka aided his teacher in the production of the work. * Compared with it little value attaches to such texts as the l’dgbhafalamkéra® of Vagbhata, son of Soma, who wrote under Jayasiriha of Anhilvad (a.p. 1093-1143), or the Candriloka® of<sup id="fnref:p140-1"><a class="footnote-ref" href="#fn:p140-1">12</a></sup><sup id="fnref:p140-2"><a class="footnote-ref" href="#fn:p140-2">13</a></sup><sup id="fnref:p140-3"><a class="footnote-ref" href="#fn:p140-3">14</a></sup><sup id="fnref:p140-4"><a class="footnote-ref" href="#fn:p140-4">15</a></sup><sup id="fnref:p140-5"><a class="footnote-ref" href="#fn:p140-5">16</a></sup><sup id="fnref:p140-6"><a class="footnote-ref" href="#fn:p140-6">17</a></sup></p>
+<p>.famatist and logician Jayadeva (c. A.p. 1200), whic</p>
+<p>S&#36; not seem to make use of Ruyyaka’s work. In Ruyyaka we find a general defence of the views of the Dhvani school on poetry and, what is more important, a clear perception of the nature of poetic figures.'( This is charm (viechztti), which essentially distinguishes ordinary works, such as treatises on logic, from poetry.» There is, for instance, the figure, doubt; it is quite distinct from the mere problem, ‘Is this a post or a man?’ which is doubt arising from the circumstances ; to be a figure it must be a doubt raised by the imagination (fratibha) of the poet. This criterion is rigidly applied by Jagannatha, who ‘condemns certain alleged figures, because they haye no charm at all. To define charm is obviously impossible; the Vatyasésira® contains an illustration of it by comparing it with the elegant wearing of garlands, clothes, ornaments, and pigments, and nothing better is made of it later. The inspiration of the poet is recognised equally as incapable of precise definition. 1t was an old idea, for we have it in the Buddhist scriptures in the sense of the power of composition of impromptu verses, and we meet the very curious discrimination of poets as those by reflection, those by, study, those by subject matter, and those by inspiration.” The theorists from the first are singularly emphatic in the recognition of the necessity of inspiration to make a poefy They recognise the value of study and practice, but they know that without the former qualification neither of the other two requisites can effect the desired end.) Abhinavagupta describes it as the capacity to create something new, and gives as its characteristics the ability to produce sentiment, clearness, beauty, and poetry. { Phe demand for constant practice takes on diverse shapes; Hemacandra)* for instance, gives an ascending series of four forms in which imitation may be carried out as an exercise in improvement of poetic skill, and he even allows the use<sup id="fnref:p141-1"><a class="footnote-ref" href="#fn:p141-1">18</a></sup><sup id="fnref:p141-2"><a class="footnote-ref" href="#fn:p141-2">19</a></sup> id, while by the passage of time an ordinary theft may be blotted out, that of poetry passes to the next generation, We have here a sign of the elaborate cultivation of the poetic art, which is seen in the constant effort of the poets to put old ideas in slightly varied shape. Poetry was ruled by convention (samgatz), anda large number of ideas’ are commonplaces which appear naturally everywhere; fame is white and so is laughter; the darkness can be grasped; the evil man is two-tongued like the serpent, and there is poison on his lips; the blue lotus opens to the rays of the sun, and bemoans its setting ; the nails of kings are polished on the jewels of the coronets of subject princes; the Asoka is without flower or fruit, and is made to blossom by the touch of a maiden’s foot; the Cataka bird is so proud that it will drink only the water of the cloud; fate severs the Cakravaka birds during the night, which they spend in sorrowful cries; the moon is the beloved of the Cakora which imbibes its rays as a lover drinks in with his eyes the radiance of his beloved’s countenance, and so on. In the hands of third-rate poets, such as Vidyadhara and Vidyanatha, in the illustrations they supply to their works on poetics, the whole thing is banal and tedious, but the theorists never forgot that genius was necessary for the highest poetry, as they show by the extraordinary fondness they show for citing Kalidasa, and the premier rank they assign to him.</p>
+<p>The aims of a poet are normally given as fame and pleasure, but Bhamaha already includes the full four ends of man—profit, pleasure, virtue, and release, The attaintent of wealth, social accomplishment, escape from ill, and instruction are also given as ends, though both Vagbhata and Hemacandra observe that some of these aims can be attained by other means, and therefore are not peculiar to poetry. The poets are very distinctly conscious that they win not merely renown for themselves, but also for their patrons, The sentiment of Dandin’ is admirably expressed by an unknown writer in the Subsagi/avali 2°<sup id="fnref:p142-1"><a class="footnote-ref" href="#fn:p142-1">20</a></sup> ] Were now are the hundreds of loads of gold, where the troop fag elephants, which the might of Harsa bestowed on the merit of Bana? But the glory conferred on him by Bana’s flow of speech will, I ween, fade not even when the seen passes away. If, however, the poets looked to kings as their most generous patrons in return for a friendship far more precious than anything else, they expected appreciation from the man of taste (vaszka) or of heart (sefrdaya), - one who by the possession of a sympathetic nature, as the result of study in this and former births, can appreciate + true poetry and make it his own. A true poem’ stirs the ») heart like wine, makes the head shake, the cheeks redden, ‘s fills the eyes with tears, and stays the voice as it fain would recite its beauties. .The poet himself as creator “ of his work does not enjoy its perfection; it is only when he becomes a spectator that he can feel its loveliness, just as the actor appreciates the drama. in which he acts only in so far as he places himself in the position of one of the audience, To attain this perfection of appreciation, this ability to appropriate a poem, is not always possible, even with much study, for it may be that evil deeds done in former births will prevent the enlightenment arising, just as the appreciation of the divinity may not be attained” by men whose souls are not purified from evil. } ae</p>
+<p>Such a discriminating audience demands, of iyartial like the Roman audiences of whom Juvenal and tana tell us, something elaborate; it disdains plain ,” i oe : te. If we must have an exquisite morsel to tickle the pale have such a verse as on the lotus laf,</p>
+<p>Behold, the crane rests yonder motionless and stil’ even as (he conch shell on a tray of emerald, as I meaning it conveys; it is valued only because of the hiddep. lover who is near by a maiden thus indicates indirectly towe are thus compelled the safe spot for an assignation: , satisfy such connoisseurs, to seek strained effects in ordet,6 to the fresh shaved chin to compare an orange for i§ ransack mythology, grammar, of a drunken Hun,” an</p>
+<p>163. 2 Sdhityadar pana, 28. wv 1 Subhasitavals ® Thid., 622.</p>
+<p>all the sciences to obtain new and striking, if often tasteless and absurd, similes te lend freshness to worn-out themes. The grotesqueness of much of Sanskrit poetry . Owes its existence to the constant effort thus to diversify. At the same time, the exaggeration which so often marks learned verse, as in the case of Lucan, is nearly always present, aimed at in the effort to revive the weared sentiment of wonder and admiration. Moreover, as we have seen, a conventional language is demanded which exacts from every poet the conception of the mountain rocks dripping with the juice of rutting elephants, and of the animal with two r’s (464ramara), the bee, kissing the flowers and drunk with the honey, which it extracts from them. To possess an almost unending supply of such tags was essential for poets who often might be expected to take part in a contest of composing stanzas extempore in the presence of their patrons; such a poet (G@sukavi, Sighrakavi) was an ornament of a Court,’ and such works as the Bhojaprabandha® of Ballalasena and the Prabandhacintamani® of Merntuniga show how popular the amusement was. Even the Kaémasiira of Vatsyayana already ranks the art of \~making up stanzas, given a line (ka@vyasamasyaparana), mmong the sixty-four accomplishments to be learned by<sup id="fnref:p144-1"><a class="footnote-ref" href="#fn:p144-1">21</a></sup><sup id="fnref:p144-2"><a class="footnote-ref" href="#fn:p144-2">22</a></sup></p>
+<p>Andhaka, legend of, 57 ABDALLAH ibn al Mugaffa‘,</p>
+<p>Anthologies, 125-27</p>
+<p>112</p>
+<p>Antonius Diogenes, 85 Abhidba, denotation, 139</p>
+<p>Antyanuprasa, 59 Abhinanda, 100</p>
+<p>Anubhava, consequences, 130 Abhinavagupta, 135, 138, 141</p>
+<p>Anwari Suhaili, 113 Abhiras, 132</p>
+<p>Anyoktimukialata, 116 Aborigines, influence on langu-</p>
+<p>Anyoktifataka, 116 age, 10</p>
+<p>Aorist, 18, 19, 20, 24, 53, 94, 109 Accent, logs of Vedic, 20</p>
+<p>ApabhrarhSa, 20, 21, 121, 192 Adbhuta, sentiment of wonder,</p>
+<p>ApaSabda, 13 130</p>
+<p>Appayya Diksita, 140 n. 6 Atneid, 46.</p>
+<p>Appreciation of poetry, 143 ZEsthetic pleasure, 136</p>
+<p>Aranyakas, language of, 8 Acniyarman, 44</p>
+<p>Ardha-Magadhi, 10 Ahavamalla, 65, 66</p>
+<p>Arikesarin Il, 86 Aihole inscription, 51</p>
+<p>Aristocratic character of Sanskrit Aims of the poet, 142, 143 literature, 16, 143 Aitareya Brakmana, 9, 108, 123</p>
+<p>Arjuna, 51-53 Aja, story of, 23, 41, 42</p>
+<p>Arthalatokaras, figures of sound, Ajakrpaniya, 14 zekhyana, of narrative, 88</p>
+<p>25, 47</p>
+<p>Arthantaranyasa, a figure, 48 Akhyaylka, 62, 72, 73, 77,78, 104,</p>
+<p>Arthasastra, 103, 104, 124</p>
+<p>Arthavyakti, simplicity of style,</p>
+<p>26, 133</p>
+<p>Artifelality of Sanskrit poetry? Alamkara, work, 77</p>
+<p>16, 144 Alathkaras, figures, 46, 141, 142</p>
+<p>Arya metre, 22 e Alastkaraciidamani, 130</p>
+<p>Arydsaptasall, 116 ‘ Alamkdrasarvasva, 140</p>
+<p>Arya Siim, 101 Alaukika, form of pleasure, 136</p>
+<p>Arvavarta, 13 Ro ot am poetic style, 53, 55,</p>
+<p>Agoka, king, 10, 11, 66</p>
+<p>Agoka, tree, 33, 142 * Allahabad PraSasti, 27, 28</p>
+<p>Assonance, S¢¢ Alliteration and Allata, 139, 140</p>
+<p>Paronomasia Alliteration, 25, 27, 54, 50, 66, 76,</p>
+<p>Aéukavi, improviser, 144</p>
+<p>Asvaghoge, 13, 14, 18, 16, 18, 20,</p>
+<p>78, 70, 83, 86 Aloka, 140</p>
+<p>39-85, 28, 31, 75, 101 Amaru, Amariika, 116-18</p>
+<p>Atharcvaveda, 29 nanda, 24</p>
+<p>Atigayorti, 135 nandavardhana, 39, 73 a. 1.</p>
+<p>Aucityavicaracarcd, 26</p>
+<p>116, 135, 140 1</p>
+<p>Black Vajurveda, 8 —skrit literature, 10, 41 n, 1</p>
+<p>Brahmanas, language of, 8, 9, 16 Avadanasataka, 59, 100</p>
+<p>Brahmanical revival, 46, 105 Avaloka, 140</p>
+<p>Brahmins, speech of, 13; satire Avantisundarikatha, 71n.2 on, 107, 108 Avantivarman, 56</p>
+<p>Brhaspati, King, 56</p>
+<p>Brhathkatha, 64, 73, 81, 84, 85, BA2sYLoNixa, 85</p>
+<p>91-110</p>
+<p>Ballalasena, 144</p>
+<p>Brhathathamaiijart , 89-91 Bana, 16, 19, 27, 58, 64, 70, 76-</p>
+<p>Srhatkathasaritségara, 91 80, 87, 90, 120</p>
+<p>Brhatkathaslokasarngraha, 29 BarzGe, 112</p>
+<p>89, 91, 94, 95 Bauddhasangatyalankara, 77</p>
+<p>Biid, 112 Beauty, of style, 26, 133 Bhimaha, 16, 71, 130, 131, 134,</p>
+<p>Budhasyamin, 91, 94, 95, 100</p>
+<p>Buddha, language of the, 10 135, 139, 142</p>
+<p>Buddhacarita, 22, 24, 25 Bhiinudatta, 140</p>
+<p>Buddhist influences, 96, 102, 103, Bharata epic, 14</p>
+<p>105, 107, 119, 120 ; classification Sharatamahijarz, 57 of poets, 141 Bharatiya Natyasasira, va ee Bf 21, 50, 129, 130, 133, 139, 141</p>
+<p>CAKORA, 142 Bharavi, 18, 25, 51-53, 54, 56, 58,</p>
+<p>Cakravaka, 142 110 n. 3 avartin, motif, 92 Bhetrbarl, 53, 109, 118, 119, 124,</p>
+<p>Camatkara, esthetic pleasure, 131</p>
+<p>136 Bhasa, iv, v, 13, 14, 21, 31, 37, 64,</p>
+<p>Campii, 86-88, 131 71, 87, 90, 94 n. 2, 129</p>
+<p>Canakya, 104 Bhasa, 9, 10, 11, 17</p>
+<p>Canakya Nitisastra, 123 Bh&amp;skara, 30</p>
+<p>CandiSataka, 120 n, 1 Bhatta Nayaka, 134 n. 1, 139 Bhattara oc ly 64, 70</p>
+<p>Candragupta, Maurya, 123</p>
+<p>Candragupta I, 27 Bhatti-kdvya, 18, 53, 58,71, 131</p>
+<p>Candragupta II, 28, 32, 45 hauma, 18</p>
+<p>Candréloka, 140, 141 Bhavabhbiati, 56</p>
+<p>Candrapida, 80, 81 Bhavakatva, power to generalise,</p>
+<p>Caraka, 16 139</p>
+<p>Cairucarya, 125 Bhavika, igure, 134, 135</p>
+<p>Carudatia, 71, 93 Bhuyfinaka, sentiment of fear, 130</p>
+<p>Cataka, 142 Bhima, 18</p>
+<p>Caxrapaficésixa, 6A, 120 Bhimaratha, Story of, 14</p>
+<p>Chandahsttra, Bhoja, Bhojadeva, 16, 87, 120</p>
+<p>Chandogva Upanisad, 102 n. 2, 126, 139</p>
+<p>ChandonuSdsana, 59 Bhoja, of Kashmir, 68</p>
+<p>Chandoviciti, 71 Bhojakatyva, power to enjoy, 139</p>
+<p>Character drawing, 41, 67, 82, 83, PBhojaprabandha, 144 Ghigana Bhatta, 79, 84</p>
+<p>Characteristics of Sanskrit poetry, Bibhatsa, sentiment of disgust,</p>
+<p>128 130</p>
+<p>Charm, 134 pe ee a, 16, 26, 64-6, 67, 119 n,1,</p>
+<p>Cippata Jayapida, 120</p>
+<p>Citra, kind of poetry, 137 eee influence on Sanskrit, arness, of style, 26, 133, 134 Cloud as messenger, 34, 35</p>
+<p>Doyisrayakauvya, 69 Comic sentiment, 130 Compounds, 18, 19, 25, 26, 27, 37,</p>
+<p>FASTERN Style, see Gauda 56, 73 n. 1, 76, 78, 79, 83, 86,</p>
+<p>Ekdvali, 139 / 109, 122, 138</p>
+<p>Elevation of style, 26, 133 Conventional language in poetry,</p>
+<p>Emotion, suggestion of, 35, 40, 45, 142, 144 Court epic, in Kalidasa, 36-45;</p>
+<p>116, 117 ; ard see Sentiment</p>
+<p>Epic, language of, 7, 8, 11,12; after Kalidasa, 49-60 influence on Kavya, 17 Culture, 30, 143, 144</p>
+<p>Equivoke, see Paronomasia</p>
+<p>Erotic descriptions, 55, 75. DASSEN AVARTANATHA, 36</p>
+<p>Etymologising, in style, 78, 133</p>
+<p>Damanaka, 106, 112</p>
+<p>Euphues,79 Pets Damayantikatha, 85</p>
+<p>Evenness, in style, 133 Damodaragupta, 124 Dandin, 19, 26, 49, 50, §1, 59, 70sane in style, 50, 78, 133, 77, 90, 94, 100, 130-33, 135, 143 Dasakumaracarita, 20, 73,80</p>
+<p>FABLES, 102-13 DaSaratha, 43</p>
+<p>Fate, 68, 128 Dasariipa, 140</p>
+<p>Fear, sentiment of, 130 Dattaka Sarvasraya, 54</p>
+<p>Figures, 26, 47, 48, 53, 68, 69, 76, Description, 23, 27, 34, 35, 38, 49,</p>
+<p>78, 134, 137, 138, 141, 142 51, 52, 54, 57, 58, 60, 65, 78, 82,</p>
+<p>Flying. machines, 96 ai 95, 117, 118, 119</p>
+<p>Foreign influence on Sanskrit, 20 Destiny, 128</p>
+<p>Foreign translations of the Deterioration of language, 18</p>
+<p>Paficatantra, 113 Dhanarnjaya, 140 Dhanathjaya, author of a Ragha-</p>
+<p>G42 VYACINTAMANY, 84 vapandaviya, 56n. 1</p>
+<p>Ganapatha, 19 Dhanapala, 84</p>
+<p>Gandistotragatha, 25 Dhanika, 140</p>
+<p>Gatha language, 11 Dharmakirti, 77</p>
+<p>Gauda style, 49, 50, 78, 133, 134, Dharmasarnibhudaya 70,87 2.1</p>
+<p>Gatdavaha, 55, 56, 65 Dhavalacandra, 111</p>
+<p>Genius, necessary in poet, 133, 141 Dhoyi, Dhoyika, 36, 120</p>
+<p>Gentleness, of style, 133 Dhvani, theery of suggestion,</p>
+<p>Ghatakarpara, 114 135-40</p>
+<p>Girnar Pradasti, of Rudradaman, Dhyanikara, 135-37</p>
+<p>25, 26, 72 Dhvanyatoka, 140</p>
+<p>Gitagovinda, 120-23 Dialects, absence of, fn Sanukrit,17</p>
+<p>Gnomic verse, 123-28 Didactic fable, 102-13</p>
+<p>Gomukha, 93.“ Didda, 67</p>
+<p>Govardhana, 116, 120 Dignaga, 32, 48</p>
+<p>Govinda, 19 Dinara, 105</p>
+<p>Grammatical irregularities, 17-19, Dipaka, figure, 130</p>
+<p>25, 76, 108 Demi, A. F., 113</p>
+<p>Grimya, manner, 134 Doga, defect, 130 "</p>
+<p>Greek astrology, 20, 31 n. 1, 64; Double entendre, see Slega elegy, 35; bisteriugraphy, 67; Drama, 13, 14 nfluence on Sanskrit romance,</p>
+<p>Jain authors, 16, 36, 84, 86, 87, 98, 84-86 ; words in Sanskrit, 20</p>
+<p>100, 111, 112 Guna, quality, 26, 130, 133, 134,</p>
+<p>Jain Prakrit, 10 137, 138</p>
+<p>Jambavativijaya, 126 Gunadhya, 81, 90, 91-98, 100, 110</p>
+<p>Jambhaladatta, 98 n. I Gunibhiitavyangya, kind of poe-</p>
+<p>Janaki harana, 31, 53, 54 try, 137</p>
+<p>Jatakamalé, 88 n. 2, 101</p>
+<p>Jatakas, style of, 87, 102, 108 HA“4, 15, 50, 114-16; and see</p>
+<p>Jayaccandra, of Kanauj, 58</p>
+<p>Satavahana</p>
+<p>Jayadeva, lyric poet, 120-23 Halayudha, 18, 56, 127</p>
+<p>Jayadeva, dramatist, 141 Haravijaya, 56</p>
+<p>Jayapida, 124, 131, 133 Haricandra, 64, 70, 87</p>
+<p>Jayaratha, 140 Harisena, 27, 28,72, 88 n. 1</p>
+<p>Jayasithha, of Anhilvad, 140 levee Harsadeva, 16, 63, 131,</p>
+<p>Jayasithha, of Kashmir, 58</p>
+<p>Jayavallabha, 114, 116 Harsa, Sri-Harsa, 18, 58, 59</p>
+<p>Jinasena, 36 Hiarsacarita, 62, 63, 65, 72, 76,</p>
+<p>Jinendrabuddhi, 131 #9, 90, 115</p>
+<p>Jivandharacampii, 87 Hekataios, 66</p>
+<p>Joel, Rabbi, 113 Hemacandra, 59, 69, 94, 100</p>
+<p>Jogimara inscription, 15 112.n.1, 140, 142, 143</p>
+<p>John of Capua, 113 Heroic sentiment, 24, 42, 45, 53,</p>
+<p>Juvenal, 143 79, 130</p>
+<p>JyesthakalaSa, 64 Heron of Alexandria, 85 Hieratic language, 8, 9, 19</p>
+<p>K42AMBARI, 18, 72, 79-83, Him@laya, 38 Historic Kavya, 61-69 History in India, 61, 62</p>
+<p>Kadambarikathdstra, 100 ffitopade&#36;a, 110, 111, 127</p>
+<p>Kalavilésa, 125 Horace, 124 "</p>
+<p>Kaibana, 66-68 Horror, sentiment of, 130</p>
+<p>Kalidasa, 12, 14, 16, 17, 18, 20,23, Humour, 48, 86, 106, 115, 130</p>
+<p>28, 31-48, 53, 58, 64, 65, 75, 92, Huns, 32, 143</p>
+<p>11], 114, 122, 142 Hyperbole, see Exagtreration</p>
+<p>Kalilah wa Dimnah, 112</p>
+<p>Kalitigasena, 96 AMBLICHOS, 85</p>
+<p>Kalpandmanditika, 101 0.3 fliad, 11, 40</p>
+<p>Kama, the god, 38, 39 Im lect, use of, 53, 109</p>
+<p>Kamadeva, 56 Indelicacy, 40, 74, 75</p>
+<p>Kamandaki Nitifastra, 111 Indra HI, 85</p>
+<p>Kamasastra, Kamasittra, 28, 31, tnseriptions, 15, 25-7, 61, 72, 84,</p>
+<p>40, 45, 49, 58, 59, 121, 144<sup id="fnref:p148-1"><a class="footnote-ref" href="#fn:p148-1">23</a></sup></p>
+<p>Riti, style, 133-35 a, 61, 64; and see</p>
+<p>Reveda, 8, 9,11, 29, 102 elubandha</p>
+<p>Riusamhdra, 32, 33,35, 36,50 — Prepositional compounds, 18, 37</p>
+<p>Romances, 70-86 Preyas, figure, 134, 137</p>
+<p>Rudra Bhatta, 112, 116, 140 Primary Prakrit, 7</p>
+<p>Rudradaman, inscription of, 7, Princes as patrons, 16</p>
+<p>25, 26,72; Priyangu, story of, 14</p>
+<p>Rudrata, 112 n. 1,139 Prose, source of, 19; romances,</p>
+<p>Rupaka, 130; and see Metaphor 70-86 Prose and verse narrative style,</p>
+<p>Ruyyaka, 140, 141 a 88, 101, 108</p>
+<p>Paronomasia and</p>
+<p>SABDALAMKARA, figures of Pans, séé Slesa sound, 25, 46 Py andarika, 81</p>
+<p>Sabha, 58 Parnabbadra, 112</p>
+<p>Sadharanadeva, 116 Puspadanta, 127</p>
+<p>Saduktikarnamrta, 125</p>
+<p>Sahityadarpana, 59, 85, Boe pare of style, 26, 130,</p>
+<p>Sahrdaya, connoisseur, 136, 143</p>
+<p>133, 134, 137, 138 ; and see</p>
+<p>Saka Satraps, 7</p>
+<p>Gauda, Lata, Pancala,</p>
+<p>Saktivega, 96</p>
+<p>Vaidarbha</p>
+<p>Saktiyasas, 97 RADBA, and Krsna, 121-23</p>
+<p>Sakuntala, 32</p>
+<p>Raghavapandaviya, 56</p>
+<p>Samadhi, metaphor, 133 Raghu, 41, 42, 46</p>
+<p>Samasy@piirana, 36, 144 Raghuvariz&#36;a,23, 32, 49-45, 47,53</p>
+<p>Samayamétrké, 125 Raksasakdvya, 114</p>
+<p>Sambhalimata, 124 Rajasekhara, 53, 90, 139</p>
+<p>Sambhu, 116 Rijatarangin? , 66-68</p>
+<p>Sameness, of style, 133 Rajyavardbana, 63</p>
+<p>Samngati, poetic convention, 142 Rajyasri, 63</p>
+<p>Satnhitas, language of the} 8. 9 Rama, 43, 44 Aeon 11, 12, 13, 23, 34, 46,,</p>
+<p>Samkhya-Yoga, 24, 45</p>
+<p>Samudrabandhu; 140</p>
+<p>Samudragupta, 16, 27, 32, 45 famayagacampt, 87 Ramaydnameakjart, 57</p>
+<p>Sadkera, 119, 127 Rusa, 136 ; and see Sentiment</p>
+<p>Sankuka, 130 Rasayangadhara, 138, 140</p>
+<p>—*, 7-21, 89, 90, 104, 105, Rasamanjari , 140 Rasatavrangini, 140 ec sentiment of resignation, Rasavat, figure, 134, 137</p>
+<p>130</p>
+<p>Sintifataka, 139 Rasika, 14: RGtavarman, 72</p>
+<p>Saptafataka, 114-16 Rati, 38, 39</p>
+<p>Surana, 120 Ratnalsara, 56, 57, 127</p>
+<p>Sarasvati, sacrifice, 9 Ratnaprabha, 96 een 125, Rawdra, sentiment of horror, 130 Kavagdrjuntya, 18</p>
+<p>Sargabandha, 151, 132 Refrain, use of, 122</p>
+<p>Sarhgadhara, 125 Resignation, 67, 119, 120, 128</p>
+<p>Saryavarmaa, 89, 90 Rime, 59, 76, 86, 121, 127</p>
+<p>Srngaratilake, 114; by Rudra, shana, 50, 64,89, 114 ; and</p>
+<p>116, 139, 140 * see Hala</p>
+<p>Sridhara, 30 n. 2 Sattvika, feelings, 130</p>
+<p>Sridharadasa, 125 ‘ Satyra, of Petronius, 72</p>
+<p>Sridharasena, 53 Saundarananda, 24</p>
+<p>Sri-Harsa, 18, 58, 59 Sauraseni Prakrit, 14</p>
+<p>Srikanthacarvita, 57, 58 Schiller, 35</p>
+<p>Sthaviras, Pai&#36;aci of, 91 Seasons, 33, 34 ae ea abiding emotions, Semonides, 124 Sentiments, 26, 45, 122, 123, 133,</p>
+<p>Strength, of style, 26, 133, 134 134, 136, 137, 138, 139, 140</p>
+<p>Study, necessary for poet, 133 i Setubandha, 50, 59, 61</p>
+<p>Style, of ASvaghosa, 24, 25; (of Sibi, legend of, 107</p>
+<p>Kalidasa, 40, 46-8 ; of Bharavi!, Siddharsi, 16</p>
+<p>52, 53; of Kumiaradasa, 54; of Sighrakavi, Sighrakavita, 16, 144</p>
+<p>Miagha, 55 ; of Vakpati, 56; of Silabhattarika, 83</p>
+<p>Bana, 63, 64, 82. 83: of Silaha@ra, 65</p>
+<p>Bilhana, 65, 66; of Kalhana, Silhana, 119, 120</p>
+<p>68, 69; of Dandin, 75,76; of Sinhdsanadvatrinsika, 100</p>
+<p>Subandhu, 78, 79; of Budha- Similes, 47, 48, 68, 76, 144 svamin, 94; of Somadeva, 95; Simplicity of style, 26, 133 of Tantrakhyadyika, 108, 109; Sindhuraja, 64 of Amaru, 117, 118 ; of Bhartr- Sistas, language of, 12, 13 hari, 119 ; of Jayadeya, 122, 123</p>
+<p>Subandhu, 19, oF 75, 76, 77-79, Sisupalavadha, &#36;4, 55 Sita, 43, 44</p>
+<p>83, 87, 90: Sitabenga inscription, 15</p>
+<p>Subhasitdvals, 125,143 Siva, 38, 45, 51, 52, 57, 58</p>
+<p>Sudatta, 86 Sivadasa, 98</p>
+<p>Siidraka, 86, Ba sata i Sivadatta, 98</p>
+<p>Suggestion, in try, , 40,</p>
+<p>116, 123, 13545 ivasvamin, 59</p>
+<p>Sukanasa, 80 Skandagupta, 32 Slesa, double entendre, 27, 48;</p>
+<p>Sukumirati, gentleness of style,</p>
+<p>133 firm structure, 133 Slokasamgraha, see Brhatkatha-</p>
+<p>Sumanottara, tale of, 14</p>
+<p>Sundari, story of, 24 Slokasamprahka</p>
+<p>Suprabhadeya, 54 Sobbi, charm, 134</p>
+<p>Suriistras, language of, 17 Soma, father of Vagbhata, 140</p>
+<p>Suratamafijari, 97 Somndeva, 91, 95-98, 110</p>
+<p>Siiryaprabha, 96 Somadeva,author of Yafa stilaka,</p>
+<p>Siiryafataka, 120</p>
+<p>Sitralakkara, 25,101 Southern Paticatantva, 111</p>
+<p>Svayarhvara, 41 f Southern style, see Vaidarbha Sphota, 195.</p>
+<p>Sweetness, of style, 26, 133, 134</p>
+<p>Syriac versions of Paficatantra, rhgGra, erotic sentiment, 130</p>
+<p>112, 113 Sragaraprakasa, 60'n.1, 120n, 2,</p>
+<p>TA’ TRAKHYAYIKA, 83, Sragarasateka, 119</p>
+<p>104-10, 112, 113</p>
+<p>§pida, 80, 82</p>
+<p>Vamana, 59, 133, 134, 136 \~“Yerfnyson, and Kalidasa, 33</p>
+<p>Varahamihira, 30 Textus ornatior of Paicatantra,</p>
+<p>Vararuci, 14, 129 112 ; simplicior, 112</p>
+<p>Varmalata, 54 Theories of poetics, 129-44</p>
+<p>Vasavadatta, story of, 14 Threefold division of poetry, 137</p>
+<p>V dsavadatté, 64, 77-79</p>
+<p>Vastu, subject matter, 136 »ukydides, 35, 67<sup id="fnref:p151-1"><a class="footnote-ref" href="#fn:p151-1">24</a></sup><sup id="fnref:p151-2"><a class="footnote-ref" href="#fn:p151-2">25</a></sup></p>
+<p><em>Scan pages 133–151 of the <a href="https://www.indianculture.gov.in/rare-books/title=Classical_Sanskrit_Literature/nid=241918">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p133-1">
+<p>His dy csesiig, with his own comm.,, is ed, Ailoyansitla, No. 15; t.dadian Thomgad, iti and iv,&#160;<a class="footnote-backref" href="#fnref:p133-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-1">
+<p>Probably from Bhatta Nayaka, who maken sweetness correspond to. a melting (drwf?), clearness to an extension (mis/ara@), and strength to an expansion [Skt.] of the movement of consciouaness. ‘Three qualities only are already accepted by Bhimalia (ii, 1-3), which ed ponteriority to Dangdin. See also SaAffyadarfuna, viii t Advyaprakasa, pp. 537 &amp;&#160;<a class="footnote-backref" href="#fnref:p134-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-1">
+<p>Alamharasarvased, p. 185.&#160;<a class="footnote-backref" href="#fnref:p137-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p138-1">
+<p>Dhvanydlokalocana, pp. 65, 152.&#160;<a class="footnote-backref" href="#fnref:p138-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p138-2">
+<p>Frequently ed, dnandasrama Sanskrit Series, Nos. 66 and a0; Mysore, 192? ; trs. G. Jha, Benares, 1918,&#160;<a class="footnote-backref" href="#fnref:p138-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p138-3">
+<p>Dhvanydlokatocana, p, 67 ; Akavall, p. 85.&#160;<a class="footnote-backref" href="#fnref:p138-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-1">
+<p>EA. Trivandrum Sanskrit Series, No. 5, 1909, with Ruyyaka’s commentary. On Kuntaka see S. K. De, Sanstrtt Poetics, i, 136. [Skt.] j and his ed. of the Vakroktistovila.</p>
+<p>1d. K. P. Trivedi, Bombay, 1903.&#160;<a class="footnote-backref" href="#fnref:p139-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-2">
+<p>Ha. K. P. Trivedi, Bombay, 1908.&#160;<a class="footnote-backref" href="#fnref:p139-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-3">
+<p>Ed, Adwpyama/d, No. 2, 1986.&#160;<a class="footnote-backref" href="#fnref:p139-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-4">
+<p>Kal. Buroda, 1916</p>
+<p>&gt; Kal. Caleutta, 1884.&#160;<a class="footnote-backref" href="#fnref:p139-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-5">
+<p>Ed. A@uyamadd, No, 71, 1901.&#160;<a class="footnote-backref" href="#fnref:p139-5" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-1">
+<p>Bd. R. Pischel, Kiel, 1886,&#160;<a class="footnote-backref" href="#fnref:p140-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-2">
+<p>Ed. and tre. G. C. O. Haas, New York, 1932.&#160;<a class="footnote-backref" href="#fnref:p140-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-3">
+<p>Kd. Kavyamald, No. 35, 1803; Trivandrum Sanskrit Series, No. 40, 1915,&#160;<a class="footnote-backref" href="#fnref:p140-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-4">
+<p>Bd. Kavyamala, No. 12, 1888.&#160;<a class="footnote-backref" href="#fnref:p140-4" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-5">
+<p>BA. Adovama/4, No, 4S, 1895.&#160;<a class="footnote-backref" href="#fnref:p140-5" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-6">
+<p>Part of this text is worked up by Appayya Dikgita (e. 4.0, 1600) ln his Auvelayananda Karikas. of three lines of a stanza, though to take four is pure theft, f ph Li. Jacobi, Gatti, Nach., 1908, pp. 1 ff.&#160;<a class="footnote-backref" href="#fnref:p140-6" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p141-1">
+<p>Anguttara Nikaga, il, 230.&#160;<a class="footnote-backref" href="#fnref:p141-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p141-2">
+<p>Seo alao Kgemendra, Kavibanthabharava, i, 20; ii, 4.&#160;<a class="footnote-backref" href="#fnref:p141-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-1">
+<p>See Rajasekhara, Kavyami mamhsi, xiv-xvi, ad, Raat F.W. Thomas, Bhandarkar Comm, Vol., pp. 384 @.&#160;<a class="footnote-backref" href="#fnref:p142-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p144-1">
+<p>aidens. a ey [Skt.] Die Hofdichter des Laksmanasena, pp- 27 ff.&#160;<a class="footnote-backref" href="#fnref:p144-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p144-2">
+<p>Ba, Pombay, 1913.</p>
+<p>ombay, 1888 ; tts. C, H. Tawney, Calcutta, 1894-1901.&#160;<a class="footnote-backref" href="#fnref:p144-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-1">
+<p>n, I</p>
+<p>Kamboja, language of, 17 Inspiration, of poet, 14]</p>
+<p>Kanigka, 22 Tranian words in Sanskrit, 20</p>
+<p>Kanti, grace or beauty, 26, 133, i eT aaa of grammar, 17-19,</p>
+<p>134 24, 2.</p>
+<p>Kapphandbhyudaya, 59, 60 LTsing, 118</p>
+<p>Kapinjala, 81</p>
+<p>Karatjaka, 106, 112 porau, #0, 81</p>
+<p>Karnasundart, 64</p>
+<p>Jagannatha, 138, 140, 141</p>
+<p>Karuna, pathetic sentiment, 130&#160;<a class="footnote-backref" href="#fnref:p148-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-1">
+<p>takamafjart, 84, 100</p>
+<p>Vasubandhu, 31 n. 1</p>
+<p>ne, Dhvani, 135-38</p>
+<p>Vasudeva, 59</p>
+<p>nslation, alleged, of</p>
+<p>epics</p>
+<p>Vatsabhatti, 32, 49, 50</p>
+<p>‘om Prakrit, 7, 11, 12</p>
+<p>Viitsyayana, 28, 144; and see</p>
+<p>KamaSsisira</p>
+<p>inslations of the Paftcatantra,</p>
+<p>Velie inns Le Bo 10 112, 113 ripura, 58.&#160;<a class="footnote-backref" href="#fnref:p151-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-2">
+<p>language, 7-</p>
+<p>Vela, 97 v1Sati, 30 n. 2</p>
+<p>Vernaculars, 16 n. 2, 21, 30, 112 ‘Yrivikrama Bhatta, 85</p>
+<p>VelalapancavimsSatikad, 97, 98, Tupper, Martin, 124 ‘Turuska kings, 66</p>
+<p>Vibhavas, factors, 129, 130</p>
+<p>Vicchitti, charm, 19, 141 [LUPARATVA, elevation, 26, 133</p>
+<p>Videhas, 9</p>
+<p>Udayana, 93, 94</p>
+<p>Vidyadhara, author, 139, 142 Udbhata, 131, 134, 135</p>
+<p>Vidyadharas, 93, 96, 97 Uddipana, factors which enflame</p>
+<p>Vidyanatha, 139, 142 emotion, 130</p>
+<p>Vikramaditya, 32, 97, 114, 116, Uddyotakara, 77,131</p>
+<p>126 Umiapatidhara, 120</p>
+<p>Vikramaditya V1, of Kalyana, Upama, simile, 130 Pentti seceomaeee atte,</p>
+<p>Vikramankadevacartta, 64, 120</p>
+<p>Vimalastiri, 21 n. 1 Upanagarika, manner, 134</p>
+<p>Vira, heroic sentiment, 130 Upanisads, language of, 8</p>
+<p>Virasena, inscription of, 28 Urjasvin, figure, 134, 137</p>
+<p>VireSvara, 116</p>
+<p>Virgil, 46 [Skt.] 141, 143</p>
+<p>VisamaSila, 98</p>
+<p>Vagbhatalamkara, 140</p>
+<p>Vignia, 45 Vaidarbha style, 26, 27,47, 49, 50,</p>
+<p>VisnuSarman, 104</p>
+<p>ViSvanatha, 37, 138, 130 54, 66, 71, 76, 132, 133</p>
+<p>Vrtti, manner, 134 Vairagyaefataka, 118, 119</p>
+<p>Vyabhic&amp;ribhava, transient emo- VaiSampayana, 80, 81</p>
+<p>tions, 129 Vajjaiagga, 114, 116</p>
+<p>Vyaktipiveka, 139 Vakpati, 55, 56, 87</p>
+<p>Vyaijana, suggestion, 136 Vakrokti, metaphorical</p>
+<p>expression, 83, 134, 135 Vakroktijivita, 139</p>
+<p>WESTERN style, see Vaid- Vakroktipaticasiha, 127</p>
+<p>arbha Vakyapadiya, 118, 131</p>
+<p>White. Island, legend of, 86 Vallabhadeva, 36</p>
+<p>Wonler, sentiment of, 45, 79, 130 Valmiki, 12, 34, 44; and see</p>
+<p>Word order, in prose, 19 Rimayaga&#160;<a class="footnote-backref" href="#fnref:p151-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lyric-and-gnomic-verse.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. LYRIC AND GNOMIC VERSE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. LYRIC AND GNOMIC VERSE
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
