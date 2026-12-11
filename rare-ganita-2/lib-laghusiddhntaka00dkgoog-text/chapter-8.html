@@ -1,0 +1,631 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-laghusiddhntaka00dkgoog-text/chapter-8.html">
+<link rel="prev" href="chapter-7.html">
+<link rel="next" href="chapter-9.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. अथ विकाराद्यर्थकाः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. अथ विकाराद्यर्थकाः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Laghu-siddhānta-kaumudī (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+लधु-सिद्धान्त-कौमुदी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+आत्म-निवेदनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. अथ तद्धित-प्रकरणम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अथाऽपत्याधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. अथ रक्ताद्यर्थकाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. अथ चातुरर्थिकाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. अथ शौषिकाः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. अथ विकाराद्यर्थकाः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-8.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. अथ विकाराद्यर्थकाः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 अथ विकाराद्यर्थकाः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अथ ठगधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अथ यदधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अथ झुयतोरधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. अथ ठञधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. अथ त्वतलोरधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. अथ भवनाद्यर्थकाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. अथ मत्वर्थीयाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. अथ प्राग्दिशीयाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. अथ प्रागिवीयाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. अथ स्वार्थिकाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+अथ परिशिष्टानि
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 अथ विकाराद्यर्थकाः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6">Chapter 6: अथ विकाराद्यर्थकाः<a class="headerlink" href="#chapter-6" title="Permanent link">&para;</a></h1>
+<h2 id="61">6.1 अथ विकाराद्यर्थकाः<a class="headerlink" href="#61" title="Permanent link">&para;</a></h2>
+<p>अथ विकाराद्यर्थकाः</p>
+<p>अब विकार आदि अर्थों में होने वाले प्राग्दीव्यतीय तद्धित प्रत्ययों का वर्णन करते हैं।</p>
+<p>विरोष वक्तव्य — लघुसिद्धान्तकौमूदी के कई संस्करणों में यहां ‘अथ प्राग्दीव्य- तीयाः' ऐसा पाठ मुद्रित मिलता है । वह ठीक प्रतीत नहीं होता कारण कि पीछे सब प्राग्दीव्यतीय ही तो कहते चले आ रहे हैं । अब यहां नये सिरे से ‘अथ प्राग्दीव्यतीयाः’ कहने में कुछ तूक नहीं । सम्भवतः इस प्रकरण के अन्त में ‘इति प्राग्दीव्यतीयाः’ को देख कर यहां भ्रान्ति उत्पन्न हुई है । वस्तूतः पिछले सब प्रकरणों को दुष्टि में रखते हुए वहां ‘इति प्राग्दीव्यतीयाः’ लिखा गया है केवल इस प्रकरण को लक्ष्य में रख कर नहीं । [लघु०] विधि-सूत्रम् – (१११०) तस्य विकारः ।४।३।१३२।।</p>
+<p>अर्थः -- षष्ठचन्त समर्थ प्रातिपदिक से विकार अर्थ में तद्धितसंज्ञक अण् प्रत्यय</p>
+<p>व्याख्या—तस्य ।५।१। (‘अश्मनो विकारः’ इत्यादियों में ‘अश्मनः’ आदि षष्ठभन्तों का अनूकरण ‘तस्य’ शब्द से किया गया है। इस से परे पञ्चमी का सौत्र लुक् समझना चाहिये) । १ विकार: । १। १। इत्यर्थे इत्यघ्याहार्यम् । अण् । १। १। (प्राग्दी- व्यतोऽण अधिकार से) । प्रत्ययः, परश्च, ङ्घाप्प्रातिपदिकात्, तद्धिताः इत्यादि पूर्वतः अधिकृत हैं। अर्थः--(तस्य = षष्ठचन्तात्) षष्ठचन्त समर्थं प्रातिपदिक से (विकार इत्यर्थे) विकार अर्थ में (तद्धितः) तद्धितसंज्ञक (अण्) अण् प्रत्यय हो ।</p>
+<p>उपादानकारण (समवायिकारण) जब कार्यरूप में परिणत होता है तो उसे विकार कहते हैं । जैसे मेज, कुर्सी आदि लकड़ी के विकार हैं । ईंटों से बना भवन ईंटों का विकार है। पत्थर से बने पात्र पत्थर का विकार हैं। इस विकार अर्थ को प्रकट करने के लिये उपादानकारणवाची षष्ठचन्त प्रातिपदिक से अण् तद्धितप्रत्यय होता है। अण यह सामान्य प्रत्यय है, इस के प्राग्दीव्यतीय अपवाद इस का यथास्थान बाध करेंगे ।</p>
+<p>उदाहरण यथा--- १. अष्टाघ्यायी में यद्यपि तस्येवम् (४.३.१२०) सूत्र से यहां 'तस्य' का अनुवर्त्तन हो</p>
+<p>सकता था तथापि यहां पुनः ‘तस्य’ का ग्रहण शेषाधिकार की निवृत्ति को द्योतित</p>
+<p>करने के लिये किया गया है। इस से प्रेषाधिकारोक्त घ आदि विशिष्ट प्रत्पय</p>
+<p>विकार अर्थ में प्रवृत्त न होंगे । यथा— शेषाधिकार में एक सूत्र आता है — हलसीराट्</p>
+<p>ठक् (४.३.१२४) । हलस्येदं हालिकम् । सीरस्येदं सैरिकम् । यहां तस्येदम् के अर्थ</p>
+<p>में ठक् प्रत्यय हुआ है । परन्तु अब इस प्रकरण में ‘हलस्य विकारो हालः, सीरस्य</p>
+<p>विकारः सैरः’ इस तरह अण् ही होगा पूर्वोक्त ठक् नहीं ।</p>
+<p>अश्मनो १ विकार आश्मः (अश्मन् = पत्थर का विकार अर्थात् पत्थर से बना कोई पदार्थ) । यहां ‘अश्मन ङस’ इस षष्ठ्यन्त प्रातिपदिक से विकार अर्थ में तस्य विकार: (१११०) इस प्रकृतसूत्र से तदितसंज्ञक अण् प्रत्यय हो कर तदितान्त की प्रातिपदिक संज्ञा, सुंपो धातप्रातिपदिकयो: (७२१) से प्रातिपदिक के अवयव सुंप (डस) का लुक एवं तढितेष्वचामादे: (१३८) से आदिवृद्धि करने से ‘आश्मन् + अ’ हुआ । अब नस्तढिते (८१९) से नकारान्त भसञ्ज्ञक की टि (अन्) का लोप प्राप्त होता है परन्त अन (१०२४) सूत्र से प्रकृतिभाव के कारण वह रुक जाता है। यह अनिष्ट है। इस पर अग्रिमवात्तिकद्वारा पूनः टिलोप का विधान करते हैं— [लघु०] वा॰-(८७) अइमनो विकारे टिलोपो वक्तव्यः ॥</p>
+<p>अर्रमनो विकार आश्मः । भास्मनः । मात्तिकः ।।</p>
+<p>अर्थः--विकारार्थंक प्रत्यय के परे रहते भसंज्ञक अश्मन् की टि का लोप कहना चाहिये ।</p>
+<p>व्याख्या - यह वार्त्तिक नस्तब्रिते (१११) सूत्र पर महाभाष्य में पढ़ा गया है। यह अन् (१०२४) सुत्र का अपवाद है।</p>
+<p>'आश्मन् + अ' यहां अश्मनो विकारे टिलोपो वन्तव्यः (वा० ८७) इस प्रकृत- र्वात्तिक से टिका लोप हो कर—आश्म् +अ≕आश्म । अब विशेष्यानुसार पुंलिङ्ग में विभक्तिकार्य करने से ‘आश्मः’ प्रयोग सिद्ध हो जाता है। विशेष्य के स्त्रीलिङ्ग होने पर टिइटामग्र० (१२४१) से झीप हो जायेगा-आश्मी प्रतिमा (पत्थर से बनी मूत्ति) ।</p>
+<p>तस्य विकारः (१११०) के कुछ अन्य उदाहरण यथा---</p>
+<p>भस्मनो विकारो भास्मनः (भस्म का विकार अर्थात् राख से बना कोई पदार्थ) । यहां ‘भस्मन् ङस्’ से विकार अर्थ में तस्य विकारः (१११०) सूत्र से अण् प्रत्यय हो कर प्रातिपदिकसंज्ञा, सुंब्लूक और तदितेष्वयामादेः (१३८) से आदिवृद्धि करने से ‘भास्मनः’ प्रयोग सिद्ध हो जाता है। र यहां यह विशेष ध्यातव्य है कि नस्तदिते (९१९) द्वारा प्राप्त टिलोप का अन (१०२४) द्वारा प्रकृतिभाव के कारण निषेध हो जाता है । प्रकृत- वात्तिक की प्रवृत्ति यहां नहीं होती क्योंकि उस में केवल अश्मन् का ही उल्लेख है। १. पाषाण-प्रस्तर-ग्रावोपलाऽरमानः शिला दृषद् इत्यमरः ।</p>
+<p>पत्थरवाची अश्मन्शब्द नकारान्त पुलिङ्ग होता है । यथा---</p>
+<p>अश्मापि याति देवत्वं महद्भिः सुप्रतिष्ठितः । (हितोप० प्रस्तावना) २. नव-नग-वनरेला-श्याम-मध्याभिराभिः</p>
+<p>स्फटिक-कटक-भूमिर्नाटयत्येष शैलः ।</p>
+<p>अहिपरिकरभाजों भास्मनैरङ्गरागै-</p>
+<p>रधिगतधवलिम्नः शुलपाणेरभिख्याम् ॥ (माघ० ४.६४)</p>
+<p>मुत्तिकाया विकारो मात्तिकः (मुत्तिका का विकार अर्थात् मिट्टी से बना कोई पदार्थ)। 'मुत्तिका इन्स्' से विकार अर्थं में तस्य विकारः (१११०) से अण प्रत्यय, संब्लूक, आदिवृद्धि एवं यस्येति च (२३६) से भसञ्ज्ञक आकार का लोप कर विभक्ति- कार्य करने से 'मात्तिकः' प्रयोग सिद्ध हो जाता है।</p>
+<p>अब अवयव अर्थ में प्रत्यय का विधान करते हें--- [लघ्०] विधि-सूत्रम्— (११११)</p>
+<p>अवयवे च प्राण्योषधिवृक्षेम्यः ।४।३।१३३॥</p>
+<p>चाद् विकारे । मयूरस्य अवयवो विकारो वा मायूरः । मौर्वं काण्डं भस्म वा ।ेपैप्पलम् ।।</p>
+<p>अर्थः — प्राणिवाचक, ओषधिवाचक एवं वृक्षवाचक षष्ठ्यन्त प्रातिपदिकों से अवयव अर्थ में भी अणु सद्धितप्रत्यय हो । ‘च’ कयन के कारण पूर्वोक्त विकार अर्थ में भी प्रत्यय हो जायेगा।</p>
+<p>व्यास्या — अवयवे १७११ च इत्यव्ययपदम् । प्राण्योषधिवृक्षेभ्यः १४१३। अण् ।१।१। (प्राग्बीव्यतोऽण् अधिकार से) । तस्य विकारः (१११०) सूत्र का अनुवर्त्तन होता है । प्रत्ययः, परश्च, इमाप्प्रातिपविकात्, तदिताः इत्यादि पूर्वतः अधिकृत हैं । समासः--- प्राणिनश्च ओषधयश्च वृक्षाश्च प्राण्योषधिवृक्षाः, तेभ्यः = प्राण्योषधिवृक्षेभ्यः । इतरेतर- द्वन्द्वः । अर्थः—(तस्य – षष्ठचन्तेभ्यः) षष्ठचन्त (प्राण्योषधिवुक्षेभ्यः) प्राणिवाचक, ओषधिवाचक एवं वृक्षवाचक प्रातिपदिकों से (अवयवे विकारे च) अवयव और विकार दोनों अर्थों में (तदितः) तदितसञ्ज्ञक (अण्) अण् प्रत्यय हो जाता है।</p>
+<p>यह विधिसूत्र भी है और अधिकारसूत्र भी । इस का अधिकार चतुर्थाध्याय के तृतीयपाद के अन्त तक अर्थात् सम्पूर्ण विकारप्रकरण में रहता है । इस विकारप्रकरण में यदि प्राणिवाचक ओषधिवाचक या वृक्षवाचक प्रातिपदिक से किसी भी सूत्रद्वारा प्रत्यय होगा तो वह विकार और अवयव दोनों अर्थों में होगा परन्तु अन्य प्रातिपदिकों १. मृद्शब्द से स्वार्थ में मुबस्सिकन् (४.४.३९) सूत्र द्वारा तिकन् प्रत्यय कर स्त्रीत्व</p>
+<p>में अजाद्यतष्टाप् (१२४९) से टाप् करने पर 'मुत्तिका' शब्द निष्पन्न होता है।</p>
+<p>अयमधिकारः, तेन वक्ष्यमाणाः प्रत्ययाः प्राण्यादिभ्यस्त्रिभ्योर्थद्वयेऽन्येभ्यस्तु विकार</p>
+<p>एवेति नागेशः । परन्तु इसे केवल अधिकारसूत्र भी नहीं माना जा सकता क्योंकि</p>
+<p>केवल अधिकारसूत्र रहते इस का कार्य अपनी निश्चित अवधि तक अनुवत्तिप्रदान</p>
+<p>करना ही होता, स्वयं में कुछ कार्य करने की शक्ति न होती। इस से मौर्वम,</p>
+<p>पैप्पलम् आदि प्रयोग जहां अण् की प्रवृत्ति होती है न बन सकते । इन की सिद्धि</p>
+<p>तस्य विकारः (१११०) सूत्र से विकार अर्थ में तो हो जाती किन्तु अवयव अर्थ में</p>
+<p>न हो सकती क्योंकि वहां कोई अग्रिमसूत्र नहीं लगता। अतः इस सूत्र को</p>
+<p>अधिकारसूत्र और विधिसूत्र दोनों ही मानना उचित है । से केवल विकार अर्थ में ही होगा—यह इस अधिकार का अभिप्राय है । जैसाकि नारायणभद्र ने प्रक्रियासर्वस्व में कहा है----</p>
+<p>प्राण्योषधितचम्यस्तु विकारावयवार्थयोः ।</p>
+<p>अन्येम्यस्तु विकारेऽयें प्रत्ययाः स्युरतः परम् ॥</p>
+<p>सूत्र के उदाहरण यथा—</p>
+<p>मंयूरस्य अवयवो विकारो वा मायूरः (मोर के टांग, सिर, गरदन आदि अवयव अथवा मोर के विकार मांस सूप आदि) । मयूरशब्द प्राणिवाचक है अतः ‘मयूर इस्’ इस षष्ठचन्त प्रातिपदिक से अवयवे च प्राण्योषधिवृक्षेभ्यः (११११) इस प्रकृत अधिकार की सहायता से अवयव या विकार अर्थ में प्राणिरजताबिम्योऽज् (४.३.१५२) ९ सूत्रद्वारा अञ् तद्धितप्रत्यय हो कर तद्धितान्त की प्रातिपदिकसंज्ञा, प्रातिपदिक के अवयव सुंप् का लुक्, आदिवृद्धि तथा भसंज्ञक अकार का लोप कर विभक्ति लाने से ‘मायूर:’ प्रयोग सिद्ध हो जाता है।२</p>
+<p>इसीप्रकार—कपोतस्यावयवो विकारो वा कापोतः । तित्तिरस्यावयवो विकारो वा तैत्तिरः । इत्यादि ।</p>
+<p>मूर्वाया अवयवो विकारो वा मौर्वम् (मूर्वानामक ओषधि का अवयव काण्ड, मूल आदि अथवा मूर्वा का विकार भस्म = राख आदि) । मूर्वा एक ओषधि है अत: 'मूर्वा इस' इस पष्ठधन्त से प्रकृत अवयवे च प्राण्योषधिवृक्षेम्यः (११११) सुत्रद्वारा अवयव या विकार अर्थ में अण् प्रत्यय हो कर सुंब्लुक्, आदिवृद्धि एवं यस्येति च (२३६) से भसञ्ज्ञक आकार का लोप करने से—मौर्व । विशेष्यानुसार लिङ्ग-विभक्ति लाने पर 'मौर्वम' प्रयोग सिद्ध हो जाता है । मौर्व मूलम्, मौर्व काण्डम्, मौर्व भस्म इत्यादि ।</p>
+<p>पिप्पलस्यावयवो विकारो वा पैप्पलम् (पीपल के पेड़ का अवयव मूल काण्ड आदि अथवा पीपल का विकार भस्म-राख आदि) । पीपल एक सुप्रसिद्ध पेड़ है अतः ‘पिप्पल ङस्’ इस षष्ठ्यन्त से पूर्वोक्तप्रकारेण अवयव या विकार अर्थ में प्रकृतसूत्रद्वारा और्त्सागक अण् प्रत्यय करने पर सुंब्लुक्, आदिवृद्धि तथा भसंज्ञक अकार का लोप कर विभवित लाने से 'पैप्पलम्' प्रयोग सिद्ध हो जाता है । १. प्राजिरजताबिम्योऽस् (४.३.१४२) । अर्थः --- प्राणिवाचकों तथा रजतादिगणपठित</p>
+<p>शब्दों से विकार और अवयव अर्थों में तद्धित अञ् प्रत्यय होता है । लघुसिद्धान्त-</p>
+<p>कौमुदी में इस सूत्र का उल्लेख नहीं किया गया । वरदराजजी ने शायद यह सोचा</p>
+<p>होगा कि प्रकृत (११११) सूत्र से अण प्रत्यय करने पर भी 'मायूर:' सिद्ध हो</p>
+<p>जाता है क्योंकि अण् और अने का भेद तो स्वर लगाने में ही होता है (अन करने</p>
+<p>पर आद्यदात्त तथा अण् करने पर अन्तोदात्तस्वर होता है) और वह स्वरप्रकरण</p>
+<p>इस ग्रन्थ में रखा ही नहीं गया। २. मायूरं व्यजनम् (मोरपंखों का चंवर आदि) । यहां तस्येवम् (११०९) से अण्</p>
+<p>प्रत्यय समझना चाहिये । क्योंकि मोर के पंखों से बना चंवर या पंखा मोर का न</p>
+<p>तो विकार है और न ही अवयव ।</p>
+<p>अन्य उदाहरण यथा—कारीरं१ काण्डं भस्मादि वा । खादिरं काण्डं भस्मादि वा । बैल्वं२ काण्डं भस्मादि वा ।</p>
+<p>अब उपर्युक्त दोनों अर्थों में मयट् प्रत्यय का वैकल्पिक विधान दर्शाते हें---- [लघ्०] विधि-सूत्रम् -- (१११२)</p>
+<p>मयड् वैतयोर्भाषायामभक्ष्याच्छादनयोः ।४।३।१४१॥</p>
+<p>प्रकृतिमात्राद् मयड् वा स्याद्विकारावयवयोः । अश्ममयम् । आश्मनम् । अभक्ष्येत्यादि किम् ? मौद्गेः सूपः । कार्पासम् आच्छादनम् ।।</p>
+<p>अर्थः---प्रकृतिमात्र अर्थात् पष्ठचन्त समर्थं प्रातिपदिक से विकार और अवयव अर्थों में विकल्प कर के मयट् प्रत्यय हो भाषा में, परन्तु वह विकार वा अवयव भक्ष्य (खाने योग्य वस्तु) और आच्छादन (ओढ़ने योग्य वस्तु) न होने चाहियें ।</p>
+<p>व्याख्या---मयट् । १।१। वा इत्यव्ययपदम् । एतयोः ।७।२। भाषायाम् ।७।१। अभक्ष्याच्छादनयोः ।७।२। तस्य विकारः (१११०) से 'तस्य' पद का अनुवर्त्तन होता है । प्रत्ययः, परश्च, ङघाप्प्रातिपदिकात्, तढिताः इत्यादि पूर्वतः अधिकृत हैं । समासः— भक्ष्यञ्च आच्छादनं च भक्ष्याच्छादने, तयोः = भक्ष्याच्छादनयोः, न भक्ष्याच्छादनयोः = अभक्ष्याच्छादनयो:, इतरेतरद्वन्द्वपूर्वनञ्तत्पूरुष: । अर्थः---(तस्य == षष्ठचन्तात्) षष्ठचन्त समर्थं प्रातिपदिक से (एतयोः – प्रकरणप्राप्तयोर्विकारावयवयोः) विकार और अवयव अर्थों में (वा) विकल्प कर के (तद्धितः) तद्धितसञ्ज्ञक (मयट्) मयट् प्रत्यय हो जाता है (भाषायाम्) भाषा में, परन्तू वह विकार वा अवयव (अभक्ष्याच्छादनयोः) भक्ष्य और आच्छादन न होना चाहिये।</p>
+<p>मयट् में अन्त्य टकार इत् है, 'मय' मात्र शेष रहता है । स्त्रीत्व में टिड्ढाणञ्. (१२५१) द्वारा डीप प्रत्यय करने के लिये इसे टित किया गया है ।</p>
+<p>मुनिवर पाणिनि के काल में संस्कृतभाषा बोलचाल की भाषा थी अतः आचार्य ने ुउसे ‘भाषा’ शब्द से व्यवहृत किया है । उस समय वैदिकभाषा बोलचाल में न आती थी।</p>
+<p>सावधान-इस सूत्र की वृत्ति (संस्कृतार्थ) में ‘प्रकृतिमात्रात्’ के कथन से भ्रम में नहीं पड़ना चाहिये । यहां भी अवयवे च प्राग्योषधिवृक्षेम्यः (११११) वाला अधिकार लागू है। प्रकृत मयट प्रत्यय प्राणी ओषधि और वृक्षों के वाचक प्रातिपदिकों से विकार और अवयव दोनों अर्थों में तथा अन्यों से केवल विकार अर्थ में ही होगा ।3 १. पलाशाबिम्यो वा (४.३.१३९) सूत्र से अञ् तथा पक्ष में अण् हो कर एकसमान</p>
+<p>रूप बनते हैं । इसीप्रकार ‘खादिरम्’ में जानना चाहिये ।</p>
+<p>यहां अनुवात्तावेश्च (४.३.१३८) से प्राप्त अव् प्रत्यय का बाध कर बिल्वाबिम्योऽण्</p>
+<p>(४.३.१३४) से अण् हो जाता है।</p>
+<p>अतः इस सूत्र पर दिये उदाहरण ‘अश्ममयम्’ का अर्थं ‘पत्थर का अवयव या</p>
+<p>विकार' करने वाले व्याख्याकारों से सावधान रहना चाहिये ।</p>
+<p>उदाहरण यथा-</p>
+<p>अझ्मन् झब्द के दो अर्थ हैं । एक-पत्थर, तथा दूसरा-व्यक्तिविशेष । पत्थर- वाचक 'अश्मन इस' से पूर्वोक्त अवयदे च प्राण्योषधिवृक्षेम्यः (११११) अधिकार के अनुसार केवल विकार अर्थ में ही प्रकृत मयड वैतयोर्भाषायामभक्ष्याच्छादनयोः (१११२) सुत्रद्वारा विकल्प से मयट प्रत्यय होगा, अवयव अर्थ में नहीं । मयट्पक्ष में -- सुंब्लुक् कर स्वादिष्यसर्वनामस्थाने (१६४) से पदत्व के कारण अग्मन् के नकार का न लोपः- प्रातिपदिकान्तस्य (१८०) सूत्र से लोप हो जाने से 'अश्ममयम्' (अश्मनो विकारोऽश्म- मयम) रूप सिद्ध हो जायेगा । मयट के अभावपक्ष में तस्य विकार: (१११०) से और्सांगक अण् हो कर सुंब्लुक्, आदिवृद्धि तथा अन् (१०२४) सूत्रद्वारा प्राप्त प्रकृतिभाव का बाध कर अश्मनो विकारे टिलोपों वक्तव्यः (वा॰ ५७) से टि (अन्) का लोप कर देने से ‘आश्मम्’ (अश्मनो विकार आश्मम्) रूप सिद्ध होगा । इस प्रकार विकार अर्थ में 'अश्ममयम्' तथा 'आश्मम्' दो रूप सिद्ध होंगे ।</p>
+<p>अश्मन नामक किसी व्यक्ति का उल्लेख भी महाभारत में आया है। ' तब प्राणिवाचक होने से पूर्वोक्त अधिकार के अनूसार प्रकृतसूत्र से अवयव और विकार दोनों अर्थों में मयट् प्रत्यय हो जायेगा ---अश्ममयम् । मयट् के अभाव में अवयवे च प्राण्यो- वधिवक्षेम्यः (११११) सूत्र से अण् हो जायेगा । तब संब्लूक और आदिवृद्धि किये जाने पर 'आश्मन् + अ' इस स्थिति में अन् (१०२४) सुत्रद्वारा प्रकृतिभाव हो कर 'आश्मनम्' बनेगा । २</p>
+<p>शङ्का --- इस प्रकृतसूत्र में ‘विकारे’ और ‘अवयवे’ की अनुवृत्ति तो पूर्व से आ ही रही थी पुनः इसके लिये सूत्र में ‘एतयोः’ का कथन क्यों किया गया है ?</p>
+<p>समाधान--- ‘एतयोः’ के कथन का प्रयोजन यह है कि अष्टाघ्यायों में इस सूत्र से आगे के अपवादसूत्रों के विषय में भी इस सूत्र की प्रवृत्ति हो जाये,3 अन्यथा परत्व के कारण अपने विषय में वे ही प्रवृत्त हो जाते मयट न हो पाता । यथा—कापोतम् कपोतमयम्; लोहम्-लोहमयम् यहां प्राणिरजताबिम्योऽज् (४.३.१५२) से अञ् प्रत्यय होता है, इस के विषय में मयट् प्रत्यय भी प्रवृत्त हो जायेगा । इस का विशेष विवेचन पदमञ्जरी आदि में किया गया है।</p>
+<p>अब ‘अभक्ष्याच्छादनयोः’ के लिये प्रत्युदाहरण दर्शाते हैं—</p>
+<p>मुद्गानां विकारो मौद्गः सूपः (मूंगों का विकार अर्थात् मूंग की दाल आदि) । १. देखें महाभारत शान्तिपर्व अ० (२७)। २. यहां विकार अर्थ में अश्मनो विकारे टिलोपो वक्तव्यः (वा० ८७) से टि का लोप</p>
+<p>न होगा । कारण कि वार्त्तिक में ‘अश्मन्’ से प्रसिद्धत्वात् पत्थरवाचक अश्मन् का</p>
+<p>ही ग्रहण व्याख्याकारों को अभीष्ट है। पूर्वसूत्रों के विषय में तो परत्व के कारण प्रथम वैकल्पिक मयट् हो कर मयट् के</p>
+<p>अभावपक्ष में वे भी प्रवृत्त हो चरितार्थ हो जाते हैं। यहां ‘मुद्ग आम्’ से विकार अर्थ में बिल्वादिम्योऽण् (४.३.१३४) सूत्र से तद्धित अण् प्रत्यय हो कर सुँब्लुक्, आदिवृद्धि एवं भसंज्ञक अकार का लोप कर सिभक्ति लाने से ‘मौद्गः’ प्रयोग सिद्ध हो जाता है । यहां विकार अर्थ होने पर भी मूंग के सूप के भक्ष पदार्थ होने के कारण मयट नहीं होता ।</p>
+<p>कर्पासस्य विकारः कार्पासम् आच्छादनम् (कपास का विकार अर्थात् सूती ओढ़ने का वस्त्र) । यहां ‘कर्पास ङस्’ के विकार अर्थ में बिल्वादिम्योऽण् (४.३.१३४) सूत्र से अण्प्रत्यय होकर सुंब्लुक्, आदिवृद्धि एवं भसंज्ञक अकार का लोप कर विभक्ति लाने से ‘कार्पासम्’ प्रयोग सिद्ध हो जाता है। यहां आच्छादन होने के कारण मयट् नहीं होता ।</p>
+<p>अब अग्रिमसूत्रद्वारा विकाराद्यर्थ में मयट् का नित्य विधान करते हैं — [लघु०]विधि-सूत्रम्—(१११३) नित्यं वृद्धशरादिभ्यः ।४।३।१४२॥</p>
+<p>आन्नमयम् । शरमयम् ॥</p>
+<p>अर्थः—षष्ठघन्त वृद्धसंज्ञकों तथा शरादिगणपठित षष्ठघन्त प्रातिपदिकों से यथोचित विकार और अवयव अर्थों में तद्धितसंज्ञक मयट् प्रत्यय नित्य हो भाषा में, परन्तु वह विकार या अवयव भक्ष्य और आच्छादन में वर्त्तमान न होने चाहियें ।</p>
+<p>व्याख्या—नित्यम् इति द्वितीयैकवचनान्तं क्रियाविशेषणम् । वृद्धशरादिभ्यः । ४। ३। तस्य । ४। ३। (तस्य विकारः सूत्र से । षष्ठघन्त के अनुकरण तस्य’ से परे पञ्चमीबहुवचन का सौत्र लुक् हुआ है) । मयट् । १। १। एतयोः । ७।२। भाषायाम् । ७१। अभक्ष्याच्छादनयोः ।७।२। (मयड् वैतयोर्भाषायामभक्ष्याच्छादनयोः सूत्र से) । समासः--- शर: (शरशब्द:) आदिर्येषान्ते शरादय:, वृद्धाश्च शरादयश्च वृद्धशरादयस्तेभ्यः≕ वृद्धशरादिभ्यः, बहुवीहिगर्भद्वन्द्वः । प्रत्ययः, परश्व, ङघाप्प्रातिपदिकात्, तद्धिताः इत्यादि पूर्वतः अधिकृत हैं । अर्थः---(तस्य = षष्ठचन्तेभ्यः) षष्ठचन्त जो (वृद्धशरादिभ्यः) वृद्ध- संज्ञक एवं शरादिगणपठित प्रातिपदिक, उन से (एतयोः) विकार और अवयव अर्थों में (तदितः मयट्) तदितसंज्ञक मयट् प्रत्यय (नित्यम्) नित्य हो जाता है (भाषायाम्) भाषा में, परन्तु वह विकार या अवयव (अभक्ष्याच्छादनयोः) भक्ष्य या आच्छादन में वर्त्तमान न होने चाहियें।</p>
+<p>पूर्वंसूत्रद्वारा विकल्प से प्राप्त यह मयट् वृद्धसंज्ञकों एवं शरादियों से नित्य किया जा रहा है। जिस शब्द में पहला स्वर वृद्धिसंज्ञक हो उस को वृद्ध कहते हैं (१०७४) । शरादिगण में सात शब्द पढ़े गये हैं--- शर, दर्भ, मृद्, कुटी, तूण, सोम और बल्वज । प्रथम वृद्धसंज्ञकों से उदाहरण यथा---</p>
+<p>आम्रस्य विकारोऽवयवो वा आम्रमयम् (आम्रवृक्ष का विकार या उसका अवयव) । आम्रशब्द का आदि अच् (आ) वृद्धिसंज्ञक है अतः वृद्धिर्यस्याच।माहिस्तर् १. 'कर्पासी अस्' इत्येवं केचिदाट्टः । वृद्धम् (१०७४) सूत्रद्वारा 'आम्र' शब्द वृद्धसंज्ञक है । 'आम्र ङस्' इस षष्ठधन्त वृद्ध- प्रातिपदिक से विकार या अवयव अर्थ में मयड् वैतयोर्भाषायामभक्ष्याच्छादनयोः (१११२) इस पूर्वसूत्र से प्राप्त विकल्प का बाध कर नित्यं वृद्धशरादिम्यः (१११३) सूत्रद्वारा नित्य मयट् प्रत्यय हो जाता है--आम्र इस् + मयट् । अब मयट् के टकार अनुबन्ध का लोप एवं सुंपो धातुप्रातिपदिकयोः (७२१) से सुंप् (ड्स्) का भी लुक् कर विभक्ति- कार्य करने से ‘आम्रमयम्’ यह एक ही प्रयोग सिद्ध हो जाता है ।</p>
+<p>शरादियों से उदाहरण यथा—</p>
+<p>शरस्य विकारोऽवयवो वा शरमयम् (शर अर्थात् सरकण्डेका विकार या अवयव) । अर्थ में प्राप्त विकल्प (१११२) का बाध कर प्रकृत नित्यं वृद्धराराबिम्यः (१११३) सूत्रद्वारा नित्य मयट् प्रत्यय हो कर सुंब्लुक् और विभक्तिकार्य करने से ‘शरमयम्’ यह एक ही प्रयोग सिद्ध हो जाता है।</p>
+<p>यहां यह विशेषतः ध्यातव्य है कि ‘आम्र’ वृक्षवाची तथा ‘शर’ ओषधिवाची प्रातिपदिक हैं अतः अवयवे च प्राण्योषधिवृक्षेम्यः (११११) अधिकार के अनुसार इन से विकार और अवयव दोनों अर्थों में मयट हो जाता है ।</p>
+<p>इस सूत्र के कूछ अन्य उदाहरण यथा ---</p>
+<p>(१) शाकस्य विकारोऽवयवो वा शाकमयम् (वृद्धत्वान्मयट्) ।</p>
+<p>(२) शालस्य विकारोऽवयवो वा शालमयम् (</p>
+<p>(३) दर्भस्य विकारोऽवयवो वा दर्भमयम् (शरादित्वान्मयट्) ।</p>
+<p>(४) तूणस्य विकारोऽवयवो वा तृणमयम् (</p>
+<p>(४) सोमस्य विकारोऽवयवो वा सोममयम् (</p>
+<p>(६) कुटचा विकारः कुटीमयम्</p>
+<p>(७) मुदो विकारो मुन्मयम्१</p>
+<p>पूर्वसूत्र से वैकल्पिक मयट् प्राप्त था ही, यहां इस का पुर्नीवधान ‘नित्यम्’ कथन के विनाभी नित्यार्थ समझाजा सकताथातो पुनः प्रकृतसूत्र (१११३) में ‘नित्यम्’ पद का ग्रहण क्यों किया गया है ? इस का उत्तर यह दिया जाता है कि इस तरह सिद्ध हो जाने पर भी जब आचार्य पुनः ‘नित्यम्’ पद का ग्रहण कर रहे हैं तो इस से यह ज्ञापित होता है कि वे क्वचिद् अन्यत्र भी मयट् का नित्यविधान चाहते हैं। इस से वृत्तिकार आदियों ने विकाराद्यर्थ में प्रत्येक एकाच् प्रातिपदिक से नित्य मयट का विधान १. 'मृद् + मय' इस स्थिति में प्रस्यये भाषायां नित्यम् (वा० ११) वात्तिक से दकार</p>
+<p>को नित्य अनुनासिक नकार हो जाता है । इस अनुनासिक नकार के त्रिपाद्यसिद्ध</p>
+<p>होने से न तो न लोप: प्रातिपदिकान्तस्य (१८०) सूत्रद्वारा उस का लोप होता है और</p>
+<p>न ही उसे णत्व । अतः 'मुण्मयम्' लिखना अशुद्ध है, 'मृन्मयम्' का ही साधुत्व है ।</p>
+<p>ल० पं० (१२) कहा है । ’यथा —त्वचो विकारः—त्वङ्मयम् । वाचो विकारः—वाङ्मयम् । स्रजो विकारः—स्नङ्मयम् । त्वच्, वाच् और स्नज् तीनों शब्द एकाच् हैं अतः इन से नित्य मयट् हो कर सुंब्लुक् चोः कुः (३०६) से कुत्व तया प्रस्यये भाषायां निस्यम् (वा० ११) से नित्य अनुनासिक ङकार हो जाता है । इसीतरह अपां विकारः—अम्मयम् (पदान्त पकार को जश्त्वेन बकार हो कर उसे नित्य अनुनासिक मकार हो जाता है) ।*</p>
+<p>प्रकृतसूत्र में भी 'अभक्ष्याच्छादनयोः' का अनूवर्त्तन होता है । इस से---शाकस्य विकारः शाक उपदंशः (सूरा के साथ भक्ष्य शाकनिर्मित चटनी आदि), दर्भाणां विकारो दार्भं वासः (दर्भनिर्मित आच्छादन) इत्यादियों में भक्ष्य वा आच्छादन की वाच्यता में मयट् नहीं होता औत्सर्गिक अण् ही होता है।</p>
+<p>अब गोशब्द से पूरीष अर्थ में मयट प्रत्यय का विधान करते हैं--- [लघु०] विधि-सूत्रम्—(१११४) गोरच पुरीषे ।४।३।१४३।।</p>
+<p>गोः पूरीषं गोमयम् ॥</p>
+<p>अर्थः—षष्ठधन्त ‘गो’ प्रातिपदिक से पुरीष (गोबर) अर्थं में तद्धितसंज्ञक मयट् प्रत्यय नित्य हो ।</p>
+<p>व्याख्या—गोः ।४।१। (‘गोः पुरीषम्’ में षष्ठघन्त गोशब्द का यहां अनुकरण किया गया है। इस से आगे पञ्चिमी का सौत्र लुक् समझना चाहिये)। च इत्यव्यय- पदम् । पुरीषे । ७।१। नित्यम् इति द्वितीयैकवचनान्तं कियाविशेषणम् (नित्यं वृद्धशरादिम्यः सूत्र से) । मयट् । १। १। (मयड् वैतयोर्भाषायाम्० सूत्र से) । प्रत्ययः, परश्च, ङघाष्प्रा- तिपदिकात्, तदिताः इत्यादि पूर्वतः अधिकृत हैं । अर्थः---(गोः = षष्ठचन्ताद् गो- प्रातिपदिकात्) षष्ठचन्त ‘गो’ प्रातिपदिक से परे (पुरीषे) मल अर्थात् गोबर अर्थ में (तबितः) तबितसंज्ञक (मयट्) मयट् प्रत्यय (नित्यम्) नित्य हो जाता है।</p>
+<p>गोबर न तो गौ का अवयव है और न ही विकार, अतः यहां तस्येदम् (११०६) के विषय में मयट का विधान समझना चाहिये । विकार और अवयव अर्थ में अग्रिम- सुत्रद्वारा यत् प्रत्यय का विधान करेंगे।</p>
+<p>गोः पूरीषं गोमयम् (गौ का मल अर्थात् गोबर) । ‘गो ङस्’ से पुरीष (मल) अर्थ में प्रकृत गोश्च पुरीषे (१११४) सुत्रद्वारा मयट् प्रत्यय हो कर सुंपो धातुप्राति- १. नित्यग्रहणं किम् ? यावताऽऽरम्भसामर्थ्यदिव नित्यं भविष्यति । एकाचो नित्यं</p>
+<p>मयटमिच्छन्ति । तदनेन क्रियते--- त्वङ्मयम्, स्नङ्मयम्, वाङ्मयमिति ।</p>
+<p>(काशिका ४.३.१४२) २. इसी अर्थ में 'आप्यम्' प्रयोग भी लोक में प्रसिद्ध है। उस की उपपत्ति इस प्रकार</p>
+<p>समझनी चाहिये-</p>
+<p>अपाम् इदम् आपम् [तस्येदम् (११०१) इत्यण्]। अब इस से स्वार्थ में चतुर्वर्णादीनां</p>
+<p>स्वार्थे उपसंख्यानम् (वा० ४.१.१२३) ढारा ष्यञ् प्रत्यय करने से—आपमेव</p>
+<p>आप्यम् । अमरकोषकार ने कहा भी है— त्रिषु द्वे आप्यमम्मयम् । पहिकयोः (७२१) से सुँप् (डस्) का लुक् तथा अन्त में विभक्तिकार्यं करने से 'गोमयम' प्रयोग सिद्ध हो जाता है।</p>
+<p>विशेष वक्तव्य-विकार और अवयव के इस प्रकरण में गोश्च पुरीखे (१११४) सूत्र आचार्य ने कैसे पढ़ दिया ? इस का उत्तर नागेशमट्ट इस प्रकार देते हैं---गोभुक्ता- हारविकारे गोविकारत्वमारोप्य प्रकरणाऽवाधोऽत्रेति बोघ्यम् । (लघुझब्देन्द्रेझेखरे)</p>
+<p>अब गो और पयस प्रातिपदिकों से विकाराद्यर्थ में यत प्रत्यय का विधान करते [लघृ०] विधि-सूत्रम्—(१११४) गोपसोर्यत् ।४।३।१४८।।</p>
+<p>गव्यम् । पयस्यम् ॥</p>
+<p>अर्थः—ेषष्ठचन्त गो और पयस् प्रातिपदिकों से ययाप्राप्त विकार और अवयव अर्थों में तद्धितसञ्ज्ञक यत् प्रत्यय हो ।</p>
+<p>व्याख्या—गोपयसोः ।५।२। (अनुकृत षष्ठीद्विवचनान्त ‘गोपयसोः’ से परे पञ्चमी के द्विवचन का सौत्र लुक् हुआ है) । यत् ।१।१। एतयोः ।७।२। (मयड् वैतयोर्भाषायाम्० सूत्र से) । प्रत्ययः, परश्च, ङ्पाप्प्रातिपविकात्, तदिताः इत्यादि पूर्वतः अधिकृत हैं। अर्थः--(गोपयसोः = षष्ठचन्ताभ्यां गोपयस्प्राब्दाभ्याम्) षष्ठघन्त गो और पयस प्रातिपदिकों से (एतयोः) विकार और अवयव अर्थों में (तढितः) तढित- संज्ञक (यत्) यत् प्रत्यय हो जाता है। यत् में तकार इत् है, ‘य’ मात्र शेष रहता है। तकार अनुबन्ध स्वरार्थ जोड़ा गया है।</p>
+<p>अवयवे च प्राण्योचधिवृक्षेम्पः (११११) इस अधिकार के अनुसार गोशब्द से विकार और अवयव दोनों अर्थों में तथा पयसुगब्द से केवल विकार अर्थ में ही यह प्रत्यय होमा । उदाहरण यथा----</p>
+<p>गोविकारोऽवयवो वा गम्यम् (गौ का विकार या गौ का अवयव)। ‘गो झ्ख इस पष्ठचन्त से गोधवसोर्यत् (१११४) इस प्रकृतसुत्रद्वारा विकार या अवयव अर्थ में तदित यत् प्रत्यय होकर तकार अनुबन्ध का लोप, सुंब्लुक्, वाम्तो यि प्रत्यये (२४) से ओकार को अव आदेश तथा अन्त में विभक्तिकार्य करने से 'गव्यम्' प्रयोग सिद्ध हो जाता है। गव्यं पयः, गव्यं दधि, गव्यं घृतम्, गव्यं सक्थि इत्यादि।</p>
+<p>यद्यपि गोशब्द से विकारादि अर्थ में अण्या अन् प्रत्यय के प्रसङ्ग में गोरजादि- प्रसङ्गे यत् (वा० ७०) वात्तिकढारा यत् प्रत्यय करने से भी ‘गव्यम्’ प्रयोग सिद्ध हो जाता है तथापि मयड् वैतयोर्भाषायाम् ० (१११२) से प्राप्त पाक्षिक मयट् अथवा १ गौ के दूध आदि को गौ का विकार कैसे माना जा सकता है ? दूध के प्रति गौ</p>
+<p>को उपादानकारण (समवायिकारण) तो माना नहीं जा सकता । इस का उत्तर</p>
+<p>भी गोक्च पुरीषे (१११४) सूत्र पर दिये नागेशोक्त उत्तर की तरह चानना</p>
+<p>चाहिये । अर्थात् गौ के भुक्त आहार में गोत्व का आरोप कर दूध को गौ का विकार</p>
+<p>समझना चाहिये। एकाचो नित्यं मयटनिच्छन्ति (वा० ४.३.१४२) द्वारा नित्य मयट् प्रत्यय हो कर कहीं 'गोमयम्' यह अनिष्ट रूप न बन जाये इस के लिये इस सूत्र में पुनः गोशब्द से यत् का विधान किया गया है । '</p>
+<p>पयस् से यत का उदाहरण यथा----</p>
+<p>पयसो बिकार: पयस्यम् (दूध का विकार दही, पनीर आदि) । 'पयस् झ्स्' से बिकार अर्थ में गोपयसोर्यत् (१११४) इस प्रकृतसूत्र से यत् प्रत्यय हो कर सुंब्लुक् तथा विभक्तिकार्यं करने से ‘पयस्यम्’ प्रयोग सिद्ध हो जाता है। ध्यान रहे कि यहां यचि भम् (१६४) से भसव्ज्जा के कारण सकार को बैंत्व नहीं होता।</p>
+<p>विशेष वक्तव्य-जैसे गोशब्द से गोरजाविप्रसङ्गे यत् (वा० ७०) वात्तिकढारा यत् प्रत्यय के प्राप्त होने पर प्रकृतसूत्र से यत् का पुर्नावधान मयट् प्रत्यय को रोक देता है वैसे पयस् के विषय में सम्भव नहीं। क्योंकि यहां किसी भी तरह पहले यत् प्राप्त न था । अतःम यह् वैतयोर्भावायामभक्ष्याच्छादनयोः (१११२) से पक्ष में मयट् में मयट् भी हो जायेगा। मयट् के परे होने पर स्वादिष्वसर्वनामस्याने (१६४) द्वारा पदल के कारण सकार को रुँत्व, हसि च (१०७) से उत्व तथा आद गुणः (२७) से गुण हो कर 'पयोमयम्' रूप भी बनेगा।</p>
+<p>अम्यास [६]</p>
+<p>(१) विग्रहनिर्देशपूर्वक निम्नस्य तदितान्तों की ससूत्र सिद्धि करें---</p>
+<p>१. पयस्यम् । २. गव्यम् । ३. भास्मनः । ४. मात्तिकः । ५. मायूरः ।</p>
+<p>६. मौर्वम् । ७. पैप्पलम् । ८. आश्मः । ९. मुन्मयः । १०. आम्रमयम्।</p>
+<p>(२) निम्नस्य सूत्रों और वार्त्तिकों की व्याख्या करें----</p>
+<p>१. मयड् वैतयोर्भाषायामभक्ष्याच्छादनयोः । २. नित्यं वृद्धक्षरादिभ्यः ।</p>
+<p>३. गोश्च पूरीषे । ४. गोपयसोर्यत् । ५. अश्मनो बिकारे टिलोगे</p>
+<p>वक्तव्यः । ६. तस्य विकारः । ७. अवयवे च प्राण्योषधिवृक्षेभ्यः ।</p>
+<p>(३) अन्तर स्पष्ट करें---</p>
+<p>गोमयम् --- गव्यम् । आश्मः---- आश्मनः । दाभंम्--- दर्भमयम् । शाकः---</p>
+<p>शाकमयः ।</p>
+<p>(४) मयड् वैतयोर्० सूत्र में 'एतयोः' ग्रहण का प्रयोजन स्पष्ट करें।</p>
+<p>(१) अवयवे च प्राण्योषधिवृक्षेम्यः सूत्र को विधि मानें या अधिकार । सहेतुक</p>
+<p>स्पष्ट करें।</p>
+<p>(६) गोपयसोर्यत् में गोशब्द से यत् का विधान क्यों किया गया है जबकि</p>
+<p>गोरजादिप्रसङ्गे यत् द्वारा वह सिद्ध था ही ?</p>
+<p>(७) ‘तस्य’ पद पूर्वतः लब्ध होते हुए भी तस्य विकारः में पूनः क्यों गृहीत</p>
+<p>किया गया है ? १. सर्वत्र गोरजाविप्रसङ्गे यवस्त्येव, मयड्विचये तु विधीयते --- (काशिका) ।</p>
+<p>(८) गोश्य पूरीचे सूत्र विकारप्रकरण में कैसे पढ़ा गया है ?</p>
+<p>(१) अश्मनो विकारे टिलोपो वस्तब्धः वात्तिक किस का अपवाद है ?</p>
+<p>(१०) नित्यं वृद्धशराबिस्यः सूत्र में 'नित्यम्' ग्रहण का क्या प्रयोजन है ?</p>
+<p>(११) 'अश्ममयम्' का अर्थ 'पत्यर का अवयव' करना कहां तक उचित है ?</p>
+<p>(१२) विकाराद्यर्थकप्रकरण को प्राग्दीव्यतीयप्रकरण कहना कहां तक उचित है ?</p>
+<p>(१३) निम्नस्थ अधुद्धियों का सहेतूक शोधन कीजिये-</p>
+<p>[क] दार्भं मूञ्चत्यूटजपटलं वीतनिद्रो मयूरः ।</p>
+<p>[ख] काञ्चनी वासयष्टिः (मेघदूते ७१) ।२</p>
+<p>ग] दारवं पात्त्रम् ।3</p>
+<p>[घ] रजतमयी शृङ्खला।</p>
+<p>[ङ] कार्पासमयानि वस्त्राण्यारोग्याय कल्पन्ते ।४</p>
+<p>च] मौक्तिको हारः ।</p>
+<p>[छ] आप्याः कणाः ।° १. शाकुन्तलचतुर्थाङ्कुगतस्य प्रक्षिप्तपद्यस्य द्वितीयोऽयं चरणः । अत्र दार्भमिति चिन्त्यम् । शरादौ पाठाद् नित्यं वृद्धशराबिम्यः (१११३) इति नित्यं मयटि 'दर्भ- मयम्' इत्यूचितम् । २. काञ्चनशब्दो हि बृद्धिर्यस्याचामादिस्तद् बृद्धम् (१०७४) इति वृद्धसञ्ज्ञः । निस्यं वृद्धशरादिम्यः (१११३) इति विकारे मयटि टिङ्ढाणञ् (१२५१) इति डीपि च कृते ‘काञ्चनमयी’ इत्युचितम् । स्थितस्य गतिश्चिन्तनीयेति चेद् — अपवादविषयेऽपि क्वचिद्रत्सर्गोऽभिनिविशते इत्याश्रित्य औत्सगिकेऽणि ततो झीपि 'काञ्चनी' इति सिष्ट्यति । ३. वृद्धसञ्ज्ञो हि दाघशब्दस्तेन निस्यं वृद्धशरादिम्यः (१११३) इति मयटा भाव्यम् । अँतो ‘दारुमयम्’ इत्येव वक्तव्यम् । ४. रजतशब्दाद्विकारेऽर्थे प्राणिरजतादिम्योऽग् (४.३.१५२) इति अत्रि टिड्ढाणञ् (१२५१) इति ङीपि 'राजती शुङ्खला' इति भवितव्यम् । अनुवालावेश्च (४.३.१३८) इति सिद्धेऽप्यति पुनरञ्विधानं मयटो बाधनार्थम् । ४. आच्छादने वर्त्तमानत्वादत्र मयटोऽप्रान्तिः । बिल्वादिम्योऽण् (४.३.१३४) इत्यणि 'कार्पासानि वस्त्राणि' इति साधु। ६. वृद्धसञ्ज्ञो हि मौक्तिकशब्दः । तेन नित्यं वृद्धसरादिम्मः (१११३) इति मयटि मौक्तिकमयो हार इत्येवोचितम् । मौक्तिकानामयम् इति विग्रहे तु वृद्धाच्छः (१०७७) इति शैषिके छे मौक्तिकीयो हार इति वक्तव्यं स्यात् । ७. एकाच् अपृशब्दः । ‘अपां विकाराः’ इति विग्रहे एकाचो निरसं मयटमिच्छन्ति</p>
+<p>(वा०) इति नित्यं मयटि 'अम्मयाः कणाः' इति भवितव्यम् । अवयवार्थे तु दुर्लभो मेयट् प्राण्योषधिवृक्षेषु अन्यतमाभावात् । आप्या इतीष्ट⇒चेद् —अपामिमें आपाः, तस्येदम् (११०१) इति शैषिकोऽण् । आपा एव आप्याः, स्वार्थे ष्यञ् ।</p>
+<p><em>Scan pages 187–198 of the <a href="https://archive.org/details/laghusiddhntaka00dkgoog">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-7.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. अथ शौषिकाः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. अथ शौषिकाः
+</div>
+</div>
+</a>
+<a href="chapter-9.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. अथ ठगधिकारः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. अथ ठगधिकारः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

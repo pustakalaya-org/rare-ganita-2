@@ -1,0 +1,687 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-laghusiddhntaka00dkgoog-text/chapter-3.html">
+<link rel="prev" href="chapter-2.html">
+<link rel="next" href="chapter-4.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. अथ तद्धित-प्रकरणम् - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. अथ तद्धित-प्रकरणम्
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Laghu-siddhānta-kaumudī (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+लधु-सिद्धान्त-कौमुदी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+आत्म-निवेदनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. अथ तद्धित-प्रकरणम्
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-3.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. अथ तद्धित-प्रकरणम्
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 अथ तद्धित-प्रकरणम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अथाऽपत्याधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. अथ रक्ताद्यर्थकाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. अथ चातुरर्थिकाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. अथ शौषिकाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. अथ विकाराद्यर्थकाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. अथ ठगधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अथ यदधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अथ झुयतोरधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. अथ ठञधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. अथ त्वतलोरधिकारः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. अथ भवनाद्यर्थकाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. अथ मत्वर्थीयाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. अथ प्राग्दिशीयाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. अथ प्रागिवीयाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. अथ स्वार्थिकाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+अथ परिशिष्टानि
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 अथ तद्धित-प्रकरणम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-">Chapter 1: अथ तद्धित-प्रकरणम्<a class="headerlink" href="#chapter-1-" title="Permanent link">&para;</a></h1>
+<h2 id="11-">1.1 अथ तद्धित-प्रकरणम्<a class="headerlink" href="#11-" title="Permanent link">&para;</a></h2>
+<p>श्रीवरदराजाचार्यप्रणीता</p>
+<p>∗ लघु-सिद्धान्त-कौमुदी ∗</p>
+<p>श्रीभीमसेनशास्त्रिनिर्मितया भैमीव्याख्ययो द्वासिता</p>
+<p>[पञ्चमो भागः]</p>
+<p>वरेण्यं सच्चिदानन्दं साक्षिणं सर्वं कर्मणाम ।</p>
+<p>आकाराद्यनवच्छिन्नं वन्दे वन्द्यं जगद्गुरुम् ।।१।।</p>
+<p>प्रेरको जगतोऽध्यक्षो धियो यो नः प्रचोदयेतु ।</p>
+<p>शास्त्ररहस्यं नक्चकास्तु हृदये सदा ॥२॥</p>
+<p>येन</p>
+<p>लघु-सिद्धान्त-कौमुद्या भैमोव्याख्याविभूषितः ।</p>
+<p>प्रकृतः पञ्चमो भागो दीपवत्तिमिरं हरेत् ।।३॥</p>
+<p>सूबन्तानि तिङन्तानि कृदन्त-कारकाणि च।</p>
+<p>सुव्याख्याय समासांइच तद्धितान् विवृणेऽधुना ।।४।।</p>
+<p>मामकीनं श्रमं वीक्ष्य पठकाः पाठका अपि ।</p>
+<p>सर्वे मुदमवाप्स्यन्ति संछिन्नोत्थितसंशयाः ॥४॥</p>
+<p>अथ तद्धित-प्रकरणम्</p>
+<p>सुँबन्त, तिङन्त, कृदन्त, कारक और समास इन सब उपजीव्य प्रकरणों के अनन्तर अब यहां से तद्धितप्रकरण प्रारम्भ किया जा रहा है । जैसे धातुओं से विविध प्रत्यय लाने से अनेक प्रातिपदिकों की निष्पत्ति होती है वैसे प्रातिपदिकों से भी विविध तदित प्रत्यय करने पर तदितान्त शब्दों की निष्पत्ति होती है। संस्कृतसाहित्य का अधिकांश भाग तद्धितान्त प्रयोगों से भरा पड़ा है । लोक से लौकिक, वेद से वैदिक, धर्म से धार्मिक, पाणिनि से पाणिनीय, व्याकरण से वैयाकरण, मीमांसा से मीमांसक, ग्राम से ग्रामीण. दशरथ से दाशरथि, मेधा से मेघाविन, गर्ग से गार्ग्य, जन से जनता, अघ्यात्म से आघ्यात्मिक, भूत से भौतिक, दक्षिणा से दाक्षिणात्य, तूला से तूल्य, उपग से औपगव. दिति से दैत्य, अदिति से आदित्य, मुदु से मुदुता मुद्भूत्व और म्रदिमन्, चक्षुष् से चाक्ष्ण, राष्ट्र से राष्ट्रिय, बूष्मद से बूष्मदीय, अस्मद् से अस्मदीय, समाज से सामाजिक, धनुष से धानुष्क, झरण से शरण्य, सभा से सभ्य, कण्ठ से कण्ठघ, दन्त से दन्त्य, मुर्धन से मर्धन्य, अहन से आह्निक, स्त्री से स्त्रैण, प्रोहित से पौरोहित्य इत्यादि तक्वितान्तों के कुछ उदाहरण हैं। ' इस प्रकरण में पढ़े गये प्रत्ययों की तढिताः (९१६) सूत्र से तढित- सञ्जा होसी है।2 ऐतिहासिक दुष्टि से यह प्रकरण अस्पन्त सहरत का है। इस में अनेक प्राचीन स्थानों, जनपदों, नगरों आदि के उल्लेख के साथ-साथ अनेक ऐतिहासिक व्यक्तियों के कुल, कृति, व्यवसाय, सामाजिक रौति-रिवाज एवं भक्ष्याभक्ष्य आदि पर--- बहमुखी प्रकाश पडता है जो प्राचीन भारतीय इतिहास का सुनहरा पन्ना सिद्ध होता है।3 मूनिवर पाणिनि की अष्टाध्यायी का लगभग एक चौथाई भाग इन तद्धितप्रत्ययों .से भरा पडा है। यह प्रकरण अन्य प्रकरणों की अपेक्षा अतीव सरल है। प्रायः तीन- चार सूत्रों से ही रूपसिद्धि हो जाती है। इस प्रकरण में अर्थ का विशेष ध्यान रखना होता है।</p>
+<p>अब सब से प्रथम तद्धितप्रकरणोपयोगी अधिकारसूत्र का अवतरण करते हैं— [लघु०] अधिकारसूत्रम् -- ( १९७) समर्थानां प्रथमाद्वा ।४।१।८२।।</p>
+<p>इदं पदत्रयमधिक्रियते 'प्राग्दिशो विभणितः' (११९७) इति यावत ॥ १. आङ्गल आदि भाषाओं में भी इसी प्रकार के प्रयोग बहुधा देखे जाते हैं । यथा—</p>
+<p>Prison से Prisoner, King से Kingdom, Crime से Criminal, City से</p>
+<p>Citizen, Civil से Civillian, Red से Reddish, Sun से Sunny, Child से</p>
+<p>Childish, Fool से Foolish, Christ से Christion, India से Indian</p>
+<p>आदि । २. तेभ्यः (प्रयोगेभ्यः) हिताः---तद्धिताः । तद्धितप्रत्ययों को इसलिये तद्धित कहते हैं</p>
+<p>क्योंकि ये उन उन प्रयोगों की निष्पत्ति में हितकर अर्थात् सहायक होते हैं । तात्पर्य</p>
+<p>यह है कि इन मत्ययों का उपयोग शिष्टसम्मत इष्ठ प्रयोगों की सिद्धि के लिये ही</p>
+<p>किया जाता है मनमाने नये-नये प्रयोग घडने के लिबे नहीं । इस विषय पर एक •</p>
+<p>टिप्पण तदिताः (९१६) सूत्र पर समासप्रकरण में लिख चुके हैं, उसका भी यहां</p>
+<p>पूनरवलोकन कर लेना चाहिये । ३. इस विषय के लिये श्रीवासुदेवशरण-अग्रवालविरचित पाणिनिकालींग भारतवर्ष</p>
+<p>नामक ग्रन्थ का अवलोकन करें।</p>
+<p>अर्थः ---- समर्थानाम्, प्रथमात् और वा -- इन तीनीं पद्मों का अधिकार किया जाता है। यह अधिकार अष्टाघ्यायी में प्राग्धिशो विभक्तिः (१.३.१) कुत्र तक जाता है।</p>
+<p>व्याख्या—समर्थानाम् ।६।३। (निर्धारणे षष्ठी, समर्थानां मध्य इत्यर्भः) । प्रथमात् । ४। १। वा इत्यव्ययपदम् । यहां तीनों पदों में प्रत्येक पद पर स्वरित का चिह्न होने से स्वरितेनाधिकारः (१.३.११) द्वारा तीनों पदों का पृथक्-पृथक् रूप से अधिकार किया जा रहा है। इस से किसी एक अधिकार के निवृत्त हो जाने पर भी दूसरे की प्रवृत्ति बनी रहती है। प्राग्दिशो विभक्तिः (११९७) सूत्र तक तो तीनों का उपमोग होने से तीनों पदों का अधिकार चलेगा ही, परन्तु आगे स्वायिक प्रत्ययों में अनुपमुनत होने से ‘समर्थानाम्’ और ‘प्रथमात्’ की निवृत्ति हो जायेगी केवल ‘वा’ पर का ही यथासम्भव अधिकार रहेगा । अर्थ:-(समर्थानाम्) समर्थों के मध्य जो समर्थ (इथगात्) प्रथम उच्चरित हो उस से परे (वा) विकल्प कर के व्ययमाण तडित प्रत्यय हों । ध्यान रहे कि इस प्रकरण में प्रत्यबः (१२०), परस्व (१२१), ड्याप्प्रातिपविकात (१११) और तडिता: (११६) के अधिकार पूर्वतः आ रहे हैं।</p>
+<p>यह अधिकारसूत्र है । अधिकारसूत्रों का उपयोग अपने स्थानों पर नहीं हुआ करता । विधिसत्रों में उपस्थित होकर उन के साथ एकवाक्य बन कर इन की चरितार्थता हुआ करती है। यथा - तत्याऽपत्यम् (१००४) यह विधिसूत्र है। यहां प्रथम उज्परित ‘तस्य’ पद है जो षष्ठ्यन्त का उपलक्षण है, अतः तदबोध्य पद को ही प्रक्रियादशा में प्रथम समझा जायेगा । इस से उपगोरपत्यम् इत्यादि में ‘उपनोः’ आदि षष्ठघन्त पदों से ही तद्धितप्रत्ययों की उत्पत्ति होगी प्रथमान्त अपत्यशब्द से नहीं । तद्धितप्रत्यय विकल्प से होते हैं । इस से पक्ष में 'उपगोरपत्यम्' आदि वाक्य तथा 'उपग्वपत्यम्' आदि समास भी हो सकते हैं।</p>
+<p>यहां 'समर्थ' का अभिप्राय 'अर्थबोध कराने में समर्थ' से है। जिस में तत्तत्सन्धि- कार्य हो चुके हों वही पद अर्थवोध कराने में समर्थ हो सकता है अकृत-सन्धिकार्य नहीं। अत: 'समर्थ' से बहां इत्तसन्धिकार्य (इतं सन्धिकार्यं यस्मिन्) पद का ही ग्रहण समझा जायेगा। इस से ‘सु उत्थितस्य अपत्यम्’ यहां अत इब् (१०१४) सूत्र से इन् प्रत्यय हो कर आदिवृद्धि और आब् आदेश करने से ‘सावुत्यितिः’ न बनेगा, अपितु सूत्यित शब्द १. ननु ‘उपग्वपत्यम्’ इति कथं षष्ठीसमासः, तद्धितानां समासापवादत्वात् । न च</p>
+<p>तद्धितानां पाक्षिकत्वात् तदभावपक्षे षष्ठीसमासो निर्बाध इति वाच्यम् । अपवादेन</p>
+<p>मुक्ते पुनरुत्सर्गो न प्रवर्त्तत इति पारे मध्ये षष्ठधा वा (२.१.१७) इति वाग्रहणेन</p>
+<p>ज्ञापितत्वाद् इति चेच्छुणु । देवयज्ञि-शोचिवृक्षि-सात्यमुप्रि-काण्ठैविद्धिम्योऽन्यतर-</p>
+<p>स्याम् (४.१.८१) इति पूर्वसूत्राद् 'अन्यतरस्याम्'-ग्रहणानुवृत्तैः समासोऽपि सिध्यति । से ही इञ प्रत्यय होकर ‘सौत्यितिः’ बनेगा । इसी प्रकार ‘वि ईक्षमाणस्य अपत्यम’ यहां 'वायिक्षमाणिः' न बनकर 'बैक्षमाणिः' ही बनेगा ।9</p>
+<p>यहां यह विशेष ध्यातव्य है कि अत्यन्त स्वार्थिक प्रत्ययों को छोड कर अन्य तबितप्रत्ययों की उत्पत्ति सुँबन्तों से ही हुआ करती है केवल ‘उपगु’ आदि शुद्ध प्रातिपदिकों से नहीं। रतद्वितप्रत्यय अलौकिकविग्रह में ‘उपगु डस्’ आदि सुंबन्तों से ही होते हैं।3</p>
+<p>तो इस प्रकार तदितविधान पदविधि है । अतः समर्थः पदविधिः (९०४) परिभाषाद्वारा समर्थपदों से ही तदितप्रत्ययों का विधान होगा असमर्थ पदों से नहीं। यया— कम्बलमूपगोरपत्यं देवदत्तस्य (कम्बल तो उपगु का है, सन्तान देवदत्त की है) । यहां उपगण्चन्द्र का कम्बल के साथ सम्बन्ध है अपत्य के साथ नहीं, अतः एकार्थीभाव- सामर्थ्य के न रहने से 'उपगोरपत्यम्' में तदित की उत्पत्ति नहीं होती ।*</p>
+<p>कई लोग समर्थानां प्रथमाहा के स्थान पर समर्थात्प्रथमाहा ऐसा सत्र पसन्द करते हैं । 'समर्थानाम्' में बहुवचन का निर्देश उन्हें उपयुक्त प्रतीत नहीं होता ।</p>
+<p>स्मरणीय सार----</p>
+<p>(१) तदितप्रत्यय उस शब्द से होते हैं जिस में सन्धिकार्य किया जा चुका हो ।</p>
+<p>(२) तस्यापत्यम् (१००४), तेन रक्तं रागात् (१०३३), तेन प्रोक्तम् (११०८), तस्य समूहः (१०४७), तत आगतः (१०९८) इत्यादि प्रत्ययविधायकसूत्रों में तस्य, तेन, ततः आदि जा प्रथम पढे गये पद, तदबोध्य शब्दों से ही तद्धितप्रत्यय हुआ करते हैं । १. जैसाकि महाभाष्य में यहां स्पष्ट लिखा है----</p>
+<p>किम्पुनः समर्थम् ? अर्थाभिधाने यत्समर्थम् । कि पुनस्तत् ? इतवर्णानुपूर्वीकं</p>
+<p>पदम् । सौत्थितिः । वैक्षमाणिः ।</p>
+<p>(महाभाष्य ४.१.८२) २. अत एव घकालतनेषु कालनाम्नः (६.३.१६) यहां तरप् तमप् इन तद्धित प्रत्ययों</p>
+<p>के परे रहते सप्तमी के अलुक् का विधान किया गया है । यदि तदितप्रत्ययों की</p>
+<p>उत्पत्ति सुंबन्त से न होकर केवल प्रातिपदिक से ही होती तो तरप्-तमप् आदि</p>
+<p>तदितप्रत्ययों के परे होने पर सुँप के न होने से उस के लुक या अलुक का प्रश्न ही</p>
+<p>पैदा न होता। अतः इस से सूतरां सिद्ध होता है कि सुंबन्तों से ही तद्धितों की</p>
+<p>उत्पत्ति होती है। ३. तदितों में भी समासों की तरह लौकिक और अलौकिक दो प्रकार का विग्रह हुआ</p>
+<p>करता है । ‘उपगोरपत्यम्’ यह लौकिकविग्रह तथा ‘उपगु ङस् + अण्’ यह अलौकिक</p>
+<p>विग्रह है। ४. जब पद मिल कर परस्परसम्बद्ध एक अर्थ की प्रतीति कराते हैं तो वहां एकार्थी-</p>
+<p>भावरूप सामर्थ्य होता है । समास, तद्धित आदि पदविधियों में यही सामर्थ्य पाया</p>
+<p>जाता है ।</p>
+<p>(३) तद्धितप्रत्यय विकल्प से होते हैं अतः पक्ष में वाक्य तथा यथासम्भव समास भी हो सकता है।</p>
+<p>(४) तद्धितप्रत्यय (अत्यन्त स्वाधिकों को छोड़ कर) सुँबन्तों से ही होते हैं केवल प्रातिपदिकों से नहीं । जहां प्रातिपदिकों से विधान कहा है वहां पर भी तत्तत्प्रकृतिक सुंबन्तों से ही विधान समझना चाहिये।</p>
+<p>(४) तदितप्रत्ययों के विधान में भी समर्यंगरिभाषा (समर्थः पदविधिः १०४) प्रवृत्त हो जाती है। अतः समर्थ पदों से ही तद्धितप्रत्ययों की उत्पत्ति होती है असमर्थ पदों से नहीं । यथा - ‘ऋद्धस्य उपगोरपत्यम्, कम्बलमुपगोरपत्यं देवदत्तस्य’ इत्यादियों में उपगुशब्द से अपत्यार्थ में अणु प्रत्यय नहीं होता । 9</p>
+<p>अब प्राग्दीव्यतीय तद्धितों का वर्णन करने से पूर्व कुछ साधारण (सामान्य) प्रत्ययों को दर्शति हैं--- [लघु०] विधि-सूत्रम्'---(१९८८) अश्वपत्यादिम्यश्च ।४।१।८४।।</p>
+<p>एभ्योऽणु स्यात् प्राग्दीव्यतीयेष्वर्थेषु । अश्वपतेरपत्यादि आश्वपतम् । गाणपतम् ॥</p>
+<p>अर्थः---अश्वपति आदि झब्दों से (भी) प्राग्दीव्यतीय अर्थों में तद्धितसंज्ञक अण् प्रत्त्यय हो ।</p>
+<p>व्याख्या----अश्वपत्यादिभ्यः ।४्।३। च इत्यव्ययपदम् । अण् ।१११। प्राग् इत्यव्यय- पदम् । दीव्यतः । १। १। (प्राग्वीव्यतोऽण् सूत्र से) । तदिताः यह अधिकृत है । अश्वपति- म्रब्द आदिर्येषां तेऽक्ष्वपत्यादयस्तेभ्यः = अक्ष्वपत्यादिभ्यः । तदगुणसंविज्ञानबहव्रीहि- समासः । अर्थः----(अश्वपत्यादिभ्यः) अश्वपति आदि शब्दों से (च) भी (तद्धितः) तद्धित संज्ञक (अण्) अण् प्रत्यय होता है (दीव्यतः) तेन बीव्यति खनति जयति जितम् सूत्र से (प्राक्) पूर्व के अर्थों में ।</p>
+<p>आगे तेन बीम्यति सनति जयति जितम् (१११७) सूत्र आयेगा । इस सूत्र से पहले-पहले तस्यापत्यम् (उस की सन्तान), तेन रक्तं रागात् (उस से रङ्गा गया) इत्यादि जो अर्थं निर्दिष्ट किये गये हैं उन्हें प्राग्दीव्यतीय अर्थ कहते हैं ।3 इन अर्थों में अश्वपति १. समर्थः पदविधिः (९०४) का सामर्थ्य तथा समर्थानां प्रथमाद्वा (९९७) का सामर्थ्य</p>
+<p>परस्पर बिल्कुल भिन्न प्रकार का होता है । इस के उपर्यक्त सुक्ष्मभेद को बुद्धि में</p>
+<p>ठीक तरह से बिठा सेना चाहिये ।</p>
+<p>प्राग्दीव्यतोऽर्थबोधकेषु इदमधिक्रियते इत्यादिप्रकारेण एषामप्यधिकारत्वं बोघ्यम् ।</p>
+<p>तेष्वयम्भवतीति विधायकत्वमेवेत्यन्ये—इति दित्यदित्यादित्यसूत्रभाष्योद्योते नागेशः । ३. दीव्यतः प्राक् प्राग्दीव्यत्, अपपरिबहिरञ्चवः पञ्चम्या (२.१.११) इत्यव्ययीभाव: ।</p>
+<p>तत्र भवाः प्राग्दीव्यतीयाः । वृद्धाच्छः (१०७७) इति छः । लघुसिद्धान्तकौमूदी में</p>
+<p>मुख्यतः प्राग्दीव्यतीय अर्थ इस प्रकार से दिये गये हैं - १. तस्यापत्यम् (१००४) । आदि शब्दों से अण् प्रत्यय होता है। अश्वपत्यादि एक गण है।</p>
+<p>वह सूत्र आगे आने वाले बित्यबित्याबित्यपत्युत्तरपबाज्ज्यः (९९९) सूत्रद्वारा प्राप्त ‘ण्य’ प्रत्यय का अपवाद है । सूत्र के उदाहरण यथा---</p>
+<p>अश्वपतेरपत्यादि३ आश्वपतम् (अश्वपति की सन्तान आदि) । तद्धितप्रत्ययों की उत्पत्ति संबन्तों से ही होती है – इस नियम के अनुसार यहां ‘अग्वपति ङस्’ आदि से तस्वाऽपरयम् (१००४, उस की सन्तान) आदि प्राग्दीव्यतीय अर्थों में अश्वपत्यादिम्यश्च (१९८८) इस प्रकृतसूत्र से तदितसंज्ञक अण् प्रत्यय हो कर 'अख्यपति डस् + अण्' हुआ । अब क्रुत्तद्वितसमासाक्त्व (११७) से समग्र समुदाय की प्रातिपदिकसंज्ञा हो कर सुँगे धात-प्रात्तिपदिकयोः (७२१) सूत्रद्वारा प्रातिपदिक के अवयव सुंप् (डस्) का लुक् करने से ‘अश्वपति – अणु’ रहा । पुनः अण् प्रत्यय के णकार की हलन्त्यम् (१) से इत्संज्ञा और तस्य लोप: (३) से उस इत् का लोप हो जाता है-अख्यपति + अ । अण् प्रत्यय के णित्त्व के कारण तद्वितेष्वचामादेः (९३८) सूत्र से ‘अश्वपति’ अज्ज के आदि अकार</p>
+<p>२. तेन रक्तं रागात् (१०३३) । ३. नक्षत्रेण युक्त: काल: (१०३४) । ४. दुष्टं</p>
+<p>साम (१०३६) । ५. परिवृतो रथः (१०३८) । ६. तत्रोद्धृतममत्रेम्यः (१०३९) ।</p>
+<p>७. संस्कृतं भक्षाः (१०४०) । ८. साऽस्य देवता (१०४१) । १. तस्य समूहः</p>
+<p>(१०४७) । १०. तबधीते तहेब (१०५३) । ११. तबस्मिन्नस्तीति बेसे तन्नाम्नि</p>
+<p>(१०४६)। १२. तेन निर्वृत्तम् (१०४७)। १३. तस्य निवासः (१०४८)।</p>
+<p>१४. अदूरभवश्च (१०४६) । १४. शेषे (१०६८) । १६. तत्र जातः (१०८७) ।</p>
+<p>१७. प्रायभवः (१०८९) । १८. सम्भूते (१०६०) । १९. तत्र भवः (१०९२) ।</p>
+<p>२०. तत आगतः (१०६८)। २१. प्रभवति (११०३)। २२. तद् गच्छति</p>
+<p>पथिद्रतयोः (११०४) । २३. अभिनिष्कामति द्वारम् (११०५) । २४. अधिकृत्य</p>
+<p>इते ग्रन्थे (११०६)। २४. सोऽस्य निवासः (११०७)। २६. तेन प्रोक्सम्</p>
+<p>(११०८) । २७. तस्येवम् (११०६) । २८. तस्य विकार: (१११०) । इन के</p>
+<p>अतिरिक्त कुछ अन्य अर्थों का भी अष्टाघ्यायी में उल्लेख किया गया है। १. अश्वपत्यादिगण यथा----</p>
+<p>अश्वपति । ज्ञानपति । शतपति । धनपति । गणपति । स्थानपति । यज्ञपति ।</p>
+<p>राष्ट्रपति । कुलपति । गृहपति । पग्रुपति । धान्यपति । धन्वपति । बन्धुपति ।</p>
+<p>धर्मपति । सभापति । प्राणपति । क्षेत्रपति । २. आदि शब्द से अन्य भी प्राग्दीव्यतीय अर्थों का यथासम्भव संग्रह कर लेना चाहिये।</p>
+<p>यथा — अक्ष्वपत्तीनां समूहः । अक्ष्वपतेर्जातः । अक्ष्वपतेरागतः । अक्ष्वपतौ भवः ।</p>
+<p>अश्वपर्तेनिवासः । अश्वपतेरिदम् इत्यादि । इसी प्रकार आगे भी समझ लेना</p>
+<p>चाहिये । को आकार वृद्धि तथा यस्येति च (२३६) से भसंज्ञक 'इकार का लोप करने पर आक्ष्वपत् 🕂 अ == ‘आक्ष्वपत’ यह तद्धितान्त शब्द निष्पन्न हुआ । तद्धितान्त होने से प्रातिपदिकसंज्ञा के कारण इस से स्वादिप्रत्ययों की उत्पत्ति होती है । विशेष्यानूसार यहां लिङ्ग की व्यवस्था होती है। सामान्य की अपेक्षा से नपुंसक में प्रथमा के एकवचन की विवक्षा में सुं प्रत्यय ला कर अतोऽम् (२३४) से उसे अम् आदेश तथा अमि पूर्वः (१३४) से पूर्वरूप एकादेश करने पर ‘आश्वपतम्’ प्रयोग सिद्ध हो जाता है । विशेष्य के पुलिङ्ग होने पर ‘आश्वपतः’ एवं स्त्रीलिङ्ग होने पर टिड्ढाणम्० (१२५१) से ङीप् हो भसंज्ञक अकार का लोप कर विभक्तिकार्य करने से ‘आश्वपती’ बनेगा।</p>
+<p>दूसरा उदाहरण — गणपतेरपत्यादि गाणपतम् (गणपति की सन्तान आदि) । गणपतिशब्द भी अश्वपत्यादिगण में पढ़ा गया है अत: इस से भी प्राग्दीव्यतीय अर्थों में पूर्वोक्तप्रकारेण अण् प्रत्यय, प्रातिपदिकसंज्ञा, सुंब्लुक्, आदिवृद्धि तथा भसंज्ञक अकार का लोप कर विभक्तिकार्यं करने से ‘गाणपतम्’ प्रयोग सिद्ध हो जाता है।</p>
+<p>नोट - कई लोग 'गणपतिर्देवताऽस्य' इस विग्रह में साऽस्य देवता (१०४१) इस प्राग्दीव्यतीय अर्थ में अग्रिम दित्यदित्यादित्यपत्युत्तरपदाण्ण्यः (१९१) सूत्र से ण्य (य) प्रत्यय कर ‘गाणपत्यो मन्त्रः’ (गणपतिदेवतावाला मन्त्र) इस प्रकार लिखते हैं। वह सर्वथा अपशब्द समझना चाहिये। गणपतिशब्द से समस्त प्राग्दीव्यतीय अर्थों में प्रकृतसूत्रद्वारा अण् प्रत्यय ही होगा । अतः ‘गाणपतो मन्त्रः’ कहना ही शुद्ध है ।</p>
+<p>यहां यह भी विशेष ध्यातव्य है कि इस प्राग्दीव्यतीयप्रकरण में प्राग्दीव्यतोऽण् [(४.१.८३) अर्थः—तेन बीव्यति सनति जयति जितम् (१११७)— सूत्र से पूर्व अण् प्रत्यय का अधिकार जानना चाहिये] सूत्रद्वारा अण् प्रत्यय का अधिकार किया गया है। शेष सब प्रत्यय इस के अपवाद हैं। जहां अन्य कोई विशेष प्रत्यय विधान न किया जायेगा वहां सामान्यतः अण् प्रत्यय ही होगा । अश्वपत्यादिगण में सामान्यप्राप्त अण् प्रत्यय को बाध कर दित्यदित्यादित्यपत्यु सरपदाण्ण्यः (१९९१) इस अग्रिमसूत्रद्वारा ‘ण्य’ प्रत्यय प्राप्त होता था परन्तु हमें यहां अण् प्रत्यय करना ही अभीष्ट है अतः उस का पुरस्तादपवाद यह प्रकृतसूत्र समझना चाहिये ।</p>
+<p>अब सामान्यप्राप्त अण् के अपवाद ‘ण्य’ प्रत्यय का विधान करते हैं — [लघु०] विधि-सूत्रम्—( १९१)</p>
+<p>दित्यदित्यादित्यपत्युत्तरपदाण्ण्यः । ४।१।८४।।</p>
+<p>पत्युत्तरपदाच्च प्राग्दीव्यतीयेष्वर्थेषु ण्यः स्यात् ।</p>
+<p>दित्यादिभ्यः अणोऽपवादः । दितेरपत्यं दैत्यः । अदितेरादित्यस्य वा अपत्यम् — १. तदितप्रत्यय स्वादिप्रत्ययों के अन्तर्गत हैं अतः यकारादि और अजादि तदितों के</p>
+<p>परे होने पर बचि भम् (१६४) से पूर्व की भसञ्झा तथा हलादियों के परे होने</p>
+<p>पर स्वादिष्वसर्वनामस्याने (१६४) द्वारा पूर्व की पदसंज्ञा जाननी चाहिये ।</p>
+<p>अर्थः --- दिति (दैत्यों की माता), अदिति (देवताओं की माता) और आदित्य (सूर्य) शब्दों से तथा पतिशब्द जिन का उत्तरपद हो ऐसे शब्दों से प्राग्दीव्यतीय अर्थों में 'ण्य' प्रत्यय हो । यह सूत्र अण् प्रत्यय का अपवाद है ।</p>
+<p>व्याख्या — दित्यदित्यादित्यपत्युत्तरपदात् ।४।१। ण्यः ।१।१। प्राक् इत्यव्ययपदम् । दीव्यतः । १। १। (प्राग्दीव्यतोऽण् इस अधिकारसूत्र से) । प्रत्ययः, परश्च, इम्पाप्प्राति- परिकात, तदिता: इत्यादि सब पूर्वतः अधिकृत हैं । समासः--पतिशब्द उत्तरपदं यस्य स पत्युत्तरपदः (शब्दः), बहुव्रीहिसमासः । दितिश्च</p>
+<p>अदितिश्च आदित्यश्च पत्युत्तरपदश्च दित्यदित्यादित्यपत्युत्तरपदम्, तस्मात् = दित्यदित्यादित्यपत्युत्तरपदात्, समाहारद्वन्द्वः । अर्थः—(दीव्यतः) दीव्यत् से (प्राक्) पहले के अर्थों में (दित्यदित्यादित्य- पत्यूत्तरपदात) दिति, अदिति और आदित्य शब्दों से एवं पतिशब्द जिन का उत्तरपद हो ऐसे समस्त शब्दों से भी परे (तद्धितः) तद्धितसंज्ञक (ण्यः) ण्य प्रत्यय हो जाता है । प्राग्वीव्यतोऽण् (४.१.८३) द्वारा अधिकृत अण् प्रत्यय का यह अपवाद है। उदाहरण यथा-</p>
+<p>दितेरपत्यं दैत्यः (दिति की सन्तान) । यहां ‘दिति ङस्’ इस सुँबन्त प्रातिपदिक से तस्यापत्यम् (१००४) के अर्थ में प्राग्दीव्यतोऽण् (४.१.८३) इस सामान्यप्राप्त अणप्रत्यय का बाध कर प्रकृत दित्यदित्यादित्यपत्युत्तरपदाण्ण्यः (१९१३) सूत्र से ण्यप्रत्यय हो कर तद्धितान्तत्वेन समग्र समुदाय की प्रातिपदिकसंज्ञा (११७), सुंब्लूक् (७२१), चट्ट (१२६) से ण्यप्रत्यय के आदि णकार की इत्संज्ञा एवं सस्य लोपः (३) से उस का लोप करने पर ‘दिति + य’ हुआ । अब तद्धित प्रत्यय के णित्त्व के कारण तद्वितेष्वचामादेः (९३८) सूत्रद्वारा अङ्ग के आदि अच् इकार को ऐकार वृद्धि तथा यस्येति च (२३६) से भसंज्ञक अन्त्य इकार का लोप करने से ‘दैत्य’ शब्द बना । अब विशेष्यानुसार पुंलिङ्ग में सुँविभक्ति लाने पर सकार को देल्व तथा रेफ को विसर्ग आदेश करने से ‘दैत्य:’ प्रयोग सिद्ध हो जाता है।</p>
+<p>अदितेरपत्यम् आदित्यः (अदिति की सन्तान) । यहां भी पूर्ववत् ‘अदिति इस’ से अपत्यार्थ में प्रकृतसूत्र से ण्यप्रत्यय, प्रातिपदिकसंज्ञा, सुँब्लुक्, आदिवृद्धि तथा भसंज्ञक इकार का लोप कर विभक्ति लाने से ‘आदित्यः’ प्रयोग सिद्ध हो जाता है ।</p>
+<p>आदित्यस्य अपत्यम् आदित्यः (आदित्य की सन्तान) । यहां ‘आदित्य ङस’ इस सुँबन्त से अपत्यार्थ में ण्यप्रत्यय, प्रातिपदिकसंज्ञा, सुँब्लुक्, आदिवृद्धि तथा भसंज्ञक अकार का लोप हो कर ‘आदित्य् + य’ हुआ । अब इस अवस्था में पूर्व यकार का वैकल्पिक लोप करने के लिये अग्रिमसूत्र प्रवृत्त होता है— १. पर्जन्यवल्लक्षणप्रवृत्तिः (जैसे बादल, जल और स्थल सब जगह एक समान वृष्टि</p>
+<p>करते हैं वे यह नहीं देखते कि जल में बरसना व्यर्थ और स्थल में उपयोगी है</p>
+<p>वैसे सूत्रों की भी प्रवृत्ति होती है) इस परिभाषा के कारण दीर्घ आकार को भी</p>
+<p>पून: वृद्धि आदेश के द्वारा आकार आदेश हो जाता है । [लघु०] विधि-सूत्रम्—(१०००) हलो यमां यमि लोपः ।८।४।६३।।</p>
+<p>वा स्यात् । इति यलोपः । आदित्यः । प्राजापत्यः ।।</p>
+<p>अर्थः---हल् से परे यम् वर्णों का लोप हो विकल्प से, यदि यम् वर्ण परे हो तो ।</p>
+<p>व्याख्या - हलः । ४। १। यमाम् । ६। ३। यमि ।७। १। लोपः । १। १। अन्यतरस्याम् 1७।१। (झयो होऽन्यतरस्याम् से) । अर्थः---(हलः) हल् से परे (यमाम्) यम्प्रत्या- हारान्तर्गत वर्णों का (अन्यतरस्याम्) एक अवस्था में (लोपः) लोप हो जाता है (यमि) यम परे हो तो । एक अवस्था में लोप कहने से दूसरी अवस्था में लोप न होगा, अतः विकल्प सिद्ध हो जायेगा । यम् प्रत्याहार में अन्तःस्य तथा वर्गों के पञ्चम वर्ण आते हैं। यथासंख्यमनदेशः समानाम् (२३) परिभाषा के अनुसार यकार परे होने पर यकार का, वकार परे होने पर वकार का इत्यादि प्रकारेण लुप्यमान यम् से तादृग यम परे होने पर ही लोप होगा।</p>
+<p>‘आदित्य् + य’ यहां तकार हल् से परे ‘यू’ इस यम् का प्रकृत हलो यमां यमि लोप: (१०००) सूत्र से वैकल्पिक लोप हो जायेगा क्योंकि ‘ण्य’ वाला ‘य’ दूसरा यमं वर्ण परे है ही । अतः लोपपक्ष में 'आदित्यः' तथा लोपाभाव में 'आदित्य्यः' इस प्रकार दो रूप बनेंगे।*</p>
+<p>अत एव ‘माहात्म्यम्, तादात्म्यम्’ इत्यादियों में मकार यम् के परे होने पर तकार</p>
+<p>यम् का लोग नहीं होता ।</p>
+<p>द्विविधो हि आदित्यशब्दोऽवगन्तव्यः । एकस्तावद् अदितेरपत्यम् इत्यर्थे व्युत्पादितः ।</p>
+<p>द्वितीयोऽपत्यार्थभिन्नजाताद्यर्थे ‘अदितौ जातः’ इत्यादिप्रकारेण निष्पादितः ।</p>
+<p>उभयत्र अदितिशब्दाद् विस्यवित्यावित्य० (१९१) सूत्रेण ण्यप्रत्ययो भवति ।</p>
+<p>परं यदा आदित्यशब्दात् प्राग्दीव्यतीयेष्वर्थेषु ण्यप्रत्ययः क्रियते तदा द्विविधाभ्यामपि</p>
+<p>आदित्यशब्दाभ्यां समानेऽपि ण्यप्रत्यये प्रक्रियावैषम्यं भवति । तत्रादौ जाताद्यर्थे</p>
+<p>व्यूत्पादितस्य आदित्यशब्दस्य प्रक्रियेत्थम् ---</p>
+<p>जाताद्यर्थे निष्पन्नाद् आदित्यशब्दाण्ण्ये आदिवृद्धौ, यस्येति च (२३६) इति</p>
+<p>भस्याकारस्य लोपे 'आदित्य् + य' इति स्थिते यणो मयो द्वे वाच्ये (वा०) इति</p>
+<p>पूर्वयकारस्य विकल्पेन द्वित्वे हलो यमां यमि लोपः (१०००) इति वा यलोपः ।</p>
+<p>त्तदेवम्—</p>
+<p>द्वित्वे सति कृते लोपे-आदित्य्यः ।</p>
+<p>द्वित्वे सति लोपाभावे - आदित्य्य्यः ।</p>
+<p>द्वित्वाभावे कृते लोपे-आदित्यः ।</p>
+<p>द्वित्वाभावे, लोपाभावे---आदित्य्य: ।</p>
+<p>इत्यम् एकयं द्वियं त्रियं चेति त्रीणि रूपाणि सिध्यन्ति । अपत्यप्रत्ययान्ताद</p>
+<p>आदित्यशब्दाण्ण्ये, आदिवृद्धौ, भस्याकारस्य लोपे च कृते ‘आदित्य् + य' इति</p>
+<p>स्थितौ आपत्यस्य च तद्धितेऽनाति (६.४.१५१) इति पूर्वयकारस्य नित्यं लोपे</p>
+<p>'आदित्यः' इत्येकयमेव रूपम् ।</p>
+<p>यहां यह बात विश्वेषतः ध्यातव्य है कि हल् से परे ही यह यमोयमिलोप प्रवृत्त होता है । अन्नम्, प्रसन्नम् आदि में अच् से परे यह लोप नहीं होता ।</p>
+<p>अब पत्युत्तरपदों से ण्य का उदाहरण यथा---</p>
+<p>प्रजापतेरपत्यं प्राजापत्यः (प्रजापति की सन्तान) । ‘प्रजापति’ में षष्ठीतत्पुरुष- समास है---प्रजायाः पतिः प्रजापतिः । प्रजापतिशब्द में 'पति' शब्द उत्तरपद में है । अत: सुंबन्त प्रजापतिशब्द से अपत्यार्थ में प्रकृत दित्यदित्यादित्यपत्युत्तरपदाण्ण्यः (९९९) सूत्र से ण्यप्रत्यय, सुंब्लुक् (७२१), आदिवृद्धि (९३८) तथा यस्येति च (२३६) से भसंज्ञक इकार का लोप करने पर—प्राजापत् + य == ‘प्राजापत्यः’ प्रयोग निष्पन्न हो जाता है ।</p>
+<p>इसी प्रकार-सेनापतेरपत्यादि सैनापत्यम् । बृहस्पतेरपत्यादि बार्हस्पत्यम् । इत्यादि ।</p>
+<p>अब प्राग्दीव्यतीयप्रकरण में और्त्सांगक अण् के अपवाद कुछ वार्त्तिकों का उल्लेख करते हैं---- [लघ्०] ग॰--(६७) देवाद् यञजौ ।।</p>
+<p>दैव्यम् । दैवम् ।।</p>
+<p>अर्थः—देवशब्द से प्राग्दीव्यतीय अर्थों में तद्धितसञ्ज्ञक यज् और अज् प्रत्यय हों ।</p>
+<p>व्यास्या--देवात् । ५। १। यत्र ने । १। २। यत्र् च अत् च यत्र त्रौ, इतरेतरद्वम्द्वः । यह वात्तिक तदिताः (११६) के अधिकार में दित्यदित्यादित्य० (१९१) सूत्र पर महाभाष्य में पढ़ा गया है । अतः प्राग्दीव्यतीय अर्थों में ही अण् का अपवाद जानना चाहिये। अर्थ:---(प्राग् दीव्यतः) दीव्यत् से पहले के अर्थों में (देवात्) देवशब्द से (तदितौ) तदितसञ्जन (यलनौ) यन् और अन् प्रत्यय हो जाते हैं। यन् और अन् में बकार इत है । उदाहरण यथा—</p>
+<p>देवस्य अपत्यादि दैव्यं दैवं वा (देव की सन्तान आदि) । सुँबन्त देवशब्द से अपत्य आदि प्राग्दीव्यतीय अर्थों में औत्सर्गिक अण् के अपवाद प्रकृत देवाद् यत्र औ (वा० ६७) वात्तिक से यञ् या अञ् प्रत्यय होकर प्रातिपदिकसंज्ञा, सुंब्लुक्, आदिवृद्धि से एकार को ऐकार तथा यस्येति च (२३६) से भसंज्ञक अकार का लोप करने पर यल्पक्ष में ‘दैव्यम्’ और अल्पक्ष में ‘दैवम्’ प्रयोग निष्पन्न होता है । १ अण् और अल् १. घ्यान रहे कि अञ्रपक्ष में 'दैव' शब्द से स्त्रीत्व की विवक्षा में टिङ्ढाणञ्.</p>
+<p>(१२५१) सूत्र से ङीप् प्रत्यय हो कर भसंज्ञक अकार का यस्येति च (२३६) से</p>
+<p>लोप करने पर ‘दैवी’ प्रयोग सिद्ध हो जाता है। परन्तु यञ्पक्ष में दैव्यशब्द से</p>
+<p>स्त्रीत्व की विवक्षा में यत्र क्ष (१२४२) सूत्रद्वारा ङीप्न हो कर अजाद्यतष्टाप्</p>
+<p>(१२४९) से टाप् ही होता है-दैव्या । इस का कारण यह है कि यअश्व (१२५२)</p>
+<p>सूत्र में अपत्याधिकारपठित यञ् प्रत्यय का ग्रहण ही अभीष्ट है । यहां ‘दैव्य’ में</p>
+<p>हुआ यञ्त्रत्यय अपत्याधिकार में पढ़ा नहीं गया अपितु अपत्याधिकार से पूर्व</p>
+<p>,प्राग्दीव्यतीय साधारणप्रत्ययों के प्रकरण में पढ़ा गया है । इस का विशेष विवेचन</p>
+<p>स्त्रीप्रत्यय-प्रकरण में यत्रक्ष (१२४२) सूत्र पर इसी व्याख्या में देखें । प्रत्ययों में स्वर का ही अन्तर पड़ता है। यदि अण् होता तो शब्द अन्तोदात्त होता जो अनिष्ट था। अब अञ् करने से आद्युदात्तस्वर होता है जो अभीष्ट है।</p>
+<p>अब दूसरे वात्तिक का अवतरण करते हैं--- [लघु०] वा॰-(६८) बहिषष्टिलोपो यञ् च ॥</p>
+<p>बाह्यः ॥</p>
+<p>अर्चः--- 'बहिस्' शब्द से प्राग्दीव्यतीय अर्थों में तद्धितसंज्ञक यग् प्रत्यय तथा बहिस् की टि (इस्) का लोप हो जाता है।</p>
+<p>व्याख्या --- बहिषः ।४।१। टिलोपः ।१।१। यञ् ।१।१। च इत्यव्ययपदम् । प्राक् इत्यव्ययपदम् । दीव्यतः ।४।१। (प्राग्वीव्यतोऽण् से) । टेर्लोपः टिलोपः, षष्ठीतत्पुरुषः । अर्थः---(दीव्यतः) दीव्यत्झब्द से (प्राक्) पहले के अर्थों में (बहिषः) बहिस् अब्यय से (यञ) यञ् प्रत्यय (च) तया (टिलोपः) बहिस् की टि का लोप हो जाता है। अचेऽन्स्यादि टि (३१) के अनुसार बहिस् की टि ‘इस्’ है । यब् में बकार इत् है जो तदितेष्वचामादेः (१३८) द्वारा आदिवृद्धि के लिये जोड़ा गया है । उदाहरण यथा---</p>
+<p>बहिर्भवः---बाह्यः (बाहर में होने वाला अर्थात् बाहरी) । ‘बहिस्’ यह स्वरादि- गणपठित अव्यय है। 'बहिस् डिं' इस सुँबन्त से तत्र भवः (१०६२) इस प्राग्दीव्यतीय अर्थ में औत्सर्गिक अण् प्रत्यय का बाध कर प्रकृत बहिवष्टिलोपो यञ् च (वा० ६८) वात्तिक से यव प्रत्यय, प्रातिपदिकसंज्ञा, सुंब्लुक् के, आदिवृद्धि तथा इसी वात्तिक से ‘इस्’ टिका लोप हो कर3—बाह् +य=‘बाह्य’ बना। अब विशेष्यानुसार विभक्तिकार्य के प्रसङ्घ में पंलिङ्ग में ‘बाह्यः’ प्रयोग सिद्ध हो जाता है। 3 स्त्रीलिङ्ग में टाप् (१२४९) प्रत्यय ला कर 'बाह्या' तथा नपुंसकलिङ्ग में 'बाह्यम्' बनेगा। वस्तुतः अव्ययों से सुँप् का लुक् अन्तरङ्ग होने से अव्ययादाप्सुँपः (३७२) द्वारा</p>
+<p>सब से पहले ही हो जाता है। वह इतने काल तक प्रतीक्षा नहीं करता। अतः यहां</p>
+<p>‘बहिस ङि’ से प्रत्ययविधान प्राथमिक विद्यार्थियों को समझाने के लिये ही किया</p>
+<p>गया है । २. यद्यपि अव्ययानां भमात्रे टिलोपः (वा० ५४) इस वात्तिक से ही बहिस् अव्यय</p>
+<p>की टि का लोप हो सकता था पुनः यहां उस का विधान उस वात्तिक की अनित्यता</p>
+<p>का द्योतक है। इस से अव्ययों की भसंज्ञक टिका क्वचित् लोप नहीं भी होता।</p>
+<p>यया----आराद् भवः----आरातीयः, यहां टि का लोप नहीं हुआ । ३. तानीन्द्रियाण्यविकलानि तदेव नाम</p>
+<p>सा बुद्धिरप्रतिहता वचनं तदेव।</p>
+<p>अर्थोज्मणा विरहित; पुरुषः स एव</p>
+<p>बाह्यः क्षणेन भवतीति विचित्रमेतत् ॥ (पञ्चतन्त्र) ४. या वेदबाह्या स्मृतयो याश्च काश्च कुदुष्टयः ।</p>
+<p>सर्वास्ता निष्फलाः प्रेत्य तमोनिष्ठा हि ताः स्मृताः ॥ (मनु० १२.९४)</p>
+<p>अब बहिस्विषयक एक अन्य वात्तिक का अवतरण करते हैं--- [लघु०] वा०--(६९) ईकक् च ॥</p>
+<p>अर्थः---बहिस्शब्द से प्राग्दीव्यतीय अर्थों में तद्धितसंज्ञक ईकक् प्रत्यय तथा बहिस की टिका लोप भी हो जाता है ।</p>
+<p>व्याख्या — बहिषः ।४।१। टिलोपः ।१।१। (पूर्वोक्त वार्त्तिक से) । ईकक् ।१।१। च इत्यव्ययपदम् । दीव्यतः ।४।१। प्राक् इत्यव्ययपदम् (प्राग्दीव्यतोऽण् सूत्र से) अर्थः--- (दीव्यतः प्राक्) दीव्यत् से पहले के अर्थों में (बहिषः) बहिस् अव्यय से (ईकक्) ईकक् प्रत्यय (च) तथा बहिस् की (टिलोपः) टि का लोप भी हो जाता है</p>
+<p>ईकक प्रत्यय का अन्त्य ककार हलन्त्यम् (१) द्वारा इत्संज्ञक हो कर लुप्त हो जाता है। ‘ईक’ मात्र अवशिष्ट रहता है। प्रत्यय का कित्करण आदिवृद्धि के लिये किया गया है । इसे दर्शाने के लिये अग्रिमसूत्र का अवतरण करते हैं--- [लघु०] विधि-सूत्रम्— (१००१) किति च ।७।२।११८।।</p>
+<p>किति तद्धिते च अचामादेरचो वृद्धिः स्यात् । बाहीकः ॥</p>
+<p>अर्थः---कित् तद्धित प्रत्यय के परे होने पर भी (अङ्ग के) अचों में जो आदि अच उस के स्थान पर वृद्धि आदेश हो ।</p>
+<p>व्याख्या --- किति ।७।१। च इत्यव्ययपदम् । तद्धिते ।७।१। अचाम् इति निर्धारण- षष्ठीबहुवचनान्तम् । आदेः ।६।१। (तद्धितेष्वचामादेः सूत्र से) । अचः ।६।१। (अचो ञ्जिलति सूत्र से) । वृद्धिः । १। १। (मुजेर्बुद्धिः सूत्र से) । अज्जस्य । ६। १। (यह अधिकृत है) । कु इद् यस्य स कित्, तस्मिन् — किति, बहुव्रीहि-समासः । अर्थः--- (किति तद्विते) कित तद्धित के परे होने पर (च) भी (अङ्गस्य) अङ्ग के (अचाम्) अचों के मध्य जो (आदे:, अचः) आदि अच्, उस के स्थान पर (वृद्धिः) वृद्धि आदेश हो जाता है। जित् या णित् तद्धित के परे रहते तद्धितेष्वचामादेः (१३८) सूत्रद्वारा आदिवृद्धि का विधान पहले कर चुके हैं अब कित् तद्धित के परे होने पर भी उस का विधान किया जा रहा है । अतः सूत्र में ‘च’ लगाया गया है । उदाहरण यथा —</p>
+<p>बहिर्भवः---बाहीकः (बाहर में होने वाला अर्थात् बाहरी) । यहां भी बहिस् अव्यय से तत्र भवः (१०९२) इस प्राग्दीव्यतीय अर्थ में ईकक् च (वा० ६९) वात्तिक से तद्धितसंज्ञक ईकक् प्रत्यय, अन्त्य ककार अनुबन्ध का लोप, किति च (१००१) से अङ्ग के आदि अच् बकारोत्तर अकार को वृद्धि तथा इसी वार्त्तिक से बहिसू की टि (इस) का लोप कर विभक्ति लाने से 'बाहीक.' प्रयोग सिद्ध हो जाता है। विशेष्य के स्त्रीलिङ्ग होने पर नञ्-स्नबोकक्-स्युस्तरुण-तलुनानाम् ० (वा० १०१) वार्त्तिक से ङीप् प्रत्यय हो कर भसंज्ञक अकार का लोप कर विभक्ति लाने से ‘बाहीकी’ बनेगा । बाहीकी सेना (बाहर की सेना) ।</p>
+<p>अब प्राग्दीव्यतीय अर्थों में एक अन्य वार्त्तिक का अवतरण करते हैं--- [लघु०] वा॰—(७०) गोरजादिप्रसङ्गे यत् ।।</p>
+<p>गोरपत्यादि गव्यम् ।।</p>
+<p>अर्थः ---अजादि प्रत्ययों के प्रसङ्घ में गोणब्द से प्राग्दीव्यतीय अर्थों में तदित- संज्ञक यत् प्रत्यय हो ।</p>
+<p>व्याख्या - गोः । ४। १। अजादिप्रसङ्गे ।७। १। यत् । १। १। दीव्यतः । ४। १। प्राग् इत्यव्ययपदम्। (प्राग्बीव्यतोऽण् सूत्र से)। अच् आदिर्येषां ते = अजादयः प्रत्ययाः, बहुव्रीहिसमासः । अजादीनां (प्रत्ययानाम्) प्रसङ्गः —अजादिप्रसङ्गः, तस्मिन् —अजादि- प्रसङ्गे, षष्ठीतत्पुरुष: । अण् आदि प्रत्यय अजादि प्रत्यय हैं । अर्थ:---(दीव्यत: प्राक्) दीव्यत शब्द से पहले के अर्थों में (गोः) गोणब्द से (अजादिप्रसङ्गे) अजादिप्रत्ययों के प्राप्त होने पर (यत) यत प्रत्यय हो जाता है। तात्पर्यं यह है कि यदि प्राग्दीव्यतीय अर्थों में गोशब्द से कोई अजादि प्रत्यय प्राप्त होता हो तो वहन हो कर यत् प्रत्यय हो जाये। यत प्रत्यय का अन्त्य तकार इत्संज्ञक हो कर लुप्त हो जाता है, ‘य’ मात्र शेष रहता है । तकार अनूबन्ध स्वरितस्वर के लिये जोड़ा गया है । उदाहरण यथा—</p>
+<p>गोरपत्यम्, गवि भवम्, गोभ्य आगतम्, गौरेवताऽस्य, गोरिदम्-गब्यम् (गौ की सन्तान, गौ में होने वाला, गौओं से आया हआ, गौ देवता वाला, गौ का यह इत्यादि) । यथायोग्य सुंबन्त गोशब्द से अपत्य आदि प्राग्दीव्यतीय अर्थों में सामान्यतः प्राग्वीव्यतोऽण् (४.१.८३) से अण् प्रत्यय प्राप्त होता है । अण् अजादि प्रत्यय है अतः प्राग्दीव्यतीय तत्तद् अर्थों में प्रकृत गोरजाविप्रसङ्गे यत् (वा० ७०) वात्तिक से उसे बाध कर यत् प्रत्यय हो कर सुंब्लुकु तथा वान्तो यि प्रत्यये (२४) से ओकार के स्थान पर अव् आदेश करने से गृ अव् + य = ‘गव्य’ बना । अब सामान्ये नपुंसकम् (वा० ६४) के अनुसार नपुंसक मान कर विभक्तिकार्यं करने से ‘गव्यम्’ प्रयोग सिद्ध हो जाता है ।</p>
+<p>‘अजादिप्रसङ्गे’ कथन के कारण ‘गोभ्यो हेतुभ्य आगतं गोरूप्यं गोमयं वा’ इत्यादि हलादि प्रत्ययों के प्रसङ्ग में यत् न होगा। इन में तत आगतः (१०९८) के अर्थ में हेतुमनुष्येम्योऽन्यतरस्यां रूप्यः (११०१) सूत्र से रूप्यप्रत्यय तथा मयट् व (११०२) सूत्र से मयट् प्रत्यय किया गया है।</p>
+<p>अब औत्सर्गिक अण् के अपवाद एक अन्य सूत्र का भी यहां अवतरण करते हैं--- [लघु०] विधि-सूत्रम्—(१००२) उत्साविभ्योऽञ् ।४।१।८६।।</p>
+<p>(प्राग्दीव्यतीयेष्वर्थेषु) । औत्सः ।।</p>
+<p>अर्थः----उत्स आदि गणपठित शब्दों से प्राग्दीव्यतीय अर्थों में तद्धितसंज्ञक अव् प्रत्यय हो ।</p>
+<p>व्याख्या--- उत्सादिभ्यः ।४।३। अञ् ।१।१। प्राग् इत्यव्ययपदम् । दीव्यतः ।४।१। (प्राग्बीव्यतोऽण् सूत्र से) । प्रत्ययः, परश्व, इचाप्प्रातिपदिकात्, तद्धिताः इत्यादि पूर्वतः अधिकृत हैं । उत्सः (उत्सशब्दः) आदिर्येषान्ते उत्सादयः, तेभ्यः = उत्सादिभ्यः । तद्गुण- संविज्ञानबहुव्रीहिसमासः । अर्थः— (प्राग्दीव्यतः) दीव्यत् से पहले के अर्थों में (उत्सादिभ्यः) उत्स आदि प्रातिपदिकों से (त्तद्वितः) तद्वितसंज्ञक (अञ) अञ् प्रत्यय होता है । उत्सादि एक मण है जो पाणिनीयगणपाठ में पढ़ा गया है। ' यह सूत्र और्सांगक अण् तथा अण् के अपवाद इञ् आदि प्रत्ययो का भी अपवाद है । अञ् का ‘अ’ ही क्षेष रहता है । अण् और अञ् प्रत्ययों से रूपसिद्धि में केवल स्वर का ही अन्तर पड़ता है। अण्प्रत्ययान्त शब्द अन्तोदात्त तथा अञ्त्रत्ययान्त आधुदात्त होते हैं । सुष का उदाहरण यथा---</p>
+<p>उत्से भव औत्सः (उत्स अर्थात् झरने में होने वाला मण्डूक आदि) । यहां 'उत्स कि' इस सुंबन्त प्रांतिपदिक से प्राग्हीव्यतीय तत्र भवः (१०१२) के अर्थ में जौत्सविक अण् प्रत्यय प्राप्त होता है परन्तु उत्सशब्द उत्सादियों में परिगणित है । अतः और्त्सानक अण् का बाध कर प्रकृत उत्सादिम्बोऽव् (१००२) सूत्र से अव् प्रत्यय, सदितान्त की प्रातिपदिकसञ्झा, सुंब्लुक्, अश्र् के लिस्व के कारण तब्रितेम्बचामादेः (९३८) से अङ्ग के आदि अच् उकार को औकार वृद्धि तथा सरयेति च (२३६) से भसंज्ञक अकार का लोप कर विशेष्यानुसार विभक्तिकार्यं कर पंखिङ्ग प्रथमा के एकवचन में ‘औत्सः’ प्रयोग सिद्ध होता है।2</p>
+<p>इसीप्रकार—</p>
+<p>महानसे भवः---माहानसोऽग्निः (रसोईघर में होने वाली अग्नि) ।</p>
+<p>ग्रीब्मे भवम्---ग्रैब्ममहः (ग्रीब्मर्तु में होने वाला दिन) ।</p>
+<p>भरतस्यापत्यम्—भारतः (भरत की सन्तान) ।</p>
+<p>जनपदे भवः---जानपदः (जनपद में होने वाला) ।</p>
+<p>जनपदादागतः---जानपदः (जनपद से आया हुआ) । १. उत्सादिगण यथा----</p>
+<p>उत्स । उदपान । विकर । विनद । महानद । महानस । महाप्राण । तरुष । तुलन ।</p>
+<p>बष्कय असे (ग० सूत्र० असे = असमासे) । धेनु । पृथिवी । पङ्क्ति । जगता ।</p>
+<p>त्रिष्टुभ् । अनुष्टुभ् । जनपद । भरत । उम्रीनर । ग्रीष्म । पीलु । कुल । डवल्यान</p>
+<p>देशे (ग० सूत्र०) । वृष दंशे (ग० सूत्र०) । भल्लकीय । रथन्तर । मघ्यन्दिन । बृहत् ।</p>
+<p>महत् । सत्त्वत् । कुरू । पञ्चाल । इन्द्रावसान । उष्णिह् । ककुभ् । सुवर्ण ।</p>
+<p>सुपर्ण । देव । ग्रीष्मादच्छन्दसि (ग० सूत्र०) ।</p>
+<p>[इस गण के अनेक शब्द विचारणीय वा शोधनीय हैं।] २. स्त्रीलिङ्ग की विवक्षा में टिड्ढाणञ्र्० (१२५१) सूत्र से ङीप् प्रत्यय हो कर</p>
+<p>भसंज्ञक सकार का लोप करने से ‘औत्सी’ बनेगा। एतद्विषयक एक टिप्पण आगे</p>
+<p>टिङ्ढाणस्० (१२५१) सूत्र पर इस व्याख्या में देखें। ३. वुंस्येवाल्युः प्रहिः कूप उक्पानं च पूंसि वा इत्यमरः ।</p>
+<p>अभ्यास [१] (१) तद्धित-नामकरण का क्या कारण है ? इसे बहुवचन से क्यों निर्दिष्ट किया</p>
+<p>गया है। क्या संस्कृतेतर अन्य भाषाओं में भी ये उपलब्ध होते हैं?</p>
+<p>सोदाहरण विवेचन करें। (२) किन तद्धितप्रत्ययों के परे रहते आदि अच को वृद्धि हो जाती है ? (३) सुत्रनिर्देशपूर्वक निम्नस्थ रूपों की सिद्धि करें---</p>
+<p>१. औत्सः । २. आदित्यः । ३. गाणपतम् । ४. गव्यम् । ५. बाहीकः ।</p>
+<p>६. बाह्यः । ७. प्राजापत्यः । ८. ग्रैष्मम् । (४) निम्नस्थ विग्रहों में तदितान्तरूप सिद करें-</p>
+<p>१. जनपदादागतः । २. दितेरपत्यम् । ३. महानसे भवः । ४. अश्वपतेर-</p>
+<p>पत्यादि । ४. देवस्यापत्यादि । ६. आदित्यस्यापत्यम् । (१) निम्नस्थ सुत्रों वा वाक्तिकों की सोदाहरण व्याख्या करें-</p>
+<p>१. हलो यमां यमि लोपः । २. समर्थानां प्रथमाद्वा । ३. दित्यदित्यादित्य-</p>
+<p>पत्युत्तरपदाण्ण्यः । ४. प्राग्दीव्यतोऽणु । ५. गीरजादिप्रसङ्गे यत् ।</p>
+<p>६. बहिषष्टिलोपो यञ् च । ७. अश्वपत्यादिभ्यश्च । इ. किति च । (६) समुचित टिप्पण करें----</p>
+<p>[क] अणु और अञ् प्रत्ययों से उत्पन्न होने वाला अन्तर ।</p>
+<p>[ख] प्राग्दीव्यतीय अर्थ।</p>
+<p>ग] सुंबन्त से ही तदितोत्पत्ति ।</p>
+<p>[घ] समर्थानां प्रथमाद्वा तथा समर्थः पदविधिः के सामर्थ्यों में भेद ।</p>
+<p>[ङ] तद्धितप्रत्ययों की विकल्पता ।</p>
+<p>चि 'गाणपत्यो मन्त्रः' का असाधत्व ।</p>
+<p>[छ] तदितों के परे रहते भसंज्ञा तथा पदसंज्ञा। (७) निम्नस्य तदितान्तों के स्त्रीलिङ्ग रूप लिखें---</p>
+<p>१. बाहीक । २. बाह्य । ३. दैव । ४. औत्स । ५. दैव्य । ६. आश्वपत । (=) 'अव्ययानां भमात्रे टिलोपः' से सिद्ध होने पर भी बहिषष्टिलोपो यम् च</p>
+<p>वार्त्तिकद्वारा टिलोप का पूर्नविधान क्यों किया गया है ? (१) अधोलिखित प्रश्नों के समुचित उत्तर दीजिये----</p>
+<p>[क] गोरूप्यम् में गोरजादि० द्वारा यत् क्यों नहीं होता ?</p>
+<p>[ख] तदितों के अलौकिकविग्रह में सुँपु का लुकु कैंसे हो जाता है ?</p>
+<p>[ग] तादात्म्यम् और अन्नम् में यमोयमिलोप क्यों नहीं होता ? लिघु०] इत्यपत्यादिविकारान्तार्थाः साधारणप्रत्ययाः ।। [अपत्यार्थ से लेकर विकारार्व तक अर्थात प्राग्दीव्यतीय अर्थी के साधारण प्रत्ययों का विवेचन यहां समाप्त होता है।]</p>
+<p><em>Scan pages 18–32 of the <a href="https://archive.org/details/laghusiddhntaka00dkgoog">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: आत्म-निवेदनम्">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+आत्म-निवेदनम्
+</div>
+</div>
+</a>
+<a href="chapter-4.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. अथाऽपत्याधिकारः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. अथाऽपत्याधिकारः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
