@@ -1,0 +1,750 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2677352-text/the-zemindari-system.html">
+<link rel="prev" href="condition-of-the-people.html">
+<link rel="next" href="ryotwari-system.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>25. THE ZEMINDARI SYSTEM - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#251-the-zemindari-system" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+25. THE ZEMINDARI SYSTEM
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian Year Book (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-year-book.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN YEAR-BOOK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="want-of-uniform-statistics.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. WANT OF UNIFORM STATISTICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="territorial-changes.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. TERRITORIAL CHANGES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="area-and-population.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. AREA AND POPULATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="public-opinion-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PUBLIC OPINION IN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="personnel-of-government.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PERSONNEL OF GOVERNMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="legislation.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LEGISLATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-contract-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE CONTRACT LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sale-of-waste-lands.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. SALE OF WASTE LANDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="permanent-settlement.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. PERMANENT SETTLEMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rent-question-in-bengal.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE RENT QUESTION IN BENGAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="law-of-primogeniture.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LAW OF PRIMOGENITURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="justice.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. JUSTICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="police.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. POLICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jails.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. JAILS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="military.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. MILITARY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="agriculture.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. AGRICULTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="public-works.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. PUBLIC WORKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="railways.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. RAILWAYS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="water-communication.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. WATER COMMUNICATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="commerce.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. COMMERCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="emigration.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. EMIGRATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="revenue.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. REVENUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="public-health.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. PUBLIC HEALTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="condition-of-the-people.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. CONDITION OF THE PEOPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+25. THE ZEMINDARI SYSTEM
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-zemindari-system.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+25. THE ZEMINDARI SYSTEM
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#251-the-zemindari-system" class="md-nav__link">
+<span class="md-ellipsis">
+25.1 THE ZEMINDARI SYSTEM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="ryotwari-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. RYOTWARI SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bengal-and-bombay-compared.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. BENGAL AND BOMBAY COMPARED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="european-vagrants-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. EUROPEAN VAGRANTS IN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="social-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. SOCIAL LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="political-associations.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. POLITICAL ASSOCIATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="intemperance.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. INTEMPERANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="benevolence.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. BENEVOLENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="females-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. FEMALES IN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="female-education.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. FEMALE EDUCATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="social-reform.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. SOCIAL REFORM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="government-education.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. GOVERNMENT EDUCATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="national-education.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. NATIONAL EDUCATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="post-office.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. POST OFFICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="english-books-published-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. ENGLISH BOOKS PUBLISHED IN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="newspapers.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. NEWSPAPERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vernacular-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. VERNACULAR LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="scientific-inquiries-antiquities.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. SCIENTIFIC INQUIRIES, ANTIQUITIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrations-of-hinduism.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. ILLUSTRATIONS OF HINDUISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="educated-hindus-and-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. EDUCATED HINDUS AND RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ecclesiastical-establishment.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. ECCLESIASTICAL ESTABLISHMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="protestant-missions.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. PROTESTANT MISSIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="roman-catholic-missions.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. ROMAN CATHOLIC MISSIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="obituary-notices.html" class="md-nav__link">
+<span class="md-ellipsis">
+OBITUARY NOTICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#251-the-zemindari-system" class="md-nav__link">
+<span class="md-ellipsis">
+25.1 THE ZEMINDARI SYSTEM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-25-the-zemindari-system">Chapter 25: THE ZEMINDARI SYSTEM<a class="headerlink" href="#chapter-25-the-zemindari-system" title="Permanent link">&para;</a></h1>
+<h2 id="251-the-zemindari-system">25.1 THE ZEMINDARI SYSTEM<a class="headerlink" href="#251-the-zemindari-system" title="Permanent link">&para;</a></h2>
+<p>1n words which aie fulfilling themselves around us every day, and which no new discoveries of science will abrogate, because they express the great -root-law, which disobeyed, science itself cannot get a hearing.”* France before the Revolution probably affords the nearest paraHel to the condition of Bengal at the present time—a heartless absentee aristocracy, squandering wealth wrung from an oppressed peasantry. It is true that there are Bengali Zemindars as rich as “English or Austrian nobles.” A Native Journal recently contrasted, in disparaging terms, the income of the Prince of Wales with that of some Bengali Zemindars. How is their wealth spent? Let the following indubitable testimony give the explanation. It should be borne in mind that the Zemindars are spoken of asa class,—there are a few exceptions. Bengal Zemindars.—How do the “absentee Zemindars who fatten in Caleutta”+ dispose of their ample means ? 1. Zemindars as a class have not spent money in improving their estates —That they would do so, was the grand argument in favour of the Cornwallis’ settlement. In a lecture delivered before the Bethune Society by an intelligent Native, it is remarked, “The Zemindars, as every one knows, have paid no attention to cultivation at all”t The Hurkaru, noticing the little influence of the Agricultural Society of Calcutta, ascribes it to “the (shall we say ?) incurable apathy of the native landholders, with regard to all matters affecting the condition of their tenantry, and the country at large.” The Indian Mirror admits “ the stolid apathy of the Zemindari class in the interior, in regard to all matters connected with the advancement of public objects.” The following extract is from the “ Revenue Hand-Book of Bengal,” by R. H. Young, Esq., B. C. 8. “The Zemindars derive their income from thelabor of the ryot, and, being satisfied with what they get, no capital 1s expended on improvements m agriculture; and without the diffusion of capital, no country can advance. As the population increases, the cultivation increases, and the profit of the Zemindar (still from the labor of the ryot,) increases The Government gains nothing by this the ryot gains nothing the country gains nothing. The Zemindar alone, without any exertion or outlay on his part, is the sole gainer.”<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">1</a></sup><sup id="fnref:p94-2"><a class="footnote-ref" href="#fn:p94-2">2</a></sup><sup id="fnref:p94-3"><a class="footnote-ref" href="#fn:p94-3">3</a></sup> 2. Lemindars squander their income on ‘ fooleries. —The Friend of India, noticing the “ princely mnunificence,” of the native millionnaires of Bontbay, has the following remarks -—~ «All that Caleutta his to set against this is a scholarship of £3 a month, endowed in its Presidency College not by a Bengali, but by the Rajpoot Maharajah of Jeypore. Will not our Mullicks, Ghoses, Sens and Deys, who reckon their income by tens of thousands and spend ona poojah in a night as much as would endow a Colleze for ever, give us the intense pleasure of aunouncing that they have resolved to erect a University Building and to found some of its chairs and fellowships ¢” The Bengalee, alluding to the same subject, observes, “ Shame that we have nothing similar to record of our milliohnaires.” The Indian Reformer writes as follows :— “ Our wealthy Baboos will pour out their silver and their gold for the celebration of a marriage, a Shradda,a puja, and other tomfooleries, but they keep their pnracatrings tight, whenever contribution is asked for any object calculated to promote the general good of the community.” The Paridarshak, a Bengali paper, bears like evidence :— “It is deeply to be regretted that our countrymen have not yet leant the useful way of spending their money Our milhonuaires can unscrupulously squander away hundreds, nay thousands upon jatras, dances, idol-worship, fire works, and other equally useless purposes; but they feel it a great loss to pay a small sum of money for a school. They waste lakhs of rupees to celebrate with pomp the marriage of their children; but they think ten rupees too large a sum to be expended every month for their education,”* 3. Zenindars have disregarded the claims of humanity. The epidemic which has been raging in some districts of Bengal for two years, has already been noticed. Dr. Elliot, in his Report to Government, thus refers to the Zemindars :—<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">4</a></sup><sup id="fnref:p95-2"><a class="footnote-ref" href="#fn:p95-2">5</a></sup><sup id="fnref:p95-3"><a class="footnote-ref" href="#fn:p95-3">6</a></sup> Rengal ; and even if it did befall, it would never he allowed to work so much mischief as it had done in the North West. The late Baboo Rama Prasad Roy gave the public distinctly to understand that should a famine occur in Bengal, the Zemindars would be most forward to assist and help those stricken by it. Little did he know that in afew years thereafter almost as dire a calamity as the famine would occur in Bengal, and the Zemindars instead of arresting its progress would allow it to assume the dimension it has now assumed, and then offer a little pecuniary help to those affected by the disaster.”"—July, 1, 1863. Bengal Ryots.—Bengal in natural advantages is far superior to Bombay and still more to Madras. The soil is rich and well watered by the Ganges and Bralmaputra with their numerous tributaries. The rainfall is also abundant. In most districts the population is dense, and the eye passes over sheet after sheet of cultivation, separated by groves of trees beneath which are concealed the cottages of the peasantry. Towards the Sunderbunds the land becomes marshy ; while on the other hand there are large tracts, both to the east and west, consisting of hills covered with thick jungle. The few ryots whose rents are not liable to increase are in comfortable circumstances; “It the mass of the population,” says Campbell, “is probably poorer and in a worse social position, than anywhere else im India.”* The same writer compares the Zemindari system of Bengal to that which formerly prevailed in Ireland. The latter is thus described by Kay in his “Social Condition of the People ” “‘The great lamdlords spend most of their time in England orin Europe, and<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">7</a></sup><sup id="fnref:p96-2"><a class="footnote-ref" href="#fn:p96-2">8</a></sup><sup id="fnref:p96-3"><a class="footnote-ref" href="#fn:p96-3">9</a></sup> This testimony was given ten years ago, but little change has since taken place in the circumstances of the masses The Hurharu thus describes the condition of the ryot — “©A wretched, poverty-stricken tenint, who lives from hand to mouth, ind sees the same blevk pi spect stretching awry into the distance, till a small earthen hillock o1 a blazing tuneial pyre closes the view. ’* Kaye, in his “ History of the Administration of the East India Company,” remarks — “‘The Zemindars, except ina few special cases, exact fiom the Ryots as much as they can be made to pay , and there 1s no doubt that wht 13 left to the actual culti 2to) after all these exactions, 1s little more than sufficient to keep the souls and bodie» of the pearantry together’ —p 198 The notice quoted at page 37 of the different rates to be paid for each article grown by the ryot, is an illustration of the complete control exercised over him by the Zemindar, and how severely he 18 squeezed Even in the worst days of cottiers in Ireland, the rent of their patches of ground probably did not vary whether they raised cabbages or potatoes The compiler was informed at the Revenue Board Office, Calcutta, that there is no official information as to the extent of the 1yots’ holdings in Bengal The Friewdt of India makes the following assertion, .— ‘The average quantity of land held by each ryot in Nuddea 1s three fourths of an acre, at a 1ent of two shillings, not contained im one boundary, but broken ip into patches and separated from the holdings of others by small lines of mud which a 1ainy season washes away.”— March 27, 1862. The Caleutta Phenix thus describes the effects of the Cornwallis’ Settlement — “Lord Cornwallis’ settlement (which must now stand foi ever) was politically and finanually a blunder, and morally actine. We must say more than this, and use stronger language fora more atrocious confiscation of private properties was never perpetrated than by Lord Coinwallis and his Council in 1793 It was cruel, unjust, oppressive, illegal, and as indefensible on moral grounds—o1 on any other ground ea cept that 1t was expedient in the estimation of mén who despaired of ever understand ang the tenures of the countiy,—as puacy on the high seas, or robbiing a rich traveller on the Kings highway Its very warmest defenders cannot deny 1t was confiscation, nor if acquainted with the history of the succeeding twenty years that 1 drove the people to mgh distraction, threw all landed interests into confusion, and covered Bengaland Behar with dacoits and thugs, men driven from thei holdings because they resisted the rent demands of men who had no equitable title to the land they (the occupiers) had inherited tiom their ancestors ”</p>
+<p>Ryotwarr System. The most absurd and erroneous opinions with regard to the ryotwari system prevail in many quarters. The following are some extracts from an article in the Culcutta Review, No. 75 —<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">10</a></sup></p>
+<p><em>Scan pages 94–97 of the <a href="https://www.indianculture.gov.in/rare-books/title=Indian_Year_Book_for_a_review_of_Social,_Intell.../nid=2677352">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p94-1">
+<p>“The Limits of Exact Science as applied to History,” by Piofessor Kingsley.&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-2">
+<p>Friend of Indra, April 9, 1863.&#160;<a class="footnote-backref" href="#fnref:p94-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-3">
+<p>Bethune Society’s Transactions, 1859 61, p 73,&#160;<a class="footnote-backref" href="#fnref:p94-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-1">
+<p>Zemindars of the Districts in question, and other men of property, who ought to have come forward as examples to others, and who should have provided funds in their respective villages for the purpose of clearing them and relieving their poorer fellowmen from suffering, have almost, without exception, proved the greatest obstructions to the work, either by pleading poverty, by absenting themselves when called upon to attend, or by quietly evading orders, and delaying to commence work on their own land till a certain amount of pressure has been brought to bear upon them.” The Indian Mirror, a Native Journal, says,&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-2">
+<p>Kither we are one of the most brutal races upon earth, or there isa state of society in Bengal, which can so separate portions of the same people in a season of common calamity that must be appalling.” Clear proof is thus afforded how little the Permanent Settlement and the Zemindari system have done for the masses. The Ryot’s Friend remarks :-— ‘When the famine swept away from the North West thousands of inhabitants, the Bengal Zemindars vaunted publicly that such a catastrophe would never befall&#160;<a class="footnote-backref" href="#fnref:p95-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-3">
+<p>Quoted in Jndian Reformer, Dec. 19, 1862. leave their lands to the management of agents, who have their sub-agents for parts of the estates, while these latter often have their sub-agents again. Many of the great landlords know little or nothing of the state of the peasantry or’ faiming on their estates ; they receive as much of their rentals as possible, in Eugland or abroad, and leave their agents to enrich themselves too often at the expense of the poor tenantry.&#160;<a class="footnote-backref" href="#fnref:p95-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>The condition of the peasantry is something which none, but those who have actually witnessed it for themselves, can possibly realise. At the mercy of sub-agents of agents of the lJandlords—with no interest in the soil—liable to be ousted from their holdings by the agents—totally uneducated for the most part—a prey to priests, who areas much interested in insurrection as_themselves—they live more wretchedly, and more nearly like the vermin of an uncultivated land, than any other people upon the face of the earth.” Vol. I. p. 312. Mr. Marshman, writing in the Friend of India, April, 1852, says, ‘*No one has ever attempted to contradict the fact that the condition of the Bengal peasant is almost as wretched and degraded as it is possible to conceive ; living in the most miserable hovel, scarcely fit for a dog-kennel, covered with tattered rags, and unable, im too many instances, to procure more than a single meal a day for himself and family. The Bengal ryot knows nothing of the most ordinary comforts of life. We speak without exaggeration when we affirm that, if the real condition of those who raise the harvest, which yields between three and four millions a year was fully known, it would make the ears of every one who heard thereof to tingle.”+&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-2">
+<p>Modern India, p. 320.&#160;<a class="footnote-backref" href="#fnref:p96-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-3">
+<p>Quoted in Times of India, Dec. 18, 1862.&#160;<a class="footnote-backref" href="#fnref:p96-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>Quoted in Times of Tndia, Over Ed., Nov, 27, 1862,&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="condition-of-the-people.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 24. CONDITION OF THE PEOPLE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+24. CONDITION OF THE PEOPLE
+</div>
+</div>
+</a>
+<a href="ryotwari-system.html" class="md-footer__link md-footer__link--next" aria-label="Next: 26. RYOTWARI SYSTEM">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+26. RYOTWARI SYSTEM
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
