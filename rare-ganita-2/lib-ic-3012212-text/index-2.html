@@ -1,0 +1,658 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-3012212-text/index-2.html">
+<link rel="prev" href="section-4-elements-of-physics.html">
+<link rel="next" href="../lib-ic-3022382-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INDEX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#index_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INDEX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Manufacture of Pulp and Paper (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-1-arithmetic.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. SECTION 1 / ARITHMETIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-2-elementary-applied-mathematics.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECTION 2 / ELEMENTARY APPLIED MATHEMATICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-3-how-to-read-drawings.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SECTION 3 / HOW TO READ DRAWINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-4-elements-of-physics.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SECTION 4 / ELEMENTS OF PHYSICS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INDEX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="index-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="index">INDEX<a class="headerlink" href="#index" title="Permanent link">&para;</a></h1>
+<h2 id="index_1">INDEX<a class="headerlink" href="#index_1" title="Permanent link">&para;</a></h2>
+<p>Note—The paging begins with 1 in each section, and earh section has its nunber printed on the inside edge of the headline of each page. To find a reference. as “Abbreviations on drawings, &#36;3, p16,” glance through the volume until &#36;3 is found and then §nd page 16.</p>
+<p>Angle of incidence, &#36;4, pp97, 101 Abbreviation in division, §2, p31 of reflection, &#36;4, p97 in multiplication, §2, p30 of refraction, &#36;4, p11 Abbreviations on drawings, §3, p16 re-entrant, §2, ptib Absolute index (of refraction}, §4, p103 right, definition of, {1, ppl!0, 112;</p>
+<p>pressure, definition of, §4, p33</p>
+<p>2, pi6 temperature, §4, p61 sides of, §2, p45 zero of pressure, §4, p54 vertex of, §2, p£5 zero of temperature, &#36;4, p61</p>
+<p>Angles, adjacent, §2, p45 Abstract number, §1, p2 circular measure of, {2, pS3 Acceleration, definition of, §4, pS equality of, §2, p54 positive and negative, §4, p9 measurement of, §2, p46 unit of, §4, p9</p>
+<p>Angular measure, table of, &#36;1, p110 Accuracy in calculation, §2, pp27-33</p>
+<p>Apothem, definition of, §2, pt?</p>
+<p>in measurements, §2, p28</p>
+<p>Arabic notation, §1, pp3, 5 in numerical operations, §2, p29</p>
+<p>Are, length of circular, §2, pS5 Actinic rays, §4, p91</p>
+<p>(of circle), definition of, §2, p70 Action, line of, §4, p19 of curve, §2, p44 Acute angle, §2, p46</p>
+<p>Are, definition of, §1, pll4 Addition, definition of, §1, pil</p>
+<p>Area, entire, definition of, §2, p103 of compound numbers, §1, p120 of any plane figure, §2, p93 of decimals, &#36;1, p68 of circle, to find, §2, p77 of fractions, rule for, §1, p55 of cylinder, §2, pp111, 112 of mixed numbers, §1, p56 of ellipse, §2, p92 of monomials, §2, p4 of fillet, §2, p88 of numbers, §1, pp13-18 of frustum of cone, §2, p123 of polynomials, §2, pJ0 of parallelogram, §2, p62 rule for, §1, p15 of prism, §2, p103 sign of, §1, pll of pyramid, §2, pl05 table of, §1, p12 of regular polygons, &#36;2, p68 Adhesion, definition of, §4, p10 of ring, &#36;2, pS2 Adjacent angles, §2, p45 of sector and segment, §2, p87 Aggregation, signs of, §1, p76; §2, p15 of sphere, §2, p125 Air, definition of, §4, p45 of zone, §2, pl26, Altitude of cone, §2, p121</p>
+<p>Arithmetic, definition of, &#36;1, p2 of cylinder, §2, p1l1</p>
+<p>Arithmetical mean, §1, pl25 of parallelogram, §2, p61</p>
+<p>Application, point of, §4, pl4 of prism, §2, p102</p>
+<p>Atmosphere, definition of, &#36;4, p45 of pyramid, §2, p104° pressure of, §4, pi6 of triangle, §2, p56 value of, &#36;4, p46 Amount, definition of, §1, p10</p>
+<p>Atom, definition of, 4, p2 rule to find, §1, p101</p>
+<p>Attraction, capillary, §4, p39 Amplitude, definition of, §4, p91</p>
+<p>Average of numbers, §1, pl125 Analysis, spectrum, §4, pil2</p>
+<p>Avoirdupois weight, table of, §1, p108 Aneroid barometer, description of, §4, p52</p>
+<p>Axes, major and minor, of ellipee, §2, p91 Angle, acute and obtuse, §2, p46</p>
+<p>Axis of cone, §2, 9120 critical, for emergent ray, §4, p103 of pyramid, §2, p105 definition of, §2, p45 of sphere, §2, p!24 inscribed, §2, p71 of symmetry, §2, n137 of deviation, §4, p101 principal, of lens, §4, p106</p>
+<p>121</p>
+<p>C. G. 8. system, §4, p12</p>
+<p>Chain discount, §1, p103 Back view, §3, p7</p>
+<p>Charles’ law, §4, p60 Barometer, definition of, §4, p51</p>
+<p>Check for division, §1, p52 Barometers, mercurial and aneroid, §4, p52 for multiplication, §1, p26 Base, definition of, §1, pp98, 100</p>
+<p>Chord, definition of, §2, p70 of parallelogram, §2, p62 of are, to find, §2, p75 of spherical sector, §2, p127 of half the are, to find, §2, p76 of triangle, §2, p51</p>
+<p>Cipher, naught, or zero, §1, p5 rule to find, §1, pp100, 101, 102</p>
+<p>Circle, definition of, §2, p68 Bases of a solid, §2, p101 to describe a, §2, p69 of cylinder, §2, p110 to find area and circumference, §2, p7’</p>
+<p>of spherical segment, §2, p126 to find diameter or radius, §2, p77 Baumé scale for hydrometer, §4, p37</p>
+<p>Circles, concentric and eccentric, §2, p81 Beam of light, rays, §4, p92 great and small, §2, p125 Belt, to find length of, pp80, 81 properties of, §2, pp71—-74 Binomial, definition of, §2, p9</p>
+<p>Circular arc, definition of, §2, p70 Blow, definition of, §4, p19 arc, length of, §2, p85 Body, definition of, §4, p1 measure of angles, §2, p83 Boiling point, table of, §4, p86</p>
+<p>Circumference, definition of, §2, p70 Bore or bored, definition of, §3, p16 of circle, to find, §2, p77 Bottom view, §8, p7 of ellipse, §2, p92 Boyle's law, §4, p57</p>
+<p>Circumscribed polygon, §2, p89 Brightness of light, §4, p95</p>
+<p>Clearing equation of fractions, §2, p20 British imperial gallon, §1, p109</p>
+<p>Coefficient, definition of, §2, p3 thermal unit, definition of, §4, p67 of conductivity, definition of, §4, p76 Brittleness, definition of, §4, pG of conductivity, table of, §4, p76 Broken and dotted lines, use of, §3, p12 of expansion, §4, p72 line, §2, p44</p>
+<p>Coefficients of expansion, table of, §4, p73 lines, use of, §3, p12</p>
+<p>Cohesion, definition of, §4, p9 Bunsen's method of measuring intensity of</p>
+<p>Collecting terms, definition of, §2, p19 light, §4, p96</p>
+<p>Coloring paper, reason for, §4, p118 Buoyancy, definition of, §4, p32</p>
+<p>Color, natural, §4, pl11 Bushel, British, §1, p110</p>
+<p>Colors, complementary, §4, pl14</p>
+<p>Winchester, §1, p109 primary, §4, p1l1 prismatic, §4, p109 secondary and tertiary, §4, pll1 -</p>
+<p>Combined pressures on submerged surface, Caleulation, accuracy in, §2, pp27-33 definition of, §1, p2</p>
+<p>§4, p29</p>
+<p>Common denominator, §1, p52 Calorie, definition of, §4, p67 divisor, greatest, §1, p43 gram or small, §4, p68.</p>
+<p>multiple, least, §1, p45 kilogram or large, §4, p68</p>
+<p>Compasses, definition of, §2, p69 Cancelation, §1, p37</p>
+<p>Complementary colors, §4, p114 Candlepower, definition of, §4, p95 Candle, standard, §4, p95</p>
+<p>Complete divisor. §1, p93 Capacity, heat, §4, p68</p>
+<p>Complex fraction, §1, p62 Capillarity, definition of, §4, p39</p>
+<p>Composite number, definition of, §1, p35</p>
+<p>Compound fraction, §1, p64 Capillary attraction, §4, p39 attraction, examples of, §4, p41 proportion, §1, p83 Center of gravity, §2, p140 microscope, §4, p108 of gravity, to find experimentally, §2, number, definition of, §1, p106 numbers, addition of, §1, p120 pl41 numbers, division of, §1, p123 lines, §3, pp10, 13 numbers, multiplication of, §1, p122<sup id="fnref:p453-1"><a class="footnote-ref" href="#fn:p453-1">1</a></sup> Concentric circles, §2, pS1</p>
+<p>Decimals, reading, §1, p9 Concrete number, §1, p2 reduction of, to common fractions, §1, Conditions, standard, definition of, &#36;4, p36 pp6é7, 65 Conduction of heat, §4, p75 to reduce to fractions having a given Conductivity, coefficient of, table of, &#36;4, denominator, &#36;1, p75 p76</p>
+<p>Decomposition of light, &#36;4, p110 Conductors of heat, good and poor, &#36;4, p73</p>
+<p>Degree of equation, &#36;2, p23 Cone, area and volume of, §2, p121</p>
+<p>Degrees {of arc’, definition of, &#36;1, p110</p>
+<p>Even number, definition of, §1, p35 Division, signs of, §1, p28</p>
+<p>Expansibility, definition of, §4, p4 Divisor, complete, §1, p93</p>
+<p>Expansion, coefficient of, §4, p72 definition of, §1, p28 greatest common, §1, p43 linear, surface and cubic, §4, p72 of bodies by heat, §4, p72 trial, §1, p92</p>
+<p>Exponent, definition of. §1, p65 Dollar, definition of, §1, p112</p>
+<p>Exponents, literal and numerical, §2, p4 Dotted lines, use of, §3, p12</p>
+<p>Extension, definition of, §4, pl Double-concave lens, §4. p106 Fraction, reduction of integer to improper,</p>
+<p>Heat capacity, conduction of, §4, p75</p>
+<p>&#36;1, p52 definition of, §4, p66 reduction of mixed number toimproper, dynamical theory of, &#36;4, p7S</p>
+<p>&#36;1, p52 expansion of bodies by, 4, p72 reduction of, to a given denominator, latent and sensible, §4, pS1 mechanical equivalent of, &#36;4, p67</p>
+<p>§1, p51 signs of, §2, pi6 quantity of, §4, p67 terms of, §1, p49 radiant, &#36;4, p7S</p>
+<p>Line, vertical, horizontal or plumb, §4, p10 of action, definition of, §4, p19 Kilo or kilogram, definition of, §1, p115</p>
+<p>Lines, broken, use of, §3, p12 Kinetic energy, definition of, §4, p16 broken and dotted, use of, §3, p12 center, §3, pp10, 13 designation of, by letters, §2, p44 dimension, §3, p13 Latent heat, definition of, §4, p81 dotted, use of, §3, p12<sup id="fnref:p457-1"><a class="footnote-ref" href="#fn:p457-1">2</a></sup><sup id="fnref:p457-2"><a class="footnote-ref" href="#fn:p457-2">3</a></sup><sup id="fnref:p457-3"><a class="footnote-ref" href="#fn:p457-3">4</a></sup></p>
+<p>Number, mixed, {1, p49 Minuend, definition of, &#36;1, p18 multiple of, &#36;1, p34 Minus, definition of, §1, p1S reading a, &#36;1, p7 Minutes (of are}, definition of, §1, pl10 root of a, 31, p&#36;o Mixed fractions, £1, p75 significant part of, §2, p27 number, &#36;1, p49 value represented by figures of a, &#36;1, p6 numbers, how to write, §1, p50 composite, deEnition of, &#36;1, p35 numbers, addition of, &#36;1, p56 denominate, definition of, &#36;1, pl06é number, definition of, &#36;1, p9<sup id="fnref:p458-1"><a class="footnote-ref" href="#fn:p458-1">5</a></sup></p>
+<p>Point of tangency, §2, p71 projection of, §3, p25</p>
+<p>Pole, definition of, §2, p124 Paper, coloring, reason for, §4, p118</p>
+<p>Polyedron, definition of, §2, p102 Parallel lines, §2, p45</p>
+<p>Polygon, convex, §2, p66 Parallelogram, altitude and diagonal of, §2, definition of, §2, p4S pél geometrical center of, §2, p66 area and base of, §2, p62 inscribed and circumscribed, §2, p89 definition of, §2, p61</p>
+<p>129 Prismoidal formula, &#36;2, pis</p>
+<p>Radius, definition of, &#36;2, p70 Projection drawing, &#36;3, p2 of are, tu Rnd, 32, p75 of a cylinder, &#36;3, p25 of circle, te find, &#36;2. p77 of a point, §5, p25 of sphere, &#36;2, plo4 of plane Ggures, §3, p25</p>
+<p>Rate and rate per cent., difference between, orthographie, §3, p2</p>
+<p>&#36;1, pag Refraction, index of, §4, p103</p>
+<p>Sector, area of, §2, p87 of light, §4, p101 definition of, §2, p70 through prism, §4, p104 spherical, base of, §2, p127 Refrangible rays, §4, p104</p>
+<p>Segment, area of, §2, p87 Regular polygon, definition of, §2, p49 of circle, definition of, §2, p70 polygons, properties of, §2, p66 of line, definition of, §2, p43 polygons, table of, §2, p68 spherical, §2, p126 spherical, volume of, §2, p126 pyramid, §2, p105 Relative, definition of, §4, p7</p>
+<p>Semicircle, definition of, §2, p70 Remainder, definition of, §1, p18, 28</p>
+<p>Semi-transparent body, §4, p92</p>
+<p>Sensible heat, definition of, §4, p81 Rest, definition of, §4, p6 Rhomboid, definition of, §2, p61</p>
+<p>Shadow, definition of, §4, py4 Rhombus, definition of, §2, p61</p>
+<p>Short division, §1, p29</p>
+<p>Shrinking fits, §4, p74 Right angle, definition of, §1, pp110, 112</p>
+<p>Side elevation, §3, p6.</p>
+<p>§2, 46 of square, length of, §2, p64 cone, §2, p120 cylinder, §2, p110 view, §3, p6 line, §2, p44</p>
+<p>Sides of a solid, §2, p101 parallelopiped, §2, p102 of angle, §2, p45 prism, §2, p102</p>
+<p>Sight, point of, §3, p2 section, §2, p102</p>
+<p>Sign, double, meaning of, §2, p24 triangle, properties of, §2, p53 of equality, definition of, §1, p11 Rigidity, definition of, §4, p6 of multiplication, §1, p22 Ring, area of, §2, p82 of product of two monomials, §2, p7 Roman notation, §1, pp3, 4 plus, definition of, §1, p11 Root, index of, §1, p89 plus or minus, §2, p24 of a number, §1, p89 of quotient, §2, p8</p>
+<p>Tule for square, §1, p95 of subtraction, §1, p18 Roots of an equation, §2, p25</p>
+<p>Significant figures, §2, p27 Rules, trapezoidal and Simpson’s, §2, p95 figures, number of, required, §2, p32 Rumford’s method of measuring intensity part of a number, §2, p27 of light, §4, p96</p>
+<p>Signs of a fraction, §2, p16 of aggregation, §1, p76; §2, p15 of division, §1, p28 of ratio, §1, p78 Satisfied, when equation is said to be, §2,</p>
+<p>Similar figures, §2, p131 plo triangles, §2, p52 Saturated vapor, §4, p83</p>
+<p>Simple microscope, §4, p108 Scale, Beaumé, §4, p37 number, definition of, §1, p106 drawing, definition of, §3, p15</p>
+<p>Simpson’s rule, §2, p95 drawing to, §3, p14</p>
+<p>Sink, why some bodies, §4, p32 Scales, centigrade and Fahrenheit, §4, p43</p>
+<p>Siphon, description of, §4, p50 definition of, §3, p14</p>
+<p>Slant height of cone, §2, p121 special, §3, p16 height of pyramid, §2, p105 Scaling a drawing, §3, p16</p>
+<p>Small circle, §2, p125 Scenographic projection, §3, p2</p>
+<p>Solar spectrum, §4, p109 Scraped, definition of, §3, p17</p>
+<p>Solid, definition of, §4, p2 Secant, definition of, §2, p70 of revolution, volume of, §2, p142 Second degree equations, §2, p24 sides, bases, and edges of, §2, p101 Secondary colors, §4, pl1l</p>
+<p>Specific gravity and density, distinction Seconds (of arc), definition of, §1, p110 between, §4, p35 Section, cross, §3, p23.</p>
+<p>gravity by hydrometer, §4, p37 lines, §3, p19 gravity, definition of, §4, p33 radial, §3, p23 formulas for, §4, pp34, 35 radial, definition of, §2, p143 gravity of gases, §4, p35 Sectional view, §3, p17 heat, definition of, §4, p68 Sections, conventional, §3, p22 table of, §4, pp69, 70 definition of, §3, p17 pressure, definition of, §4, p19 right, cross, and longitudinal, §2, p102 weight, §4, pl4.</p>
+<p>standard, §3, pr19-21</p>
+<p>Spectroscope, description of, §4, pl113 thin, §3, p21</p>
+<p>Spectrum analysis, §4, pl112 Spectrum, solar, §4, pi09</p>
+<p>Table of mriting and boiling points, §4, Sphere, area and volume of, §2, p125 psé axis of, §2, pl124 of specific heats, &#36;4, pp69, 70 center of, §2, pl24</p>
+<p>Tangency, point of, §2, p71 definition of, §2, p124</p>
+<p>Tangent, definition of, §2, p71 radius and diameter of, §2, p124</p>
+<p>Tap, definition of, &#36;3, pi7 Spherical sector, base of, §2, p127</p>
+<p>Teaspoon, definition of, §1, pil5 segment, definition of, §2, p126</p>
+<p>Temperature, absolute, &#36;4, p6l<sup id="fnref:p462-1"><a class="footnote-ref" href="#fn:p462-1">6</a></sup></p>
+<p>U Visible rays, §4, p111</p>
+<p>. Visibility of objects, §4, p101 Ultra-red and ultra-violet rays, §4, p1ll . Visualizing objects from drawings, §3, p23 Umbra, definition of, §4, p95 Volume of any cylinder, §2, p114 Ungula, area of, §2, p113 of cone, §2, p121 volume of, §2, pll4 of cylindrical ring or torus, §2, p142' Uniform velocity, §4, p8 : of frustum of cone, §2, p123 Unit, British thermal, §4, p67 of pipe or tube, §2, pl15 definition of, §1, pl _ of prism, §2, p103 of acceleration, §4, p9 of pyramid, §2, p105 of work, §4, p14 of sphere, §2, p125 United States gallon, §1, p109 of spherical sector, §2, p127 money, table of, §1, p112 of spherical segment, §2, p126 Units of measurement, §1, 110 of solid of revolution, §2, p142 Unknown quantity, definition of, §2, p23 of ungula, §2, p1l4 . Unlike numbers, §1, p2 of wedge, §2, p109 terms, §2, p5 v Water seeks its level, explanation of, §4, p28 Vacuum, definition of, §4, p33 Wave length of light, §4, p91 + gauges, §4, pp47, 54 Waves, light, lengths and vibrations of, §4, perfect and partial, §4, p47 pll5</p>
+<p>Torricellian, §4, p46 Wedge, volume of, §2, pl09.</p>
+<p>weight in, §4, p33 Weight, avoirdupois, table of, -§1, p108 Value of a fraction, §1, p49 definition of, §4,p5 of ratio, §t7'p78 . in vacuum, §4, p33 Vaporization, latent heat of, §4, p81 of air or gas, forfftula for, §4, p64 Variable velocity, §4, p8 of lines, §3, p11 Variables, definition of; §2, p32 specific, §4, pl¢ Velocity, definition of, §4, p7 troy, §1, p109 of light, §4, p93 variation of ~§4, p13 uniform or constant, §4, p8 White light, §4, p110 unit of, §4, p8 Whole number, definition of; &#36;1, ps variable, §4, p&amp; . Winchester bushel, §1, p109 Vertex of angle, §2, p45 - ++ Wine gallon, §1, p109.</p>
+<p>of cone, §2, p120 Work, definition of, §4, p15 of pyramid, §2, pl04 required to operate pump, §4, p49 Vertexes of ellipse, §2, p91 unit of, §4, pl4 Vertical line, §2, p46 Working drawing, §3, p8 line, definition of, §4, p10 Vibgyor, meaning of, §4, p109 co Y View, back or rear, §3, p7 Yard, definition of, §1, p110 bottompy §; @” @ - fe, front. B,p&amp;ie , tee Lh. “Year, length of, §1, p18 sectional, §3, p17 ’ Z side, §3,. Riga «: en a ee top, §3, p6 Zero, absoluté, of pressure, §4, p54 Views, names of, §3, p6 . absolute, of temperature, §4, p61 number of, §3, p6 - naught, or cipher, §1, p5 ‘ Viscosity, definition of, §4, p88 _. Zone, area of, §2, p126 he angle and the bottom, or straight, side of the protractor oincides with one side of the angle, the other side will cross the re of the half circle and the size of the angle can be read on the raduated edge. This is clearly shown in Fig. 12. Here the pro- ‘actor P is so placed that its center coincides with the vertex O f the angle, and the bottom side, or edge, of the protractor coinides with the side OB of the angle; the other side, OA, of the</p>
+<p>Fie. 12. agle crosses the are at 59°, which is the size of the angle. More xcurate instruments are in use, but they all are based on the une principle. 55. A surface has no thickness. When a surface is perfectly at, so that a right line may be drawn on it in any direction and aywhere on it, the surface is called a plane. A plane surface ay be tested by laying a straightedge anywhere on it; if the raightedge coincides with the surface throughout the length of ie straightedge, no matter where it is placed, the surface is a ane surface. Planes, like right lines, are supposed to be infinite in extent; iat is, they are infinite in length and infinite in breadth; but, ce lines, only parts of planes are considered in practice. 56. Two planes intersect inarightline. For example, referring ) Fig. 18, the planes ABCD and EFGH intersect,in the right line "N, which is called the line of intersection. If from any point o in the line of intersection MN a line oa &gt; drawn in the plane EFGH, perpendicular to MN, and a line ' be drawn in the plane ABCD, also perpendicular to MN, .e angle aob is the angle which the planes make with each other.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0464.jpg" alt="Page 464 of the scan: a picture, a plate or a page with little text." loading="lazy" width="555" height="884">
+<figcaption><strong>Scan page 464.</strong> Page 464 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0465.jpg" alt="Page 465 of the scan: a picture, a plate or a page with little text." loading="lazy" width="555" height="884">
+<figcaption><strong>Scan page 465.</strong> Page 465 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0466.jpg" alt="Page 466 of the scan: a picture, a plate or a page with little text." loading="lazy" width="555" height="884">
+<figcaption><strong>Scan page 466.</strong> Page 466 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0467.jpg" alt="Page 467 of the scan: a picture, a plate or a page with little text." loading="lazy" width="555" height="884">
+<figcaption><strong>Scan page 467.</strong> Page 467 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0468.jpg" alt="Page 468 of the scan: a picture, a plate or a page with little text." loading="lazy" width="555" height="884">
+<figcaption><strong>Scan page 468.</strong> Page 468 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0469.jpg" alt="Page 469 of the scan: a picture, a plate or a page with little text." loading="lazy" width="555" height="884">
+<figcaption><strong>Scan page 469.</strong> Page 469 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0470.jpg" alt="Page 470 of the scan: a picture, a plate or a page with little text." loading="lazy" width="555" height="884">
+<figcaption><strong>Scan page 470.</strong> Page 470 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0471.jpg" alt="Page 471 of the scan: a picture, a plate or a page with little text." loading="lazy" width="555" height="884">
+<figcaption><strong>Scan page 471.</strong> Page 471 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 452–472 of the <a href="https://www.indianculture.gov.in/rare-books/title=Manufacture_of_Pulp_and_Paper:_A_Textbook_of_Mo.../nid=3012212">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p453-1">
+<p>of ellipse, [Skt.] p91</p>
+<p>numbers, reduction of, [Skt.] pp116—120 of polygon, geometrical, [Skt.] p66</p>
+<p>numbers, subtraction of, [Skt.] p121 of sphere, [Skt.] pl124</p>
+<p>Compressibility, definition of, [Skt.] p4 of symmetry, [Skt.] pp138, 140</p>
+<p>Computation, definition of, [Skt.] p2 optic, [Skt.] p106</p>
+<p>Concave lens, [Skt.] p106 Centigrade degrees to Fahrenheit, [Skt.] p44 scale, [Skt.] p43 [Skt.]</p>
+<p>_. polygon, [Skt.] p66 Central angle, [Skt.] p71</p>
+<p>Coneavo-convex lens, [Skt.] p106 definition of, [Skt.] p120 on hydrometer scale, [Skt.] p37 frustum of, area and volume of, &#36;2, on thermometer scale, [Skt.] p43 p123 Denominate number, definition of, [Skt.] p106 of light rays, [Skt.] p92 Denominator, common and least common, of revolution, [Skt.] p120 [Skt.] p52 right, [Skt.] p120 of a fraction, [Skt.] p48 slant height and altitude of, [Skt.] p121 reduction of fraction to a given, [Skt.] vertex and axis of, [Skt.] p120 pdl Conical surface, [Skt.] p120 Density and specific gravity, difference Constants, definition of, [Skt.] p32 between, &#36;4, p35 Constant velocity, [Skt.] pS definition of, [Skt.] pl4 Convection, definition of, [Skt.] p77 Development of cylinder, [Skt.] pl1l Conventional sections, &#36;3, p22 Deviation, angle of, [Skt.] p101 Convex area of cylinder, &#36;2, pll1 Dew point, [Skt.] p87 lens, [Skt.] p106 Diagonal of parallelogram, [Skt.] p61 polygon, [Skt.] p66 of square, length of, £2, p63 Cord, definition of, [Skt.] p10S Diameter of circle, definition of, [Skt.] p70 Cored, definition of, [Skt.] p16 of circle, to find, [Skt.] p77 Critical angle for emergent ray, [Skt.] p103 of cylinder, [Skt.] plll Cross hatching, [Skt.] p17 of sphere, [Skt.] pl24 section, [Skt.] p102; [Skt.] 23 Diameters of ellipse, [Skt.] p92 Crossed belt, to find length of, [Skt.] p81 Difference, definition of, [Skt.] p18 Crown of pulley, [Skt.] p23 (in percentage) definition of, [Skt.] plO1 Cylinder, altitude of, [Skt.] p111 rule to find, [Skt.] p102 bases of, [Skt.] p110 Diffusion of light, [Skt.] p100 convex ares of, [Skt.] p11 Digits, [Skt.] pS definition of, [Skt.] pp110, 117 Dimension lines, [Skt.] p13 development of, [Skt.] p1ll Dimensions, over-all, [Skt.] p14 diameter of, [Skt.] pl11 Direct ratio, [Skt.] p78 of revolution, [Skt.] pl110 Direction of motion, [Skt.] p7 projection of, [Skt.] p25 Directrix, definition of, [Skt.] p117 right, [Skt.] p110 Discount, chain, &#36;1. p103 surface of, [Skt.] p110 definition of, [Skt.] p102 volume of, [Skt.] pl14 rate, rule for equivalent, [Skt.] p103 Cylindrical ring, volume of, [Skt.] p142 Dispersion of light, [Skt.] p110 Cube root of numbers, [Skt.] p33-39 Dissolve, definition of, [Skt.] p2 Cubes and fifth powers, table of, [Skt.] p35 Dividend, definition of, [Skt.] p28 Cubical contents, definition of, [Skt.] p103 trial, [Skt.] p92 Cubic centimeter, [Skt.] p115 Divisibility, definition of, [Skt.] p2 foot, definition of, [Skt.] p111 of numbers, [Skt.] p36 measure, table of, [Skt.] p108 Divisible, definition of, [Skt.] p35 Curve or curved line, [Skt.] p44 Division, abbreviation in, [Skt.] p31 by « power of 10, [Skt.] p67 check for, [Skt.] p32 definition of, [Skt.] p27 d., dia., or diam., definition of, [Skt.] p16 long, [Skt.] p31 Decimal fractions, [Skt.] p67 of compound numbers, [Skt.] pl123 point, definition of, [Skt.] p8 of decimals, rule for, [Skt.] p73 of fractions, rule for, [Skt.] p62 Decimals, addition and subtraction of, [Skt.] pss of monomials, [Skt.] pS of polynomials, [Skt.] pp13-15 definition of, [Skt.] pp8, 67 division of, rule for, [Skt.] p73 rule for, [Skt.] pod short, [Skt.] p29 multiplication of, [Skt.] p69 Double sign, meaning of, [Skt.] p24 Dozen, definition of, [Skt.] p113 Drawing, definition of, [Skt.] p2 f. or fin., definition of, [Skt.] p16 perspective, [Skt.] p2 Faced, definition of, [Skt.] p17 projection, [Skt.] p2 Faces of lens, [Skt.] p106 scale of, [Skt.] p15 of solid, [Skt.] p101 scaling a, [Skt.] p16 to scale, [Skt.] p14 Factors, definition of, [Skt.] p22 . prime, [Skt.] p36 working, [Skt.] p8 Fahrenheit degrees, to centigrade, [Skt.] p44 Drawings, abbreviations on, [Skt.] p16 scale, [Skt.] p43 notes on, [Skt.] plé6 Fifth powers and cubes, table of, [Skt.] p35 reading, directions for, [Skt.] pp25-28 root of numbers, [Skt.] p33-39 Dry measure, table of, [Skt.] p109 Figure, order of, [Skt.] p6 vapor, [Skt.] p83 Figures, definition of, [Skt.] p5 Ductility, definition of, [Skt.] p6 significant, [Skt.] p27 significant, number required, [Skt.] p32 similar, [Skt.] p131 symmetrical, [Skt.] p137 Eccentric circles, [Skt.] p81 Fillet, area of, [Skt.] p88 Edges of a solid, [Skt.] p101 fin. or finish, tool, definition of, [Skt.] p17 Elasticity, definition of, [Skt.] p4 First degree equations, [Skt.] p24 Element, definition of, [Skt.] pp110, 120 Fits, shrinking, [Skt.] p74 Elevation, front, [Skt.] p6 Fixed, definition of, [Skt.] p6 rear, [Skt.] p7 Flexibility, definition of, [Skt.] p6 side, [Skt.] p6 Float, why some bodies, [Skt.] p32 Ellipse, definition of, [Skt.] p91 Fluid, definition of, [Skt.] p2 diameters of, [Skt.] p92 ounce, [Skt.] p109 foci of, [Skt.] p91 Foaming, cause of, [Skt.] p88 periphery and area of, [Skt.] p92 vertexes of and center of, [Skt.] p91 Foci'of ellipse, [Skt.] p91 Focal length of lens, [Skt.] p107 Energy, definition of, [Skt.] p16 Focus, principal, of lens, [Skt.] p107 potential and kinetic, [Skt.] p16 Focussed, meaning of, [Skt.] p107 total, [Skt.] p17 Foot, cubic, definition of, [Skt.] p111, Entire area, definition of, [Skt.] p103 of perpendicular, [Skt.] p55 Equality sign, definition of, [Skt.] p11 square, definition of, [Skt.] pl11 Equation, clearing, of fractions, [Skt.] p20 Force, definition of, [Skt.] p9 definition of, [Skt.] p18 measure of, [Skt.] p10 degree of, [Skt.] p23 various names of, [Skt.] p9 members of, [Skt.] p1S Formula, definition of, [Skt.] pl quadratic, formula for roots of, [Skt.] p25 prismoidal, [Skt.] p108 roots of, [Skt.] p25 Formulas, application of, [Skt.] p22 transposing terms of, [Skt.] p19 Fraction and integer, product of, [Skt.] p58 Equations, identical and independent, [Skt.] common, to reduce a, to a decimal, [Skt.] pls p74 linear, [Skt.] p24 complex, [Skt.] p62. of first degree, [Skt.] p24 to simplify'a, [Skt.] p63 of second degree, [Skt.] p24 compound, [Skt.] »64 quadratic, [Skt.] p23 denominator of, [Skt.] p48 quadratic, solution of, [Skt.] p25 mixed, [Skt.] p75 transformation of, [Skt.] p19 Equilibrium, definition of, [Skt.] p18 numerator of, [Skt.] p48 Equivalent discount rate, rule for, [Skt.] p103 power of, [Skt.] p65. Bther, definition of, [Skt.] p78 proper or improper, [Skt.] p49 to divide by a fraction, [Skt.] p61 specific, &#36;4, pbs to divide by an integer, &#36;1, p60 transmission cr propagation, [Skt.] p75 walue of, &#36;1, p49 Hectare, definition of, &#36;1, pil4 Fractions, addition of, rule for, [Skt.] p35 Height of arc, tu find, [Skt.] p73 common or vulgar, [Skt.] p£S of half the are, to find, [Skt.] p76 Homologous, definition of, [Skt.] p132 decimal, [Skt.] p67 how to write, [Skt.] p30 lines, properties of, p133-137 multiplication of, [Skt.] p58 Horizontal line, [Skt.] p46; [Skt.] p10 Humidity, relative, &#36;4, p&#36;7 reduction of, [Skt.] p50 reduction of, to common denominator, Hydrometer, description uf, &#36;4, p36 use of, [Skt.] p38 [Skt.] p52 Hydrostatic machine, {4, p23 reduction of, to lowest terms, [Skt.] p51 subtraction of, rule for, &#36;1, pot Hydrostatics, definition of, [Skt.] p18 - sum of two, [Skt.] p55 Front elevation, [Skt.] p6 Identical equations, [Skt.] p18 view, [Skt.] p6 Image or picture, [Skt.] pl Froth, cause of and remedies for, [Skt.] p89 Frustum of cone, [Skt.] p122 Imaginary quantity, definition of, [Skt.] p25 Impenetrahbility, definition of, [Skt.] p4 of pyramid, volume of, [Skt.] p106 Full lines, use of, [Skt.] pll Imperial gallon, British, [Skt.] p109 Imperfect powers, &#36;1, p90 Fusion, latent heat of, [Skt.] p81 Improper fraction, [Skt.] p49 fraction, reduction of integer to, [Skt.] p52 fraction, reduction of mixed number to, g, value of, [Skt.] p13 [Skt.] p52 Gain or logs per cent., rule for, [Skt.] pl04 Impulse or blow, definition of, [Skt.] p18 Gallon, United States, wine, and imperial, Incidence, angle of, [Skt.] pp97, 101 [Skt.] p109 incident ray, [Skt.] p101 Gas, definition of, [Skt.] p2 Independent equations, [Skt.] p18 permanent, definition of, [Skt.] p44 Endestructibility, definition of, [Skt.] p5 Gases, mixture of, [Skt.] p64 Index, absolute, of refraction, [Skt.] p103 perfect and imperfect, [Skt.] p44 of refraction, [Skt.] p103 specific gravity of, [Skt.] p35 of root, &#36;1, p89 Gauge pressure, [Skt.] p54 Inertia, definition of, [Skt.] p5 Gauges, vacuum, [Skt.] p47 Inferior characters, [Skt.] p22 Gay-Lussac’s law, [Skt.] p60 Ingcribed angle, [Skt.] p72 G. C. D., definition of, [Skt.] p43 polygon, [Skt.] p&#36;9 Generatrix, definition of, [Skt.] p117 Insulatora (of heat), [Skt.] p75 Geometrical center of polygon, [Skt.] pB6 Integer and fraction, product of, [Skt.] p58 Glass, magnifying, &#36;4, p108 definition of, [Skt.] p8 Gram, definition of, [Skt.] pl15 to divide by a fraction, [Skt.] p61 Gravity; center of, [Skt.] p140 reduction of, to improper fraction, &#36;1, specific, definition of, &#36;4, p33 pb2 specific, formulas for, [Skt.] pp34, 35 Integral, definition of, [Skt.] p9 Great circle, [Skt.] pl25 Intensity of light, [Skt.] p95 Greatest common divisor, [Skt.] p43 Intercept, definition of, [Skt.] p71 Great gross, definition of, &#36;1, p113 Intereepted arc, [Skt.] p71 Grind, definition of, [Skt.] p17 Interior angles of polygon, &#36;2, p49 Gross, definition of, [Skt.] pl13 Intersect, definition of, [Skt.] p45 Invisible rays, [Skt.] plll Inverted plan, &#36;3, p7 Toverse ratio, [Skt.] p78 Hardness, definition of, #4, p6 Involution, [Skt.] p64 Heat capacity, [Skt.] p68 full, use of, [Skt.] p11 heat of fusion, [Skt.] p81 heat of vaporization, [Skt.] p81 parallel, [Skt.] p45 Lateral sides of solid, [Skt.] p101 perpendicular, [Skt.] p45 Law, Boyle’s or Mariotte’s, [Skt.] p57 section, [Skt.] p19 Boyle’s and Gay-Lussac’s combined, thickness of, [Skt.] p11 weight of, [Skt.] pt1 [Skt.] p63 Gay-Lussac’s or Charles’, [Skt.] p60 Liter, definition of, [Skt.] p115 Long division, [Skt.] p31 general, of all machines, [Skt.] p24 Longitudinal section, [Skt.] p102 Pascal’s, [Skt.] p21 Luminous bodies, [Skt.] p91 Laws governing radiation, [Skt.] p79 Least common denominator, [Skt.] p52 common multiple, [Skt.] p45 L.C.M., definition of, [Skt.] p45 Length of circular arc, [Skt.] p85 Machines, general law of all, [Skt.] p24 Machine, hydrostatic, [Skt.] p23 Lens, definition of, [Skt.] p104 Magnifying glass, [Skt.] p108 faces of, [Skt.] p106 Major and minor axes of ellipse, [Skt.] p91 focal length of, [Skt.] p107 Malleability, definition of, [Skt.] p6 kind of, [Skt.] p106 Mariotte’s law, [Skt.] p57 principal focus, of, [Skt.] p107 Letters, use of, to designate lines, [Skt.] p44 Mass, definition of, [Skt.] p11 Mathematics, definition of, [Skt.] p2 Light, brightness and intensity of, [Skt.] p95 diffusion of, [Skt.] p100 Mathematical formula, definition of, [Skt.] p1 dispersion or decomposition of, [Skt.] line, definition of, [Skt.] p43 Matter, definition of, [Skt.] pl p110 emission of, [Skt.] p91 general properties of, [Skt.] p1 specific properties of, [Skt.] p6 rays, [Skt.] pl; [Skt.] p91 rays always straight, [Skt.] p92 three forms of, [Skt.] pl Mean, arithmetical, [Skt.] p125 rays, beam, cone, or pencil of, [Skt.] p92 Light, nature of, [Skt.] p90 Measure, angular, table of, [Skt.] p110 reflection from curved surfaces, [Skt.] circular, [Skt.] p83 cubic, table of, [Skt.] p108 p99&#160;<a class="footnote-backref" href="#fnref:p453-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p457-1">
+<p>reflection from plane surfaces, [Skt.]</p>
+<p>dry, table of, [Skt.] »109</p>
+<p>liquid, table of, [Skt.] p109</p>
+<p>p97 refraction of, [Skt.] p101</p>
+<p>linear, table of, [Skt.] p107 velocity of, [Skt.] p93</p>
+<p>square, table of, [Skt.] p107 visible and invisible rays of, [Skt.] p111</p>
+<p>time, table of, [Skt.] p113 wave length of, [Skt.] p91</p>
+<p>Measurements, accuracy in, [Skt.] p28 waves, lengths and vibrations of, [Skt.]</p>
+<p>units of, [Skt.] p110</p>
+<p>Measure of force, [Skt.] p10</p>
+<p>plld white, [Skt.] p110</p>
+<p>Mechanical equivalent of heat, [Skt.] p67 Like numbers, [Skt.] p2</p>
+<p>Medium (for light), definition of, [Skt.] p92 terms, [Skt.] _</p>
+<p>Melting point, table of, [Skt.] p86</p>
+<p>Members of an equation, [Skt.] p18 Liquid, definition of, [Skt.] p2 measure, table of, [Skt.] p109</p>
+<p>Meniscus (lens), [Skt.] p106</p>
+<p>definition of, [Skt.] p41 Linear equations, [Skt.] p24 measure, table of, [Skt.] p107</p>
+<p>Mensuration, definition of, [Skt.] p43 Line, broken, [Skt.] p44</p>
+<p>Mercurial barometer, description of, [Skt.]&#160;<a class="footnote-backref" href="#fnref:p457-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p457-2">
+<p>curved, [Skt.] p44</p>
+<p>ps2 horizontal, vertical, and plumb, [Skt.]</p>
+<p>Mercury, weight of 1 cu. in., [Skt.] p46&#160;<a class="footnote-backref" href="#fnref:p457-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p457-3">
+<p>p46.</p>
+<p>Meter, definition of, [Skt.] p113 mathematical, [Skt.] p43</p>
+<p>Metric system, [Skt.] pp113-116 right, [Skt.] p44</p>
+<p>ton, [Skt.] pl15. straight, definition of, [Skt.] p43</p>
+<p>Microscope, simple and compound, [Skt.] p108 even, definition of, {1, psd numbers, division of, &#36;1, p62 mixed, definition of, [Skt.] p9 numbers, multiplication of, £1, pod odd, definition cf. &#36;1, p35 number, reduction of, to improper prime, definition of a, [Skt.] p35 fraction, [Skt.] p52 simple and compound, definition of, number, to divide by a mixed number, &#36;1, p106 [Skt.] p62 whole, definition of, [Skt.] pS number, to divide by an integer, &#36;1, mixed, reduction of, to improper fracpé6l tion, [Skt.] p52 Mixtures, temperature of, [Skt.] p70 mixed, to divide by a mixed number, Mixture of gases, [Skt.] p64 [Skt.] p62 Mobility, definition of, [Skt.] p5 mixed, to divide by an integer, [Skt.] p61 Molecule, definition of, &#36;4, p2 of significant figures required, [Skt.] p32 Money, United States, table of, [Skt.] pl12 Numbers, Monomial, definition of, [Skt.] p9 addition of, [Skt.] pp13-18 Motion, definition of, &#36;4, p7 average of, &#36;1, p125 direction of, [Skt.] p7 cube and fifth roct of, [Skt.] p33 Multiple, least common, [Skt.] p45 divisibility of, [Skt.] p36 prime, &#36;1, [Skt.] like, &#36;1, p2 of a number, [Skt.] p34 division of, [Skt.] p27 Multiplicand, definition of, &#36;1, p22 multiplication of, [Skt.] pp24-26 Multiplication, abbreviation in, [Skt.] p30 names of, [Skt.] pps, 4 check for, [Skt.] p26 powers of, [Skt.] p64 definition of, [Skt.] p22 properties of, [Skt.] pp34-38 rule for, [Skt.] p26 subtraction of, [Skt.] p18 sign of, [Skt.] p22 unlike, [Skt.] p2 by a power of 10, [Skt.] p66 compound, addition of, [Skt.] p120 of compound numbers, [Skt.] p122 compound, division of, [Skt.] p123 of decimals, &#36;1, p69 compound, multiplication of, [Skt.] p122 of fractions, rule for, [Skt.] p59 compound, reduction of, [Skt.] pp116-120 of mixed numbers, [Skt.] p59 compound, subtraction of, [Skt.] p121 of monomials, [Skt.] p7 mixed, addition of, [Skt.] p56 of polynomials, [Skt.] pp11-13 mixed, division of, [Skt.] p62 of numbers, [Skt.] pp24-26 mixed, multiplication of, [Skt.] p59 table, [Skt.] p23 mixed, subtraction of, [Skt.] p57 Multiplier, definition of, [Skt.] p22 Numeration, definition of, [Skt.] p3 Numerator of a fraction, [Skt.] p48 Numerical operations, accuracy in, [Skt.] p29 Names of periods, [Skt.] p7 Natural color, [Skt.] pl11 Naught, cipher, or zero, [Skt.] p5 Negative and positive quantities, [Skt.] p2 Obtuse angle, [Skt.] p46 Normal, definition of, [Skt.] p21 Odd number, definition of, [Skt.] p35 pressure on submerged surface, [Skt.] p22 Opaque body, &#36;4, p92 Non-luminous bodies, [Skt.] pl Open belt, to find length of, [Skt.] p30 Notation, Arabic, [Skt.] pp3, 5 Optic center, [Skt.] 106 definition of, [Skt.] ps Order of a figure, [Skt.] p6 Roman, [Skt.] pp3, 4 of a figure, higher or lower, [Skt.] p9 Notes on drawings, &#36;3, p16 Ordinate, definition of, [Skt.] p04 Number, abstract, [Skt.] p2 Orthographic projection, [Skt.] p2&#160;<a class="footnote-backref" href="#fnref:p457-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p458-1">
+<p>gonerete, [Skt.] p2</p>
+<p>Ounce, fuid, &#36;1, p10e</p>
+<p>definition of, [Skt.] pl</p>
+<p>Over-all dimensions, [Skt.] pl4</p>
+<p>dividing into periods, [Skt.] pé interior angles of, [Skt.] p49 Parallelograms, properties of, [Skt.] p61 perimeter of, [Skt.] p48 Parallelopiped, definition of, [Skt.] 102 re-entrant or concave; [Skt.] p66 Partial vacuum, definition of, [Skt.] p47 regular, [Skt.] p49 Pascal’s law. [Skt.] p21 sides and angles of, [Skt.] p48 Path of a body, [Skt.] p7 Polynomial, arranging, according to de- Pencil of light rays, [Skt.] p92 scending powers, [Skt.] p9 Penumbra, definition of, [Skt.] p95 definition of, [Skt.] p9 Per cent, definition of, [Skt.] p98 Polynomials, addition of, [Skt.] p10 gain or loss, rule for, [Skt.] p104 division of, [Skt.] pp13-15 Percentage, definition of, [Skt.] p98 multiplication of, [Skt.] pp11-13 rule to find, [Skt.] 100 subtraction of, [Skt.] p10 Perch, definition of, [Skt.] p108 Polygons, area of regular, [Skt.] p68 Perfect gas, definition of, [Skt.] p44 names of, [Skt.] p49 powers, [Skt.] p90 properties of regular, [Skt.] p66 vacuum, definition of, [Skt.] p47 table of regular, [Skt.] p68 Perimeter, definition of, [Skt.] p58 Porosity, definition of, [Skt.] p3 of polygon, [Skt.] p48 Positive and negative quantities, [Skt.] p2 of triangle, [Skt.] p58 Potential energy, definition of, [Skt.] p16 Periods, dividing a number into, [Skt.] p6 Power of a fraction, [Skt.] p65 names of, [Skt.] p7 Powers of 10, [Skt.] p65 Periphery, definition of, [Skt.] p70 of numbers, [Skt.] p64 Permanent gas, definition of, [Skt.] p44 perfect and imperfect, [Skt.] p90 Perpendicular, foot of, [Skt.] p55 Pressure, absolute, [Skt.] p53 lines, [Skt.] p45 absolute zero of, [Skt.] p54 Picture or image, [Skt.] pl at any depth, [Skt.] p26 plane, the, [Skt.] pl definition of, [Skt.] p18 Pigment, definition of, [Skt.] p115 depth required for a given, [Skt.] p26 Pigments, mixing, [Skt.] p115 due to weight of liquid, [Skt.] p25 Pipe, volume of, [Skt.] p115 from vacuum gauge reading, [Skt.] p47 Piston, stroke of, [Skt.] p49 Photometers, description of, [Skt.] pp95-97 gauge, [Skt.] p54 normal, on submerged surface, [Skt.] p22 Plan, [Skt.] p6 , of atmosphere, [Skt.] p46 inverted, [Skt.] p7 on submerged surface duc to weight of Plane, definition of, [Skt.] p46 liquid, [Skt.] p27 the picture, [Skt.] pl specific and total, [Skt.] p19 trace of, [Skt.] pt Pressures, combined, on submerged surface, of symmetry, [Skt.] p139 figure, area of any, [Skt.] p93 [Skt.] p29 Primary colors, [Skt.] p111° figure, definition of, [Skt.] p48 figures, projection of, [Skt.] p25 Prime factors, [Skt.] p36 marks, [Skt.] p21 Plano-convex lens, [Skt.] p106 multiple, [Skt.] p45 Plano-concave Jens,. [Skt.] p106 or prime number, definition of a, [Skt.] Planed, definition of, [Skt.] p17 p3s Pliability, definition of, [Skt.] p6 Priming, cause of and prevention of, [Skt.] p80 Plumb line, [Skt.] p46; [Skt.] p10 Principal axis of lens, [Skt.] p106 Plus, definition of, [Skt.] p11. or minus sign, [Skt.] p24 focus of lens, [Skt.] p107 Pueumatics, definition of, [Skt.] p42 Prism, altitude of, [Skt.] p102 area and volume of, [Skt.] p103 Point, decimal, definition of, [Skt.] p8 definition of, [Skt.] p102 dew, [Skt.] p87 refraction through, [Skt.] p104 of application, [Skt.] p14 Prismatic colors, [Skt.] p109 of intersection, [Skt.] p44 Prismatoids and prismoids, [Skt.] p107 of sight, [Skt.] p2 Product, definition of, [Skt.] p22 per cent. definition of, [Skt.] p99 Projection, definition of, [Skt.] p58 rule for equivalent discount, &#36;1, p108 scenographic, [Skt.] p2 Tule to find, &#36;1, p1ao Projectors, [Skt.] p4 Ratio, definition of, &#36;1. pTS Propagation of heat, &#36;4, p75 direct and inverse, [Skt.] p7S Proper fraction, [Skt.] p49 signs of, &#36;1, p78 Proportion, compound, &#36;1, p83 terms of, &#36;1, p78 definition of, &#36;1, p79 value of, &#36;1, p78 direct and inverse, &#36;1, p80 Ray, incident, [Skt.] p101 how to read a, [Skt.] pSO of light, &#36;4, p91 law of, &#36;1, pSO refracted, [Skt.] p101 names of terms of a, &#36;1, p80 Rays, actinic, [Skt.] p91 three ways of writing, [Skt.] pSO definition of, [Skt.] p131 to find value of unknown term, [Skt.] p81 light, [Skt.] pl Protractor, [Skt.] p46 of light, beam, cone or pencil of, &#36;4, Pull, definition of, [Skt.] p9 p92 Pulley, crown of, [Skt.] p23 refrangible, [Skt.] p104 Pump, suction, description of, [Skt.] p48 ultra-red and ultra-violet, [Skt.] pill work required to operate, [Skt.] p49 visible and invisible, [Skt.] plll Push, definition of, [Skt.] p9 Reading a number, [Skt.] p7 Pyramid, area and volume of, [Skt.] p105 drawings, axis of, [Skt.] p105 guard for movable jaw of vise, [Skt.] p28 definition of, [Skt.] pl04 mercer cell, the, &#36;3, p30 frustum of, yolume of, [Skt.] p106 rotary drying furnace, [Skt.] p33 regular, [Skt.] pl105 worm washer, [Skt.] p33. slant height of, [Skt.] p105 drawings, directions for, [Skt.] pp25-28 vertex and altitude of, [Skt.] p104 Ream, definition of, [Skt.] p113 or reamed, definition of, [Skt.] p16 Rear elevation, [Skt.] p7 view, [Skt.] p7 Quadrant, defintion of, [Skt.] ppi10, 112 Reciprocal, definition of, [Skt.] pt Quadratie equation, formula for roots of, Reduction ascending and descending, of [Skt.] p25 fractions, [Skt.] p51 equations, [Skt.] p23, 24 of common fraction to a decimal, [Skt.] equations, solution of, [Skt.] p25 pit Quantity, definition of, [Skt.] p2 of compound numbers, [Skt.] pp116—120 imaginary, definition of, [Skt.] p25 of decimals to common fractions, [Skt.] literal, [Skt.] p3 pp67, 68 numerical, 32, p3 of decimals to fractions having a given numerical value of, [Skt.] p3 denominator, [Skt.] p75 of heat, [Skt.] p67 of fractions, [Skt.] p50 unknown, [Skt.] p23 of fractions to common denominator, Quantities, positive and negative, [Skt.] p2 [Skt.] p52 Quire, definition of, [Skt.] p113 of fractions to lowest terms, [Skt.] Quotient, definition of, [Skt.] p28 psi of integer to improper fraction, [Skt.] p52 of mixed number to improper fraction, R, value of for gas or air, [Skt.] pp63, 64 , [Skt.] p52 Re-entrant angle, [Skt.] p66 Radial section, [Skt.] p23 polygon, [Skt.] p66 section, definition of, [Skt.] p143 Reflection, angle of, [Skt.] p97 Radian, definition of, [Skt.] p84 Radiant, definition of, [Skt.] p95 of light, [Skt.] pp97—100 total, [Skt.] pi03 heat, [Skt.] p78 Radiation, definition of, [Skt.] p77 Refracted ray, &#36;4, p101 Refraction, angle of, &#36;4, pi01 lawa governing, [Skt.] p79&#160;<a class="footnote-backref" href="#fnref:p458-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p462-1">
+<p>segment, volume of, [Skt.] p126</p>
+<p>absolute zero of, [Skt.] p6l surface, [Skt.] pl24</p>
+<p>of mixtures, [Skt.] p70 Square, diagonal of, length of, [Skt.] p63</p>
+<p>Tenacity, definition of, [Skt.] p6 foot, definition of, [Skt.] pl11</p>
+<p>Tension of gases, definition of, [Skt.] p42 measure, table of, [Skt.] p107</p>
+<p>surface, [Skt.] pSS root, rule for, [Skt.] p95</p>
+<p>Terms, like and unlike, [Skt.] p5 side of, length of, [Skt.] p64</p>
+<p>of a fraction, [Skt.] p49 Standard candle, [Skt.] p95</p>
+<p>of aratio, [Skt.] p78 conditions, definition of, [Skt.] p36</p>
+<p>Tertiary colors, &#36;4, pl11 sections, [Skt.] ppt9-21</p>
+<p>thds., definition of, [Skt.] p16 Steam, dry, saturated, or superheated, [Skt.]</p>
+<p>Thermal conductivity, definition of, [Skt.] p76</p>
+<p>unit, British, [Skt.] p67</p>
+<p>ps3 temperature of dry and saturated, [Skt.]</p>
+<p>Thermometer, definition of, [Skt.] p42</p>
+<p>Thickness of lines, [Skt.] p11</p>
+<p>ps3</p>
+<p>Three-color process, [Skt.] pl16 total heat of, [Skt.] Straight line, definition of, [Skt.] p43</p>
+<p>Time, measures of, table of, &#36;1, p113</p>
+<p>Ton, long and short, difference between, &#36;1, Stroke of piston or plunger, [Skt.] p49</p>
+<p>p10s Subscripts, [Skt.] p22</p>
+<p>Tonne or metric ton, [Skt.] p115 Subtended, definition of, [Skt.] p71</p>
+<p>Tool fin. or tool finiah, definition of, [Skt.] p17 Subtraction, definition of, [Skt.] p18</p>
+<p>Top view, [Skt.] p6 of compound numbers, [Skt.] p121</p>
+<p>Torrecellian vacuum, [Skt.] p46 of decimals, [Skt.] p68</p>
+<p>Torus, volume of, [Skt.] p142 of fractions, [Skt.] p56 _</p>
+<p>Total energy, [Skt.] p17 of monomials, [Skt.] p6</p>
+<p>pressure, definition of, &#36;4, p19 of polynomials, [Skt.] p10</p>
+<p>reflaction, [Skt.] p103 rule for, [Skt.] p19</p>
+<p>Trace, front, [Skt.] p4 sign of, [Skt.] p18</p>
+<p>of a plane, &#36;3, p4 Subtrahend, definition of, [Skt.] p18</p>
+<p>side, [Skt.] p4 Suction, height of, [Skt.] p49</p>
+<p>Transformation of equations, [Skt.] pp19, [Skt.] pump, description of, [Skt.] p48</p>
+<p>Translucent body, &#36;4, p92 Sum, definition of, [Skt.] p11</p>
+<p>Transmission of heat, [Skt.] p75 of two fractions, [Skt.] p55</p>
+<p>Transparent body, [Skt.] p02 Superheated vapor, [Skt.] p83</p>
+<p>Transposing terms of equation, [Skt.] p19 Superior characters, [Skt.] p22</p>
+<p>Trapezium, area of, [Skt.] p65 Superposition, [Skt.] p52</p>
+<p>definition of, [Skt.] p64 Surface, conical, [Skt.] p120</p>
+<p>Trapezoid, area of, [Skt.] p64 cylindrical, [Skt.] p11</p>
+<p>definition of, [Skt.] p64 definition of, [Skt.] p47</p>
+<p>Trapesoidal rule, [Skt.] p95 spherical, [Skt.] p124</p>
+<p>Trial dividend, [Skt.] p92 tension, [Skt.] p83</p>
+<p>divisor, [Skt.] p02 Symmetrical figures, [Skt.] p137</p>
+<p>Triangle, altitude of, [Skt.] p56 Symmetry, axis of, [Skt.] p137</p>
+<p>base of, [Skt.] p51 center of, [Skt.] p138</p>
+<p>perimeter of, [Skt.] p58 plane of [Skt.] p139</p>
+<p>relation between sides of, [Skt.] p50 with respect to a point, [Skt.] pl40</p>
+<p>Triangles, area of, &#36;2, pp55-58</p>
+<p>elaasification of, [Skt.] p50</p>
+<p>properties of, [Skt.] p51</p>
+<p>proportionality of, [Skt.] p52</p>
+<p>right, properties of, [Skt.] p53 Table, addition, [Skt.] p12</p>
+<p>similar, [Skt.] p52 multiplication, [Skt.] p23</p>
+<p>Troy weight, [Skt.] p100 of coefficients of conductivity, [Skt.] p76</p>
+<p>Tube, volume of, [Skt.] p115 of coefficients of expansion, [Skt.] p73&#160;<a class="footnote-backref" href="#fnref:p462-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="section-4-elements-of-physics.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. SECTION 4 / ELEMENTS OF PHYSICS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. SECTION 4 / ELEMENTS OF PHYSICS
+</div>
+</div>
+</a>
+<a href="../lib-ic-3022382-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

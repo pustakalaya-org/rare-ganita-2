@@ -1,0 +1,535 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-3009935-text/mullers-rig-veda-translation.html">
+<link rel="prev" href="the-translation-of-the-veda.html">
+<link rel="next" href="the-avesta.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. MULLER’S RIG-VEDA TRANSLATION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-mullers-rig-veda-translation" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. MULLER’S RIG-VEDA TRANSLATION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Oriental and Linguistic Studies (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="oriental-and-linguistic-studies.html" class="md-nav__link">
+<span class="md-ellipsis">
+ORIENTAL AND LINGUISTIC STUDIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE VEDAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedic-doctrine-of-a-future-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE VEDIC DOCTRINE OF A FUTURE LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mullers-history-of-vedic-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. MULLER’S HISTORY OF VEDIC LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-translation-of-the-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE TRANSLATION OF THE VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. MULLER’S RIG-VEDA TRANSLATION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="mullers-rig-veda-translation.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. MULLER’S RIG-VEDA TRANSLATION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-mullers-rig-veda-translation" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 MULLER’S RIG-VEDA TRANSLATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-avesta.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE AVESTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indo-european-philology-and-ethnology.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. INDO-EUROPEAN PHILOLOGY AND ETHNOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mullers-lectures-on-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. MULLER’S LECTURES ON LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-present-state-of-the-question-as-to-the-origin-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ON THE PRESENT STATE OF THE QUESTION AS TO THE ORIGIN OF LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dr-bleek-and-the-simious-theory.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. DR. BLEEK AND THE SIMIOUS THEORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="schleicher-and-the-physical-theory-of-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. SCHLEICHER AND THE PHYSICAL THEORY OF LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="steinthal-and-the-psychological-theory-of-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. STEINTHAL AND THE PSYCHOLOGICAL THEORY OF LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="language-and-education.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LANGUAGE AND EDUCATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-mullers-rig-veda-translation" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 MULLER’S RIG-VEDA TRANSLATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-mullers-rig-veda-translation">Chapter 5: MULLER’S RIG-VEDA TRANSLATION<a class="headerlink" href="#chapter-5-mullers-rig-veda-translation" title="Permanent link">&para;</a></h1>
+<h2 id="51-mullers-rig-veda-translation">5.1 MULLER’S RIG-VEDA TRANSLATION<a class="headerlink" href="#51-mullers-rig-veda-translation" title="Permanent link">&para;</a></h2>
+<p>EVERY one, nowadays, who knows anything about ancient literatures and ancient creeds, knows the exceptional interest belonging to the Hindu Veda, both as a literary and asa religious monument. Almost every one, too, knows the difficulty of entering this great mine of primeval thought and belief —from wlfich, it is true, many treasures of golden ore have been brought to day, but which has never been thrown fully open to the explorer. With its exploration the name of Professor Miiller has for long years been closely and conspicuously connected ; and now that we have from his hand the beginning of a translation, and a fully annotated translation, or traduction raisonnée, as he styles it, of the Veda, it cannot be otherwise than important to see in what spirit he has undertaken the work, and with what success. This is the more necessary, inasmuch as probably no one has opened the volume without experiencing, in one respect at least, a severe disappointment. Miiller’s translation had been announced by his publishers as to form eight volumes ; in fact, it is still so advertised. This may have been the result of a misunderstanding, or else perhaps the estimated octamerism of the work was meant to be understood in some peculiar sense, not obvious to those<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">1</a></sup> who were asked to subscribe for it ; but when the first of the eight appeared, and was found to contain only twelve hymns out of the more than a thousand that make up the Rig-Veda — or, in verses, just about one seventy-fifth of the whole text — people could not help asking with what and how essential matter the other pages of the stout and costly volume were filled, for whose benefit such immense breadth of treatment had been intended, and whether it was, after all, for the common advantage, and a thing that the general public ought gladly to submit to, for the sake of the more special scholars to whom it might be as good as indispensable.</p>
+<p>It does not, however, take a long examination to satisfy one that the volume is not economically constructed. Thus, in the first three hymns translated (with one of the later ones), preciselysone quarter of the double page, as it lies open, is occupied with Miiller’s version. The whole lower half is filled with the versions of his three predecessors, Wilson, Benfey, and Langlois, given “ for the sake of comparison.” But whois to make the comparison ? Not those who know nothing of the Vedie language, and cannot test each of the four by the original; they, of course, could make no intelligent choice, and would be likely to be captivated by the smoothest or most spirited rendering. Not, again, the Vedic scholar; he has the other three already on his shelves; he wants to know how Miller understands a given passage, and will find for himself the materials of whatever comparison he cares for. One of the two upper half-pages contains the transliterated text of the hymn itself; and this is equally a superfluous addition : the student of the Veda has it in another form, and does not want it here; the public at large can only stare at it with wondering eyes. This romanized Vedic text accompanies all the translations given, and seems intended to accompany all that shall follow; and it is not even added compactly at the foot of the page, but is spaced out to fill the same room with the much more bulky English version opposite. It isa simple waste of room and of expense, and we trust that Professor Miller may be persuaded to leave it out in the remaining volumes of the series. The supererogatory matter thus described docs not, it is true, count for very much in a volume made up as this is. With all its dilution, the translation occupies less than an eighth part of the pages placed in our hands. More than four times as much space (or 214 pages against 49) is given to the notes, or commentary. ‘This commentary, to the mind of its author, is so important a part of his work, that upon the strength of it he ‘ ventures to call his own the first translation of the Rig-Veda.” It is, we are told, intended to present ‘a full account of the reasons which justify the translator in assigning such a power to such a word, and sucha meaning to such a sentence.” “I mean by translation a real deciphering,” adds our author, “a work like that which Burnouf performed in his first attempts at a translation of the Avesta.” This comparison with Burnouf’s work does not seem quite in point. It is well known that the great French scholar produced two or three bulky volumes upon the Avesta, in which he accomplished the translation and exposition of only a few paragraphs of its text. But, in the first place, he called them a “commentary” and “studies,” not a “ translation.” And, in the second place, the circumstances of the two cases are as unlike as they can well be. The Zend language, when Burnouf took it up, was a terra incognita, and a most difficult and perplexing field of investigation. It partook of the nature of an inscription in an unknown language ; it had to be deciphered. ‘A mere version there, without full exposition of the methods by which it was obtained, would have been unintelligible and valueless. Burnouf's aim was to point out the way to others, to show them what they had to do if they would read the Zend and interpret the hidden meaning of the Zoroastrian scripture. His work was therefore essentially inceptive and incapable of completion, and it always remained a fragment. As for the Veda, it occupies — with a marked difference, to be sure, of degree — a like position with the Iliad, or the Psalins: its method of interpretation is obvious, and the materials far from scanty ; many scholars have been long engaged in its study, and have rendered parts or all of it, with more or less success, according to their opportunities and capacities ; they have gone through, over their own tables, with processes of research and comparison in part identical, in part analogous, with those which Miiller writes out at full length and breadth in his notes, claiming simply on the score of having done so the honor of being first translator —an honor which we imagine that the community. of Vedic scholars will be very slow to award him, at the expense of such men as Benfey and Wilson and Roth and Muir and Aufrecht ; or even of Langlois. And they will be the slower to do so, inasmuch as he is far from redeeming his promise to account fully for every word and sentence of his translation. Such a promise, indeed, is in the nature of things incapable of being redeemed ; one might write a volume about a single hymn, instead of a whole dozen, and still overlook important points, or treat them imperfectly. This being so, every translator making the pretensions that Miiller makes must be held to account for the judgment with which he selects his points for detailed treatment, and the economy with which he expends his limited and precious space. If he tithes the mint and anise and cummin, and omits the weightier matters, we shall condemn his work as so far a failure. And that this is the case with Miller is, in our opinion, incontestable. Let us take the first verse of his translation as a specimen, and test a little its quality. It reads: “Those who stand around him while he moves on, harness the bright red steed; the lights in heaven shine forth.” To this we have the note that “ The poet begins with a somewhat abrupt description of a sunrise. Indra is taken as the god of the bright day, whose steed is the sun, and whose companions the Maruts, or the storm-gods.” And then Professor Miiller runs off into an interminable note about the word arusha, ‘red,’ translated in the verse ‘red steed ’—a note actually occupying eleven pages and a half, and involving the detailed citation and translation of some scores of Vedic passages, with a refutation of the views taken respecting sundry of them by the St. Petersburg Sanskrit lexicon. All this would be very much in place in a monograph, or as preliminary study to a dictionary-article on arusha; but so little has it to do with the exposition of this particular verse that it is great matter of question whether Miller, after all, translates the word correctly here. The next verse, namely, goes on to state that “they harness to the chariot on each side his (Indra’s) two favorite bays.” Why this, if his saddle-horse was already saddled and bridled? Or did the latter “ move on” so fast while they only “stood around,” that it escaped their hands, so that they had, as the next best thing, to turn to and tackle the double team into the wagon, that the impatient god might not lose his ride up the firmament? Surely, if the horses are harnessed in the second verse, and if the two verses belong together, it must be the “ bright red chariot” that is harnessed (for the verb is one that is freely employed of either chariot or horses) in the first. Orcan Professor Miller prove to us that the sun may be taken as Indra’s steed, but not as his chariot ? Something from the rest of the Veda to illustrate the relation of the sun and Indra, who is no solar deity, would have been far more welcome than the discussion about “ red.” Again, who are the bystanders here referred to? and how can they stand about, and yet harness something that is moving onward? Is this such a satisfying conception that it should justify an extremely violent and improbable grammatical process like that of rendering pédri tasthishas as if the reading were paritasthivd'nsas? The participial form tasthishas has no right to be anything but an accusative plural, or a genitive or ablative singular ; let us have the authority for making a nominative plural of it, and treating pdri as its prefix —and better authority than the mere dictum of a Hindu grammarian to the effect that the two forms are interchangeable. To.us the passage seems most probably one of those not infrequent ones in which forms of the two roots here found are sct over against one another, as signifying the ‘ moving’ and the ‘ fixed’ or ‘ persistent :’ ‘moving forth from that which stands fast’—that is to say, the sun’s orb swings itself up into the firmament from among the immovable hills out of which he seems to rise. Once more, by rendering the last third of the verse ‘ the lights in heaven shine forth,’ the translator both misses the assonance found in the original, rocante rocand, and makes the expression tame by connecting the locative with the noun instead of the verb: render rather ‘ gleams glimmer in the sky,’ or ‘a sheen shines out in the sky,’ or something like this. We do not mean that this verse should be taken as a specimen of Miiller’s best work as a translator and commentator, or even of his average work. But it does bring to light, if in an exaggerated form, some of his characteristic faults. His notes are far from showing that sound and thoughtful judgment, that moderation and economy, which are among the most precious qualities of an exegete. On the contrary, they display a degree of heedless lavishness, in matter, style, and mode of printing, as if the author were in too much haste to be either select or concise, or as if his one main object had been to fill out the eovers of a volume, with as little expense to himself as possible. Of course, he presents us with much that is very valuable, and which all students of the Veda will accept with lively gratitude; but this he dilutes with tedious exhibitions of processes where results would have been sufficient, and with dwelling upon trifles while serious difficulties are slipped over unnoticed. He appears to be suffering under a confusion of the wants of the general reader with those of the special scholar; and, trying to please both, he satisfies neither. With one or two exceptions (notably Professor Roth of Tiibingen, and perhaps also Professor Aufrecht of Edinburgh), Miiller is, among all living scholars, the one who has studied the Veda most deeply, and whose version of its hymns would carry the greatest weight of authority. But the authority of any particular part of it would be best supported by the perceived success of the work as a whole, by its distinctness, its consistency, its intelligibility and readableness. While Miiller’s fellow-students would greatly have preferred more translation and less explication, it is, after all, the public at large whom he will have most disappointed ; — the public, who were hoping for a work that should show them what the Veda really is, and should put it in an attractive light before them. Both classes alike will be slow to purchase the beginning of a series which seems likely to stretch itself out indefinitely, and after all to re-’ main forever a fragment. Burnouf, with all his extraordinary ability, was an unfortunate model to imitate. He was essentially a pioneer and pathmaker. His versatile and enterprising genius had no sooner forced its way into the heart of some difficult subject, working out the method of investigation to be pursued, than he abandoned it and turned to another. Thus his results were always inchoate and fragmentary. In the Veda he never did anything which was of advantage outside the circle of his personal pupils. In the classical Sanskrit, he began, in a style of costly luxury, the publication and translation of an immense work of modern origin and trivial value (the Bhagavata Purfna), and broke it off in the middle. In Zend he performed his most fruitful labor ; but, presently laying it aside, he gave himself to the history of Buddhism. Here, too, his researches laid the foundation upon which all who come after him must build; but he himself soon ceased to build on it, and threw himself wholly into the Assyrian inscriptions. In this last department, where his aid would have been of incalculable value, he had not yet begun to produce for the world, when his untimely and lamented death cut short his useful activity. Burnouf was a giant in whose footsteps ordinary men should not try to walk; but Miiller, unless he changes materially the scale of his Veda-translation, is likely to resemble him at least in leaving behind him an unfinished work ; even should he realize the current prayer of the Vedic poets, and “ live a hundred autumns,”</p>
+<p>It is doubtless in order to give, at any rate, a secondary kind of completeness to his work, that Miller takes up first the hymns to a certain order of deities ; and his plan is in this respect decidedly to be approved. He promises to finish in the next volume the hymns to the Maruts. Why he selected this particular class he does not inform us; perhaps it is because they are not numerous, and have not been much worked upon by previous translators. Of course, he has the right to choose what he will to begin with ; only we, on our part, cannot help criticising his choice, and wishing that it had been made differently. If it was any part of his aim to give a foretaste of the contents of the Veda which should be an engaging one, and to tempt those who dipped into it to pursue the study further, he could not well have made a more unfortunate selection. The Maruts, or storm-gods, are an uninteresting set of beings. They hover on the confines between the natural and the supernatural, between the merely phenomenal and the deified and divine. They have a vague and indistinct individuality, and are infertile of mythology and lively and fanciful description. And as they are, so are also their hymns. He who reads through the versions given in this volume, and asks for more of the same, must be sustained by a more than usual interest which he has brought to the work from without. If our author, on the contrary, had prefaced his series of versions with the hymns to the Dawn — which, considering his known predilection for that element in Indo-European mythology, we might almost have expected him to do —or with a selection of hymns of various subject, containing rich mythologic material, with perhaps a tinge of human interest also, he would have made a far more favorable impression, effectively fostering a study whose advance he certainly has greatly at heart. To the nature of the themes treated we have unquestionably to attribute in great part the tediousness of Miiller’s versions. But not wholly to this. It appears in his other works as well as here, that that remarkable facility and beauty of style which distinguishes in general his English compositions fails him in translation. Perhaps this is the severest of all tests of a foreigner, the power to translate into nervous and lively phrase in a language not his own: certainly, all our author’s renderings, so far as we know them, are a little tame and spiritless. But we think it is also true that he has taken the work of translation somewhat too easily, put too little of his force into it, and been content to render words and phrases, instead of determining to gain a vivid apprehension of a hymn as a whole and to reproduce it as it impressed him. We sorely miss, too, the poetic form. We were disposed, indeed, when reading his introduction, to assent to his claim that “it was out of the question in a translation of this character to attempt an imitation of the original rhythm or metre... .. At present a metrical translation would only be an excuse for an inaccurate translation ;” but we have come to question whether he was right. It certainly is not impossible to make a metric version which shall reproduce with sufficient fidelity one’s idea of an original; it may require considerable labor ; but if we are to have only a dozen hymns in a volume, we have a right to expect that dozen to be elaborated to the very highest degree. Especially have we been made doubtful of Miiller’s canon by seeing what Roth has accomplished. In the last volume, namely, of the “ Journal of the German Oriental Society ” (vol. xxiv., 1870, p. 301 seq.), that great scholar has given a rendering, in the metre of the original, of two Vedic hymns, with brief accompanying comments, by way of setting forth what would be his idea of a desirable translation of the Veda. One of the two is of the dozen contained in ° Miiller’s volume ; and, in order to set the two methods side by side, we have ventured to turn Roth’s version (with some slight modifications) into metrical English; without at all claiming to give again faithfully the terseness and vigor of his German verse. Miller translates as follows : —</p>
+<p>The Prologue. The sacrificer speaks 1. With what splendor are the Maruts all equally endowed, they who are of the same age, and dwell in the same house! With what thoughts! From whence are they come? Do these heroes sing forth their (own) strength because they wish for wealth? 2. Whose prayers have the youths accepted? Who has turned the Maruts to his own sacrifice? By what strong devotion may we delight them, they who float through the air like hawks ? The Maruts speak : von</p>
+<p>The Dialogue. 8. From whence, O Indra, dost thou come alone, thou who art mighty? lord of men, what has thus happened to thee? Thou greetest (us) when thou comest together with (us), the bright (Marats). Tell us then, thou with thy bay horses, what thou hast against Indra speaks 4. The sacred songs are mine, (mine are) the prayers; sweet are the libations! My strength rises, my thunderbolt is hurled forth. They call for me, the prayers yearn for me, Here are my horses, they carry me towards them.<sup id="fnref:p160-1"><a class="footnote-ref" href="#fn:p160-1">2</a></sup></p>
+<p>14, The wisdom of Manya has brought us to this, that he should help as the poet helps the performer of a sacrifice: bring (them) hither quickly! Maruts, on to the sage! these prayers the singer has recited for you.</p>
+<p>15. This your, praise, O Maruts, this your song comes from Mandirya, the son of Mana, the poet. Come hither with rain! May we find for ourselves offspring, food, and a camp with running water.</p>
+<p>Roth adds to his version the following account of the story, so to call it, of the hymn : — “The singer inquires (vv. 1, 2) whither the Maruts, the winds, whose whistling he hears, are hasting, and who is going to succeed in detaining them at his sacrifice. Then, in the form of a dialogue between the Maruts and Indra (3-12), the praises of the former are intended to be set forth; and this object is not unaptly accomplished, since, although the highest glory is given to Indra, their praise is finally put in the god’s own mouth. Indra, so the dialogue runs on, usually united with the Maruts in lively course, goes this time alone, and is asked by them why he does not take them with him. He makes the evasive answer that he is on the way to a sacrificial feast; whereupon they are ready and eager to accompany hini (5). Indra retorts derisively that they, who are all on hand for junketing, were not quite so forward when the matter impending was the dangerous fight with the dragon, whom he alone had slain (6). The Maruts have nothing to plead against this, but merely call to mind, with self-satisfaction, that they and Indra have done great things together, and that they mean to prove themselves his faithful allies in the fature also. Indra has no mind to share his glory with them, and boasts (8) again of his exploits: and the Maruts are fain (9) to acknowledge his might without reserve, and extol him as the chief of the gods. This pacifies the god; he vaunts himself once more (10), but also thanks the Maruts for their frank and hearty homage, and declares that the sight of them delights his heart (12). Thus their reconciliation is sealed. Jn the closing verses (13-15) the poet turns to the Maruts themselves, and, naming himself, seeks to attract their attention to the feast prepared for them and to his skillful song of praise, and to win them to be present with their gifts.” And the hymn itself reads thus : —</p>
+<p>THE POET:</p>
+<p>1. Upon what course are entered now together, of common age, of common home, the Maruts?</p>
+<p>With what desire, and whence, have they come hither?</p>
+<p>the heroes make their whistling heard for longing. @. Whose prayers and praises are the youths enjoying ?</p>
+<p>Say, who hath turned the Maruts to his off’ring? As they go roving through the air like falcons, how shall we stay them with our strong devotion?</p>
+<p>THE MARUTS:<sup id="fnref:p162-1"><a class="footnote-ref" href="#fn:p162-1">3</a></sup></p>
+<p>For I am known as terrible, ye Maruts!</p>
+<p>whate’cr I touch, Indra is soon its master.</p>
+<p>11. Your praise, O Maruts, now hath given me pleasure, the worthy hymn that ye for me have uttered,</p>
+<p>For me, for Indra, for {he jocund hero, as friends should for a friend, with feeling hearty.</p>
+<p>12, Truly they please me as they stand before me;</p>
+<p>in glory and in vigor they are matchless,</p>
+<p>Oft as I’ve seen you, Maruts, in your splendor, ye have delighted, as ye now delight me.</p>
+<p>THE POET:</p>
+<p>13. Who hath exalted you like us, ye Maruts?</p>
+<p>as friends go forth to friends, so come ye hither,</p>
+<p>Ye bright ones, fan to ardor our devotions;</p>
+<p>of these my pious labors be ye heedful.</p>
+<p>14. Here, where the singer aids the sacrificer, and Manya’s art has gathered us together,</p>
+<p>Ye Maruts, to the holy sage come hither!</p>
+<p>these songs of praise the bard to you is uttring.</p>
+<p>15. This is your praise, and this your song. O Maruts!</p>
+<p>made by Mandira’s son, the singer Manya.</p>
+<p>Come hither with refreshment for our strength’ning!</p>
+<p>may we win food, and meadows rich in water! If our transfer into English does not altogether fail to do justice to Roth’s conception and interpretation of the original text, no one, we are sure, can fail to see how greatly inferior is Miiller’s translation. In Roth’s hands, the hymn gains for the first time a unity of design and reality of interest, becomes an actual hymn, a creation of poetic art, such as we see might have kindled the minds and aided the devotions of a primitive people. This liveliness of apprehension, this determination to call nothing “translated” which is not made thorough good sense of, which is not understood in its whole connection and brought into a completely presentable shape, is characteristic of Professor Roth’s mode of working, as illustrated by him with reference to the Avesta as well as to the Veda.! His version may be assailable in points of detail, there may be words and phrases of which Miiller’s understanding is more accurate, as there unquestionably are others as to which both alike will hereafter be set right ; but his ideal and his realization of it are markedly in advance of those of his rival. It should not fail to be pointed out that Miiller, in his Preface (pp. xii., xili.), speaks with the utmost candor and modesty of his own translation, as being, what every translation at the present time must be, ‘‘a mere contribution towards a better understanding of the Vedic hymns,” which on many points ‘is liable to correction, and will sooner or later be replaced by a more satisfactory one ;” and that he estimates fairly and acknowledges handsomely the labors of his fellow-scholars. How much of doubt and uncertainty still hangs over the whole subject may be clearly seen from the discordance, as exhibited above, between versions of the same passage by the two leading Vedic scholars — which discordance appears still more striking when we compare the versions of the other three translators quoted by Miiller. Its limits are gradually narrowing, as the Vedic grammar and vocabulary arc becoming more thoroughly understood, and, yet more, as the Vedic antiquity, its circumstances, forms of thought, and creeds, are better comprehended ; we heartily wish that Miiller might see — what appears plain to many others — that he would hasten on the time of accordance most effectively by giving us as rapidly as possible the results of his efforts at translating, leaving us to infer or conjecture the methods of their attainment. There is yet another element in the volume, to which we have as yet made only casual reference — namely, the preface or introduction, of more than one hundred<sup id="fnref:p164-1"><a class="footnote-ref" href="#fn:p164-1">4</a></sup> and fifty pages. It may be summarily characterized as greatly wanting in pertinence. About twenty-five pages constitute a real introduction to the translation ; the rest has nothing to do-with translation at all; it discusses the question whether certain hymns of the Rig-Veda, which pretty evidently did not belong to the text as at first made up, are or are not best treated as a supplement only ; it cxamines the relations to one another of different scholastic forms of the text; it points out certain misreadings and errors of the press in the author’s published edition of the Veda, and others which have crept into Aufrecht’s transliterated edition, and so on; and it ends with a protracted and in part polemical discussion of certain peculiarities of Vedic metre, having no bearing on interpretation. All has its interest and importance, to be sure; but it does not belong here. If its author had no other opportunity of expressing his views on Vedic subjects before the world, no one would grudge his taking advantage of this one; but the pages of a score of learned journals are eagerly open to him, and even the prefaces of his Rig-Veda volumes are a far fitter receptacle of such matter than the one which he has chosen. On the whole, we hardly know a volume of which the make-up is more unfortunate and ill-judged, more calculated to baffle the reasonable hopes of him who resorts to it, than the first volume of Miiller’s so-called “ translation” of the Rig-Veda: if the obligation of its title be at all insisted on, at least three quarters of its contents are to be condemned as “ padding.” UntiL within a little more than a hundred years, the classic authors had been almost our only authorities for the ancient history and manners and customs of Persia. Their insufficiency was painfully felt. Long and intimate as had been the intercourse of the Greeks with the Oriental Empire, the information which they had left</p>
+<p><em>Scan pages 150–165 of the <a href="https://www.indianculture.gov.in/rare-books/title=Oriental_and_Linguistic_Studies:_The_Veda,_the_.../nid=3009935">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p150-1">
+<p>Rig-Veda-Sankita. The Sacred Hymns of the Brahmans translated and eeplained by F, Max Muller, Vol. 1. Hymns to the Maruts or the Storm-gods, London, Tritbner &amp; Co. 8vo. Pp. clii. 268. 1809,&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-1">
+<p>The Maruts speak 5. Therefore, in company with our strong friends, having adorned our bodies, we now harness our fallow deer with all our might; — for, Indra, according to thy custom, thou hast been with us. Indra speaks 6. Where, O Maruts, was that custom of yours, that you should jein me who am alone in the killing of Ahi? J indeed am terrible, strong, powerful, — I escaped from the blows of every enemy. The Maruts speak</p>
+<p>7. Thou hast achieved much with us as companions. With the same valor, O hero, let us achieve then many things, O thou most powerful, O Indra! whatever we, O Maruts, wish with our heart. Indra speaks 8. I slew Vritra, O Maruts, with (Indra’s) might, having grown strong through my own vigor; J, who hold the thunderbolt in my arms, I have made these all-brilliant waters to flow freely for man. The Maruts speak 9. Nothing, O powerful lord, is strong before thee ; no one is known among the gods like unto thee. No one who is now born will come near, no one who has been born. Do what has to be done, thou who art grown so strong. Indra speaks 10. Almighty power be mine alone, whatever I may do, daring in my heart; for I indeed, O Maruts, am known as terrible: of all that I threw down, J, Indra, am the lord. 11. O Maruts, now your praise has pleased me, the glorious hymn ‘which you have made for me, ye men! — for me, for Indra, for the powerful hero, as friend for a friend, for your own sake and by your own efforts. 12. Truly, there they are, shining towards me, assuming blameless glory, assuming vigor. O Maruts, wherever I have looked for you, you have appeared to me in bright splendor: appear to me also now!</p>
+<p>The Epilogue. The sacrificer speaks 18. Who has magnified you here, O Maruts? Come hither, O friends, towards your friends. Ye brilliant Maruts, cherish these prayers, and be mindful of these my rites.&#160;<a class="footnote-backref" href="#fnref:p160-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-1">
+<p>8. How comes it, Indra, that thou goest lonely,</p>
+<p>though else so blithe? tell us what ails thee, master, Thou’rt wont to talk with us as we go onward;</p>
+<p>lord of the coursers, what hast thou against us?</p>
+<p>INDRA: 4. I love the prayers, the wishes, the libations;</p>
+<p>the odors rise; the soma-press is ready; They draw and win me with their invocation;</p>
+<p>my coursers here carry me forward to them.</p>
+<p>THE [Skt.] 5. So then will we, along with our companions,</p>
+<p>the free and mighty, putting on our armor, Harness at once our spotted deer with pleasure:</p>
+<p>thou com'st exactly to our wish, O Indra!</p>
+<p>INDRA: 6. And where was then that wish of yours, ye Maruts,</p>
+<p>when me ye sent alone to slay the demon? But I, the fierce, the powerful, the fearless,</p>
+<p>have struck down every foeman with my weapons,</p>
+<p>THE [Skt.] T. Thou didst great things when we were thy companions,</p>
+<p>by our united manliness, O hero! For many feats can we achieve, O mightiest,</p>
+<p>Indra, with power, wheno’er we will, ye Maruts!</p>
+<p>INDRA? 8. I Vritra slew, ye Maruts, by my prowess,</p>
+<p>and my own fury 'twas that made me fearless, *Twas I, with lightning armed, who made these waters,</p>
+<p>all sparkling, flow in easy streams for Manu,</p>
+<p>THE [Skt.] 9. Before thee, mighty one, is nought unshaken;</p>
+<p>among the gods is no one found thine equal; None born, and none that ’s to be born, can reach thee;</p>
+<p>do, thou exalted one, whate’er it likes thee!</p>
+<p>INDRA! 10. Let my power only be without a limit;</p>
+<p>wisely I finish all that I adventure;&#160;<a class="footnote-backref" href="#fnref:p162-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-1">
+<p>Bee his Contributions to the Interpretation of the Avesta, in the current volume (xxv., 1871) of the Journal of the German Oriental Society.&#160;<a class="footnote-backref" href="#fnref:p164-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-translation-of-the-veda.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. THE TRANSLATION OF THE VEDA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. THE TRANSLATION OF THE VEDA
+</div>
+</div>
+</a>
+<a href="the-avesta.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. THE AVESTA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. THE AVESTA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

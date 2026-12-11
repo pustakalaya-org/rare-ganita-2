@@ -1,0 +1,956 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-3040306-text/index.html">
+<link rel="prev" href="../lib-ic-3034031-text/index-2.html">
+<link rel="next" href="a-note-on-this-edition.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Overview and preface - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#contents" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Punjab University Calendar (machine-read text)</span></li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="index.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#contents" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#about-this-book" class="md-nav__link">
+<span class="md-ellipsis">
+About this book
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="university-calendar-1929-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+UNIVERSITY CALENDAR 1929-33
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="advertisements.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADVERTISEMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dates-of-incorporation-of-various-colleges.html" class="md-nav__link">
+<span class="md-ellipsis">
+DATES OF INCORPORATION OF VARIOUS COLLEGES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-holidays-for-public-institutions.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF HOLIDAYS FOR PUBLIC INSTITUTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="acts.html" class="md-nav__link">
+<span class="md-ellipsis">
+ACTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="schedule-of-examinations.html" class="md-nav__link">
+<span class="md-ellipsis">
+SCHEDULE OF EXAMINATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="regulations.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. REGULATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="intermediate-exam-oriental-faculty.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. INTERMEDIATE EXAM.—ORIENTAL FACULTY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="b-o-l-examination.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. B.O.L. EXAMINATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examinations-for-the-degree-of-master-of-oriental-learning.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. EXAMINATIONS FOR THE DEGREE OF MASTER OF ORIENTAL LEARNING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="titles-in-oriental-languages.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. TITLES IN ORIENTAL LANGUAGES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examinations-in-vernacular-languages.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. EXAMINATIONS IN VERNACULAR LANGUAGES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="intermediate-exam-arts-faculty.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. INTERMEDIATE EXAM.—ARTS FACULTY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bachelor-of-arts-examination.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BACHELOR OF ARTS EXAMINATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="m-a-examination.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. M.A. EXAMINATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bachelor-of-teaching.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. BACHELOR OF TEACHING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="intermediate-exam-science-faculty.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. INTERMEDIATE EXAM.—SCIENCE FACULTY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="b-sc-examination.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. B.SC. EXAMINATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="doctor-of-science-examination.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. DOCTOR OF SCIENCE EXAMINATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-examination-in-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. FIRST EXAMINATION IN LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="degree-of-bachelor-of-laws-examination.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. DEGREE OF BACHELOR OF LAWS EXAMINATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ll-m-examination.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE LL.M. EXAMINATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bachelor-of-medicine-bachelor-of-surgery.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. BACHELOR OF MEDICINE & BACHELOR OF SURGERY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="master-of-surgery.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. MASTER OF SURGERY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="b-sc-agriculture.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. B.SC. (AGRICULTURE)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="m-sc-examination-in-agriculture.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. M.SC. EXAMINATION IN AGRICULTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-examination-in-commerce.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. FIRST EXAMINATION IN COMMERCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-degree-of-bachelor-of-commerce.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE DEGREE OF BACHELOR OF COMMERCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="constitution-of-honours-schools.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. CONSTITUTION OF HONOURS SCHOOLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="award-of-scholarships.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. AWARD OF SCHOLARSHIPS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-albert-victor-patiala-scholarships.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. THE ALBERT VICTOR-PATIALA SCHOLARSHIPS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aitchison-ram-rattan-sanskrit-scholarships.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. AITCHISON-RAM RATTAN SANSKRIT SCHOLARSHIPS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="financial-rules.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. FINANCIAL RULES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="management-of-the-oriental-college.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. MANAGEMENT OF THE ORIENTAL COLLEGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-law-college.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. THE LAW COLLEGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hailey-college-of-commerce.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. THE HAILEY COLLEGE OF COMMERCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="research-studentships.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. RESEARCH STUDENTSHIPS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="academical-costume.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. ACADEMICAL COSTUME
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-university-1929.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. THE UNIVERSITY, 1929
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="annual-report.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. ANNUAL REPORT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="convocation-for-conferring-degrees-1928.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. CONVOCATION FOR CONFERRING DEGREES, 1928
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="endowments.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. ENDOWMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-nomination-to-the-competitive-examination.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. RULES FOR NOMINATION TO THE COMPETITIVE EXAMINATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-the-award-of-state-scholarships.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. RULES FOR THE AWARD OF STATE SCHOLARSHIPS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-panjab-government-scholarships.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. RULES FOR PANJAB GOVERNMENT SCHOLARSHIPS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-panjab-university-library.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. RULES FOR PANJAB UNIVERSITY LIBRARY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-the-election-to-the-academic-council-by-degree.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. RULES FOR THE ELECTION TO THE ACADEMIC COUNCIL, BY DEGREE HOLDERS AND TEACHERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-to-regulate-the-payment-of-travelling-and-halting.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. RULES TO REGULATE THE PAYMENT OF TRAVELLING AND HALTING ALLOWANCES TO SYNDICS ATTENDING UNIVERSITY MEETINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-relating-to-the-duties-of-superintendents-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. RULES RELATING TO THE DUTIES OF SUPERINTENDENTS OF EXAMINATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-condoning-deficiency-in-lectures.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. RULES FOR CONDONING DEFICIENCY IN LECTURES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-relating-to-remuneration-of-examiners.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. RULES RELATING TO REMUNERATION OF EXAMINERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-the-nomination-and-appointment-of-examiners.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. RULES FOR THE NOMINATION AND APPOINTMENT OF EXAMINERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-regarding-the-functions-of-head-examiners.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. RULES REGARDING THE FUNCTIONS OF HEAD EXAMINERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="institutions-affiliated-to-the-university.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. INSTITUTIONS AFFILIATED TO THE UNIVERSITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="college-directory.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. COLLEGE DIRECTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-graduates-1928.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF GRADUATES, 1928
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#contents" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#about-this-book" class="md-nav__link">
+<span class="md-ellipsis">
+About this book
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<div class="pk-book" data-vol="lib-ic-3040306-text" markdown="0">
+<div class="pk-book-cover"><a class="vol-card pk-book-open" href="regulations.html" style="--cv-bg:#800000;--cv-accent:#DAA520;--cv-fg:#FCF8E8;--cv-n:16;--cv-rot:74deg;--cv-x:29%;--cv-y:90%" aria-label="Start reading Punjab University Calendar (machine-read text)"><span class="book-cover cv-classic"><span class="cv-art" aria-hidden="true"></span><span class="cv-series">Rare Texts: Jyotiṣa, Gaṇita &amp; Language II</span><span class="cv-rule"></span><span class="vol-title">Punjab University Calendar (machine-read text)</span><span class="vol-sub">for the Year 1929-1930</span><span class="cv-author">Unknown</span></span></a></div>
+<div class="pk-book-info">
+<p class="pk-book-kicker"><span>Rare Texts: Jyotiṣa, Gaṇita &amp; Language II</span></p>
+<h1 class="pk-book-title"><span class="bjp-sr"></span>Punjab University Calendar (machine-read text)</h1>
+<p class="pk-book-sub">for the Year 1929-1930</p>
+<p class="pk-book-by">Unknown</p>
+<p class="pk-book-tags"><span class="pk-badge lv-advanced">Advanced</span><span class="pk-badge">Rare book</span><a class="pk-chip" href="../../subjects/iks-ganita.html"><svg class="pk-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17 5H7l5.5 7L7 19h10"/></svg><span class="pk-chip-cat">Indian Knowledge Systems &rsaquo;</span> Jyotiṣa &amp; Gaṇita</a><a class="pk-chip" href="../../subjects/astronomy.html"><svg class="pk-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5"/><ellipse cx="12" cy="12" rx="10" ry="3.6" transform="rotate(-24 12 12)"/></svg><span class="pk-chip-cat">Science &rsaquo;</span> Astronomy &amp; Space</a></p><div class="pk-book-actions"><a class="pk-btn pk-btn-primary pk-read" href="regulations.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7c-1.6-1.3-3.9-2-8-2v13c4.1 0 6.4.7 8 2 1.6-1.3 3.9-2 8-2V5c-4.1 0-6.4.7-8 2zM12 7v13"/></svg><span>Start reading</span></a>
+<div class="bjp-offline" data-vol="lib-ic-3040306-text"></div></div>
+<p class="pk-book-facts"><span>49 chapters</span></p>
+</div>
+</div>
+<h2 id="contents">Contents<a class="headerlink" href="#contents" title="Permanent link">&para;</a></h2>
+<nav class="vol-contents" data-vol="lib-ic-3040306-text" aria-label="Contents of this book" markdown="0">
+<p class="toc-group">Front matter</p>
+<ul class="vol-toc vol-toc-full">
+<li class="vc-ch vc-leaf"><a href="index.html#about-this-book">About this book</a></li>
+<li class="vc-ch"><details><summary><a href="a-note-on-this-edition.html">A Note on This Edition</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="a-note-on-this-edition.html#a-note-on-this-edition_1">A note on this edition</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="university-calendar-1929-33.html">UNIVERSITY CALENDAR 1929-33</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="university-calendar-1929-33.html#university-calendar-1929-33_1">UNIVERSITY CALENDAR 1929-33</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="contents.html">CONTENTS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="contents.html#contents_1">CONTENTS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="advertisements.html">ADVERTISEMENTS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="advertisements.html#advertisements_1">ADVERTISEMENTS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="dates-of-incorporation-of-various-colleges.html">DATES OF INCORPORATION OF VARIOUS COLLEGES</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="dates-of-incorporation-of-various-colleges.html#dates-of-incorporation-of-various-colleges_1">DATES OF INCORPORATION OF VARIOUS COLLEGES</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="list-of-holidays-for-public-institutions.html">LIST OF HOLIDAYS FOR PUBLIC INSTITUTIONS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="list-of-holidays-for-public-institutions.html#list-of-holidays-for-public-institutions_1">LIST OF HOLIDAYS FOR PUBLIC INSTITUTIONS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="acts.html">ACTS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="acts.html#acts_1">ACTS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="schedule-of-examinations.html">SCHEDULE OF EXAMINATIONS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="schedule-of-examinations.html#schedule-of-examinations_1">SCHEDULE OF EXAMINATIONS</a></li>
+</ul></details></li>
+</ul>
+<p class="toc-group">Chapters</p>
+<ul class="vol-toc vol-toc-full">
+<li class="vc-ch"><details><summary><a href="regulations.html">Chapter 1: REGULATIONS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="regulations.html#11-regulations"><span class="vc-n">1.1</span> REGULATIONS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="intermediate-exam-oriental-faculty.html">Chapter 2: INTERMEDIATE EXAM.—ORIENTAL FACULTY</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="intermediate-exam-oriental-faculty.html#21-intermediate-examoriental-faculty"><span class="vc-n">2.1</span> INTERMEDIATE EXAM.—ORIENTAL FACULTY</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="b-o-l-examination.html">Chapter 3: B.O.L. EXAMINATION</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="b-o-l-examination.html#31-bol-examination"><span class="vc-n">3.1</span> B.O.L. EXAMINATION</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="examinations-for-the-degree-of-master-of-oriental-learning.html">Chapter 4: EXAMINATIONS FOR THE DEGREE OF MASTER OF ORIENTAL LEARNING</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="examinations-for-the-degree-of-master-of-oriental-learning.html#41-examinations-for-the-degree-of-master-of-oriental-learning"><span class="vc-n">4.1</span> EXAMINATIONS FOR THE DEGREE OF MASTER OF ORIENTAL LEARNING</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="titles-in-oriental-languages.html">Chapter 5: TITLES IN ORIENTAL LANGUAGES</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="titles-in-oriental-languages.html#51-titles-in-oriental-languages"><span class="vc-n">5.1</span> TITLES IN ORIENTAL LANGUAGES</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="examinations-in-vernacular-languages.html">Chapter 6: EXAMINATIONS IN VERNACULAR LANGUAGES</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="examinations-in-vernacular-languages.html#61-examinations-in-vernacular-languages"><span class="vc-n">6.1</span> EXAMINATIONS IN VERNACULAR LANGUAGES</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="intermediate-exam-arts-faculty.html">Chapter 7: INTERMEDIATE EXAM.—ARTS FACULTY</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="intermediate-exam-arts-faculty.html#71-intermediate-examarts-faculty"><span class="vc-n">7.1</span> INTERMEDIATE EXAM.—ARTS FACULTY</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="bachelor-of-arts-examination.html">Chapter 8: BACHELOR OF ARTS EXAMINATION</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="bachelor-of-arts-examination.html#81-bachelor-of-arts-examination"><span class="vc-n">8.1</span> BACHELOR OF ARTS EXAMINATION</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="m-a-examination.html">Chapter 9: M.A. EXAMINATION</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="m-a-examination.html#91-ma-examination"><span class="vc-n">9.1</span> M.A. EXAMINATION</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="bachelor-of-teaching.html">Chapter 10: BACHELOR OF TEACHING</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="bachelor-of-teaching.html#101-bachelor-of-teaching"><span class="vc-n">10.1</span> BACHELOR OF TEACHING</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="intermediate-exam-science-faculty.html">Chapter 11: INTERMEDIATE EXAM.—SCIENCE FACULTY</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="intermediate-exam-science-faculty.html#111-intermediate-examscience-faculty"><span class="vc-n">11.1</span> INTERMEDIATE EXAM.—SCIENCE FACULTY</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="b-sc-examination.html">Chapter 12: B.SC. EXAMINATION</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="b-sc-examination.html#121-bsc-examination"><span class="vc-n">12.1</span> B.SC. EXAMINATION</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="doctor-of-science-examination.html">Chapter 13: DOCTOR OF SCIENCE EXAMINATION</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="doctor-of-science-examination.html#131-doctor-of-science-examination"><span class="vc-n">13.1</span> DOCTOR OF SCIENCE EXAMINATION</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="first-examination-in-law.html">Chapter 14: FIRST EXAMINATION IN LAW</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="first-examination-in-law.html#141-first-examination-in-law"><span class="vc-n">14.1</span> FIRST EXAMINATION IN LAW</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="degree-of-bachelor-of-laws-examination.html">Chapter 15: DEGREE OF BACHELOR OF LAWS EXAMINATION</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="degree-of-bachelor-of-laws-examination.html#151-degree-of-bachelor-of-laws-examination"><span class="vc-n">15.1</span> DEGREE OF BACHELOR OF LAWS EXAMINATION</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-ll-m-examination.html">Chapter 16: THE LL.M. EXAMINATION</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-ll-m-examination.html#161-the-llm-examination"><span class="vc-n">16.1</span> THE LL.M. EXAMINATION</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="bachelor-of-medicine-bachelor-of-surgery.html">Chapter 17: BACHELOR OF MEDICINE &amp; BACHELOR OF SURGERY</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="bachelor-of-medicine-bachelor-of-surgery.html#171-bachelor-of-medicine-bachelor-of-surgery"><span class="vc-n">17.1</span> BACHELOR OF MEDICINE &amp; BACHELOR OF SURGERY</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="master-of-surgery.html">Chapter 18: MASTER OF SURGERY</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="master-of-surgery.html#181-master-of-surgery"><span class="vc-n">18.1</span> MASTER OF SURGERY</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="b-sc-agriculture.html">Chapter 19: B.SC. (AGRICULTURE)</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="b-sc-agriculture.html#191-bsc-agriculture"><span class="vc-n">19.1</span> B.SC. (AGRICULTURE)</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="m-sc-examination-in-agriculture.html">Chapter 20: M.SC. EXAMINATION IN AGRICULTURE</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="m-sc-examination-in-agriculture.html#201-msc-examination-in-agriculture"><span class="vc-n">20.1</span> M.SC. EXAMINATION IN AGRICULTURE</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="first-examination-in-commerce.html">Chapter 21: FIRST EXAMINATION IN COMMERCE</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="first-examination-in-commerce.html#211-first-examination-in-commerce"><span class="vc-n">21.1</span> FIRST EXAMINATION IN COMMERCE</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-degree-of-bachelor-of-commerce.html">Chapter 22: THE DEGREE OF BACHELOR OF COMMERCE</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-degree-of-bachelor-of-commerce.html#221-the-degree-of-bachelor-of-commerce"><span class="vc-n">22.1</span> THE DEGREE OF BACHELOR OF COMMERCE</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="constitution-of-honours-schools.html">Chapter 23: CONSTITUTION OF HONOURS SCHOOLS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="constitution-of-honours-schools.html#231-constitution-of-honours-schools"><span class="vc-n">23.1</span> CONSTITUTION OF HONOURS SCHOOLS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="award-of-scholarships.html">Chapter 24: AWARD OF SCHOLARSHIPS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="award-of-scholarships.html#241-award-of-scholarships"><span class="vc-n">24.1</span> AWARD OF SCHOLARSHIPS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-albert-victor-patiala-scholarships.html">Chapter 25: THE ALBERT VICTOR-PATIALA SCHOLARSHIPS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-albert-victor-patiala-scholarships.html#251-the-albert-victor-patiala-scholarships"><span class="vc-n">25.1</span> THE ALBERT VICTOR-PATIALA SCHOLARSHIPS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="aitchison-ram-rattan-sanskrit-scholarships.html">Chapter 26: AITCHISON-RAM RATTAN SANSKRIT SCHOLARSHIPS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="aitchison-ram-rattan-sanskrit-scholarships.html#261-aitchison-ram-rattan-sanskrit-scholarships"><span class="vc-n">26.1</span> AITCHISON-RAM RATTAN SANSKRIT SCHOLARSHIPS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="financial-rules.html">Chapter 27: FINANCIAL RULES</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="financial-rules.html#271-financial-rules"><span class="vc-n">27.1</span> FINANCIAL RULES</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="management-of-the-oriental-college.html">Chapter 28: MANAGEMENT OF THE ORIENTAL COLLEGE</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="management-of-the-oriental-college.html#281-management-of-the-oriental-college"><span class="vc-n">28.1</span> MANAGEMENT OF THE ORIENTAL COLLEGE</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-law-college.html">Chapter 29: THE LAW COLLEGE</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-law-college.html#291-the-law-college"><span class="vc-n">29.1</span> THE LAW COLLEGE</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-hailey-college-of-commerce.html">Chapter 30: THE HAILEY COLLEGE OF COMMERCE</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-hailey-college-of-commerce.html#301-the-hailey-college-of-commerce"><span class="vc-n">30.1</span> THE HAILEY COLLEGE OF COMMERCE</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="research-studentships.html">Chapter 31: RESEARCH STUDENTSHIPS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="research-studentships.html#311-research-studentships"><span class="vc-n">31.1</span> RESEARCH STUDENTSHIPS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="academical-costume.html">Chapter 32: ACADEMICAL COSTUME</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="academical-costume.html#321-academical-costume"><span class="vc-n">32.1</span> ACADEMICAL COSTUME</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="the-university-1929.html">Chapter 33: THE UNIVERSITY, 1929</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="the-university-1929.html#331-the-university-1929"><span class="vc-n">33.1</span> THE UNIVERSITY, 1929</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="annual-report.html">Chapter 34: ANNUAL REPORT</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="annual-report.html#341-annual-report"><span class="vc-n">34.1</span> ANNUAL REPORT</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="convocation-for-conferring-degrees-1928.html">Chapter 35: CONVOCATION FOR CONFERRING DEGREES, 1928</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="convocation-for-conferring-degrees-1928.html#351-convocation-for-conferring-degrees-1928"><span class="vc-n">35.1</span> CONVOCATION FOR CONFERRING DEGREES, 1928</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="endowments.html">Chapter 36: ENDOWMENTS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="endowments.html#361-endowments"><span class="vc-n">36.1</span> ENDOWMENTS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="rules-for-nomination-to-the-competitive-examination.html">Chapter 37: RULES FOR NOMINATION TO THE COMPETITIVE EXAMINATION</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="rules-for-nomination-to-the-competitive-examination.html#371-rules-for-nomination-to-the-competitive-examination"><span class="vc-n">37.1</span> RULES FOR NOMINATION TO THE COMPETITIVE EXAMINATION</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="rules-for-the-award-of-state-scholarships.html">Chapter 38: RULES FOR THE AWARD OF STATE SCHOLARSHIPS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="rules-for-the-award-of-state-scholarships.html#381-rules-for-the-award-of-state-scholarships"><span class="vc-n">38.1</span> RULES FOR THE AWARD OF STATE SCHOLARSHIPS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="rules-for-panjab-government-scholarships.html">Chapter 39: RULES FOR PANJAB GOVERNMENT SCHOLARSHIPS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="rules-for-panjab-government-scholarships.html#391-rules-for-panjab-government-scholarships"><span class="vc-n">39.1</span> RULES FOR PANJAB GOVERNMENT SCHOLARSHIPS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="rules-for-panjab-university-library.html">Chapter 40: RULES FOR PANJAB UNIVERSITY LIBRARY</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="rules-for-panjab-university-library.html#401-rules-for-panjab-university-library"><span class="vc-n">40.1</span> RULES FOR PANJAB UNIVERSITY LIBRARY</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="rules-for-the-election-to-the-academic-council-by-degree.html">Chapter 41: RULES FOR THE ELECTION TO THE ACADEMIC COUNCIL, BY DEGREE HOLDERS AND TEACHERS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="rules-for-the-election-to-the-academic-council-by-degree.html#411-rules-for-the-election-to-the-academic-council-by-degree-holders-and-teachers"><span class="vc-n">41.1</span> RULES FOR THE ELECTION TO THE ACADEMIC COUNCIL, BY DEGREE HOLDERS AND TEACHERS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="rules-to-regulate-the-payment-of-travelling-and-halting.html">Chapter 42: RULES TO REGULATE THE PAYMENT OF TRAVELLING AND HALTING ALLOWANCES TO SYNDICS ATTENDING UNIVERSITY MEETINGS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="rules-to-regulate-the-payment-of-travelling-and-halting.html#421-rules-to-regulate-the-payment-of-travelling-and-halting-allowances-to-syndics-attending-university-meetings"><span class="vc-n">42.1</span> RULES TO REGULATE THE PAYMENT OF TRAVELLING AND HALTING ALLOWANCES TO SYNDICS ATTENDING UNIVERSITY MEETINGS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="rules-relating-to-the-duties-of-superintendents-of.html">Chapter 43: RULES RELATING TO THE DUTIES OF SUPERINTENDENTS OF EXAMINATIONS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="rules-relating-to-the-duties-of-superintendents-of.html#431-rules-relating-to-the-duties-of-superintendents-of-examinations"><span class="vc-n">43.1</span> RULES RELATING TO THE DUTIES OF SUPERINTENDENTS OF EXAMINATIONS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="rules-for-condoning-deficiency-in-lectures.html">Chapter 44: RULES FOR CONDONING DEFICIENCY IN LECTURES</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="rules-for-condoning-deficiency-in-lectures.html#441-rules-for-condoning-deficiency-in-lectures"><span class="vc-n">44.1</span> RULES FOR CONDONING DEFICIENCY IN LECTURES</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="rules-relating-to-remuneration-of-examiners.html">Chapter 45: RULES RELATING TO REMUNERATION OF EXAMINERS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="rules-relating-to-remuneration-of-examiners.html#451-rules-relating-to-remuneration-of-examiners"><span class="vc-n">45.1</span> RULES RELATING TO REMUNERATION OF EXAMINERS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="rules-for-the-nomination-and-appointment-of-examiners.html">Chapter 46: RULES FOR THE NOMINATION AND APPOINTMENT OF EXAMINERS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="rules-for-the-nomination-and-appointment-of-examiners.html#461-rules-for-the-nomination-and-appointment-of-examiners"><span class="vc-n">46.1</span> RULES FOR THE NOMINATION AND APPOINTMENT OF EXAMINERS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="rules-regarding-the-functions-of-head-examiners.html">Chapter 47: RULES REGARDING THE FUNCTIONS OF HEAD EXAMINERS</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="rules-regarding-the-functions-of-head-examiners.html#471-rules-regarding-the-functions-of-head-examiners"><span class="vc-n">47.1</span> RULES REGARDING THE FUNCTIONS OF HEAD EXAMINERS</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="institutions-affiliated-to-the-university.html">Chapter 48: INSTITUTIONS AFFILIATED TO THE UNIVERSITY</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="institutions-affiliated-to-the-university.html#481-institutions-affiliated-to-the-university"><span class="vc-n">48.1</span> INSTITUTIONS AFFILIATED TO THE UNIVERSITY</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="college-directory.html">Chapter 49: COLLEGE DIRECTORY</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="college-directory.html#491-college-directory"><span class="vc-n">49.1</span> COLLEGE DIRECTORY</a></li>
+</ul></details></li>
+</ul>
+<p class="toc-group">Back matter</p>
+<ul class="vol-toc vol-toc-full">
+<li class="vc-ch"><details><summary><a href="list-of-graduates-1928.html">LIST OF GRADUATES, 1928</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="list-of-graduates-1928.html#list-of-graduates-1928_1">LIST OF GRADUATES, 1928</a></li>
+</ul></details></li>
+<li class="vc-ch"><details><summary><a href="appendix.html">APPENDIX</a></summary><ul class="vc-secs">
+<li class="vc-l2"><a href="appendix.html#appendix_1">APPENDIX</a></li>
+</ul></details></li>
+</ul>
+</nav>
+<h2 id="about-this-book">About this book<a class="headerlink" href="#about-this-book" title="Permanent link">&para;</a></h2>
+<p>Punjab University Calendar, 1929: the machine-read text of the scanned book, complete, with its pictures and plates as images. Text read by machine (OCR) from every page of the scan (source nid=3040306) and set as a book; it has not been proofread and contains recognition errors. Nothing is left out: pages with little text are shown as images of the scan.</p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="../lib-ic-3034031-text/index-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Index">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Index
+</div>
+</div>
+</a>
+<a href="a-note-on-this-edition.html" class="md-footer__link md-footer__link--next" aria-label="Next: A Note on This Edition">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+A Note on This Edition
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

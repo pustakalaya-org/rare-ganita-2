@@ -1,0 +1,520 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-3009935-text/mullers-lectures-on-language.html">
+<link rel="prev" href="indo-european-philology-and-ethnology.html">
+<link rel="next" href="on-the-present-state-of-the-question-as-to-the-origin-of.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. MULLER’S LECTURES ON LANGUAGE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-mullers-lectures-on-language" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. MULLER’S LECTURES ON LANGUAGE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Oriental and Linguistic Studies (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="oriental-and-linguistic-studies.html" class="md-nav__link">
+<span class="md-ellipsis">
+ORIENTAL AND LINGUISTIC STUDIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE VEDAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedic-doctrine-of-a-future-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE VEDIC DOCTRINE OF A FUTURE LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mullers-history-of-vedic-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. MULLER’S HISTORY OF VEDIC LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-translation-of-the-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE TRANSLATION OF THE VEDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mullers-rig-veda-translation.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MULLER’S RIG-VEDA TRANSLATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-avesta.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE AVESTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indo-european-philology-and-ethnology.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. INDO-EUROPEAN PHILOLOGY AND ETHNOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. MULLER’S LECTURES ON LANGUAGE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="mullers-lectures-on-language.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. MULLER’S LECTURES ON LANGUAGE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-mullers-lectures-on-language" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 MULLER’S LECTURES ON LANGUAGE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="on-the-present-state-of-the-question-as-to-the-origin-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ON THE PRESENT STATE OF THE QUESTION AS TO THE ORIGIN OF LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dr-bleek-and-the-simious-theory.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. DR. BLEEK AND THE SIMIOUS THEORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="schleicher-and-the-physical-theory-of-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. SCHLEICHER AND THE PHYSICAL THEORY OF LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="steinthal-and-the-psychological-theory-of-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. STEINTHAL AND THE PSYCHOLOGICAL THEORY OF LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="language-and-education.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LANGUAGE AND EDUCATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-mullers-lectures-on-language" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 MULLER’S LECTURES ON LANGUAGE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-mullers-lectures-on-language">Chapter 8: MULLER’S LECTURES ON LANGUAGE<a class="headerlink" href="#chapter-8-mullers-lectures-on-language" title="Permanent link">&para;</a></h1>
+<h2 id="81-mullers-lectures-on-language">8.1 MULLER’S LECTURES ON LANGUAGE<a class="headerlink" href="#81-mullers-lectures-on-language" title="Permanent link">&para;</a></h2>
+<p>don something over three years since, and soon after reprinted in America. The last year has brought the English public a new series, and it also is now put within our reach by the same American publisher, who has honorably purchased from the author the right to issue American editions of both works: we may read them, then, in their handsome Cisatlantic dress — not less elegant and tasteful, if less luxurious, than that furnished them in Paternoster Row — without any qualms of conscience. The new book will doubtless gain the same wide circulation and high appreciation which was won by the old one. The reputation of Professor Miiller in this department of science is not excelled, if it is equaled, by that of any other man who writes for the English-speaking public. In England itself his authority is well-nigh supreme: hardly any one ventures to oppose, or<sup id="fnref:p256-1"><a class="footnote-ref" href="#fn:p256-1">1</a></sup> even to criticise with freedom and independence, the doctrines he teaches. That these have not been accepted altogether without reserve, however, is shown by the Preface to his present work, in which he very gracefully expresses his especial acknowledgments to those who have differed with him, and craves further criticism, as well as friendly indulgence. Solicitous to win as much as possible of his gratitude, and impressed with the necessity of submitting to a careful examination views which are likely to be implicitly received by so many admiring readers, we propose to use all liberty and plainness of speech in finding fault with, as well as in praising, what seems to us to call for either treatment. The excellences and defects of this work are the same, in the main, with those of its predecessor. Foremost among their common faults we should account the looseness of their plan. There is no thoroughly systematic and orderly presentation of the subject dealt with; these are lectures not so much on the science of language as about it — round about it, touching here and there upon points to which their position and connections give special interest. This was a very noticeable peculiarity of the first series. It did not put before the student a clear and connected idea of what the science is, by what methods it proceeds, what it has proved, and how. While enlightened by its information, edified by its illustrations, and charmed by its eloquence, he yet rose from its perusal with an unsatisfied feeling. It had the air of a book somewhat hastily put together, of such materials as the author had at hand. It even contained whole paragraphs and pages nearly identical with what he had already published, once and again, under his own name. There were passages in it — such as the inquiry into the precise year when Bishop Ulfilas died, and the detailed history of Greek study at Rome— which had no bearing, or but the slightest, upon the proper theme of the work. And one or two of the most important subjects treated of — for example, the nature of the forces which are active in producing the changes of language, with the resulting place of linguistics among the sciences, and the origin of language — were handled in an exceedingly scanty, superficial, and unsatisfactory manner. But this planlessness is, as might naturally have been expected, yet more characteristic of the second series than of the first. The author was, as he himself informs us, in something of a quandary as to what he should take up as the subject of a new course of lectures. Ife had thought of filling out in more detail the descriptive map already given of the world’s languages; but concluded to abstain from such a task, as one affording him little chance for originality. We cannot but approve his decision: his map was quite full enough for its purpose; there were other parts of his system which called much more loudly for expansion and support. Without, however, directing his particular attention to such parts, as pointed out to him by the criticisms which his views had met with, he decided to limit his inquiries to the field of the Sanskrit, Greek, Latinic, and Germanic languages, and to derive from these “ some of the fundamental principles of the science ;” and he divides his course into two parts, one of which he promises shall deal with the outside or body of language, the other with its soul or inside, with the origin, growth, and decay of ideas. Here is a semblance of a plan — and yet not an altogether promising one: for why should we not have all the fundamental Principles, at least all that were left: undiscovered in the first series of lectures? But it is carried out in the same loose and straggling way in which it is stated, as will plainly appear, we think, from an analysis and criticism of the lectures in their order, to which we now proceed. The first lecture is styled Introductory, on new materials and new theories. It refers with deserved praise and pride to the complete decipherment in our generation of the Persian cuneiform inscriptions, glances at the absurdly exaggerated ideas entertained by certain Polynesian and African scholars respecting the value to linguistic science of their own pet languages, and then goes off upon a series of illustrations intended to show that what is true in one language may be true in others, related or unrelated, and false in yet others. The illustrations are in themselves highly interesting and instructive, as is usual with those which our author adduces; they are admirably chosen, acutely worked out, and ingeniously applied ; they are full of suggestiveness ; better we have nowhere seen; they constitute the chief charm of both works. In thus praising them, we have at the same time indicated what seems to us their fault. They are too prominent and engrossing ; they often seem introduced more for their own sake than on account of what they should illustrate; they overlie the principles to which they ought to be kept subordinate, and draw off our attention from them ; sometimes, when we are looking for argument or exposition, our author runs off into his studies among words, in which we follow him with pleased attention, yet with the feeling that we are balked of what we had a right to expect. We stop to ask ourselves, “ What does all this prove?” and we are disappointed at the exiguity of the results to which we ure conducted. Thus, in the present instance, after some nine pages of illustrations, we are told (p. 317) that “ This must suffice as an illustration of the principles on which the Science of Language rests, namely, that what is real in modern formations must be admitted as possible in more ancient formations, and that what has been found to be true on a small scale may be true on a larger scale.” The conclusion sounds almost like a bathos: we<sup id="fnref:p259-1"><a class="footnote-ref" href="#fn:p259-1">2</a></sup> should have called these, not fundamental principles, but obvious considerations, which hardly required any illustration. Next we have an implied defense of our author’s “ Turanian ” family of languages, which many comparative philologists reject, 1s founded by him on a wholly insufficient basis of linguistic evidence. We establish our Indo-Europcan family on traceable coincidences of material and structure, but we ought not, he thinks, to require the same among “ Turanian ” languages; for the geologist does not look for fossils in granite and trap. Very true: but neither does the geologist venture to pronounce two beds of granite or outflows of lava contemporaneous, because they agree in general composition. Many more pages of interesting illustration follow, bearing upon the same point, and the case is summed up thus (p. 41): “ Shall we say, therefore, that these languages cannot be proved to be related, because they do not display the same criteria of relationship as French and English, Latin and Greek, Celtic and Sanskrit?” We answer, Yes, certainly, unless they display other criteria of equivalent value. Two languages cannot possibly be proved related by showing that they both possess such tendency to variation that the material evidences of their common origin may have become obliterated ; this will merely forbid us to maintain too dogmatically that they are not and cannot be related. Special correspondences of structure, like those between Chinese and Cochin-Chinese, or between Greenlandic, Algonquin, and Mexican, may perhaps be accepted as indications of cousinship ; but to tie together by the name “ Turanian ” tongues as diverse as Turkish, Tamil, Siamese, Polynesian, and American, is totally op- Posed to all sound principle in linguistics. More illustration of linguistic variation, drawn from the curious usages of certain Polynesian and South African Pedples, and the’ introductory lecture is closed.</p>
+<p>The second lecture is styled Language and Reason. It begins with a very long, and, for once, a very tedious, analysis of the philosophical system on which Bishop Wilkins, two centuries ago, tried to found an artificial and universal language ; intended to guide us to the conclusion that, while such a language might possibly be invented, it would be very different from languages actually existing, and that we are not to suppose, until taught the contrary, that any of the latter were ever made in this manner. This seems to us much like another elaborate attempt to prove an axiom; but, in the apprehension of Professor Miiller, it has a very decided and positive value. It is a part of the argument whereby he controverts a false view of language, held, according to him, by many authorities, and against which he makes fight repeatedly, in different parts of his Lectures. Thus, in the immeliate sequel of the analysis referred to, he declares (p. 72): “ There never was an independent array of determinate conceptions waiting to be matched with an independent array of articulate sounds.” And again, in the eighth lecture (p. 353): “But... . Locke never perceived that general ideas and words are inseparable, that the one cannot exist without the other, and that an arbitrary imposition of articulate sounds to signify definite ideas is an assumption unsupported by any evidence. Locke never seems to have realized the intricacies of the names-giving process ; and though he admits frequently the difficulty, nay, sometimes the impossibility, of our handling any general ideas without the outward signs of language, he never questions for a moment the received theory that at some time oF other in the history of the world men had accumulated a treasure of anonymous general conceptions, to which, when the time of intellectual and social intercourse had arrived, they prudently attached those phonetic labels which we call words.”. Now, in all this, we think. thatPyofessor Miilles 4 combating a phantom of his own creating. We fail to see that Locke, or any other writer of consequence enough to be worth our author's refuting, holds that which he styles in this paragraph “the received theory.” It is a common — perhaps generally an innocent, certainly always a gross and needless — misrepresentation of those who believe in the antecedency of ideas to words, and in the conventionality of language, to hold them up thus as maintaining that men first acquired a great stock of ideas, and then assembled in convention, decided to give names to them, and selected the names. What is actually meant by the conventionality of language, we may illustrate by a single example. Of the words you, Sie, vous, tu, ella, Usted, oi, twam, bhavdn, toy, nyd, and the thousand others of like meaning which might be cited, is there one which is the natural and necessary representative of the idea of the person spoken to, and without which that idea could not have existed? Is not every one of them dependent for its meaning on usage — that is to say, convention? Addressing my neighbor, I say you, because that is the custom in the community to which we belong: he has learned this sign, and perhaps knows no other. If I go to France, I say vous, if to Italy, voi or ella, for the same reason ; or, falling in with some one who has learned Latin, we may use éu together. I may cast all these signs away, and devise a brand-new one of my own, which seems to me better suited to its purpose ; and if I can only persuade the rest of the community to look at the matter in the same light, to adopt the new word and forget the old, we shall have altered our common language, arbitrarily and conventionally, to that extent. And the same is the case with every item of which any language is made up. One sign is as good 8 another, provided only it be mutually intelligible between speaker and hearer. And what, again, is implied in the doctrine that ideas are anterior to words? That any race or individual ever finished the work of elaborating ideas, and then turned to that of contriving articulate signs for them? Not in the least : but only this, that each individual idea precedes its own sign; that no name or sign would ever be devised and applied, but for the previous existence in the mind of something calling for a sign. An idea, then, of any class, may exist independently of any word expressing it. This our author himself perceives and acknowledges, when he says (p. 382+) that, “Out of the endless number of general notions that suggest themselves to the observing and gathering mind, those only suzvive and receive definite phonetic expression which are absolutely requisite for carrying on the work of life.” TLow, alongside this statement, can stand the one quoted above, that a word is necessary to the existence of a general idea? Not every general idea becomes incarnate in a word; many # one has to be content with expression by a phrase; and who has not been conscious of thoughts which language furnishes no means of precisely signifying; which must be approached on this side and on that, guarded, limited, in order to their conununication to others as they lie in our own minds? Professor Miiller says (p. 82) that, “ without words, not even such simple ideas as white or black can for a moment be realized.” But why not ? Suppose, for instance, that there occurred but one white substance, namely snow, in the nature by which we are surrounded ; it is both possible and altogether probable that, while we had a name for the substance, we should have none for the color; and yet, should we on that account any the less apprehend that color, as distinct from those of other objects, even as we now apprehend a host of shades of blue, green, red, purple, for which we possess no specific appellations? If then, on going southward, we made acquaintance with cotton, should we fail to notice and fully to realize its accordance with snow in the quality cf whiteness, even though we had no name for the quality? Certainly not: we should probably call cotton “snowy,” and, as we went on to meet with other substances of like quality, we should call them “ snowy” also; and at length — particularly if we had left the zone of snow behind us —‘‘ snowy” would come to mean to us what “ white” does now, and “ snowiness” would signify “ whiteness.” This is a universally typical example: we make a new word, or give a word « new meaning, because we have an idea which wants a sign. To maintain that the idea waits for its generation till the sign is ready, or that the generation of the idea and of the sign is a simple indivisible process, is, in our view, precisely equivalent to holding, because infants cannot live in this climate without clothing and shelter, that no child is or can be born until a dayette and a nursery are ready for its use, or that along with each child are born its swaddling clothes and a cradle. It is incontrovertibly true that such thinking and such reasoning as we are in the constant habit of doing would be impossible without the aid of words. But this is far from justifying us in the inference that thought is impossible without language. So the processes of the caleulus, of analytical geometry, nay, even the working out of a simple proportion, where the factors are of higher donomination than hundreds or thousands, are impossible without the aid of written figures and diagrams ; yet mathematical relations and our power to apprehend them are neither identical with nor dependent on such signs. So, again, to build steam-engines and tubular bridges, to weave satins and Brussels carpets, to demolish mountains and fill up valleys, is impossible without the aid of complicated and powerful machinery ; yet we do not for that deny all power and efficiency to the bare human hands. Language is the instrument of thought, the machinery with which thought works; an instrument by which its capacity is indefinitely increased, but which is not identical with it, which is only one of its own products.</p>
+<p>We have dwelt at some length upon this point in our author’s system, because it is one of prime interest and fundamental consequence, and because his error in regard to it appears to us to vitiate no small portion of his linguistice philosophy, involving him in reasonings and conducting him to conclusions which are alike opposed to sound philosophy and to common sense. Listen to the finul argument by which he proves the indissoluble connection of ideas and words. The word experiment, he says (p. 8), has a real existence. But change its accent, alter one of its vowels or consonants, and it exists no longer ; since “ articulate sound without meaning is even more unreal than inarticulate sound.” So chdracter has a meaning (and hence an existence) in English, as does chardcter in German, and caractére in French ; while each is non-existent in the other two languages named. If, then, articulate sounds exist nowhere, it follows that they could not have been picked up anywhere und added to our conceptions ; hence, our conceptions can never have existed without them! Is this a serious argument, or is Professor Miiller only laughing at us? Surely, the phonetic compounds ezpertment, expériment, and so forth, when we utter them, are just as real existences as expériment itself; they are not precisely words, it is true, because a word is the conventionally established sign of an idea, and our usage accepts only the last of the three. Yet either of the first two is also a word, if it be uttered with the intent of signifying something, and if we understand what it is meant to signify. How, else, did we derive the third from the Latin experiméntum, without losing its “existence” on the way? A mispronunciation does not cost the life of a word—most luckily, or the English would become a dead language very fast. If our Hibernian domestic, on flitting, applies boldly for a charrdetert, it would sometimes be convenient to be able to act as if the request, like the thing intended to be vouched for, were a nonentity.} But by far the most serious of the errors to which our author is led by his false view of the relation between language and thought is lis positive identification of speech and reason, Language, to him, is that property by which man differs from all other created things (p. 15); between language and reason there is no substantial, but merely a formal difference (p. 79) ; and so on. This may be taking a high view of language ; it certainly is taking a very low view of reason. If only that part of man’s superior endowments which finds its manifestation in language is to receive the name of reason, what shall we style the rest? We had thought that the love and intelligence, the soul, that looks out of a child’s eyes upon us to reward our care long before it begins to prattle, were also marks of reason. We had thought that to build a cathedral was as characteristic of man as to construct an argument ; that tapestry, and statues, and pictures, and symphonies were, no less than poetry, works of which human nature only is capable. It is to be presumed that Professor Miiller thinks so too; why, then, does he strive to hold a view which denies it? He is not afraid to push his doctrine consistently to one of its extreme consequences, by maintaining (p. 79) that the uninstructed deaf and dumb have never given any true signs of reason, though they catch something of the rational behavior of those in whose society they live! Upon so small a thread, then, hangs the possession of our humanity! A fever in infancy, which leaves an abiding impress only on the auditory apparatus, while the rest of our organization retains its normal health, deprives us of reason, and reduces us to the level of the lower animals! And yet the lost possession is capable of being restored VThis argument is further discussed In the second notice (below, p. 272 s0g.)- to us by instruction! Who shall venture to say longer that reason is a divine gift, inherent in human nature, and not rather the product of instruction? For it is certain that the young child, too, /earns to speak from those about him; his ‘mother tongue,” whatever may be his birth or blood, is English, or French, or Chinese, or Choetuw, according as the mother tongue of his nurses and instructors is one or the other of these. And if he were set alone upon a coral isle, to live among the birds and monkeys, he would grow up yet more mute than they, having not even a comrade to chatter or sing to. Of course, he would be only a savage, with reason uneducated, with capacities undeveloped ; his condition would be raised but little, comparatively speaking, above that of the higher kinds of brute animals ;— there are, indeed, whole tribes and races which ave not much better off than that, even though possessed of language, and so dowered with the accumulated wisdom of countless generations of their ancestors ;— yet he could not abdicate his human nature; he would still be our fellow creature, gifted with reason like ourselves, capable of a like training, expectant of a like destiny. Professor Miller can make no claim to which we will not gladly assent, in behalf of the importance of language as a means of education, its preéminence among the manifestations of reason, its indispensableness to the progress of man towards that perfection which he was meant to attain; we only protest against his confounding the manifestation with the thing manifested, the product with the producer, the means with the agent. The remainder of the second lecture is occupied with discussions, for the most part sound and instructive, respecting roots, and their reality as the historical germs of speech. Our author is here again, as elsewhere, very severe upon those who hold the onomatopoetic origin of roota, but he-does not venture a word in defense of his own theory of “phonetic types,” laid down in the last lecture of his first series.</p>
+<p>The next lecture is “a dissection of the body of language ;” that is, a physical description of the spoken alphabet. The author, in it, is content for the most part to eschew originality, and to report the observations and conclusions of others; and he has brought together a great deal of valuable matter, not easily attainable elsewhere, especially by English readers. The subject is profusely illustrated with wood-cuts, showing the vocal organs of the throat and mouth, and representing the different positions of these organs which give character to the different sounds. The exposition is professedly not exhaustive ; only the more usual suunds of the alphabets familiar to us are described; some difficult and controverted points are passed over without notice ; others are unsatisfactorily explained and determined. Thus, Professor Miiller’s view of the essential difference between vowels and consonants will not bear examination; his definition of the wh in when, etc., as a simple whispered counterpart of w in wen, instead of a w with a prefixed aspiration, is, we think, clearly false ;1 trilling or vibration is not characteristic of and, nor necessarily of an x; the description of ch (in church) is both wavering and unintelligible; and so on. But especially his account of the spiritus asper and the spiritus lenis, and his explanation of the difference between such sounds as z, v, 6, on the one hand, and s, f, p, on the other, is to be rejected. We have a right to be astonished that he revives for these two classes of letters the old names “soft? and “hard,” which have happily for some time been going out of use, and fully adopts the distinction which they imply, although this distinction has been so many times exploded, and the difference of the two classes shown to consist in the intonation or non-iutona-<sup id="fnref:p268-1"><a class="footnote-ref" href="#fn:p268-1">3</a></sup> tion of the breath during their utterance. It is in vain that he appeals to the Hindu grammarians in his support: they are unanimous against him; not one of them fails to see and define correctly the difference between “sonant” and “surd” letters.! Me declares it physically impossible (p. 154) to intone a 6, d, or g, although he had formerly (p. 148) quoted from Helmholtz, without dissent, the easy explanation of its possibility ; namely, that air enough to support the intonation may be forced from the lungs into the closed cavity of the mouth. And he then proceeds to give a definition of his own, which either implies what he has just pronounced impracticable, or has no meaning at all. The fact which disturbs him, and deflects his reasonings from their true mark, is that the distinction of the sonant letters is capable of being preserved, to a certain degree, in whispering, or utterance with the vox clandestina. That the same is true of the vowels he has before admitted without difficulty. So, too, one may test the tone of a pipe without drawing a real note from it; one may distinctly whistle a tune through in a whisper, without a single resonant sound. It is as inherently distinctive of av or b as of au to be intoned; the fact, if it be one, that the utterance of the first two, as well as of the last, can be imitated by means of a tension of the vocal cords which falls just short of sonant vibration, is wholly unessential. The fourth lecture takes for its theme the vast subject of phonetic change. It is filled with interesting information, learned illustration, and apt comment, and may be read with almost unmixed pleasure. Only we cannot think that Professor Miiller has made out the fundamental distinction which he claims to exist between “ phonetic decay ” and “ dialectic variation.” The same agency brings them both about; they are alike produced by men, the users of language, mouthing over to suit<sup id="fnref:p269-1"><a class="footnote-ref" href="#fn:p269-1">4</a></sup> them the words which they pronounce, adapting their utterances to their convenience and their caprice. To suppose, as our author does, that such later variations of an original word as quatuor, chatwar, keturi, tettares, fidvor, require the assumption of an undefined pronunciation of the initial consonant of their common ancestor, is, to our apprehension, unnecessary. The general agreement of the Indo-European languages as to their mute consonants shows that their articulation was clear and distinct before the dispersion of the family, even as it is at present. The fifth lecture, that on Grimm’s law, is by far the weakest and least creditable to its author of any in the series. As is well known to all historic students of language, “ Grimm’s law” is the accepted name for a fact of prime consequence in the etymology of the Germanic languages. Taking the series of three mutes, tenuis, aspirata, and media, belonging to each organ —for example, t, th, and d—as exhibited in the words of the older Indo-European languages, we find that the Germanic tongues in general have pushed each of them forward one step, turning an original ¢ into th, th into d, d into ¢; while the High-German dialects, to which the literary German belongs, have pushed each forward another step, converting an original ¢ into d, th into t, d into th (replaced by a sibilant, s or z). Thus tad in Sanskrit is that in English, and das in German. The same is true of the series k, kh, g, and p, ph, b; the whole with certain restrictions and exceptions into which we cannot enter here. The phenomenon is perhaps the strangest and most puzzling of all those of its kind which the study of language has hitherto brought to light, and not one of the various explanations offered for it is satisfying to the mind. But our author’s new explanation is altogether more unsatisfactory than any other; it is no real explanation, or even an attempt at one; it is a mere denial that there is anything to be explained. According to him, it is all a matter of difference of subjective apprehension. The Indo-European mother tribe found it expedient to distinguish, for purposes of expression, three dental letters, ¢, th, and d, applying each to the designation of certain ideas. But the German part of the tribe looked at matters from a stand-point of their own; they preferred to apply th where the others were applying ¢, and then, in order to preserve intelligible distinctness, they had to shift the applications of ¢ and d also; while, finally, the High- Germans, by a further idiosyncrasy, put d@ to use where the others were employing ¢ and th, with, of course, the necessary consequence of a different application of their own t and th, Accordingly, says Professor Miller (p. 227), —<sup id="fnref:p271-1"><a class="footnote-ref" href="#fn:p271-1">5</a></sup> “simply and solely ” — nonsense; the paragraph deserves to be quoted as a striking example of the way in which language ought not to be written about, if those who read are to understand and learn. It is a darkening of counsel by words without knowledge. Professor Miiller is generally esteemed in England a prime authority for the existence, long since, of « primitive ‘ Aryan” Janguage, spoken by a primitive “ Aryan” people, from which are descended the tongues and nations of Europe and Southwestern Asia. Does he, or does he not, believe that this people, before its dispersion, had certain definite mutes, which it applied to certain definite uses? Did that little portion of the original community from which the Germanic branch afterward descended say at first tad, along with the rest, changing its pronunciation at a later period to that, under the impulse of some motive as yet unexplained, while a certain lesser part of them yet more recently changed the that to das? or were tad, that, and das said indifferently by all the Aryans, and did those who favored the last two modes of utterance finally sort themselves out and emigrate, offended at the phonetic perversity of the rest, afterwards quarreling with one another, and breaking into two parties, on like grounds? If there is any other alternative supposition to be made, what is it? What is meant by having one’s phonetic horizon shifted as to its points of compass? IE Professor Miiller should come down some morning with a bad cold in the head, and should say “ by bad” instead of “my man” over his breakfast table, would his whole system of mutes be dislocated, and made to exchange places, as if they were playing the game of “ puss in the corner?” We wait for further explanations, and prefer meantime to believe, with nearly the whole body of linguistic students, that this mutation of consonants, not less than the infinity of other phonetic changes, of inferior intricacy, which the study of language brings to light, is &amp; real historical occurrence.</p>
+<p>In a note to this same lecture, Professor Miiller brings forward a very curious hypothesis, which we must not suffer to pass unnoticed, especially as he invites to it examination and criticism, and declares that he should be as glad to sec it refuted as confirmed, Jt is as follows. He finds that the Germanie word ‘fir’ Cfurh, Soraha, cte.) is the same which in Latin means ‘oak’ (namely, quereus), as it also signifies ‘oak’ in one or two Germanic dialects. Furthermore, the Greek dizyés, ‘oak,’ is identical with the Latin fagus, Gothic bdka, our beech. Now he has read in Lyell that the peat-bogs of Denmark show the nearly exclusive prevalence in that region, at a very early period (four to sixteen thousand years ago), of firs, which were succeeded in the same region by a prevailing growth of oak, and this, again, by the modern forests of beech. Combining these facts, he suggests that the Indo-European tribes may have come into Europe during the fir-period, and called the tree everywhere by its proper designation; while the turning of this word, in some quarters, into a name for ‘oak’ was an accompaniment and consequence of the replaccment of the fir-forests by those of oak; and again, that the transition of the oak-period into the beech-period occasioned the conversion by the Germans and Latins of the old word for ‘oak,’ still retained in its primitive meaning by the Greeks, into a term signifying ‘ beech.’ Hence, as the fir, oak, and beech periods are approximately accordant with the ages of stone, of bronze, and of iron, respectively, a valuable synchronism is thus discovered between the linguistic reckoning and the northern-archzological. It will not be difficult, we think, to gratify our author by refuting this hypothesis. Not the very slightest shade of plausibility, that we can discover, belongs to it. Besides the various minor objections to which it is liable, it involves at least three impossible suppositions, either one of which ought to be enough to insure its rejection. In the first place, it assumes that the indications afforded by the peat-bogs of Denmark are conclusive as regards the condition of all Europe — of all that part of it, at least, which is occupied by the Germanic and Italic races ; that, throughout this whole region, firs, oaks, and beeches have supplanted and succeeded each other, notwithstanding that we find all of them, or two of them, still growing peaceably together in many countries. It assumes further, in the second place, that the Germanic and Italic races, while they knew and named the fir-tree only — so that Inter, when the oaks appeared, they could not find a designation for them otherwise than by changing the meaning of the old word for ‘fir’ — yet kept by them all the time, laid up in a napkin, the original term for ‘oak,’ ready to be turned into an appellation for ‘ beech,’ when the oaks went out of fashion and the beeches came in! And finally, the hypothesis implies a method of transfer of names from one object to another which is totally inadmissible ; this, namely — that, as the forest of firs gave way to that of oaks, the meaning of ‘fir’ in the word quereus gave way to that of ‘oak;’ and in like manner in the other case. Now if the Latins had gone to sleep some fine night under the shade of their majestic oaks, and had waked in the morning to find themselves patule sub teymine fagi, they might naturally enough have been led, in their bewilderment, to give the old name to the new tree. But who does not see that, in the slow and gradual process by which, under the influence of a change of climatic conditions, one species of tree should come to prevail over another, the supplanter would not inherit the title of the supplanted, but would acquire one of its own, the two subsisting together during the period of the struggle, and that of the supplanted going out of use and memory as the species it designated disappeared ?</p>
+<p>Professor Miiller himself notices one possible objection to his hypothesis, but makes little difficulty of disposing of it, as follows (p. 252): “ Again, the skulls found in the peat deposits are of the lowest type, and have been confidently ascribed to races of non-Aryan descent. In answer to this, I can only repeat my old protest, that the science of language has nothing to do with skulls.”</p>
+<p>Whether this reply will be found as satisfactory as it is summary, may well be questioned. There is a certain sense in which the study of language is altogether independent of physical testimony ; so far, namely, as concerns the classification and description of languages themselves, and their historical analysis. And yet, even here, physical evidences showing a mixture of diverse races may often be important auxiliaries to the explanation of proper linguistic phenomena. But so far as the science wears an ethnological aspect, so far as it attempts to deal with the history of human races, tracing their migrations and explaining their affiliations, so far must it admit the equal competency of physical science, and submit its conclusions to the review and criticism of physical ethnology. To derive from the changes of meaning of two words conclusions of a momentous character respecting the races of men inhabiting Europe in a primeval past, and to warn off with quiet disdain the physical interpellant, is not a proceeding calculated to bring the new science of language into credit with its sister branches of anthropological study. The sixth lecture is entitled, “On the Principles of Etymology.” It is composed mainly of illustrations, respecting which we can only repeat what we have already said— they are, for the most part, admirable. Objection, of course, may be taken to some of them. For example, we are by no means prepared to believe that the derivation of gegend, ‘region,’ from gegen, ‘ against,’ was so distinctly present to the minds of the German tribes who mingled with the Romanic peoples, that they should have been led to form in imitation of it a new Romanic word, contrada, contrée, ‘country,’ from contra, ‘ against.’ But we have no inclination to enter into criticism of matters of detail like this, respecting which individual opinions cannot but differ. ‘The title of the chapter seems to us a little too pretentious, since the examples and accompanying arguments are directed to the illustration of only a single etymological principle, which is thus stated: “ Etymology is indeed a science in which identity, or even similarity, whether of sound or meaning, is of no importance whatever. Sound etymology has nothing to do with sound.” Of course, our author does not mean precisely what this says; he has only given way, perhaps not altogether wisely, to an inclination to put forth his proposition in a paradoxical and punning form. What he intends, as appears abundantly from the context, is that similarity or dissimilarity of form or meaning is no decisive evidence for or against the relationship of words. The heading of the next lecture, “On the Powers of Roots,” displays the same harmless tendency to play upon words. The lecture itself is one of the more valuable of the series. Its first half is occupied with interesting general discussions, especially on Greek ideas respecting Janguage, and on the principle of “ natural selection” as opcrative in human speech; the second half is a tracing out of the ramifications and developments of a single root, the root mar, in the Indo-European languages, in which our author’s extensive learning, his wide range of research, his acuteness in combination, and his skill in presentation, are favorably and pleasingly illustrated. The eighth lecture is headed “ Metaphor,” and serves as an introduction to those which follow. It opens, again, with a somewhat general disquisition, having reference particularly to Locke’s ideas respecting language; a single paragraph we have already cited and criticised, in connection with the second lecture.</p>
+<p>In the sequel of this discussion, it really seems as if Professor Miiller were attempting to persuade us that such words as nothingness, non-existence, extinction, were words only, which, as having no idea beneath them, ought never to have been suffered to creep into the vocabularies; and that those who dread and those who court extinction are equally the dupes of a congeries of meaningless articulations. We shall be prepared to rejoice at his success, and to use our utmost influence to have all words of the sort marked in the dictionaries as “ obsolete,” in order to their total omission later. He will thus at a blow annihilate—we beg pardon, put out of existence —no, extinguish — well, we may at least be permitted to say, reduce to a state of irretrievable pastness, a host of religious and philosophical systems.</p>
+<p>Our author’s illustrations of the wide reach and important bearings of the metaphorical use of language are full of interest. From metaphor, then, he makes an easy and well-managed transition to mythology, which he regards and treats from a point of view quite novel and striking. The importance of etymological researches in the explanation of mythological ideas and mythical stories has long been recognized; but Professor Miiller is, so far as we know, the first to connect the subject so intimately with the study of language, pointing out to what extent mythology is, as he phrases it, a disease of language, a mistaken retranslation, into facts and tales, of expressions at first simply metaphorical in character. His essay on Comparative Mythology, published a few years since in one of the volumes of Oxford Essays (for 1856), attracted unusual attention and interest, and he has here worked over and expanded the subject, so that it fills four or five lectures, occupying the whole remainder of the present course. The titles of the successive lectures are, “ The Mythology of the Greeks;” “ Jupiter, the Supreme Aryan God;” “Myths of the Dawn;” and “* Modern Mythology.” We have not space to follow our author into this part of his work ; and we feel the less called upon to do 80, as it is a digression from his true theme, a hors d’euvre. Comparative mythology is not, in any proper sense of the term, a branch of linguistic science, however closely the two may be connected, and however necessary the one may be to the other; just as, to the apprehension even of Professor Miller,-who holds language to be absolutely identical with thought and reason, linguistic science and mental science are not one and the same thing. That mythological discussions, then, running into such detail as the translation of Vedic hymns and criticism of the views of others respecting their interpretation, are made to constitute nearly a fifth of our author’s whole double course on the Science of Language, is the most striking illustration we have found, perhaps, of that looseness of plan which we pointed out at the outset as characterizing these works. And yet, it would be almost ungrateful in us to complain, in the present instance, of our author’s departure from strict method, for these mythological lectures are by far the most original and valuable part of his second series, if not of both series. We do not feel sufficiently versed in such researches to trust ourselves to form an independent opinion as to how far his interpretations of Indo-European myths will be found well-grounded in all their details ; but the novelty, profundity, and beauty of his investigations cannot but impress every one who examines them; his comprehension of the spirit of the mythological period seems in many respects more penetrating, and his representation of it more faithful and telling, than those of any who have hitherto made it the object of their studies. While, however, our author’s discussions of mythological themes are thus calculated to attract the attention and high approval of scholars, as well as of the general public, and to add to his reputation, we cannot regard the rest of the work as altogether worthy of him. The errors and defects which we have pointed out in it— not in any fault-finding spirit, but because they were too conspicuous and important to be overlooked — are of such a character as seriously to detract from its authority and value. He has not, as it appears to us, been sufficiently mindful that renommée, as well as noblease, oblige; he has taken his task too easily, confident that the public would be eager to receive, and ready to accept and approve, whatever it should please him to furnish. We are sure that he is fully capable of making a much better exhibition of this great and important subject, if he would take the pains to reason ont his plan more thoroughly, carefully weighing the comparative importance of every part, and verifying the consistency of his various views and arguments; if he would lay out less of his strength upon the illustrative portion of his work, and more upon the theoretic and doctrinal, to which the other should be only subordinate and auxiliary.</p>
+<p>SECOND NOTICE (1871).1 Proressor Miiuer’s well-known Lectures on Language have gone through a long series of editions in the country of their original publication, and he has now, with good judgment and to the manifest advantage of the public, put them forth in a less stately and a cheaper<sup id="fnref:p279-1"><a class="footnote-ref" href="#fn:p279-1">6</a></sup><sup id="fnref:p279-2"><a class="footnote-ref" href="#fn:p279-2">7</a></sup> They have been at the same time subjected to something of a revision, and, as compared with their first form (we have not examined the intermediate texts), present numerous differences of reading, of greater or less consequence ; although, so far as we have observed, hardly any that touch the essence of their doctrine, or change their character in a material way. By the help of Scribner’s authorized reprint (New York, 1863-1865), the work is now so familiarly known to our public, both in its strength and in its weakness, that we should not have cared to return to the subject of it here, if the author in his last Preface (vol. i. p. xi. note) had not seen fit to refer to and quote, with decided condemnation, our former criticism on his second series of lectures,! accusing us of unfairness or even stolidity. We cannot well help, therefore, accepting his implied challenge, and venturing a few words in our own defense. We should be very glad, too, if we can find occasion for it, to confess that we have misunderstood him and done him injustice, and to apologize for our unintended error. Professor Miller speaks of our review as a specimen of “ over-confident and unsuspecting criticism.” Precisely what he may intend by the epithet “ unsuspecting” is not clear to us, If collateral evidence did not indicate that he hardly meant it as complimentary, we should imagine that it showed his appreciation of our desire not to suspect evil in the author we had under treatment, but to give him the benefit of the most favorable interpretation that the case admitted. ‘This was, in fact, our disposition toward him, and any over-confidence which we may have displayed was doubtless in the main a result of our simple-minded consciousness of rectitude. But the question of over-confidence is one to be settled by results: if Professor Miiller can refute the objections we brought against certain parts of his work, and can prove that we were<sup id="fnref:p280-1"><a class="footnote-ref" href="#fn:p280-1">8</a></sup> flagrantly wrong in bringing them, then whatever confidence we may have shown, be it more or less, was in excess, and we ought now to feel correspondingly humbled. Ile has undertaken such refutation in one particular instance, but, somehow or other, we do not feel humbled. We will try to state the case fairly, and leave it to be judged by our readers.</p>
+<p>One of the principal points for which we blamed Professor Miiller, in the review referred to, was, that he cast his powerful influence in favor of reviving the obsolescent names of hard and soft, as applied to the two great classes of consonants represented by s, f, p, on the one side, and z, v, 6, on the other, instead of adopting for them surd and sonant, or other equivalent appellations, founded on the actual difference of the classes. The matter was one of real importance in phonetic theory and nomenclature; thus, for example, we had to show last year! that Mr, Peile had been misled respecting it, confessedly by Miiller’s authority, into perhaps the most serious error of his excellent work on Greek and Latin Etymology ; and we notice later that Dr. Helfenstein, in his Comparative Grammar of the Teutonic Languages (an industrious and meritorious compilation), has the same false terminology, with the same want of appreciation of the true nature of the difference underlying it; and we cannot hold Miiller guiltless of influencing the usage in this respect of an author by whom he is quoted as a prime and trusted authority. Miiller had, in short, the opportunity of striking, in his lecture on phonetics, a stroke against hard and soft that would have well-nigh or quite finished them, so far as concerned their English use; and our regret that he chose to take the contrary course was great, and distinctly expressed. Professor Miiller replies to our criticism, not by defending the doctrine we ascribed to him, but by denying that<sup id="fnref:p281-1"><a class="footnote-ref" href="#fn:p281-1">9</a></sup> he ever held it, and accusing us of misrepresentation. We quote his answer entire: — “T do not blame a writer in the ‘ North American Review’ for not knowing that I myself have run full tilt against the terminology of ‘hard’ and ‘soft’ consonants as unscientific (unwissenschafilich), and that I was one of the first to publish and translate in 1856 the more scientific classification into ‘surd’ and ‘sonant’ consonants as contained in the Rigvedaprativakhya. But the Reviewer miyht surely have read the Lecture which he reviewed, where on paye 130 (now page 144) I said: ‘The distinction which, with rezard to the first breathing or spiritus, is commonly called asper and lewis, is the same which, in other letters, is known by the names of hard and soft, surd and sonant, tenuis and media’”</p>
+<p>There are three points in this reply. In the first place, Miiller claims that he has run a tilt, somewhere, full against hard and soft ; he does not inform us upon what field ; we should rejoice to read the record of the encounter, if we only knew where to look for it. But the question was not what he might have done in some unknown lists, and at some moment of peculiarly knightly feeling; it was what he had done in this volume, in which he had undertaken to give the whole English reading public a systematic view and definition of phonetic relations. So far as here appeared, his “tilt” had been one of those chivalrous encounters in which a knight cherishes the utmost respect and affection for his antagonist, and, the affair once over, lives with him in more loving concord than ever. Again, as regards the second point, we were perhaps not quite so uninformed as Professor Miiller chooses to assume of what he had done in his Rik Pratigikhya, nor unappreciative of the necessity which drove him to the adoption in that work of terms which a large class of students of language, with Bopp at their head, had long been in the habit of using. The terms employed by the Priticikhya itself meant literally ‘toneless’ and ‘having tone,’ and to translate them by Aard and soft would have been an inexcusable distortion. But we say again, it was his Lectures that we were criticising, not his Pratigakhya; and if we had referred to his usage in the latter, it would have been only in order to give more point to our condemnation of his usage in the former.</p>
+<p>The third item of the defense quite staggers us. We are charged with culpably failing to understand and to report aright our author’s views, because he is able to bring forward a passage where, in giving the various terms that have been employed to designate the two classes, he does not omit surd and sonant from among them. What can he think of the intelligence or the freedom from prejudice of the audience whom he expects to convince by such a plea as that? We will undertake to bring up half a dozen other passages in which the words surd and sonant are mentioned as alternative designations — nay, even one or two in which, out of consideration for those who are more accustomed to them, they are directly used, alone, by Professor Miiller; yet without detriment to the truth of our charge that he adopts and recommends Aard and soft. Take as example his final summing up of the results of his inquiries at the end of the lecture, where he says, in the old editions, ‘* These I call hard letters (psila, tenwes, surd, sharp ; vivdragudsdyhoshdh),” and “ These I call soft letters (mesa, medi, sonant, blunt; samvdranddaghoshéh).” Here, too, we have surd and sonant, but we are no more taught by our author to use them than to use the long Sanskrit terms, of his own making (for they are to be found in no Sanskrit grammarian), which he superfluously and somewhat pedantically appends to each list of synonyms. And that he himself understands it to be so, is shown by the change he has made later in the text, which now reads,<sup id="fnref:p283-1"><a class="footnote-ref" href="#fn:p283-1">10</a></sup> this: Professor Miiller, like some other students of philology, finds himself unable longer to resist the force of the arguments against hard and soft, and is convinced that surd and sonant are the proper terms to use; but, instead of frankly abandoning the one and accepting the other in their place, he would fain make his readers believe that he has always held and taught as he now wishes he had done. It is a case either of disingenuousness or of remarkable self-deception: there appears to be no third alternative. °</p>
+<p>Moreover, the conversion is, after all, only a half-way affair. Its effects appear at one and another point; but there has been no thorough reworking of those parts of the lecture which involve the question, with reduction of them to a consistent and satisfactory form. On the contrary, Miiller’s ideas as to the difference of surd and sonant letters are still crude, confused, and fantastic. The fundamental distinction of intonated and unintonated breath as material of the two classes respectively, he does not quite accept. Repeatedly, he will not allow that the “‘sonant ” letters are intonated, but only that they may be intonated. He frames an unintelligible theory of spiritus asper and spiritus lenis, of which the former is our h, the latter a something that inheres in soft or sonant letters, and which “ we distinctly hear, like a slight bubble, if we listen to the pronunciation of any initial vowel.” The contradiction to which we called attention in our former review, as to the possibility of introducing an element of intonation into a mute to make it sonant, is still left unreconciled. Helmholtz, namely, is on one page (ii. 144) quoted with full approval, as saying, ‘* Media are therefore accompanied by the tone of the voice, and this may even [for “may even,” read “ must], when they begin a syllable, set in a moment before, and when they end a syllable, continue a moment after the opening of the mouth, because some air may be driven into the closed cavity of the mouth and support the sound of the vocal chords in the larynx.” While later (ii. 158), not having understood, apparently, the meaning of this quotation, Miiller says on his own behalf: ‘* Some persons have been so entirely deceived by the term sonant, that they imagined all the so-called sonant letters to be actually pronounced with tonie vibrations of the chordx vocales. This is physically impossible ; for if we really tried to intone p or 6, we should either destroy the p or 4, or be suffocated in our attempt at producing voice.”</p>
+<p>But we are spending too much time upon this subject. We could use up our whole space, if there were call to do go, in pointing out the weaknesses and errors of this lecture on phonetics. It is from beginning to end unsatisfactory. The author has consulted excellent authorities, and worked them up with a commendable degree of industry, but he is wanting in inner light, in penetration and sound criticism. He comes at the subject from the outside, and has never gained that thorough comprehension of the movements that go on in his own mouth without which real insight is impossible. As an example, take the following remarkable statement, inserted in the last edition (ii. 133): “If I could trust my own ear, I should say that this vowel [the “neutral vowel,” as found in but, son, blood, double} was always pronounced with non-sonant or whispered breath ; that it is in fact a breathed, not a voiced, vowel’?! Some considerate friend should have saved him from such an exposure of his weakness as an independent observer in phonetics. Lest it be thought that we judge Professor Miiller too hardly with reference to his conversion to the doctrine of surd and sonant letters, we will refer briefly to another somewhat similar case. The so-called ‘ding-dong theory” of the origin of language —the theory, namely, which regards each original root as a phonetic type, rung out from the organism of primitive man, when this or that idea struck him — which has had a limited degree of currency during the past ten years, solely on Miiller’s authority, is now peremptorily repudiated by its putative father. The latter feels called upon, in his present Preface, to ‘protest once more against the supposition that the theory on the origin of language, which I explained at the end of my first course, and which I distinctly described as that of Professor Heyse, of Berlin, was ever held by myself.” We are compelled to say again: here is either disingenuousness or remarkable self-deception; or, perhaps we ought to add, one of the most extraordinary cases on record, on the part of such a master of style and statement as Miller, of failure to make one’s self understood. We defy any person to read the exposition of the theory as given in the first editions, and pain a shadow of an impression that it is not put forward by him as his own. It comes in after this fashion. The author has examined, in an earlier part of his lecture, other current theories, and has rejected them, almost with derision. He then enters at some length into the discussion of certain general questions underlying this special inquiry. Finally, regretting that he has “ but a few minutes left” for its solution, he propounds “ the last question of all in our science, namely: How can sound express thought ? How did roots become the signs of general ideas?” And he proceeds to say, “I shall try to answer as briefly as possible. They... . are not interjections, nor are they imitations. They are phonetic types... .. There is a law which runs through nearly the whole of nature, that everything which is struck rings;” and so on, through the well-known ding-dong exposition. In a marginal note, a little later, he gives credit to Heyse for having propounded the view some years before, but goes on to add further remarks about it, which, equally with the text, appear to show that he himself either arrived at it independently or has made it fully his own. He has to alter and add to his former expressions very considerably in this edition, in order to give the matter a different aspect ; and, after all, it reads but lamely, for here is just where, in the context, an explanation of his own views should come in; and the want of it, and the incongruousness of introducing one more view which he does not hold and cannot recommend to his readers, are distinctly and seriously felt. We do not envy the feelings of those who have been, these few years past, defending this theory as Miiller’s, and denouncing all who would not accept it from him, when they learn that he himself never had the least faith in it. Sure, never were blindly devoted sectaries more cruelly left in the lurch ! The only other point in our critivism which the author ventures to controvert is our objection to his definition of wh as a surd or whispered 7, instead of a w with A prefixed. To this he retorts: ‘ Now on a question concerning the correct pronunciation of English, it might seem impertinence in me were I not at once to bow to the authority of the ‘ North American Review.’ Still, the writer might have suspected that on such a point a foreigner would not write at random, and if he had consulted the highest authorities on phonetics in England, and, I believe, in America too, he would have found that they agree with my own description of the two sounds of w and wh.” Then, at the point in the lecture where the matter comes up (ii. 148), he quotes against us, in a marginal note, Ellis and Bell. This is a perfectly fair reply; and if we had laid any particular stress upon the point, or taken a dogmatic and “ over-confident” tone with regard toit, we should have to feel thoroughly confuted. But such is not the case ; the objection is simply one item out of several contained within the limits of a single sentence; and we added a “we think” to it, for the very purpose of giving it more the aspect of an expression of individual opinion.! The true phonetic value of the wh,<sup id="fnref:p287-1"><a class="footnote-ref" href="#fn:p287-1">11</a></sup> as is well known to all who have studied English phonology, is greatly controverted ; we happen to have a strong conviction on one side, which we take every convenient opportunity of expressing, without intending disrespect to those who differ from us. No single authority is of more weight than Ellis on any subject in this department; but we feel less scruple about disagreeing with him as to this particular point, inasmuch as he (and Bell as well) has what we cannot but regard as a special weakness in respect to labial modifications of vowels and consonants. With one who can hold the initial consonant sound of dwell, for example, to be not a w with @ prefixed, but a labially modified d, we should not expect to agree in an analysis of the wh sound. This is all that Professor Miller brings up against us; and we humbly submit that it is insufficient evidence on which to ground a charge against us either of too little suspicion or of too great confidence. We earnestly desire, and heartily invite, a continuation of his exposures. We should be glad, for example, to see him defend his explanation of the phenomena stated in ‘“ Grimm’s Law” !— an explanation which, so far as we have observed, has found favor with no other philologist, although several have taken the very unnecessary trouble to examine and reject it. We should like, again, to have him try to prove that any one of the three impossible assumptions which we pointed out? as involved in his argument respecting the “names for fir, oak, and beech” does not vitiate that argument. We confess, our “ unsuspecting ” nature had led us to suppose that his expression of perfect readiness to see his own reasoning in the matter refuted was not a mere rhetorical flourish. Once more, we wish that he would establish on a firm foundation his other great argument proving that ideas cannot exist without words ; we were, we must say, not a little astonished to</p>
+<p>1 See above, p. 253 seg. 3 Above, p. 256 seg. see it repeated without a word of change in this edition. As it is thus renewedly put forward by its author, and as our protest against it! is condemned by being unheeded, we are inclined to submit it here to a more detailed and careful examination.</p>
+<p>Professor Miiller (ii. 78) states his aim and design thus: “It may be possible, however, by another kind of argument, less metaphysical perhaps, but more convincing, to show clearly that reason cannot become real without speech ;” in other terms, as the context, both before and after, plainly shows, that there can be no conceptions, thoughts, reasonings, save in and by articulate expression. A doctrine, truly, of the most fundamental importance in both linguistic and mental philosophy, and one of which the demonstration, made convincingly and without metaphysical subtleties, so clearly that even a plain man can see it, will be in the highest degree welcome. Now begins the demonstration: “ Let us take any word, for instance, experiment.” It is taken; and then the author, as is very much his wont, runs off into an uncalled-for exposition of its etymology. ‘It is derived from experior. Perior, like perdn, would mean to go through. Peritus is a man who has gone through many things; periculum, something to go through, a danger. Ezperior is to go through and come out (the Sanskrit, vyutpad); hence experience and experiment. The Gothic Saran, the English to fare, are the same words as perdn; hence the German Erfahrung, experience, and Gefahr, periculum ; Wohifahrt, welfare, the Greek euporta.” Very interesting, doubtless ; but what has it to do with the argument? It seems almost as if the author were afraid of the latter, and wanted to break the concentration of our attention upon it by a little harmless by-play. ‘As long, then, as the word experiment expresses this more or less general idea, it has a real existence.” Why<sup id="fnref:p289-1"><a class="footnote-ref" href="#fn:p289-1">12</a></sup> “then”? Was there, after all, an argument covered up in the etymological exposition, and is this a logical inference from it? Would not the word have a real existence if it should come to express some other idea, and one that was neither more general nor less general? And what constitutes the “real existence” of a word? This last question, however, will find its answer further on. ‘“ But take the mere sound, and change only the accent, and we get experiment, and this is nothing. Change one vowel or one consonant, experiment or experiment, and we have mere noises, what Heraclitus would call a mere psdéphos, but no words.” ‘That is to say, a particle of mispronunciation takes the life out of a word, reducing it to a nonentity. But, after all, this nonentity is a relative matter, and a word may be both existent and non-existent at the same time. For Professor Miiller continues: ‘ Chdracter, with the accent on the first syllable, has a meaning in English, but none in German or French ; chardeter, with the accent on the second syllable, has a meaning in German, but none in English or French; charactére, with the accent on the last, has a meaning in French, but none in English or German.” Jt appears, then, that having an existence and having a meaning are equivalent and convertible phrases. ‘“ It matters not whether the sound is articulate or not; articulate sound without meaning is even more unreal than inarticulate sound.” What is the sense of this? Is it the language of calm and intelligent reasoning, or mere rhetorical talk? Surely, one sound, or one kind of sound, is just as real as another, when it is produced ; its being articulate is no bar to its reality. Possibly the glimmer of significance in the statement, which has seduced our author into making it, is that we feel a greater sense of disappointment when we hear articulate sounds to which we can attach no meaning, than when we hear inarticulate sounds, from which we expact no intelligible meaning.. But what is the actual intent of the expression that a word “exists” in one language, and not in others? Plainly this, that it is intelligible to one who has learned that language, but not to others. If I have learned English, German, and French, all the three forms of character are equally “ existent” to me, each in its proper place and connection. I articulate a sentence of Latin or Greek in the ears of one man, and it is to him “ even more unreal than inarticulate sound.” In the ears of another, it isas “real” as experiment and character when uttered in the most unexceptionably orthodox manner; and that, too, although every word in it may involve mispronunciations vastly worse than expertment or experiment, mispronunciations which would render it unintelligible, and therefore non-existent, to the Romans or Greeks of the olden time. The seat of the non-existence of a word, then, may queerly enough lie, not in the word itself, but in the degree and kind of the instruction of its hearer.</p>
+<p>In short, in all Professor Miiller’s reasonings, here as well as elsewhere in his works, there is a radical failure to understand what a word really is. A word is a combination of sounds which, by a series of historical reasons (whether beginning ultimately in a natural reason or not we need not here discuss), has come to be accepted and understood in a certain community as the sign of a certain idea. As long as they so accept and understand it, it has existence; when every one ceases to use and understand it, it ceases to exist; and nothing else can kill it. No change of form in a word takes the life out of it, provided it be used by one party and understood by another as the sign of an idea. I may pronounce experiment as correctly as possible, and yet kill it by addressing it to a Hottentot or Chinaman, or by using it to signify a troop of horse or the British Constitution. On the other hand, I may mutilate it as I please or ean—as young children or uninstructed persons often do— yet without damage to its existence, if I keep within the bounds of intelligibility. Most people in New England, we believe, say vdgary instead of vagdry, yet the word lives. Many people through the whole English speaking community say dilly, instead of ally, yet the word lives. An excellent friend of ours always speaks of an idiot as an imbeé'eile, yet we never observed a blank in his sentences where the word came in. No one who, like Professor Miiller, ignores and denies this dependence of our expression upon a mutual understanding between speaker and hearer—in other words, its conventional character — can claim that he understands what language is, or can avoid being drawn respecting it into unfounded reasonings and empty speculations. So much for our author’s facts ; now for his conclusions from them. The problem is to convince us how, a word being the accepted sign of an idea, there can be no idea without a word; and the solution is this: “If, then, these articulate sounds, or what we may call the body of language, exist nowhere, have no independent reality, what follows? TI think it follows that this so-called body of language could never have been taken up anywhere by itself, and added to our conceptions from without.” That is to say (since it has appeared above that existence and significance are the same thing, so far as words are concerned), because there are no significant words except such as have significance, there never can have been a time when they arrived at their significance. Because such combinations of sounds as experiment and character do not lie around, or fly about, of themselves, waiting for an idea to which they can be fitted, they can never have been devised and applied to ideas. Because photograph was non-existent until the art of making the sunlight draw pictures was invented, it cannot have been gotten hold of to designate the conception of something drawn by the sunlight. But there is a further consequence; “From which it would follow again that our conceptions, which are now always clothed in the garment of language, could never have existed in a naked state. This would be perfectly correct reasoning, if applied to anything else; nor do I see that it can be objected to as bearing on thought and language.” Tere is more figurative phraseology, of garments and nakedness, with which our author hides from his own eyes the emptiness of his thought. It would equally follow that, as our conception of a photograph is now always signified by that name, the thing could never have been conceived without the name. We maintain instead, that, as such reasoning is incorrect when applied to anything else, it cannot be valid as bearing on language. There are many human beings, also, whom we never see otherwise than clad, but we do not infer that they never can have existed in a naked state. It is and has always been men’s custom to give names to things or conceptions when they are found, or made, or won by abstraction, not to make names for things not yet known. And by this means every new-found idea gets its designation, and the increase of knowledge and the growth of language go on together. If Miiller’s reasonings were correct, there could be no further increase of either. There are in the English language, for example, just so many existent words and no more; and each word is appropriated to expressing some “ more or less general idea,” or some more or less limited number of such: no more ideas can come into being, because they are unable to exist in a naked state, and all the clothes are sold and in wearing; and there is no provision for more clothes, since the material of such is even more non-existent than inarticulate noises — and that is the end of the matter, unfortunately. But, to our author’s apprehension, there is yet another logical fallacy in his reasoning, which might have escaped our notice, if he had not himself been kind enough to point it out by an added illustration. “If we never find skins except as the teguments of animals, we may safely conclude that animals cannot exist without skins”! We have heard an eminent teacher of logic say that he was accustomed to quote this to his class as a choice example of a false syllogism. Of course, what is true of skins is true of other parts of the animal economy —say horns, or tails. ‘ If we never find tails except as the appendages of animals, we may safely conclude that animals cannot exist without tails.” Besides, accepting both the premises and conclusion, we should have to allow that apples and potatoes, for example, are animals ; and that jelly-fishes and oysters, among others, are not. We prefer to reject both, in the illustration as in the main argument. Let no one accuse us of dwelling at unnecessary length upon the examination and refutation of this singular paragraph. There are, as Professor Miiller himself says in one of his criticisms, mistakes and mistakes; some that are oversights, results of haste and heedlessness, or of trust in unsound authorities, and that should be passed over lightly ; others that come from the very depths of an author’s character, and are inexcusable. And we hold that this one is of the latter class. It involves erroneous views which lie at the very basis of linguistic philosophy and make the whole structure unsound ; and it exposes a want of logical power, of seeing what is proved by what, that is in greater or less degree apparent in all this author’s work. No one can set out with such a flourish of trumpets to prove so important a doctrine, and then make of the proof so lamentable (not to say ridiculous) a failure — no one can write that paragraph, and deliver it, and print it, with correction and revise, and review and pass it in edition after edition down to the sixth, after having his attention called to it as unsound —no one, we say, can do all this, and yet have the right to be regarded as a trustworthy authority in matters of language. Miiller has doubtless done admirable service to the cause of linguistics by spreading information respecting it, and awakening a degree of appreciation and love of it through a very large class of readers: but it admits of question how nearly equal an amount of harm he has done by inculcating false views and obstructing better light ; and, at any rate, the latter kind of influence tends more and more to preponderate over the other. If we did not feel this, and feel it strongly, we should be very slow to write of him us we have done here, and elsewhere.</p>
+<p><em>Scan pages 256–295 of the <a href="https://www.indianculture.gov.in/rare-books/title=Oriental_and_Linguistic_Studies:_The_Veda,_the_.../nid=3009935">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p256-1">
+<p>11. Lectures on the Sci of Language delivered at the Royal Institution of Great Britain in February, March, April, and May, 1863. By Max Miiller, M.A., etc. Second Series. With thirty-one wood-cuts. London: Longman, Green, Longman, Roberts, &amp; Green. 1864. 8vo. Pp. viii., 600. [Skt.] The Same. New York: Charles Scribner. 1868. 19mo. Pp. 622. [Published by arrangement with the Author. )&#160;<a class="footnote-backref" href="#fnref:p256-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p259-1">
+<p>_! We refer to the American (stereotype) edition alone, because the balfdoven English eilitiins differ, of course, in their paging.&#160;<a class="footnote-backref" href="#fnref:p259-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p268-1">
+<p>Respecting this point see further the second notice (below, p. 270 seg.).&#160;<a class="footnote-backref" href="#fnref:p268-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-1">
+<p>Upon this point also, see the second notice (below, p. 204 ssg.).&#160;<a class="footnote-backref" href="#fnref:p269-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-1">
+<p>Throughout the whole of this process there was no transition of one letter into another; no gradual strengthening, no gradual decay, as Grimm supposes. It was simply and solely a shifting of the three cardinal points of the common phonetic horizon of the Aryan nations. While the Hindus fixed their East on the gh, dh, and bh, the Teutons fixed it on the g, d, and b. All the rest was only a question of what the French call s’orienter. To make my meaning more distinct, I will ask you to recall to your minds the arms of the Isle of Man, three legs on one borly, one leg kneeling towards England, the other towards Scotland, the third towards Ireland. Let Englan‘l, Scotland, and Ireland represent the three varieties of consonantal contact ; then Sanskrit would bow its first knee to England (dk), its second to Ireland (d), its third to Scotland [Skt.] Gothic would bow its first knee to Ireland (d), its second to Scotland ((), its third to England (th); Old High-German would bow its first knee to Scotland (/), its second to England (th), its third to Ireland (7). The three languages would thus exhibit three different aspects of the three points that have successively to be kept in view; but we should have no right to maintain that any one of the three languages shifted its point of view after having once assumed a settled position; we should have no right to say that [Skt.] ever became [Skt.] th d, and dt.” To us, we are constrained to aay, all this exposition is&#160;<a class="footnote-backref" href="#fnref:p271-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-1">
+<p>form, in what might fairly be called a “ people’s edition.”&#160;<a class="footnote-backref" href="#fnref:p279-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-2">
+<p>Lectures on the Science of Language. By F, Max Miller, M. A. Sixth edition. In two volumes. London: Longmans, Green, &amp; Co 1871. Sq: 12mo. Pp. xx., 481, and viii., 648.&#160;<a class="footnote-backref" href="#fnref:p279-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-1">
+<p>See above, p. &#36;39 seq.&#160;<a class="footnote-backref" href="#fnref:p280-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-1">
+<p>See the North American Review for July, 1870 (vol. oxi. p. 906).&#160;<a class="footnote-backref" href="#fnref:p281-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-1">
+<p>These I call surd letters,” etc., and “ These I call sonant letters,” etc., the words hard and soft having shifted place to within the parenthesis ! If we are not greatly mistaken, the state of the case is&#160;<a class="footnote-backref" href="#fnref:p283-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-1">
+<p>See above, p. 251.&#160;<a class="footnote-backref" href="#fnref:p287-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-1">
+<p>Above, p. 248.&#160;<a class="footnote-backref" href="#fnref:p289-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="indo-european-philology-and-ethnology.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. INDO-EUROPEAN PHILOLOGY AND ETHNOLOGY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. INDO-EUROPEAN PHILOLOGY AND ETHNOLOGY
+</div>
+</div>
+</a>
+<a href="on-the-present-state-of-the-question-as-to-the-origin-of.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. ON THE PRESENT STATE OF THE QUESTION AS TO THE ORIGIN OF LANGUAGE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. ON THE PRESENT STATE OF THE QUESTION AS TO THE ORIGIN OF LANGUAGE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

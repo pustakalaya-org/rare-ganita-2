@@ -1,0 +1,464 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-3012212-text/section-3-how-to-read-drawings.html">
+<link rel="prev" href="section-2-elementary-applied-mathematics.html">
+<link rel="next" href="section-4-elements-of-physics.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. SECTION 3 / HOW TO READ DRAWINGS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-section-3-how-to-read-drawings" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. SECTION 3 / HOW TO READ DRAWINGS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Manufacture of Pulp and Paper (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-1-arithmetic.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. SECTION 1 / ARITHMETIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-2-elementary-applied-mathematics.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECTION 2 / ELEMENTARY APPLIED MATHEMATICS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. SECTION 3 / HOW TO READ DRAWINGS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="section-3-how-to-read-drawings.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. SECTION 3 / HOW TO READ DRAWINGS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-section-3-how-to-read-drawings" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 SECTION 3 / HOW TO READ DRAWINGS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="section-4-elements-of-physics.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SECTION 4 / ELEMENTS OF PHYSICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-section-3-how-to-read-drawings" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 SECTION 3 / HOW TO READ DRAWINGS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-section-3-how-to-read-drawings">Chapter 3: SECTION 3 / HOW TO READ DRAWINGS<a class="headerlink" href="#chapter-3-section-3-how-to-read-drawings" title="Permanent link">&para;</a></h1>
+<h2 id="31-section-3-how-to-read-drawings">3.1 SECTION 3 / HOW TO READ DRAWINGS<a class="headerlink" href="#31-section-3-how-to-read-drawings" title="Permanent link">&para;</a></h2>
+<p>1. The Picture Plane.— When viewing an object, it is essential that the object be illuminated in some manner, either by light originating in or on the object itself or by light coming from another source and being reflected from the object. Light travels in right (straight) lines, called rays, and no matter what theirlength, whether a fraction of an inch or millions of miles, every ray of light is absolutely straight. The number of rays of light from any particular object is infinite, and they extend in every direction (in right lines) from the object unless they are stopped by some opaque substance that light cannot penetrate. A certain number of these rays enter the eye, wherein an image or picture of the object is formed and the object is then said to be seen. If, when viewing an object, a sheet of paper (transparent so light can pass through it) be held between the eye and the object and the various lines seen on the object are traced on the paper with a pen or pencil, the result will be a drawing or picture of the object viewed from the position occupied by the eye relative to the object. For every change in the position of the eye, there will be a change in the shape of the drawing, and for every change in distance between the paper and the eye, there will be a change in the size of the drawing, these two facts are clearly shown in Fig.1. Here ABCDEFG is a rectangular prisroid—in this case, a frustum of a rectangular pyramid—which contains a hole pasing part way through it; S is the eye; and P is the plane of the paper, called the picture plane. Now imagine lines drawn from the points A, B, C, etc. of the object to the eye; these lines correspond to the rays of light from the object to the eye, and they pierce the picture plane P in the points a,b,c, etc. Joining these points by lines as shown, the result is the outline abcdefg, which is a drawing or picture of the object ABCDEFG. It is evident that if the point S be moved up or down the line S’S”’ or be moved perpendicular to this line in a plane perpendicular to the plane of the paper, say in a plane parallel to the picture plane, the rays will make a different angle with the picture plane and the shape of the drawing will</p>
+<p>Fie. 1. be different. It is further evident that as the picture plane is brought nearer to the eye, the drawing will be smaller, and if moved farther fiom the eye, the drawing will be larger, owing to the convergence of the rays. 2. Note that every ray makes an angle with the picture plane that is different from that made by any other ray; thus, the angle made by the ray AS is different from that made by BS, FS, etc. Now assume the picture plane to be so located that it is perpendicular to the parallel planes of the bases of the frustum and is parallel to the parallel edges CB and FG; assume further that the. point S, called the point of sight, lies on a ray passing through the center of the face CBGF and perpendicular to the picture plane. Then, if the picture plane be very near the object and the point of sight be a great distance from the object, all the rays will make angles with the picture plane that are very nearly equal to a right angle; and, if the point of sight be assumed to be situated at an infinite distance from the object. the rays will all be parallel and will all be perpendicular to the picture plane. The resulting drawing will then be a projection of the object on the picture plane, as shown in Fig. 2. Here only one side of the object is represented on the drawing, the side CBGF; the entire line AB is projected in the single point a, b; the lines DC, EF, and the line representing the edge running back from G are also projected in single points, since they are all perpendicular to the picture plane. It will be noted that the hole does not appear at all. 3. While the drawing in Fig. 2 shows only one side of the object and gives scarcely any intimation as to the shape of the object, it nevertheless possesses several advantages over that shown in Fig.1. On the frustum, the lines AB and CD, also AD and CB, are equal and parallel, but in Fig. 1, these lines are neither equal nor parallel, and it would be very difficult to determine from the lengths of the lines ab, be, etc. the true lengths of the edges AB, BC, etc. In Fig. 2, ° cb and fg are parallel, as they should be; cb = CB and fg = FG. Further, by using dotted lines to indicate lines that are hidden, the depth and diameter of the hole can also be shown. 4. Projection Drawings.—The drawing shown in Fig. 1 is called a scenographic projection drawing, a perspective drawing, or, simply, a perspective ; the drawing shown in Fig. 2 is called an orthographic projection drawing or, simply, a projection drawing. In the majority of cases that arise in practice, éwo views are given of the object, one view being taken parallel to the horizontal plane and the other parallel to the vertical plane; and when both these views are projection drawings and are fully dimensioned, they will usually suffice for reproducing the object in its exact size. If the object is a complicated machine or machine part, three views may be necessary. If, in addition, the object has a complicated interior arrangement that is hidden by the outside surface of the object, interior views (sections) are frequently necessary or desirable, in order to obviate the use of too many lines, which may make the drawing very hard to read. These features will be made clear in what follows. Suppose the frustum of Fig. 1 be enclosed in a glass box, as illustrated in Fig. 3, and that the front and right-hand sides and the top be treated as picture planes, the glass being assumed to be transparent. Projecting the object on thefront plane M, theresult is the outline d’c’’f’e", which may be regarded as a drawing of the frustum on the picture plane M when the eye is at an infinite distance from it. The lines Dd’, Cc’’, etc., are the light rays from the object to the eye; as applied to drawings, these lines are called projectors. In a similar manner, Cc’”, Bb’, etc. are projectors from the object to the plane side P, and c’’’b’"g’"f'”" is the projection of the frustum on the plane P, considered as a picture plane. Likewise, He’, Dd’, etc. are projectors from the object to the top plane N, and the outline there shown is a projection drawing on the plane NV, considered as a picture plane. Note that the hole is shown in all three views, being represented as a circle in the top plane, and as a dotted rectangle in the front and side planes. The line of intersection made on a plane A by the intersection with it of another plane B is called the trace of the plane B; Thus, in Fig. 3, the intersection of plane M with plane N is the line JK, and JK is the trace of plane M on plane N; likewise, JK is the trace of plane N on plane M. Similarly, KL is the trace of plane P on plane N, and KI is the trace of plane P on plane M. The lines JK, KL, and KI are so important that they have received special names: JK is called the front trace; KL is called the side trace; and KI is called the vertical side trace. If a plane be passed through the line EF (the lower front edge of the frustum) parallel to the plane M, the trace of this plane on N will be the line e’f**, and the trace on plane P will be the line ff’, (A plane is of infinite extent.) It will be observed that e’f is parallel to the projector Ff’”; in fact, it is a projector from f’ to the side trace, which it intersects in fi. Also, ff’” is parallel to the projector He’ and is a projector from f’”’ to the side trace KL, which it intersects in f also. Similarly, e” is the projector of e’ and e” on the front trace JK, and is the point of intersection of the traces ee" and eth’ of the plane h’eve""H, which has been passed through EH parallel to plane P. Consequently, if the position of the projection of any point on the planes V and VU, N and P, or M and P is known, the position of the projection of the point on the third plane can easily be found. For example, suppose the positions of c’ and ce” are known, and it is desired to find the position of this point on plane P. Draw e’c’* perpendicular to KL, which it intersects in c’*; through c**, draw cic’”” perpendicular to KL; also fe 7" er ee Ae</p>
+<p>Awe &lt;a aa</p>
+<p>Zy eC e°</p>
+<p>Ta TT Pt J ‘ erat HH are |)</p>
+<p>a eo f hae eee IE oe een ey</p>
+<p>Lew |.</p>
+<p>7 aan</p>
+<p>Fra. 3. c’c% perpendicular to KJ, which it intersects in c™; draw c’'c’”” perpendicular to KI (and parallel to KL); c*c’’”’ intersects c*c’”’ in c’””, which is the position of the projection of point C of the object on the side plane P. If the projections c” and c’” had been given and the projection ec’ on the plane N had been desired, project c’’ on the front trace in c*; project c’” on the side trace in c’*; draw c’c’ and c’*c’ perpendicular respectively to JK and KL, and they intersect in c’, which is the required projection. The outlines a’b’c’d’e'f'g'h’, d’'c"fe"' andc’’b'g'"f’" are projection drawings of the rectangular frustum; they are not suitable as they stand for use as working drawings or for any other purpose. To make them suitable, imagine the side M of the glass box to be hinged tothe topside N, and the side P to be hinged to the top also. Now lift Mf until its plane coincides with the plane of NV, and lift P until its plane coincides with the plane of N also; the result will be as shown in Fig. 4. Note that the projectors g’g9” and gig’, b’b* and b*b’”, etc. become a single right line in Fig. 4; and the same thing is true of the projectors e’e” and c*e”’, d‘d? and dd”, etc. In other words, g’ may be projected directly to g’’’, b’ to b’”’, etc.; and e’ may be projected directly to e’, d'tod”’, etc., the only requisite being that the distance between gf" and bc” or the distance between ef” and d’’c’’ must be known, and this will be given by measurements made on the object. Instead of the arrangement of views shown in Fig. 4, another arrangement equally correct may be and is frequently employed. Referring to Fig. 3, suppose that instead of hinging the side P to the top N, the side P is hinged to the front M; then pulling out the side P until its plane coincides with the plane of M, lift both planes until the common plane of M and P coincides with the plane of N. The result will be the arrangement shown in Fig. 5. The arrangement shown in Fig. 4 is the more natural, but that shown in Fig. 5 may sometimes be more convenient. Either Fig. 4 or Fig. 5 is a correct projection drawing of the frustrum, and when properly dimensioned, may be used as a working drawing. 5. Names of, and Number of, Views.—Referring to Figs. 4 and 5, view N is called either a top view or a plan; it is the view obtained when the eye is directly over the object. View M is called either a front view or afront elevation or, simply, the elevation ; it is the view obtained when the eye is directly in front of the object. View P is called a side view or a side elevation; it is the view obtained when the eye is so situated as to see the object from the side, the picture plane being at right angles to the front and top planes. In both Pigs. 4 and 5, three views are given, and, theoretically, three views on planes perpendicular to one another are sufficient to give the size and shape of any object, since no solid has more than three dimensions—length, breadth, and thickness. In practice, however, it is sometimes advisable to show more than three views, because the number of lines on the drawing would otherwise be so numerous that the drawing would be very difficult to read. Since the glass box in Fig. 3 has six sides, it is possible to get six views without modifying the shape of the box. Thus what is termed a bottom view or inverted plan is obtained by using TQRI as 2 picture plane, another side view by using TQSJ as a picture plane, and a back view or rear elevation by using RQSL as a picture plane. To get these views into proper position, imagine the bottom plane to be hinged to plane J, the side planes to be hinged to plane .V. and the back plane to be hinged to plane NV also. Now revolve the bottom plane TORI downward</p>
+<p>8 z R fe fp omen nn nn until it coincides with plane Af, and then revolve both planes upward until they coincide with plane N, likewise, revolve planes TQSJ, IRLK, and RQSL upward until they also coincide with plane N; the result will be as shown in Fig. 6. Except for the letters at the corners, the side views are alike and the front and back views are also alike, since the object is*symmetrical; the bottom view, however, is somewhat different from the top view by reason of the dotted lines, which are used because the base of the frustum hides everything above it when the frustum is viewed from below. When all six views are shown, the arrangement in Fig. 6 is to be preferred. However, the bottom and sides can be imagined to be hinged in any other manner desired that will permit all the planes to be brought into coincidence with the top plane. Consequently, the inverted plan may be placed to the right of the right side elevation ¢’”’b'"g'"f’”", to the left of the left side elevation drqrtpriier*t, or above the rear elevation a™big"h*, and the</p>
+<p>Ss Zz</p>
+<p>Joi p— Hey _f lie 7</p>
+<p>PioG a“ 1 1</p>
+<p>M J - a 19)</p>
+<p>e en a a r</p>
+<p>Fie. 5. two side elevations may be placed to the right and left of the front elevation, as noted in Fig. 5, if desired. It will be noted that the letters at the outside corners on the inverted plan are capital letters, corresponding to these at the corners of the base of the frustum, because as shown in Fig. 3 the frustum is supposed to rest on the bottom plane and there are, consequently, no projectors from the base to the picture plane. _ §. Working Drawings.—A working drawing is a projection drawing on which all necessary dimensions are marked and on which all necessary notes are written or printed that are required</p>
+<p>Fie. 6. in order that the object represented may be made or reproduced. A working drawing of the frustum of Fig. 1 is shown in Fig. 7. It will be observed that only two views are given; two views are all that are required in this case, as the following considerations will show: The lines mn and pg are called center lines; in the present case, they are axes of symmetry in the plan and mn is an axis of symmetry in the front elevation. It is plainly evident that the point of intersection of mn and pq is the center of the circle that represents the plan of the hole. The plan shows that there are two</p>
+<p>A zB b /j</p>
+<p>Lago lait baa Se re oe Sn</p>
+<p>D : t It ‘ i |i Py i oiit A ze by i /</p>
+<p>Le ue i YY / Lf ae ag rg wa ne</p>
+<p>Fria. 7. Fra. 8. surfaces, ABCD and EFGH, whose projections are rectangles, and the elevation shows that these surfaces are planes (flat surfaces) and that they are parallel. If they were not plane surfaces, the lines DC and EF in Fig. 7 would not be straight, and if they were not parallel, the lines DC and EF would not be parallel. It is seen from the dimensions that EF and HG are both 4 in. from the center line pg, and that HH and FG are both 23 in. from the center line mn; also, AB and DC are both 28 in. from pg, and DA and CB are both 1&#36;&#36; in. from mn. Since these four dimensions are given only once, it is inferred that HG, AB, DC, and EF are parallel to pg, and that HH, DA, CB, and FG are parallel to mn, thus making HGFE and ABCD rectangles, since the main center lines are always drawn perpendicular to each other. The two planes are parallel and are located symmetrically with respect to the center lines mn and pg; their distance apart is given in the elevation, and is found to be 61 in. The general shape is, consequently, a prismoid, since if the sides were not plane surfaces, some of the lines connecting the top and bottom, as DE, CF, BG, and Ad (in both plan and elevation) would not be straight. The hole is 1} in. in diameter and 3 in. deep, and extends down from the top. To make the object from say, a piece of wood, a rectangular prism having a cross section of 43” x 8” and a length of 61” would be made. On one end, lines would be drawn parallel to the long sides and 2} — 13} = 3% in. from them; also, lines would be drawn parallel to the short sides and 4 — 23 = 12in. from them, as indicated in the elevation, Fig. 8. Then the material included between the outer edges and the dotted lines would be planed off, the result being the frustum. The center of the hole could then be located by drawing the diagonals, as indicated in the plan, or by laying off ab and cd, as indicated, both being equal to 1&#36;3/’, and drawing bd; then lay off bo or do equal to 28”, thus locating the centero. Havingfound the position of o, drill or bore a hole 11” in diameter and 3” deep, the axis of the hole being perpendicular to the bases, and the work is completed. It will be noticed that no projectors are shown in Figs. 7 or 8; they are never shown on finished drawings or on working drawings. When reading a drawing, that is, when studying it to find out the shape of the object and the details of its parts, the projectors can always be imagined to be present; and if the eye does not readily perceive the connection between different parts of two views, this may usually be found by means of a straightedge assisted, perhaps, with dividers to set off distances. This feature will be dwelt on more fully later.</p>
+<p>SPECIAL FEATURES PERTAINING TO DRAWINGS %. Different Kinds of Lines Used on Drawings.—In Fig. 9, are shown five different lines, which are used in the following manner: Lint I.—This is a full line and may be of any convenient weight (by weight is here meant thickness), This line should have the same weight wherever used on any particular drawing; it is employed in all cases when the outline of the object can be seen with the eye in the position it is assumed to occupy when the view is drawn. This line is used more than any of the others and is, consequently, the most important.. Linz II.—This line, called the dotted line, consists of a succession of dots or very short dashes; it is used to show the outline of parts that cannot be seen by the eye when in its assumed position relative to the view being drawn. The inverted plan, or bottom view, in Fig. 6 is a good example of the use of the dotted line. Viewing the frustum from the bottom all that can be seen is the outline of the base, which is drawn with full lines. The top and the edges connecting the top and bottom are then represented by dotted lines, and likewise the hole. This line is never used for any purpose other than to represent invisible outlines.</p>
+<p>Fie. 9. Line III.—The broken and dotted line consists of a series of long dashes with a single dot or very short dash between the long dashes; it is used for center lines, and is also frequently employed to denote the traces of planes, showing where a section has been taken. Its use as a center line is shown in Figs. 6 and 7. Its use to indicate where a section is taken will be discussed later. Lins IV.—This broken and dotted line consists of a succession of long dashes and two dots; it is used for the same purpose as line III, and both rarely appear on the same drawing, but when they do, line III is used for center lines and line IV to indicate where a section has been taken. Linz V.—The broken line consists of a series of long dashes; it is generally used for the same purpose as projectors, to indicate the extension or prolongation of lines, but its principal use is for dimension lines. It is also sometimes used to indicate the extension of lines that are not actually a part of the view being drawn. Fig.7 shows how it isemployed in extending lines and in dimension lines. While the foregoing specifies the manner in which these lines are most generally used, there are occasional exceptions, particularly in the case of working drawings. In some drafting offices, the regular full line is made very heavy and a light full line is used in the same manner as line III; this practice, however, is not recommended. Again, it is quite common practice to use the light full line for dimension lines, it being broken only where the dimension is placed. But, when lines III, IV, and V are used, they are usually employed as specified above. 8. Center Lines.—Center lines are used for two purposes: for what may be termed base lines, from which to take measurements; and to indicate curved surfaces, particularly circles and cylindrical surfaces. They are also used as axes of symmetry. Referring to Fig. 6, the center line pg serves two purposes: it is an axis of symmetry for the plan and the two side elevations; it shows, in connection with the circle in the plan, that the hole is rounda right circular cylinder, in fact. The center line mn also serves the same two purposes, being an axis of symmetry for the plan, the front and rear elevations, and the inverted plan. The point of intersection of these two center lines locates the center of the circle that represents the top and bottom views of the hole. On working drawings, center lines are invariably drawn to define the axis of cylindrical surfaces, and their presence on a drawing passing through a rectangle is sufficient in itself, as a rule, to show that the rectangle is the projection of acylinder. In the case of a circle, two center lines are always drawn at right angles to each other, thus locating the center of the circle. The use of center lines as base lines is illustrated in Fig. 7; here the dimensions. Qi", 22", 28/", 28” etc. which are measured from the center lines outward, serve to locate the position of the hole, and they also show by their equality that the center lines are axes of symmetry.</p>
+<p>9. Dimension Lines.—Whenever it is possible to avoid it, dimension lincs are seldom drawn across the face of any view; this is to prevent confusion in reading the drawing, and also to make the dimensions more prominent. By the use of extension lines, the dimension lines and dimensions are very largely kept off the different views. Practically the only exception to this rule is when giving the diameters of circles and the radii of circular ares. The use of extension lines is shown in Figs. 6 and 7. In Fig. 7 it will be noted that the diameter of the hcle is printed on the front elevation, thus indicating the diameter of the cylindrical hole instead of the diameter of the circle in the plan; this is done because of the crossing of the center lines on the circle. When there is room enough, the dimension lines have arrowheads, one at each end, with the dimension written or printed about midway between the ends; but, when the space is limited, as in the case of the diameter of the hole in Fig. 7, short arrows with their heads pointing toward each other are used, the dimension being placed between the arrowheads. In some cases, even this will not suffice, the dimension being placed alongside the arrow, as illustrated in Fig. 8 in connection with the dimension ys". What are termed the general or over all dimensions are those relating to the extreme or outer bounding lines of the figure. In Fig. 7, the over all dimensions are 8’, 43’’, and 62”, the first two giving the size of the base and the third the height of the frustum. The general dimensions include these and also 52” and 344”, which give the size of the top. It might be argued that both of the two dimensions, which added together make the over all dimension 8” are not necessary, since if one is given the other can be found by subtracting from 8; this is true, but the idea of giving both is to save subtracting, which is sometimes awkward. For instance, the distance AB, Fig. 7, is 343”; if the distance from A to the center line were given as 134”, it is not readily apparent that the distance from B to the center line is 134’, and this can be found only by subtracting 1&#36;4” from 314”, a somewhat awkward operation and one that takes a certain amount of time, together with the possibility of making a mistake. It is for the same reason ‘that the over all dimensions are given—to obviate the necessity of adding the intermediate dimensions. Over all dimensions are placed outside of, that is, beyond, all shorter measurements. 10. Scales—Up to this point, drawings have been described as though every line on them was of the same length as the corresponding measurements taken on the object. It is obvious that this is not feasible in many cases, for not only would it be extremely difficult to make the drawing but it would also be very difficult if not impossible to read it. The matter of storing and preserving drawings must also be considered. Consequently, most of the drawings in actual use are made to scale, as it is termed; by this is meant that the drawing is smaller than if all the dimensions _ corresponded in length with those of the object. In such cases, lines on the drawing are only one-half, one-third, one-fourth, etc. . as long as those they represent on the object. Sometimes, when the object is small and it is desired to bring out certain details prominently, the drawing may be made two, three, four, etc., times as large as the object. Any drawing that has been made accurately, every line being carefully measured with a scale, is called a scale drawing. If every line on the drawing is of the same length as the line it represents on the object, the scale is full size or 12” =1ft. Ifa line on the drawing is only half as long as the corresponding line on the object, the scale is half size or 6’ = 1 ft. if the lines on the drawing are only a quarter, an eighth, etc. as long as the corresponding lines on the object, the scale is quarter size, eighth size etc. A quarter-size scale is 3’ = 1 ft. because one-fourth of 12” is3”; hence, 3’’ measured on the drawing equal 1 ft. measured on the object. If 3’ be divided into 12 equal parts, each part will represent 1 inch on the object when the drawing is made to a scale of 3” = 1 ft. Dividing each of these parts into halves, quarters, eighths, etc., these smaller divisions represent halves, quarters, eighths, etc. of an inch. The scales most commonly used are: full size (12” = 1 ft.), half size (6” = 1 ft.), 3’ = 1 ft. (quarter size), 14” = 1 ft. (eighth size), and 2?” = 1 ft. (sixteenth size). The first three scales are the most used, and a scale smaller than 2” = 1 ft. is very seldom needed in drawings of machines. Architects and civil engineers use scales very much smaller, a favorite scale with architects being 1” = 4 ft. (or 3” = 1 ft.). Any drawing that has been made to scale should always have the scale used marked on it. It sometimes happens that a part of the drawing may be made to one scale and a part to another scale; in every such case, the scale used should always appear on the drawing in connection with the part to which it applies. To use a scale to find the actual length of a particular line on the object, proceed as follows: suppose the scale is 3” = 1 ft., and that an ordinary 12-inch scale, with inches divided into halves, quarters, eighths, sixteenths, and thirty-seconds, is used. Suppose further that the actual length of the line on the drawing that is being measured is 33&#36;in. Since the scale is 3” = 1 ft., 1 in. on the drawing represents 12 + 3 = 4 in. on the object; 3 in. on the drawing represents 1 in. on the object; and 3’ in. on the drawing represents 3s X 4 = fin. on the object. Consequently, 34&#36; in. on the drawing represent 3 X4+13xX4= 12 + 12 = 138 in. on the object. Had the scale been 13” =1 ft., 1 in. on the drawing = 12 + 1} = 8 in. on the object; sy in. on the drawing = yz X 8 = Lin. on the object; and 34% in. on the drawing represent 3 X 8 +13 X } = 24+ 8} = 273 in. on the object. Observe that since the second scale is twice as small as the first, the length of the line when measured to the second scale should be twice as long as when measured to the first scale; and this is the case, since 138 X 2 = 274. The process of determining the length of a line on the object by measuring the corresponding line on the drawing is called scaling the drawing, and when a measurement has thus been taken, the drawing is said to be scaled. Any drawing may be scaled provided the scale to which the drawing was made is known, provided further that the drawing has been made accurately and the scale used for measuring is accurate. Special rules (scales) are made for making drawings to scale and measuring them. 11. Abbreviations and Notes on Drawings.—When a line is drawn from the center to the arc to indicate a radius, the abbreviation r. or rad. is almost invariably written after the dimension, thus making it clear that the dimension is the radius of the arc. An arrowhead is placed at the end of the dimension line touching the arc, but not at the center. The abbreviation D., Dia., Diam., d., dia., or diam. is used to follow the dimension indicating the diameter of a circle or a cylindrical surface. Thds-or thds means threads; thus, 8 thds means 8 threads to the inch, and refers to screw threads. The letter f. or fin. means finish, and indicates that the surface on which it is written in the drawing is to be finished. If only a part of the surface is to be finished, this is frequently indicated by drawing a line near to and parallel to the line representing the surface, but extending only as far as the surface is to be finished, and writing on it f. or fin. In addition to the dimensions, working drawings usually carry a number of ‘‘notes,”’ which are written or printed on the drawings. for the benefit of the workmen. In connection with these notes, certain terms are employed that deserve explanation. Thus, the word cored means that the hole is to be made by means of a core when casting and is not to be finished; bore or bored means that the hole is to be cored and finished by boring; drill means that the _ hole is to be made by drilling; ream or reamed means that after the — hole has been bored or drilled is to be finished by reaming; the word tap means that the hole is to be threaded, a tap being used for this purpose; faced means that the surface is to be finished in a lathe or boring mill, or other machine tool that will make the surface flat—usually by revolving it against the cutting tool; planed means that the surface is to be finished by planing, the tool used being a planer, shaper, or a milling machine; grind means that the surface is to be finished by grinding; scraped means that the surface is to be finished by scraping, that is, hand finished with a scraper; tool finish means that after the surface has been finished on the machine, nothing further is to be done to it. Other terms are sometimes used, but they are usually self evident and need not be referred to here.</p>
+<p>SECTIONS AND SECTIONAL VIEWS 12. Why Sections are Used.—While all hidden surfaces and parts may be represented on a drawing by dotted lines, it is nevertheless frequently advisable to show what are called sectional views or sections instead of making the drawing in the regular manner. The cutting plane may be considered to pass through every part of the object that it can touch or its trace may be limited to only a short length relating merely to a single detail. Sections are usually so taken that lines which would appear dotted in a regular projection drawing appear as full lines in the sectional view, thus making the drawing easier to read. This fact is brought out in Fig. 10, which is a drawing of a clamping ring. The center lines mn and pg are axes of symmetry. The view in the middle may here be considered as a front elevation, the view on the right being a side elevation and that on the left a sectional elevation. Note how much clearer the sectional elevation is than the side elevation. Considering the sectional view, the section is taken along the center line mn, the cutting plane being perpendicular to the flat surface included between the circles e and g, that is, perpendicular to the plane of the paper; that part of the ring to the left of mn is then imagined to be removed, and a drawing is made of the remaining part, the eye being situated to the left of mn. Now note particularly that whenever a section is taken, any surface touched by the cutting plane is indicated on the drawing by cross hatching, as it is termed, the cross hatching consisting of parallel lines, drawn at an angle, usually 45°, to the horizontal, By using different kinds of cross hatching, different materials may be indicated, so that an inspection of the section lines (cross hatching) will show at once what material is to be used in making the object represented by the drawing. Thus, in Fig. 10, the cross hatching there used represents steel, as will be explained presently; hence, the clamping ring is to be made of steel. Supposing the right-hand view to be omitted, the drawing may then be read as follows: All dimension lines extending up and down and parallel to the center line mn are evidently diameters of circles. The dimension 943” is the diameter of the circle marked a; diameter of circle b is 928”, of circle c, 943”; of circle d, 94”; of circle e, 8’, and of circle f, 634”. Circles b and c are dotted, because, imagining the sectional view to be a full view, when the ring is looked at from a point to the right of the sectional view, all that part of it to the left of CC’ is hidden. Further, circles b and c are imaginary, because the surface they are supposed to indicate is a curved surface; still, they are useful in helping to understand the drawing. The fact that the lines CD and C’D’ slope shows that the ring is a frustum of a cone, or that part of it is which is included between DD’ and CC’. That part included between circles e and g is flat, and extends downward to form a cylindrical ring, whose inside diameter is 53’’, outside diameter is 8’’, and altitude is vs + 14% = 1%". Evidently, there is a groove between circles e and d; there is also another groove on the under side, as indicated at EH and EF’, which are at the bottom of another conical surface. According to the note, there are 8 holes spaced equally, the dotted circle showing that they are all situated at the same distance from the center 0; and the sectional view shows that they pass clear through the ring. The note states that these holes are of such size that they may be threaded by tapping with a 3%sth inch tap having 12 threads per inch. The note at the bottom of the drawing, which reads “f’ all over, means that the ring is to be finished all over, that is, no part of it is to be left rough. 13. Standard Sections.—The sections shown in Fig. 11 are practically in universal use. The first form, shown at (a), consists of parallel lines spaced at equal distances apart, all lines _ being of the same weight; this form is always used for cast iron. The sectioning for wrought iron is shown at (b); it is made by drawing light and heavy lines alternately, parallel and equally diseel</p>
+<p>TA t</p>
+<p>SON) ne oe Kyenbe seajof/gQ ea, 2/~2</p>
+<p>‘OL “PMT tant apart. The sectioning for steel is shown at (c); it is made by drawing pairs of parallel lines, the distance between two consecutive pairs being about twice the distance between the lines forming the pairs. The sectioning for brass is shown at (d); it is drawn in the same manner as the sectioning for cast iron, except that every other line is broken, being made up of short dashes. The sectioning for wood is shown at (e); the upper half shows the</p>
+<p>Wrought</p>
+<p>Wood Cast Iron Iron Steet</p>
+<p>Fic. 11. form used when the section is taken across the grain, and the lower half is used when the section is taken lengthwise, or with the grain. There are other forms for other materials, but they are not much used and there are no other recognized standards, different forms being used to indicate the same material in different drafting rooms. The ones shown in Fig. 11 are well recognized and are in nearly universal use. 14. When the surfaces of two different parts come together in a sectional view, the section lines of the two parts are made to slope in different directions whenever possible. Thus, referring to Fig. 12, which represents a section taken through a bracket, which holds up a line shaft, and its bearing P is the bracket, S is the shaft, C is a collar that is forged to and is a part of the shaft, B is a bushing (which can be removed and replaced in case of wear), and # is a collar having the form of a ring, which is held in place by a set screw s and keeps the shaft from moving lengthwise. As shown by the sectioning, P is made of cast iron, B of brass, C and S of steel, and R of wrought iron. Note that the section lines for P and B and for #&amp; and P slope in different directions; it was not possible in this case to have the section lines for R and B slope in different directions, but since they indicate different materials, it does not matter particularly. It will also be noticed that the lines at the top and bottom of P are ragged, as though P had been broken off at these places; this is exactly what the draftsman intended, since only the details of the bearing are to be brought out. For the same reason, the shaft is represented as though broken off also; whenever a</p>
+<p>Fie. 12. round piece is to be shown as broken off, it is always drawn as here indicated. Strictly speaking, the shaft should also have been sectioned; but, by drawing it as here shown and sectioning the ends only, the drawing is more readable and is easier to make.</p>
+<p>Fig. 13.</p>
+<p>15. Thin Sections.—When the material to be sectioned is very thin, as in the case of sheet metal, boiler plates, etc., or when the scale used is so small that the edges of two surfaces in a sectional view are very close together, it is then the custom of many draftsmen to make the surface to be sectioned entirely black; this is well illustrated in Fig. 13, which shows the details of a manhole near one end of a boiler. Here A is the boiler shell, shown in section by the solid black surface, and which has an elliptically shaped hole through it, as indicated in the other view and by the lines F; B is a steel ring whose inside dimensions are the same as those of the hole in the shell, the ring being riveted to the shell in order to</p>
+<p>CHM KKK</p>
+<p>Section on AB.</p>
+<p>Fie. 14. strengthen it; C is the manhole cover, also shown in solid black sectioning, which is drawn up against the inside of the boiler and held in place by the two studs D’ and D” and the yokes E’ and E”’, as clearly shown in the two views. Note that when two black sectioned surfaces come together, they are separated by a thin white line.</p>
+<p>16. Conventional Sections.——A conventional section is one _ that is not drawn in strict accordance with the principles of ' projection; the shaft in Fig. 12 and the rivets in Fig. 13 are examples of conventional sections. Note that only the end of rivet 6 is shown; this shows that rivet 6 is behind the cutting plane, which cuts rivet a. Another example of a conventional section is shown in Fig. 14, At first glance, it would appear as though the section were taken on the center line pg, but an examination of the top view shows that if it were not for the part CD of the arms, the section would appear to be taken on the center line mn. Asa matter of fact, the sectional view has been drawn as though the part that is cross hatched were a section on mn, and the arms are then drawn in between the cross-hatched parts. While this violates the rules of projection, the resulting drawing is clear, and this method of drawing sectional views in cases similar to this is almost universal. ‘To show the shape of acrosssection of thearm, it is drawn on the arm itself, the section being taken on the line EF, which may be located at any convenient point between the hub and the rim, but must be perpendicular to the center line of the arm. Notethatthe cross section of the arm has the shape of an ellipse and that the arm tapers, the larger end being at the hub. As the drawing has been made to a very small scale, the shape of a section of the rim of the pulley is not clearly shown in the sectional view; hence, a section is taken at some other place, as AB, and drawn to a larger scale. This section must be a radial section, that is, the trace of the cutting plane must coincide with a radius, and an examination of the section shows that the rim is thicker in the middle than at the ends, the difference between the two being called the crown of the pulley. Only one half of the pulley is shown in the top view, the lower half not being necessary because, the pulley being symmetrical, the lower half is exactly the same as the upper half.</p>
+<p>VISUALIZING THE OBJECT</p>
+<p>17. A drawing serves several different purposes: it serves to preserve in permanent form the shape of some object, and to make a permanent record of a view or scene; it is useful, perhaps even necessary, in explaining or in understanding the details of a complicated machine, the relations of the various parts and their ’ operation. If properly dimensioned, the drawing may be used to show the sizes of the different parts for purposes of comparison or for the building of the part or of the complete machine. In connection with the first purpose mentioned it may be remarked that drawings have been found in France on the walls and ceilings of caves, which were made from 50,000 to 100,000 years ago. These drawings are very crude, but are nevertheless intelligible and useful, representing as they do animals that were extinct before the beginning of history. For a drawing to be useful, it must be so made that the object or scene depicted or drawn can be visualized; that is, after looking at the drawing, the mind must be able to picture or imagine, the object represented in the same manner as though the object itself were being viewed by the eye. In the case of a perspective drawing, there is no difficulty in visualizing, because the drawing represents the object or scene as it appears to the eye when the eye is insome chosen position relative to the object, the position chosen being selected by the draftsman. Projection drawings are frequently difficult to visualize, but they can always be pictured in the mind’s eye if the reader has a knowledge of the principles heretofore explained and exercises sufficient patience. While progress may be slow at first, continued practice will make one proficient in reading a drawing. It takes a great deal of practice to associate the letters of a word so that the word is recognized as soon as the eye sees it; it is the same way with a drawing, and speed in reading a drawing comes only with practice. There is no reason for discouragement if, at first, the reader finds it difficult to visualize an object represented by a drawing; reading drawings is an art that can easily be acquired by application and with practice. 18. When reading a drawing, several facts and principles should be continually kept in mind; after a little practice, they will require no mental effort to remember them. One of the most important of these principles is that any plane (flat) figure, no matter what its shape, is projected on any cutting plane that intersects the surface at right angles as a right line; in other » words, a plane figure is projected into the trace of its plane as a right line. For example, in Fig. 2, the plane of the top of the’ frustum cuts the picture plane in the line cb, which is the trace of the plane AC on the picture plane P. The figure ABCD is © projected into the trace of its plane on plane P as the right line cb, and the circle within the figure 4BCD is also projected into the right line ch. Again. a plane figure, no matter what its shape, is projected as a similar and equal outline on any plane parallel to the plane of the figure. For example, in Fig. 3, the plane .V is parallel to the plane of the top of the frustum, and the projection of the top on plane N is a’b’c’d’, which is equal in all respects to 4 BCD; the projection of the circle is also equal to the circle (hole) on the top of the frustum. A cylindrical surface is projected on a plane parallel to one of its elements as a quadrilateral, and the projection on a plane perpendicular to an element has the shape of a right section of the cylindrical surface. If the cylinder is a right cylinder, the projection on a plane parallel to an element is a rectangle, and if a right section is a circle or an ellipse, the projection on a plane perpendicular to an element is a circle or an ellipse also. Always remember that every point on the object or within the object is projected into some point on every complete view of the object, and a point on any view may be the projection of one or of any number of points on the object. Thus in Fig. 3, the point c’” is not only the projection of the point C but also of D and of any point on the right line joining C and D; in fact c’” is the projection of the entire line CD, because CD is perpendicular to the plane of projection KR. If the line joining C and D were not straight, but were a plane curve, its projection on plane P would be a right line, and if it were shaped like a screw thread, its projection on plane P would be a circle. It is therefore evident that it is not, in general, possible to determine from one view what any point or line represents; but two views—one preferably at right angles to the other—will usually be sufficient, and three views—one being perpendicular to the other two—will always be sufficient to determine the shape of any object. If there is any doubt as to what any particular point on a view represents, draw (or imagine as drawn) a projector from the point to the other view; if the projector coincide with a line in the other view, the point is the projection of that line, and the point is also the projection of the points of intersection of the projector with any line that it cuts in the other view.</p>
+<p>19. Bearing the foregoing in mind, refer to Fig. 4. Looking first at the plan (top view), it is seen that it consists of two rectangles arranged symmetrically, one within the other, whose corners are connected by the right lines a’h’, b’g’, etc. There is nothing, however, in this view that shows whether the surfaces outlined by these rectangles are flat or otherwise, whether a’b’c'd’ is parallel to h’g’f’e’ or not, or whether a’b’c’d’ is above or below h’g’f’e’; there is also nothing to show whether the circle represents a hole extending from a’b’c’d’ downward or whether it represents a cylinder extending upward. All these questions are answered by referring to the other two views. Considering the front elevation, plane M, point c’” is the projection of c’ or b’, point d” is the projection of d’ or a’, and line d’’c” is the projection of d’c’ or a’b’. Since @’’c’’ is the only line between d’’ and e’’ extending across the figure, it is the projection of both d’c’ and a’b’, c’’ is the projection of the entire line c’b’, and d”’ is the projection of the entire line d’a’. Since both these lines are straight, it follows that a’b’c’d’ is a flat surface perpendicular to the plane M. For similar reasons, h’g’f’e’ is also a flat surface perpendicular to the plane M. The two surfaces are therefore parallel, and their distance apart is the perpendicular distance between the lines a’’c'’ and ef”. The dotted rectangle shows that the circle in the plan represents a round hole,-whose depth is the length of ij", plane M, or i’”7""’, plane P. The only feature still undetermined is the character of the lines joining the corners, that is, the lines a’h’, b’g’, etc. Since these lines are straight in all three views, they are straight on the object also, and the sides of the object are likewise flat. Consequently, the object is either a frustum of a pyramid or a rectangular prismoid, and it has a hole in the center extending from the smaller base to within about one-half the distance between the bases. The actual position of the hole cannot be determined by observation only, unless the views are fully dimensioned. Without dimensions, - the position of the hole can be determined only by the use of spacing dividers or a scale. 20. It is a great help, sometimes, to imagine the paper to be folded on the front and side traces JK and KL, Fig. 4, or on the front and vertical side traces JK and KI, Fig. 5, so that planes M and P will both be perpendicular to plane NV, as in the glass box. ‘Then a projector from ¢” will intersect a projector from e’” passing through c’, thus locating C. on the object; in this way, points on the object may be located from the three Views. , SO, Suppose that the object were not a frustum of a pyramid, but that the top view were the same as before, the top being flat and sloping so that all the edges have different lengths. A perspective of such an object is shown in Fig. 15 at (a). A projection drawing giving three views is shown in the same figure. Note that the projectors have been omitted, as is the case in all practical drawings. To read this drawing, note first the point a’’, the highest point in the elevation; this corresponds to a’ in the plan, because if it corresponded to a’, a’ would be hidden in the front view, and a” d” would be a dotted line instead of a he o ria. 15. full line. For the same reason, }” corresponds to 6’, and a’'b’’ is the projection corresponding to a’b’; similarly, d’’c’’ is the projection corresponding to d’c’, d’’a”’ corresponds to d’a’, and cb” corresponds to c’b’. The quadrilateral a’’b’’c’d” is the projection of the top of the object on the front plane. By reasoning in a similar manner, it will be apparent that the quadrilateral a’’b'"'c’"d'"’ is the projection of the top of the object on the right side plane. Further, since the bounding lines of these projections in all three views are right lines, the surface is flat. The fact that the surface h’g’f’e’ is projected in the right lines ef” and f’’’g’” in the front and side views indicates that this surface is also flat, and since both these lines are horizon~ tal, the surface represented by h’g’f’e’ is a plane surface perpendicular to both side planes and, consequently, parallel to the bottom plane. The object, therefore, has the shape of a prismoid that has been cut off at the smaller end by a plane making an angle with all three planes of projection. By measurement or with the spacing dividers, it will be found the distance of b’’ from e’’f” and of d’’ from e’’f”’ are equal; hence, the points D and B on the object, see (a) of the figure, are at the same height above the plane of the bottom of the object.</p>
+<p>SOME EXAMPLES IN READING DRAWINGS 21. Guard for Movable Jaw of Vise.—Fig. 16 shows a guard for the movable jaw of a vise. The jaw is made of cast iron, while the guard is made of steel and forms a bearing surface for the head of the screw that moves the jaw. Three views are given: a front view, a bottom view (an inverted plan), and a sectional side view. The center mn divides the guard into two equal parts and is an axis of symmetry. For convenience, the same letters of reference have been used on both halves about the center line mn. In what follows the front view will be designated as (A), the bottom view as (B), and the sectional side view as (C).</p>
+<p>The center linemn is supposed to be perpendicular to the bottom plane, and is therefore parallel to the front and side picture planes. The line f’f’ in (B) is the projection of fa, the semicircle aaa, and af; itis also the projection of fc, rr, and of; hence, the front of the guard, as represented by ferrcfaa a is flat and perpendicular to the bottom picture plane, as also indicated by the line r’” f’” in.(C). The semicircle bbb is projected in the right line b’b’ in (B) and is connected to the semicircle aaa by a circular arc having a radius of 1 in. This arc is also shown in (C), and has the same radius. Consequently, the surface represented by ab, ab’, and a’b’ is a curved surface, and since its portions on three planes perpendicular to one another are circular ares, it is a surface.of revolution; it is not a part of a spherical surface, because the radius of a section perpendicular to the axis is not the same as for a section that includes the axis, the radius of the former being 1} in. and of the latter li in. To make this clear, the head of the screw, which bears against this surface, is shown in detail at (a). The thickness of the guard at the point b is indicated by the length of s’b’ and sth in (E) and (C). The edge cr is straight and vertical and is intersected by the cylindrical surface of which fc is a part; the intersection is denoted by the point ¢ in (A), by the dotted line c’d’ in (B), and by the dotted line cd’ in (C). The points a and c are both projected into the same point on j’f’ in view (B), because in this case, they both lie on the same surface and are at the same distance from the center line mn. On the back of the guard, there is a shoulder on either side of the center line, as indicated by the dotted lines zhge; as neither shoulder is touched by the cutting plane, the shoulder is not sectioned in (C), but its outline is indicated by 1”"A'’g’e"'7’l"," the line g’’j” in (C) and g’j’ in (B) being the projection of the line of intersection of the flat surface hg and the cylindrical surface ge. The dotted line in the hole in (C) is the edge that extends backward from r. The line ek’ in (B) is the bottom edge (inside). of the shoulder; it is projected into the point e” in (C); this fact shows that the bottom ends of the guard are flat, the outline of the surface being f’a’b’s’e’k'l’. To assist in visualizing the guard, a perspective of it is shown in (6). By comparing the lines on the three views with the corresponding lines on the perspective, the reader should have no difficulty in forming a mental picture of this object. As a perspective is seldom given, the reader should make every effort to visualize from the three views, without the aid of the perspective. The three views will show him the shape of the front, the shape of the back, the shape of the top and bottom, and the shape of the bearing surface; knowing these, it will then be easy to visualize the entire object. 22. The Mercer Cell—Fig. 17 shows a Mercer cell, which is used for the production of caustic soda and chlorine by electrolysis. A top view of the cell is shown at (a), and a cross section on the line AB is shown at (b). As indicated by the sectioning, the cell is an earthenware crock; it is open at the top and has five rectangular openings a in the cylindrical part. There is also a cover, shown at (c), which fits into the groove b. Attention is called to the funnel-shaped part d, which is a part of the crock; its shape will be readily perceived with the aid of the top view (a). The cylindrical part of the crock is covered with a layer of asbestos, extending to just above the top of the rectangular openings; this is held in place by perforated sheet iron, which acts as an electrode, and which is kept in position by three iron bands f, the latter being made in three pieces, flanged, and bolted, as shown at (c) and (d). Inside the crock are placed four carbon electrodes, which are attached to the disk h, as shown at (e); this view shows only two electrodes, the other two being behind the two that are seen. The disk h rests on the lugs c, shown in views (a) and (6). At (f) is shown the cover, which fits into the groove b. The projection j serves not only as a handle but also as an outlet through which the leadi, attached to the disk hatits center, passes. The lead 7 is connected to the generator, and it conducts the current from the generator to the carbons g. The chlorine gas escapes through the outlet k, to which is attached the pipe / that conducts the gas to the main, see (c). An elevation of the entire arrangement is shown at (c), and a battery of six of these cells placed in a sheet-iron tank is shown at (g). This drawing is very simple, and requires no further explanation.</p>
+<p>Fig. 17.</p>
+<p>Fig. 18. 23. Rotary Drying Furnace.—Fig. 18 shows in a general way the manner in which the black liquor in the soda process is evaporated and the black ash is obtained in the recovery of the soda. The furnace a is mounted on wheels so it can be moved away from the rotary incinerator b, for cleaning and repairs. The incinerator is a horizontal steel cylinder, lined with fire brick, as indicated in the sectional view (a), which is a section on the line AB looking toward the right, as indicated by the arrows. Steel tires c are attached to the incinerator, and these rest on bearing wheels d, the wheels supporting the entire weight of the incinerator. The incinerator is caused to revolve by means of the gear and pinion arrangement e, the pinion being driven by a system of compound gears, which, in turn are driven by the engine m, as indicated in the sectional view. The thick liquor is stored in the tank f, from which it flows through the pipe g and nozzle h into the rear end of the incinerator through the opening j. The front end is also open; and as the ash is formed, it gradually accumulates, and falls out through this opening into a pit or into a car below it. The hot gases pass through the incinerator, through the opening j, under and through the boiler &amp; (heating the water therein), and through the stack I into the atmosphere. The details of the process should now be clear without further explanation. 24, Worm Washer.—Fig. 19 shows a form of apparatus used for washing wood pulp. ‘Two views are given, (b) being an end view and (a) a longitudinal section taken on the line AB. The apparatus consists of two perforated metal cylinders a, which are partly enclosed in a wooden box or, tank, 7. The cylinders have at one end a tire d, which runs between the flanges of the double-flanged wheels e. At the other end, the cylinder is supported by the hollow trunnion c, which turns in the bearing p. The cylinder is thus supported by the wheels e at one end and the hollow trunnion at the other end. By referring to view (b), it will be noted that the box is divided into two compartments at the end k, whichis funnel-shaped. Note particularly the shape of this partition, indicated by the dotted lineabedefgh in (b), apart of it being circular to permit the cylinder to turn in it, and, at the same time, follow the outline of the cylinder. The cylinder being thin, heavy iron bands o encircle it at intervals, in order to strengthen it. In both cylinders is a sheet-metal worm b, which is attached to the head of the closed end of the cylinder that carries the hollow trunnion. At the end of the trunnion, is a</p>
+<p>“6T “PMT</p>
+<p>/Acd large sprocket wheel f; these sprocket wheels are connected by an endless belt g, so that both cylinders may revolve together. A perforated pipe h extends along the entire length of both cylinders, and is closed at the farther end. The operation of the apparatus is as follows: The stock to be washed flows through the pipe g and hollow trunnion ¢ into the cylinder, which, as it slowly turns, carries it through the cylinder by means of the worm. Water flows through the holes in the perforated pipe h and enters the cylinder through its perforations, washing the stock and falling through the holes into the open space in the box below the cylinder, from whence it is discharged through the pipes m. The washed stock from the cylinders falls into the compartments k, and is washed into the exit’ pipe 1 by water discharged from the pipes 7. The slanting boards n keep the water from splashing out of the box. 25. Remark.—The object of the last two figures is to illustrate the application of the apparatus described; consequently, the drawings fail to show many of the details that would be necessary to reproduce the apparatus. Drawings of this kind are a feature of printed matter—books, technical journals, catalogs, etc.— when the main object of the descriptive matter is to explain processes, the operation of machines, etc.</p>
+<p>Assuming that the reader has carefully studied all that precedes this article and has conscientiously compared all letters of reference with the cuts, he ought now to be able to read intelligently most of the drawings that he is likely to encounter. Complicated ones may give him trouble, not from lack of knowledge, but from lack of practice in reading drawings. He will find, at times, that a knowledge of the application or purpose of the object drawn is necessary to a complete understanding of the drawing, as in Fig. 19, for instance. In any case, he ought to be able to read any drawing or to understand any illustration given in this course.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0301.jpg" alt="Page 301 of the scan: a picture, a plate or a page with little text." loading="lazy" width="555" height="884">
+<figcaption><strong>Scan page 301.</strong> Page 301 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0311.jpg" alt="Page 311 of the scan: a picture, a plate or a page with little text." loading="lazy" width="555" height="884">
+<figcaption><strong>Scan page 311.</strong> Page 311 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0323.jpg" alt="Page 323 of the scan: a picture, a plate or a page with little text." loading="lazy" width="555" height="884">
+<figcaption><strong>Scan page 323.</strong> Page 323 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0324.jpg" alt="Page 324 of the scan: a picture, a plate or a page with little text." loading="lazy" width="555" height="884">
+<figcaption><strong>Scan page 324.</strong> Page 324 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0326.jpg" alt="Page 326 of the scan: a picture, a plate or a page with little text." loading="lazy" width="555" height="884">
+<figcaption><strong>Scan page 326.</strong> Page 326 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0328.jpg" alt="Page 328 of the scan: a picture, a plate or a page with little text." loading="lazy" width="555" height="884">
+<figcaption><strong>Scan page 328.</strong> Page 328 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 293–328 of the <a href="https://www.indianculture.gov.in/rare-books/title=Manufacture_of_Pulp_and_Paper:_A_Textbook_of_Mo.../nid=3012212">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="section-2-elementary-applied-mathematics.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. SECTION 2 / ELEMENTARY APPLIED MATHEMATICS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. SECTION 2 / ELEMENTARY APPLIED MATHEMATICS
+</div>
+</div>
+</a>
+<a href="section-4-elements-of-physics.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. SECTION 4 / ELEMENTS OF PHYSICS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. SECTION 4 / ELEMENTS OF PHYSICS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
