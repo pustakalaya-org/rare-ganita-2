@@ -1,0 +1,635 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-3075210-text/notes-from-lectures-and-discourses.html">
+<link rel="prev" href="interviews.html">
+<link rel="next" href="questions-and-answers.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. Notes from Lectures and Discourses - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-notes-from-lectures-and-discourses" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. Notes from Lectures and Discourses
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Complete Works of the Swami Vivekananda (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-complete-works-of-the-swami-vivekananda.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Complete Works of the Swami Vivekananda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="epistlesfirst-series-original-translated.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Epistles—First Series (Original & Translated)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="interviews.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Interviews
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. Notes from Lectures and Discourses
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="notes-from-lectures-and-discourses.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. Notes from Lectures and Discourses
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-notes-from-lectures-and-discourses" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 Notes from Lectures and Discourses
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="questions-and-answers.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Questions and Answers
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conversations-and-dialogues.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Conversations and Dialogues
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sayings-and-utterances.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Sayings and Utterances
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="writingsprose-and-poems.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Writings—Prose, and Poems
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translation-of-writingsprose-and-poems.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Translation of Writings—Prose and Poems
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+Errata
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-notes-from-lectures-and-discourses" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 Notes from Lectures and Discourses
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-notes-from-lectures-and-discourses">Chapter 3: Notes from Lectures and Discourses<a class="headerlink" href="#chapter-3-notes-from-lectures-and-discourses" title="Permanent link">&para;</a></h1>
+<h2 id="31-notes-from-lectures-and-discourses">3.1 Notes from Lectures and Discourses<a class="headerlink" href="#31-notes-from-lectures-and-discourses" title="Permanent link">&para;</a></h2>
+<p>physical, is the goal; when that is attained, the soul will find that it was alone all the time, and it required no one to make it happy. "As long as we require someone else to make us happy we are slaves; When the Purusha finds that It is free, and does not require anything to complete Itself, that this Nature is quite unnecessary, then freedom (Kaivalya) is attained.</p>
+<p>Men run after a few dollars and do not think anything of cheating a fellow-being to get those dollars; but if they would restrain themselves, in a few years they would develop such characters as would bring them millions of dollars,—if they wanted them. Then their will would govern the universe. But we are all such fools!</p>
+<p>What is the use of talking of one’s mistakes to the world? They cannot thereby be undone. For what one has done one must suffer; he must try and do better. The world sympathises only with the strong and the powerful.</p>
+<p>It is only work that is done as a free-will offering to humanity and to.Nature, that does not bring with it any binding attachment.</p>
+<p>Duty of any kind is not to be slighted. A man who does the lower work is not for that reason only, a lower man than he who does the higher work;/a man should not be judged by the nature of his duties, but by the manner in which he does them. His manner of doing them and his power to do them are indeed the test of a man. !A shoemaker who ‘can tum out a strong, nice pair of shoes in the shortest possible time, is a better man, according to his profession and his work, than a professor who talks nonsense every day of his life.</p>
+<p>Every duty is holy, and flevotion to duty is the highest form of the worship of God; it is certainly a source of great help in enlightening and emancipating the deluded and ignorance-encumbered soul of the Baddhas—the bound ones.</p>
+<p>By doing well the duty which is nearest to us, the duty which is in our hands now, we make ourselves stronger; and improving our strength in this manner step by step, we may even reach a state in which it shall be our privilege to do the most coveted and honoured duties in life and in society.»</p>
+<p>‘Nature's justice is uniformly stern and unrelenting}</p>
+<p>The most practical man would neither call life good nor evil.</p>
+<p>‘Every successful man must have behind him somewhere, tremendous integrity, tremendous sincerity, and that is the cause of his signal success in life.) He may not have been perfectly unselfish; yet he was tending towards it. If he had been perfectly unselfish, his would have been as great a success as that of the Buddha, or of the -Christ. The degree of unselfishness marks the degree of success everywhere. ~</p>
+<p>The great leaders of mankind belong to higher fields than that of platform work.</p>
+<p>However we may try, there cannot be any action which is perfectly pure, or any which is perfectly impure, taking purity or impurity in the sense of injury or non-injury. 'We cannot breathe or live without injuring others, and every morsel of food we eat is taken from another's mouth! our very lives are crowding out some other lives. It may be those of men or animals, or small fungi, but someone somewhere we have to crowd out. That being the case, it naturally follows that perfection can never be attained by work. We may work through all eternity, but there will be no way out of this intricate maze: we may work on and on and on, but there will be no end.</p>
+<p>The man who works through freedom and love, cares nothing for results. But the slave wants his whipping; the servant wants his pay. So with all life; take for instance the public life. The public speaker wants a little applause, or a little hissing and hooting. If you keep him in a corner without it, you kill him, for he requires it. This is working through slavery. To expect something in return, under such conditions, becomes second nature. Next comes the work of the servant, who requires some pay; give this and you give me that. Nothing is easier than to say, “I work for work's sake,’’ but nothing is so difficult to attain. I would go twenty miles on my hands and knees to look on the face of the man who can work for work's sake. There is a motive somewhere. If it is not money, itis power. If it is not power, itis gain. Somehow, somewhere, there is a motive power. You are my friend, and I want to work for you and with you. This is all very well, and every moment may make protestation of my sincerity. But take care, you must be sure to agree with me! If you do not, I shall no longer take care of you, or live for you! This kind of work for a motive brings misery. That work alone brings unattachment and bliss, wherein we work as masters of our own minds.</p>
+<p>The great lesson to learn is, that am not the standard by which the whole universe is to be judged; each man is to be judged by his own idea, each race by its own standard and ideal, each custom of each country by its own reasoning and conditions. American customs are the result of the environment in which the Americans live, and Indian customs are the result of the environment in which the Indians are; and so of China, Japan, England and every other country.</p>
+<p>We all find ourselves in the position for which we are fit, each ball finds its own hole; and if one has some capacity above another, the world will find that out too, in this universal adjusting that goes on. So it is no use to grumble. If there is a rich man who is wicked, and so forth, yet there must be in that man certain qualities that made him rich, and if any other man has the same qualities he will also become rich. What is the use of fighting and complaining? That will not help us to better things. He who grumbles at the little thing that has fallen to his lot to do, will grumble at everything. Always grumbling he will lead a miserable life, and everything will be a failure. But that man who does his duty as he goes, putting his shoulder to the wheel, will see the light, and higher and higher duties will fall to his share.</p>
+<p>ON FANATICISM</p>
+<p>There are fanatics of various kinds. Some people av wine fanatics and cigar fanatics. Some think that if men gave up smoking cigars, the world would arrive at the millennium. Women are generally amongst these fanatics. There was a young lady here one day, in this class. She was one of a number of ladies in Chicago who have built a house where they take in the working people, and give them music and gymnastics. One day this young lady was talking about the evils of the world and said she knew the remedy. I asked, ‘‘How do you know?’’ and she answered, “Have you seen the Hull House?’’ In her ‘opinion, this Hull House is the one panacea for all the evils that flesh is heir to. This will grow upon her. I am sorry for her. There are some fanatics in India who think that if a woman could marry again when her husband died, it would cure all evil. This is fanaticism.</p>
+<p>When I was a boy thought that fanaticism was a great element in work, but now, as grow older, find out that it is not.</p>
+<p>There may be a woman who would steal and make no objection to taking some one else’s bag and going away with it. But perhaps that woman does not smoke. She becomes a smoke fanatic, and as soon as she finds a man smoking, she strongly disapproves of him, because he smoked a cigar. There may be a man who goes about cheating people; there is no trusting him; no woman is safe with him. But perhaps this scoundrel does not drink wine. If so, he sees nothing good in anyone who drinks wine. All these wicked things that he himself does are of no consideration. This is only natural human selfishness and one-sidedness.</p>
+<p>You must also remember that the world has God to govern it and He has not left it to our charity. The Lord God is its Governor and Maintainer, and in spite of these wine fanatics and cigar fanatics, and all sorts of marriage fanatics, it would go on. If all these persons were to die, it would go on none the worse.</p>
+<p>Do you not_remember in your own history how the *‘Mayflower’” people came out here, and began to call themselves Puritans. They were very pure and good as far as they went, until they began to persecute other people, and throughout the history of mankind it has been the same. Even those that run away from persecution indulge in persecuting othets as soon as a favourable opportunity to do so occurs.</p>
+<p>In ninety cases out of a hundred, fanatics must have bad livers, or they are dyspeptics, or are in some way diseased. By and by even physicians will find out that fanaticism is a kind of disease. I have seen plenty of it. The Lord save me from it!</p>
+<p>My experience comes to this, that it is rather wise to avoid all sorts of fanatical reforms. This world is slowly going on, let it go slowly. Why are you ina hurry? Sleep well and keep your nerves in good order; eat right food, and have sympathy with the world. Fanatics only make hatred. Do you mean to say that the temperance fanatic loves these poor people who become drunkards? A fanatic is simply a fanatic because he expects to get something for himself in return. As soon as the battle is over he goes for the spoil. When you come out of the company of fanatics you may learn how to really love and sympathise, and the more you attain of love and sympathy, the less will be your power to condemn these poor creatures; rather you will sympathise with their faults. It will become possible for you to sympathise with the drunkard and to know that he is also a man like yourself. You will then try to understand the many circumstances that are dragging him down, and feel that if you had been in his place you would perhaps have committed suicide. I remember a woman, whose husband was a great drunkard, and she complained to me of his becoming so. [| replied, ‘“‘Madam, if there were twenty millions of wives like yourself, all husbands would become drunkards.”’ I am convinced that a large portion of drunkards are manufactured by their wives. My business is to tell the truth and not to flatter anyone. These unruly women from whose minds the words bear and forbear are gone for ever, and whose false ideas of independence lead them to think that men should be at their feet, and who begin to howl as soon as men dare say anything to them which they do not like,—such women are becoming the bane of the world, and it is a wonder that they do not drive half the men in it to commit suicide. In this way things should not go’on. Life is not so easy as they believe it to be; it is a more serious business !</p>
+<p>A man must not only have faith but intellectual faith too. To make a man take up everything and believe it, would make him a lunatic. I once had a book sent me, which said I must believe everything told in it. It said there was no soul, but that there were gods and goddesses in heaven, and a thread of light going from each of our heads to heaven! How did the writer know all these things? She had been inspired, and wanted me to believe it too, and because I| refused, she said, ““You must be a very bad man; there is no hope for you!"’ This is fanaticism.</p>
+<p>WORK IS WORSHIP</p>
+<p>The highest man cannot work, for there is no binding element, no attachment, no ignorance in him. A ship is said to have passed over a mountain of magnet ore, and all the bolts and bars were drawn out, and it went to pieces. It is in ignorance that struggle remains, because we are all really atheists. Real theists could not work. We are atheists more or less. We do not see God or believe in Him. He is G-O-D to us, and nothing more. There are moments when we think He is near, but then we fall down again. When you see Him, who struggles for whom? Help the Lord! There is a proverb in our language, ‘Shall we teach the Architect of the universe how to build?’’ So those are the highest of mankind who do not work. The next time you see these silly phrases about the world and how we must all help God, and do this or that for Him, remember this. Do not think such thoughts ; they are too selfish. All the work you do is subjective, is done for your own benefit. God has not fallen into a ditch for you and me to help Him out, by building a hospital or something of that sort. He allows you to work. He allows you to exercise your muscles in this great gymnasium, not in order to help Him but that you may help yourself. Do you think even an ant will die for want of your help? Most arrant blasphemy! The world does not need you at all. The world goes on, you are like a drop in this ocean. A leaf does not move, the wind does not blow without Him. Blessed are we that we are given the privilege of working for Him, not of helping Him. Cut out this word ‘help’ from your mind. You cannot help; it is blaspheming. You are here yourself at His pleasure. Do you mean to say, you help Him? You worship. When you give a morsel of food to the dog, you worship the dog as God. God is in that dog. He is the dog. He is all and in all, We are allowed to worship Him. Stand in that reverent attitude to the whole universe, and then will come perfect non-attachment. This should be your duty. This is the proper attitude of work. This is the secret taught by Karma-Yoga.</p>
+<p>WORK WITHOUT MOTIVE</p>
+<p>At the forty-second meeting of the Ramakrishna Mission held at the premises No. 57, Ramkanta Bose’s Street, Baghbazar, Calcutta, on the 20th March, 1898, the Swami Vivekananda gave an adddress on “Work without motive,’ and spoke to the following effect :—</p>
+<p>When the Gita was first preached, there was then going on a great controversy between two sects. One party considered the Vedic Yajnas and animal sacrifices and such like Karmas to constitute the whole of religion. The other preached that the killing of numberless horses and cattle cannot be called religion. The people belonging to the latter party were mostly Sanny4sins, and followers of Jnanam. They believed that the giving up of all work and the gaining of the knowledge of the Self was the only path to Moksha. By the preaching of His great doctrine of work without motive, the Author of the Gita set at rest the disputes of these two antagonistic sects.</p>
+<p>Many are of opinion that the Gita was not written at the time of the Mahabharata, but was subsequently added to it. This is not correct. The special teachings of the Gita are to be found in every part of the Mahabharata, and if the Gita is to be expunged, as forming no part of it, every other portion of it which embodies the same teachings should be similarly treated.</p>
+<p>Now, what is the meaning of working without motive ? Nowadays many understand it in the sense that one is to work in such a way that neither pleasure nor pain touches his mind. If this be its real meaning, then the animals might be said to work without motive. Some animals devour their own offspring, and they do not feel any pangs at all in doing so. Robbers ruin other people by robbing them of their possessions, but if they feel quite callous to pleasure or pain, then they also would be working without motive. If the meaning of it be such, then one who has ‘a stony heart, the worst of criminals, might be considered to be working without motive. The'walls have no feelings of pleasure or pain, neither has a stone, and it cannot be said that they are working without motive. In the above sense the doctrine is a potent instrument in the hands of the wicked. They would go on doing wicked deeds, and would pronounce themselves as working without a motive. If such be the significance of working without a motive, then a fearful doctrine has been put forth by the preaching of the Gita. Certainly this is not the meaning. Furthermore, if we look into the lives of those who were connected with the preaching of the Gita, we should find them living quite a different life. Arjuna killed Bhishma and Drona in battle, but withal, he sacrificed all his self-interest and desires and his lower self, millions of times.</p>
+<p>Gita teaches Karma-Yoga. We should work through Yoga (concentration). In such “concentration.. in. action (Karma-Yoga) there is no consciousness of the lower ego present. The consciousness that am doing this and that, is never present when one works through Yoga. The Western people do not understand this. They say that if there be no consciousness of ego, if this ego is gone, how then can a man work? But when one works with concentration, losing all consciousness of himself, the work peer that is done. would be infinitely better, and this every one might have experienced in his own life. We perform many works subconsciously, such as the digestion of food, &amp;c., many others consciously, and others again by becoming immersed in Samadhi as it were, when there is no consciousness of the smaller ego. If the painter losing the consciousness of his ego becomes completely immersed in his painting, he would be able to produce masterpieces., The good cook concentrates his whole self on the foodmaterial he handles, he loses all other consciousness for the time being. But they are only able to do perfectly a single work in this way, to which they are habituated. The Gita teaches tha®all works should be done thus. He who is one with the Lord through Yoga, performs all his works by becoming immersed in concentration, and does not seek any personal benefit. Such a performance of Work brings only good to the world, no evil can come out of it. Those who work thus never do anything for themselves.</p>
+<p>The result of every work is mixed with good and evil. ‘There is no good work that has not a touch of evil in it. Like smoke round the fire, some evil always clings to _work. We should engage in such works which bring the largest amount of good and the smallest measure of evil. Arjuna killed Bhishma and Drona ; if this was not done Duryodhana could not be conquered, the force of evil would have triumphed over the force of good, and thus a great calamity would have fallen on the country. The government of the country would have been usurped by a body of proud unrighteous kings, to the great misfortune of the people. Similarly, Sri Krishna killed Kamsa, Jarasandha and others who were tyrants, but not a single one of His deeds was done for Himself. Every one of them was for the good of others. We are reading the Gita by candle-light, but numbers of insects are being burnt to death. Thus it is seen that some evil clings to work. Those who work without any consciousness, of their lower ego are not affected with evil, for they work for the good of the world. To work without motive, to work unattached, brings the highest bliss and freedom. This secret of Karma-Yoga is taught by the Lord Sri Krishna in the Gita.</p>
+<p>SADHANAS OR PREPARATIONS TO</p>
+<p>HIGHER LIFE</p>
+<p>If atayism gains, you go down ; if evolution gains, you go on. Therefore we must not allow atavism to take place. Here, in my own body, is the first work of the study. We are too busy trying to mend the ways of our neighbours, that is the difficulty. We must begin with our own bodies. The heart, the liver, &amp;c., are all atavistic ; bring them back into consciousness, control them, so that they will obey your commands and act up to your wishes. There was a time when we had control of the liver ; we could shake the whole, skin, as can the cow. I have seen many people bring the control back by sheer hard practice. Once an impress is made, it is there. Bring back all the submerged activities—the vast ocean of action. This is the first part of the great study, and is absolutely necessary for our social well-being. On the other hand, only the consciousness need not be studied all the time.</p>
+<p>Then there is the other part of the study, which is not so necessary in our social life, as tending to liberation. Its direct action is to free the soul, to take the torch into the gloom, to clean out what is behind, to shake it up, or even defy it, and to make us march onward piercing the glaom. That is the goal,—the superconscious. Then, when that state is reached, this very man becomes divine, becomes free. And to the mind thus trained to transcend all, gradually this universe will begin to give up its secrets the book of Nature will be read, chapter after chapter, till the goal is attained, and we pass from this vale of life and death to that One, where death and life do nct exist, and we know the Real and become the Real.</p>
+<p>The first thing necessary is a quiet and peaceable life. If I have to go about the world the whole day to make a living, it is hard for me to attain to anything very high in this life. Perhaps in another life I shall be born under more propitious circumstances. But if I am_ earnest enough, these very circumstances will change even in this birth. Was there anything you did not get which you really wanted? It could not be. For it is the want that creates the body. It is the light that has bored the holes, as it were, in your head, called the eyes. If the light had not existed you would have had no eyes. It is sound that has made the ears. The object of perception existed first, before you made the organ.| In a few hundred thousand years, or earlier, we may have other organs to perceive electricity and other things. There is no desire for a peaceful mind. Desire will not come unless there is something outside to fulfil it! The outside something just bores a hole in the body as it were, and tries to get into the mind. So, when the desire shall arise to have a peaceful, quiet life, where everything shall be propitious for the development of the mind, that shall come,—you may take that as my experience. It may come in thousands of lives, but it must come. Hold on to that, the desire. You cannot have the strong desire if its object was not outside for you already. Of course, you must understand, there is a difference between desire and desire. The master said: “‘My child, if you desire after God, God shall come to you.’’ The disciple did not understand his master fully. One day both went to bathe in a river, and the master said, ‘Plunge in,’’ and the boy did so. In a moment the master was upon him, holding him down. He would not let the boy come up. When the boy struggled and was exhausted, he let him go. **Yes, my child, how did you feel there &gt;"’ Oh the desire for a breath of air!"’ “Do you have that kind of desire for God?’ ‘No, sir.”” ‘Have that kind of desire for God and you shall have God.”’</p>
+<p>That, without which we cannot live, must come to us. If it did not come to us life could not go on.</p>
+<p>If you want to be a Yogi, you must be free, and place yourself in circumstances where you are alone and free ‘rom all anxiety. He who desires for a comfortable and nice life and at the same time wants to realise the Self is ike the fool who, wanting to cross the river, caught hold of a crocodile mistaking it for a log of wood. ‘Seek ye irst the Kingdom of God and His righteousness, and all hese things shall be added unto you.’’ Unto Lim comes sverything who does not care for anything. Fortune is like a flirt ; she cares not for him who wants her ; but she is it the feet of him who does not care for her. Money comes and showers itself upon one who does not care for it ; so does fame come in abundance, until it is a trouble and a burden. They always come to the Master. The slave never gets anything. The Master is he who can live in spite of them, whose life does not depend upon the little, foolish things of the world. Live for an ideal, and that one ideal alone. Let it be so great, so strong, that there may be nothing else left in the mind ; no place for anything else, no time for anything else.</p>
+<p>How some people give all their energies, time, brain, body, and everything, to become rich! They have no time for breakfast! Early in the morning they are out, and at work! They die in the attempt—ninety per c nt. of them,—and the rest, when they make money, cannot enjoy it. That is grand! I do not say it is bad to try to be rich. It is marvellous, wonderful. Why, what does it show? It shows that one can have the same amount of energy and struggle for freedom, as one has for money. We know we have to give up money and all other things when we die, and yet, see the amount of energy we can put forth for them. But we, the same human beings, should we not put forth a thousandfold more strength and energy to acquire that which never fades, but which remains to us for ever? For this is the one great friend, our own good deeds, our own spiritual excellence, that follows us beyond the grave. Everything else is left behind here with the body,</p>
+<p>That is the one great first step,—the real desire for the_ic ideal, Everything comes es easy after t that. “That the Indian . mind found out; t there, in India, men go to any length to find truth. But here, in the West, the difficulty is, that everything is made so easy. It is not truth, but development, that is the great aim. The struggle is the great lesson. Mind you, the great benefit in this life is struggle. It is through that we pass,+ if there is any road to Heaven it is through Hell.’ Through Hell to Heaven is always the way. When the soul has wrestled with ; wrestled _v circumstance, and has met death, a thousand times death on the way, but nothing daunted has struggled forward again and again and yet again,—then the soul comes out as a giant and laughs at the ideal he has been struggling for, because he finds how much greater is he than the ideal. I am the end, my own Self, and nothing else. for what is there to compare to my own Self? Can a bag ‘of gold be the ideal of my Soul? Certainly not! My Soul is the highest ideal that I have. Realising my own real nature is the one goal of my life.</p>
+<p>There is nothing that is absolutely evil. The devil i.as a place here as well as God, else he would not be here. Just as I told you, it is through Hell that we pass to Heaven. Our mistakes have places here. Go on! Do not look back if you think you have done something that is not right. Now, do you believe you could be what you are to-day, had you not made those mistakes before? Bless your mistakes, then. They have been angels unawares. Blessed be torture! Blessed be happiness! Do not care what be your lot. Hold on to the ideal! March on! Do not look back upon little mistakes and things! In this battlefield of ours, the dust of mistakes must be raised. Those who are so thin-skinned that they cannot bear the dust, let them get out of the ranks.</p>
+<p>So, then, this tremendous determination to struggle, a hundredfold more determination than that which you put forth to gain anything which belongs to this !ife, is the first great preparation.;</p>
+<p>And then along with it there must be meditation. Meditation is the one thing. Meditate! The greatest thing is meditation. It is the nearest approach to spiritual life—the mind meditating. It is the one moment in our daily life that we are not at all material,—the Soul thinking cof Itself, free from all matter,—this marvellous touch of the Soul !</p>
+<p>The body is our enemy, and yet is our friend. Which ‘of you can bear the sight of misery? And which of you cannot do so when you see it only as a painting? Because it is unreal, we do not identify ourselves with it ; we know it is only a painting; it cannot bless us, it cannot hurt us. The most terrible misery painted upon a piece of canvas, we may even enjoy ; we praise the technique of the artist, we wonder at his marvellous genius, even though the scene he paints is most horrible. That is the secret ; that non-attachment. Be the Witness.</p>
+<p>No breathing, no physical training of Yoga, nothing is of any use until you reach to the idea of “I am the Witness."" Say, when the tyrant hand is on your neck, ‘lam the Witness! I am the Witness!*’ Say, “‘] am the Spirit! Nothing external can touch me.’’ When evil thoughts arise, repeat that, give that sledge-hammer blow on their heads, “‘] am the Spirit! I am the Witness, the Ever-Blessed! have no reason to do, no reason to suffer, I have finished with everything, am the Witness. I am in my picture gallery,—this universe is my museum, am looking at these successive paintings. They are all beautiful, whether good or evil. I see the mavellous skill, but it is all one. Infinite flames of the Great Painter! Really speaking, there is naught,—neither volition, nor desire. He is all. He—She—the Mother, is playing, and we are like dolls, Her helpers in this play!’ Here, She puts one now in the garb of a beggar, another moment, in the garb of a king, the next moment, in the garb of a saint, and again, in the garb of a devil. We are putting on different garbs, to help the Mother Spirit in Her play !"’</p>
+<p>When the baby is at play, she would not come even if called by her mother. But when she finishes her play, she would rush to her mother, and would have no nay. So there come moments in our life, when we feel our play is finished, and we want to rush to the Mother. Then all our toil here will be of no value; men, women and children,—wealth, name and fame,—joys and glories of life, punishments and successes,—will be no more, and the whole life will seem like a show. We shall only see the infinite rhythm going on, endless and purposeless, going we do not know where. Only this much shall we say: our play is done.</p>
+<p>THE COSMOS AND THE SELF</p>
+<p>Everything in Nature rises from some fine seed-forms, becomes grosser and grosser, exists for a certain time, and again goes back to the original fine form. Our earth, for instance, has come out of a nebulous form which becoming colder and colder turned into this crystallised planet upon which we live, and in the future it will again go to pieces and return to its rudimentary nebulous form. This is happening in the universe, and has been through time immemorial. This is the whole history of man, the whole history of Nature, the whole history of life.</p>
+<p>Every evolution is preceded by an involution. The whole of the tree is present in the seed, its cause. The whole of the human being is present in that one protoplasm. The whole of this universe is present in the cosmic fine universe. Everything is present in its cause, in its fine form. This evolution, or gradual unfolding of grosser and grosser forms, is true, but each case has been preceded by an involution. The whole of this universe must have been involuted before it came out, and has unfolded itself in all these various forms to be involved again once more. Take, for instance, the life of a little plant. We find two things that make the plant a unity by itself,—its growth and development, its decay and death. These make one unity, .the plant life. So, taking that plant life as only one link in the chain of life, we may take the whole series, One Life, beginning in the protoplasm and ending in the most perfect man. Man is one link, and the various beasts, the lower animals and plants are other links. New go back to the source, the finest particles from which they started, and take the whole series as but one life, and you will find that every evolution here is the evolution of something which existed previously.</p>
+<p>Where it begins there it ends. What is the end of this universe? Intelligence, is it not? The last to come in the order of creation, according to the evolutionists, was intelligence. That being so, it must be the cause, the beginning, of creation also. At the beginning that intelligence remains involved, and in the end, it gets evolved. The sum-total of the intelligence displayed in the universe must therefore be the involved universal intelligence unfolding itself, and this universal intelligence is what we call God, from Whom we come and to Whom we return, as the scriptures say. Call it by any other name, you cannot deny that in the beginning there is that infinite cosmic intelligence.</p>
+<p>What makes a compound? A compound is that in which the causes have combined and become the effect. So these compound things can be only within the circle of the law of causation ; so far as the rules of cause and effect go, so far can we have compounds and combinations. Beyond that, it is impossible to talk of combinations, because no law holds good therein. Law holds good only in that universe which we see, feel, hear, imagine, dream, and beyond that we cannot place any idea of law. That is our universe which we sense or imagine, and we sense what is within our direct perception, and we imagine what is in our mind. What is beyond the body is beyond the senses, and what is beyond the mind is beyond the imagination, and therefore is beyond our universe, and therefore beyond the law of causation.. The Self of man being beyond the law of causation is not a compound, is not the effect of any cause, and therefore is ever free, and is the ruler of everything that is within law. Not being a compound It will never die, because death means going back to the component parts, destruction means going back to the cause. Because It cannot die, It cannot live, for both life and death are modes of manifestation of the same thing. So the Soul is beyond life and death. You were never born and you will never die. Birth and death belong to the body only.</p>
+<p>The doctrine of Monism holds that this Universe is all that exists ; gross or fine, it is all here ; the effect and the cause are both here; the explanation is here. What is known as the particular is simply repetition in a minute form of the universal. We get our idea of the Universe from the study of our own Souls, and what is true there also holds good in the outside universe. The ideas of heaven and all these various places, even if they be true, are in the Universe. They altogether make this Unity. The first idea, therefore, is that of a Whole, a Unit, composed of various minute particles, and each one of us is a part, as it were, of this Unit. As manifested beings we appear separate, but as a reality we are one. The more we think ourselves separate from this Whole, the more miserable we become. So, Advaita is the basis of ethics.</p>
+<p>Vil</p>
+<p>WHO IS A REAL GURU?</p>
+<p>A real Guru is one who is born from time to time as a repository of spiritual force which he transmits to future generations through successive links of Guru and Sishya (disciple). The current of this spirit-force changes its course fram time to time, just as a mighty stream of water opens up a new channel and leaves the old one for good. Thus it is seen that old sects of religion grow lifeless in the course of time and new sects arise with the fire of life in them. Men who are truly wise commit themselves to the mercy of that particular sect through which the current of life flows. Old forms of religion are like the skeletons of once mighty animals, preserved in museums. They should be regarded with due honour. They cannot satisfy the true cravings of the soul for the Highest, just as a dead mango-tree cannot satisfy the cravings of a man for a bunch of luscious mangoes.</p>
+<p>The one thing necessary is to be stripped of our vanities—the sense that we possess any spiritual wisdom, —and to surrender ourselves completely to the guidance of our Guru. The Guru only knows what will lead us towards perfection. We are quite blind to it. We do not know anything. This sort of humility will open the door of our heart for spiritual truths. Truth will never come into our minds so long as there will remain the faintest shadow of Ahamk&amp;ara (egoism). All of you should try to root out this devil from your heart. Complete self-surrender is the only way to spiritual illumination.</p>
+<p>VUl</p>
+<p>ON ART</p>
+<p>The secret of Greek Art is its imitation of Nature even to the minutest details ; whereas the secret of Indian Art is to represent the ideal. The energy of the Greek painter is spent in perhaps painting a piece of flesh, and he is so successful that a dog is deluded into taking it to be a real bit of meat and so goes to bite it. Now, what glory is there in merely imitating Nature? Why not place an actual bit of flesh before the dog?</p>
+<p>The Indian tendency, on the other hand, to represent the ideal, the super-sensual, has become degraded into painting grotesque images. Now, true Art can be compared to a lily which springs from the ground, takes its nourishment from the ground, is in touch with the ground, and yet is quite high above it (when full-blown). So Art must be in touch with Nature,—and wherever that touch is gone, Art degenerates,—yet it must be above Nature.</p>
+<p>Art is—representing the beautiful. There must be art in everything.</p>
+<p>The difference between architecture and building is, that the former expresses an idea, while the latter is merely a structure built on economical principles. The value of matter depends solely on its capacities of expressing ideas.</p>
+<p>The artistic faculty was highly developed in our-Lord, Sri Ramakrishna, and he used to say that without this faculty none can be truly spiritual.</p>
+<p>ON LANGUAGE</p>
+<p>Simplicity is the secret. My ideal of language is my Master's language, most colloquial and yet most expressive. It must express the thought which is intended to be conveyed.</p>
+<p>The attempt to make the Bengali language perfect in so short a time, will make it cut and dried. Properly speaking, it has no verbs. Michael Madhusudan Dutt atternpted to remedy this in poetry. The greatest poet in Bengal was Kavikankana. The best prose in Sanskrit is Patanjali’s Mahabh&amp;shya. There the language is vigorous, The language of Hitopadesha is not bad, but the language of K&amp;dambari is ‘an example of degradation.</p>
+<p>The Bengali language must be modelled not after the Sanskrit, but rather after the P4li, which has a strong resemblance to it. In coining or translating technical terms in Bengali, one must, however, use all Sanskrit words for them, and an attempt should be made to coin new words. For this purpose, if a collection is made from a Sanskrit dictionary of all those technical terms, then it will help greatly the constitution of the Bengali language.</p>
+<p>THE SANNYASIN</p>
+<p>In explanation of the term Sannyasin, the Swami in the course of one of his lectures in Boston said :-——</p>
+<p>When a man has fulfilled the duties and obligations of that stage of life in which he is born, and his aspirations lead him to seek a spiritual life, and to abandon altogether the worldly pursuits of possession, fame, or power ;—when, by the growth of insight into the nature of the world, he sees its impermanence, its strife, its misery, and the paltry nature of its prizes, and turns away from all these,—then he seeks the True, the Eternal Love, the Refuge. He makes complete renunciation (Sannydsa) of all worldly position, property and name, and wanders forth into the world to live a life of self-sacrifice, and to persistently seek spiritual knowledge, striving to excel in love and com- Passion, and to acquire lasting insight. Gaining these pearls of wisdom by years of meditation, discipline and inquiry, he in his turn becomes a teacher, and hands on to disciples, lay or professed, who may seek them from him, all that he can of wisdom and beneficence.</p>
+<p>A Sannyasin cannot belong to any religion, for his is a life of independent thought, which draws from all religions ; his is a life of realisation, not merely of theory or belief, much less of dogma.</p>
+<p>THE SANNYASIN AND THE HOUSEHOLDER</p>
+<p>The men of the world should have no voice in the affairs of the Sannyasins. The Sannydsin should have nothing to do with the rich, his duty is with the poor. He should treat the poor with loving care, and serve them joyfully with all his might. To pay respects to the rich and hang on them for support, has been the bane of all the Sannydasin communities of our country. A true Sannyasin should scrupulously avoid that. Such a conduct becomes a public woman rather than one who professes to have renounced the world. How should a man immersed in Kdma-Kdnchana (lust and greed), become a devotee of one whose central ideal is the renunciation of Kdma- Kédnchana? Sri Ramakrishna wept and prayed to the Divine Mother to send him such a one to talk with, as would not have in him the slightest tinge of Kdmd- Rénchana, for he would say, ‘‘My lips burn when I talk with the worldly-minded.’” He also used to say that he could not even bear the touch of the worldly-minded and the impure. The King of Sanny4sins (Sri Ramakrishna) can never be preached by men of the world. The latter can never be perfectly sincere, for he cannot but have some selfish motives to serve. If Bhagavan (God) incarnates Himself as a householder I can never believe Him to be sincere. When a householder takes the position of the leader of a religious sect, he begins to serve his own interests in the name of principle, hiding the former in the garb of the latter, and the result is, the sect becomes rotten to the core. All religious movements headed by householders have shared the same fate. Without renunciation religion can never stand.</p>
+<p>Here Swamiji was asked,—What are we, Sannyasins, to understand by. renunciation of Kanchana (wealth) ?— and he answered as follows :—</p>
+<p>With a view to certain ends we have to adopt certain means. These means vary according to the conditions cf time, place, individual, &amp;c., but the end always remains unaltered. In the case of the Sanny4sin, the end is the liberation of the Self and doing good to humanity —“sraa: = Aave = afgara «@ 1"°"—and of, the ways te attain it, the renunciation of Kdéma-Kénchana ‘is the most important. Remember, renunciation consists in the total absence of all selfish motives, and not in mere abstinence from external contact, such as, avoiding to touch one’s money kept with another but at the same time enjoying all its benefits. Would that be renunciation? For accomplishing the two above-mentioned ends, the begging excursion would be a great help to a Sanny4sin at a time when the householders strictly obeyed the injunctions of Manu and other law-givers, by setting apart every day a portion of their meal for ascetic guests. Nowadays things have changed considerably, especially, as in Bengal, where no Méddhukari* system prevails. Here it would be mere waste of energy to try to live on Médhukari and you would profit nothing by it. The injunction of Bhikshé (begging) is a means to serve the above two ends, which will not be served by that way now. It does not therefore go against the principle of renunciation under such circumstances, if a Sannydsin provides for mere necessaries of life and devotes all his energy to the accomplishment of his ends for which he took Sanny&amp;sa. Attaching too much importance ignorantly to the means brings confusion. The end should never be lost sight of.<sup id="fnref:p198-1"><a class="footnote-ref" href="#fn:p198-1">1</a></sup></p>
+<p>THE EVILS OF ADHIKARIVADA</p>
+<p>In one of his question classes the talk drifted on to the Adhikdrivdda, or the doctrine of special rights and privileges, and Swamiji in pointing out vehemently the evils that have resulted from it, spoke. to the following effect :—</p>
+<p>With all my respects for the Rishis of yore I cannot but denounce their method in instructing the people. They always enjoined upon them to do certain things, but took care never to explain to them the reason why. This method was pernicious to the very core, and instead of enabling men to attain the end, it laid upon their shoulders a mass of meaningless nonsense. Their excuse for keeping the ‘end hidden from view was, that the people could not have understood their ‘real meaning even if they had presented it to them, not being worthy recipients of such. This Adhikdrivdda is the outcome of pure selfishness. They knew that by this enlightenment of their special subject, they would lose their superior position of instructors to the people. Hence their endeavour to support this theory. If you consider a man too weak to receive these lessons you should try the more to teach and educate him, you should give him the advantage of more teaching, instead of less, to train up his intellect, so as to enable him to comprehend the more subtle problems. These advocates of Adhikérivada ignored the tremendous fact of the infinite possibilities of the human soul. Every man is capable of receiving knowledge if it is imparted in his own language. A teacher who cannot convince others should weep on account of his own inability to teach the people in their own language, instead of cursing them and dooming them to live in ignorance and superstition, setting up the plea that the higher knowledge is not for them. Speak out the truth boldly, without any fear that it will puzzle the weak. Men are selfish, they do not want others to come up to the same level of their knowledge for fear of losing their own privilege and prestige over others. Their contention is, that the knowledge of the highest spiritual truths will bring about confusion in the understanding of the weakminded men, and so the sloka goes :— a afaatd satenrat wa atwary</p>
+<p>Sateadaate erga: TAT I</p>
+<p>“One should not unsettle the understanding of the ignorant, attached to action (by teaching them of Jnanam); the wise man, himself steadily acting, should engage the ignorant in all work !"’</p>
+<p>I cannot believe in the self-contradictory statement that light brings greater darkness. It is like losing life in the ocean of Sachchiddnanda, in the ocean of Absolute Existence and Immortality. How absurd! Knowledge means freedom from the errors which ignorance leads to. Knowledge paving the way to error! Enlightenment leading to confusion! Is it possible? Men are not bold enough to speak out broad truths, for fear of losing the respect of the people. They try to make a compromise between the real, eternal truths and the nonsensical prejudices of the people, and thus set up the doctrine that Lokdchdras (customs of the people) and Deshdchéras (customs of the country) must be adhered to. No compromise! No whitewashing! No covering of corpses beneath flowers! Throw away such texts as:—aarf¢ ATA «0... “—“yet the customs,of the people have to be followed......... ** Nonsense! The result of this sort of compromise is that the grand truths are soon buried under heaps of rubbish, and the latter are eagerly held as real truths. Even the grand truths of the Gita, so boldly preached by Sri Krishna, received the gloss of compromise in the hands of future generations of disciples, and the result is that the grandest scripture of the world now contains many things which go to lead men astray.</p>
+<p>This attempt at compromise proceeds from arrant downright cowardice. Be bold! My children should be brave, above all. Not the least compromise on any account. Preach the highest truths broadcast. Do not fear of losing your respect, or of causing unhappy friction. Rest assured that if you serve truth in spite of temptatious to forsake it, you will attain a heavenly strength in the face of which men will quail to speak before you things which you do not believe to be true. People would be convinced of what you would say to them, if you can strictly serve truth for fourteen years continually, without swerving from it. Thus you will confer the greatest blessing on the masses. unshackle their bondages and uplift the whole nation.</p>
+<p>Mill</p>
+<p>ON BHAKTI-YOGA</p>
+<p>The dualist thinks you cannot. be moral unless you have a God with a rod in His hand, ready to punish you. How is that? Suppose a horse had to give us a lecture on morality, one of those very wretched cab-horses, who only moves with the whip, to which he has become accustomed; he begins to speak about human beings, and says that they must be very immoral. Why? ‘Because I know they are not whipped regularly.’"” The fear of the whip only makes one more immoral.</p>
+<p>You all say there is a God and that He is an Omnipresent Being. Close your eyes and think what He is. What do you find? Either you are thinking, in bringing the idea of Omnipresence in your mind, of the sea or the blue sky, or an expanse meadow, or such thing as you have seen in your life. If that is so, you do not mean anything by Omnipresent God; ‘it has no meaning at all to you. So with every other attribute of God. What idea have we of omnipotence or omniscience? We have none. Religion is is realising, and will call you a worshipper of God, when you have become able to realise the Idea. Before that it is the spelling of words and no more. It is this power of realisation that makes religion; no amount of doctrines or philosophies, or ethical books, that you may have stuffed into your brain, will matter much,—only what you are, and what you have realised,</p>
+<p>The personal God is the same Absolute looked at through the haze of May Maya. When we approach Him with the five senses, we can only see Him as the - personal God. The idea is that the Self cannot be objectified. How can the Knower know Itself? But It can cast a shadow, as it were, if that can be called objectification. So the highest form of that shadow, that attempt at obiectifying Itself, is the persqnal God. .The Self is the eternal subject, and we are struggling all the time to objectify that Self. An out of that struggle has come this phenomenal univers and what we call matter, and so on. But these are very weak attempts, and the highest objectification of the Self possible to us is the personal God. ‘This objectification i is an attempt to reveal our own nature. According to the Sankhya, Nature is showing all these experiences to the soul, and when it has got real experience it will know its own nature. According to the Advaita Vedantist, the soul is struggling to reveal itself. After long struggle, it finds that the subject must always remain the subject; and then begins non-attachment, and it becomes free.</p>
+<p>When a man has reached that perfect state, he is of the same nature as the personal God. ‘‘] and my Father are one.”” He knows that he is one with Brahman, the Absolute, and projects himself as the personal God does. He plays,—as even the mightiest of kings may sometimes play with dolls.</p>
+<p>Some imaginations help to break the bondage of the rest. The whole universe is imagination, but one set of imaginations will cure another set. Those that tell us that there is sin and sorrow and death in the world are terrible. But the other set,—thou art holy, there is God, there is no pain,—these are good, and help to break the bondage of the others. The highest imagination that can break all the links of the chain is that of the personal God.</p>
+<p>To go and say, “Lord, take care of this thing and give me that; Lord, give you my little prayer and you give me this thing of daily necessity; Lord, cure my headache and all that;’'"—these are not Bhakti. They are the lowest states of religion. They are the lowest form of Karma. If a man uses all his mental energy in seeking to satisfy his body and its wants, show me the difference between him and an animal. Bhakti is a-higher thing, higher than even desiring heaven. The idea of heaven is of a place of intensified enjoyment. How can that be God ?</p>
+<p>Only the fools rush after sense enjoyments. It is easy to live in thegenses. It is easier to run in the old groove, eating and drinking; but what these modern philosophers want to tell you is, to take these comfortable ideas and put the stamp of religion on them. Such a doctrine is dangerous. Death lies in the senses. Life on the plane of the Spirit is the only life, life on any other plane 1s mere death; the whole of this life can be only described as a gymnasium. We must go beyond it to enjoy real life.</p>
+<p>As long as ‘‘Touch-me-not-ism’’ is your creed and the kitchen-pot your deity, you cannot rise spiritually.</p>
+<p>All the petty differences between religion and religion are mere word-struggles, nonsense. Everyone thinks, “This is my original idea,’’ and wants to have things his own way. That is how struggles come.</p>
+<p>In criticising another, we always foolishly take one especially brilliant point as the whole of our life, and compare that with the dark ones in the life of another. Thus we make mistakes in judging individuals.</p>
+<p>Through fanaticism and_ bigotry a religion can be propagated very quickly, no doubt, but the preaching of that religion is firm-based on solid ground, which gives everyone liberty to his opinions, and thus uplifts him to a higher path, though this process is slow.</p>
+<p>First deluge the land (India) with spiritual ideas, then other ideas Will follow. The gift of spirituality and spiritual knowledge is the highest, for it saves from many and many a birth ; the next gift is secular knowledge as it opens the eyes of human beings towards that spiritual knowledge; the next is the saving of life, and the fourth is the gift of food.</p>
+<p>Even if the body goes in practising Sadhanas (austerities for realisation), let it go; what of that?</p>
+<p>Realisation will come in the fulness of time, by living constantly in the company of Sadhus.</p>
+<p>A time comes when one understands that to serve a man even by preparing a chhilam of tobacco is far greater than millions of meditation.</p>
+<p>He who can properly prepare a chhilam of tobacco can also properly meditate.</p>
+<p>Gods are nothing but highly developed dead men. We can get help from them.</p>
+<p>Anyone and everyone cannot be an Acharya (teacher of mankind), but many may become Mukta (liberated). The whole world seems like a dream to the liberated, but the Acharya has to take up his stand between the two states. He must have the knowledge that the world is true, or else why should he teach? Again, if he has not realised the world as a dream, then he is no better than an ordinary man, and what could he teach? The Guru has to bear the disciple’s burden of sin; and that is the reason why diseases and other ailments appear even in the body of powerful Acharyas. But if he be imperfect, they attack his mind also, and he falls. So it is a difficult thing to be an Ach&amp;rya.</p>
+<p>It is easier to become a Jivanmukta (free in this very life) than to be an Acharya. For the former knows the world as a dream and has no concern with it; but an Acharya knows it as a dream and yet has to remain in it and work. It is not possible for everyone to be an AchArya. He is an Acharya through whom the Divine Power acts. The body in which one becomes an Achfrya is very different from that of any other man. There is a science for keeping that body in a perfect state. His is the most delicate organism, very susceptible, bearing in him the feeling of intense joy and intense suffering. He is abnormal.</p>
+<p>In every sphere of life we find that it is the person within that triumphs, and that, personality is the secret of all success.</p>
+<p>Nowhere is seen such sublime unfoldment of feeling as in Bhagavan Sri Krishna Chaitanya, the Prophet of Nadia.</p>
+<p>Sri Ramakrishna is a force. You should not think that his doctrine is this or that. But he is a power, living even now in his disciples and working in the world. ] saw him growing in his ideas. He is still growing. Sri Ramakrishna was both a Jivanmukta and an Acharya.</p>
+<p>XIV</p>
+<p>ISHVARA AND BRAHMAN</p>
+<p>In reply to a question as to the exact position of Ishvara in Vedantic philosophy, the Swami Vivekananda, while in Europe, gave the following definition :—</p>
+<p>‘Ishvara is the sum-total of individuals, yet He is an Individual, as the human body is a unit, of which each cell is an individual. Samashti, or collected, equals God; Vyashti, or analysed, equals the Jiva. The existence of Ishvara, therefore, depends on that of Jiva, as the body on the cell, and vice versa. Thus, Jiva and Ishvara are co-existent beings; when one exists, the other must. Also, because, except on our earth, in all the higher spheres, the amount of good being vastly in excess of the amount of evil the sum-total (Ishvara) may be said to be all-good. Omnipotence and Omniscience are obvious qualities, and need no argument to prove, from the very fact of totality. Brahman is beyond both these, and is not a conditioned state; it is the only Unit not composed of many units; the principle which runs through all, from a cell to God, without which nothing can exist, and whatever is real is that principle, or Brahman. When! think I am Brahman, [ alone exist; so with others. Therefore, each one is the whole of that principle.”’</p>
+<p>a ON JNANA-YOGA &gt;&amp;</p>
+<p>All souls are playing, some consciously, some. unconsciously; religion _is—learning to play consciously.</p>
+<p>The same ‘law which holds good i in_our worldly life, also holds good i in our religious life and in the life of the cosmos. It is one, it is universal. It is not that religion is guided, by one law and the world by another. The flesh and_ the devil are but degrees of difference from God Himself.</p>
+<p>Theologians, philosophers and scientists in the West, are ransacking everything to get a proof that they live afterwards ! What a storm in a tea-cup! There are much higher, things to think of. What silly superstition. is this, that you_ever ‘die! It. requires no priests or spirits of ghosts to tell us that we shall not die. It is the most self-evident of all ‘truths. No man can imagine his own anni-</p>
+<p>Wherever there i is life, with it there is death. "Life j is the shadow of death, and death, the shadow of life. The line of, demarcatjon is too fine to_determine, too difficult to grasp, and most difficult to hold on to.</p>
+<p>‘I do not believe in eternal progress, that we are going on ever and ever in a straight line. It is too nonsensical to believe. There is no motion in a_ straight line. A straight line infinitely projected becomes a circle. The force sent out will complete the circle and return to its starting place. Le</p>
+<p>\: There is no progress in a straight line.” Every soul moves. in a_circle, as it were, and will have to &gt; complete it, and no soul can go. so low but that there will come a time - when it will have to go upwards. It may start straight down, but it has to take the ‘upward curve to complete the circuit. We are all projected from a common centre, which. is. God, “and will come back after completing the circuit, to the centre from which we started. I}</p>
+<p>Each soul is a circle. The centre is where the body is, and the activity is “js manifested there. You are omnipresent, though you have the consciousness of being concentrated i in only one point. That point has taken _up particles of of matter, and formed them into a machine to express itself. That through which’ it expresses itself is called the body. You are. everywhere. When one body ot machine fails you, the centre moves on and takes up other er particles of matter, finer or grosser, and works through _ them. Here i is man, and what is God? God i is a_circle, with circumference nowhere, and ‘centre everywhere. Every point i in ‘that circle is living, conscious,<sup id="fnref:p207-1"><a class="footnote-ref" href="#fn:p207-1">2</a></sup></p>
+<p>The soul is a circle whose circumference is nowhere (limitless), but whose centre is in some _body. Death is ppbcacme =) but a. change of centre. God _ is a circle whose circumference is, nowhere, — and whose. centre _is_ everywhere. When we can get out of the limited centre _ of body, we shall realise Gad, our true &gt; Self. : OS ESSE</p>
+<p>A A tremendous stream is flowing towards the ocean, carrying ying little bits of paper and straw_ hither and thither on it. They may “struggle to go back, but in the Jong run, they n must flow down to the ocean. So you and I and. ‘all Nature are like these little straws carried in mad currents towards that ocean of Life, Perfection and God. We may struggle to go back, or float against the current and play all sorts of pranks, but in the long run we must_ go ) ang join this great ocean Of Life and Bliss.</p>
+<p>Jnanam (knowledge) 3 is ‘‘creedlessness’’; but that does not mean that it despises creeds. It, ‘only. means _ that a stage above and beyond creeds has been gained. ‘The [nani ‘(true philosopher) strives to destroy nothing, but { _to help all. All rivers rol] their. waters into the sea a ind secome one. So all creeds should. Jead_to Jnanam and secome.ane. \~ Jnanam teaches that the world should be renounced, but not on that account abandoned. To live in ‘the world and be not of it, is the true test of renupciatign.</p>
+<p>] cannot see how it can be otherwise. than that all knowledge is stored up in us from the beginning. If you</p>
+<p>SMereenhden — weneetle and I are little waves in the ocean, then that ocean is the background.</p>
+<p>There is really no difference between matter, mind, and Spirit. They are only d different it phases of experiencing tt re eneeny ee the One. ‘This very world is seen by ‘the five e senges_as matter, by the very ‘wicked as. bell, by the ‘good « as heaven, and by the. perfect as God. es</p>
+<p>We cannot bring it to sense demonstration that nem e re mentone Brahman is the only real thing; but we can point out that this is the only conclusion that -one can come to. For instance, there must be this oneness in everything, even in common things. There i is the human generalisation, For example. We say that all the variety is created by name and form; yet, when we want to grasp and separate it, it is “nowhere. We can never see name _or form or causes. standing _ by themselves. So. this phenomenon_ is Maya#“something “which depends on the noumenal and apart from it has_ no existence. Take a wave in the ocean. That wave exists so long, as that quantity of water remains in a wave. form: but as soon as it t goes down and becomes_the ocean, the wave ceases to exist, But the whole mass of water does not depend so much on its farm. The ocean remains, while the wave form. becomes absolute zerac~</p>
+<p>The real is one. It is the mind which makes it appear as many. When we perceive the diversity, the unity has gone; ; and as soon as we perceive the unity, the diversity has vanished. Just as in everyday life, when you perceive the t unity, you do not perceive the diversity. At the beginning you start with unity. It is a. curious fact that a Chinaman will not know the difference in appearance between one American and another; and you will not know the difference between different Chinamen.,</p>
+<p>It can be shown that it is the mind which makes things knowable. It is only things which have certain peculiarities that bring themselves within the range of the known and knowable. That which has no qualities is unknowable. For instance, there is some external world, X, unknown and unknowable. When I look at it, it is X plus mind. When I want to know the world, my mind contributes three quarters of it. The internal world is Y plus mind, and the external world X plus mind. All differentiation in either the external or internal world is created by the mind, and that which exists is unknown and unknowable. It is beyond the range of knowledge, and that which is beyond the range of knowledge can have no differentiation. Therefore this X outside is the same as the Y inside, and therefore the real is one.</p>
+<p>God does not reason. Why. should you reason if you know? It is a sign of weakness that we have to go on crawling like worms, to get a few facts, and then the whole thing tumbles down again. The spirit is reflected in mind and in everything. It, is the light of the Spirit that makes the mind sentient. Everything is an expression of the Spirit ; the minds are so many mirrors. What you call love, fear, hatred, virtue, and vice, are all reflections of the Spirit. When the reflector is base, the reflection i _is bad.</p>
+<p>The Real Existence is without manifestation. We cannot conceive It, because we should have to conceive through the mind, which is itself a manifestation. Its glory is that It is inconceivable. We must remember that in life the lowest and highest vibrations of light we do not see, but they are the opposite poles of existence. There are certain things which we do not know now, but which we can know. It is through our ignorance that we do not know them. There are certain things which we can never know, because they are much higher than the highest vibrations of knowledge.. But we are the Eternal all the time, although we cannot know it. Knowledge will be impossible there. The very fact of the limitations of the conception is the basis for its existence. For instance, there is nothing so certain in me as my self ; and yet I can only conceive of it as a body and mind, as happy or unhappy, as a man or a woman. At the same time, try to conceive of it as it really is, and find that there is no other way of doing it but by dragging it down ; yet [ am sure of that reality. “‘No one, O beloved, loves the husband for the husband's sake, but because the Self is there. It is in and through the Self that she loves the husband. No one, O beloved, loves the wife for the wife’s sake, but in and through the Self.” And that Reality is the only thing we know, because in and through It we know everything else ; and yet we cannot conceive of It. How can we know the Knower? If we knew It, It would not be the Knower, but the known ; It would be objectified.</p>
+<p>The man of highest realisation exclaims, “] am the King of kings ; there is no king higher than |. I am the God of gods ; there is no God higher than I! I alone exist, One without a second.’ This monistic idea of Vedanta seems to many, of course, very terrible, but that is on account of superstition.</p>
+<p>We are the Self, eternally at rest, and at peace. We must not weep ; there is no weeping for the Soul. We in our imagination think that God is weeping on His throne, out of sympathy. Such a God would not be worth attaining. Why should God weep at all? To weep is a sign of weakness, of bondage.</p>
+<p>Seek the Highest, always the Highest, for in the Highest is eternal bliss. If am to hunt, I will hunt the lion. If I am to rob, will rob the treasury of the king. Seek the Highest.</p>
+<p>O, One that cannot be confined or described! One that can be perceived in our heart of hearts! One beyond all compare, beyond limit, unchangeable like the blue sky ! O, learn the All, holy one! Seek for nothing else !</p>
+<p>Where changes of Nature cannot reach, thought beyond all thought, Unchangeable, Immovable ; Whom all books declare, all sages worship ; O, holy one, seek for nothing else !</p>
+<p>Beyond compare, Infinite Oneness! No comparison is possible. Water above, water below, water on the right, water on the left ; no wave on that water, no ripple, all silence, all eternal bliss. Such will come to thy heart. Seek for nothing else !</p>
+<p>Why weepest thou, brother? There is neither death nor disease for thee. Why weepest thou, brother? There is neither misery nor misfortune for thee. Why weepest thou, brother? Neither change nor death was predicated of thee. Thou art Existence Absolute.</p>
+<p>I know what God is, I cannot speak Him to you. know not how God is, how can speak Him to you? But seest thou not, my brother, that thou art He, thou art He? Why go seeking God here and there? Seek not, and that is God. Be your own Self !</p>
+<p>Thou art our Father, our Mother, our dear Friend. Thou bearest the burden of the world. Help us to bear the burden of our lives. Thou art our Friend, our Lover, our Husband, Thou art ourselves !</p>
+<p>XVI</p>
+<p>WHAT IS THE CAUSE OF ILLUSION?</p>
+<p>The question—what is the cause of Maya (Illusion) ?— has been asked for the last three thousand years ; and the only answer is, when the world is able to formulate a logical question, we will answer it- The question is contradictory, Our position is that the Absolute has become this relative only apparently, that the Unconditioned has become the conditioned only in Maya. By the very admission of the Unconditioned, we admit that the Absolute cannot be acted upon by anything else. It is uncaused, which means that nothing outside Itself can act upon It. First of all, if It is unconditioned, It cannot have been acted upon by anything else. In the Unconditioned there cannot be time. space, or causation. That granted, your question will be **What caused that which cannot be caused by anything, to be changed into this?’ Your question is only possible in the conditioned. But you take it out of the conditioned, and want to ask-it in the Unconditioned. Only when the Unconditioned becomes conditioned, and space, time, and causation come in, can the question be asked. We can only say ignorance makes the illusion. The question is impossible. Nothing can have worked on the Absolute. There was no cause. Not that we do not know, or that we are ignorant; but It is above knowledge, and cannot be brought down to the plane of knowledge. We can use the words ‘I do not know” in two senses. In one way, they mean that we are lower than knowledge, and in the other way, that the thing is above knowledge. The X-rays have become known now. The very causes of these are disputed, but we are sure that we shall know them. Here we can s say we do not know about the X-rays. But about the Absolute we cannot know. In the case of the X-rays we do not know, although they are within the range of knowledge; only we do not know them yet. But, in the other case, It is so much beyond knowledge that It ceases to be a matter of knowing. ‘‘By what means can the Knower be known ?"’ You are always yourself and cannot objectify yourself. This was one of the arguments used by our philosophers to prove immortality. If I try to think I am lying dead, what have to imagine? That am standing and looking down at myself, at some dead body. So that I cannot objectify myself.</p>
+<p>XVII</p>
+<p>EVOLUTION*</p>
+<p>In the matter of the projection of Akasha and Prana into manifested form, and the return to fine state, there is<sup id="fnref:p213-1"><a class="footnote-ref" href="#fn:p213-1">3</a></sup> a good deal of similarity between Indian thought and modern science. The moderns have their evolution, and so have the Yogis. But I think that the Yogis’ explanation of evolution is the better one. ‘‘The change of one species into another is attained by the infilling of nature.’” The basic idea is that we are changing from one species to another, and that man is the highest species. Patanjali explains this “‘infilling of nature’’ by the simile of peasants irrigating fields. Our education and progression simply mean taking away the obstacles, and by its own nature the divinity will manifest itself. This does away with all the struggle for existence. The miserable experiences of life are simply in the way, and can be eliminated entirely. They are not necessary for evolution. Even if they did not exist, we should progress. It is in the very nature of things to manifest themselves. The momentum is not from outside, but comes from inside. Each soul is the sum-total of the universal experiences already coiled up there ; and of all these experiences, only those will come out which find suitable circumstances.</p>
+<p>So the external things can only give us the environments. These competitions and struggles and evils that we see are not the effect of the involution or the cause, but they are in the way. If they did not exist, still man would go on and evolve as God, because it is the very nature of that God to come out and manifest Himself. To my mind this seems very hopeful, instead of that horrible idea of competition. The more study history, the more find that idea to be wrong. Some say that if man did not fight with man, he would not progress. I also used to think so; but I find now that every war has thrown back human progress by fifty years instead of hurrying it forward. The day will come when men will study history from a different light, and find that competition is neither the cause nor the effect, simply a thing on the way, not necessary to evolution at all.</p>
+<p>The theory of Patanjali is the only theory I think a rational man can accept. How much evil the modern system causes! Every wicked man has a license to be wicked under it. I have seen in this country (America) physicists who say that all criminals ought to be exterminated, and that that is the only way in which criminality can be eliminated from society. These environments can hinder, but they are not necessary to progress. The most horrible thing about the way of competition is that one may conquer the environments, but that where one may conquer, thousands are crowded out. So it is evil at best. That cannot be good which helps only one and hinders the majority. Patanjali says that these struggles remain only through our ignorance, and are not necessary, and are not part of the evolution of man. It is just our impatience which creates them. We have not the patience to go and work our way out. For instance, there is a fire in a theatre, and only afew escape. ‘The rest in trying to rush out crush each other down. That crush was not necessary for the salvation of the building, nor of the two or three who escaped. If all had gone out slowly, not one would have been hurt. That is the case in life. The doors are open for us, and we can all get out without the competition and struggle; and yet we struggle. The struggle we create through our own ignorance, through impatie.ce; we are in too great a hurry. The highest manifestation of strength is to keep ourselves calm and on our own feet.</p>
+<p>XVIII</p>
+<p>BUDDHISM AND VEDANTA</p>
+<p>The Vedanta philosophy is the foundation of Buddhism and everything else in India ; but what we call the Advaita philosophy of the moder school has a great many conclusions of the Fhuddhists. Of course the Hindus will not admit that,—tlhat is, the orthodox Hindus, because to them the Buddhists fare heretics. But there is a conscious attempt to stretch out the whole doctrine to include the heretics also.</p>
+<p>The Vedanta has no quarrel with Buddhism. The idea of the Vedanta is to harmonise all. With the Northern Buddhists we have no quarrel at all. But the Burmese and Siamese and ell the Southern Buddhists say that there is a phenomenal world, and ask what right we have to create a noumenal w.drld behind this. The answer of the Vedanta is that this is a false statement. The Vedanta never contended that there is a noumenal and a phenomenal. There is one. Seen through the senses it is phenomenal, but it is really the noumenal all the time. The man who sees the rope does not see the snake. It is either the rope or the snake, but never the two. So the Buddhistic statement of our position, that we believe there are two worlds, is entirely false. They have the right to, say it is the phenomenal if they like, but no right to contend that other men have not the right to say it is the noumenal.</p>
+<p>Buddhism does not want to have anything except phenomena. In phenomena alone is desire. It is desire that is creating all this. Modern Vedantists do not hold this at all. We say there is something which has become the will. Will is a manufactured something, a compound, not a ‘simple.’ There cannot be any will without an external object. We see that the very position that will created this universe is impossible. How could it? Have you ever known will without external stimulus? Desire cannot arise without stimulus, or, in modern philosophic language, of nerve stimulus. Will is a sort of reaction otf the brain, what the Sankhya philosophers call Buddhi. This reaction must be preceded by action, and action presupposes an external universe. When there is no<sup id="fnref:p216-1"><a class="footnote-ref" href="#fn:p216-1">4</a></sup> Who creates the will? Willis co-existent with the universe. Will is one phenomenon caused by the same}impulse which created the universe. But philosophy must rot stop there. Will is entirely personal ; therefore we cemnot go with Schopenhauer at all. Will is a compound,-}/-a mixture of the internal and the external. Suppose a npan were born without any senses, he would have no will at all. Will requires something from outside, and the braijn will get some energy from inside; therefore will is a compound, as much a compound as the wall or anything else. We do not agree with the will-theory of these German philesophers at all. Will itself is phenomenal, and cannot be th¢ Absolute. It is one of the many projections. There is something which is not will, but is manifesting itself as will. That I can understand. But that will is manifesting itself as everything else, I do not understand, seeing that we cannot have any conception of will, as separate from the universe. When that something which is freedom becomes will, it is caused by time, space, and causation. Take Kant’s analysis. Will is within time, space, and causation. Then how canit be the Absolute? One cannot will without willing in time.</p>
+<p>If we can stop all thought, then we know that we are beyond thought. We come to this by negation. When every phenomenon has been negatived, whatever remains, that is It. That cannot be expressed, cannot be manifested, because the manifestation will be, again, will.</p>
+<p>XIX</p>
+<p>ON THE VEDANTA PHILOSOPHY</p>
+<p>The Vedantist says that a man neither is born nor dies nor goes to heaven, and that reincarnation is really a myth with regard to the soul. The example is given of a book being turned over. It is the book that evolves, not the man. Every soul is omnipresent, so where can it come or go? These births and deaths are changes in Nature which we are mistaking for changes in us.</p>
+<p>Reincarnation is the evolution of Nature and the manifestation of the God within.</p>
+<p>The Vedanta says that each life is built upon the past, and that when we can look back over the whole past we are free. The desire to be free will take the form of a religious, disposition from childhood. A few years will, as it were, make all truth clearto one. After leaving this life, and while waiting for the next, a man is still in the phenomenal.</p>
+<p>We would describe the soul in these words: This soul the sword cannot cut, nor the spear pierce; the fire cannot burn nor water melt it; indestructible, omnipresent is this soul. Therefore weep not for it.</p>
+<p>If it has been very bad, we believe that it will become good in the time to come. The fundamental principle is, that there is eternal freedom for every one. Every one must come to it. We have to struggle, impelled by our desire to be free. Every other desire but that to be free is illusive. Every good action, the Vedantist says, is a manifestation of that freedom.</p>
+<p>I do not believe that there will come a time when all the evil in the world will vanish. How could that be? This stream goes on. Masses of water go out at one end, but masses are coming in at the other end.</p>
+<p>The Vedanta says that you are pure and perfect, and that there is a state beyond good and evil, and that is your own nature. It is higher even than good. Good is only a lesser differentiation than evil.</p>
+<p>We have no theory of evil. We call it ignorance.</p>
+<p>So far as it goes, all dealing with other people, all ethics, is in the phenoménal world. As a most complete statement of truth, we would not think of applying such things as ignorance to God. Of Him we say that He is Existence, Knowledge, and Bliss Absolute. Every effort of thought and speech will make the Absolute phenomenal, and break Its character.</p>
+<p>There is one thing to be remembered: that the assertion—I am God—can not be made with regard to the sepge-world. If you say in the sense-world that you are</p>
+<p>B. what is to prevent your doing wrong? So the</p>
+<p>\: gation of your divinity applies only to the noumenal. let .am God, am beyond the tendencies of the senses, and will not do evil. Morality of course is not the goal of man, but the means through which this freedom is attafmed. The Vedanta says that Yoga is one way that makes. men realise this divinity. The Vedanta says this &amp; détte by the realisation of the freedom within, and that everything will give way to that. Morality and ethics will all range themselves in their proper places.</p>
+<p>All the criticism against the Advaita philosophy can be summed up in this :—that it does not conduce to sense enjoyments; and we are glad to admit that.</p>
+<p>The Vedanta system begins with tremendous pessimism, and ends with real optimism. We deny the sense optimism, but assert the real optimism of the Super-sensuous. That real happiness is not in the senses, but above the senses; and it is in every man. The sort of optimism which we see in the world is what will lead to ruin through the senses.</p>
+<p>__Abnegation has the greatest importance in our philosophy. Negation implies affirmation of the Real Self. The Vedanta is pessimistic so far as it negatives the world of the senses, but it is optimistic in its assertion of the real world.</p>
+<p>The Vedanta recognises the reasoning power of man a good deal, although it says there is something higher than intellect; but the road lies through intellect.</p>
+<p>We need reason to drive out all the old superstitions: and what remains is Vedantism. There is a beautiful Sanskrit poem in which the sage says to himself: Why weepest thou, my friend? There is no fear or death for thee. Why weepest thou&gt; There is no misery for thee, for thou art like the infinite blue sky, unchangeable in thy nature. Clouds of all colours come before it, play for a moment, and pass away: it is the same sky. Thou hast only to drive away the clouds.</p>
+<p>We have to open the gates and clear the way. The water will rush im and fill in by its own nature, because it is there already.</p>
+<p>Man is a good deal conscious, partly unconscious, and there is a possibility of getting beyond consciousness. It is only when we become men that we can go beyond all reason. The words higher or lower can be used only in the phenomenal world. To say them of the noumenal world is simply contradictory, because there is no differentiation there. Man-manifestation is the highest in the phenomenal world. The Vedantist says he is higher than the Devas. The gods will all have to die and will become men again, and in the man-body alone they will become perfect.</p>
+<p>It is true that we create a system, but have to admit that it is not perfect, because the reality must be beyond all systems. We are ready to compare it with other systems, and are rgady to show that this is the only rational system that can be; but it is not perfect, because reason is not perfect. It is, however, the only possible rational system that the human mind can conceive.</p>
+<p>It is true to a certain extent that a system must disseminate itself to be strong. No system has disseminated itself so much as the Vedanta. It is the personal contact that teaches even now. A mass of reading does not make men; those who were real men were made so by personal contact. It is true that there are very few of these real men, but they will increase. Yet you cannot believe that there will come a day when we shall all be philosophers. We do not believe that there will come a time when there will be all happiness and no unhappiness.</p>
+<p>Now and then we know a moment of supreme bliss, when we ask nothing, give nothing, know nothing but bliss. Then it passes, and we again see the panorama of the universe moving before us; and we know that it is but a mosaic work set upon God, who is the background of all things.</p>
+<p>The Vedanta teaches that Nirvana can be attained here and now, that we do not have to wait for death to reach it. Nirvana is the realisation of the Self; and after having once known that, if only for an instant, never again can one be deluded by the mirage of personality. Having eyes, we must see the apparent, but all the time we know what it is; we have found out its true nature. It is the screen that hides the Self, which is unchanging. The screen opens, and we find the Self behind it. All change is in the screen. In the saint the screen is thin, and the reality can almost shine through. In the sinner the screen is thick, and we are apt to lose sight of the truth that the Atman is there, as well as behind the saint’s screen. When the screen is wholly removed, we find it really never existed, —that we were the Atman and nothing else, even the screen is forgotten.</p>
+<p>The two phases of this distinction in life are,—first, that the man who knows the real Self, will not be affected by anything; secondly, that that man alone can do good to the world. That man alone will have seen the real motive of doing good to others, because there is only one. It cannot be called the egoistic, because that would be differentiation. It is the only selflessness. It is the perception of the universal, not of the individual. Every case of love and sympathy is an assertion of this universal. **Not I, but thou.’’ Help another because I am in him and he in me, is the philosophical way of putting it. The real Vedantist alone will give up his life for a fellow-man without any compunction, because he knows he will not die. As long as there is one insect left in the world, he is living ; as long as one mouth eats, he eats. So he goes on doing good to others, and is never hindered by the modern ideas of caring for the body. When aman reaches this point of abnegation, he goes beyond the moral struggle, beyond everything. He sees in the most learned priest, in the cow, in the dog, in the most miserable places, neither the learned man, nor the cow, nor the dog, nor the miserable place, but the same divinity manifesting itself in them all. He alone is the happy man; and the man who has acquired that sameness, has even in this life, conquered all existence. God is pure; therefore such a man is said to be living in God. Jesus says, ‘“‘Before Abraham was, I am.’’ That means that Jesus and others like him are free spirits ; and Jesus of Nazareth took human form, not by the compulsion of his past actions, but just to do good to mankind. It is not that when a man becomes free, he will stop and become a dead lump; but he will be more active than any other being, because every other being acts only under compulsion, he alone through freedom.</p>
+<p>If we are inseparable from God, have we no individuality? Oh, yes: that is God. Our individuality is God. This is not the individuality you have now; you are coming towards that. Individuality means what cannot be divided. How can you call this individuality? One hour you are thinking one way, and the next hour another way, and two hours after, another way. Individuality is that which changes not,—is beyond all things, changeless. It would be tremendously dangerous for this state to remain in eternity, because then the thief would always remain a thief, and the blackguard a blackguard. If a baby died, he would have to remain a baby. The real individuality is that which never changes, and will never change ; and that is the God within us.</p>
+<p>Vedantism is an expansive ocean on the surface of which a man-of-war could be near a catamaran. So in the Vedantic ocean a real Yogi can be by the side c£ an idolater or even an atheist. What is more, in the Vedantic ocean, the Hindu, Mahommedan, Christian or Parsi, are all one, all children of the Almighty God.</p>
+<p>THE LAW AND FREEDOM</p>
+<p>The struggle never had meaning for the man who is free. But for us it has a meaning, because it is name-andform that creates the world.</p>
+<p>We have a place for struggle in the Vedanta, but not for fear. All fears will vanish when you begin to assert your own nature. If you think that you are bound, bound you will remain. If you think you are free, free you will</p>
+<p>That sort of freedom which we can feel when we are yet in the phenomenal is a glimpse of the real, but not yet the real.</p>
+<p>I disagree with the idea that freedom is obedience to the laws of nature. I do not understand what it means. According to the history of human progress, it is disobedience to nature that has constituted that progress. It may be said that the conquest of lower laws w-s through the higher. But even there, the conquering mind was only trying to be free ; and as soon as it found that the struggle was also through law, it wanted to conquer that also. So the ideal was freedom in every case. The trees never disobey law. I never saw a cow steal. An oyster never told a lie. Yet they are not greater than man. This life is a tremendous assertion of freedom; and this obedience to law, carried far enough, would make us simply mattef, —either in society, or in politics, or religion. Too many laws are a sure sign of death. Wherever in any society there are too many laws, it is a sure sign that thrit society will soon die. If you study the characteristics of India, you will find that no nation possesses so many laws as the Hindus, and national death is the result. But the Hindus had one peculiar idea,—they never made any doctrines or dogmas in religion; and the latter has had the greatest growth. Eternal law cannot be freedom, because to say that the eternal is inside law, is to limit it.</p>
+<p>There is no purpose in view with God, because if there were some purpose, He would be nothing better than a man. Why should He need any purpose ? If He had any, He would be bound by it. There would be something besides Him which was greater. For instance, the carpetweaver makes a piece of carpet. The idea was outside of him, something greater. Now where is the idea to which God would adjust Himself? Just as the greatest emperors sometimes play with dolls, so He is playing with this nature; and what we call law is this. We can it law because we can only see little bits which run smoothly. All our ideas of law are within the little bit. It is nonsense to say that law is infinite, that throughout all time stones will fall. If all reason be based upon experience, who was there to see if stones fell five millions of years ago? So law is not constitutional in man. It is a scientific assertion as to man that where we begin, there we end. As a matter of fact, we get gradually outside of law, until we get out altogether, but with the added experience of a whole life. In God and freedom we began, and freedom and God will be the end. These laws are in the middle state through which we have to pass. Our Vedanta is the assertion of freedom always. The very idea of law will frighten the Vedantist; and eternal law is a very dreadful thing for him, because there would be no escape. If there is to be an eternal law binding him all the time, where is the difference between him and a blade of grass? We do not believe in that abstract idea of law.</p>
+<p>We say that it is freedom that we are to seek, and ‘that that freedom is God. It is the same happiness as in everything else; but when man seeks it in something which is finite, he gets only a spark of it. The thief when he steals gets the same happiness as the man who finds it in God; but the thief gets only a little spark, with a mass of misery. The real happiness is God. Love is God, freedom is God; and everything that is bondage is not God.</p>
+<p>Man has freedom already, but he will have to discover it. He has it, but every moment forgets it. That discovering, consciously or unconsciously, is the whole life of every one. But the difference between the sage and the ignorant man is, that one does it consciously, and the other unconsciously. Every one is struggling for freedom. —from the atom to the star. The ignorant man is satisfied if he can get freedom within a certain limit,—if he can get rid of the bondage of hunger, or of being thirsty. But the sage feels that there is a stronger bondage which has to be thrown off. He would not consider the freedom of the Red Indian as freedom at all.</p>
+<p>According to our philosophers, freedom is the goal. Knowledge cannot be the goal, bec because _knowledge is a compound. It is a compound of power r and 1 freedom, ‘and it Is freedom alone that is desirable. .. That is what men struggle after. Simply the ¢ possession of power would not be knowledge. For instance, a scientist can send an electric shock to a distance of a mile; but nature can send it to an unlimited distance. Why do we not build statues to Nature then? It is not law that we want, but ability to break law. We want to be outlaws. If you are bound by laws, you will be a lump of clay. Whether you are beyond law or not is not the question; but the thought that we are beyond law,—upon that is based the whole histoty of humanity. For instance, a man lives in a forest, and never has had any education or knowledge. He sees a stone falling down,—a natural phenomenon happening, —and he thinks it is freedom. He thinks it has a soul, and the central idea in that is freedom. But as soon as he knows that it must fall, he calls it nature,—dead, mechanical action. I may or may not go into the street. In that is my glory as a man. If I am sure that I must go there, give myself up and become a machine. Nature with its infinite power is only a machine; freedom alone constitutes sentient life. The Vedanta says that the idea of the man in the forest is the right one; his glimpse is right, but the explanation is wrong. He holds to this nature as freedom, and not as governed by law. Only after all this human experience we will come back to think the same, but in a more philosophical sense. For instance, I want to go out into the street. I get the impulse of my will, and then I stop; and the time that intervenes between the will and going into the street, [ am working uniformly. Uniformity of action is what we call law. This uniformity of my actions, I find, is broken into very short periods, and so do not call my actions under law. 1 work through freedom. I walk for five minutes; but before those five minutes of walking, which are uniform, there was the action of the will, which gave the impulse to walk. Therefore man says he is free, because all his actions can be cut up into small periods; and although there is sameness in the small periods, beyond the period there is not the same sameness. In this perception of non-uniformity is the idea of freedom. In nature we see only very large periods of uniformity; but the beginning and end must be free impulses. The impulse of freedom was given just at the beginning, and that has rolled on; but this, compared with our periods, is so much longer. We find by analysis on philosophic grounds, that we are not free. But there will remain this factor, this consciousness that am free. What we have to explain is, how that comes. We will find that we have these two impulsions in us. Our reason tells us that all our actions are caused, and at the same time, with every impulse we are asserting our freedom. The solution of the Vedanta is that there is freedom inside, —that the soul is really free,—but that that soul’s actions are percolating through body and mind, which are not free.</p>
+<p>As soon “as we react, we become slaves. A man blames me, and immediately react in the form of anger. A little vibration which he created made me a slave. So we have to demonstrate our freedom. They alone are the sages who see in the highest, most learned man, or the lowest animal, or the worst and most wicked of mankind, neither a man nor a sage, nor an animal, but the same God in all of them. Even in this Jife_they have conquered heaven, _and have taken a firm stand upon this equality. be a living God. “This is &gt; the goal towards which we are going; and every form of worship, every action of mankind, is a method of attaining to it. The man who wants money is striving for freedom,—to get rid of the bondage of poverty. Every action of man is worship, because the idea is to attain to freedom, and all action, directly or indirectly, tends to that. Only, those actions that deter are to be avoided. The whole universe is worshipping, consciously or unconsciously; only it does not know, that, while even it is cursing, it is in another form worshipping the same God it is cursing, because those who are cursing are also struggling for freedom. They never think that in reacting from a thing they are making themselves slaves to it. Jt ard to kick against the pricks. ' “Tf we could get rid of the belief in our limitations, it would be possible for us to do everything just now. It is only a question of time. Hf that is so, add power, and so diminish time. Remember the case of the professor who learned the secret of the development of marble, and who made marble in twelve years, while it took nature centuries. THE GOAL AND METHODS OF REALISATION</p>
+<p>The greatest misfortune to befall the world would be if all mankind were to recognise and accept but one religion, one universal form of worship, one standard of morality.. This would be the death-blow to all religious and spiritual progress. Instead of trying to hasten this disastrous event by inducing persons, through good or evil methods, to conform to our own highest ideal of truth, we ought rather to endeavour to remove all obstacles which prevent men from developing in accordance with their own highest ideals, and thus make their attempt vain to establish one universal religion.</p>
+<p>The ultimate goal of all mankind, the aim and end of all religions, is but one—re-union with God, or, what amounts to the same, with the divinity which is every man’s true nature. But while the aim is one, the method of attaining may vary with the different temperaments. of men.</p>
+<p>Both the goal and the methods employed for reaching it are called Yoga, a word derived from the same Sanskrit root as the English, yoke, meaning “‘to join,”” to join us to our reality, God. There are various such Yogas or methods of union—but the chief ones are—Karma- Yoga, Bhakti-Yoga, Raja-Yoga, and Jnana-Yoga.</p>
+<p>Every man must develop according to his own nature. As every science has its methods, so has every religion. The methods of attaining the end of religion are called Yoga by us, and the different forms of Yoga that we teach, are adapted to the different natures and temperaments of men. We classify them in the following way, under four heads :—</p>
+<p>(1) Karma-Yoga—The manner in which a man realises his own divinity through works and duty.</p>
+<p>(2) Bhakti-Yoga—The realisation of the divinity through devotion to, and love of, a personal God.</p>
+<p>(3) Raja-Yoga—tThe realisation of the divinity through the control of mind.</p>
+<p>(4) Jnana-Yoga—The realisation of a man’s own divinity through knowledge.</p>
+<p>These are all different roads leading to the same centre—God. Indeed, the varieties of religious belief are an advantage, since all faiths are good, so far as they encourage man to lead a religious life. The more sects there are, the more opportunities there are for making successful appeals to the divine instinct in all men.</p>
+<p>Speaking of the world-wide unity, before the Oak Beach Christian Unity, Swami Vivekananda said :—</p>
+<p>All religions are, at the bottom, alike. This is so, although the Christian Church, like the Pharisee in the parable, thanks God that it alone is right, and thinks that all other religions are wrong and in need of Christian light. Christianity must become tolerant before the world will be willing to unite with the Christian Church in a common charity. God has not left Himself without a witness in any heart, and men, especially men who follow Jesus Christ, should be willing to admit this. In fact, Jesus Christ was willing to admit every good man to the family of God. It is not the man who believes a certain something, but the man who does the will of the Father in heaven, who is right. On this basis—being right and doing right—the whole world can unite.</p>
+<p>DISCUSSION*</p>
+<p>Q.—I should like to know something about the present activity of philosophic thought in India. To what extent are these questions discussed ?</p>
+<p>A.—As have said, the majority of the Indian people are practically dualists, and the minority are monists. The main subject of discussion is Maya and Jiva. When</p>
+<p><em>Scan pages 175–229 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Complete_Works_of_the_Swami_Vivekananda:_Co.../nid=3075210">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p198-1">
+<p>Literally, ‘bee-like.” The system of begging one’s food piecemeal from several houses, so as not to tax the householder, as a bee: gathers honey from different flowers.&#160;<a class="footnote-backref" href="#fnref:p198-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p207-1">
+<p>active, and equally wor working. With our limited souls, only one Pe point is conscious, and that point moves. forward and&#160;<a class="footnote-backref" href="#fnref:p207-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p213-1">
+<p>Some of those which precede and those which follow are taken from the answers given by the Swami to questions at afternoon talks with Harvard students on March 22 and 24, 1896. There have also been added notes and selections from unpublished lectures and discourses.&#160;<a class="footnote-backref" href="#fnref:p213-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p216-1">
+<p>external universe, naturally there will be no will ; and yet, according to your theory, it is will that created the universe..&#160;<a class="footnote-backref" href="#fnref:p216-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="interviews.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. Interviews">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. Interviews
+</div>
+</div>
+</a>
+<a href="questions-and-answers.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. Questions and Answers">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. Questions and Answers
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

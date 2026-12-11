@@ -1,0 +1,580 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-3075210-text/questions-and-answers.html">
+<link rel="prev" href="notes-from-lectures-and-discourses.html">
+<link rel="next" href="conversations-and-dialogues.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. Questions and Answers - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-questions-and-answers" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. Questions and Answers
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Complete Works of the Swami Vivekananda (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-complete-works-of-the-swami-vivekananda.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Complete Works of the Swami Vivekananda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="epistlesfirst-series-original-translated.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Epistles—First Series (Original & Translated)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="interviews.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Interviews
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-from-lectures-and-discourses.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Notes from Lectures and Discourses
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. Questions and Answers
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="questions-and-answers.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. Questions and Answers
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-questions-and-answers" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Questions and Answers
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="conversations-and-dialogues.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Conversations and Dialogues
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sayings-and-utterances.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Sayings and Utterances
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="writingsprose-and-poems.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Writings—Prose, and Poems
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translation-of-writingsprose-and-poems.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Translation of Writings—Prose and Poems
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+Errata
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-questions-and-answers" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Questions and Answers
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-questions-and-answers">Chapter 4: Questions and Answers<a class="headerlink" href="#chapter-4-questions-and-answers" title="Permanent link">&para;</a></h1>
+<h2 id="41-questions-and-answers">4.1 Questions and Answers<a class="headerlink" href="#41-questions-and-answers" title="Permanent link">&para;</a></h2>
+<p>I came to this country, found that the labourers were informed of the present condition of politics; but when I asked them—what is religion, and what are the doctrines of this and that particular sect, they said: ‘“We do not know; we go to church.”’ In India if I go to a peasant and ask him, *‘Who governs you?” he says, “‘] do not know; I pay my taxes."” But if ask him what is his religion, he says, “‘] am a dualist,’” and is ready to give you the details about Maya and Jiva. He cannot read or write, but he has learned all this from the monks, and is very fond of discussing it. After the day’s work, the peasants sit under a tree and discuss these questions.</p>
+<p>Q.—What does orthodoxy mean with the Hindus?</p>
+<p>A.—In modern times it simply means obeying certain caste laws as to eating, drinking, and marriage. After that the Hindu can believe in any system he likes. There was never an organised church in India; so there was never a body of men to formulate doctrines of orthodoxy. In a general way, we say that those who believe in the Vedas are orthodox; but in real*ty we find that many of<sup id="fnref:p230-1"><a class="footnote-ref" href="#fn:p230-1">1</a></sup> the dualistic sects believe more in the Puranas than in the Vedas alone.</p>
+<p>Q.—What influence had your Hindu philosophy on the Stoic philosophy of the Greeks?</p>
+<p>A.—lIt is very probable that it had some influence on it through the Alexandrians. There is some suspicion of Pythagoras’ being influenced by the Sankhya thought. Any way, we think the Sankhya philosophy is the first attempt to harmonise the philosophy of the Vedas through reason. We find Kapila mentioned even in the Vedas,— afd oafae vad aaag i—He who (supports through knowledge) the first-born sage, Kapila.”</p>
+<p>Q.—What is the antagonism of this thought with Western science ? -</p>
+<p>A.—No antagonism at all. We are in harmony with it. Our theory of evolution and of Akasha and Prana is exactly what your modern philosophies have. Your belief in evolution is among our Yogis and in the Sankhya philosophy. For instance, Patanjali speaks of one species being changed into another by the infilling of nature,— “‘sraacaicara: yaargaq ; only he differs from you in the explanation. His explanation of this evolution is spiritual. He says that just as when a farmer wants to water his field from the canals that pass near, he has only to lift up his gate, “fafraanttaa uadtti acwieq aa: afanaq’ ,— so each man is the Infinite already, only these bars and bolts and different circumstances shut him in, but as soon as they are removed, he rushes out and expresses himself. In the animal, the man was held in abeyance; but as soon as good circumstances came, he was manifested as man. And again, as soon as fitting circumstances came, the God in man manifested Itself. So we have very little to quarrel with in the new theories. For instance, the theory of the Sankhya as to perception is very little different from modern physiology.</p>
+<p>Q.—But your method is different?</p>
+<p>A.—Yes. We claim that concentrating the powers of the mind is the only way to knowledge. In external science, concentration of mind is—putting it on something external; and in internal science, it is—drawing towards one’s self. We call this concentration of mind, Yoga.</p>
+<p>Q.—In the state of concentration does the truth of these principles become evident?</p>
+<p>A.—The Yogis claim a good deal. They claim that by concentration of the mind every truth in the universe becomes evident to the mind, both external and internal truth.</p>
+<p>Q.—What does the Advaitist think of cosmology &gt;</p>
+<p>A.—The Advaitist would say that all this cosmology and everything else are only in Maya, in the phenomenal world. In truth they do not exist. But as long as we are baund, we have to see these visions. Within these visions things come in a certain regular order. Beyond them there is no law and order, but freedom.</p>
+<p>Q.—Is the Advaita antagonistic to Dualism ?</p>
+<p>A.—The Upanishads not being in a systematised form, it was easy for philosophers to take up texts where they liked to form a system. Therefore the Upanishads had always to be taken, else there would be no basis. Yet we find all the different schools of thought in the Upanishads. Our solution is that the Advaita is not antagonistic to the dualistic. We say the latter is only one of three steps. Religion always takes three steps. The first is dualism. Then man gets to a higher state, partial non-dualism. And at last he finds he is one with the universe. Therefore the three do not contradict, but fulfil.</p>
+<p>Q.—Why does Maya, or ignorance, exist ?</p>
+<p>A.—Why,—cannot be asked beyond the limit of causation. It can only be asked within Maya. We say we will answer the question when it is logically formulated. Before that we have no right to answer.</p>
+<p>Q.—Does the personal God belong to Maya?</p>
+<p>A.—Yes; but the personal God is the same Absolute seen through Maya. That Absolute under the control of nature is what is called the human soul; and that which is controlling nature is Ishvara or the personal God. If a man starts from here to see the sun, he will see at first a little sun; but as he proceeds he will see it bigger and bigger, until he reaches the real one. At each stage of his progress he was seeing apparently a different sun; yet we are sure it was the same sun he was seeing. So all these things are but visions of the Absolute, and as such they are true. Not one is a false vision, but we can only say they were lower stages.</p>
+<p>Q.—What is the special process by which one will come to know the Absolute ?</p>
+<p>A.—We say there are two processes. One is the positive, and the other, the negative. The positive is that through which the whole universe is going,—that of love. If this circle of love is increased indefinitely, we reach the one universal love. The other is the “‘Neti,”’ ‘‘Neti,’"— ‘not this,’ “‘not this,"’"—stopping every wave in the mind which tries to draw it out; and at last the mind dies, as it were, and the Real discloses Itself. We call that Samadhi, or super-consciousness.</p>
+<p>Q.—That would be, then, merging the subject in the object ! ..</p>
+<p>A.—Merging the object in the subject, not merging the subject in the object. Really this world dies and remain. I am the only one that remains.</p>
+<p>Q.—Some of our philosophers in Germany have thought that the whole doctrine of Bhakti (Love for the Divine) in India was very likely the result of Occidental influence.</p>
+<p>A.—I do not take any stock in that,—the assumption was ephemeral. The Bhakti of India is not like the Western Bhakti. The central idea of ours is that there is no thought of fear. It is always; love God. There is no worship through fear, but always through love, from beginning to end. In the second place, the assumption is quite unnecessary. Bhakti is spoken of in the oldest of the Upanishads, which is much older than the Christian Bible. The germs of Bhakti are even in the Samhita (the Vedic hymns). The word Bhakti is not a Western word. It was suggested by the word Shraddhé.</p>
+<p>Q.—What is the Indian idea of the Christian faith?</p>
+<p>A.—That it is very good. The Vedanta will take in every one. We have a peculiar idea in India. Suppose Thad achild. should not teach him any religion; I should teach him breathings,—the practice of concentrating the mind, and just one line of prayer,—not prayer in your sense, but simply something like this, “‘] meditate on Him who is the Creator of this universe: may He enlighten my mind !"’ That way he would be educated, and then go about hearing different philosophers and teachers. He would select one who he thought would suit him best; and this man would become his Guru or teacher, and he would become a Shishya or disciple. He would say to that man “This form of philosophy which you preach is the best; so teach me.” Our fundamental idea is that your doctrine cannot be mine, or mine yours. Each one must have his own way. My daughter may have one method and my son another, and I, again, another. So each one has an Ishtam or chosen way, and we keep it to ourselves. It is between me and my teacher, because we do not want to create a fight. It will not help any one to tell it to others, because each one will have to find his own way. So only general philosophy and general methods can be taught universally. For instance, giving a ludicrous example, it may help me to stand on one leg. It would be ludicrous to you if I said every one must do that, but it may suit me. It is quite possible for me to be a dualist, and for my wife to be a monist, and so on. One of my’ sons may worship Christ or Buddha or Mahommed, so long as he obeys the caste laws. That is his own Ishtam.</p>
+<p>Q.—Do all Hindus believe in caste?</p>
+<p>A.—They are forced to. They may not believe, but they have to obey.</p>
+<p>Q.—Are these exercises in breathing and concentration universally practised &gt;</p>
+<p>A,.—Yes; only some practise only a little, just to satisfy the requirements of their religion. The temples in India are not like the churches here. They may all vanish to-morrow, and will not be missed. A temple is built by a man who wants to go to heaven, or to get a son, or something of that sort. So he builds a large temple, and employs a few priests to hold services there. I need not go there at all, because all my worship is in the home. In every house is a special room set apart, which is called the chapel. The first duty of the child, after his initiation, is to take a bath, and then to worship; and his worship consists of this breathing and meditating, and repeating of a certain name. And another thing is to hold the body straight. We believe that the mind has every power over the body to keep it healthy. After one has done this, then another comes and takes his seat, and each one does it in silence. Sometimes there are three or four i. the same room, but each one may have a different method. This worship is repeated at least twice a day.</p>
+<p>Q.—This state of oneness that you speak of, is it an ideal or something actually attained ?</p>
+<p>A.—We say it is within actuality ; we say we realise that state. If it were only in talk, it would be nothing. The Vedas teach three things: this Self is first to be heard, then to be reasoned, and then to be meditated upon. When a man first hears it, he must reason on it, so that he does not believe it ignorantly, but knowingly; and after reasoning what he is, he must meditate upon it, and then realise it. And that is religion. Belief is no part of religion. We say religion is a super-conscious state.</p>
+<p>Q.—If you ever reach that state of super-consciousness, can you ever tell about it ?</p>
+<p>A.—No; but we know it by its fruits. An idiot, when he goes to sleep, comes out of sleep an idiot, or even worse. But another man goes into the state of meditation, and when he comes out he is a philosopher, a sage, a great man. That shows the difference between these two states.</p>
+<p>Q.—I should like to ask, in continuation of Professor</p>
+<p>‘s question, whether you know of any people who have made any study of the principles of self-hypnotism, which they undoubtedly practised to a great extent in ancient India, and what has been recently stated and practised in that thing? Of course you do not have it so much in modern India.</p>
+<p>A.—What you call hypnotism in the West is only a part of the real thing. The Hindus call it self-hypnotization. ‘They say you are hypnotized already, and that you should get out of it and de-hypnotize yourself. “‘There the sun cannot illume, nor the moon, nor the stars; the flash of lightning cannot illume that; what to speak of this mortal fire! That shining, everything else shines.” That is not hypnotization, but de-hypnotization. We say that every other religion that tt preaches these t things as real, is practising a form of hypnotism. It is the Advaitist alon that “does not care to be hypnotized. His is the system that more or less understands that hypnotism ¢ with every form of dualism. But the Advaitist sayaway even the Vedas, throw away even the pers throw away even the universe, throw away ev’ body and mind, and let nothing remain, ir rid of hypnotism perfectly. ‘From where back with speech, being unable to re Bliss of Brahman, no more is fear.” 7 tion. “‘] have neither vice nor virtue, nor misery, nor happiness ; s le care neither for the Vedas no nor r sacrifices, nor ceremonies; ‘lam neither food, nor eating, nor eater, - for I am Existence Absolute, Knowledge Absolute, Bliss Absolute; I am. He, I am He.’ We know all about hypnotism. We have a ‘psychology which the West is just beginning to know, but not yet adequately, I am_ sorry to say.</p>
+<p>Q.—What do you call the astral body &gt;</p>
+<p>A.—The astral body is what we call the Linga Sharira. When this body dies, how can it come to take another body? Force cannot remain without matter. So a little part of the fine matter remains, through which the internal organs make another body,—for each one is making his own body; it is the mind that makes the body. If become a sage, my brain gets changed into a sage’s brain; and the Yogis say that even in this life a Yogi can change his body into a god-body.</p>
+<p>The Yogis show many wonderful things. One ounce of practice is worth a thousand pounds of theory. So have no right to say that because I have not seen this or that thing done, it is false. Their books say that with practice you can get all sorts of results that are most wonderful. Small results can be obtained in a short time by regular practice ; so that one may know that there is no humbug about it, no charlatanism. And these Yogis explain the very wonderful things mentioned in all scrip- ‘es, in a scientific way. The question is, how these</p>
+<p>‘ds of miracles entered into every nation. The man ys that they are all false, and need no explanation, ional. You have no right to deny them until you</p>
+<p>‘hem false. You must prove that they are withdation, and only then have you the right to.</p>
+<p>deny them. But you have not done that.</p>
+<p>d, the Yogis say they are not miracles, they can do them even to-day. Many wonderful things are done in India to-day. But none of them are done by miracles. There are many books on the subject. Again, if nothing else has been done in that line except a scientific approach towards psychology, that credit must be given to the Yogis.</p>
+<p>Q.—Can you say in the concrete what the manifestations are, which the Yogi can show?</p>
+<p>A.—The Yogi wants no faith or belief in his science but that which is given to any other science, just enough gentlemanly faith to come and make the experiment. The ideal of the Yogi is tremendous. I have seen the lower things that can be done by the power of the mind, and therefore have no right to disbelieve that the highest things can be done. The ideal of the Yogi is eternal peace and love through omniscience and omnipotence. I know a Yogi who was bitten by a cobra, and who fell down on the ground. In the evening he revived again, and when asked what happened, he said: ‘A messenger came from my Beloved.’ All hatred and anger and jealousy have been burned out of this man. Nothing can make him react ; he is infinite love all the time, and he is omnipotent in his power of love. That is the real Yogi. And this manifesting different things is accidental, on the way. That is not what he wants to attain. The Yogi says, every man is a slave except the Yogi. He is a slave to food, to air, to his wife, to his children, to a dollar, slave to a nation, slave to name and fame, and to a thousand things in this world. The man who is not controlled by any one of these bondages is alone a real man, areal Yogi. ‘“They have conquered relative existence in this life who are firmfixed in the sameness. God is pure and the same to all. Therefore such are said to be living in God."</p>
+<p>Q.—Do the Yogis attach any importance to caste?</p>
+<p>A.—No; caste is only the training school for undeveloped minds.</p>
+<p>Q.—Is there no connection between this idea of super-consciousness and the heat of India?</p>
+<p>A .—I do not think so; because all this philosophy was thought out fifteen thousand feet above the level of the sea, among the Himalayas, in an almost Arctic temperature.</p>
+<p>Q.—Is it practicable to attain success in a cold climate ?</p>
+<p>A.—It is practicable, and the only thing that is practicable in this world. We say you are a bom Vedantist, each one of you. You are declaring your oneness with everything each moment you live. Every time that your heart goes out towards the world, you are a true Vedantist, only you do not know it. You are moral without knowing why; and the Vedanta is the philosophy which analysed and taught man to be moral consciously. It is the essence of all religions. ° Q.—Should you say that there is an unsocial principle in our Western people, which makes us so pluralistic, and that Eastern people are more sympathetic than we are?</p>
+<p>A.—I think the Western people are more cruel, and the Eastern people have more mercy towards all beings. But that is simply because your civilisation is very much more recent. It takes time to make a thing come under the influence of mercy. You have a great deal of power, and the power of control of the mind has especially been very little practised. It will take time to make you gentle and good. This feeling tingles in every drop of blood in India. If I go to the villages to teach the people politics, they will not understand; but if I go to teach them Vedanta, they will say: “Now, Swami, you are all right.” That Vairagyam, ‘‘non-attachment,’’ is everywhere in India, even to-day. We are very much degenerated now: but kings will give up their thrones and go about the country without anything.</p>
+<p>In some places ‘the common village-girl with her spinning-wheel says: ‘‘Do not talk to me of dualism; my spinning-wheel says “Soham, Soham,’ ‘] am He, am He.’ "’ Go and talk to these people, and ask them why it is that they speak so and yet kneel before that stone. They will say that with you religion means dogma, but with them realisation. ‘‘] will be a Vedantist,’” one of them will say, ‘‘only when all this has vanished, and I have seen the reality. Until then there is no difference between me and the ignorant. So I am using these stones, and am going to temples, and so on, to come to realisation. I] have heard, but I want to see and realise.” ‘*Different methods of speech, different manners of explaining the methods of the scriptures,—these are only for the enjoyment of the learned, not for freedom."’ (Sankara) It is realisation which leads us to that freedom.</p>
+<p>Q.—lIs this spiritual freedom among the people consistent with attention to caste?</p>
+<p>A.—Certainly not. They say there should be no caste. Even those who are in caste say it is not a very perfect institution. But they say, when you find us another and a better one, we will give it up. They say, what will you give us instead? Where is there not caste? In your nation you are struggling all the time to make a caste. As soon as a man gets a bag of dollars, he says, ‘] am one of the Four Hundred."’ We alone have succeeded in making a permanent caste. Other nations are struggling and do not succeed. We have superstitions and evils enough. Would taking the superstitions and evils from your country mend matters? It is owing to caste that three hundred millions of people can find a piece of bread to eat yet. It is an imperfect institution, no doubt. But if it had not been for caste, you would have had no Sanskrit books to study. This caste made walls, around which all sorts of invasions rolled and surged, but found it impossible to break through. That necessity has not gone yet, so caste remains. The caste we have now is not that of seven hundred years ago. Every blow has riveted it. Do you realise that India is the only country that never went outside of itself to conquer? The great emperor Asoka insisted that none of his descendants should go to conquer. If people want to send us teachers, let them help, but not injure. Why should all these people come to conquer the Hindus? Did they do any injury to any nation? What little good they could do, they did for the world. They taught it science, philosophy, religion, and civilised the savage hordes of the earth. And this is the return,—only murder and tyranny, and calling them heathen rascals. Look at the books written on! India by Western people, and at the stories of many travellers who go there; in retaliation for what injuries are these hurled at them?</p>
+<p>Q.—What is the Vedantic idea of civilisation?</p>
+<p>A.—You are philosophers, and you do not think that a bag of gold makes the difference between man and man. What is the value of all these machines and sciences? They have only one result: they spread knowledge. You have not solved the problem of want, but only made it keener. Machines do not solve the poverty question;. they simply make men struggle the more. Competition gets keener. What value has Nature in itself? Why do you go and build a monument to a man who sends electricity through a wire? Does not Nature do that millions of times over? Is not everything already existing in Nature? What is the value of your getting it? It is already there. The only value is that it makes this development. This universe is simply a gymnasium in which the soul is taking exercise; and after these exercises we become gods. So the value of everything is to be decided by how far it is a manifestation of God. Civilisation is the manifestation of that divinity in man.</p>
+<p>Q.—Have the Buddhists any caste laws?</p>
+<p>A.—The Buddhists never had much caste, and there are very few Buddhists in India. Buddha was a social reformer. Yet in Buddhistic countries I find that there have been strong attempts to manufacture caste, only they have failed. ‘The Buddhists’ caste is practically nothing, but they take pride in it in their own minds.</p>
+<p>Buddha was one of the SannyAsins of the Vedanta. He started a new sect, just as others are started even to-day. The ideas which now are called Buddhism were not his. They were much more ancient. He was a great man who gave the ideas power. The unique element in Buddhism was its social element. Brahmanas and Kshatriyas have always been our teachers, and most of the Upanishads were written by Kshatriyas, while the ritualistic portions ‘of the Vedas came from the Brahmanas. Most of our great teachers throughout India have been Kshatriyas, and were always universal in their teachings; whilst the Brahmana prophets with two exceptions were very exclusive. Rama, Krishna, and Buddha,—worshipped as Incarnations of God,—were Kshatriyas.</p>
+<p>Q.—Are sects, ceremonies and scriptures helps to realisation ?</p>
+<p>A.—When a man realises, he gives up everything. The various sects and ceremonies and books, so far as they are the means of arriving at that point, are all right. But when they fail in that, we must change them. ““The knowing one must not despise the condition of the ignorant, nor should the knowing one destroy the faith of the ignorant in their own particular method, but by proper action lead them, and show them the path to come to where he stands.”"</p>
+<p>Q.—How does the Vedanta explain individuality and ethics ?</p>
+<p>A.—This real individual is the Absolute; this personalisation is through Maya. It is only apparent; in reality it is always the Absolute. In reality there is one, but in Maya it is appearing as many. In Maya there is this variation. Yet even in this Maya there is always the tendency to get back to the One, as expressed in all ethics and all morality of every nation, because it is the constitutional necessity of the soul. It is finding its oneness; and this struggle to find this oneness is what we call ethics and morality. Therefore we must always practise them.</p>
+<p>Q.—lIs not the greater part of ethics taken up with the relation between individuals ?</p>
+<p>A.—That is all it is. The Absolute does not come within Maya.</p>
+<p>Q.—You say the individual is the Absolute, and was going to ask you whether the individual has knowledge.</p>
+<p>A.—The state of manifestation is individuality, and the light in that state is what we call knowledge. To use, therefore, this term knowledge for the light of the Absolute is not precise, as the Absolute state transcends relative knowledge.</p>
+<p>Q.—Does it include it?</p>
+<p>A.—yYes; in this sense. Just as a piece of gold can be changed into all sorts of coins, so with this. The state can be broken up into all sorts of knowledge. It is the state of super-consciousness, and includes both consciousness and unconsciousness. The man who attains that state has all that we call knowledge. When he wants to realise that consciousness of knowledge, he has to go a step lower. Knowledge is a lower state; it is only in Maya that we can have knowledge. (At the Twentieth Century Club of Boston, U. S. A.)</p>
+<p>Q.—Did Vedanta exert any influence over Mahommedanism ? ‘</p>
+<p>A.—This Vedantic spirit of religious liberality has very much affected Mahommedanism. Mahommedanism in India is quite a different thing from that in any other country. It is only when Mahommedans come from other countries and preach to their co-religionists in India about living with men who are not of their faith, that a Mahommedan mob is aroused and fights.</p>
+<p>Q.—Does Vedanta recognise caste ?</p>
+<p>A.—The caste system is opposed to the religion of the Vedanta. Caste is a social custom, and all our great preachers have tried to break it down. From Buddhism downwards, every sect has preached against caste, and every time it has only riveted the chains. Caste is simply the outgrowth of the political institutions of India; it is an hereditary trade guild. Trade competition with Europe has broken caste more than any teaching.</p>
+<p>Q.—What is the peculiarity of the Vedas?</p>
+<p>A.—One peculiarity of the Vedas is, that they are the only Scriptures that again and again declare that you must go beyond them. The Vedas say, that they were written just for the child mind; and when you have grown, you must go beyond them.</p>
+<p>Q.—Do you hold the individual soul to be eternally real &gt;</p>
+<p>A .—The individual soul consists of a man’s thoughts, and they are changing every moment. Therefore, it cannot be eternally real. It is real only in the phenomenal. The individual soul consists of memory and thought; how can that be real?</p>
+<p>Q.—Why did Buddhism as a religion decline in India?</p>
+<p>A.—Buddhism did not really decline in India; it was only a gigantic social movement. Before Buddha, great numbers of animals were killed for sacrifice and other reasons; and people drank wine and ate meat in large quantities. Since Buddha’s teaching, drunkenness has almost disappeared and the killing of animals has almost gone.. (At the Brooklyn Ethical Society, Brooklyn, U. S. A.)</p>
+<p>Q.—How can you reconcile your optimistic views with the existence of evil, with the universal prevalence of sorrow and pain?</p>
+<p>A.—I can n only answer the question if the existence of evil be first proved; “but this the Vedantic religion does not admit. Eternal pain unmixed with pleasure would be a positive evil; but temporal pain and sorrow, if they have contributed an element of tenderness and nobility tending towards eternal bliss, are not evils: on the contrary, they may be supreme good. We cannot assert that anything is evil until we have traced its sequence into the realm of eternity.</p>
+<p>Devil worship is not a part of the Hindu religion. The human race is in process of development; all have not reached the same altitude. Therefore some are nobler and purer in their earthly lives than others. Every one has an opportunity within the limits of the sphere of his present development of making himself better. We cannot unmake ourselves; we cannot destroy or impair the vital force within us, but we have the freedom to give it different directions.</p>
+<p>Q.—Is not the reality of cosmic matter simply the imagining of our own minds ?</p>
+<p>A.—In my opinion the external world is certainly an entity, and has an existence outside of our mental conceptions. All creation is moving onwards and upwards, obedient to the great law of spirit evolution, which }s different from the evolution of matter. The latter is symbolical of, but does not explain the process of, the former. We are not individuals now, in our present earthly environment. We will not have reached individuality, until we have ascended to the higher state, when the divine<sup id="fnref:p245-1"><a class="footnote-ref" href="#fn:p245-1">2</a></sup></p>
+<p>Q.—What is your explanation of the problem that had been presented to Christ, as to whether it was the infant itself, or its parents, that had sinned that it was born blind ?</p>
+<p>A.—While the question of sin does not enter into the: problem, I am convinced that the blindness was due to some act on the part of the spirit of the child in a previous incarnation. In my opinion such problems are only explicable on the hypothesis of a prior earthly existence.</p>
+<p>Q.—Do our spirits pass at death into a state of happiness &gt;?</p>
+<p>A.—Death is only a change of condition: time and space are in you, you are not in time and space. It is enough to know, that as we make our lives purer and nobler, either in the seen or the unseen world, the nearer we approach God, who is the centre of all spiritual beauty and eternal joy.</p>
+<p>Q.—What is the Hindu theory of the transmigration of souls?</p>
+<p>A.—It is on the same basis as the theory of conservation is to the scientist. This theory was first produced by a philosopher of my country. They did not Lelieve in a Creation. A Creation implies producing something out of nothing. That is impossible. There was no beginning of Creation as there was no beginning of time. God and Creation are as two lines without end, without beginning, and parallel. Our theory of Creation is—‘‘It is, it was, and is to be.’’ All punishment is but reaction. People of the West should learn one thing from India and that is, toleration. All the religions are good, since the essentials are the same. ~</p>
+<p>Q.—Why are the women of India not much elevated &gt;</p>
+<p>A.—lIt is in a great degree owing to the barbarous invaders through different ages; it is partly due to the people of India themselves.</p>
+<p>When it was pointed out to Swamiji in America that Hinduism is not a proselytising religion, he replied :—</p>
+<p>“| have a message to the West as Buddha had a message to the East.”*</p>
+<p>Q.—Do you intend to introduce the practices and rituals of the Hindu religion into this country (America)?</p>
+<p>A.—I am preaching simply philosophy.</p>
+<p>Q.—Do you not think if the fear of future hell-fire were taken from man, there would be no controlling him?</p>
+<p>A.—No! On the contrary, think he is made far better through love and hope than through fear.</p>
+<p>(Selections from the Math Diary)</p>
+<p>Q.—Whom can we call! a Guru?</p>
+<p>A .—He who can tell your past and future, is your Guru.</p>
+<p>Q.—How can one have Bhakti?</p>
+<p>A.—There is Bhakti within you, only a veil of lustand-wealth covers it, and as soon as that is removed Bhakti will manifest by itself.</p>
+<p>Q.—What is the true meaning of the assertion that we should depend on ourselves ?</p>
+<p>A.—Here self means the eternal Self. But even dependence on the non-eternal self may lead gradually to the right goal, as the individual self is really the Eternal Self under delusion.</p>
+<p>Q.—If unity is the only reality, how could duality which is perceived by all every moment, have arisen?</p>
+<p>A .—Perception is never dual, it is only the representation of perception that involves duality. If perception were dual, the known could have existed independently of the knower, and vice versa.</p>
+<p>Q.—How is harmonious development of character to be best effected ?</p>
+<p>A.—By association with persons whose character has been so developed.</p>
+<p>Q.—What should be our attitude.to the Vedas?</p>
+<p>A.—The Vedas, i.e., only those portions of them which agree with reason, are to be accepted as the only authority. Other Sh&amp;stras, such as the Puranas &amp;c., are only to be accepted so far as they do not go against the Vedas. All the religious thoughts that have come subsequent to the Vedas, in the world, in whatever part of it, have been derived from the Vedas.</p>
+<p>Q.—Is the division of time into four Yugas, astronomical, or arbitrary calculations &gt;</p>
+<p>A.—There is no mention of such divisions in the Vedas. They are arbitrary assumptions of Pauranika times.</p>
+<p>Q.—Is the relation between concepts and words necessary and immutable, or accidental and conventional ?</p>
+<p>A.—The point is exceedingly debatable. It seems that there is a necessary relation, but not absolutely 50, as appears from the diversity of language. There may be some subtle relation which we are not yet able to detect.</p>
+<p>Q.—What should be the principle to be followed in working within India?</p>
+<p>A,.—First of all, men should be taught to be practical - and physically strong. A dozen of such lions will conquer the world, and not millions of sheep can do so. Secondly, men should not be taught to imitate a personal ideal, however great.</p>
+<p>Then Swamiji went on to speak of the corruptions of some of the Hindu symbols. He distinguished between the path of knowledge and the path of devotion. The former belonged properly to the Aryas, and therefore was so strict in the selection of Adhikéris (qualified aspirants), and the latter coming from the South or non-Aryan sources made no such distinction.</p>
+<p>Q.—What part will the Ramakrishna Mission take ir the regenerating work of India?</p>
+<p>A.—From this Math will go out men of character whc will deluge the world with spirituality. This will be followed by revivals in other lines. Thus Brahmanas, Kshatriyas and Vaishyas will be produced. The Sudra caste will exist no longer; their work being done by machinery. The present want of India is the Kshatriya force.</p>
+<p>Q.—lIs retrograde reincarnation from the human stage possible ?</p>
+<p>A.—Yes. Reincarnation depends on Karma. If a man accumulates Karma akin to the beastly nature, he will be drawn thereto.</p>
+<p>In one of the question-classes (1898) Swamiji traced Image-worship to Buddhistic sources. First, there was the Chaitya; second, the Stupa; and then came the temple of Buddha. Along with it arose the temples of the Hindu deities.</p>
+<p>Q.—Does the Kundalini really exist in the physical body ?</p>
+<p>A’‘—Sri Ramakrishna used to say that the so-called lotuses of the Yogi do not really exist in the human body, but that they are created within oneself by Yoga powers.</p>
+<p>Q.—Can a man attain Mukti by Image-worship?</p>
+<p>A.—Image-worship cannot directly give Mukti; it may be an indirect cause, a help on the way. Image-worship should not be condemned, for, with many, it prepares the mind for the realisation of the Advaita which alone makes man perfect.</p>
+<p>Q.—What should be our hightest ideal of character ?</p>
+<p>A.—Renunciation.</p>
+<p>Q.—How did Buddhism leave the legacy of corruption in India?</p>
+<p>A.—The Bauddhas tried to make everyone in India a monk or a nun. We cannot expect that from everyone. This led to gradual relaxation among monks and nuns. It was also caused by their imitating Thibetan and other barbarous customs in the name of religion... They went to preach in those places and assimilated their corruptions, and then introduced them into India.</p>
+<p>Q.—Is Maya without beginning and end?</p>
+<p>A.—Maya is eternal both-ways, taken universally, as genus; but it is non-eternal individually.</p>
+<p>Q.—Brahman and Maya cannot be cognised simultaneously. How could the absolute reality of either be proved as arising out of the one or the other?</p>
+<p>A.—lIt could be proved only by realisation. When one realises Brahman, for him Maya exists no longer, just as once the identity of the rope is found out, the illusion of the serpent comes no more.</p>
+<p>Q.—What is Maya?</p>
+<p>A.—There is only one thing, call it by any namematter, or spirit. It is difficult or rather impossible to think the one independent of the other. This is Maya or ignorance.</p>
+<p>Q.—What is Mukti (liberation)?</p>
+<p>A.—Mukti means entire freedom,—freedom from the bondages of good and evil. A golden chain is as much a chain as an iron one. Sri Ramakrishna used to say, that to pick out one thorn which has stuck into the foot, another thorn is requisitioned, and when the thorn is taken out, both are thrown away. So the bad tendencies are to be counteracted by the good ones, but after that, the good tendencies have also to be conquered.</p>
+<p>Q.—Can salvation (Mukti) be obtained without the grace of God?</p>
+<p>A.—Salvation has nothing to do with God. Freedom already is.</p>
+<p>Q.—What is the proof of the self in us not being the product of the body, &amp;c. ?</p>
+<p>A.—The ‘‘ego”’ like its correlative, ‘‘non-ego,”’ is the product of the body, mind, &amp;c. The only proof of the existence of the real Self is realisation.</p>
+<p>Q.—Who is a true Jnanin, and who is a true Bhakta ?</p>
+<p>vV—P</p>
+<p>A.—The true Jnanin is he who has the deepest love within his heart, and at the same time is a practical seer of Advaita in his outward relations. And the true Bhakta (Lover) is he who realising his own soul as identified with the universal Soul, and thus possessed of the true Jnana within, feels for and loves everyone. Of Jnana and Bhakti, he who advocates one and denounces the other, cannot be either a Jnanin or ‘a Bhakta, but he is a thief and a cheat.</p>
+<p>Q.—Why should a man serve Ishvara ?</p>
+<p>A.—If you once admit that there is such a thing as Ishvara (God), you have numberless occasions to serve Him. Service of the Lord means, according to all the scriptural authorities, remembrance (Smarana). If you believe in the existence of God, you will be reminded of Him at every step of your life.</p>
+<p>Q.—Is Mayavada different from. Advaitavada ?</p>
+<p>A.—No. They are identical. There is absolutely no other explanation of Advaitavada except Mayavada.</p>
+<p>Q.—How is it possible for God who is infinite, to be limited in the form of a man (as an Avatara)?</p>
+<p>A.—It is true that God is infinite, but not in the sense in which you comprehend it. You have confounded your idea of infinity with the materialistic idea of vastness. When you say that God cannot take the form of a man, you understand that a very very large substance or form (as if material in nature), cannot be compressed into a very very small compass. God's infinitude refers to the unlimitedness of a purely spiritual entity, and as such, does not suffer in the least by expressing itself in a human form.</p>
+<p>Q.—Some say, *‘First of all become a Siddha (one who has realised the Truth), and then you have the right to Karma, or work for others,’ while others say, that one should work for others even from the beginning;—how can both these views be reconciled ?</p>
+<p>A.—You are confusing one thing with the other. Karma means either service to humanity, or preaching. In real preaching, no doubt, none has the right except the Siddha Purusha, i.e., one who has realised the Truth. But to service every one has the right, and not only so, but every one is under obligation to serve others, so long as he is accepting service from others.</p>
+<p><em>Scan pages 230–252 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Complete_Works_of_the_Swami_Vivekananda:_Co.../nid=3075210">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p230-1">
+<p>*This discussion followed the lecture on the Vedanta Philosophy delivered by the Swami at the Graduate Philosophical Society of Harvard University, U. S. A., March 25, 1896. (See Vol. 1, p. 360, 2nd Ed.)&#160;<a class="footnote-backref" href="#fnref:p230-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p245-1">
+<p>spirit within us will have a perfect medium for the expression of its attributes.&#160;<a class="footnote-backref" href="#fnref:p245-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="notes-from-lectures-and-discourses.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. Notes from Lectures and Discourses">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. Notes from Lectures and Discourses
+</div>
+</div>
+</a>
+<a href="conversations-and-dialogues.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. Conversations and Dialogues">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. Conversations and Dialogues
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
