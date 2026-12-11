@@ -1,0 +1,731 @@
+
+<!doctype html>
+<html lang="ta" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-dli-rmrl-007674-text/chapter-2.html">
+<link rel="prev" href="chapter.html">
+<link rel="next" href="chapter-3.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>சாற்றுக்கவிகள் - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+சாற்றுக்கவிகள்
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">ஆண் பெண் இரேகைசாஸ்திரம் (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ஆண் பெண் இரேகைசாஸ்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+சாற்றுக்கவிகள்
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+சாற்றுக்கவிகள்
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+சாற்றுக்கவிகள்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. இரேகை சாஸ்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. இராமதேவர் சோதிடம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. பெண்பால் ஆரூடலட்சணம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+சில்லரைக் கோர்வை
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+சாற்றுக்கவிகள்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">சாற்றுக்கவிகள்<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">சாற்றுக்கவிகள்<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>சீர்கொண்டபாடலுரை இராமதேவர்செப்புஞ்</p>
+<p>செந்தமிழ்முக் தாற்றப்பத்தும் ஜெயங்கொளும்உரோமரிஷி இரு நாற்றப்பத்துமுச்</p>
+<p>சேரவைக் தூற்றிருபதும் நேர்கொண்டவாணி விலாசமெனுமச்சு தனில்</p>
+<p>நீணிலத் தோர்மதிக்க நீட்டினைபுகழவுங் காட்டினை றன்கீர்த்தி</p>
+<p>நிறுவினை புவியின்மாதோ.</p>
+<p>ம-ா-ா-ஸ்ரீ காஞ்சீபுரம் மணியம்</p>
+<p>சண்முகமுதலியாரவர்களால் பாடியது</p>
+<p>அறுசீர்க்கழி நெடிலாசிரிய விருத்தம் போருமித்தரையில் மானிடர்க்குஆதாரப்</p>
+<p>பொருளென் ருய்க்து சீராருங்கணி தநால் யாவையுமேவொறுங்குற்றுச்</p>
+<p>சிந்தா தாக்கி போரும்சித்தர்களில் ராமதேவனெ னுங்குறவ</p>
+<p>னெளிதிற் றந்த ஆராருஞ்சோ திடத்தை அச்சிட்டீர் தான அமுக வள்ளலெனும்</p>
+<p>அருளு ளோனே.</p>
+<p>யாழ்ப்பாணம் உபாத்தியாயர் ம-ரா-ரா-ஸ்ரீ,</p>
+<p>மணிமர்தா வயித்திய இராமசாமிநாயுடு அவர்களால் பாடியது</p>
+<p>அறுசீர்க்கழி நெடிலாசிரியச் சந்தவிருத்தம் மனங்கொண்டான் சித்தர்கனால் யாவையுமே</p>
+<p>மதியிட் டாய்க்து தனங்கொண்டான் பதியின்மிசை விதி தாலேத்</p>
+<p>தனமெம் மோரை இனங்கொண்டான் பெழில்கொண்டான் யெண்டிசையும்</p>
+<p>புகழத் தக்க களங்கொண்டா றைமுகத் தோன்றலெனக்</p>
+<p>கதித்து ளோனே.</p>
+<p>போகை சாஸ்திர அட்டவணே பெயர்</p>
+<p>பக்கம் பெயர்</p>
+<p>பக்கம் அஷ்டவர்க்கபலன்</p>
+<p>காப்பு அன்னக்களே</p>
+<p>116</p>
+<p>காப்பு ஆரும்பாவகம்</p>
+<p>கொகசரீரம் ஆருவது இராமதேவர்</p>
+<p>காகஙில-11 சோதிடம்-310</p>
+<p>கிரகலக்கின ஜா தகம்-12</p>
+<p>கிரகராசி நட்பாட்சியுச்சம் 7 இராசிகிரகாட்சத்திரக்குறி</p>
+<p>பகைநீசம்-12 இராசிசரீரம்</p>
+<p>சுரகபலாபலன்</p>
+<p>167 இராமதேவர்சோ தட அஷ் டவர்க்கம்</p>
+<p>(கு(ரஅஷடவர்க்கபலன் இரண்டாம்பாவககுடும்பம்</p>
+<p>கும்பம்</p>
+<p>குடும்பாதிபலன் உரோமரிஷி அருளிச்செய்</p>
+<p>குளிகாதிகள்சாரம்</p>
+<p>156 த சோதிட சிந்தாமணி</p>
+<p>112 விளக்கம் பாடல்-210</p>
+<p>கேசரியோகம்</p>
+<p>139</p>
+<p>Gan எட்டாம்பாவகம்</p>
+<p>44 கோத்திரப் பாலென்று எட்டாவது ஆண்பாலா</p>
+<p>சொல்லா தவைகள் சமு ரூட லட்சணம்-91</p>
+<p>தாய பாலாம் ஏழாம்பாவகம்</p>
+<p>சக்கரம் அமைக்கும்வகை ஏழாவது பெண்பாலாரூட</p>
+<p>சந்தான் அஷ்டவர்க்கபலன் லட்சணம-101</p>
+<p>சனி அஷ்டவர்க்கபலன்</p>
+<p>சாதாஉபயம்</p>
+<p>144 ஐந்தாம்பாவகம்</p>
+<p>சயனராகுபலன்</p>
+<p>160 ஒன்பதாம்பாவகம்</p>
+<p>சிங்கம் கடகம்</p>
+<p>சுக்கான் அஷ்டவர்க்கபலன் கன்னி</p>
+<p>சுலோகம்</p>
+<p>137 கக்காபுதசாரம் கள த் தி பியாகம்</p>
+<p>112</p>
+<p>பக்கம் பெயர்</p>
+<p>பக்கம் பையா சூரியன் அஷ்டவர்க்கபலன்</p>
+<p>15 பத்தாம்பாவகம்</p>
+<p>பதனோம்பாவகம் செவ்வாய் அஷ்டவர்க்கபலன்</p>
+<p>பனிரெண்டாம்பாவகம்</p>
+<p>பயித்தியம்</p>
+<p>116</p>
+<p>பர்வதயோகம்</p>
+<p>&lt;math display="inline"&gt;138 த ஹாசு</p>
+<p>183 தனலாபபலன்</p>
+<p>LIT</p>
+<p>185</p>
+<p>பாரிசா தமென்கிற சோ தன கஷ்டும்</p>
+<p>தட தால்</p>
+<p>பாலாரிட்டம்</p>
+<p>119 தா துமூலஜீவன்</p>
+<p>144</p>
+<p>பு தன் அஷ்டவர்க்கபலன் துலாம்</p>
+<p>புத்திரயோகம்</p>
+<p>137</p>
+<p>158 துமாதகிரகசாரம்</p>
+<p>பூசைசெய்யும்விப்ரம்</p>
+<p>பூர்வயோகம் சைக்குபுக்கொஜா ககம்</p>
+<p>114</p>
+<p>123</p>
+<p>பூர்வபலன்</p>
+<p>164 நட்சத்திரக்குறி நக்கதேவர் தேவர்களுக்</p>
+<p>மகரம் கு உபதேகித்த நவக்கி</p>
+<p>118</p>
+<p>மாணயோகம் ாக பூஜையொதாம்</p>
+<p>DII</p>
+<p>மாளயோகம் கட்பாட்சி யுச்சம் நீசம் ப</p>
+<p>&lt;math display="inline"&gt;130 கையறியும்படியானசக்</p>
+<p>மிதுனம் கரம்<sup id="fnref:p8-1"><a class="footnote-ref" href="#fn:p8-1">1</a></sup><sup id="fnref:p8-2"><a class="footnote-ref" href="#fn:p8-2">2</a></sup></p>
+<p>ராசி கிரக நட்சத்திரக் குறி</p>
+<p>Wisige Kefer</p>
+<p>இப்பூமியின்கண் ணுள்ள மானிடர்களுடைய அவயவங்</p>
+<p>களுக்குரிய இராசிகளும், கவக்கிரகங்களும், திதி</p>
+<p>களும், நட்சத்திரங்களும் கூறப்படுகின்றன.</p>
+<p>மீனம்</p>
+<p>மேஷம் ரிஷபம்</p>
+<p>மி துன</p>
+<p>இன்றை</p>
+<p>கும்பம்</p>
+<p>கடகம</p>
+<p>உருவம்</p>
+<p>சிங்கம்</p>
+<p>மகரம்</p>
+<p>கிழக்கு</p>
+<p>வி(ருச்சி</p>
+<p>கன்னி</p>
+<p>துலாம்</p>
+<p>த னுசு æΓυ</p>
+<p>கிரகசரீரம்</p>
+<p>தலே-செவ்வாயாகும், முகம்-சுக்கிரனுகும்,</p>
+<p>கணடம்-பு தனுகும தோள்-சக்திரனுகம், மார்பு-சுரியனுகம், வய ற-குருவாகும், துடை- சனியாகும், இராகு கேது-கணேக்காலாகும்.</p>
+<p>இராசுசரீரம்</p>
+<p>மேஷம்- தலே, ரிஷபம்-வாய், மிதனம்-தோள், கடகம்-மார்பு, சிங் கம்-முலே, கன்னி-வயற, தலாம்-முதுகு, விருச்சிகம்-அறை, தனுக- துடை, மகாம்-கணுக்கால், விழி இவைசெண்டுமாகும். கும்பம்-புற வடி, மீனம்-உள்ளடி, இப்படி இராசிகிலயிற் பிணிகளென் அம் வந்த கோட்களால் “இராமதேவர்” அருள்பெற்றப் பேசவேண்டும்.</p>
+<p>நட்சத்திர அங்கக்குறி</p>
+<p>கார்த்திகை-தலே, உரோகணி-நெற்றி, மிருகசீரிஷம்-புருவம், வாதிரை-கண், புனர்பூசம்-முகம், பூசம்-மேலுதடு, ஆயிலியம்-கீழ மகம்-மோவாய், பூரம்-வலக்கை, உத்தாம் - இடக்கை, அஸ்தம் விால், சித்திரை-கழுத்து, சுவாதி-மார்பு, விசாகம்-முலே, அனுஷம்- வயற, கேட்டை-இடை, மூலம்-முதாகு, பூராடம்-அறை, உத்திரா டம்-பீஜம், தருவோணம்-ஆண்குறி, அவிட்டம்-குதம், சதையம்- வலதுதுடை, பூரட்டாதி-இடதுதுடை, உத்திரட்டாதி-முழந்தாள், இபேவதி-கணேக்கால், அசுவனி-புரவடி, பாணி-உள்ளங்கால். இந்த ஸ்தானத்தில் நல்வினே தீவினே காகநிலேகண்டு சொல்லவேண்டும்.</p>
+<p>நந்ததேவர் தேவர்களுக்கு உபதேசித்த</p>
+<p>நவக்கிரக பூஜை எந்திரம்</p>
+<p>இவ்வேந்திரத்தில்</p>
+<p>கவக்கிரகம் அடைக்கவேண்டும்</p>
+<p>പെബ</p>
+<p>-6001</p>
+<p>கிழக்கு</p>
+<p>தென்கிழக்கு</p>
+<p>வடகிழக்கு</p>
+<p>புதநிலே</p>
+<p>சந்திரநில</p>
+<p>சுக்காநில<sup id="fnref:p10-1"><a class="footnote-ref" href="#fn:p10-1">3</a></sup></p>
+<p>பூர்வம் தக்கனுடைய வேள்வியை அடுத்த தேவர்களுக்கு கிடை த்த இடுக்கண் சகியாது கை‰ையச் சூழ்ந்த அமாளாக் கண்ணுற்ற நந்தீசுரபகவானே வினவுங்கால் வரைந்த இந்த நவக்கிரக பூசையை அன்ருேக்கு உபதேசித்தருளி இவ்வாறு சிலநாள் பூசிப்பீராகில் சீக்கிரம் தம்தம் இடுக்கந்தீர்ந்து சுகமடைவீரெனத் திருவாய்பலர்க். தருளினவாம். அதுபோல் இப்பூமியின்கண்ணுள்ள மானிடர் ஒவ் வொருவருக்கும் எந்தக்கிரகம் வேதை செய்கின்றனவோ அந்தக் கிரகத்துக்குரிய வாரந்தோறும் பூசித்துவரில் மேவியாகூலந் தீர்ந்து ஆனந்த மடைவாரென்பது திண்ணமென்று “இராமதேவர்” திருவாய் மலர்ந்தருளிய வாக்கியம்.</p>
+<p>மேற்கண்டிருக்கும் எந்திரங்களில் நவநாயகர்கள் பொருந்த யிருக்கும் வரைகளின் புறம்பாயுள்ள அக்ஷாங்களே அந்தந்தத் திக்கு களுக்கு உயிரெழுத்தென்று மத்தியில் நிறுத்துவீராகவும். ஒவ்வொரு வரையின்கண் ணுள்ள கிரகங்களுக்கு வலமிடமாகவிருக்கும் அக்ஷாங் களே கொகத்தின் மெய்யெழுத்தெனப் பதிக்கவும்.</p>
+<p>பூசை செய்யும் விவரம்</p>
+<p>கிழக்கு இந்திர திசையி லிருக்கும் சுக்கிர னுக்கு ஆபா ணம்-வயிரம், பூ - வெண்தாமரை, சமித்து - அத்தி, குங்கிலயில் வெண்ணே சேர்ந்த சாதத்துடன் இனிப்பாகிய பதார்த்தமும் மொச் சக்கொட்டை சேர்ந்த பலகாரமமுமாக வெள்ளிக்கிழமையில் படைத்து தாபதீபங் கொடுத்து தியானித்துச் சாப்பிட வேதனதாது. சுக்கிரன் பாதுகாப்பான்.</p>
+<p>தென்கிழக்கு அக்கினிமூலேயில் இருக்கும் சந்தி எனுக்கு ஆபாணம்-முத்து, பூ-வெள்ளல்லி, முருங்கை-சமித்து, தித்திப்புச் சேர்ந்த பதார்த்தம் அரிசிமாவின் பலகாரம் விளாவிலயில் தயிர்சேர்ந்த சாதம்படைத்து தூபதீபங்கொடுத்து சந்திான மனதில் தியானித்து திங்கட்கிழமைதோறும் பூசித்துவர நன்மையைத் தருவான்.</p>
+<p>தெற்கு எமன் றிசையிலிருக்கும் செவ்வாயி னுக்கு ஆப ாணம்-பவளம், பூ-செண்பகம், கருங்காலி-சமித்து, கடம்பயிலேபில் வெண்ணேயுடன் சேர்ந்த சாதம் துவர்ப்பு உள்ள பதார்த்தம் துவனை யில் செய்த பதார்த்தத்துடன் படைத்து செவ்வாய்க்கிழமையில் இடி னித்துவர கொடுமைதராது காப்பான்.</p>
+<p>தென்மேற்கு நிருதிமூலேயில் இருக்கும் இராகுவிற்கு</p>
+<p>611 ஆபாணம்-கோமேதகம், பூ-மந்தாரை, சமித்து-அறகு, இதுகளுடன் தாழமிலேயில் சுத்த அன்னமும் புளிப்புசேர்ந்த பதார்த்தமும் உளுந்து சேர்ந்த பலகாரத்துடன் எந்தவாரமானபோதினும் 7½-நாழிகைக்கு மேல் படைத்து தூபதீபங்கொடுத்து தியானித்துசாப்பிட தொந்தனை தராது இரட்சிப்பான்.</p>
+<p>மேற்கு வருணதிசையி லிருக்கும் சனிக்கு ஆபாணம்- ரீலம், பூ-கருங்குவீள, சமித்து-வன்னி, இதுகள்டன் சனிக்கிழமை யில் ஆலயிலேயில் மாம்பழத்துடன் சாதமும் சிகப்புசேர்ந்த பதார்த் தம் எள்ளுசேர்ந்த பலகாரத்துடன் படைத்து தூபதீபங் கொடுத்து தியானித்து சாப்பிட இமிசைதராது இரட்சிப்பான்.</p>
+<p>ன வடமேற்கு வாயுவு மூலேயிலிருக்கும் கேதுவுக்கு ஆபா ணம் - வைடூரியம், பூ - செவ்வல்லி, சமித்து-தர்ப்பை, இதுகளுடன் தாழமிலயில் சுத்த அன்னம் படைத்து புளிப்புசேர்ந்த பதார்த்தமும் கொள்ளுசேர்ந்த பலகாரமும் சமர்ப்பித்து எந்தவாரமானபோதினும் 7 த- நாழிகைக்கு மேற்பட்டு தாபதீபங் கொடுத்து தியானித்து சாப்பிட தன்தேவதை தடுத்து பாதுகாப்பான்.</p>
+<p>வடக்கு குபோதிசையிலிருக்கும் குருவிற்கு ஆபாணம்- புஷ்பராகம், பூ-முல்லே, சமித்து-அரசு, இதுகளுடன் அரசனிலேயில் வெள்ளே சாதமும் தித்திப்பு பதார்த்தமும் கட‰சேர்ந்த பலகாரமும் வியாழக்கிழமையில் படைத்துத் தியானித்து தூபதீபங் கொடுத்துச் சாப்பிட ஆக்கிருஷணஞ் செய்யாது காத்துவருவான்.</p>
+<p>வடகிழக்கு ஈசான்னியத்திலிருக்கும் புதனுக்கு ஆபா</p>
+<p>6001 ணம்-பச்சை, பூ-வெண்காந்தம், சமித்து-நாயுருவி, வேப்பிலயில் சர்க் கரையுடன் சாதமும் உப்புமாவுடன் பச்சைப்பயற் பலகாரத்துடன் புதன்கிழமைதினம் படைத்து தியானித்து தூபதீபங்கொடுத்து சாப்பிட தன் வலிமையைச் செய்யாது காப்பாற்றுவான்.</p>
+<p>மத்தியஸ்தானத்திலிருக்கும் சூரியனுக்கு ஆபாணம்- மாணிக்கம், சமித்து-எருக்கு, கடுகுசேர்ந்த சோறும் காரஞ்சேர்ந்த துவட்டல், புஷ்பம்-செந்தாமரை, கோதுமைச்சேர்ந்த பலகாரத்துடன் ஞாயிற்றக்கிழமையில் தாபதீபங்கொடுத்து சூரியதெரிசனஞ் செய்து சாப்பிட தனது குரூரத்தைக்காட்டானென்பது ஆசிரியர் வ.க்கிய ior Jio.</p>
+<p>1 வி</p>
+<p>1-2-4-7-8-9-10-11</p>
+<p>மதி</p>
+<p>3-6-10-11</p>
+<p>(क्तुंगीшंज</p>
+<p>1-3-4-7-8-9-10-11</p>
+<p>குசன்</p>
+<p>புதன்</p>
+<p>பரல்</p>
+<p>3-5-6-9-10-11-13</p>
+<p>48-க்(ச</p>
+<p>5-6-9-11</p>
+<p>குரு</p>
+<p>விபரம்)</p>
+<p>6-7-11</p>
+<p>புகா</p>
+<p>சனி</p>
+<p>1-2-4-7-8-9-10-11</p>
+<p>லக்கினம்</p>
+<p>3-4-6-10-11-12</p>
+<p>ரவி</p>
+<p>3-6-7-8-10-11</p>
+<p>மதி</p>
+<p>1-3-6-7-10-11</p>
+<p>(சந்திரன் குசன்</p>
+<p>2-3-5-6-9-10-11</p>
+<p>புதன்</p>
+<p>பரல்</p>
+<p>1-3-4-5-7-8-10-11</p>
+<p>49-i(5)</p>
+<p>1-4-7-8-10-11-12</p>
+<p>விபாம்)</p>
+<p>3-4-5-7-9-10-11</p>
+<p>புகா</p>
+<p>சனி</p>
+<p>3-5-6-11</p>
+<p>3-9-10-11</p>
+<p>லக்கினம்</p>
+<p>3-5-8-10-11</p>
+<p>ரவி</p>
+<p>3-6-11</p>
+<p>மதி</p>
+<p>குசன்</p>
+<p>1-2-4-7-8-10-11</p>
+<p>(செவ்வா</p>
+<p>3-5-6-12</p>
+<p>புதன்</p>
+<p>பால்</p>
+<p>6-10-11-12</p>
+<p>39-á(5)</p>
+<p>குரு</p>
+<p>6-9-11-12</p>
+<p>புகர்</p>
+<p>விபரம்)</p>
+<p>1-4-7-8-9-10-11</p>
+<p>சனி</p>
+<p>லக்கினம்</p>
+<p>1-3-6-10-11</p>
+<p>5-6-9-11-12</p>
+<p>ரவி</p>
+<p>மத 2-4-6-8-10-11</p>
+<p>குசன் 1-2-4-7-8-9-10-11</p>
+<p>(புதன்</p>
+<p>புதன்</p>
+<p>1-3-5-6-9-10-11-12</p>
+<p>பரல்</p>
+<p>6-8-10-12</p>
+<p>54-க்(க</p>
+<p>E C B</p>
+<p>1-2-3-4-5-8-9-11</p>
+<p>விபாம்)</p>
+<p>புகா</p>
+<p>சனி</p>
+<p>1-2-4-7-8-9-10-11</p>
+<p>1-2-4-6-8-10-11</p>
+<p>லக்கினம்</p>
+<p>1-2-3-4-7-8-9-10-11</p>
+<p>ாவி</p>
+<p>மத 2-5-7-9-11</p>
+<p>குசன்</p>
+<p>1-2-4-7-8-10-11 (கு ரூ</p>
+<p>புதன்</p>
+<p>1-2-4-5-6-9-10-11 பால்</p>
+<p>1-2-3-4-7-8-10-11 56-க்கு</p>
+<p>குரு</p>
+<p>புகர் 2-5-6-9-10-11 விபாம்)</p>
+<p>3-5-6-12</p>
+<p>சனி</p>
+<p>1-2-4-5-6-7-9-10-11</p>
+<p>லக்கினம்</p>
+<p>8-11-12</p>
+<p>ரவி</p>
+<p>1-2-3-4-5-8-9-11-12</p>
+<p>மதி (சுக்கான் குசன் 3-5-6-9-11-12</p>
+<p>்புதன் 3-5-6-9-11 பரல்</p>
+<p>5-8-9-10-11 52-க்கு</p>
+<p>குரு</p>
+<p>1-2-3-4-5-8-9-10-11 விபாம்)</p>
+<p>புகா</p>
+<p>சனி</p>
+<p>3-4-5-8-9-11</p>
+<p>லக்கினம்</p>
+<p>1-2-3-4-5-8-9-11</p>
+<p>1-2-4-7-8-10-11</p>
+<p>ரவி</p>
+<p>3-6-11</p>
+<p>மதி</p>
+<p>குசன் 3-5-6-10-11-12 (ச னி</p>
+<p>6-8-9-10-11-12</p>
+<p>புதன் பரல்</p>
+<p>9-11-12 39-க்கு</p>
+<p>குரு</p>
+<p>6-11-12</p>
+<p>புகர் விபோம்)</p>
+<p>சனி</p>
+<p>3-5-6-11</p>
+<p>1-3-4-6-10-11</p>
+<p>லக்கினம்</p>
+<p>வெண்பா அட்டவர்க்கவிந்திரவிக் காறெட்டாமம்புலிக்கொன் ெருட்டுசனிசேய்முப்பத் தொன்பதாம்-இட்டபுதற் கைம்பத்துநான்குரூக் காறெட்டோடெட்டா மைம்பத்தாண்டு புகர்க்காம். [இந்தப்படி அந்தந்தக் கிரகங்களுக்குச் சொன்ன பாலே அந் தந்தக் கொகங்களிலிருக்கிற வீடுமுதலாகக் கொண்டும்</p>
+<p>லக்கினத்தைத்தொட்டும் எண்ணிப்போடுவது.]</p>
+<p>அவீடி வர்க்கப் பலன்</p>
+<p>சூரியனஷ்டவர்க்க பலன்</p>
+<p>ஜன்மலக்கின தீதிலும் சர்தொலக்கினத்திலும் பால் குறைர்திருர் தாலும் சூரியன் நீச்சதைவிருந்தாலும் பிதாவுக்கு அரிஷ்டம், 5-ம் 9-ம் ராசியில் 30-க்கு குறைந்தபரலோடு சூரியன் நின்றுல் பிதாவுக்கும் 25-ல் 3-பாலோடு சூரியனிருக்க 9-ல் ராகுவிருக்க பிதாவுக்கு 5-ஞைத் தில் நிரியாணம். குறைந்தபாலோடு 5-ல் சூரியன் சந்திரன் செவ்வாய் சனியிருந்தால் சாதகனுடைய மாதா பிதா சகோதாருக்கு அரிஷ்டம்.</p>
+<p>சந்திரனஷ்டவர்க்க பலன்</p>
+<p>சந்திரன்நின்ற ராசிக்கு 4-ம் ராசிப்பரலே எண்ணிக்கண்ட தொகை மாதா சகோதார். இதுவும் முன்போலப் பெண்கிரகங் கொடுத்ததும் ஆண்கிரகங் கொடுத்ததுங் கண்டு சொல்லலாம். லக்கினத்துக்கு 4-ம் ாசியைக்கொண்டும் சொல்வது லக்கினத்திலும் சர்திரலக்கினத் திலும் அதிகமாகவிருந்து அதில் சுபரிருந்தாலும் பார்த்தாலும் அதிபதி பலத்தா லும் மாதாவுக்கு தீர்க்காயுள். ஏகா திபத்திய சோதன யானபின் சந்திரனின்றராசியில் பரஃயும் லக்கினமுதல் 4-ராசிப் பாஃயும் பெருக்கி 27-ல் கழித்தமிச்சத்தில் பூர்வபக்ஷத்தில் பிறந்தவ னுக்கு அச்சுவினி முதலாகவும் அமாபக்ஷத்தில் பிறந்தவனுக்கு அவிட்ட முதலாகவும் எண்ணிக்கண்ட நக்ஷத்தாத்தில் சனி வருங் காலம் மாதாவுக்குப் பீடை, சங்கிரன்வருங்காலம் சுகம்.</p>
+<p>செவ்வாயஷ்டவர்க்க பலன்</p>
+<p>செவ்வாய்நின்ற ராசிக்கு 3-ம் ராசிக்கதிபதி நின்ற ராசின்பால எண்ணிச் சகோதாபலன் சொல்லவும். செவ்வாய்கின்ற ராசிக்கு 3-ம் ராசியின் பரலேக்கொண்டு இளயசகோதரஞ் சொல்லவும். இதுவு முன் போல் ஆண்பெண் கிரகங்களாற்சொல்லவும். செவ்வாய்கின்ற ராசியின் சோத்தியப்பால 3-ம் ராசிப்பாலால் பெருக்கி 21-ல் கழித்து முன் போல வளர்பிறை தேய்பிறையறிந்து எண்ணிக்கண்ட நக்ஷத்திரத்தில் சனிவாச் சகோதாபீடை, குருவாச் சகோதாசவுக்கியம்.</p>
+<p>புதனஷ்டவர்க்க பலன்</p>
+<p>புதன் கேந்திரத்திரிகோணங்களில் 5-க்கு மேற்பட்ட பரலோ டிருக்க குருபார்க்க நல்ல வித்தையுண்டு. 2-க்கு அதிபதி 5-பாலோடு பகை நீச்சம் நீங்கினவிடத்திலிருக்க கணிதமும் சிற்பமும் வரும். புதனிருக்கும் ராசிக்கதுபதி சுபனுய்க் கேந்தாத்திரிகோணமேற அதில் 5-பரலுக்கு மேலிருந்தால் வித்துவானும்.</p>
+<p>குருஅஷ்டவர்க்க பலன்</p>
+<p>குருநின் றாரசிக்கு 5-ம் ராசிப்பால் எத்தணேயோ அத்தனே புத்திர ருண்டு. இதையும் முன்போலவே ஆண்பெண் சொல்லவும். லக்கினத் துக்கு 5-ம் ராசியினும் சொல்லலாம். குரு பலவாகை விருக்க வேண்டும். லக்கினத்திலும் 5-ம் இடத்திலும் பாபக்கிரகமிருந்தால் புத்திரஆணி. லக்கினத்துக்கு 5-ல் மூன் றபாலிருந்தால் அற்பபுத்திர</p>
+<p>5-ம் ராசி சமுதாயப்பாலே சோத்தியப்பாலாலே பெருக்கி யோகம். 27-ல் கழித்த மிச்சம் முன்போலே அச்சுவினி அவிட்டமுதலாக வெண்ணிக்கண்ட நக்தத்திரத்தில் குருவருங்கால் புத்திரருண்டு.</p>
+<p>சுக்கிரனஷ்_வர்க்க பலன்</p>
+<p>சுக்கிரன் நின்றராசிக்கு 7-ம் ராசியில் எத்தனே பாலிருக்கிறதோ அத்தனே களத்திரமாம். அது சூரியன்கொடுத்த பரலாயின் தர்தை வர்க்கத்திலும், சந்திரன்கொடுத்த பரலாயின் தாய்வர்க்கத்திலும், சனி செவ்வாய் கொடுத்த பாலாயின் அன்னியவர்க்கத்திலும் களத் திரமுண்டாம். லக்கினத்துக்கு ஏழில் சுக்கிரனிருந்தால் களத்திர பலன். சனியிருந்தால் ரோககளத்திரம். புதனிருந்தால் களத்திர யீனம். செவ்வாய் சூரியனிருந்தால் காந்தருவகளத்தொமாம்.</p>
+<p>சனி அஷ்டவர்க்கபலன்</p>
+<p>லக்கினத்து 8-ம் ராசியிலிருந்த சமுதாயப்பாலயும், சனிநின்ற ராசியின் சோத்தியப்பாலயும், பெருக்கிக் கண்டதொகை வருஷத்தில் ஜா தகனுக்கு தகத்து ஷெதொகையை 21-ல் கழித்து மிச்சத்தை அச்சு வினி அவிட்டமுதலாக முன்போல எண்ணிக்கண்ட நக்ஷத்திரத்தில் சனி வருங்காலம் தேகபீடை. சனிநின் றராசி சோத் தியப்பரலேயும் லக் கினத் தின் சமுதாயப்பாஃயும் பெருக்கிக்கண்ட தொகையை 27-ல் கழித்த மிச்சத்தில் முன்போற்கண்ட நட்சத்திரத்தில் சனிவருங்கால் தேகபிடை, லக்கினமுதல் சனி இருந்த ராசிவரையி லுமுள்ள சோத் தியபால்கீளயும் குளிகனிருக்கிறாகிழுதல் லக்கினவரையுமுள்ள ராசி களின் சோத்தியப்பால்களேயும் பெருக்கி 27-ல்கழித் தசேடத்தைமுன் போல எண்ணிக்கண்ட நக்ஷத்ரத்தில் சனிவருங்காலம் நிரியாணமாம்.</p>
+<p>சோத்தியப்பரலென்று சொல்லாதவைகள்</p>
+<p>சமுதாயப்பரலாம்</p>
+<p>சர்வாஷ்டவர்க்கத்தில் 11-ல் 12-ல் குறைந்து 10-ல் அதிகப்பட் டால் இராஜயோகம். 10-ல் குறைக்து 12-ல் அதிகப்பட்டால் அதிக செலவு. 11-ல் குறைந்து 10-ல் அதிகப்பட்டால் செய்தொழிலில் லாப</p>
+<p>லக்கினமுதல் சனிநின்ற ராசிவரையுள்ள பாலே எண்ணிக் மில்லே. கண்ட தொகை வருஷத்தில் கண்டமுண்டு. ஏகாதிபத்திய சோதன யானபின் 8-லுள்ள பாலயும் லக்கினபாலயும் பெருக்கி 27-ல் கழித்த சேடத்தை அசுபதிமுத வெண்ணிக்கண்டாக்குத்தாத்தில் சனிவரும் போது கண்டமுண்டு. திரிகோணசோ தனேயானபின் னும் பார்க்கலாம். வளர்பிறையிற் பிறந்தவனுக்கு அசுபதிமுதலாகவும் தேய்பிறையில் பிறந்தவனுக்கு அவிட்டமுதலாக யெண்ணிக்காணவும்.</p>
+<p>டிவிரல்</p>
+<p>பவுக் தாவிரல்</p>
+<p>பருகிரல்</p>
+<p>டிகுபல் ச றனிரல்</p>
+<p>அள்காட்</p>
+<p>SOP உள்ளங்கையில் இருக்கப்பட்ட இோகைகள்</p>
+<p>பிதூர்பேகை</p>
+<p>மணிக்கட்டுமேகை</p>
+<p>மச்சரேகை</p>
+<p>ஆயுள்ோகை</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0013.jpg" alt="Page 13 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1311" height="2255">
+<figcaption><strong>Scan page 13.</strong> Page 13 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0017.jpg" alt="Page 17 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1376" height="2354">
+<figcaption><strong>Scan page 17.</strong> Page 17 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 6–17 of the <a href="https://archive.org/details/dli.rmrl.007674">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p8-1">
+<p>A&#160;<a class="footnote-backref" href="#fnref:p8-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-2">
+<p>மீனம்</p>
+<p>காலாம்பாவகம்</p>
+<p>மூன்றும்பாவகம்</p>
+<p>161</p>
+<p>கிரியாணமறிய</p>
+<p>116</p>
+<p>நீரடைப்பு</p>
+<p>மேஷம்</p>
+<p>மோட்சஜாதகம்</p>
+<p>117</p>
+<p>நால்</p>
+<p>தா வின் வரலா று</p>
+<p>விருச்சிகம்</p>
+<p>Gib</p>
+<p>சேத்தாபோகம்</p>
+<p>115 விஷயோசும்</p>
+<p>141</p>
+<p>அட்டவணே முற்றிற்று. Digitized By Roja Muthiah Research Library&#160;<a class="footnote-backref" href="#fnref:p8-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p10-1">
+<p>5-15</p>
+<p>12-5</p>
+<p>மத்தியம்</p>
+<p>தெற்கு</p>
+<p>ଅଭା</p>
+<p>சூரியநில</p>
+<p>குஜன் நிலே</p>
+<p>ருநிலே</p>
+<p>U-ID</p>
+<p>M-61</p>
+<p>வடமேற்கு</p>
+<p>தென்மேற்கு</p>
+<p>மேற்கு</p>
+<p>63-63</p>
+<p>சனிநிலே</p>
+<p>கேதாகிலே</p>
+<p>இராசுநிலே</p>
+<p>19-8-le</p>
+<p>சக்கரம் அமைக்கும் வகை</p>
+<p>வண்டிசக்காம்போல் மூன் அவட்டம் வரிசையாகக் கீரி மத்தியில்</p>
+<p>இராசியை அடைத்து அதற்கு மையமாக உருவம் நிறுத்தி மேற்கண்ட</p>
+<p>இசாசியி அள்ளபடி கிக்குகளே அடைத்து கிழக்கு முதலாகக்கொண்டு ைல்லமாக முப்பது நாட்களுக்குள்ள திதிகளேச் சுற்றிலும் வரிசையாக</p>
+<p>அமைத்து, அதற்கு மேல்வட்டத்தில் கார்த்திகைமுதல் பாணியீருக</p>
+<p>இருபத்தேழு கட்சத்திரத்தையும் அடைத்துக்கொள்ளவேண்டும். Digitized By Roja Muthiah Research Library&#160;<a class="footnote-backref" href="#fnref:p10-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: ஆண் பெண் இரேகைசாஸ்திரம்">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+ஆண் பெண் இரேகைசாஸ்திரம்
+</div>
+</div>
+</a>
+<a href="chapter-3.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. இரேகை சாஸ்திரம்">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. இரேகை சாஸ்திரம்
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

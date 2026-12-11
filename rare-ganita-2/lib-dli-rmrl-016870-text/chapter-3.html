@@ -1,0 +1,1077 @@
+
+<!doctype html>
+<html lang="ta" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-dli-rmrl-016870-text/chapter-3.html">
+<link rel="prev" href="chapter-2.html">
+<link rel="next" href="chapter-4.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>விஷய அகராதி - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+விஷய அகராதி
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">சோதிடகிரகசிந்தாமணி (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+வருஷாதநால்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+முகவுரை
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+விஷய அகராதி
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-3.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+விஷய அகராதி
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+விஷய அகராதி
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. சோதிடகிரக சிந்தாமணி
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. அதியுச்சம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. இடைக்காடாருளிச்செய்த அறபதுவருடபலன்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. அறுபது வருடபலன்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+விஷய அகராதி
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">விஷய அகராதி<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">விஷய அகராதி<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>&lt;math display="inline"&gt;208 அட்டவர்க்கம்</p>
+<p>225</p>
+<p>208</p>
+<p>ஆடி உத்திராடகாற்று</p>
+<p>223 அட்டவர்க்கசக்காம்</p>
+<p>208</p>
+<p>ஆடி பஞ்சமிக்கு றி அட்டவர்க்கபலன்</p>
+<p>230</p>
+<p>209</p>
+<p>ஆடிமீதிதிக்குறி</p>
+<p>ஆக்ஷி உச்சசக்காம் அட்டமாசிக்கூற</p>
+<p>110 அதிகீசம்</p>
+<p>277</p>
+<p>145</p>
+<p>ஆண்டுமிச்சம் அதியுச்சம்</p>
+<p>216</p>
+<p>ஆண்பெண்ண றிய</p>
+<p>145 அர்தாம்பிரிக்க</p>
+<p>219</p>
+<p>ஆதாயமறியும்படி</p>
+<p>219 அர்தரார்தாம்பிரிக்க</p>
+<p>ஆதித்தபார்வை alf &amp; gramp &amp; grain</p>
+<p>ஆர்தைக்காதல்</p>
+<p>246 அமிர்தகடிகை</p>
+<p>178</p>
+<p>ஆபாணம்பூண</p>
+<p>ஆயுட்சோதன்பொரு அமிர்தசித்தயோகம்</p>
+<p>198 அமிர்தாதயோகம்</p>
+<p>217</p>
+<p>ஆரூடம் அம்மானுக்கரிஷ்டாாள்</p>
+<p>168</p>
+<p>207</p>
+<p>ஆவணி முழக்கம்</p>
+<p>207</p>
+<p>ஆவணிமூலம் அயனமாவன</p>
+<p>ஆவணிபொழு தகட்டு</p>
+<p>207 அரசர்களுடைய ஆப்</p>
+<p>286 தங்கள்</p>
+<p>ஆனர் தவருஷபலன் அருக்கன் கிலே</p>
+<p>183 அமைாளண்பூட்ட</p>
+<p>174</p>
+<p>இங்கிலீஷ்மாசம் அர்க்கபலன்</p>
+<p>155</p>
+<p>207</p>
+<p>இடவோட்டுநக்கத் தி அர்த்தோதயம்</p>
+<p>266</p>
+<p>இடைகிலகாள் அர்த்தப்பிரகான்</p>
+<p>138</p>
+<p>இரண்டாவதங்கம் அர்த் தமூலகாழிகை</p>
+<p>வருஷாமம் அவச்சாயை அடிகன்</p>
+<p>600 அங்கவார நாமங்கள் அவமாகம்</p>
+<p>இராகுகாலக்கவி அவமாகதோஷம்</p>
+<p>106</p>
+<p>இராக்குளிகன்</p>
+<p>279 இராச ஊன்விழிப்பு அறபதுவருடபலன் அனர்தாதியோகம்</p>
+<p>207</p>
+<p>கவிப்புச்சர்திரகத்</p>
+<p>120</p>
+<p>பக்கம் விஷயம் விஷயம்</p>
+<p>பக்கம் இராசிகளாவன</p>
+<p>உக்கி ர நான் இராசிகளுக்கு கிரக</p>
+<p>150</p>
+<p>உச்சகிலாள் பலன் இராசிக்கிரகபார்வை</p>
+<p>146</p>
+<p>உடலற்றகாள்</p>
+<p>137</p>
+<p>&lt;math display="inline"&gt;228 இராசிகுணைசா ரம்</p>
+<p>உடலுதையராசி இராசிதர்ப்பொசிப்பு</p>
+<p>உதயகாலமணி யறியும் கரேசம் கதிர் அசுப</p>
+<p>விபாம்</p>
+<p>உதயாரூடகவிப்புராசி</p>
+<p>216 சுபராசி</p>
+<p>126</p>
+<p>217 இராசிப்பொருத்தம்</p>
+<p>196</p>
+<p>ஷை ஆரூடம் ஷ அதிபதிபொருத்தம் 196</p>
+<p>176</p>
+<p>உபாயனம்</p>
+<p>உழவுசெய்ய இராசிமானசங்கியை</p>
+<p>178 இராசியில் நக்ஷத்ரநில</p>
+<p>உஷ்ணம் இராசியில் உருவிகிர்தி</p>
+<p>201 குலம் வீதி சத்திரம்</p>
+<p>199</p>
+<p>ஊர்ப்பொருத்தம் தா த மூலம் பார்வை முதலியன</p>
+<p>117</p>
+<p>254</p>
+<p>எண்ணேயிடாள்</p>
+<p>254 இராசிவடிவம் இராசிக்</p>
+<p>ஷை பரிகாரம்</p>
+<p>எழுத்தாணி நூல்</p>
+<p>251 கால் ஒற்றை இபாசி</p>
+<p>256 இரட்டை ராசி</p>
+<p>115</p>
+<p>எழுத்தப்பட்சி இராசிவிசேஷம்</p>
+<p>187</p>
+<p>182</p>
+<p>286 இராட்சசவருஷபலன்</p>
+<p>ஏகாதிபத்தியம் இராகுதிசை புத்தி</p>
+<p>227</p>
+<p>ஏகாதிபத்யசோதணே</p>
+<p>271 அர்தாம்</p>
+<p>ஏகார்க்களம் இராசிகளில் கிரகம்</p>
+<p>மேற்படி சக்காம்</p>
+<p>எவிளம்பிவருஷபலன்</p>
+<p>283 ஙிற்குங்காலம்</p>
+<p>148 இராசிதானம் நிறம் நாழி கை மாரகஸ்தானம்</p>
+<p>114 ஐசொசு இராசிகாழிகைபார்க்க</p>
+<p>ஐந்தாவதங்கம் காணமும்</p>
+<p>அவற்றினுருவ நாமங் ചതെക mathbf{26} ஷை இன்னுமொருவி தம்</p>
+<p>களும இரு தகளாவன</p>
+<p>ଟ୍ର</p>
+<p>175 இலாடம்</p>
+<p>ஒதா தகாலம்</p>
+<p>175 இலக்கணத்தியாச்சியம்</p>
+<p>ஒல்எழுதவரிகணக்கு இலக்கனஸ்புடம் இலக்கனஸ்புட நிச்சயம்</p>
+<p>கசாயோகம்</p>
+<p>165</p>
+<p>கணப்பொருத்தம்</p>
+<p>280 கண்டாந்தநாழிகை ศีพิฒ แลก และ เพล่า</p>
+<p>பக்கம் விஷயம் விஷயம்</p>
+<p>பக்கம்</p>
+<p>140</p>
+<p>181 கதா றக்க</p>
+<p>காக குணம்</p>
+<p>283 தரக குணைகாரம்</p>
+<p>&lt;math display="inline"&gt;mathbf{228} காவருஷபலன்</p>
+<p>143 sift is n'ai</p>
+<p>கி பகங்களின் ஆட்சிவீடு</p>
+<p>244 கர்த்தாரியோகம்</p>
+<p>காகசமையம்</p>
+<p>278 தொக சாதி</p>
+<p>139 கர்ப்பச்சடங்கு</p>
+<p>152</p>
+<p>209 தாக சுபகணக்கு காப்போட்டம்</p>
+<p>153</p>
+<p>178</p>
+<p>கிரக பாவகணக்கு கலப்பைச்சக்கரம்</p>
+<p>123 தொகரட்பாகூதியுச்சபலன் 153 கலாங்கிசம்</p>
+<p>239 தொகதானியம்</p>
+<p>141 மேற்படி கலி தனங்கணிக்க<sup id="fnref:p8-1"><a class="footnote-ref" href="#fn:p8-1">1</a></sup><sup id="fnref:p8-2"><a class="footnote-ref" href="#fn:p8-2">2</a></sup><sup id="fnref:p8-3"><a class="footnote-ref" href="#fn:p8-3">3</a></sup><sup id="fnref:p8-4"><a class="footnote-ref" href="#fn:p8-4">4</a></sup><sup id="fnref:p8-5"><a class="footnote-ref" href="#fn:p8-5">5</a></sup></p>
+<p>பக்கம்</p>
+<p>കിമുധம்</p>
+<p>பக்கம் ചിക്ഷെഥ് குரு அஷ்டவர்க்கபலன்</p>
+<p>235</p>
+<p>சந்திரபார்வை ஷை திசைபுக்திஅர்திர</p>
+<p>&lt;math display="inline"&gt;mathbf{272}</p>
+<p>269</p>
+<p>சந்தி 1 திசைபுத்தி அந்த குரூரக்கிரகங்கள்</p>
+<p>140</p>
+<p>சமகோக்குநாள்</p>
+<p>288 குோதனவருடபலன்</p>
+<p>129</p>
+<p>சயனாாகு</p>
+<p>285 குரோதிவருஷபலன்</p>
+<p>சாகாள்</p>
+<p>சாம்வாரவுண்</p>
+<p>282</p>
+<p>சர்வஜித் தவருஷைபலன் ௬ௗ௧ஂௐ௱௳௲ம்</p>
+<p>282</p>
+<p>சர்வதாரி வருஷபலன் கூடாகாள்</p>
+<p>201 க_ட்டாளிப்பொருத்த</p>
+<p>சலாவேதை</p>
+<p>270</p>
+<p>சனி திசைபுத் தி அர் தா கேததிசைபுத்திஅந்தா</p>
+<p>275</p>
+<p>283</p>
+<p>ജധഖന്ത്രമൂപலன்</p>
+<p>ஜலராள்</p>
+<p>176</p>
+<p>138 கோடியுடுக்கமான்</p>
+<p>ஜலராசிக்கூற கோட்சா</p>
+<p>ஜன்மானுஜன்மநாள்</p>
+<p>159</p>
+<p>மேற்படி காளில் கூடாக்காரி തഖദ്നഖഗ</p>
+<p>159</p>
+<p>யம் கூடுங்காரியம் கோட்சாரபலன் கோட்சாரவேதை</p>
+<p>166</p>
+<p>129</p>
+<p>கூணிகாதித்தன்</p>
+<p>129</p>
+<p>கூணிகசந்திரன் கௌரிபஞ்சாங்கம்</p>
+<p>&lt;math display="inline"&gt;255</p>
+<p>129</p>
+<p>கூணிகாாகு</p>
+<p>சாதகப்பொருத்தம்</p>
+<p>194 சகடயோகம்</p>
+<p>286 சகாவருஷைமறிய</p>
+<p>சாதாரணவருஷபலன்</p>
+<p>சாதிப்பொருத்தம்</p>
+<p>199</p>
+<p>247 சகுனம</p>
+<p>சாத்வீகாதிகுணக்கி1க சகுனபரிகா ரம்</p>
+<p>140</p>
+<p>&lt;math display="inline"&gt;249</p>
+<p>சார்வரிவருஷபலன்</p>
+<p>284</p>
+<p>&lt;math display="inline"&gt;249 சகுனபலன் சங்கற்பமா தமாவன</p>
+<p>260</p>
+<p>124 சவ்ஷ்டியாங்கிசம்</p>
+<p>செசுமாணமறிய</p>
+<p>239 செத்தாத்திரிவருடபலன் மேற்படி</p>
+<p>287</p>
+<p>155 செத்தொபானுவருடபலன் 281 மேற்படி பெயர்</p>
+<p>செத்ரைமாச பிறப்புகணி சதாசிவநாள் ச ஆர்யுகம்</p>
+<p>சித்திரைமாசபிறப்பு</p>
+<p>206</p>
+<p>சிறபொழுதாவன சத்தமாங்கிஷம்</p>
+<p>&lt;math display="inline"&gt;238 மேற்படி</p>
+<p>123</p>
+<p>சீதாசக்காபடம் சத்தவருடங்கள்</p>
+<p>252 சந்தாபலன்</p>
+<p>171</p>
+<p>266</p>
+<p>சீமந்தம் சர்திரசா த்தாலரிஷ்ட 261 சந்திானஷ்டவர்க்கபல</p>
+<p>233 சக்கிராஷ்டவர்க்கபலன் 235</p>
+<p>பக்கம்</p>
+<p>பக்கம் விஷயம் விஷயம்</p>
+<p>&lt;math display="inline"&gt;mathbf{285}</p>
+<p>276 சுக்கி 1 திசைபுத் தி அர்த</p>
+<p>சௌமியவருடபலன்</p>
+<p>ஸ்தாகாள்</p>
+<p>279 சுக்கிலவருஷபலன்</p>
+<p>106</p>
+<p>ஸ்திரீதீர்க்கப்பொருத் சுபயோகம்</p>
+<p>ஸ்தோமசக்காம்</p>
+<p>247</p>
+<p>&lt;math display="inline"&gt;253 சுபசகுனங்கள்</p>
+<p>280 mathbf{284} சுபகிரு அவருஷபலன்</p>
+<p>ஸ்கீமுகவருடபலன் சபாசுபவாரம்</p>
+<p>122</p>
+<p>256</p>
+<p>தசவர்க்கம் சுபாசுபமாசாதிகள்</p>
+<p>237</p>
+<p>மேற்படி சுபாவநாள்</p>
+<p>123</p>
+<p>281</p>
+<p>தசாங்க்சம் சுபானுவருஷபலன்</p>
+<p>239 சுவ்தகரான்</p>
+<p>மேற்படி</p>
+<p>252</p>
+<p>137</p>
+<p>தண்டாகாரமாகவண சுஷ்கராசி</p>
+<p>தத்தயோகம் குட்சமம்பிரிக்க</p>
+<p>&lt;math display="inline"&gt;280</p>
+<p>தலேயற்றகாள்</p>
+<p>237</p>
+<p>தறிக்கால் அதோமுகம் சூரியசந்திரவோரை மேற்படி</p>
+<p>122</p>
+<p>ஊர்த்தமுகம் புறமுக சூரியஸ்புடம்</p>
+<p>118</p>
+<p>ராசிகளாவன சுரியத் தருவம்</p>
+<p>தனிஷ்டாபஞ்சமி சூரியனஷ்டவர்க்கபலன் 232</p>
+<p>280 சூரியன் வீ திமா தங்கள்</p>
+<p>தாதுவருடபலன்</p>
+<p>259</p>
+<p>தாய்சிசுமாணம் சூரியதிசைபுத்தி அர்தா</p>
+<p>268 சூலபரிகா ரம்</p>
+<p>281</p>
+<p>தாாணவருடபலன்</p>
+<p>204 சூலம்மகாசூலசக்காம்</p>
+<p>தாராபலன்</p>
+<p>181</p>
+<p>தானியமிட எடுக்க செவ்வாய் அவ்தடவர்க்க</p>
+<p>268</p>
+<p>தசாபுத்தி அந்தாம்</p>
+<p>234 பலன்</p>
+<p>218</p>
+<p>திசாபுத்திபிரிக்க செவ்வாதிசைபுத்தி அர்</p>
+<p>&lt;math display="inline"&gt;270</p>
+<p>153 சென்மாக்ஷத்தொப்பெயர்</p>
+<p>திசைகள்விபாம்</p>
+<p>திசையோனிகில</p>
+<p>188^{circ}</p>
+<p>அவற்றின திபர்குலம்</p>
+<p>திதியமிர்தயோகம் சேவகன்பொருத்தம்</p>
+<p>201 திதிச்சூலம்</p>
+<p>த தத்தியாச்சியம்</p>
+<p>Can சோதிடகணித முதல்</p>
+<p>135</p>
+<p>ததத்தீத</p>
+<p>133</p>
+<p>பிரிவு திரியாங்கம்<sup id="fnref:p10-1"><a class="footnote-ref" href="#fn:p10-1">6</a></sup> ചികുവന</p>
+<p>பக்கம்</p>
+<p>കിക്ഷധന</p>
+<p>பக்கம் தி தி நக்ஷத் தி ரயோகங்</p>
+<p>௩ட்சத்தொசூலம்</p>
+<p>202 களின்விர்த்தியக்ஷம்</p>
+<p>நட்சத்திர தாத்கால</p>
+<p>136 தி தி விஷ கிலே</p>
+<p>ஜீவாஜீவன் சூலமகா தரிகோணசோதனே</p>
+<p>227</p>
+<p>சூலமுதலியன திரிதினஸ்பிர்க்</p>
+<p>நட்சத்தர தியாச்சியத் தரிம்சாம்சம்</p>
+<p>124</p>
+<p>தருவம் மேற்படி</p>
+<p>238</p>
+<p>நட்சத் ரபார்வை வேதை திரிவி தராசிப்புணர்ச்சி</p>
+<p>195</p>
+<p>நட்சத்தி ரப்பொருக்கம்</p>
+<p>&lt;math display="inline"&gt;238 திரைஎக்காணம்</p>
+<p>நட்சத்தி 1 அதிதேவதை தினபலன்</p>
+<p>204</p>
+<p>நட்சத்திரமண்டலம்</p>
+<p>௩ட்சத்ரமுச்சமாகுநாழி தூர் துபிவருஷபலன்</p>
+<p>288</p>
+<p>நட்சத்திர மிருகம் பட்சி</p>
+<p>245 தும்மல்</p>
+<p>மாம் கணம தரிதநாள்</p>
+<p>நட்சத்தொமெடுக்க திருக்கர்மா தமாவன</p>
+<p>ஙட்சத்தொயோகம் தருவங்கள்</p>
+<p>278</p>
+<p>நட்சத்தி ரயோகம் அவமி தூவாதசலக்கனவிபாம்</p>
+<p>241</p>
+<p>டட்சத்தி ரவடிவு தொகை ஆவாதசாங்கிசம்</p>
+<p>123</p>
+<p>திசைச்சூலம்</p>
+<p>239</p>
+<p>நட்சத்தி 1 விழுமா தபல</p>
+<p>207 மேற்படி</p>
+<p>நட்சத்தி1வேதைபொ ுன்மதிவருஷபலன்</p>
+<p>287</p>
+<p>200</p>
+<p>289</p>
+<p>கட்டமுட்டிசிர்தணே</p>
+<p>&lt;math display="inline"&gt;112 ஆன்முகிவருஷபலன்</p>
+<p>நட்சத்திர சமூகவேதை தாமா திபஞ்சக்கொகங்</p>
+<p>138</p>
+<p>தட்சணவேதை வாம</p>
+<p>வேதை முதலியன மேற்படி உச்சவீடு</p>
+<p>144</p>
+<p>தே-தோ</p>
+<p>நட்சத்தி ாங்களுக்கு இர</p>
+<p>&lt;math display="inline"&gt;70 ே தங்காட்ச்சகுனம்</p>
+<p>ப்பிடம்தேகம்</p>
+<p>&lt;math display="inline"&gt;250</p>
+<p>நட்சத்திர சத்ரு மித்ரு ேததிமழை</p>
+<p>&lt;math display="inline"&gt;212 தேய்பிறை</p>
+<p>பஞ்சபட்சி கெண்டாக் தேவதாம்சப்பெயர்</p>
+<p>தம் விதவைக்கூத்திரம் 71</p>
+<p>125 தேவதாங்கிசமறியும்வி தி 240</p>
+<p>நட்பாகூதியுச்சபகை சீசம் 149 தேவதாம்ச இயல்பு</p>
+<p>நட்பாகதியுச்சபலன்</p>
+<p>153</p>
+<p>126</p>
+<p>283 தோஷுகிவாரணம்</p>
+<p>ஙந்தனவருஷபலன்</p>
+<p>138</p>
+<p>கவக்கி 1 கங்கள் ுடுக்கர் தாயம்கடைக்கர்</p>
+<p>நவக்கி ாகங்களாவன</p>
+<p>143 ஙட்சத்திரஆதாயச்செலவு 22</p>
+<p>நவக்கி ர கதேயம் நட்சத்திரகந்தாயபலன் 215 நவக்கிரகதெய்வங்கள் நட்சத்திரங்களின்பாக்க<sup id="fnref:p11-1"><a class="footnote-ref" href="#fn:p11-1">7</a></sup> லிஷயம்</p>
+<p>பக்கம்</p>
+<p>பக்கம்</p>
+<p>விஷயம் கவராயகர்கணிக்க</p>
+<p>பதிஜைதக்குபல்லிகா</p>
+<p>246 கவாங்கிசம்</p>
+<p>123</p>
+<p>பயஙாள் மேற்படி</p>
+<p>&lt;math display="inline"&gt;mathbf{238}</p>
+<p>285</p>
+<p>பராபவவருடபலன்</p>
+<p>287</p>
+<p>பீரி காவிவருடபலன்</p>
+<p>296 நன வருடபலன்</p>
+<p>210</p>
+<p>பரிவேடக்குறி நாசயோகம்</p>
+<p>253</p>
+<p>பல்விவிழும்பலன்</p>
+<p>&lt;math display="inline"&gt;172 កោយនា ឈា ហំ</p>
+<p>பல்லி காக்கை மூஞ்சு ற நா ம நட்சத் தி ரங்கள்</p>
+<p>245</p>
+<p>தம்மல் நாளின்பகற்கூற</p>
+<p>பவணு சித்திரைமீ 21 உ ஙான் விழிப்பு</p>
+<p>சூரியோ தயமணிவிபாம் 95 காற்றிசைச்சூலம்</p>
+<p>105 நான்காவதங்கயோக</p>
+<p>பாடாவரிக்கூத்திரம்</p>
+<p>168</p>
+<p>பாட்டனுக்கரிஷ்டம் நிஷேகம்</p>
+<p>171</p>
+<p>282</p>
+<p>பார்த்திபவருஷபலன் ஙித்தயோகினிகில</p>
+<p>201</p>
+<p>113</p>
+<p>பார்வைகேக்தாம் சித்தியகிரகவேதை</p>
+<p>256</p>
+<p>பாலாரிவ்தடம் ங்த்தியமகாதிசை</p>
+<p>203</p>
+<p>262</p>
+<p>பாலாரிஷ்டபங்கம் ஙிலச்சூலம்</p>
+<p>163</p>
+<p>146</p>
+<p>பாவகவிபாம் நீசபங்கராஜயோகம்</p>
+<p>287</p>
+<p>144</p>
+<p>பிங்கலவருடபலன்</p>
+<p>168</p>
+<p>பிதாவுக்கரிஷ்டநாள் பகல்நாழிகைபார்க்க</p>
+<p>பி தருமா தரு சிசுவுக் பகற்குளிகன்</p>
+<p>262</p>
+<p>கரிஷ்டமறிய பஞ்சசகுனம்பார்க்குமா</p>
+<p>பிரஜோற்பத்திவருட</p>
+<p>249 பஞ்சகம்பார்க்க</p>
+<p>219</p>
+<p>279</p>
+<p>പരിത് பஞ்சகத் தருவம்</p>
+<p>182</p>
+<p>214</p>
+<p>பிரதிஷ்டைபண்ண பஞ்சகோள் கின் றதோ</p>
+<p>281</p>
+<p>54 பொதிவருடபலன் பஞ்சபட்சிதொழில்</p>
+<p>100 பிரமாதீசவருடபலன்</p>
+<p>&lt;math display="inline"&gt;mathbf{286} மேற்படி சக்காம்</p>
+<p>104 பிரபவவருட்பலன்</p>
+<p>279 பஞ்சபட்சிகடப்புபடுபட்</p>
+<p>101 பி மோதாதவருடபலன்</p>
+<p>279 பஞ்சபூதக்காகம்</p>
+<p>&lt;math display="inline"&gt;mathbf{284}</p>
+<p>142</p>
+<p>பிலவவருடபலன் பஞ்சாங்கமாவன</p>
+<p>&lt;math display="inline"&gt;285</p>
+<p>பிலவங்கவருடபலன் பட்சிப்பொருத்தம்</p>
+<p>198</p>
+<p>புதனவ்தடவர்க்கபலன்</p>
+<p>&lt;math display="inline"&gt;234 பட்சமாவன படுபட்சி</p>
+<p>104 புதன் திசைபுத்தி அர்த</p>
+<p>&lt;math display="inline"&gt;274</p>
+<p>113 புதனேட்டராசியாம்ச</p>
+<p>128 பணபரம் பணிச்சக்காம்</p>
+<p>179 பருஷாள் விஷயம்</p>
+<p>பக்கம் தி ஷயம்</p>
+<p>பக்கம்</p>
+<p>168</p>
+<p>மாதாபிதாவுக்கரிஷ்டம் பூமிசுக்கி 1 நில</p>
+<p>136</p>
+<p>168</p>
+<p>மாதாவுக்கரிவ்தடாள பூமிவசிய நாள்</p>
+<p>168</p>
+<p>114</p>
+<p>மாரகஸ்தானம்</p>
+<p>மாரிதோற்றமும்வாவும் பெண்ணுள் பெரும்பொழுதாவன</p>
+<p>மிருதவோ</p>
+<p>மிருத்துநாள்</p>
+<p>211 மகவோட்டம் மகாதிசைக்குப்போத</p>
+<p>மூகூர்த்தத்திரயம்</p>
+<p>158 கன்சக்காம்</p>
+<p>முகூர்த் ததோஷம் மசேந்திரப்பொருத்தம்</p>
+<p>195</p>
+<p>முகூர்த்தவயத மகோதயம்</p>
+<p>&lt;math display="block"&gt;266</p>
+<p>முடிசூட்டபாகைபோட</p>
+<p>176</p>
+<p>188 மடசுத்தம்</p>
+<p>முப்பிணிக்கொகங்கள்</p>
+<p>140</p>
+<p>174 மயிர்கழிக்க</p>
+<p>முழுகட்சத்திரம்</p>
+<p>264 மாப்பொருத்தம்</p>
+<p>198 மருர் துண்ண</p>
+<p>183</p>
+<p>மூலத்திரிகோணம்</p>
+<p>109 மலமாதம்</p>
+<p>மூன்ருவதங்கம் நட்சத்</p>
+<p>212 மழைக்கு றி</p>
+<p>திராமங்களாவன மழைமாக்கால்</p>
+<p>மூன்ரும்பிறை</p>
+<p>211</p>
+<p>150 மறமையிலடையுமிட மண கோலராள்</p>
+<p>183</p>
+<p>மேகமறிய மனேநூல்</p>
+<p>189</p>
+<p>மேகோற்பத்தியிடம்</p>
+<p>&lt;math display="inline"&gt;233 மன் மதவருடபலன்</p>
+<p>மேனேக்கு நாள்</p>
+<p>IOT மாகேந்திர நக்தத்திரம்</p>
+<p>யமகண்டகாலம்</p>
+<p>138 மண்டலப்பாவ தின</p>
+<p>யாத்திரை</p>
+<p>185 மாதசூனியம்</p>
+<p>யாத்திரைச்சூலம்</p>
+<p>186 மாதத்தப்பகல் நாழிக மாதத்தியாச்சியமாகிய</p>
+<p>யுகவருடமறிய தனியநாள்</p>
+<p>277</p>
+<p>280</p>
+<p>പ്പഖകന്നപ്പാണ് மா தநாமங்களாவன mathbf{24}</p>
+<p>Gun மாதபலன்</p>
+<p>&lt;math display="inline"&gt;204</p>
+<p>யோகினிநில மாதமகாதிசை</p>
+<p>யோக்கியாதிக%ல</p>
+<p>&lt;math display="inline"&gt;202 மா தம்ஒவ்வொன் றிற்கும்</p>
+<p>யோனிப்பொருத்தம்</p>
+<p>196 நாள் நாழிகைவி நாடி mathbf{28} மா தமழைய றிய</p>
+<p>ாட்சப்பொருத்தம்</p>
+<p>197 மாதவருடதினத் தருவம்<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">8</a></sup></p>
+<p>பக்கம்) விஷயம் விஷயம்</p>
+<p>பக்கம்</p>
+<p>105</p>
+<p>வா ரமுக்குணவேன ாவிப்பாய்ச்சல் தவிமுதலானவர்களுக்கு</p>
+<p>107</p>
+<p>வாரலக்கனம் ஆட்சி உச்சம் பகை</p>
+<p>வாரவிசேஷம்</p>
+<p>108</p>
+<p>வாரவர்க்கம்</p>
+<p>106 சீசாட்பு</p>
+<p>வானலிற்கு றி</p>
+<p>212</p>
+<p>286</p>
+<p>வாஸ் துபுருஷன்</p>
+<p>267 எாட்சசவருடபலன்</p>
+<p>&lt;math display="inline"&gt;222 ர ஆதிதி</p>
+<p>விகாரிவருடபலன்</p>
+<p>&lt;math display="inline"&gt;mathbf{284} ரதாட்சத்தொம்</p>
+<p>220</p>
+<p>&lt;math display="inline"&gt;mathbf{282}</p>
+<p>விகூர்திவருடபலன்</p>
+<p>&lt;math display="inline"&gt;222 ரு சபாவம்</p>
+<p>விக்கிரமவருடபலன்</p>
+<p>281 கு தவா ரம்</p>
+<p>220</p>
+<p>281</p>
+<p>விசுவருடபலன் ருத்போத் காரிவருடபல</p>
+<p>288</p>
+<p>&lt;math display="inline"&gt;mathbf{285}</p>
+<p>விசுவாவசு வருடபலன்</p>
+<p>283</p>
+<p>GIa</p>
+<p>விசயவருடபலன்</p>
+<p>287</p>
+<p>விஷசூனியம் பொத்திரிவருடபலன்</p>
+<p>விஷதோஷம்</p>
+<p>196</p>
+<p>வி திலபி தமுகூர் த் தம் வசியப்பொருத் தம்</p>
+<p>&lt;math display="inline"&gt;252 வணக்கவி திகள்</p>
+<p>179</p>
+<p>விதைவிதைக்காள்</p>
+<p>178</p>
+<p>175</p>
+<p>வித்தியாரம்பம் வயற்சூலம் வருட ஆதாயச்செலவு</p>
+<p>விநாயகவணக்கம் வருட நாமங்கள்</p>
+<p>ചിപ്ന് தவேதை</p>
+<p>167 வருடமகா திசை</p>
+<p>202</p>
+<p>പിപഖഖന്രഥപാങ്</p>
+<p>&lt;math display="inline"&gt;279 வருந்தோஷம்</p>
+<p>135</p>
+<p>ചിധമന്രപ്രത്</p>
+<p>282</p>
+<p>155</p>
+<p>வியாதிப்படின்தீராகாள் 217 வலவோட்டுகக்ததாம்</p>
+<p>வியாதிசக்காம்</p>
+<p>217 வளர்பிறை</p>
+<p>விரு க தண்ண காள்</p>
+<p>182 ait</p>
+<p>வீரோதிவருடபலன்</p>
+<p>177</p>
+<p>&lt;math display="inline"&gt;mathbf{282} வாகனமேற ஆயுதபிடி</p>
+<p>விபோதிகிரு தவருடபல 286</p>
+<p>193 வாசற்படிவைக்க வாரக்குளிகன்</p>
+<p>விவாகம்</p>
+<p>169 வாரசூலதிக்கு<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">9</a></sup><sup id="fnref:p14-2"><a class="footnote-ref" href="#fn:p14-2">10</a></sup><sup id="fnref:p14-3"><a class="footnote-ref" href="#fn:p14-3">11</a></sup></p>
+<p>சிவமயம்</p>
+<p>திசாபுக்கியின்</p>
+<p>வருஷமும் மாதமும் நாளும்</p>
+<p>சென்ற புக்திவரையில் மொத்தவருஷமும் மாதமும் நாளும் அறிக</p>
+<p>சூரிய மகாதிசை வருஷம் 6-க்கு</p>
+<p>மொத்தம் புக்திகளின்</p>
+<p>நாள</p>
+<p>(வரு)</p>
+<p>நாள பெயர் சூரியன் சந்திரன்</p>
+<p>தசாபுக்திகள் செவ்வாய் மகாதிசை வநஷம் 7-க்த</p>
+<p>மொத்தம் புக்திகளின்</p>
+<p>நாள</p>
+<p>LD P</p>
+<p>LorLor</p>
+<p>நாள பெயர் செவ்வாய் இராகு ভিট্রি சனி புதன் கேது சுக்கிரன் சூரியன் சந்திரன்</p>
+<p>மகாதிசை வநஷம் 18-க்த இராத இராகு mathbf{24} குரு சனி புதன் கேத</p>
+<p>1812 मुसंक्षा जा சூரியன் mathbf{24} சந்தான் செவ்வாய்</p>
+<p>தத மகரதிசை வநஷம் 16-க்கு குரு म्ळी புதன் கேத சுக்கான் சூரியன் சந்திரன் செவ்வாய் இராகு சனி மகாதிசை வரஷம் 19-க்கு</p>
+<p>மொத்தம் புக்திகளின்</p>
+<p>நாள</p>
+<p>நாள பெயர் சனி புதன் கேது சுக்கிறன் சூரியன் சந்தான் செவ்வாய் இராகு குரு புதன் மகாதிசை வருஷம் 17-க்த புதன் கேது சுக்கிரன் சூரியன் சந்திரன் செவ்வாய் இராகு குரு சனி &lt; கேது மகாதிசை வரஷம் 7-க்த கேது mathbf{27} சுக்கிரன் சூரியன் சந்திரன் செவ்வாய் இராகு म्बी புதன்</p>
+<p>மொத்தம் புக்திகளின் цоС</p>
+<p>நாள்</p>
+<p>ចេរាតា பெயர் சுக்கிரன் சூரியன் சந்திரன் செவ்வாய் இராகு</p>
+<p>&lt;math display="inline"&gt;12 குரு சனி புதன் கேது</p>
+<p>இலக்கினம் பார்க்கும்</p>
+<p>தினசரிக்கண்ணுடி அந்தந்தமாதத்துக்கு இலக்கினத்திற்குள்ள விநாடி மொத்</p>
+<p>மாதத்திற்குண்டான தேதிகளுக்கீர் ஆ தததை</p>
+<p>அந்தந்த</p>
+<p>விசாடியை தேதி ஒன்றிற்கு ஏற்படும்</p>
+<p>சென்றதேதியில் பெருக்க அவ்வி எடியைகழித் து பாக்கிரின் ற</p>
+<p>வி காடி கைக் குள்ள நாழிசைவரையில் அந்த தேதிகாஃயில் அந்த இலக் கினம் இருக்குமென்ற தெரிந்துக் கொள்ளவும்.</p>
+<p>இலக்கினம்</p>
+<p>4frac{1}{4} - dot{s}4frac{3}{4}5frac{1}{4}</p>
+<p>வி காடி மேஷம்</p>
+<p>255 നീരുടവ് mathbf{285} மிதனம்</p>
+<p>315</p>
+<p>612514555</p>
+<p>330 கடகம் சிங்கம்</p>
+<p>315 डलं जी அலாம் விருச்சிகம்</p>
+<p>315</p>
+<p>310 தனுசு</p>
+<p>315 மகாம் கும்பம்</p>
+<p>285</p>
+<p>255 மீனம்</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0006.jpg" alt="Page 6 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1220" height="2042">
+<figcaption><strong>Scan page 6.</strong> Page 6 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 6–18 of the <a href="https://archive.org/details/dli.rmrl.016870">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p8-1">
+<p>தொகதிக்கு</p>
+<p>140</p>
+<p>139 கலியுகவருஷம்சென்ற&#160;<a class="footnote-backref" href="#fnref:p8-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-2">
+<p>தொகரிறம்</p>
+<p>151 கவிஞானபாதகக்த்ரம் கொகரத்தியகதி</p>
+<p>149 ഒ 🛚 ടപ്പത് ട മ 🖉</p>
+<p>139 காஞ்சிமண்டலசாசா&#160;<a class="footnote-backref" href="#fnref:p8-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-3">
+<p>தொகப்பிரவேசம்</p>
+<p>172 வாக்கியம்</p>
+<p>138 172 தொகபுத்தொர் கா தகுத்தல்</p>
+<p>142 147 தொகபுட்பம் காரகர்கள் காலவோரை&#160;<a class="footnote-backref" href="#fnref:p8-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-4">
+<p>காகதிக்கு</p>
+<p>140 காலசக்காபுத்தி</p>
+<p>&lt;math display="inline"&gt;143 155 கிரகதேவதைகள் காலமேமிக்காலம் 138 கொகரட்புலீடு</p>
+<p>149</p>
+<p>139 தா கவடி வம் காலற்றகாள் காகவலிகாலம்</p>
+<p>148 காலன் அர்த்தப்பிரகான்</p>
+<p>142 எமகண்டன்குளிகன்&#160;<a class="footnote-backref" href="#fnref:p8-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-5">
+<p>தாகவாகனம் காளகூடயோகம்</p>
+<p>141 133 கோகாத்தினம் காளபுத்திவருடபலன் 287 சொகதோஷம் கிாக உதைப்பு அல்ல த கிண றவிழுமிடமறிய 184</p>
+<p>வேதையின்பெயர் தொகத்தொயம் Som mailes</p>
+<p>140 184 சாவல்தை 244 கொகங்களின் பலன்</p>
+<p>காலம் இடம் தாக ஆசனம்</p>
+<p>152 141 தாக ஆண்பெண்</p>
+<p>and and a second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second se 139 காக உச்சவீடு</p>
+<p>285 கீலகவருடபலன் 144 தாக உலோகம் தீழ்நிலாள் 141 தாக வூண் கீழ்நோக்குளன் 142 கொக் சமித்த 142 தகுசாதிபஞ்சக்கிாகம்கும்பபூர்த்திசக்காம் தாக சுவை 142</p>
+<p>138 கொக அங்கங்கள் 146 Digitized By Roja Muthiah Research Library&#160;<a class="footnote-backref" href="#fnref:p8-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p10-1">
+<p>திதித்தேவதை</p>
+<p>212 திதிநாமங்கள்</p>
+<p>சோதிமின்னல்</p>
+<p>சோபகிரு அவருடபலன் 284 திதி காழிகைகாண</p>
+<p>ததிப்புணர்ச்சிசக்காம்</p>
+<p>சேவ</p>
+<p>188</p>
+<p>1401திதிகண்டாந்தம்</p>
+<p>சௌமியகிரகங்கள் Digitized By Roja Muthiah Research Library&#160;<a class="footnote-backref" href="#fnref:p10-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-1">
+<p>நவக்கிரகவணக்கம் Digitized By Roja Muthiah Research Library&#160;<a class="footnote-backref" href="#fnref:p11-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>ாத்தாட்சிவருடபலன்</p>
+<p>288 Digitized By Roja Muthiah Research Library&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>மேற்படி சக்காம்</p>
+<p>170</p>
+<p>வாாசூலநாழிகை&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-2">
+<p>விஎம்பிவருடபலன்</p>
+<p>&lt;math display="inline"&gt;mathbf{284}</p>
+<p>ഷ്-ബേ-ഞെ</p>
+<p>வாரத்தியாச்சியம்</p>
+<p>ீமேசர்வணக்கம்&#160;<a class="footnote-backref" href="#fnref:p14-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-3">
+<p>வேதைக்கயிற</p>
+<p>வாரமாமங்கள்</p>
+<p>178</p>
+<p>253 வேதைப்பொருத்தம்</p>
+<p>வா 1பஞ்சபட்சி</p>
+<p>வாபபஞ்சகதோஷம்</p>
+<p>107</p>
+<p>வைநாகிகாட்சத்திரம்</p>
+<p>277 வைதிருதி</p>
+<p>வாரமிச்சம்</p>
+<p>விஷய அகராகி முற்றிற்று. Digitized By Roja Muthiah Research Library செவ்வாய் mathbf{24} இபாகு குரு சனி புகன் கேது சுக்கிரன் சந்திர மகாதிசை வரஷீம் 10-க்த சந்திரன் செவ்வாய் இராகு சனி புதன் கேது சுக்கான் சூரியன் Digitized By Roja Muthiah Research Library&#160;<a class="footnote-backref" href="#fnref:p14-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: முகவுரை">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+முகவுரை
+</div>
+</div>
+</a>
+<a href="chapter-4.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. சோதிடகிரக சிந்தாமணி">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. சோதிடகிரக சிந்தாமணி
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,1574 @@
+
+<!doctype html>
+<html lang="ta" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-dli-rmrl-035478-text/chapter-11.html">
+<link rel="prev" href="chapter-10.html">
+<link rel="next" href="chapter-12.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. ஜாதகப்படலம் - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. ஜாதகப்படலம்
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">வீமேசுரஉள்ளமுடையான் (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+மார்க்களிங்கஜோதிஷர்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+கீமேசாஉள் பாடையான
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+பாயிரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+வீமேசாஉள்ளமுடையான்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. கணிதப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. பொதுப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. பஞ்சபூதப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. முகூர்த்தப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. தொட்சிப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. தெருட்சிப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. ஜாதகப்படலம்
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-11.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. ஜாதகப்படலம்
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 ஜாதகப்படலம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. யோகபடலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. அரிஷ்டபடலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. மகாதிசைப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ஷிடவர்க்குப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. கால்சக்கரப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. உண்டிப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. படைவரவுப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. யாத்திரைப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+சாதிருத்தலின் அவையடக்கம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 ஜாதகப்படலம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7">Chapter 7: ஜாதகப்படலம்<a class="headerlink" href="#chapter-7" title="Permanent link">&para;</a></h1>
+<h2 id="71">7.1 ஜாதகப்படலம்<a class="headerlink" href="#71" title="Permanent link">&para;</a></h2>
+<p>இதுவுமது</p>
+<p>(கக்கு) சாரும்வெய்யோனிருபாலுக் துய்யகோ</p>
+<p>ட லேவளிக் தலை வச்சாரிற்றலவியா</p>
+<p>மோசவைங்தின்னொறிமதிமல் தரி</p>
+<p>நீ நமொன்பானும்வெகு தானியாவனே</p>
+<p>க_ றபன்னென் றதெற்கு கலமகள்</p>
+<p>கூடி மற்கோளு தை தன் மசல்வர் முன்</p>
+<p>ரோபாட்புச்சகோதாவன் பறை</p>
+<p>மணிகொளைன்பை வீமேசாளிக்குமே</p>
+<p>(இ-ள்.) இரவி இரபாலும் நட்கோள்கேறிரிற்க அரசனம் புறைம திக்கு இருபாலும் கற்கோள்கிற்க இராஜாதேவிகள்-டு-ம் இடத்தல்கற் கோள் தேறிரிற்கு கல் வோக்கு கல் செய்யில் வெகு தான தர்மங்களேச் செய்யும்-பிக-ம்-இடத்தில் தேறின கோட்கள் மோக்கு கல் நிற்கு தல்செ ய்யில் சகலமும் புகழுக்கேவன்-உ- ப்-இராசியிற் தேரிய கோட்கள் நீற் கினம்-மோக்கினும் கனச்செல்வன்-ாடும் இடக்கில் நற்கோளுண்டாகி ல் கிகேகமும் சகோதாப்பிரியமு முடையவன் தாகங்க வெளல்லாம் அ ணியணியாய் கிற்கில் வற்றுகசெல்கள் — எ-ற.</p>
+<p>இதுவுமது.</p>
+<p>(ககஎ) அளிக்கும்வெய்யோன் கோமதி தாய் தோக்</p>
+<p>தார்களா ரஸ்கு ருடை மக் தர்கல் பி மாஸ்</p>
+<p>விளேக்குமாரிபெல் ஹகாவி தனமும்</p>
+<p>லெய்யமாத் கனெட்டாலேயுளை கீலே</p>
+<p>தளிர்க்கும் கான் குடியென் மழன் குல் கினுக்</p>
+<p>கக்கமன்மையும் தீமையின் சாற்றுக</p>
+<p>வின்க்குக்கிக்கோட்கடைட்டுச்சமேறின</p>
+<p>மெம்பான் இருடுக்காட ரினசத்ததே</p>
+<p>(இ-ன்) இரவி கட்பாட்சி யுச்சத் இல் திற்கில் கட்கோன் நீற்கிலும் பிதாவுக்கு கன்மை மதி இல்லியாகில் மாதாவுக்குச்சுகம் குஜன் உடன் பேறக்தார்க்கென் றம்-குரு புக்தாருக்கு கஸ்விக்கு புதன் கல்வி வெள்ளி பெல்சதிறம் இசாகு இடத்திறம் சஙியால் மானகாலங்ககள் என்றசொ ல்க. இன்னம் இசாசு-லட்-லும்-கன்மை தீமைசொல்லும்படி உதயாசி யின் பலன்கொண்டு தெளித்தபிள்லேக்குச்சொல்க-உ-ம்-இராசி -சுற்றத் தாருக்கு-ாடம் இராசி உடன் மேல் காருக்கு - ம இராசி போனவமும் வாகனசவுக்கியமுன்சொல்க-டு-ம் இராசி மக்கட்டிறம் புத்தி கல்கியுன் சொல்க-கூடம் இராசி பகைத்தும் டிணித்திறம்-எடம் இராசி பென்மர் -அ-ம் இராசி மாணம்-கு-ம் இராசி கருஙிலே மி-ம் இராசி தொழில்கிலே லக-ம் இசாசி-செல்லமும் புகழும் - லிஉ-ம் இராசி நம்கோள் நிற்கினும் கோக்கினும் நட்பாட்சி உச்சக்கோள் மிற்கினும் அவன் பொருள் அவ த்தக்குச் செலவிடாமல் தர்மச்செலவிடும் பகை நீசச்கோளும் பாவக் கோளும் பாக்கில் அவச்சிலவும் தென்டமுக்கொடுப்பன் இர்நில உ தயமுதல்-மெ_-ம்-இராசியும் உற்கோள் கள்மை திக்கோள் திமை அவர கர் தானக்கொண்டு பலன்சொல்க திக்கோள் மரம்கண்டங்களிலும்பகை கீசமாய் நீற்கப் நெந்தால் சுகதேகியல்லன்----------------------------------</p>
+<p>பிணி துர்க்கருமம் சிறை ஆக்கினே தரித்தொம்..</p>
+<p>(ககூஅ) சேலதாக்கொடுக்காட வெல் ணர்களே</p>
+<p>செரிக்கும்போது நாற்கண்ட முக் தியகோள்</p>
+<p>கோலாம்கோள் பகைகீசஞ்சேரி ஓங்</p>
+<p>கொடியர்பாதவர்சேகடர்கற்றன</p>
+<p>னிலா்பாம்புகல் டக்தாறச்சேயெழ</p>
+<p>கேரிஹஞ்சிறைகீர்க்கீழ்க்கொடியரே</p>
+<p>சாலலோய் மிடி சன்னெ முலெம் பணி</p>
+<p>ச சியுறப்பொன் ஹயிர் தறிப்புன் காம்யே</p>
+<p>(இ-ன்) உரூபாரூபமாய் அஞ்செழுக்கிலு-லும்உ பிருமாகப்படை த்த விக்த கைக்களும் கிகின்ற முறைமுறையே நடத்தப்பட்ட பரி பூரணன் கொடுக்காட வென்றம் சர்வடில்லைய வென்றும் புகழாயல் இகழ் வார் செனிக்கும்போது காற்கன்டத்திலும் தீக்கோட்கள் நிற்க மற்கோ ள்பகை சீசங்களில் நிற்கப் தெந்தார்கள்-கொடியவானாய் கொலேயாதக ருமாப் சிவதாஷணாய் எமனுக்காளாகி நாதங்களே அனுசரிக்கவும் ச னி இராகு கண்டத்தலேகிய்கக் குஜன் உதக்கில் கிறைப்படுவன் - 2- யி டத்தல் தீபர் பகைகீசமாக கேக்கில் வறிஞாய் கோயால் மெலியும் சனி உதக்கில்-எ மிடத்தே மதிகிற்கில் அவனுடன் இராக கூடிகிற்கில் பொன்னேக்கானகில்-கை-கால்- தறிப்புக்கபன் அறக்கையும் கழ்றவக் தையும் மெலிவார்பெறும்பேற இதுவாம்—வ-று.</p>
+<p>ஆக்கின் அவயம்.</p>
+<p>(555) 2 min mushi a 51 BENL world of LI</p>
+<p>ருதய்க்திக்காசவெய்யுறச்சுன்னை மு</p>
+<p>வன்றுக்குப்கில்லேயேற்கானுற</p>
+<p>மத் பிற்கே துறகம்ம றாக்கோ கர்</p>
+<p>தின்மைசேய்கரியோனெ ந்ரூன் மீனுத்</p>
+<p>செய்யமாலுறக்கூட்டமுமாகுமே</p>
+<p>தல்லை மாசாங்கிசம்பன் விரல் முலே</p>
+<p>சந்தான்புவிமேவக்கன்சாவிதே</p>
+<p>இ-ன்) மெய்தாலும் மெய்த்தலமும் மெய்யலமும் மெய்ஞ்ஞான முக்கரும் சந்கரு தொடுக்காடான விமேசானாப்பொருனென்றனா த பாவசன் மிகள் பெறபேற இரவியுடனே மதித்தில் கால றய்புன் ணு ம் மதியுடனே கேதுகிற்கில் தலேய மப்புண்ணும் விருட்சிகம் மேஷத்தி ல் குஜன்கிற்க-சனி உதத்த-டையிடம் ச- மிடம் புகளிற்க மேக்கும் பி ள்ளே கூண முடமு்மாமென்க இரவி முதலான காகங்கள் பகை நீசமா தை ஆங்கிசங்களில் கிற்கினும் பெருக்தையா முடையலன்-லஉ- யாக யில் இரவிமதினிற்கில் இரண் கல் ணும்போம் இரவி வலக்கண் மத- இடக்கண் குரு கோக்கில்லேயாற் சொல்வது --- ஏ-ற,</p>
+<p>தரித்தாம் ஆயுதம் அக்கினி இலற்றுல் வாதைபடுவன்</p>
+<p>பறிகொடுப்பன் குருபுத்தான்</p>
+<p>(உரா) சாஷிலாதசமத்தானமோனர்</p>
+<p>சார்வாக்கா நமெட்டிலுக்கியகோள்</p>
+<p>பாவிகோயாந்கருவியாற்பங்காதப்</p>
+<p>பகையுக்கமும்பன் னிரல் டெய்தமே</p>
+<p>மேலார்கொளமேதையிரண்டுபொன்</p>
+<p>மெற்றமேகுருமைந்தனல்லாட்டுறந்</p>
+<p>தாவுகோணிறஞ்சாதியுமிக்கில</p>
+<p>தாரிகல் கொப்பார் நற்றவேயரே</p>
+<p>. (இ-ள்.) அழிவில்லாத பெருந்தகைமையுடைய சமத்தர் விமேக ைப்புகழாமல் இகழ்வார் சனிக்கும்போது-சுடம் இராசியிலும்-அ-ம்இ ராசியிலும் திக்கோள்-மகை நீசமாகனிற்கு தல் கோக்கு கல் செய்யில் க ற்கோளில்லேயாகில் தாரக மிடிகளாலும் கருவிகளாலும் அக்கினிகளா லும் வெகு வாதைப்படுமென்க பாலக்கோள் கீசக்கேட்பார்க்கில் நிற்க ப் தேக்தான் பொருளெல்லாம் பகைவரும் இராசாக்களும் கொன்னு நெ ன்க இதய இராசியையும் மதிலக்கினத்தையும் குருகிற்கு தல் கோக்கு அல் செய்யில் குரு புத்தானென்க இப்படி அல்லாதது தெர்க்குப். தேர் தானென்பது உயிருடலே கேக்கின காகங்களாலே கிறமுஞ் சாதியும் கு ணமும் திசைக்ளும் முன்சொன்னபடி தல்லாங்கண்டு குத்துளைக்க வ ல்லவன் பூலோகப்பிர்ம்மா-ஏ-ற.</p>
+<p>WIT</p>
+<p>AGAL BISSID.</p>
+<p>(உராக) தலேவா கியாடா தயிர்பூர்வமே</p>
+<p>சாலொடாறுமெய்க்தேய்வுதற்கோனை</p>
+<p>பிலகுமேனாபதான்டகாக்காறிலே</p>
+<p>பெய்தமுன்னோமுன் மமுன் பின் வர்பின்</p>
+<p>குலவுமோனாமுக்கூறி தகொண்டதைக்</p>
+<p>Endonian maint mais an and an and a</p>
+<p>BOGET LI DQL is soft is Blow BUILGES</p>
+<p>டேன்றவடைடுக்கடைருவைக்கதே</p>
+<p>(இ-ன்) தொகத்தலேவான இரவி ஆட்சியான சிங்கமுதல் - க- இரா சிபும்-உயிரென் மட்-பூர்வமென் மம் இவ்வாறிலும் கற்கோள் கிற்கில் - உ பிட்காட் தக்கோள் கில்கில் உயிரழிவுகும்பமுதல் - கு-இரா சியும் உடலெ ன்றம்-அமாபட்சம என்றமறிக இவ்வாறில் கற்கோள்கிற்கில் சுகதேகி பென்றம் தக்கோள்கிற்கப் பிறக்தவன் பிடை தேகியைன்றறிக மானு மோனையும் தெக்தகாளும் அறியாதார்க்குச் சாதகம் கிச்சயம்பன்னும் படி ஒற்றித்த ஆண்சாசியாகிய மேஷம்-மிதனம்-சிங்கம்-துலாம்-தனுசு கும்பம்-இவைகளுதிக்க வினவினபோது மேஷாதி ஆதுக்குளென்..!ஆ ண் இசாசி முன்னவையாகல் மேஷுமுதல் மூன்றக்குளென்க பின்னமா யால் கர்க்கட கழுதல் மூன் றக்குளென்க மேற்படி இராகியை மூன் ற காறுக்கி முதற்காறுகில் மேலும்-கடுக்காறுகில்-ரிஷபம்-கடைக்காறுகில் மி தலமைன் மறிக கர்க்கட கமுதல் முன் றக்கும் இய்கெறியேகொள்கமு தற்கானுல் அந்தக்காறுப் மூன்றுகாறும் து அந்தக்காறை சு. ஆக - ஈந் த அப்போவுற்றப் பட்சிக்காலைன்றறிக பெல் இராசிவு திக்கில் துலாமு தலா றக்குளென் மறிகமற்றது முன்சொன்னடி நீச்சயம் பண்ணிக்கொள் கத அப்போ தேறிகிற்கிற தொக்கிலா ஆம் கோக்கினும் இன்ன நான ன்றம் இன்னவாமென்றம் இன்னமாதமென்றம் இவ்ன வருழுமென் றம் ஆகமக் தகனைஸ்லாக்தெரிக்கு தகையாமற்சொல்க-- எ- மு.</p>
+<p>இலக்கினபலன்,</p>
+<p>(உளஉ) உதயபாறைவுசூரபிமானியா</p>
+<p>மத்தமன் மதபோக வான் சலர்சேய்</p>
+<p>முதயகோபிபுதன்ஞானியாகனான்</p>
+<p>முத்தியன்பன்குலவேக்கன் சுங்கனே</p>
+<p>யதிக்கொல்வன்ச கரிமன் போ கியா my Gan sagura Bic Sont.</p>
+<p>மதியணிர்தசடையர்விடேசர்தாள்</p>
+<p>வணங்கியெட் கிலலியறிர்தோ துமே</p>
+<p>(இ-ள்) யாதாமொருவன் செனித்தபோது இரவி இலக்கினத்தில் கேறிநிற்கில், சூரன் அபிமானி உத்தமன், இலக்கினத்தில் மதிர்தல் போகவான் தாட்சண்ணியசிலன், குசன் நிற்கில் கோபவான், சூான் அடு மானி, சவுரியன், சபலன், யுத்தபோகமுள்ளவன் கலகமுள்ளவன் ஆயு கூஅப்போசி, வீான், வியாதியுடையவன், இலக்கினத்தில் புதன் உச்சுமா ககிற்கில், ஞானி-விருத்தன்-புத்தவின்தாா சிலன் காவியலட்சனை மறிய ன் நீசம் அஸ்தமனமானுல் அற்பவிக்தை-பகை இராகியில் நிர்கில் ஆன் னிய வித்தையடிக்கும் இலக்கினத்தில் குருநிற்கில் உத்தயோகன்- கு கிவேஷ்டன் சரீர மழகுடையவன், பாக்கியன்தரியுடையவன் இராஜசே வை யுடையவன் ஆக்மசவுச்சியமுடையவன் மனேபலமுடையுவன் 🚑 னதான்னிய விதியில் ஐஸ்வர்யமுடையவன், உச்சத்திலு தயமானுல்பட் டாபதேகத்தலேவன், இலக்கினத்தம் சுக்கிரநிழ்கில் அதிகசெல்ல. முகுட ய சுகலான், சேசன்னத்தையுனடயன் வைகுணமும் சரீரமழகியன், பக் தைகுணமுடையவன் புக்தாவர்க்கனேயும் கேவப்போமனை பத்தியுமு டையவன், கிராஷி பலிப்புள்ளவன் தான் சு கித்த வாழப்படும் இலக்கின த்தல் சனியில் மனேவிய தியும் எல்கோமும் சரி ஆவசியமுடைய ன் இவை சேஷக் தாத்திலாகு தல் நிழகல் பாபுக்கள் சன் பானிக்கவும் க ாமஜனம் ஜன்மானிக்கவும் வித்வாளம் பூமியுடையனைமாம், இலக் கினத்தல் இராகுகிற்கில் விஆவியாதியுடையன் கீசபோகி, குஷ்டவெளு ப்புடையவன் புக்தா எனன்- அங்கபோகி-விவாகசிலன் பரிபூதன் இலக் கினத்தில் கேதுகிற்கில்-விஷாகே சரீர மெல்லிதாயிருப்பன் பல்மீகன் இவை கட்பாட்சியுச்சத்தில் வலிபெற்றுகின்றகோளின் திற்புறிக் துசெ லலுவது – எ-ற,</p>
+<p>உ-ம்-இடப்பலன்.</p>
+<p>(உாக)லையபாதக்குடிப்பொருட்சேதமா</p>
+<p>மதியின் மாதனஞ்சேய்கடுஞ்சொல்பு தன்</p>
+<p>குலவுகள்மொழிப்பொன்வெகுசெல்களு</p>
+<p>கூறுவாய்சொற்பலிக்குங்கரியவ</p>
+<p>ன வேவு தற்கு டி பாம் பு வரில் விட</p>
+<p>மணி ந்தகே து வலி நூட லா ஞ்சோலு</p>
+<p>பில்கு மெங்கள் வீமேச பைப்போற் தியே</p>
+<p>Bani, and Lovies will will Gue</p>
+<p>(இன்) உ-மிடத்தல் இரவிகிற்கல் மக்களாலும் இராதாக்களாலு ம்,பொருட்சே தமாம் உ, மிடத்தல்-மதி உச்சதை கிற்கில் தலைான் பக துககமும் புக்திரசுகமுமுள்ளவன், லல்லவசனமுடையவன் வித்வானும் பகைகீசமா கல் அற்பபலம், கட்பாட்சியாகில் பாகாரியப்போவிர்க்கியாம் ஸ் திசொல்கேட் பன் உ- மிடம்-சுசன்-கிழ்கில் கடுஞ்சொல்லுடையுவன் பலவிதத்தி தும் தாலியாசன்,கோபவான், தந்தரோகி-கண்டித்துச்சொ ல்லும் கலகப்பிரியன்-உ-மிடம் புதன் நிற்கில் கல்லவசனஞ்சொல்ல வல் லவன், தனவான் சுபத்தாவியமுடையவன், வாகனபுத்தன்,கணக்குக்கா சியங்கள் சொல்லச்சமர்த்தன் உ-மிடம்-குருகிற்கில் வெகுசெல்வுன் தன வான் தயாக வெகுசவாக்கியமுடையவன் சமான் வாசனமுடையவன் இராஜப்பிரியன் சொல்லும்பாக்கு பலிக்கும் ஆயுகடையவன் விரியமு டையன் புத்திமான் தான் சுகித்துவாழப்படும் புத்தா மித்தா களத்தா சகம்படையவன்-உ-ம்-யிடம் சுக்கிசன் வீற்றில் வாசா சித்தியுடையவன்வெ கு அன தானியமுடையவன் கிருஷீவிர்த்தியுடையவன் பாசித்தியுடைய வன்பாமாத்மசீலன், கதை காவியஞ்சொலல வல்லவன் வித்யாப்போச முடையான்-உ-ம் யிடம் சனி நிற்கில் அக்குடிக்குக் கலேவுண்டாம் தா விபாசம் விறேதஞ்சொல்ல வல்லவன் அர்பதேசசஞ்சாரன் உபமான க்களுக்கு கூட்டிச்சொல்லும், உ-ம் யிடம் யிராகு விஷவாக்குடையல ன் பிக்கிஷ்ட நசொல்லும்-டைம் யிடம் கேது கிற்கில் சம்போ மிக்க வாத் க்கசொல்லும் சமலன் துஷ்டவசனன் எல்லாரையும் தூலிப்பன் என்று எடேகாளப்போற்றிப் பலாபலன்சொல்லுவது ----- எ- ற.</p>
+<p>ாட்-ப் பிடப்பலன்</p>
+<p>(உரச)பியங்குமூன்றிற்கதர்புத்திமான்மதி</p>
+<p>பிலங்குடன்பிறக்கார்குசன் தீபன் மான்</p>
+<p>பயற்றுகல் வியன்பொன் சவுபாக்கியன்</p>
+<p>மா நிடிக்தாவினன்கு காத்து மாத்</p>
+<p>தயங்கொருமுகளேக்கே தவேற்</p>
+<p>றக்கலோகப்பியன்பலமுளான்</p>
+<p>செயங்கொளும்வி மகாதர் தாள்போற்றியே</p>
+<p>- செய்யகேட் கடி மக்கள் விரும்புமே</p>
+<p>(இ-ன்.) நடம் பிடத்தல் பிரவிற்கில் புத்திமான் சவுயரி போதாக் கைட்டனே கணேகமா பிருக்கும் கண்ட மட்சணை வை வைகிக்கும்- நடம் பிடப் மதியகேல் போதாக்களுடையலன் குரன் பலர்தாகியஞ் சேர்க்கவ ல்லவன் வித்தை கிரானம் பண்ணும் கடம் மிடம் குசன் கிழக்ஸ் சூர in eloiging point and while the man and a child a de liger தனறுட்பன்னும்- நடம் புதன் கிற்கில் போ தருகுணமுடையல் ன்- போபலன் சுவாகன் சகலமும் அறை விக்கும் அப்பவிக்கையுடையன ன்- அன்னிய சங்காசர்க்கன் குரு மிற்கில் சவுபாக்கியன் தொதுருக்கமு டையவன், இலட்சுமீகாமுடையவன்- இராஜசேவை யுடையவன் தானி னேத்தது சாதிக்கவல்லவன் பரிழுகன்லோகவசியமுடையவன்-சுக்கான் நீற்கில் புத்தியினன் பாபுகுணமுடையலன் கிருதிபண்ணவுச்சாகமுன் ளவன் இனிய பட்சண முள்ளவன்- சனிமிழ்கில் சுகாக்மா சுகஸ்ரீயைய டையவன்- கேகமுமாகமமுய் சுகமுடையவன், பரிஞானமுடைய வன் தான்சுதித்த வாழப்பிம், தனதானியவர்த்தனேயுடையலன்-இராகுகிற் கில் முகபேக் திரக்கவசனி சபலன் போதாக்களுடன் இதங்குழைச்சலு டையவன்- மீமான் கேதுகற்கில் லோகப்பிரியன்பலவான்பந்துடையன ன்போதார சுகம்குறைச்சலுடையவன் இவையெல்லாம் செயங்கொடுத் தாட்சிக்கு விமாகாபாகார விந்தத்தைப்போற்றி வலிபெற்றகோளின் றிறமறிக்து சொல்வது --- எ- மு,</p>
+<p>சடம் இடப்பலன். (உளரு)விரும்புகாலெரிபக்துபொல்லான்பத</p>
+<p>பிக்கதாய்க்கிடையானங்கிமேதுகன்</p>
+<p>வரும்புகன் சவுபாக்கியன் பண்டிகள்</p>
+<p>மறையவன்குலாயகன்சம்பன</p>
+<p>னரும்புகர்சுதமார்க்கமுளான்சனி</p>
+<p>யங்களே கியாவு விணி மிடர்</p>
+<p>தாரும்பர்கேது கலகப்பில்னுக்</p>
+<p>தய்யனுக்தொடுக்காடதைப்போற்றமே (இ-ள்) ட- ் இடம் இாவி பக்து சுகம்குறையும் மதிதாய்க்கினியலன் தான் சுகித்து வாழப்படும்மாத்திரையறிக்கவன், பக்துசுகமுடையவன்-பரிசு கைக் முடையல் வாஹா ோஹனன், சுகங்களே அனுபவிக்கு மகிருஷி பல் வைவல்லவல் - குஜன் - நிற்கில் மேதகன் சுகமிலா தான் - சுதேன் - மாக் காஹவாசி சுகங்களே அனுப்பிப்பன்-புதன் - நிற்கில்சவுபாக்கியன்பன் டி தன் சுபாவிகவான் இராஜசேவையுடையவன் - கொஹவர்த்தனேயுடை யவன்-புக்திமான்-போகவான்-லாஹனயுக்கன்-பாத்துள்ளவன் - குரு-நில் கல் குலநாயகன்-கத்தன்-புத்திமான்-போகவான்-இராஜசேவையுரைடய வன்-காஹவர்த்தனேயுடையவன்- சுனமீனன்-சுக்கான் நிற்கில்சுகமுள்ள செல்வமுடையவன்-புக்காமிக்தாகளத்திர சுகமுடையவன்வா ஹயுக்க ன் தாஹசுகமுடையுவன்-சனி நிற்கில் ஆங்களே தெற்பசுக்-சஞ்சலவி தபன்-மானவியாத- கனதனமினன் - இராகுகிற்கல்-போக- தரித்தான்-பு த்தியினன்-பந்துக்கமில்லான் தக்கி தலான் எல்லாமேடு மி தமிலான வி ஆ ·போகி-சு-ம்-இடம் கேதாகம்கல் கலவறப்புரியன்-விஷயோக்-பவயினன்- மாத்தாபோகமுள்ளவன்-இவையெல்லாம் காகவலிய மிர்த சொல்ல துவு</p>
+<p>ரு-ட்றடப்பலன் (உாசு)பேற்றமைந்தரியேக்கும்பதாமத</p>
+<p>புத்தாதபன்செய்கன் நியற்றவ</p>
+<p>வேற்றமானலனுக் துமனூனியா</p>
+<p>மிற்றவன்புக்குவாசா எசு த் தியா ஞ</p>
+<p>சாற் இலைக்ப்பியன் என்சேயிலான்</p>
+<p>மக்கா குகொடியன் மகவிலான்</p>
+<p>ேற்ற முன்ட தை சா மெய்ர் நானியார்</p>
+<p>சுத்தகற்றெடுக்காடதைச்செல்லுமே</p>
+<p>(இ-ல்) இம்-இசாசியில் இசவிரிற்கில் தொயீனன் ப்க்து சு மும்பனே க தமில்லா தான்- கிரக்ககம்-அற்பம்-மத கிற்கில் மாதாசு தமில்லான்- குசன் கிழ்கில் கன்றியில்லா தான்-புத்தியீனன்-சுசிலன்- டனதில்ஒருமா ஹஞ்சுக பில்லான்- யாவருட னும் பிரதியில்லான்- துவேஷ முடையவன்-புகன்-தி ற்கில் சற்குணன்- ஆக்மஞானி நிரூபசேவிதன்-வித்வான் - சகலகலேவி த்தையும் காலியாத்களும்-வல்லவன்- குருநிற்கில்-புத்திமான்-ஆசாரதித் தியுடையவன்-மனேபல முடையவன் - புத்தா மித்தா களத்தாக்கமு டையன்-அறிவுள்ளவன் மனதழகியன்-கலகப்பிரியன் - சனிகிற்கில்புத்தி யினன் புத்தியினன்-எண்டாளசித்தன் - இராகுகிற்கில்-கொடியவசனன்- பகவிலான்-மனதலொரு காளுஞ் சுகமிலான்-சுகர்மன்- சனத்வேலு டையவுள் விஷசுபாவமுள் வன் கே துநிழ்கில் உதா எண ஞானி சபலன் கத்தாகபதொடுக்காடரைத் துதிக்கவல்லவன்------------</p>
+<p>சும்இடப்பலன். (உளது சொல்லுமாறிற்றபனன்புரபலன்</p>
+<p>சோமன்சஞ்சலபோகிசெய்வாய்கலன்</p>
+<p>வெல்லுமால் பிணிவியாழம் தபொலான்</p>
+<p>வியம் தமீர சத்தாவிகள் மாரியே</p>
+<p>வல்லசம்பன்னன் எ சாகு மா குப்பிணி</p>
+<p>டிருவுகேது வனுக்கூலசத்துரு</p>
+<p>Questan que on in af wer at 50</p>
+<p>Corpations and some unGa</p>
+<p>(இ-ள்.) சு-ம் இடம் இரவிற்கில் பிரபலன் அதிகபெலயான் பூர யான்-குணவான்-போபுசேவிதன்-மதமிற்கில்-சஞ்சலரோக அக்கினிப ங்குறைக்கு சரீரம் அழகியதாய் ஆல்சியமாயிருப்பன் குசன் கல்ல கு ைமுடையவன் சர்வகாரியலாபமுஞ் சத்தாருசங்காரன் புத்தாதிர்க் கமுடையவன் புதன் நிற்கில் விவாதலிலன் வியாதியஸ்தன் நிசவாக்குச சொல்லும் பரிபூகன் குருநிற்கில் கொடியன் பரிபூகன் பலயீனன் சத்த ருசெயமும் லோகதீபமும் அற்பன் சுக்கொன் கிற்கில் பாரியர் சுகமும் ப ம் தசுகமும் அற்பன்-விஷசிலன் பலனையுங்குப்பன் கிலகம் பண்ணுவ ன் புத்தா மித்தாகளத்தா மகமும் பொடுமணமுடையவன் சுப்தேகி யின்பலன் இராசாக்களாலும் போமணர்களாலும் சன்மானிக்கவும் வல் லன் இராகு நிற்கில் மாருப்பிணியுள்ள குஷ்டரோகி கேதுநிற்கில் அன கல சத்தாரஎன்ற எலல்யில்லாதவடிவான வீமேச் தாள் வனம்க காகங்களின் வலிகல்லடு சொல்வது - எ-ற.</p>
+<p>எ-ம் இடப்பலன்.</p>
+<p>(உள அ) இசைக்கலேழிற்கதிர்கிறமாதன</p>
+<p>னிம் துவுக்குச்சம் தானச்சமர் த்தன் றீய்க்</p>
+<p>சசந்தகோடு சமனன் தொபுமால்</p>
+<p>கனிர்தசொல்லன்கலேவல்லன்மர்தி</p>
+<p>யுசந்தமா தவன்செல்வர்புரா தன்</p>
+<p>னுக்தமன்சனிபுக்தாலீனாபாம்</p>
+<p>பசந்தபோககொடிகளுங்கே தமோ</p>
+<p>பையர்வீமேசர்சொற்படியாகுமே</p>
+<p>(இ-ன்) எ-ம் யிடம் யிரவிற்கில் யிருபாரியாக நகாபருடையலை பாசுகதாஷி-அகன்றவன் வரிபாடவல்லவன் வியாதியஸ்தன் - மனேபல ் மில்லா தவன்-எ-ம், மதிலிற்கில்-புக் பித் களத் சகமும் அர்த்த இத்தி யும் சுகப்பாதாபமும் - சௌபாக்யமு முள்ளவன் குசன்-கிற்கில் கோப முடையவன்-கடி எப்பலன் தரிதன்-கலியா தியுடையலை-புதன்-நில்கி லமிர் துவசனன் புக்ட மித் களத் சுகமுள்ளவன் புதாவிலும் அதிசன் ஸ்தரீசொய்கேட்பயன்-யிருபாரிய சித்தியுடையலன் அறிவுள்ளவள் -எ ல்-கருநிய்கில் குருவிசுவாசன்-களத்தாசுகமுள்ளவன் பிதாவிலதிகன் தீ ர்த்தியான்-போதானி-பகையுள்ளவன்-ஞானி -சுக்கிர நிற்கில் புத்திரசுகமு ள்ளவன் பாக்கிய புடையவன்-பொபலன்-சினே கதபுக்த விஸ் தாரசிலன் சனி-நிர்கில்-கீபடன்-புத்தியீனன் -ஸ்திரீசாவகாசமுள்ளவன் பாயகர்ம் மி-விருகஸ் திலாபயுடையவன்-யிசாகுகிற்கல் விஷபோகி கன்னில் கமுடையலன்-தந்தபோக முள்ளவன்-உதாரன்-புத்ர மீனன் - கேது நிற்கி ல்-பாதபோகி- கலதா முடையவன்-தேகபோகி - விஷகோசமுடையவன் பிவையெல்லாக் காகபலனற்கது விமேசர்தானே கினேக்குசொல்லது</p>
+<p>(WEr)</p>
+<p>அ.ம்-இடப்பலன்</p>
+<p>(உளக) ஆகுமெட்டிலருணன்கு வலா</p>
+<p>வமுதவிக்கழகன்பலவினன்சேய்</p>
+<p>லோகவில் கலன் றா தவனலன்</p>
+<p>லேபியந்தனனீசமனதனன்</p>
+<p>ோகவான் பொட்சேவி தனுகு ஞ்சுன்</p>
+<p>புத்தயீன்வணிஞானிகேதுவே</p>
+<p>தோயைகளுக்கன்பன் மயான குந்</p>
+<p>தப்பவி மேசர் தான த் ததக்குமே</p>
+<p>(இ-ன்) அ-ம் இடம் இரலிகிற்கில்-சுகமிலான்-தனமினன்- விதலன் சர்த்தல் விபாதயுடைவன் இருபாரிசுத்தயுடையவன் மனேடலமில்லா அன்-ஆம் இடபற்க நிற்கில்- அழகுடையவன் பெரித்தன் மா துறவேலி குசன் நிழ்கில் பலயினன் புத்தாயினன் குனஸ் சண முடையவன் பேர்கி கலஹபாரியர்-சித்தயுடையவன் சரீரமெல்லியன் தூஷகன் நீசகர்ம்பி பதன் திழ்கில் - கல்லமன துடையலன் மனேபலமில்லா தான் - குருனிற்கில் கீசமனகன் வைன்-பரியூதன்-வசனத்வேஷி அற்பபுக்தா வான்-ஸ் தரி சித் தியுடையவன் சுக்கான் னிற்கில போபுசேவிதன்-தனையான் புக்ச-மித்ச க எத்ச சகமிலாதான் மலேபலமுடையவர் சனினிய்கல் புத்தியினன் போத-போசனசவுக்கிய மில்லாதான். மிராகு விழ்கில்ஞானி விலுசிலன் கேதனிச்சில் அறிவுள்ளவன்-போகவியாதியுள்ளவன் சத்பாரியர் சித்தி புடையவனைத் துய்பாகியவிமேசனாத்ததிக்கும்---எ-அ.</p>
+<p>(ଯିଗ୍ )</p>
+<p>குட்ப் பிடப்பலன்.</p>
+<p>(உால)ததிக்குமொன்பதலபானுகபேகியாஞ்</p>
+<p>சோமப்புக்கணியாசெவ்வாய்கொலபாவிடான்</p>
+<p>மதக்குமாதவன்பொன்சகலாகலன்</p>
+<p>மாரிசெலவன்றருமனரிமக</p>
+<p>கிதத்தலும்படி நிசுக்க்குறை.</p>
+<p>யிசாகுவா தற்கொடியனிருவின<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">1</a></sup> (இ-ள்) கூ-ம் இடம் இாவிகிற்கில் குரோதமுடையவன் செறவிக ண்டகன் கோடு பரியன் புக்தாயீனன் மதி கிற்கில்-புண்யவான் மாக்கிய முடையவன் புத்தாருடையவன் லோகப்பிரியன் குஜன் நிற்கில் பொணி களேவதைக்கும் பாபகரம்மி அதிஷ்டமில்லாதான் வெகுசலமுடையன் புக்கிவான் அதிகமும் தனவான் காரசிக்தையுடையவன் துவேலு டையுவன் கலகப்பிரியன் புகனிற்கில் தப்சுடையவன் தர்மவான் வித்து வான் புத்தா மித்தா சுகமுடையவன்தேவதா பக்தியுடையவன் அர்த்த லாபமுடையலன் ஆசாரமுடையலன் களுனிற்கில் 'சகலகலாப்களே ன் கல்ல ஸ்திரீ கையயுடையலன் சுச்தி எளிற்கில் செல்வமுடையலன் ஞா னி புக்திர களத் ககமுள்ளவன் சற்சனசேவையுடையவன் தர்ம்மத்தி ஸ்மன துடையவன் கேவப்பாமன பத்தியுடையவன், வஸ்தாபாண. பூஷணமும் கோவர்த்தனமு முள்ளலன் சனிரிற்கில் தர்ப்பின்க்குகள் குறைந்தவன் குருவுயகாரபுக்கியுடையவன் இராகுனிற்கில் விஆரோ கமுடையவன் விரத்சிலன் உடன்மேந்தார் குறைந்தவன் சேதுனிற்கில் அதிஷ்டமில்லாதவன் பாயகர்மம் அதிகமாயுன்னவன் செயதபலர்ச்சித ன் புக்தாமித்தொருள்ளவன் சவுரியமுள்ளவன் தர்ம்மவான் பிரீதியல் லவன் இப்படி கல்வினக்கிடாய் கற்கருமங்களேச்செய்து வீடிகாதர்திரு வடிக்குரித்தாலார்.---எ-ஸ,</p>
+<p>ல-ம் இடப்பலன்.</p>
+<p>(உராமக) விளங்குசூரியன் பத்தி வில்வேக்தா</p>
+<p>மிக்கவிக் தவிராசசம்பன்னர்சேய்</p>
+<p>களங்கில்பூமிசமைப்பன்போதானியாங்</p>
+<p>கருணவாகன் வாக்திகனைங்குருக்</p>
+<p>துளங்குசெல்வன்சுகசீவிசுக்கொன்</p>
+<p>குால்மாதன்றனவானிராகுமேற்</p>
+<p>களங்குகன் மனீசன் கேது ஞானவான்</p>
+<p>கரத்தன் வீ மேசு ராழகாட்டுடும</p>
+<p>(இ-ள்.) ம-மிடம் இசவினிற்கில் வேந்தாய் தனவானமாய் தேல் தாபத்தி குருபத்தியுள்ளவனுமாயிருப்பன் மதி-னிற்கில்-புத்திமான் சூ ான் கான் சுகித் துவாழும் கு ஜனிய்கில் பூமி ஆளுவன் போதானி கான் சகவான், புதனிற்கிஸ் சிற்பவித்தையும் வித்யாபா ஞானமுமற்குவன் அ றிவுவுடையவன் சத்யவாசகன் காயியகணிதாதி வல்லவனமாய் குசலவி த்தையுடையலனுமாய் இருப்பவன் குருனிற்கில் செல்வ முடையலன் அமோனிகுலவித்தை பரிகரிக்கும் புக்கிலல்லவன் புத்ராண்டாம் சுக வான் தனவானி வாகனமுள்ளவன் சுபத்தாவியமுடையவன் இராசசே வை யுடையலன் போதாபமுடையலன் சுக்கானிற்கில் சூரன் அமோனி இரத்தியான் புத்தியான் விரத்தியுடையலன் தனவான் பொகிரத்தியுமாய் அதேக சுகமும் அதிக ஐஸ்வரியமுழுடையவன் சனிரிற்கில் தனவான் குசன் பாபுசேலையுடையலன் பிற்புத்தி முடிக்கலல்லவன் தனம்தேட வல்லவன் இாகுனிற்கில் கீசகரம்யி ஞசலன் இாணமிதன் புத்தாசுகமி ஸ்ஸான் கேதானிய்கில்உச்சாகவல்லவன் ஞானப்பெருஞ்செல்வன் எ-று.</p>
+<p>லக-ம் இடப்பலன்</p>
+<p>(உராம் உ) காட்டுமேபத்தென்றரிபாக்கியன்</p>
+<p>கரதசோமன்சகலசம்பன் எர்சேப்</p>
+<p>கட்டுமேயிகுசெல்வன்பு தலைன்</p>
+<p>கு வு வன் பெருஞ்செல்லன் கக்கி என்</p>
+<p>டை பொண்டுமமைச்சனியாகனன்</p>
+<p>சாகுமர்ம்மியாக்கேதருட்செலனும்</p>
+<p>HiBGONDAGERGE phainpli</p>
+<p>புனிதாகமேசர்தானப்புகழுமே</p>
+<p>(இ-ன்) மக-யிடம்-இரவிதேறில் நில் சகலமாக்கியன் கிரத்தமான் தனவான் புத்தாவத்தவேயும் தெய்வப்போமண மததியுடையவன்போக .வான் ஆளடிமையுள்ளவன் மதினிற்கில் சதலகுணசம்பண்னன் தனவா ன் புத்திமான் புத்தாருடையவன் ஆளடிமையுண்டாயிருக்கும் குஜனி ம்கில் தனவான் பரிபூதன் போபலன் தான்பம் வர்த்திக்கும் தான்ககித் தையாழும் சூரன் புக்தாசுகமில்லான் மனதிலொருநாளுஞ் சுகமில்லான் புதனிற்கில் தனவான் பாதானி அறிவும் போகங்கள் ஆசாரங்கள் சொ ல்லும் மலதாத அர்த்தமுன் சித்திக்கும் புத்திர மித்தாத்களைமுன டாம் குருனிற்கல் ஆசாரியனும் பலஜாத அர்த்தமும் வரும் புத்தாரும் ஆளடிமையும் வாகனமுடையவன் போபு சம்பக்தன் சுக்கி எளிய்கல் ஆளடி வைய்கள் சுயத்தாவியமுடையவன் வெள்ளி வெண்கலம் வர்த்தக்கும் மனேசுகமும் தன் துடைய காரியம்முடிக்கவல்லவன் சனி கிற்கில் தனவான் ஆனடிமையுள்ளவன் இராகுனிற்கில் மர்ம்மிசபலன்த ரம்மயில்லாதான் புத்தாரில்லாதான் தான் கேதானிற்கில் லோகப்பிரிய ன் அர்த்தவான் சக்திகுறைக் தவன் - லிக-மிடக்தேறி நின் மனேளின் பெ லமறிக்து கமோதானப்புகழ்ந்து அறிவது -- எ- ற,</p>
+<p>(mathbf{L} boldsymbol{omega})</p>
+<p>லஉ-ம் இடப்பலன்,</p>
+<p>(உளமாட) புகழுமார்த்தாண்டர்க்கோ நாண்கணெய்</p>
+<p>பிரிமதிக்கங்கவினாமம் இயே</p>
+<p>கிகழும்பாரிகோய்புக்கலோகப்பகை</p>
+<p>கெடிய பொன் வழக்கோ ந்சுகளை லன்</p>
+<p>மகிழுகன்மைசனிமுகோகியா</p>
+<p>மத்தர் பூணாமேல ழக்கோ மாக் , தகழுங்கேதுசெகவாதகோட்டிறஞ்</p>
+<p>செப்பும்வீமேசர்சேவடிக்கேற்கவே</p>
+<p>(இ-ன்) மிஉ-ம் இடம் இசவினிற்கில் நயனசோதமுடையவன்குண ங்களுறைஞ்சிருக்கும் விகலன் சூத்தா இலெறுக்கை மகினிற்கில் அங் கஹினன் எந்கோமும் பசித்திருக்குங் தலேஷ முடையலன் பரிபூக ன் குஜன் கிழ்கில் ரோகபாரியர்த்தியுடையவன் துக்கிதன் கயனவிகாரி யஜாதிகள் வெறத்திருக்கும்அசனசயனசுகம் இல்லா தவனுமாம் புத னிற்கில் லோகம்வெறக்கவுக் காசசுகமாலசிய முடையவன் பாரியர்சகி தன் வித்யாப்போப்பொசமில்லாதவன் ஆசாரக்கிருதன் தவேஷமுடை யவன் அங்கயினன் குருனிற்கில் வழக்கோரஞ்சொல்லுவன்பா மகர்ப்பி அழிவேறினவன் இரணைக்கான இராஜவமிரமுடையவன் போகம் வெ றுக்கவும் சுயதாத பட்சமில்லாதவன் சுக்கானிற்கில் தான் சுகித்தவா ழவன் தேக சுகமுடையவன் இஷ்டான்னமுடையவன் குலவித்தை ப டிக்கவல்லவன் சனிதிற்கில் முகரோகி விவாதசிலன் பரிபூதன் இரகு னிற்கில் வழக்கோரஞ்சொல்லன் அழியேறியிருக்கும் அன்னியகாவு பரிபாலன் கேதாரிற்கில் பலவான் தேகவாதி அழிவேறினையன் சயனசுக மில்லான் இப்படி இந்த-ல 2-இராசியிலும் நவக்கிரகங்கள் நட்பாட்சி பு ச்சத்திற் நேறிரின்றகோளின் மகாதிசைகாலச்சக்காம் அஷ்டகவர்க்கு விக்துகளேறின இராசிகளில்பெலன்பெற்ற கொகங்கள் வருகிறபோது க ன்மைகள் கரும் பகைக்சமாய் அஸ்தமனமானல் அக்கர்தத்தினை</p>
+<p>61 W ச்சக்காங்கள வருகிறபோது திமை உண்டாக்கும்—வ-ற, (உக)</p>
+<p>யஉ-இபாசிபலன்-முற்றீற்ற,</p>
+<p>വര്യലാൽ,</p>
+<p>இலக்கினமாவம் செல்வவான் அழகுடையவன்.</p>
+<p>(உளம்ச) சிழந்தசந்தி குரிய ொட்சியில்</p>
+<p>சேர்க்திருக்கப்பகலுமிசவிலும்</p>
+<p>தேறக்கசேய்டிகாபாக்கியயோகமாம்</p>
+<p>பிறக்கில் வட்டையில் நெறியேசுமே</p>
+<p>Manpis A Guiur Bubiles and Banger</p>
+<p>சேத்தாலாபஞ்சுபர்கோக்கத்தேறினுள்</p>
+<p>குறைக்கமெய்யன் நிவிமோர்க்கன் பாய்க்</p>
+<p>குலையத்தோர்புகழக்குலவுமே</p>
+<p>(இ-ன்) இலக்கினபாவத்தில் பூர்வபட்சத் தடிதியும் இரவியும் கூடி கிற்கச் வசனைகாலம் பகலிலானுல் இதுமலாபாக்கியயோகம் இதல் ஐர தகமானவன் மகாபாக்கியவானம் இப்படி இரவி மதி ஒரு இராசியிற்கூ டி அந்த இராகி இரட்டித்த இராகியுமாய் அதுவே இலக்கின்மாக இராக் காலத்தல் ஜெனனமானல் அதுவும்மகாபாக்கியயோகம் தோதிபதி ட்பட்சிஉச்சத்திலாதல் சுபக்காக இராசியிலாதல் தேகலக்கினத்திலா தல் தனலாபகேந்தா திரிகோணங்களிலாதல் இருக்கிலும் இப்படிக்கது த்த இசாசியாதப்தயேடே இந்ததோதபத்கடி இருக்கினும் அவர் ள் கோக்குண்டாயினும் இயன் தேகம் அவயவங்களெல்லாம்கன்றுய் வி மோக்கன்பாய் குயலயக்கோப்புகழக்குவாவுவர்—எ-று.</p>
+<p>சீமான்குண்கு பழக்கியலை உடையலன்</p>
+<p>(உளமிரு) குலவுசோமனத்திரிகோலை கேக்திரங்</p>
+<p>Gu usor sait on 4 miles on</p>
+<p>பிலகுமேனியுடிருடலாதலை</p>
+<p>Quidan siden in som in som in</p>
+<p>பலர்கள்கோட்களாம்புக்கியும்வித்தையும்</p>
+<p>பகையுகட் பும்வாங்கிசப்படி</p>
+<p>கலமுக் திமையுமாயுக் கற்பனே</p>
+<p>ALL'A GEINS CLOF CLOF COL FILL</p>
+<p>(இ-ன்) தேகமாகிய மதியுடனே இவன்டைய தனலாபம் கேர்தா திகோணர்கள் கூடி இருக்காலும் இவர்கள் பார்வையுண்டாளலும் இ கன் தேககைத்தலே சமானுறுப்பன் இலக்கினத்தலேதான் தேகாத பதிபோடேதான் எந்தக்கொகங்கள் கூடியிருந்ததோ அந்தக்கிரகங்களி னிட குணமும் ரூபமுட் வித்தையும் புத்தியும் அவாங்கிசத்துக்குச் சென்ன ஊட்செனங்களுடையனுமாம் அந்தந்தக்கிரகங்களிட குணமு ம் ருமமும் குணமும் அச்தக்கிச்சன் வுவக்தைக்கிட மல மு ம் அந்தந்தத்தொக்கவ் கட்பானல் மித்தருத்தமும் பகையானல் த ருக்குமும் அவாலர்கள் சாதிரகமும் ஸ்திரகிக்கழும் அவர்களாயுசுலாப க்கவெல்லாம் அந்த காலத்த இப்படிக்காண் பு த---வ-யு.</p>
+<p>இலக்கினபாவம்-முற்றிற்று.</p>
+<p>grout in the in.</p>
+<p>கல்ல இஷ்டிடையல் கனவான்</p>
+<p>(உளமகு) காடுகேக்தார்கேக்தாத்திரிகோன பு</p>
+<p>பாட் தாட்பாட் சியுச்சமாய் நோக்கிலுன்</p>
+<p>· கூடியாட் சியாய் கிற்கினு கல் வழி</p>
+<p>குலவுமேகனமார்கூடி நிற்கின</p>
+<p>நீடு பிக்கோ என க்கோ எாட் சிசேரி ஹ</p>
+<p>ஙின் மகோணே is தா தலைய கோக்கி ஹ</p>
+<p>கேடுமுச்சங்கள்சேரினுமாதனஞ்</p>
+<p>செல்லாவிமேசர்தாளுறக்கேடுமே</p>
+<p>(இ-ன்) இலக்கினத்துக்கு-உ-ம் இராசிதனஸ்தானம், குடும்பஸ்தா னப்-வாக்குஸ்தானம்-கேக்காஸ் கானமென்றபெயர்-இக்க-உ-ட்டி இராத யாதபதிதான்-ஒ-ம் இராசியிலிருக்கதொக்தான், தலைபடேக்தாத்தி கோணத்தில் நட்பாட்சியுச்சத்திலிருந்தாலும் இலர்கள் மார்வையுக்கடா ைலு, இலர்களாட்சியிருந்தாலும்இவருடன்கூடியிருந்தாலும், இலனிட திஷ்டி கல்று பிருக்கும், தனவானுமாயிருப்பன், எந்தெக்தக்கிரகம்க் டி யிருக்காலும் இக்தஸ் தானையதி யாருடைய ஆட்சி யிருக்காலும் யாரு டைய் இது கையுல்கடானதும் அவர்களும் கட்பாட்சியுச்சத்திலிருந்த ஸ்வெகு கனப்பாப் பியல் இன்கண்ணிறைலே சகலசக்கோ அழுங்க อ่สมก่-ส-ม.</p>
+<p>கிற்பாக்கியன் கேத்தாடோக</p>
+<p>(உளப்எ)தேறகேக்தா தயாறெட்டாருறச்</p>
+<p>சடத்தாதயுடங்குமத்திக்கிலான்</p>
+<p>சிறகீசம்பகையத்தமானனைச்</p>
+<p>சேரினுங்கூடிக்கோள்வாகோக்கினு</p>
+<p>மாரை விழிகோயாங்கு பெட்டமே</p>
+<p>பம்கலான் மேறிரிப் தின்கோக்கினும்</p>
+<p>கிறசெல்லக்கன மதியாகுமே</p>
+<p>வீமாதர்தருவடிமெத்துமே</p>
+<p>(இ-ள்) இந்த ஸ்தானைப் துக்க- ஆ-யி2 - லே இருக்க அவனிருந்த இ சாசியா தபதியும் க-____லட்டலே இருக்கசெனித்தலன் கிரப்பாக்கியனெ ன் சொல்லப்படும், தனஸ்தாதைபது கசாஸ் தமனுடி பிருந்தாலும்ப ைக்சக்காகங்களுடனே கூடியிருந்தாலும் இராசியர்தத்திலே கூடினை கூ பிரும் தாலும் இப்படி ட்சினைக்கொகள்களுட னேக் டி இப்படிக்கொத்தபாட் லையுன்டானும் அவன்கேத்தாளேகியாற், அனக்காகமாகியகுருகே றிதிற்கினும் கோக்கினும் இதாபக்குக்கனானே வெகுகனமுண்டாய்வி ம வதர் திருவடிக்குரித்தாலர்—எ-ற.</p>
+<p>இாண்டாம்பாலம் - முற்றிற்று.</p>
+<p>மூன்றும் பாலம்.</p>
+<p>•கோதாலாமம் சகோதாக்க்டம்.</p>
+<p>(உளம் அ)மெத்துமூன்றுமிட்க்கோள்சகோதார்</p>
+<p>மிக்கசேய் தனலாபத்திரிகோண (மு</p>
+<p>GurssaGaigsGarbpouryp</p>
+<p>வுற்றகேக்கிற்சகோதாலாபமாஞ்</p>
+<p>சுத்தருன்ளுதியா மொறினிற்</p>
+<p>ஹாயலன் பகைக்சாரயச்சினா</p>
+<p>பத்திறத்துப்தொதாகசிப்பனே</p>
+<p>யழகாளவீமேசாமைத்ததே</p>
+<p>(இ-ள்) சகேடிதாஸ் தானமான- நட மித்ததிபது தான் சகோதாகாானு கிய குஜன்தான் தலைய கேக்தா திரிகோணங்களிலே கட்பாட் சியுச்சம் பெற்றுகிற்கிறும் இப்படிக்கொத்த ஸ்தாதைபதியோடே கூடியிருக்காலு ம், அவர்களாட் சிபிலிருந்தாலும் அவர்கள் பார்வையுண்டானதும் இவ ைக்குச் சகோதாலாபமுன்கிறுக்க சகேடிதாஸ்தானையது- சு - அ-லஉ லே அன்தமிச்சு பகைக்ச இராகியிலே தான்ட்சிண சேஷத்தாங் களிலே தான் இருந்தாலும் இந்த அதிறதிகளுடனே கூடியிருந்தாலும் இவர்கள் பார்வையுண்டானதும் இவன் சகோதாகஷ்டமாம்என் ற அழகாகியவி மோசாமைக்கது----வ-று.</p>
+<p>(2. Fr)</p>
+<p>Queins Garssie.</p>
+<p>(உாலக) அமைத்தமூன் நபென்னக்கோளும்பெண்ணதா</p>
+<p>யச்சகோதாத்தக்கோட்கணிற்கினும்</p>
+<p>குமைத்தலக்கேடின்பென்கோளுடன்கடினுள்</p>
+<p>குடுக்கேட்கள்பென் ணச்சிகுலவினு</p>
+<p>கிலைத்தபெண்கோளுச்சாட்சியாய்கோக்கினு</p>
+<p>கிற்கினும் வெல்க பிறக்கு மாங்கோட்களே</p>
+<p>சமத்தாய்கின் நகேடிக்கினுமங்கையாஞ்</p>
+<p>சற்கு ருழையான மேசர் தல் ததே</p>
+<p>(இ-ள்.) •கோதா இராசி அதியதிக்கொகருமாய் அந்த இராசிபெல் இாசியுமாய் அதலே அந்த அதி தி கி க்காலும் அல்ல தகயக்காகத் தோடே கூடியிருந்தாலும் இவனிருந்தஇராகிக்கது தியும் ஸ்திக்காகஇ ராசியிலேயிருந்தாலும், ஸ்தீரீகிரகம் கட்பாட்சியுச்சமாய்கோக்கினும்ன் திரீகிரகங்கள் இந்த அடையே அதியதிக்குண்டாகுஸ்இந்தப்புள்ளேக்கு ப்பிறகு பிறக்கிறது பெண்ணென் றசொல்க. இப்படி ஸ்தரிகாக ஆட்சி இ சாசியலே அந்தப்போதாவுக்கு அதிபதி இருக்க அல்லது புருஷக்கி சத த்டனேசுடி இரும்தாலும் அவனிரும் க இராசியாதியதி போபலனு பிரும் தாலும்புருஷக் காகஅங்கசம் ஸ்திரீயாய் அக்கும் இதெல்லாம் காகவலி யறிந்துகாண்பது—எ-ற.</p>
+<p>சகோதாமின்மை சகோதாமுடிவு.</p>
+<p>(உடல்) காதைவீமோர்கண் மூன் றிற்றங்கினுஞ்</p>
+<p>சகோதாக்கோடரித்தத்தமிக்கினு</p>
+<p>மக் தறுன் முதியா தெட்டீரா நினு</p>
+<p>மக்கமன் பாவசிண நீசத் துற</p>
+<p>வுக்கிலோக்கிற்சகோதா மில்லேயே</p>
+<p>யுற்றகேக்தொத்தரிகோணலாபர்தனம்</p>
+<p>லக்து நிற்கிற்கொதாரண்டா கியே</p>
+<p>வளர்க்து பமன் மரித்த கேமைக் தரே</p>
+<p>(இ-ன்.) சர்வாத்மாவுக்குந்தந்தையான வீமேசர்வலக்கண்ணு கியஇ சவி போ தாரு ஸ் கா ை தி பு தியுடனே கூடி அஸ் தமன மா கி அந்தப் போ தரு ஸ்கானத்திலே இருந்தாலும் இவனிருந்த இராசியா திபதி-க- அ-மிஉயி டத்தலே அஸ்கமன பாபட்சணக்சாய் இருக்தாலும் இப்படிக்கொத்த காகங்களுடனே கூடி இருந்தாலும் இவர்கள் பார்வையுண்டானலும் இவ னுக்குப்பிறகு பிள்ளேயில்லோன்க இப்படி இருக்ககொகம்கனலாபகேக்தி சக்திரிகோணம் சேர்ந்திருந்தால் இவனுக்குப்பின் சிலநாளில் பிள்ளேயு ண்டாய்பால்லியத்திலேமரித்தப்போட்ட - எ-ற.</p>
+<p>(2-21)</p>
+<p>சகோசலாபம்-ஆண்சகோதசம்- சகோதாசங்கை.</p>
+<p>(2_ த)என் அருண்று நாற்கோ வெல்லன்னா</p>
+<p>யிலங்கு கட்பாட் சியுச்சாரய்த்தேறியே</p>
+<p>ங்ன்றகோ தைடினில் நெறிகூடினு</p>
+<p>நெழயர்மோக்கத்தனலாபகேட்டுர</p>
+<p>கன் றியேதிரிகோண த்திருந்தவர்</p>
+<p>குயக் துபார்ப்படை தைனோபத்தனேப்</p>
+<p>பொன்றிடாதசகோதாச்செல்வாய்ப்</p>
+<p>பருடர்பெண் வீடமா தர்தாள் போம் தமே</p>
+<p>. (இ-ன்.) நடம்இடத்ததியதி சுபக்கொகமுமாய் எவ்வன்னாய்கட் பா ச்சியுச்சத்திலிருந்தாலும் இப்படிச்சகோதாக் காகங்களுடனேகூடியிரு க்காலும் இவர்கிட ஆட்சி இசாசியலே இவர்கள் திஷ்டியுண்டானைம் இவர்கள் தலைபகேக்தா திரிகோணத்திலிருக்காலும் கட்பாககயனத் தோடு பார்க்கினும் இல்லுக்கு சகோதாலாபமுண்டு தீர்க்காயுக்ஸ் டிரம்த வை தமாபிருப்பாகள் இச்தப்படி போது ரதிபதி எத்தனே தாகத் துட கே கூடியிருக்குகே அத்தனேபே சகோதாமுல் டென்க அப்போது கூடியிருந்த திரகங்களில் ஆண் தொகங்களெல்லாம் ஆணெகன் நம்பெண் தி ாகங்களெல்லாம் பெல்சனைன் மம் இவர்கள் தீர்க்காயுசுண்டாய்விமா அ ர்பாதாகில்த்த்தைச்சோவல்லவர் ______.</p>
+<p>ஆண்சகோதாம்-திர்க்கசசோதாம்-வெகுசகே தாம்.</p>
+<p>(உ2உ) போதமூன்று தசேப்கின்றகோட்களும்</p>
+<p>பிருடாயலர்கின்றோளையான தா</p>
+<p>போதுகட் பாட்கியுச்சத்தெவ்வன்னா</p>
+<p>புற்றகேக்தாத்திரிகோண்டொன்லாபதாய்</p>
+<p>நீதர்கோக்கவோோரையினிற்கினு</p>
+<p>கிபுணாயப்படுறக்கார்களான் டீர்க்கமா</p>
+<p>மாதாாண்கோண் முற்பாதியிற்யா தியாய்</p>
+<p>மதிப்பர்கக்கொடனாமன் கரியே</p>
+<p>(இ-ள்) நட-ம் இசாசியா தபதியும் போ தருகாகனையிரு இனும்போ தாரஸ்தான டிகிய. நடம்இராசியில் தாகங்களுண்டான லும் இந் சமூன் ம பேருடையஆட்சி இசாசிகள் புருஷசாசியுமாக இர்கமூன் நபேரும்புரு ஷக்கொகுமாய் இவர்கள் கட்பாட்சியுச்சஎவ்வன்னராய் தனலாயகேக்தி தத்திகோணம்களிலிருக்க இப்படிக்கொற்ற கொகத்துடனே கூடி இருந் தாலம் இவர்களுடைய ஆட்சி இசாசியிருக்காலும் இவர்கள் பார்வையுண் டானுலும் இவனுக்குப் பின்பிறக்கும்பேலொம் புருஷாம் இவனுக்கு ச கலபாக்கியங்களுள்ள போதாக்களுண்டு இம்மூவரு மிருந்த இராசியாதி பதிக்காகங்களுடனே இந்தக்காமத்திலிருந்தால் இவனுக்கு தீர்ச்சுயுக ள்ள சகேரதாரும் சலைபாக்கியமுன் சம்பூரணமாகவுண்டு இந்தக்கிரமத் தலேபுருஷக்காகம் முற்பாதியும் ஸ்திரீகாகம் பேற்பாதியுங்கூடியிருந்தா ல்இவன் சகோதார்கள் அளவில்லேயாகசகலரும் மதிக்கவாழ்ந்திருப்பார் 6ส - ส-ม.</p>
+<p>பெண்சகோதாம் சகோதாயின்மை.</p>
+<p>(உ உரட மன் குழைன் ருமி காசியான் கோள் பென் ணய்</p>
+<p>· wipping and Carmes grows &amp; IE</p>
+<p>முன் ஹபெண் கி க வே வோ பன் தென் றற</p>
+<p>வுணைக்கும்பெண்பெறும்பெண் கொகச்செல்வியான்</p>
+<p>சொன்னமூன்றின்முக்கோட்களாலெட்டிலுக்</p>
+<p>கொடர்ந்தவீராறிலத்தமரீசக்கோ</p>
+<p>'ளென் றம்பாவரோடெய் தினுஞ்சேயிரா</p>
+<p>திலகும்லாபத்திலைங்கள் வீமேசோ</p>
+<p>(இ-ள்) ந_-ம் இராசி புருஷ இராசியாய் இந்த இராசிக்கதிபதிதாக ம் ஸ்திரீகாகமுமாய் இச்தஸ்திரீகிரகம் பருஷக்கிரக இராசியிலிருக்க அ ்ந்தப் புருஷக்கிரக இராசி அதிபதியும் ஸ் திரீகிரக இராசியிலே இவனுக் கு இலாபமாகிய மக-ம் இடக்கில் நிற்க இவனுக்குப்பின் பிறக்கிறசகோ தாம் பெல்எணம் அது சுகத்தலே தீர்க்காயுசுல் டாயிருக்கும் இயர்கள் மூன்றபோம் கு-அ-மட-ம் இடத்தலே அஸ்தமன நீசக் கொகங்களுட. னே கூடியிருந்தாலும் அஸ்தமனமாயிருந்தாலும் சகோதாட்டி-பால்லிய த்தலே மரிக்கும் இந்தப்படி இலாபமாகிய-மிக-மிடத்திலிருந்தால் இல நாள் அற்ப சவுக்கியம் இவையெல்லாம் அந்தந்தக்கிரகமகாதிசை கால ச்சக்காங்களில் பலன்சித்திக்குமென்ற வீமேசாமைத்தது—ஏ-ற. ()</p>
+<p>சுன்ளும்பாவம் - முற்றிற்று.</p>
+<p>கான் காம்பர்வும்</p>
+<p>மாதாரு பலன்.</p>
+<p>(22. 4) இலங்கு வலா மிரா சி தாய்போசன</p>
+<p>மிசைந்தவாகனம்போகசவுக்கியந்</p>
+<p>தலங்குதாய்க்கோண்டதாகியாதியன்</p>
+<p>றல்யாட் பாட் சியுச்சக்கோள் கூடின</p>
+<p>கலங்கொளக்கொளிடை சியினிற்கினு</p>
+<p>கயர் துகோக்கத்தனலாபகேட்டு ச</p>
+<p>நிலம் திரிகோணம் தன் வைற்றுயர்கோ</p>
+<p>னிற்கத்தாய்க்குவீமேசர்நிறைக்குமே</p>
+<p>(இ-ள்) ச-ம் இசாசிக்கு மா தருஸ் கானம்போசனஸ் தானம்வாகன ஸ்தானம் சகலபோக சவுக்கியஸ் தானமென் றபெயர் மா தாரு கொகமாக ய மதியும் மா தார இசாசியிலேகின்ற கிரகமும் மா தாரஇசாசியாத பதி யும், இச்சமூன்ற தொகமும் சுபக்கொகமுமாய் கட்பாட்சியுச்சாய்க் தே ரிநித்தினும் அல்லது இப்படிக்கொத்த காகங்களுடனே அடினிற்கினும் அவாகளிட ஆட்சி இசாசியலேகிற்கினும் அவர்கள்பார்க்கினும் தனலா பகேந்தாத் தரிகோணத்தலே இந்தமூன் மகாகமும்கிற்கினும் அந்த மாதாவுக்குப் பூரணையுகம் ஐன்வரியமும் அரத்தலாபுமுழுண்டு-எ- மு,()</p>
+<p>தனப்போப்தி வாகனம் சுகம் வித்தை.</p>
+<p>(2.2. இ) கிறைக்குஞ்சோமனைங்கடகத்துற</p>
+<p>நீடு தாயர் காலா திபன் சோமணும்</p>
+<p>பிழக்கும்பிள்ளேக்கு நட்பாட் சியுச்சராப்ப்</p>
+<p>பிரியாற்கோள தன் முடையிட்டுனு · சிறக்கும்லாபாதிகட்பாட்சியுச்சாரய்ச்</p>
+<p>செய்தகோண்டனலாபகேக்தி முற</p>
+<p>சியக்கு நற்கோட் கணேக்கிற்சம்பன் ன ராய்</p>
+<p>Greid CuriGraugianica</p>
+<p>(இ-ள்) மாதரு இசாசி காகடகமாக அதலேமதால்ம்க மாகாவுக்கு ப் பூரனையுகண்டு மாதாரஇராசியாகிய-சு-மிராசியாதியத் சுபக்காகமு மாய் மத்தட்ட கட்பாச்சியுச்சம் தனஸ்தானமாகய-உயிராசியி விருக்கி ல் தனப்பிராப்தியுண்டாய் இட்டுண்பன்-ச-மிராசியாதிபதி நட்பாட்சி யுச்சமாய் தலைபகோணத்தலிருந்தாலும் இப்படியிருக்கிற கிடிக்து டனே கூடியிருந்தாலும் இப்படிக்கொத்ததொகங்களிட ஆட்சி இராசியா கேகடி பிருந்தாலும் இவர்கள் பானையுக்கடான் லும்லாகனமும் சுகமு ம் வித்தையும் பந்துசுகமும் பூரனமாக விமேசர்கிருடையின்லே உல் டாகவாழ்க்கிருப்பர்—வ-ற,</p>
+<p>மாதாபிதா அனுகல்மாபிருக்கை.</p>
+<p>(உஉசு) அன்பாசேய்தக்தைதாய்க்கிரகங்கணட்</p>
+<p>டமர்க்துகூடியிருக்கினு கோக்கினு</p>
+<p>பின்பாயேக் தொய்வாழ்ந்து</p>
+<p>மேகவாதிபனின்புற்றிருக்கினுக்</p>
+<p>தன் தொத்தாய்ச்சகோதார் பாரிக்கோ</p>
+<p>டக்கவிராறிராசிக்கோணன்பராய்</p>
+<p>முன்புகற்கோட்கணட் பாட்சியுச்சாாய்</p>
+<p>முதல் வீமேசு என்பர்க்காளாகுமே - (இ-ன்) தொக்காகம் மாதாக்காகத்துடனேகூடி கட்பாட்சியில் இரு ந்தாலும் இன் கிட மார்வையுன் டாறைம் இவனிடமா தாட்டிரக்கள் ஏ உஇ ரதுபடிய் அனுக்லருபமாயிருப்பார்கள் சபஸ்கான காகங்கள் மாதுரு சேஷத்தாமாகயச-ஆமிராசவில்கில்களும்மா தருக்கிரகங்களுடனே மட் பாகபிருக்கினும் காயாரும் பின்னேயும் மனதுசர்தோஷயாய் அன்யான் பாமிரப்பாகள் இப்படி-யிட இரசிகள் மஇந்த தேசாத யத்ச் கு ஆயா வர் நட்பாட்சியுச்சராய் போபலராமிருக்கால் இவனுக்கும் பொபலமாயிரு க்கும் ஈனாயிருக்கால் கிழப்பட்டிருக்கும் இப்படி-யிட-இராகிக்கும்பா ரத்து போபலமான இராசிசம்பக்தம் விமேசர்க்கன்யர்கள் பெறம்பேற តាឆា់បនា----តា-ញ,</p>
+<p>பால்லியத்தலே மாதாமாணமும் அதற்குக்காலமும்.</p>
+<p>(உஉஎ)ஆகுமா தருவின்சேக்திராதிய</p>
+<p>னன்னியாயங்குறவம்புலியுறப்</p>
+<p>போகுஞ்சேய்தாய்டதியுகாலா தயும்</p>
+<p>௶ௐ௺௶டம்பகைசேட்சினா</p>
+<p>Cusur pour ler puscari s</p>
+<p>ளியங்கிலி ந்துபத்தென் னி சல் டா மி தை</p>
+<p>மோகம்பத்தொன்பதுச்சனியின் நின</p>
+<p>முடியும் காகமுக்களை ரசாற்றமே</p>
+<p>(இ-ள்) மாதாரஇராசி அன்னியராசியாய் அந்த அதியதக்கிரகமு ம் அதலிருந்ததிலே மதிக்கு கூடியிருந்தால் இந்தப்பிள்ளேக்கு பால்லிய த்தலே மாதா மாணம், மதயும் மா தரு இராசியாதபதியும் இக்கஇரு வரும் அஸ்தமானாய் பகை நீசட்சிணாய்-சு- அ-லஉ-ல் குழ்கினும் இப் படிக்கொத்த தொகங்களுடனே கூடி நிற்கினும இப்படிக்கொத்த தொகங்க ள் பார்க்கினும் இப்படி மாதாராசியாகிய சு-மிராசியிலிருக்கினும் அந் தமாதாவுக்கு ஆயுசு தினபலத்தைக்கூட்டும் வசை மதிக்கு-ல-கு- மிராத யல் நின்றகோளின் நினமுஞ் சனிக்குத் தினம்-மக - இப்படி முக்கண் ணாகிய வீமேசாருளால் காண்பது--- எ-ற.</p>
+<p>மச்சினன் மாமி வாணமும் அதற்குக் காலமும் பிதாவுக்கு</p>
+<p>முன் மாதாவும் மாதாவுக்குமுன் பிதாவும் மாணம்.</p>
+<p>( 2 2 அ) சாற்றும்வில்லுச்சசிக்குக்கினம் ொண்டு</p>
+<p>தனுவிதையாொட்டுப்பன்னிகண்டுழக்</p>
+<p>கூற்றசேய்க்குமதிடிதாபத்தினிற்</p>
+<p>கூறுபன்னை முமங்கன் பத்தொன்பது</p>
+<p>தேற்றமெட்டாதியன்னின் நகோட்களின்</p>
+<p>றினத்திற்குட்சமமதியாததேறிடி</p>
+<p>லாற் நக்தாயர் முன்னேயாத் தேறிடி</p>
+<p>ல ிடிகாப்போடியனரெழுத்ததே</p>
+<p>(இ-ள்) மாதார சேந்தத் கத் தன் சாய் அதலே மதிழ்கில் அந்தப்பி ள்குக்குப் பூராடம் இரைக்கடாங்க லுமாய்த் தனை தயதி குரு-க் - அ லஉ-ம் இடத்தல்கிற்க, மச்சினன்-மாமன்-மாணம். எத்தனே மானென் வி ஸ்- மதிக்கு கான் மி-குருவுக்கு கான் - பி-ஆயுர்காகனையே - சனிக் கு கான் மிகூ அ-ம் இடத்தில் கின்றவனிடதினமும் அதபதியினிடதினமும் இந்தநா ளுக்குள்ளேமாணம் தெர்கொகம் அப்போத வலிபெறில் தொவுக்குமு ப் மாதா மானம் சர்வஜீவன்யும் கிருஷ்டிக்கும்போமாவின் எழுக்க இ தலும்-எ-று.</p>
+<p>இதவுமது.</p>
+<p>(உடகூ)எழுத்தெலாங்கடந்தேர்சடைச்சன</p>
+<p>யிலக்குதாயத்சேயெட்டிற்காறினும்</p>
+<p>வழுத்து மூட்டு பன்னி என்டே கிடின்</p>
+<p>டருவலாருறச்சிணந்சாத் தசாய்ச்</p>
+<p>செழித்தசூரியாஞ்சொன்பதாகியுஞ்</p>
+<p>CringCarial anoru Caigria</p>
+<p>பிழைத்திருக்கச்சுபர்கூடித்தேறினும்</p>
+<p>பிதாமுள்மா தருபோமெனப்பேசுமே</p>
+<p>(இ-ள்) பிரம் சிருஷ்டியைக்கடக்க கிராதார பாபாலஸ் துலானவி மேசர்முடித்த மதியும் மாதாராகியாதிபதியும் இந்தப்பின் வினிடச்ச ளவலக்கினத்திற்கு-சா-அ-மடி- வே-கின்றுலும் உதவான் தனலாபகேம் தாத் திக்கோனத்திலே ஸ்திர் இராசியிலிருக்கா அசவும் மாதாடுதாக களுக்கு அனுக்கலமான தற்கு விபாம். மா தார தொடு இராசியிலேக டி பிருந்தாலும் தேச சம்மக்தக்காகங்கள் மாதார இசாசியிலிருந்தாலும் பதா சம்மக்தக்காகமும் மாதா சம்மக்தக்காகமும் இரவியுடனே கூடி அஸ்தமானமாயிருந்தாலும் அவமாணமென்றவியேசருணாத்தது-எறு.</p>
+<p>குருபுத்தி தம் குருபுத்தி எல்லாமையும்.</p>
+<p>(உரும்)உளைத்தசல்தான்புயிராசியை</p>
+<p>யுற்றவொன்புகர்புக்கொக்காவிடி</p>
+<p>னிரைத்ததாயாதாககேகைர் துற</p>
+<p>க்டுபாலர்கணிற்கினுகோக்கினும்</p>
+<p>பெருத்ததம்தைமகவல்லப்பின்ளேயும்</p>
+<p>பெறவர்சேய்வசியன்சனிசூத்தார்</p>
+<p>LESS SURICI Carge un L'an Ois in the set of the set of the set of the</p>
+<p>(இ-ள்) மதிகின்ற இராசியையாதல்- சென்ம இராசியையாதல்- குடு சுக்கிரீன்-புதன்- இவர்களிலொருவர் நிற்கினும் கோக்கினும்- குருபுக்கி ைப்- பாலக்காகம் நிற்கினும் கோக்கினும்பாபகர்ம் மியைன் மறிக மா தரு இராசியா கிய-சு.ஆமிராசி யாநிபதி பின்னேயுடைய சென்மலக்கினத்திலி ருக்க அர்தஇலக்கினத்தில் இராகுவானலும், கேதவானலு மிருக்கஇய ன்சனசாதிக்குப் பிறங்கவன் இலன்பிதாவின் சாதியுறியவேன்டில்- குஜ ன்- கிற்கில் வை சியன்- சனிகிற்கில்சூக்தான்- இராகு-கே துவாகில் புலேய. ன் இவை தீரப் பராபாமாகிய வீமோனாப்பணிர்தால் வினேகளெல்லாம்</p>
+<p>கான்காம்பாலம் - முற்றித்து.</p>
+<p>ஐந்தாம்பாலம்</p>
+<p>பதாபலன்புத்திரபலன் விவேகலைன்.</p>
+<p>(உருக' பாறமேலின் வீடேசர்பார்வையாற்</p>
+<p>பற்றசேம்சுதத்தானைமைக்தாமிடம்</p>
+<p>வீ மமேடிதாவா தயிரவியும்</p>
+<p>வியாழமும் மில் சுருலர் கட் பாட் சியாய்,க்</p>
+<p>தே முகற்கோளை மத்த கிகோன முஞ்</p>
+<p>செய்யகண்டங்கனபாக்கியமுறப்</p>
+<p>பூர்ணயுசு கங்கை பிதாவு மே</p>
+<p>புக்தார்க்கும்லைகுகள்மையூட்டுமே</p>
+<p>(இ-ள்)கரு-சுக்கிரன்-1, தன்-இந்த மூலரிலொருவர் நிற்கிலும்கேர்க் கிலும் சர்வதோஷமும் வீமேசாரருளால் கீங்கும்-ரு-மஇராசிக்குப்புக் தாஸ்தானம்- விஸ்காரத்தானம். சுபஸ்தானம்-புண்யஸ்தானம்மல்தான் தானம் தரிகோணஸ் சானம் என்றுபெயர், தொருக்கோகமான இரவியும் மா தாதாகமான மதியும்- புத்தாகாகனை குருவும்- இம்மூவரும்கட் பாட்சியுச்சமாய்ப் பலவானு மாய்ப் சுபக்கொகம் கிற்கினும் இவர்கள் பார் வையுண்டாகினும்- பிதாவுக்குப் பூர்ணையுக கபக்கிரகங்களினிடம் பார் வையுண்டானலும் அல்லது இவர்கள் கனலாமகேந்தா திிகோணங்க ளிஸ்கிற்கினும் இந்தப் மிதரு இராசியிலேயிருந்த காகத்தக்தக்குளத் தனேபெலனே அத்தன்பலன் உண்டாம, தொடுக்கும் பூர்ணையக்முன் இ<sup id="fnref:p129-1"><a class="footnote-ref" href="#fn:p129-1">2</a></sup></p>
+<p>9 a a lu 5.</p>
+<p>(உருஉ) பூட்டுசென்மம் தொக்கோணட்பாட் சியாய்ப்</p>
+<p>பூணுமுச்சிலம்கேகணேக்கம் தேறின</p>
+<p>காட்சிமைக்காதியைப்பிதாலேகளாயை</p>
+<p>கஸ்லகன்பர்கோக்கப்டிகாப்பூரனை</p>
+<p>டீட்டுமொன்பதாத் சுபக்கோட்களா</p>
+<p>யிருக்கத்தேறிற்பதாவுக்கினியனுக்</p>
+<p>கட்டுமைக்காதபானுகூடாதறிற்</p>
+<p>குருவினன் ணுமெங்கே வேக்கு மிக்குமே</p>
+<p>(இ-ள்) சென்டி இலக்கினத்தில் தொரக்காகம் நட்பாட்சியுச்சமா ப்பெலன்பெற்ற இாசி முற்பாத மில் கிற்கினும்.இப்படிக்கொத்தகாகன் கள்பதார தாகமாலல் இந்த இராசிக்குண்டானகுணமும் இலன் தோவு க்குப் பூர்யைகமுல்கு இவரிருந்த இராசியாதபதி எவ்வனராயிருந்தா லும் பிதாவுக்குப்புக்கியும் பூர்பைசும் சம்பூர்ணமாகவுண்டு பிதாரு இரா சிய கிய-கூ-ம் இராசியாதிபத் சுபக்கிரகங்களாய்க்கேறிகிற்கேல் பிதாவுக்கு இந்தப்புளனே இனியவானயிருக்கும்- ரு-மிராசியாதபதி யுடனே இரவி கூட பல் கபக்காகங்கூடியிருக்கில் பிதாவும் பிள்ளேயுகட் பாய்வீ மேசர் பாதா விக்தத்தை நடிவாழ்யாகள் --- எறு,</p>
+<p>இதுவுமது,</p>
+<p>(உடாட)குறிக்கும்புக்தா தப்பதோ தியும்.</p>
+<p>கோளிபைகனக்கூடியோளாயிற்</p>
+<p>செரிக்குற்கோட்கள்பகையீசப்பாவராய்ச்</p>
+<p>சின முடமா ஹெட்டுப்ப னி ாண்டி</p>
+<p>லறிக்குக்கக்கையைம் த்தியபுத்தியு</p>
+<p>ம்ருனை வென்பதா தியங்கிலத் துறப்</p>
+<p>டிறிக்குமிக்கோட்களெ ன்னர்வலிபெறிற்</p>
+<p>ப்வினதங்தைபோமெங்கோன் குறித்ததே</p>
+<p>(இ-ன்.) பிதரு இராசியா தபதியும்-புக்தா இராசியா தபதியும் இரவி பும்- நு-ம இராசியில்ருக்க காகமும் பகைகீசமாய் ஆஸ் தமானமாய் சத்து ருக்களாய்பாபட்டுணாய் இலக்கினத் இக்கு-கு- அயிஉ-லே இருந்தாலும் இப்படிக்காகாதபத இசாசிகளிலே இந்கினம் இவன் தொவுக்கும் ஆயுகும த்தபம் பிள்ளேக்கும் பிதார இசாசியாகிய-கு-ம்இசாசியில் தொகிக்கமா பை இரவி மிரு தே அந்த கை ம் இரா சியா கிய தியும் அங்கிருக் திவர்களுக் குப் புகைக்கிரகம் பெலவானயிருந்தால் இந்தப் பிள்னேயுடையதோபா ல்லியத்தலே மாணமென்ற எங்கோன்வீமா தர்டுறித்தது---எ-ற(சக</p>
+<p>இதுவுமத</p>
+<p>பிறித்தபிள்ளேப்பிதாருக்காகமாம்</p>
+<p>பேணுமாறு திடன் னிால் போறுற</p>
+<p>மறித்தவக்கோட்டிசை பிதாமாரக</p>
+<p>மன் னுமா றின் மகா திசை மா ரக</p>
+<p>மெறித்தபானுப்பிதா தியாறின</p>
+<p>பெட்சிக்கோறமெட்டுறவைக்கினி.</p>
+<p>லொறக்கவொன்னர்மதியுமாலாதப.</p>
+<p>தூச்சங்கேறிற்பிதா முன் ெஞையியுமே</p>
+<p>(இ-ள்) பிதாருகாகமாகிய இரவி-சு-ம் இராசியில்கின்ற அந்த-சு- ஆம்-இராசியாதபதக்காகம்-சு-அ-லஉ-ஆம் இராசியிலே இருக்கால் அ லனிடமகாதசையலேகோமாணம்சு-ஆம்-இராசியாதபத்-சு-ஆம்இரா சியிலிருந்தால் இந்த தேகாதபத் திசையில் மாணமாம அல்லது-சு- ம் இராசியாதியதி காகத்தடனேகூடி இருந்த காகத்தின் அந்த திசையி லே மாணம் பிதருகொகமாகிய இரவியும் பிதரு இராகியாதபதியும் இக் தப்பின்னே ஜென்மலக்கினத்துக்கு-கு. அ-ல உ-ஆப்-இசாசியி விருக்கினு ம் பிதரு இராசியான-கு-ஆம் இராசியில் பகைக்கிரகமிருக்க மாதாசம் மக்கக்காகம் மதயும் ச-ம இராசியாதபதயும் அலைரபகேந்தாத் தி கோணங்களிலே வலிபெற்றரிர்கில் மாதாவுக்குமுன்னே தோமானம்,()</p>
+<p>இதுவுமது.</p>
+<p>(உநிழிவிலான்வலக்கண் இதா தி</p>
+<p>னைன் ணுமா ஹெட் டோ நாழக்கான சயூ</p>
+<p>னை பியிய் சேயுகலான் பிதார இப</p>
+<p>ைணுகிலாபுகன்கேட்டு சகோண மு</p>
+<p>மொழியுளுலமுதச்சேயு தனிடான்</p>
+<p>முற்றசேய் இது சாதி பன் மூய தி</p>
+<p>யழிவிலாக்கோளொருவனோபாயிடி.</p>
+<p>லவமாணமாறின்றிறங்கூறவாம்</p>
+<p>(இ-ள்) ஒழிவில்லாத தருபாசமுத்தாமாகிய வீமேசர் வலக்கண் னை இரவியுடன் பிதாருமிராசியாதிடதிக்கு ஆஸ் தமனமாய்-சு-அ-லஉ பிடத்திலிருந்தால் பிறரு மானகாலத்துக்குப்பின் ோஉதவான் பிதுரு யிராசியாதிபதி யிரவியுடன்கூடாமல் தனலாயகேந்தாத் திரிகோணங்க ள்லே எதரி சாசயிலிருந்தால் பதாருமாண் சாலத்துச்குப் டிர்வே உதவு ப் தெரு இாசியாதபதியும் மா அரு இராசியாதிபதியும் ஒருத்தரேயான ல் அதுமாணம் இனி-க-ஆம்பாலம்சொல்லுவேய் -- எ- .....</p>
+<p>ஐ தாம்பாலம்-முற்றிற்று.</p>
+<p>ஆரும் பாவம்.</p>
+<p>சத்தருவின்மை பிணியின்வை</p>
+<p>(உச சு)கூறசேயெட்சிக்காறசத் தாரப்பிணிக்</p>
+<p>கொடியஞாதபதிபனும் தனுக்</p>
+<p>தேறிகின்றகோனட்பாட் சியுச்சாய்ச்</p>
+<p>செய்யபாக்கிய் தனைபடேகேக் தாத்</p>
+<p>தாறின் ஞா திபனின் இறைக்கோட்களு</p>
+<p>மந்தகட்பாட்சியுச்சத்திக்கோணாய் a powisiums Criulyumi</p>
+<p>வீடிநா தர்பணிவியை பல் ஹமே</p>
+<p>(இ-ள்) சு-ஆம் இராசிக்கு சத்தாரஸ் கானம் பிணிஸ் தானம் ஞாதி ஸ்தானம் என்றபெயர் விக்க-கா-ம் விராசியாதபதியும்-சனியும்-கு-ஆம் பாசியிலிருந்த காகமும் கட்பாட்சியுச்சாய் தனலாபகேந்தா தரிகோ காதாயலேமும்பா தயிலே எவ்வன்னராயிருக்கிறும் இப்படிக்கொத்த காகம்களுடன்கூடியிருந்தாலும் இவர்கள் பார்வையுண்டானும் இவர் கள் கலைபகேல்தா தரிகோணங்களிலே இருந்தாலும் இப்படி இந்தக்கி சக்களும் இந்த இராசியாதபதக்கொகமும் இப்படிகட்பாட்சியுச்சமாய் த்திிகோணத்திலிருந்தால் இந்தப்டுள்ளேக்குச் சத்திருக்களால்கியாதி பால்ஸ்தரீயால் உபத்தாவமில்லாமல் வீமாதருக்குப் பணிவிடைசெய் து அலா து திருவடிக்கு றித்தாவர்— 67- று</p>
+<p>( म सः )</p>
+<p>சத்தருஇன்மை, ஜேஷ்டனக்கும், தொருக்</p>
+<p>கும் சத்தாருத்துவம்.</p>
+<p>(உரு.எ)விடையானமேசாபூணகசேய்சங்</p>
+<p>Bissois an Cours sin Dayp</p>
+<p>வுடையவப்பகைப்போகலோபாறிற்கன்</p>
+<p>ணறவெப்போ ஜேபையா தியாய் மூன் அறப்</p>
+<p>படைத்த றமில்லயாத கூடமாய்ப்</p>
+<p>เวรณารูรแบบบอลธ์สารเบรร์สีเสรา</p>
+<p>யடைத்தவா மெட்டிரா முற்த் தியரோ</p>
+<p>ட ணுகினும் கோயுறவாலும் கேடதே.</p>
+<p>(இ-ள்) சர்வஜீவோபகாரமான காமதேனுவுக்கு காபதமானரிஷ்றா ருடாகிய வீமேசர்பூரைமான, இராஞ-கேத-இரவி-குஜன்-இவ்ச்களா கல்-இலக்கிறைகியதைகல்-சு-ஆயிராசியாதிபதி இவர்கள்-சு-ஆயிராசிய லிருந்தால் இவனுக்குச் சக் நாருவாதையில்லே-சு-ஆயிராசியாது இ லக்கினத்திலிருக்கினும் சத்தாருவாதையில்ல பாயக்கொகங்கள் - ந.-க- யக-ல் கிற்கவெகுகன்மையுல்படாம் சத்துருவாதையில்லே இலக்கினு தி ன் இரவி-ாட-ஆம் இராசியில் நிற்றினும் அதுவேபாம், இலக்கினம்-மித னமாக-துலாக்கில்-இரவிந்க விருட்சிகக்கில் குஜன்நிற்கில் இவனுக் . கு முன் முறக்தமின்னேக்கும் மதாவுக்கும் பகை, சத்தாருஸ் தானமான-கு ஆமிராசிக்கிரகங்கள் மூன் இபேரும் மூட ராய்ப் பாவராய் பகைகீசக்கி னாப்-சு-வு-மட- ஆமிசாசியிலிருந்தாலும் இவர்களுக்குப் பகைக்கு கங்கள் கூடியிருந்தாலும் இவர்களுக்குப்பகை இராசியில் நிற்கினும்இவ ாகளிடப்பார்வையுல்எடான்றும் இயர்களுடன்கூடியிருந்த தாகத்தன் இாசியும் அதனுடன் பார்வையுண்டான இராசியும் உதயமுதல்லியன் தான மனவும் தான் தன் குடியுள்ளார் தன் ஓடன் மெந்தா ொன்ற அடையே அவாவர்க்கடுத்தபேர்க்குத் தீங்குசெய்யும் இம்கதோதைக்தோ விமகாத ருக்கு அடிஷேகம் பண்ணயது – எ-று.விமங்கருக்கு அடிதேகமாய த ருத்தாட்டிதேகம்.</p>
+<p>ஆரும்பாலம்-முற்றிற்று.</p>
+<p>எழாம்பாவம் ருபகளத்தாம்.</p>
+<p>(உந்த)கேவோ தவிமேசர்தாடொழக்</p>
+<p>கட்டிலேழாமாசப்போபாரினில்</p>
+<p>வீடுதாரம்பிரகாசம் தவின</p>
+<p>· வினே பிலாச்சவுபாக்கியம் போக்க</p>
+<p>கீடுமேழா தகா சகன்சுக்கொ</p>
+<p>னின்றகோடேறிகட்பாட்சியுச்சாய்க்</p>
+<p>கூடுபாக்கியதனலாபகேந்தாங்</p>
+<p>கோணங்களுமலட்சணக்கோதையே</p>
+<p>(இ-ள்) விமேசர் திருவடியைத்தொழுவார்க்குக் கேடுவாதென்ற ம்-வ-ஆ மிராசிக்கு காகம்-களத்தாம்-உதாம்- போகாசம் - சவுபாக்கியம் போகம்-என்றபெயர்-இந்த எ-ஆ நிராசியாதிபதியும் களத்தாகாரகளு கிய சுக்கி இறும்-எ-ஆ மிராசியிலிருக்க கிரசமும் இவர்கள் மூலரும் கட் பாட் சியுச்சாய்த் தேறிகிற்க இவர்களிரும்த இராசியா தபதிக் திரகமும் கட்பாட்சி புச்சராய்க்கேறிகிற்க தனலாபகேக்தாக் தரிகோணங்களி லே எவ்வன்னாயிருக்கினும் இப்படிக்கொத்த காகங்கள் பார்க்கினும் இவனுக்குசர்வலட்சனை சம்மன்னமுள்ள களத்தோமுண்டாய்வாழ்வர்</p>
+<p>(শুক্রা) 61-D.</p>
+<p>தீர்க்களத்தாம்-களத்தாத்திலை கித கிட்சேபலாபம்.</p>
+<p>( உடக்க)கோதைபாகர்விமேசாருள் பலங்</p>
+<p>கோமனாங்கிக்கொழுகன்மகத்தாரம்</p>
+<p>போதசம்பூரண்டுகருவரும்</p>
+<p>பூலைசென் மத்துக்கைக் இலாபத்தல</p>
+<p>போதுமைக்தாதபாக்கியதனகேக்தா</p>
+<p>முற்றமாதரிகோணங்களே நின</p>
+<p>க்தலாபாததேறிலம்கோடன</p>
+<p>கிற்கவேக்திரிட்சேயங்கூறமே</p>
+<p>(இ-ன்) கேனதயாகிய ககைமுகவல்லித்தாயர்பாகர் வீமேசர் அரு கோப்பெறகிறபேர்க்கு கோமளாங்கமான ஸ்திரீயுண்டாய் இல் தப்புருஷ ஹக்கும் ஸ்தரீக்கும் பூர்பையு சுமுன்டாம் இவர்களுக்குப் பூர்வதனமு முண்டென்கொதற்கு விபாம்-ஸ்தரீகளுக்கு இலாபஸ் தானம்-ரு-ஆயிட ம் இந்த-டு-ஆமிராசியா இபதியாகிய தனகேம்தாத் தரிகோணங்களிலே இருக்தால் பூர்ணையுகம் பூர்வதனமுமுன்கி இலர்களிட- இலாபாதபத் வல்தானமேறியிருந்தாலும் அந்த தனஸ்தாதைபதியாகு நட்பா பிரும்தாலும் இலாப தனகேக்தாதரிகோணங்களிலிருந்தால் இவர்களே அந்த தனத்தை அன்பகிப்பார் இவர்களிடலாபாதிபதியும் களுதிபதியு ம் பிவர்களிருக்க பாசியாதியதியும் மிப்படியிருக்கால்யிலர்களுக்குமே ன் மேலும் தனம்லர்த்திக்கும்—எ-ற.</p>
+<p>(5-67)</p>
+<p>മെ പദങ്ങാന് പക്കാ എപ്പെ പാണ്.</p>
+<p>(உசம்)குடுயில்லாபர்பெண்டனமேவினும்</p>
+<p>கொழுகர்வாகனம்லாபகேக்தா முறி</p>
+<p>ைடிசெல்லுகாவாகனங்குரு</p>
+<p>พเบลเบเเลีย เล่า เม่า</p>
+<p>கிடுதோதிவாகனஞ்சுங்களே</p>
+<p>னிடைத்தவெள்ளிச்சொருபஞ்சனிபரி</p>
+<p>Caleioni sen Con Bri Canos Cup</p>
+<p>சேறிலை பத் தூப்பெருஞ்செல்லமே</p>
+<p>(இ-ள்) ஸ்திசென்மங்களுக்கு பிலாபஸ்தானம்- டு-ஆயிடம்பிக்க டு-ஆயிர்சியாதபத் அவளிட கனஸ்கானமேறின் அவள் பருஷண் த கரவாகனப் போப்தியுண்டு அந்த தனஸ் தானை திலத் பிலாபகேந்தாத்த லிருந்தால் அவள் புருஷனுக்குப் பூரணமாக நாவாகனப்போப்தியுண்டு அவளிடலாபாதபதி குருவாய் கட்பாட்சியுச்சம்பெற்ற பெலமுடைத் தாய்எவ்வன்னாய் அவளிடதனஸ்தானத்திலிருந்தால் அவளிட மத்தா வுக்குச்சொன்ன நாவாகனப்போபதியுண்டு மிர்தப்படி. சுக்கொரிற்கில்வெ ள்ளிசொருபம், சனியானல் குதினாகுடை-சுபக்கிரகங்கள் கட்பாட்கி யுச்சம்பெற்று எவ்வன்னாய் அவளிட கனஸ்கானத்தலே நிற்கிலும் அவ ர்களிருந்த யிராசியாதபதியும் தலைாபகேழ்தாக் திக்கோணங்களிலே ஙின்றுல் அவள் பத்தாவுக்கு வாகனப்போப் இயுண்டு—எ-று,</p>
+<p>புக்தாட்டி-களத்தாத்தன் காத</p>
+<p>(உசக)பெருக்கவைந்தாதகோட்கள்பத்தொன்பதிழ்</p>
+<p>பெறபன்னென்றினற்கோட்கள்லெகு தன</p>
+<p>கிளாக்தவாகனமேழா இதேறிபே</p>
+<p>நீடுகேட்தாத்திரிகோணலாபத்து</p>
+<p>ளூரத்தபுத்தாருண்டுபொன்சுங்களு</p>
+<p>மொன்பதழ்சசியில் துமான்மத்து</p>
+<p>மிருக்கன்மற்றவோடீனசா டுபா</p>
+<p>மொதைவிமேசர்கட்டன் பிட்டதே</p>
+<p>(இள்) ஸ்தரீகளிடத்ததிறத் அவளிட.ய - ஆமிராசி-க. ஆமிராசி - ல - ஆமிரா சியில் நீற்கில் அவள்உள்ளளவும் வெகுதனமும் வாகனப்பி ாப்தியுமுல் இவளுக்கு புக்தாஸ்கானமான-எ- ஆயிராசியாதியதக பக்கொக முமாய்கட்பாட்கியுச்சம்பெற்ற எவ்வன்ன சாறிருக்கினும் இப்பி ழக்கொத்த கொகங்களிட இராசிகளில் நிற்கினும் இப்படிக்கொத்தவாள் பார்வையுல் டானைம் இவர்களுக்கு இலாபஸ்கானமாகிய-டு-ஆயாக யில் கிற்கினும் இவளுக்குப்புக்கொலாபமுண்டு இனி யிவளுக்குப்பத்தா. ஸ்தானமான-சு-ஆயிடத்திற்-குரு சுக்கிரனாயில் இலள் புருஷன் தன்சா ிக்கொத்தசாதி, மதி-புருஷனுகில் மத்திபம் மற்றக்கொகங்களானல் என ாதியென்றம் எந்தையாகிய வீமேசர்கட்டனேயிட்டது—எ. (சுக)</p>
+<p>காகபலன்,</p>
+<p>(உசாட்) இட்டவொண்பாதியாக்கியகேர்தா</p>
+<p>் மிலகு நட்பாட் சியுச்சமைக் தேறினும்</p>
+<p>BL'LIIGUARAJL'Baid Bariparis</p>
+<p>தேற்கோளாபமட்டுப்பன்னென்று</p>
+<p>முட்டவாயுகிலா பா இலாபமே</p>
+<p>வற்றகே வெத்தனேயத் தனே மனேக்</p>
+<p>கட்டு சவன்போய் குடலமுமின் னிலே</p>
+<p>காக்குக்தா தகிவனேக்கரு தியே</p>
+<p>(இன்) பியன் பத்தாஸ் கானமாகிய-க- ஆமிராசியா திபதி கட்பாட் இபுச்சம்பெற்ற கபாய் எவ்வன்னருமாய் மிவளிடலாப ஸ்தானமாகிய ரு-ஆமிடத்தலாதல்-அ-ஆமிடத்தலாதல்-மக ஆமிடத்தலாதல் நிற்கில் பிலன் ஐன்பியம் சம்பூர்ணமாகவுண்டு வியஸ்தானமாகிய-லஉ-ஆமிரா கிய திபதி வாபமாகிய-ம்க-ஆ மிராசியில் நிற்கினும் கேந்தா திரிகோண த்தில் கின்றம் அலனுடன் எத்தனே கொகங்கள் கூடி யிருந்தது அத்தனே படத்தல் வீடுகட்டும் ஆந்த யிராசு-சேலாசியாகுல் சுயதேசத்திலும்வீ கேட்டுமென்ற பாபா வஸ்தவாகிய விமேசனைப்புகழ்ந்து சொல்லுவ</p>
+<p>திகபலன் சவுமாக்கியாலன்.</p>
+<p>(டசாட)கருது பென்காகாத நட்டுச்சராய்க்</p>
+<p>கன தனக்கேக்தாத்தில்காண மேன்</p>
+<p>மருவிலக்னு திபன்கள மிமன்னவே</p>
+<p>மங்கையொன்மட.மாளிகைவாழ்வு மக்</p>
+<p>தெரிவையின் அனைப் தலாபக் ஆடிச்</p>
+<p>செல்லாம்வியத்தானிதனத்துற</p>
+<p>கருனோ பிற்றனம்பல் டா ச ம்கட்டியே s Baymia si Bisse minides</p>
+<p>(இ.ன.) விபஸ்தானையில் குருவாய் கட்பாட்சியுச்சமாய் கலைகேக் தாத் தரிகோணங்களில் உத்தபஸ் தானங்களில் நிற்க இவனிருக் தஇபான் பாதபதியும் இப்படி உத்தமஸ் தானத்திலிருந்தால் அவளிடகாகம் இரா இக்கொகத்துக்குச்சானமாக இருக்கும் இலன் - உ - ஆவிராசியில் கிழ்க்ஸ் வெகுதனுட்.டியுமாய் கஞ்சன்ட கண்டாகிய தொடுக்காடனாளடி முக்</p>
+<p>புத்தாகட்டி.</p>
+<p>(உசர) காடு குன்று தயாண் கோள்கத் து</p>
+<p>கயக்தா கியுமாண் கோளுடன்</p>
+<p>S. BCAISSONLIS SFOCELASI</p>
+<p>குணவியன்றனவானுய்கதிக்குமே</p>
+<p>படியன்னுறலாபாதபனில mispalus spanes</p>
+<p>மோகமேசாகாலுதாமிரன்</p>
+<p>டும்றவிமேசர் கா?னடிகர் தகே</p>
+<p>(இ-ள்.) போதாரு ஸ்தானமாகிய-நட ஆமிராசியாதிபத புருஷக்கா கசேஷக்தாக்கிலும் புருஷஇசாசியிலும் புருஷக்காகங்களுடன்கூடிகிற கினிம் கோக்கினும் இப்படி அலனுக்கு லாபஸ்தானமான-யக-ஆயாகி பில் நிற்கில் இவள் பொதாவானவன் மற்குணமுடையனுமாய்த்தனவான மாய் சுதிக்கிருக்கும் இவனிருக்க-லிவ- ஆ பிராசியாதப்தி இவனிடன பன்தானமாகிய கு-ஆயிராசியிலிருந்தாலும் இவனுக்குப் பூர்ணையுகவை பே புக்தார்களுண்டு எத்தனேயென் பதற்கு விபாம்உபயராசியாகில்- ந-ச பாசியாகில்-சு- ஆமிபாசியாகில்-உ-என்ற வீமேசருனாத்தது---வ-று.</p>
+<p>இதுவுமது.</p>
+<p>(உசார)உதக்கவேழா திபனட ஹாறகோ</p>
+<p>வொத்தனேயத்தனேக்கேழுக்கொன்பதாஞ்</p>
+<p>சகம்தகோளுடனைத் களேயத் களே</p>
+<p>தப்பலாபத்தொகையைக் தாகியிற்</p>
+<p>புகுக்திருக்தவசெத்தனேயத்தனே</p>
+<p>புதல்வருண்டுசனிகூழம் இங்களின்</p>
+<p>டை கிழ்ந்திருந்திடிற்புக்தொவர்க்களே</p>
+<p>வள்ளல்வீமேசர்பூசைக்குவாய்க்குமே</p>
+<p>(இ-ல்) புக்தா வைகானமாபெ-எ- ஆமிராசியாதிபதி எந்தஇராசியி ஸ் இருக்கான் அவனுடனெத்தனே கொத்தை முறாக்கது அத்தனேயும்புத் தார்கள்-அந்த எ-ஆ மிராசிமுதல்-கு-ஆமிராசியாத பதியேடோத்த கோகங்கட்டியிருந்ததோ அக்கணேயும் புக்தார்கள்,கூ-ஆயிராசிமுகல்- லக-ஆமிசாசியாதிபதியோடே எத்கனே காகங்கள் கூடியிருந்ததோ அத் தன்யும் புத்தார்கள் ஸ்தாறாசிக்கு-உ-ஸ்தானத் துக்கும்விபாம்-வ-ஆ பி சியாத்டத் காகங்களுடன் எத்தளே கி சகங்கள் கூடியிரும் ததோ அத் தனேபோரம் புக்தார்கள் இனிஉபயருள்ளுக்கு தனஸ் தான மென்றயத ைல்புத்தாஸ்தானமான-எ- ஆமிராசியாதிபதியுடனே எத்தனேகொகங்க ளகூடியிருக்கதோ அக்களேயும் புக்தார்கள் அந்த எ-ஆமிராசிக்கு-கூ ஆமிசாசியாதி பதியுடனே எத்தனே கொகங்கள் கூடியிருக்தகே அத்தனே பேரும் புக்கார்கள் அந்த-கூ-ஆயிராசிக்கு -மிக-ஆயிராசி யாதியதியுட வோத்தனேகொகங்கள் கூடியிருந்ததோ அத்தனேபேரும் புத்தார்கள் இ ந்தவதை அதியுதியுட்னே சனிகூடி இருந்தால் கசிக்கப்பன் ணும் பிவிச கடித்தேறியிருக்தால்லர்த்திக்கும் இட்டிடி டிறைர்சாதசத் தக்கும் இ- ஆமிசாசிபுக்தாஸ்கானம் இதுமுதலாக-மதி- உபயம்இதற்குமுன்போல ப் பார்த்து பின்னேக வித்தனியென்ற யூகிப்பத அந்தர் தத்த பதிகளுட வேசனிகூடியிருந்தால் நிக்கப்பல் ஹும்இாவி கூடிக்கேறிகிற்கில்வள் வல்விமேசுர்பூசைக்கு வாய்த்தவனும்----எ-று,</p>
+<p>இதுவுமது.</p>
+<p>(உசசு)லாய்க்கும்பாரியாதபமோடுகன்னரி</p>
+<p>. மருவிற்றாம்பத்தொன்பது வாழ்தினை</p>
+<p>யாக்கு டால்கிக்கொள்றெல்லார்க்கு யில் நெறி</p>
+<p>யரிம்களுச்சிப்பாரிகாான்குரு</p>
+<p>கோக்கிற்றேறிற்றனலாபகேந்தே</p>
+<p>தைலவருக் திரிகோகனங்கண் மேவி ஹக்</p>
+<p>தாக்கி முற்றிக்க தாற்றஞ்சு தாரங்கோள்</p>
+<p>சமர்த்தன் மும்மூர்த்திலட் குந்தனேயனே</p>
+<p>(இ-ள்) களத்தா ஸ்தானமாகிய-எ-ஆமிராகியாதபதியுடன் சனிகூ ழ மிருக்தால் அந்த அதிபதி மகாதிசை வருஷமெத்தனே அத்தனேஸ் தி கள் இசவிகூடி நிற்கில்மகா திசை வருஷம் எத்தனே புண்டு அத்தனே ஸ் திர கள் மற்றக்கொகங்களும் இப்படிக்கண்டுகொள்க.சனிஉச்சனுய் பலம்பெற் றகளத்தாடி தபுதி குருவாய் இவர்களிருவரும் உட்பாகத்தனலாட கேந்தி - சங்களிலே கூடி நிற்கில் இயர்கள் இருவருக்கும்மகா திசைவரு ஷம்- நட நு- இதனே முழ்றித்தால் எத்தனே ஆத்தனேஸ்திரீகளென்றறிக, சுக்கிரனிப்ப ் நக்கூடியிருந்தால் சுக்கிசன் மகாதிசை வருஷம் எத்தனேயுண்டோ அத்த வேஸ்த்சீகள் உடையலனுமாய் மும்மூர்த்திகட்கும் இனியயனை மரப்ப</p>
+<p>( (67 F)</p>
+<p>விவாகமின்மைகளத்திரசங்கை.</p>
+<p>(உசன) தனேயன்லக்கு திபன்புக்கிராக யெட்</p>
+<p>டாறுவனிவெல்கொதைகமானாகு</p>
+<p>பனே வியில்லேக்களத்தொதயுடன்</p>
+<p>மருவலெத்தனேப்பாரிக்குடும்பமுங்</p>
+<p>கனிய நிற்ப ெத்தனே யத்தனேக்</p>
+<p>கன்னிபாரியிய்கோட்களில்லாவிழ</p>
+<p>லி னியவேழா இபைப்பாவர்கூடி ஹ</p>
+<p>மேகதாரம்கிமேசர்க்கினியனே</p>
+<p>(இன்) இலக்கு திபதியும் கனத்தா திபு தியு மிலர்களிரு வரும் -கு- அம் இடத்தல் கியத்தும் அஸ்தமனமானலும் இலனுக்கு வியாக பில்லே களத்தாதபதியுடனே எத்தனேகிர்கங்கடி பிருக்தாலும் குடும் பஸ் நானத்தல் எத்தனேகொகங்கள் கூடியிருக்தாலும்களத்தா ஸ்தானத் தல் ஒரு காகமிருக்க களத்தா நியதியுடனே எத்தனேபேர்கூடியிருக்கா லும் அக்கனேபேரும்களக்தாமாம் ஸ்தரீகள் களக்தாஸ்தானத்தில்ஒரு காநமில்லாமல்களத்தா தபதயுடன் எத்தனே காகங்கள்கூடியிருந்தாலு ஆளகதாாவிரதாய் வீமேசர்க்கன்பாம்----எற,</p>
+<p>புத்திராட்டி தத்தபுத்திரருடையவள் மிருகளுப்பன</p>
+<p>புத்திசனாப்பெறுவள்,</p>
+<p>(உசு அ) ஈசன்கல் ணுடனேக் தாததேறியே</p>
+<p>யிருக்கமைக்க¥மிகுஞ்சனியங்கு மப்</p>
+<p>பூசன்மக்களீராறெட்டுமாறினிற்</p>
+<p>புத்தாதமுடித்துமச்சேயிலுப்</p>
+<p>பேசுமைக்காதிமாகரோடெட்டுறப்</p>
+<p>பில் வே தத்தாகுங்கூடுகோளத்தனே</p>
+<p>வீசுமைங்தாதியெட்டரிகே துற</p>
+<p>விரும்புடைந்தர்மிருக்கதியதே</p>
+<p>(இ-ள்) வீமேசர் வலக்கல் ணுகிய இரவியுடன் புத்திர்ஸ் தாதைப த அன் கமானமன் றியிலேகூடியிருக்கால்வெகுபுக்தோப் பொப்தியுண்டா ம் சனிபுக்காஸ்கானை பதியுடன் கூடியிருந்தால் தக்தபுக்கொருடைய வள் புக்தாஸ்கானமாகிய ரு-ஆம். இராசியா தபதியுடனே இரவியும்கே தவுங்கூடி ஆஸ்தமானமாயிருந்தால் இவளுக்குப் பிள்ளேகள் மிருகரூ யமாய்ப் இறக்கும் — எ-று.</p>
+<p>கல்லபுக் தர் புக்தார்களேப்பெறுலள் பதிவிரதை</p>
+<p>(உசுகூ) மிருகமேந்திக்கல் மைந்தர்புத்திராதியு</p>
+<p>பி சவியட்டு மவான் பெ றுமாலு ற</p>
+<p>பெறவர்பெண்பெறமைக்கா தியுச்சாய்ப்</p>
+<p>பிரியகேந்தாலாபத்திரிகோனமும்</p>
+<p>முறவுவே மகவாண்டுக்கொன்றீனுவ</p>
+<p>ருகயாங்குறத்தாமிசத்திலைபெருஞ்</p>
+<p>செ நிய மொன் ப கான்</p>
+<p>றெரிவைசெல்வம்புருடாசீவிக்குமே</p>
+<p>(இ-ள்) மானேந்திய வீமேசர் கன்னைகிய இரவிபிள்ளேயாகியசனி யுடன் புத்தாஸ்தாதைபதிகடி அஸ்தமனமாயிருந்தால்கட்டும் சுதமும் உள்ளபிள்ளேப்பிறக்கும் புக்தாதபடைனே புதன்கூடி அஸ்தமானமா பிருக்கால் கட்புட்காகமும் உள்ள பெண்பிறக்கும் புக்தாஸ் கானு துபதி கச்சமாய் மித்தார சகிதனுமாய் கேந்தாலாபத் திரிகோணங்களி லிரு க்தால் வருஷக்தோறம் பிள்ளே கள்பெறுவவென்றறிக புத்தா இராசியா தபதியுடனே இசவிகூடியிருந்தால் தாமிசங்களிலே பெறுவள் கூ ஆம் இபியியதியதி கடக்கிரகமுமாய் இவன கர்ம்மன்தானமாகிய-லி-ஆம் இ சாசியில் கிற்கில் இவன் பதிவி சகையாம் இவன் செல்லத் திலை பருஷ</p>
+<p>(দ্ধিন)</p>
+<p>தனப்பிராப்தியின்மை தனப்போப்தி</p>
+<p>ஆயுரு கீன்களத்தாம்.</p>
+<p>(உடும) சலவிகாயகாவிமோசர்க்கன் பிலாத்</p>
+<p>தருவிலாபாத சீசர்சத் தாருவுடன்</p>
+<p>மேயை நெட்டுமா நுபான் னிலே</p>
+<p>விரும்புலாபாதிகின்றசேத்தொடுயும்</p>
+<p>பாலாக்கெறியேயுறப்பொன் னிலாப்</p>
+<p>பாரிசம்பக்காறவர்கின்று நியுன்</p>
+<p>கோலர்க்சருடன்கூடிச்சில் ாயக்</p>
+<p>கு அகு மா வெட்டி பா அகற்கோதையே</p>
+<p>(இ-ன்) சர்வஜீவமாயகனை விமேசர்க்கள் பிலாதார் லாபாதியன் கீ எத்தரு பாவட்சிலாகுடாய்-கு- அம் இராசியிலிருந்தால் இவ வைக்குப் பூர்வதனப்போப்தியில்லே இந்தலாபாதிபன் இருந்த இராசியா தபதியும் இப்படியிருக்தால் வேண் தனமும் அஷ்ட போகபாக்கியமு மி ஸ்லாதவனுமாய் இரக் ததிரியும் பாரிசம்பக்தக் கிரகங்கள் மூவரும் இரு க்த இசாசியதியதியும் கீசசத்தாரட்சிணவுடாய் பாலக்காக கேஷத்தி சருமாய் அல்லது இப்படிக்கொத்த கொகங்களுடனே கூடியிருந்தாலும் அவர்களிட கேஷக்தாாகுலும் பார்கையுண்டான்லும் இரவிகூடி அ ஸ்தமானாய் கா-அ-22-ஆம் இடத்தல் இருந்தாலும் இந்தக் காகாதப படிடன்கடியிருக்கு-க-அ-மட்டக்கு அதிபதிகளிட பாள்வ யுண்டாற லம் இக்கப்பாரிக்கு ஆயுசுயீனம் போகபோக்கியமுப்யீனம் இலனுக்கு · อุนาร์ฮินอญา สภิ--- ฮา- ฏ.</p>
+<p>புத்தவறானி பத்தாமாணம்.</p>
+<p>(உருக) கோதையாதிபகைகீசச்சிணாய்க்</p>
+<p>குலவுமுட்கேக் தாலாபக்கோண மும்</p>
+<p>போதமேதனங்கால்வாகியாபுக</p>
+<p>புருடவே கையென் பில் தியகை</p>
+<p>வாதையென்னவோளைக்காதபானனின்</p>
+<p>மடிக்தாச்சமுறிப்புக்காவானியா</p>
+<p>மோ தமொன்பதாதி பகைக்சமாயுமுங்கியெட்டும்புத் தாவொழியுமே</p>
+<p>(இ-ள்) களத்தொசம்மக்கக்கொகள்கள் கீச சத்தாருட்சினமுடாய் கேக்தாலாபத் தரிகோனங்களி விருந்தார்களாகில் களத்தாத்திற்கு ஆ யுகைகால்வாகி பவுஷ்பாக்கியமும் கால்வாசி பத்தா சம்பக்தக்காகங்களு ம் சத்துருக்களானல் எட்கோமும் மிந்தப்பத்தாவும் ஸ்திரீயும் ததுரு க்களாயிருக்கும் ஸ்திரீக்கு லாபஸ் தானம்-டு-ஆம் பிராசி யிக்க-டு- ஆம் பிசாசியாதபதி இசவியுடன்கூடி அன்தமானமாய் பொல்லாத ஸ்தானத் திலிருக்கால் யிவளுக்குப் புக்தி ஹானி யிவளுக்குபத்தா ஸ் தான மாக ய-கை-ஆம்யிராசியாதபதி பகைசீசட்சிணமுமாய் யிலன் லாப்ஸ் தானமா கிய-ரு-ஆம் இராசியில் சிற்கினும் அல்லது-கு-ஆம் இராசியா திபதி பகை இராசிகளில் பகைகீசாசிகளில் நிற்கினும் அவனிருந்த இராசியாது இகளும் அப்படி யிருந்தால் இருந்தகொகங்களுடன் கூடியிருந்தாலும் அந்தஇராசி-அ-ஆம் இராசியானும் பால்லியத்தலே இலன்டியத்தா மாணம்---எ-ற,</p>
+<p>களத்தாம் இனத்தருப்பள் சோல்தர்-சோலயல்</p>
+<p>(உருஉ)ஒழிவிலாச்சிவன்பூமதியேதிரு</p>
+<p>வுடம்பினை திருன் றிற்ப கையோ வையிற்</p>
+<p>பழுதுகொள்பகையோடு மயக் துழுன்</p>
+<p>பக்கிதையாறெட்டிலோறைத்</p>
+<p>தழுவுசூத்தார்மன் னிஎண்டந்தணர்</p>
+<p>தக்கபத்திற்சதாகுகேதாவு</p>
+<p>மிழியிற்சோசலாபமருணற்குடு</p>
+<p>மீசன்சொல்லாற்போமாவெழுத்ததே</p>
+<p>(இ-ள்.) ஒழிவிலாத சுயஞ்சோதியாதிய சிவன் முடித்தப்பட்ட ம திலுக்கினமாகிய இல்ளுடம்பிதைபதி போதார ஸ்தானமாகிய-ாட-ஆ பிசாசியிற் பகைஇசாசியிற் பகைக்கிசகங்களுடன் கூடியிருந்தால் இல ன் தேகம் இன் த்திருக்கும், இவுள் சோஸ்திரியென் திறதற்கு விபாம்இ வள்பத்தா ஸ்தானமாகிய-கூ-ஆமிராசிபா தியதி-கா-அ-மி அ-ஆமிடத்தில் ருக்கால் சூத்தானடனே சம்பக்கம் இராகுவுடன் கூடியிருக்கால். கன சாதி அ-ஆமிடத்திலிருந்தாலும் சூத்திரன்-லஉ-ஆமிடத்தில் போமணை சாதிஎன்க-அந்த-க-ஆமிராசியாதியதி இவன் கர்மஸ்தானமா கியூல்- ஆ மிடத்தில் சனி இசாகுகே அவுங்கூடியிருந்தால் இலள் விபசாதத்தில் த 4.னவுடையையால் இர்தப்புருஷன் சிவன்பால் ணுமென்ற போமால்குக் 5.0-57-01.</p>
+<p>Crise Bration</p>
+<p>(உடுக)எழுத்தொன்பான்பாலர்களிருகால்களே</p>
+<p>டிருக்கப்பாப்புதொட்டெல்லாங்கொளுஞ்சிலன்</p>
+<p>Bydiguis souphind The say</p>
+<p>விமலர்பூல் கிண ம்றங்களை மேவுமே</p>
+<p>செழித்தபுத்தாதீயாய்காகளைச்</p>
+<p>Grissian mulissi si us</p>
+<p>முழைத்துக்கேடும்பதார்க்கம்தொக்கொளு</p>
+<p>முற்றபெல்கள்கைகல்வியமுன்னமே</p>
+<p>(இ-ன்) கு-ஆமிராசியாத்பத் பாபக்காகமுமாய் அவனுடன் இராகு சேது கடியிருக்தால் அவள்விபசாரத்தலே தேடினவுட மைஇக்கப்புரு ஷ துக்குச்சேரும், அக்த-க-ஆயிசாசியாதிப்தியுடனேசனிகூடியிருக்கா ல் இவன் சோத்தக்குக்கூடு மிடமேதெனில் சூக்தானடன் விருட்சத் தடி பிலென்க இராகு வான் விண்டி வில்க விலியன்க. அந்தப்புான் தான இபதபாறமைய் அவருடன் இபகுகேதகூடி-க- ஆயிடத்திலிருக்கா ஸ்புத்தாவிசாரத்தில் உழைத்துத்தேடின வுடமைஇர்தத்தகப்பதுக்கு ச்சித்திக்கு மென்றறிக. இனின்திசீகளிடி வைதவ்வியன்சொல்லுவோம</p>
+<p>(Sir 🌢)</p>
+<p>லை கவ்வியன்-பதவிரகை,</p>
+<p>(உடுச)உன்றுமொன்பதோறைம் டாறின</p>
+<p>முறங்கவைகள் னியம்வாகிபத்திலே</p>
+<p>கள் விலத்திலிருந்தத்தம் து</p>
+<p>வடியில்லை கவ்வியம்போதியாதியே</p>
+<p>பன்னி என்டாறிலைட்டினின் கூடமாய்ப்</p>
+<p>படிபின்மாணன்சுல்னவ்னொடு wir messer Cui Br i Biller wa Cuer</p>
+<p>· · ungenie is souid Cusion is 565</p>
+<p>(இ-ல்) ஸ் திரீகள்வைத்த வைதவ்வியத்துக்கு விபாம்-க-ஆமிடத் திற்றுக்கு படக்கில் அஸ்தமனமாயிருக்தால்பால்லியத்திலே கைத்தியம்-க்-ஆமாசியாதபதி அஸ்தமனமாய் ஆயுருஸ்தானங்களி கிருக்கால் கவேய்தலே வையவத்தவ்வியம் இனிபுருஷனுக்குக்களத்தி ாஸ் தான் இன் இ-ன்- அ-யிட்-லே அஸ் தமானமா மிருந்தால் புரு ஆன்பால் ் விபத்தில் மானம், சனி அஸ்தமானத்தலே பாகு தல்இலக்கினகேக்தா திகொன்ன தானத்தலே யாருதலிருக்தால்தன் விடங்த்தாவுடனே க்</p>
+<p>(உருரு)வைக்காலாதமோடேயணியும</p>
+<p>மைக்கவோர் வாசாகமேழாது க</p>
+<p>னிற்கத் தீயர்பால்பாவர்சுன் னிக்கெறி</p>
+<p>கோவாறெட்டாறமுன்டைச்சனிக்</p>
+<p>கொத்தவாதியாறெட்டினிலீபாறி</p>
+<p>னும்மிராகுவுங்கே துறக்கூட மீன்</p>
+<p>பிக்கத்தா ராதசுன் றேக்கவர்செறி</p>
+<p>வீமர்சொற்படிவேதாவிதத்ததே</p>
+<p>(இ-ள்.) மாதாருஸ்கானமாபோ-ஆம் இராசியாதிற்கியுடன் இரா குகேதாகடி சென்மலக்கினத்திலிரும் தால் இவன் பாதாதகமென் நறிகு புருஷனுக்கு களக்தா திறவடன் சுபரிருக்கால்சுபஸ் திர பாபரிருக்தா ல்படிஸ் தரீ களத்தாது சனியுமாய் அவன்-க- அல் இடத் த விருக்கால் விகவை சேர்த்தி பாரியாதிபதியுடன்-இராக- கேத-கடி -க-அ-ம் லிருந்தால் இன்னத் சங்கமும்களத்தாது சனிஸ் கான த்தல் வானவயுண்டால் அந்தப்படியன் மகிமோ அருளின்படி போ வித்தது—எ-ற.</p>
+<p>விபசாததாற்கொம் உருத்தொக்கள் விகை.</p>
+<p>(உருக)விதக்களுன்று தபாவகன் மத் து ம</p>
+<p>வி வி வாகுவுக்கே துவு மேவிடக்</p>
+<p>குதித்தவன்விபசாரத்திற்கூட்டுபொன்</p>
+<p>Gar up no Caur of CuGur of U st B Guad</p>
+<p>ணத்தவோளையுகவோணையாதிப</p>
+<p>லேங்கு பாரியிலுற்று லுடன் இடை</p>
+<p>பதித்தலாளுதியொக்கப்பணியுறப்</p>
+<p>பாவும்ருக்தொக்கன்னிகைப்பாவையே,</p>
+<p>(இ-ள்) போதார் ஸ்கானமாகிய-ரட ஆமிட்க்கதிபதி பாபக்காகமா ய் இவனிட கர்டீஸ்தானத்தில் இருக்க இவனுடன் இராகு கேதகடியிரு க்கால் இவள்வியசாரத்தால் தேடியிட்டுப் பொரிக்கும் இனி ஆதாமான த்துக்கு இவனிட பத்தாஸ்தானமான க-ஆமிடத்ததியதி இவன் இலக் கினத்தலேயிருந்தாலும், இவளிட இலக்கிதை புதி பாரியன்தானத்தில ருக்தாலும் அதுமாணம் ஸ்திரீகளுக்கு-கூ ஆ மிராசியா தபதி பேலிய இராகுகே தகூடியிருந்தால் இவள் ருக்தாக்கள் னிகையாம் - எ- ம(க்க)</p>
+<p>எழும்பாவம் - முற்றிற்று aillibur wis</p>
+<p>இர்க்காபுக்தன் வட.</p>
+<p>(உடுஎ) பாவி ஹக்கிசைபாண்டவர்கா தனேப்</p>
+<p>பரிக்தபேர்க்கட்டமா தகட்கோன தன்</p>
+<p>மேல தர்க்கப்புக்கெட்டினினின்றலாம்</p>
+<p>Quinna Grani Lista direna (5)</p>
+<p>தாவுபாக்கியத்தனகேக்தொகோணமுஞ்</p>
+<p>சாரகட்பாட்கியேக்குமுன்சாரியுஞ்</p>
+<p>செலை மைக்காலா மகுன் மிலுக்</p>
+<p>பாபன்னென் வினைக்கையுளைக்குமே</p>
+<p>(இ-ன்) பஞ்சபால்கடவர்கள் மகாலிங்கார்ச்சனே பல்கணியரிக்கு ரட் இத்த விமேகாருக்குகக்த அன்பர்செனிக்கும்போது தயத்துக்கு-அ-ஆ மாசக்கு ஆயுருள் தானம் என் அபெயர் இந்த அஷ்டமன் தானை தபத்குப க்காகமாய் அஷ்டமத்தில்கின் நகிசகமும் ஆயுருகா குகிய சனியும் அஷ் படி ாதிக்கதிபதியும் இய்ருன்றகாகங்களும் தனலாபகேக்தா திகே னங்களில் கட்பாட்சியுச்சம்பெற்ற நிற்கினும் இந்தக்காகங்களுடன்கூ டி கிற்கி தும் இவர்கள் பாச்ககினும் இலர்கள் இருக்க இசாசியா தபதியும் இப்படிக்கொத்த இராசிகளிலிருந்தால் இர்க்காயுக பாயக்காகங்கள்- ந_ - கு. மா இருக்கால்கள் மையுண்டாய்வாழும்- எ- று,</p>
+<p>(87. 3)</p>
+<p>ப்பதாகேணம்-கொலியாத பரிமளாத வஸ்தாகாயவிக்</p>
+<p>காங்களாம் சேலனம்-பாடு-சாஸ் தரி</p>
+<p>(டடு அ) உரத்ததேகாதியானுகையத்து ந</p>
+<p>வுக் தகேசக்கப் தேந்தார்க்கிருபு தம்</p>
+<p>பாக்குமிர் ததிர்சங்கமத்தினும்</p>
+<p>பரிமனவத்தாதயாற்தேவன</p>
+<p>மெரிக்குமாயுகமங்குசம்பக்கமாம்</p>
+<p>விலங்குசோதபொறுமையாற்பேடியாற்</p>
+<p>றருக்குபொன் மறையாகமத்தாற்புகர்</p>
+<p>தங்குகெங்கோனருளாற்கற்பங்களே</p>
+<p>(இ-ன்.) தேகாதபதி இரவியுமாய்தேகலக்கினத்திலிருக்கிலும்கோக் இலும் கிரித்தலத்தலே தரியன் கிபோகியாதயுடையலன் இந்தப்படி பதி பாப்ல்ஸ் திசங்கமும் வெகுசங்கம்முல் டான வனுமாய்பரியனவன் தோ திதாபவிக்கொயங்களிரூலேசிவிக்கும் குஜனுல் அக்கினியாற் பாத்திய முடையு இயில்கு வியில் குகியாதிகளையுக்கு புக்கு ப்பியா பாசமுடைய ஹமாப் கராஹமாப் வலியுமாப்க் திரியும், புகனதைம்கே ணிதசாஸ் தாமரிக்கவனுமாய்ப் தொடலின் ஹமாய் அன்பும் அடக்கமு மு ன்டாப் வியாமா த்திலை வயிறவளர்க்கும், குருவானல் கபதேசத்தி லே போமணவித்தியாப்போசமாய்ச் சரீரம் அழகுன்டாய் வாழ்ந்திருப் பன் சுக்கி கணைல் பெம்மகற்பமுன் டாய் ஆயுசுகற் பமுன் டாய் அளுள் டை je man (Lgis - 67 - gr,</p>
+<p>( da 6a )</p>
+<p>வனசஞ்சாரிபாதேசத்தில் மாணம்,</p>
+<p>(உருக)கற்பினப்பிறப்பில்லான் விழிமகன்</p>
+<p>கரியவன்சம் தானக்கியா தியாய்</p>
+<p>கிற்பனேக்கு கலால்வனத்தேபுகு</p>
+<p>கீடுகோ தாழலாலக்தெய்த</p>
+<p>லற்படிட்டிலச்சாமமகத்தினி</p>
+<p>லவமாணங்களெட்டாதொ துவாய்ச்</p>
+<p>சிற்பனேனையிற்கேட னிக்கிற்பா</p>
+<p>கேசசஞ்சாங்கொல்கிசிறக்குமே</p>
+<p>(இ-ன்) இமப்பிறப்பில்லாத சுபஞ்சோதியான விமாதர் வலக்கண் ணையே இரவிக்குப் புக்தானைய சனி தோதியாய் தேகத்தல் நிற் கினும் தேகாசியை கோக்கினும் இந்த தேகிவனத்தலேதியியும் அத் டமாதபதயோடே ஒருவரில்லாமல் தாங்களேயிருக்து அக்தஇலக்கின் மும் மகாமாய் காகங்களுஞ் சாக்காகமானல் பாதேசத்தில்மாணம் 67-22.</p>
+<p>கிவாசஸ்தலம்.</p>
+<p>(உசுல) சிறக்குஞ்சென்மக் தாடிய்க்தேகா தியுன்</p>
+<p>சேர்க் திருக்தடவத்தேசமேகில</p>
+<p>மறக்குமெட்டிற்சுபக்கொகத்தினின்</p>
+<p>மன் ஹபையமேலன் னியதலத் திற்றோய்</p>
+<p>பறக்குயேசரம்தேசாம் தாத்தினிற்</p>
+<p>பர்வதோத்தா துவும்போக்குமே</p>
+<p>கிறக்குமேயுப்பட்டுறம்புள்ளுமா</p>
+<p>கியலர்சர்வா க்டாகிக் தர்கிறைத் ததே</p>
+<p>(இ-ள்) சென்ம இலக்கினம் ஸ்திரமிலக்கினமுமாய் அர்த தோத எதியும் அங்கேயிருக்கால் கயதேசத்திலியனுக்கு யிருக்கப்பிகப்தி அ த்டம பிராசி வழாசியாலைல் சமீப தொடித்தல் மானம்சா பிராசியா றல் அன்னியகாடத்தில் மாணம், தேது தபதி சாராசியிலிருந்தால்கி வன்தோக்காத்தலேதியும் தாயிராசியாலல் சயதேசத்திலும் உபய Andregive coules sage any ausing during und anti-</p>
+<p>Bustin Sentainie.</p>
+<p>(2.5. =) ant &#36; 5 Final Sali Lucion</p>
+<p>கீசர்சத் தருபடியாய்ச்சிணாய்ப்</p>
+<p>பித்தவேட்களுவேக்கியிருக்கிலும்</p>
+<p>பாரியாறெட்டி ராறிற்படுகின</p>
+<p>மரித்தவி சாறதிபுள் பிணியுற</p>
+<p>டன் ஹமாறு தியெட்டுபன் னி சன் தே</p>
+<p>வருத்தல்பன்னி என்டா தியன்மா திசை</p>
+<p>மாணம்வேதாவித்தவாம்பதே</p>
+<p>(இ-ன்) அஷ்டம சம்பக்தக்கொகங்கள் மூலரும் கோதக் தருக்களா ப்படாபாய்ச்சினாபிருக்க இப்படியிருக்ககொகங்களிட இசாசியிலிரு க்கினும் இவர்களுடன் கடினும் கோக்கினும் இவர்களிருக்கபடி - க-அ ல் 2 - விருக்கினம் இலைக்காயுக சிணம் அந்த அதியதி மிப்படியிருக்கி தும் ஆயுகசிணம் அவர்களெக்கெக்த யிசாசிகளிலிருக்கார்கள் அக்தக்க பாக்காரக்கு காசம் பிவர்கள் பார்வையுண்டான யிராகிகளில் ககிக் கும் ஜெனைவலத்தல்-ய-ஆ மிராசியாதபது-க- ஆ-யிடனிரும் தார்-யிட ஆ பிராசியத்து -மாதிசை ஜெனனகாலத்தலேவர்தால் அந்தமகாதி சையில் மானம்மென்ற வேதலாக்கியம் பரம்மாவித்தத்தன --------------------------------</p>
+<p>.ul ma Biff.</p>
+<p>(2 m2) as il que la gara in a l'y + sin</p>
+<p>வழக்குமுக்கா ப்பகை சங்ட்டிலும்</p>
+<p>விரும்புகோதயட்டமா இயுடன்</p>
+<p>மேவுமோளையின்பாலமிலருட</p>
+<p>னி பப்பின் மல செத்தனே பத்தனே</p>
+<p>ஙின்றகோளோளைகின்றவசெத்தனே</p>
+<p>திரும்பமா என காலக் இருப்புக்கள்</p>
+<p>சவனும் வீமகாதர் தட்சேருமே</p>
+<p>(இ-ன்) அஷ்டமாதிபதி சென்மலக்கிணத்தில் கட்பாட்சி யுச்சம் பெற்ற சத்தரு கேஷக்தாம்பெற்றுல் ஆயுகமுக்கால்வரிசை பகைகீச பைக்கு அற்பம் கோதியதியும் அத்டமாதிய இயுக்கு மிருக்கவோ தஅ வருடன் தைக்கு வேக்கள் கழு இருக்காக்க அந்தக்கு அன் இரு வாற usuis missingis prisenteration entrestante antistation בערשמישות היא איני או אין אין אין אין אין אין אין אין אין אין லத்தக்கு அண்டையில் கூடியிருப்பாகள் இந்த அதிபதிகள் கூடியிரு ந்த இசாசி எந்தெந்ததிக்கு அந்ததிக்குமாணம் அத்தசில ஹம்வி மகாது தாள்சேருமென் அசுதெல்லாள் கொகலலியறிக்கு கல்க கொல்ல தன-அ.(</p>
+<p>எட்டாம்பாலம்-முற்றிற்று,</p>
+<p>ஒன்பதாம்பாலம்</p>
+<p>பாக்கிய பலன்</p>
+<p>(உசுந_) சாருமொன் மான் குருத்தனமாக்கியக்</p>
+<p>தானவாதியிறையதினிற்பவர்</p>
+<p>சேர்ந்தவக்கொகாட்பட்சியுச்சராய்த்</p>
+<p>தேறல்பாக்கியதனகேந்தர்கோண மும்</p>
+<p>பாரிலாபரிவராறிற்கோள்</p>
+<p>பரியவிர்கெறியட்டவர்த்தனாய்த்</p>
+<p>தேறும்பாக்கியசப்பக்கமா இசைச்</p>
+<p>சேல்வர்கோனருள்சங்கற்பசித்தோ</p>
+<p>(இ-ள்) க-ஆம் இராசிக்கு குருஸ்தானம் பாக்கியஸ் தானம்தர்மன் தானம்என் நுபெயர் இந்த-கூ-ஆம்-இராசியா திபதியம் பாக்கிய காரகன கிய குருவும் பாக்கியஸ் தானத்திலிருந்தபோம் ஆசியமூன் நபோம் ச பக்காகமுமாய் கட்பாட்சியுச்சம்பெற்று எவ்வன்னராபிருக்க இந்தக்கா, கங்களுடன்கூடி இருக்கினும் இப்படிக்கொக்தவர் பார்க்கினும் இவர்க ள் தனலாபகேக்தா தரிகோண்டிகளில் சேரினும் இவரிருக்க இராசியா திபதிக்காகங்களும் இவர்களேப்போலிருந்தால் இவன் பட்டனத்தன வைன் அல்லது அவனுக்குச் சமானமான ஐஸ்வரியலாகை இருக்கும் இ ந்தக்திரகங்கள் மூன்றபோட மகாதிசைக்குள்ளே இலாபாதபதியை க்கிறபோது செல்வர் வீமேசாருளால் டிகாபாக்கியஞ்சித்திக்கும்-எ- அ</p>
+<p>இதுவுமத</p>
+<p>(உசுச) சித்தவேர்தாடியர்பாக்கியாதபன்</p>
+<p>செய்யபொன்னதினிற்காட்பாட்சியா</p>
+<p>பொத்தமாதனபாக்கியங்கேந்தா</p>
+<p>முதயாமல் துயலக்கினையன்</p>
+<p>கத்தா கவிடுவாதியையிலும்</p>
+<p>துய்யகாத்திசைவு க்கியலாத்தன</p>
+<p>மெத்தபாரினற்கோணட்புச்சமே</p>
+<p>விவர்கள் பூடிகிறையாற்றரு சகுமே</p>
+<p>(இ-ல்:) சர்வசங்காரம் ந்தியாயை விலேசர் அருளிய இலக்கினத் க்குப்கில் இசாசியதில் க் ஆம் இசாசியா இப்தியுட குகிலும் பாக்கி பகாகுமை குருவுட இதும் பாக்கியன் தானத்திலிருக்து மித்தருக் காகத்திதுட குதிலும் இலனிடலாபன்தானமா திய-மக-ஆயிடத்ததிபதி கட்சாட்சியுச்சம்பெற்ற பாக்கியுகளைய கேக்தாத்திகோணைகளில ருக்தால் லாபாதிபன் பாக்கியாதிபன் இவர்களிவர் மகாதிசையிலும் கீர் த்தியும் ஐஸ்வரியமும் அர்த்தலாபமும் வாகனமுதலானவையு முண்டா ம் பாக்கிய தியதியும் கட் பாயுத் தமன் தானத்தில் காடியிருந்தால் பா க்கியாதபதி மகாதிசை காபாதிபதிமகாதிசை இந்த-ட-லும் பிரியாகஐ ஸ் வியமும் அர்த்தலாபமும் உண்டாய் இவர்களிருந்தஇராக பாரியஸ் தானமாகுல் பாரியலாபமும் வாககுதிகளுமுன்டாய் பூஸ்தித்களு மு</p>
+<p>(612) ன்டாப்லாழ்கள்------ ற,</p>
+<p>இதிவுமது.</p>
+<p>(உசுடு) தருக்கும்பாக்கபலபாதிவர்த் தனக்</p>
+<p>தனமிகுமிலர்தோதலாறுட</p>
+<p>னிருக்கவுள்ளவுக்களபாக்குப</p>
+<p>பிவர்களை வை விடி தல் விடாவாகன ஞ்</p>
+<p>Groigioid sais Guinais of Sun</p>
+<p>Caple grein with sais an in</p>
+<p>பொக்குள் பிசேய்காலா இகாலுறப்</p>
+<p>பதரின்பூ மிபின் கே தை காட்டுமே. (Dia) millinger Bui marga Buis Millinger on ster s De ginin Gardinani unin Bistin Bargarsusty டன் வன் கூடி வட்பாகின் இல் தேதமிருக்கு மட்டும் அர்த் தலா மும் ப வல் பாக்கியமுமுன் பாக்கியதி பாக்கியா திபதி லா பாதிபதி த முன் தபேரும்பாகனைற்து னமான - ச-ற்கூடி இருந்தாலும் - கூ- ம் கூடி பிருக்காலும் இக்கிறது திகளுடன்கூடி இருக்காலும் பார்வையுண்டா ைலும் இவன்தேகமுள்ளமட்டும் காவாகனப் போட்தியுண்டுதேகாதப தக்கு குருகட்பாக வாகனைதானத்தில் தான் அல்லது வாகனதிபதிகு குவுமாய்தோ பிழுக்கு கட்யாய் வாகனை தானமான - ஆம்இரா பெலிரு பில் நாண காவாகனப்பொப்தி இலக்களு தபதியும் புக்கான சாதை தயும்- ச-ஆம் இராசியாத பதியும் கட் பாய்-ச -ஆம் இராசியி லிருக்தால் தொச்சியம் அத்தனேயும் இக்கப் பிள்ளேயுள்ள மட்டும் அ வையிக்குமென்ற இறைவாகிய விமோர் கட்டனேயிட்ட ருளியதாம்! (</p>
+<p>இதுவுமது.</p>
+<p>(உசுகா) காட்டுஞ்சேயாததாதை மாக்கியத்தின் மேற்</p>
+<p>கலக்திருக்கான் மகத்தாம்பிதாப்பொரு</p>
+<p>ளுட்டுமைக்காதோத்தொப்பத</p>
+<p>மொன்பதிலுறவாயுறுகன்பா</p>
+<p>காட்டிலாபாதியும்பாக்கியா தியு</p>
+<p>கயக் திருக்க்ப்பிதாப்பொருள்கைக்கொளுங்</p>
+<p>கட்டும்பாக்கியலாபா தியுமுத்தமன்</p>
+<p>குலவுமத்தன்பெங்கேல்கொடுக்குமே</p>
+<p>(இ-ள்) புக்தாஸ்கானதுபதி பிதாரஸ்கானமாகிய-கு-ஆமிடம்மாக் கியஸ்தானத்திலிருந்தால் இந்தப் புத்தி ஹக்கும்பிதாவுக்கும் அன்போ ன்யமாக இருக்கும் லாபஸ் தானத் துக்கு கர்த் தனும் பாக்கியன் கானத் து க்கு கர்த்தனும் இந்த இருவரும் உத்தமஸ்தானத்திலிருந்தால் பூர்பபா க்கியம் ஐஸ்வரியமுள்ளதெல்லாம் இந்தப்பிள்ளே அனுபகித்துக்கொண் கு வரும் இவனிட பாக்கியன் கானத் தக்கும் லாபஸ் தானத் தக்கும் கர் த்தரான இருவரும் லாபபாக்கியகேக்திரத்திரிகோணங்களிலிருக்க அக்க இராசியா திபதியும் உத்தமஸ்தானங்களிலிருக்க இப்படியிருக்கால் பூர் பைக்கியத்தைப்பார்க்கிலும் ஐஸ்வரியம் எங்கோன்விமேசாருளால் கா</p>
+<p>இதுவுமது,</p>
+<p>(2 இஎ) கொடுக்கும்பொன்புகர்மான்மத்தேறியே</p>
+<p>குலவுவான் குருகன் மசம்பன் வா</p>
+<p>கக்குமைக்காதலாபபாக்கியத்த</p>
+<p>னட்பாட்சியுச்சமாசிற்தொகைப</p>
+<p>வெடுக்கும்லாபாதபாக்கியாதாகியு</p>
+<p>மெக்குலமக்குலத்தாருதவுமே</p>
+<p>தொடுக்கும்பாக்கியா திலாபா திசூத்தார்</p>
+<p>தொடர்க் தால்கத்தருக்தொடுக்காட சே</p>
+<p>(இ-ள்) இவனிட பாக்கியஸ்தானத்தக்குக் காத்தன்- குரு-கக்கி ன் புதன்-மதி-இவர்கள் வலிபெற்ற அந்த பசிகளிலே ஆட்சியா பிருக் தால் சற்குரு சேவையுக் தனமாக்கியமும் சகலபாக்கியமுண்டாம் பேது ருபாக்கியமும் குருமா துலம்இத்தனேயும் சம்பூரணம் பிதருபாக்கியக் தனக்கு சித்திக்குமென்கிறகற்கு விபாம் பிதுரு இயசியான-ரு - ஆயி ாசியாதி உத்தமதைக லாப்பாக்பஸ் தானங்களில் கட்பாட்சி புச்சம் பெற்றிருக்க அந்த அதியதி இராசிகளில் கூடியிருந்தாலும்பதுருபாக்க பமுன்பு பாக்கியாதியதியும் பாக்கிய இராசியும் எந்ததாதி அவர்களா ல் பாக்கியம் இந்த பாக்கியாதி பதியுடன் கூடியிருக்கிறகொகம் லாபாதிய தியுமாப்லாபாத்பதக்குக் தாக்காகமாக இவர்களிருந்த இராசிஉத்தம ஸ்தானமாக இச்தஇராசியாதபதியும் இந்தபுபடியிருந்தால் சூத்திரக்கா க முச்சமாலல் சூந்தானலே இலனுக்குப்பாக்கியம் கல்கும்தொடுக்கா Li---- 67 D,</p>
+<p>(61(fg)</p>
+<p>இதவுமத</p>
+<p>(உசு அ) தொடர்ந்தபாக்கியலாபா தயினேடுபொன்</p>
+<p>றப்யவுக் கமத் இலுறமன்னாடல்</p>
+<p>படர்ந்தபாக்கியத்தலைபர்பாரியிற்</p>
+<p>பாரியாத்கற்பாக்கியலாபத்துறத்</p>
+<p>தொடர்த்தவப்போதிடத்தோகைக்காகுமத்</p>
+<p>தோகையா தசுபன் கணவன் குடி</p>
+<p>யடர்த்தவுச்சமேசம்பத்தவனதே</p>
+<p>பன்பர்தேனுவிமோ எரித்ததே</p>
+<p>(இ-ள்) பாக்கிய இராசியாகிய-கூ ஆ மிராசியா திபதியுடன்கூடி பி ருக்த காகம் குருவாம் குரு இலாபாத்பதியுமாய் நேபல லாபாத்பதக் ன் பாரியஸ் தானத்திலிருக்கப் பாரியஸ்தானதிபதி லாப்பாக்கியத்திலிரு ந்தால் இவனிடபாக்கியம் இலனையுகள்ளனவுஞ் சித்திக்கும் பாபஸ் தா தைபது சுபனுமாய் இந்தப்பாரியஸ்தானையதிக்கு இவன் தனஸ்தான ம் உச்சராசியாய் அங்கேஇந்த அதிபதியிருந்தால் இவனிடபாக்கியம் ஐ வைரியம் அர்த்தலா பமும் இந்தப்பாரிக்கு விருத்தி இந்தப்படி இராசி லா கும் அது பதிகளுக்கேறியிருக்கால் தனலாப பூழி வாகனம் இப்ப ழக்கொத்த இடங்களில் சேர்ந்திருக்தாலும் இக்த அதிபதிகளுடன்கூடி பிருந்தாலும் அவாவர் இராசியிலே ஆட்ரியாபிருந்தாலும் ஆவர்களுக் குத் தனப்பாப்தியுல் டென்ற அன்பரிதயத்தேனு வாகிய விமோ எளி</p>
+<p>(ज ५५)</p>
+<p>இதுவுமத</p>
+<p>(உசுக) அளிக்கும்பாக்கியலாபாத்தேகாதியு</p>
+<p>மமர்க்குகேக்தாத்தலை படுகோகைமேற்</p>
+<p>களிக்கும்போகசம்பன்னராயொன்பதும்</p>
+<p>கதாவன்மத்கூடல்சம்பக்தத்தா</p>
+<p>பினக்குஞ்செவ்வாய்ப்புவியிலாஞ்சேவுக</p>
+<p>பி ்துமைக்காயாகலை ம்விக்கையிட்டுண்ணம்<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">3</a></sup></p>
+<p>(இன்) பாக்கியஸ் தானையதி லாபஸ் தானையதி தேதாதபதிகள் அ வைப்பேக்கா திக்கோணங்களில் கிற்கில் போசாம்பன்னா பிருக்கும் க-ஆ மிடத்தில்-இரவி-மதி-நிழ்கில்-ஐஸ்வரியலாபமுண்டு குசனைக்கு சே வுகவிர்த்தி பூயி லாபமுண்டு, புததைகில்-வித்தைதனம்காகம் மக்றபாக் தியமுமுன்டாய் இட்டிண்ணும் கரு-வாகில் ஐசுவரியம் புத்தாககமும் பாக்கியசம்பத் தமுல்கும், சுக்கிானுக்ஸ் பூமில்ஸ் தாலங்கா முண்டுகோ லர்த்தனம் பூமிலாபம் சடஸ் கபாக்கியமுழுண்டு சனியாகில்கலகம்சே ரதாசிகள் விர்த்தியுமாய், இராகு-கேதுவாகில் இந்தப்படி அருளும்வி மேசர்—எ-று.</p>
+<p>குருபலன்-தர்மபலன்.</p>
+<p>(உஎயிவீமாசதனைப்போற்றாற்கோளக</p>
+<p>மேலவுக்கமர்கோக்கவாளேடுமக்</p>
+<p>தாமைமொன்ப காமோ வையா தியெச்</p>
+<p>சாதியச்சாதியேகுருவாய்வரு</p>
+<p>மேமமா தனமாச்சா தக்கேயிடு</p>
+<p>மிலங்குகாமாத கட்புற்று மோக்கினு</p>
+<p>கோமகால்வகைச்சாதிக்கோள் ராசியி</p>
+<p>னிட்டையேசித்தியாமென நிச்சியே</p>
+<p>(இ-ன்) வீமா கலைப்போற்றஞ்ச சுபக்கிரகம் சுபக்கிரகாசியிலிரு க்தாலும் உத்தமாதியதியுடன் கூடியிருந்தாலும் அவரிடப் பார்வையுன் டானலும் கபப்பலன் ஆதியிலே ஈனம் அக்தியத்தலே பொலமாம் இக் தகர்பஸ்தானகாகம் எந்தசாத அந்தச்சாதயே குருஸ்தானம்-கு- ஆமி டத்ததிபதியும் அதிவிருந்த காகமும் குருவானல் இந்ததேதி போமண ன்கையிலுபதேசமும் விச்தையும் பொமணர்முகார்தாத்தில் வரும்சம ஸ்தபாக்கியமுன்டு சுக்கொணைல் போமணகுரு இலன்கையில் உபதேச • மாகும்இப்படி எந்தக்கொகமானலும் அந்தந்தக்கிரகத்தை அடுத்தசாத யே குருவுபதேசமும் அந்தச்சாத மந்தாங்கள் இந்தக்கொகம் தலைய கேந்திரத் திரிகோணங்களிலிருந்தால் அந்த உபதேசவித்தையலிக்கும் கு-அ-Dஉ-லே அஸ்தமானமாயிருந்தால் பலியாத இந்த தர்டஸ்தானக் காகம் குருவானல் பொடனாக்கே தானதரீமம் பல்லிக்கொல்கடிருக் கும் சுக்கிரனுகில் பிராமணர்க்குக் தர்ப்பணமும் ஆயுக அப்பொசமு டையலனுமாய் இப்படி அந்ததர்ம ஸ்தானக்கொகம் எந்தக்கொக்க இராதி யாச்சுது அந்தக்கிரகசாதி தர்மத்தில் கடக்கும் அந்தச்சாதிதர்மத்தலே தானதாயம்பல் ணும் இர்தக்கொகங்களாலே தர்மியென்கிறதும் விமே கப் குளால் கல் கில் பல்ல து--- வ- அ.</p>
+<p>இதுவுமத</p>
+<p>(உளக)க்ச்சியமொன்றதா தயோனின்றகோ</p>
+<p>ணீசச்சத்தரிகாகிலுமாவாய்</p>
+<p>மச்சர்பாயக்காகங்கள்கூடின</p>
+<p>பைக்கு பா ஹெட் டீ ரா றில றங்கெடுங்</p>
+<p>பச்சையூன்டி தும்பாக்யா தயாகுடன்</p>
+<p>பெரிபாகுசனிகேதுசேயுறி wirGniussieGrissia Gailer</p>
+<p>மையர்சொல்லவயனுர்விடுத்ததே</p>
+<p>(இ-ன்) பாக்கியஸ்தானமான கு-ஆம் இராசிபாதிபதியும் பாக்கிய காதைய குருவும் பாக்கியஸ் சானத்திலிருந்த காகமும் இந்த-க_ பே ரும், சேசத்தருக்களாய் பாபக்கொகங்களாய் சேசத்தார இராசிகளி வி ருக்கினம் இப்படிக்கொத்த தாகங்களுடனே கூடியிருக்கினம் இலர்கள் பாக்கினம் இவர்கள் இசாசிகளில் கிற்கினும்-சு-அ-யிஉ - லிருந்தாலும் இக்க அதிபதிகளுடன் கூடியிருக்காலும் இவர்கள் பார்லையுண்டான லும் பாக்கியாஷ்டம், தனாஷ்டம் குருாஷடம் இவர்களிருந்த ததைப தியும் இப்படி இருக்தால் அக்கதேகிலிப்பாக்கியனுய் இரக்துண்ணும் கு-ம்-க-ஆ மிடத்தத்பதிக்காகமும் இரவியுடன்கூடியிருக்தாலும் சனி இராகு-கேத-குஜன் கூடியிருந்தாலும் இந்த தேதி அச்சமும் நோயும் சோதாசனுமாய்க்கோட்சொல்லுமென்ற ஐயர் வீடேசார் இருவினேக்கி டாக் கட்டனே பிடப் போமன் விதத்தது. - எ. ற.</p>
+<p>(67 20)</p>
+<p>ஒன்பதாம்பாலம்-முற்றிற்று.</p>
+<p>OULA CATURDOR</p>
+<p>பத்தாம்பாலம்.</p>
+<p>€ ås Tywia.</p>
+<p>(உஎஉ)விடுத்தபத்தாமாசிப்பலக்திகழ்</p>
+<p>மிக்காகங்கர்மம்பவுடத்துவ</p>
+<p>மெடுத்தகேர்த்தப்போதாபகிருபர்க</p>
+<p>பிலம்கு தீலரிற்கர் மாத பொன்சனி</p>
+<p>Bissinis Bolanosi yeruni</p>
+<p>கல்லராய்ச் கப்போ நெகேக் தினு</p>
+<p>படுத்தலா பத்தன கேட்தா கோணமு</p>
+<p>மணுகத்தர் மியருட் டேன்மைக் தனே</p>
+<p>(இன்) ப-ஆம் இசாகிக்கு இசாகஸ் தானம் காமன் தானம் பனிஷ்யு த்கர்மாதி குரு தாக்கர்மாதானியென்றறிக. இந்தகர்மன்தானத்திலிருந் த கிரீகம் இவர்களுக்கு கட்பாட்கியுச்சம் பெற்றவுவ்வன்னாய் கபக்கி ாகங்களாயிருக்கினும் அல்லது இப்படிக்கொற்ற கொக்கைகுடன் கடியி ருக்தாலும் பார்வையுண்டானைம் தனலா,கேத்தாத் தரிகோணங்களி விருக்காலும் இந்ததேகி சத்கர்ம்மமும் போதாபமும் பாவிஷ்யும் தீர்த்தி யுமுள்ளவனுப் அருட்டி வைகிய விமேசர்க்கி வியவனும் – வ. (அய)</p>
+<p>சத்களுமவிகற்பம்.</p>
+<p>(உஎக)மக்தர்பொன்கர்மா தியிக்கமூவரு</p>
+<p>மருவுமோரைமன் லைலார் பத்தேறி ஆ</p>
+<p>மிக்காமாதபத்துறயாகமா</p>
+<p>யிறைபுகர் கர்மவுச்சா கல்லெகு</p>
+<p>மக்திரிபுகர்கோக்கிலாபா தியை</p>
+<p>மருவகற்கோட்களத்தனேயாகுமா</p>
+<p>லக்தணன்மறையும்றோவையாதியு</p>
+<p>முக்கொறியுறிற்சேயாகம்பண்ணுமே</p>
+<p>(இ-ள்.) கர்மஸ் கான சம்பர்தக் காகங்கள்-சனி-குறு- தர்ம்மஸ் தா தைபதி இந்த மூலரும் இந்தஇராதியா இக் தேரகங்கள் கட்பராய்வலிய ற்றிருக்தால் சத்கருடங்களும் எக்கியாதிகளும்பன் ணும் வெகுபாதாப ம்சிக்திக்கும், குரு-சுக்கிராள் இப்படிப் பாவையுண்டானைம்எக்யாதி கருமங்கள் சித்திக்கும்- குரு சுக்கிரான் பலவான்களா யுத்தமன்தானத் தலிருந்தால் இவர்களிருந்த இராசியாதபதியும் அப்படியே பெலஷ்ட ையிருந்தால் அவர்களுடனெத்தனே சுபக்கிரகங்கள் கூடியிருந்ததோ அ த்தனே எக்கியா இகளும் இர்தப்பிளளே க்குச்சித்திக்கும் --- எ- ம. (அத)</p>
+<p>สิญญเมพต์-</p>
+<p>(உஎச)பண்ணுங்கா்மா இகர்மசம்மங்களும்</p>
+<p>பரியூகட்பாய்ச்சுபங்கோணலஞ்சலன்</p>
+<p>கண்ணதா கிற்டுதா தனஞ்சர் தொன்</p>
+<p>கருதுதாய்தனஞ்சேய்சக்தாருக்தன</p>
+<p>கண்ணுமான் பித்தாருக்கனம்வேர் தர்பொன்</p>
+<p>னற்சகோதராபாரிகாரித்தன</p>
+<p>மென்னுங்காரியிருக்கால்கையே</p>
+<p>யிருக்கவிலார் தனத்தாழ்சிவிக்குமே</p>
+<p>(இ.ள.) காமஸ் காணைப் தியும் காமஸ் தானக்காகக்களும் கபாய் தேதிக்கு நட்பதைய இசப்பால் தெர்தனப்போப்தி இரவிசன அப்பதர் ஸ் கான த்திலிருந்தாலும் காமாதிப்தி மாதாருமி தருஸ் கான த்திலிருந்தா லம்மாதாதனப்போப்தொமஸ்தானத்தலே குஜன் இருக்து லும்கு ஜன் காபல் கா கு கிறுக்கிலும் காமேச துடன் கடி பிருக்கி ஆம் அலன் பாக்க் கிறும் காமாதபதி குதுவையைய ஆட்சி இசாசியிலிருக்கினும், இவனுக் குசத்தாருகவப்போப்தி- புக்கைல் மித்தாருகவப்போப்தி- குருவக ல் இளதுக்கள் தனமுஞ்சகோதார் தனம்பாட்டியும்- சுக்கானம்ஸ் ந ரீதனப்போப்தி. சனியாகில் அன்னியதனப்பிராப்தி, இராகுகே துக்களா கில்சனதாத- தனப்பாப்தி---எ-ற.</p>
+<p>இதுவும் து.</p>
+<p>(உஎரு)தாலமென்கருமாத கர்மத் துழக்</p>
+<p>தர்மர் கூடியிருக்கத் தன்ச் தென்</p>
+<p>மேலுமெத்தனேகேட்டே நிமேவினம்</p>
+<p>வைகுதனபதிகர்பாதியுக்கமல்</p>
+<p>வாலா கல் வருக்கா மற்பொன் வகு us ju ing a Dig in an an an a Dig Bu</p>
+<p>சாலவேல்கடிற்சகோதாரேகளும்</p>
+<p>தர்மச ஸ்குருத்துளே வருக் துமே</p>
+<p>(இ-ள்) காமாதிபதிகாமஸ்தானத்திலிருக்க அவனுடன் சுபக்காகன் கடி பெலத்டாமிருந்தால் அந்தக் காமா திபறைக்குள்ள அர்ச்சுனம் இவ தைக்கு வெகுவிரமாய்யாத சித்திக்கும் அந்தக்கக் கர்டஸ் தானக்கிரகள் கரமேசனுடன்கடி சென்மலக்கினத்தி விருந்தாலும் இலக்கிறையும் கேடிலும் இச்தக்கர்மாதியன் இலக்கிறைகளேப்பார்க்கினும் அச்தக்கி சகத்துக்குச்சொன்ன அர்ச்சுனம்களெல்லாம்வுக் து சித்திக்கும், உத்தம ஸ்தானத்திலிருக்கில் போபாசமில்லாமல் வெகுகனம்வந் துசிக்திக்கும்க ப்பாத்ததைபடை வேசு அலம்இந்தக்கர்மாதமன் எந்தக்கிரசம் அலன்ப பலைனைல் அக்கக்காகத்துடனே ஆர்ச்சனத்தில் வெருதனங்கடும் அ வனுத்தமன்தானத்திலிருக்கால் பிரயாசமின்றி வெகுதனங்க்கிம் இர்த க்கர் மாதிபன் இர்தப்பாதன் கேதத்தாத் களும் சேர்ந்தால் கர்மாதிய தைக்குளது அர்ச்சுனம் அந்த அர்ச்சுனத்தையோ தாடு இவனுக்குக் தேடிக் கொடுக்கு பிவன் தர்ம சம்குருவாகிய விமேசர்தானே வருந்த வல்லவன் - 67-10.</p>
+<p>S Salus</p>
+<p>(உஎக) வராதபத்தா திகாலுறத்தேறிடில் wismich smallure mu or se</p>
+<p>யிருந்ததாலாதகர்மாதியித்திர 👋 🤌</p>
+<p>சிசைக் தகற்கோட் கடே வியேகிற்கி ஹம்</p>
+<p>யொருந்து மாதாவுற்றவால் வெகு பொருள்</p>
+<p>போதுரிட்சேபங்கொண்டுசீவித்தபிக்</p>
+<p>தரும்புகாமாதாலா தியுச்சமேற்</p>
+<p>செருக்கினிட்சேபம்வக் தயாவிக்குமே</p>
+<p>(இ-ள்) கர்மாதியன்-சு-ஆமிராசியலே தேறிநிற்கில் வாகனமும்ஞா னமும் கல்வியும் போசன சவுபாக்கிமுமுன்டாம், அந்ததேகிழித்தார வஞ் சுபறுமாலை மாதாசம்புக்கலை கூடுல் சுயாச்சிதஞ்சித்திக்கும் கிசேநைபமுஞ்சுத்தக்கும்- பர்தக்களாலே தனமும் வக்து சித்திக்கும்" விக்கையிலை கெகுகனங்கூடிச் சவிக்கும், காமா தபதியும் மாதா தப தியுங்கூடி உத்தமனதானத்தில் உச்சமாய்த்றேறிகிற்கில் கித கிட்சேபம் பாவிக்கலல்லவாரம் - - - - - - - - - - - - - - - - - - -</p>
+<p>இதுவுமது.</p>
+<p>(உஎஎ)விக்கினம் தீர்த்தருள் வார்விளப்பு நால்</p>
+<p>விளங்குகாமாத தொபுத்தா போனாயில்</p>
+<p>றக்காற்காகம்தேறியிருக்கினும்</p>
+<p>தர்தைபுத்தார்சுபாலிகமுட்தரு</p>
+<p>மிக்கசர்டேசன்றிலாறு நபன்</p>
+<p>மேலக்ச்ச்சேய லம்வருஞாதயாற்</p>
+<p>புக்குகம்கோள்காமாதமோத</p>
+<p>பொருக் தகட்புச்சம்பென் வரும்பேடிகவே</p>
+<p>(இ-ள்) சர்வவிக்கினமுக் தீர்க்கருளும் சிவன் விரும்பு தால்கள் பண் ணப்பட்ட, கர்மாதபன் தெர்புத்திரஸ் கானமாகிய-ரு-ஆமிராகியில் சுப லைப் கட்பாட் சியுச்சம்பெற்றப் போபலனை இருந்தால் பிதர் சயாச்சிகம் புத்தான் சுயார்ச்சிதம் தன்புத்தியின் சுயாச்சுனம் இலைகள்லக் தி சேரும்காமாதபதியும் புக்தா இபதியும் கட்பாய் உத்தமஸ்தானத்தி வி ருக்தால் பயனசயின் நிக் தேடிக்கெடிக்கும் இந்தக்காமா தபன் கு-ஆ மிடக்கில் கட்பாட்சியுச்சம்பெற்று பிரபலனுய்க் காடி ஹம் அந்த-சு -ஆ மாசியாதபத்புடன் இப்படிக்கூடியிருக்கினும் ஞாத சத்தாரக்களான் தனம் வந்த சேரும், காமாதிகன் பாரியதையனத்தில்சோ அந்த பாரி யாதியதியும் இவனும் கட் மாய்ச்சு அரப்பாய் போபலாய் கட்பாட்சியுச் சம்பெற்ற உத்தமஸ் தானத்தில் சோக்கிருந்தால் பாரியின் சம்பந்தத்தி ஸ் கனம்லுக்கு இத்தக்கும்--- எ- று.</p>
+<p>இதுவுமது,</p>
+<p>(உர அ)போக்கார் நியைன்பதற்றேறியே</p>
+<p>புக்கலல்லாபாக்கியாதியைக்கூடினு</p>
+<p>மேர் தபொன்குருக்தர் மங்களால் வரு</p>
+<p>மிசையுக்கர்மாதபாக்கியகேக்தாழுற</p>
+<p>யாய்க்தசெல்லம்போதா பாலம் இர்த் தியும்</p>
+<p>வருத்தமின் விவருக்கள் போகமுஞ்</p>
+<p>சார்க் தகு விய விக் தசம்பக் தசேற்</p>
+<p>றருக்குமன்னா , ற்று ணுவுக்கன் பேடே</p>
+<p>(இ-ன்) எமாதபன் பாக்கியதைவை மாகிய -க-ஆ மிராசிழலேகட். பட்சியுச்சம்பெற்றத் தேறிகிற்கினம்இந்த-கூ-ஆயிராசியாதி பனுடன் இப்படிக்கூடி உத்தடஸ்தானத்திலிருந்தால் போயாசை பீல்லாடல்தர்டித் திலைம் குருதலத்திலைம் இந்த அதிபதிக்குச்சொன்ன அர்ச்சுன்னம் கள்போசையின் நிச் சித்திக்கும்காமாதிபதிகாமன்தான த்தில் சுபனுமா ய்ப்போலனுமாயிருக்கால் எக்கியாதி காமங்கள்புண்ணியைத்துத்தனர் சேகும் இவன் தனலாபகேக்தி த்தில் தகமகை பலம்பெற்றிருக் தால்பி யாசமில்லாதஅர்த்தலாபமும்ஐஸ்வரியமும் சோதாபமும் இரத்தியினையும் தனம் வக்து சித்திக்கும்- கர்மாதியன் வியஸ்தானத்திற் சேர்ந்திருக்கால் விபாதயதயுங்கர்மாது எதயும் போபலருமாய்ச் சுபருமாயிருக்கால்போயா சமில்லாமல்தேழச் சத்கருமங்களில் செலவழிக்குங் கர்மேசன் இரவிம தயுடன்கடி அவர்களாட்சி இராசிகளிலிருந்தாலும் அவர்கள்பானவயு க்டானதும் இவன்றட்டாடதேகமானவன்ச் சேர்ந்து அவர்களாற்சிவி த்தத் தாணுவாகிய விமேசர்க்கன் பாட்டை எ-று.</p>
+<p>a paper</p>
+<p>(உஎக்)தாணமேனிசேய்சம்மக்தமாயுறத்</p>
+<p>தருக்குஞ்செறையாற்பு தனகம்</p>
+<p>பேணுமன்னர்பெண்ணங்குருக்கேலார</p>
+<p>பாமண ஞானவித்தைப்போதானியாற்</p>
+<p>பூணுங்கோவிறைப்புக்திரசம்பக்துளான்</p>
+<p>புகரின்சம்மக்தம்பண்ணியப்பென்களா</p>
+<p>ஹைசோவசுவமங்கிசங்கொம்</p>
+<p>சத்தனம்பொன்பு தானியாலாளுமே</p>
+<p>(இ-ன்) கட்டாதியன்-குஜன்-சம்பல்தத்துடன் கடியிருந்தால்சேன பதிலைற் சிக்கும், புதன் சம்பக்கள் சோக்தால் குமாத்திகளாலும ஸ் திரீசெனங்களாலும் கெணிதவித்தை விசுவாலே சிவிக்கும்,கருசம் பக்கமானல் தெய்வங்களாலும் போமணாலும் பிரமவித்தையிற்றும் பாதானியாலுங் கோவினைம் புக்திரர்களாலும் வெகு தனதான்னியம் சித்திக்கும் சுக்கிரன்சம்பந்தமானல் பாக்கிய ஸ்திரீகளாலும் கோவின லும் அஸ்வகெஜ கனகாத் மாணிக்கம் காயவிக்காயங்களினும்போதா னிகளாலுஞ் சீவிக்கும்—எ-ற.</p>
+<p>இதவுமது.</p>
+<p>(உ அல் கிகர்மாதமாக காசம்மாதமாய்</p>
+<p>கிற்கவினத்தொழில் சூத்தார்களாற்</p>
+<p>காடுபுக்கிப்பலச்சிலம்பங்கொளும்</p>
+<p>கர்மவித்தையோதித்துச்சீவிக்குமே</p>
+<p>காடுசேய் பாகுகே தாகர் மாதியை</p>
+<p>கயக்கக்கூடப்பலத் தறவேகொடும்</p>
+<p>பாடலினத்தொழிற்கர்மபாக்கியர்</p>
+<p>பாவுமங்கத்திசையிற்பலிக்குமே</p>
+<p>1இ ள்) காமஸ் கானதி பதி சனிசம்பந்தமாகில் சூத்திரான் டையில் சேவித்த வனவிருட்சங்களுக்குன்ளே இமிசைபண்ணிச் சிலம்பம்பு. கிவித்தப் பாபகர்மங்களேப்போதத்துச் சோவித்தியினைசேவிக்கும் கு ஜன்-இராகு-கே த-கர்ம்மா தயஹே கூடியிருந்தாலும் கர்ம்மன் தான த்திலிருந்தாலும் கொடும்பாடுள்ளவனுமாய்க் கொடுங்கிருதீசெய்து அக் கினிவித்தையின் துழும் விஷப்பியாகங்களின்லும் சர்வாங்கவித்தையி ைலும்மாயயோகத்திலைய்சீவிக்கும்,'இதுவெல்லாம்பாக்கிபா திபன்லா பாதியன்கர்மாதியன் இவர்கள்மகாதிசையிலிருந்தக் கர்மாதியன் அந்தத் திசையிற்கூடியின் நலர்கள் திசைலாகிலுஞ்சித்திக்கும்---எ-ற. (அஅ)</p>
+<p>இதுவுமது.</p>
+<p>(உ அக)பலிக்கு மீசர் தாளன் பருக்கேயினி.</p>
+<p>பாக்கியனத்திசையத்திலிருந்தகோ</p>
+<p>டுலக்குஞ்சேக்தாமாலா தகாலா தடன்</p>
+<p>துப்யபத் துறப்பத்தின ஒலுற</p>
+<p>விலக்குஞ்சேய்கேக்தாதிரிகோணமே</p>
+<p>பிலங்குபூமியிலேயதுரிட்செப</p>
+<p>நிலேக்கொள்காமா திலாபத்திலாபமே</p>
+<p>னீடி நிற்கவுமார்ச்சி க நேருமே</p>
+<p>(இ-ள்) வீமோர்கானத் தொழுதொழுமன்பாக்குப்பலிக்கும்பாக்கி பாதியினிட மகாதிசையில் காட்ஸ் கானத்திலிருந்ததொகத்தினிட கேஷக் தாசம்பக்கமும் கிய-ச-ஆம் இடமானல் அக்க-ச-ஆம் இராசியாதபதி வ் மன் தான த்திலிருக்க காபஸ் தாதையது-ச-ஆம் இடத்தில் கு தனிட ஆட்சிறாகவிலிருந்தால் அந்தந்தஸ்தானத்துக்குத் தரிகோண இரா இ திட்சேபஞ்சித்திக்குமென்ற போபலத்துக்கீடாய்ச்சொல்லக் கர்மாதி பாபலையும்லாபல கானத்திலிருக்க அந்த லாபாதிபதி லாபஸ்தானத்தில் கட்பாபிருக்கால் இவனுக்கிசல்கில் கானக்கிசகங்கள் அர்ச்சுனங்களுஞ்</p>
+<p>(2,50)</p>
+<p>இதுவுமது.</p>
+<p>(உஅஉ)கேருங்கர்மலாபாத்தேகாதியு</p>
+<p>நிற்கக்கர்மிலாபத்திற்குரூவுடன்</p>
+<p>சாருகேடினத் தனேயென் றகோடியாய்த்</p>
+<p>தக்கவார்ச்சுனமெல்லாக் தருயரே</p>
+<p>பாருஞ்சூக்கார்பாம்புகள்பக் தறிற்</p>
+<p>பலிக்கும்பாலாச்சுனம்பு தணை அழுன்</p>
+<p>று நமாறிற்பாலர் தார்க்கர்மகே</p>
+<p>யணுகுப்வீமேசு 1ருக்காகார்களே</p>
+<p>(இ-ன்) கர்டீஸ் தானத்தல் கர்மாதிபனும் லாபாதிபனும், தேகாதிப கும், திற்கவும் காபலாபங்களில்-குரு-கூடி கிற்கில் இவனுடன் எத்தனேக்கி ரகங்கூடியிருந்ததோ அந்தக்கிரகத்துக்கு ஆர்ச்சுனங்கள் ஒன்றகோடி யாய்ச் சித்திக்கும அக்தக்கர்ம்மஸ்தானத்தில் சூத்திரக்கிரகங்களும் இ ாகுகேதவும் தோதபதியுங் கூடியிருக்கால் அக்கஆர்ச்சுனங்களும் அ க்தக்தப் பாபங்களும் இத்தக்கும் இக்கக்கொகங்கள் ட்சிணஸ்தமான நீச ாபிருக்தால் பாவத்தைவர்க்கிபபார்கள்- இக. ஆம் இட, ம்பாபக்கிர கபிருக்தால் துர்க்கர்மங்களேச்செய்த விமேசர்க்காளாகாமல் காகத்திற்</p>
+<p>(සංච) Qs garai-67- p.</p>
+<p>இதுவுமது.</p>
+<p>(உஅடி) ஆனகர்மசம்பங்தாங்குற்றகோ</p>
+<p>ள தமபோறெகோக்கலை ருடை த</p>
+<p>தானமேயுறவாறெட்டாரின்</p>
+<p>தக்கூறடம்பகைகீசத்தேறிற்றீங்</p>
+<p>கனபுத்திசங்கற்பவுதாசீன</p>
+<p>னிடும்பன் சத் தாரவுக்கேவல்செய்த ணுஞ்</p>
+<p>சன்கர்மாதபாறொடியாறினுக்</p>
+<p>தேறிலீசன் சிறி துபொன் சேருமே (இ-ன்) எமஸ் தான சம்பர்தக்கொகங்களும் சர்ம்பஸ் தான் த்திலிருர் தகி கம் அஸ்தமான கீசட் வோரம்சத்தருபாபாயிருக்கினும் இப்ப டிப்பட்ட காகங்களுடன் கூழங்கிலும் இவர்கள் பார்க்கிலும் இவர்கள் கு- அல உல் மடகீசசததாரட்சினா பிருந்தால் இந்ததேக்க்கு தர்க்க ருமங்கள சித்திக்கும் அவன் சத்கருமங்களே உதாசினம்பண்ணுவன் டும்பனைிருப்பன் சினபலமுடையவன்-சத்தாரக்களுக்கு எவல்செய்து ண்ணும் துர்க்கஞ்சித்திக்கும் கருமஸ் தாதைபதி-கா-அ-லடி-ல் தேறில ம்கல் அவர்களுக்குச்சொன்ன அர்ச்சுனங்கள் வீடேசாரரனால் சிறிது சேரும்-எ-அ.</p>
+<p>(546)</p>
+<p>இதுவுமது</p>
+<p>(உ ஆச) சேர்க்கர்மாதியன் மூடமீசத் துழத்</p>
+<p>தெரித்தொக்தாய் தசலாத பாலசாய்</p>
+<p>சூர்க்காரயங்கு ஜைசாரியாய்</p>
+<p>முயன் நிடும் தோப்பாரிகர்மா தியும்</p>
+<p>பார்க்கலா ஹெட் டீரா ஹாதிர்ப்பாக்கியர்</p>
+<p>பாவகர் மியா ஹெட்டுப்பன் என் துற</p>
+<p>வேர்க்கவீன்றவர்கானாயப்பொன்றேடியே</p>
+<p>பெர்தையன் பர்க்கிடர் வார்வி தியிதே</p>
+<p>(இ-ள்.) கர்மஸ்தானையுக் சிணமுடக்சமாயிருந்தால் இந்தத்தே தை தரித்தாவானபாக் தண்ணும் மாதார பிதாரகாகங்கள் பாடுகளாய் இராகு கேதுவுமாய் அந்தஸ்தானத்தல் கிற்கில் வியசாதத்ல் தேடிக் கொடுக்கும் பத்தாஸ்தானமாகிய-கூ-ஆ மிராசியாதிப் தியும். பாரியாதப தியும் கர்மாதிபதியும் இந்தகுமலரும்-கூ-அ-மிஉ-ல் சேர்ந்தருந்தால் இவ ன் கியாயத்தில்உடமைதேடும் இலர்களிருந்தஇராகியாதியதிக் காகங்க ளும் இப்படியிருக்தால் இவன் விர்ப்பாக்கியனென்ற சொல்லப்படும் க ர்மாதிபன் சிணமுடகீசமாய்-கா-அ-யிடல் இருந்தால் சிண குக்இருந்த ஈனத்தொழிலினுல் சில தனம்தேடிச் சீவித்து எம்தையாகிய வீமேசர் அன்பருக்கிடர்செய்து நாகத்திற்கேதுவாய்ப்போவர் -- வ.</p>
+<p>Fuersie</p>
+<p>(உ அரு) விதித்தபொன்புகர்கர்மலாயாதகள்</p>
+<p>வெய்யகீசம்பகைகுடத்திலுமப்</p>
+<p>பதித்தயாகம்பன் ணர்கள்கர்மா திபர்</p>
+<p>பாலாாய்ப்பகைக்சாய்ப்பாக்கினுக்</p>
+<p>சொதுத்தவீனத்தொழிலாம்சிவித்தடும்</p>
+<p>கொடியர்பன்னென் மகுக் நாதக் பேர்பர்</p>
+<p>கதித்தம் திசையிற்கபர் பேரும்</p>
+<p>காட்டு உன்றை திறை மக்கங்கை குடியே</p>
+<p>(இ-ன்.) குரு-சுக்கான் கர்மஸ்தா குதிபதி லாபஸ்தா குதிபதி பாவ ரப்ப்பொல்லாத ஸ்தானங்களிலிருந்தாலும் இந்தக்கர்மஸ்தான ததைப் பாக்கினம் தாக்கருமங்களுமுன்டாய் சூக்தாசம்பர்தக்கு விங்கினை மன்னி ஈன விரத்தியிறல் சிவிக்கும் சுபக்கொகங்கள் உத்தமஸ்தானத் இ விருந்தாலும் பாபக்கிரகங்கள-கு-லக. விருக்க-இந்தப் பாபக்கிரக ங்களுக்குப் பாபாச்களைதன் என்னவுண்டோ அணைகளெஸ்லாம் போப் வைடமாதிகையில்காட்டும் பொல்லாத கேஷத்தாங்களிலிருந்தவன் தி சையில் பொதிக்கிறயோத பலன்களே மத்திபமாகக்காட்டும் மித்தாருதி சைக்குள்ளே அவனிட அக்காத்தில் ஒன் முடுக்காலாய்ப் பலன்காட்டு ம் சத்தாரக் காககேத்திரத்தில் அஸ்கமான சிணமாயிருந்த காகத்தி ன் அந்தத்திசையில் அற்பபலனேக்காட்டும் மகாதிசைக்கொகமும் அந்தி ாத் திசைக்கொகமும் இசன்கியேரும் பாபக்கொக்குமாய் சத்தாருக்களா ப்ப்பெயிலாதஸ்தானத்தல் கூடியிருந்தால் தன்னிட திசையில் கிட்ப லன் காட்டும் தானிருக்தஸ் அனத்துக்கு உத்தமஸ் அனத்திலிருக் தால் மத்திப்பலன்-க-அ-மிடல் இருக்கால் வியாதியால் பிடிக்கும் சத்தக்க வாலைபாதலும் பிடிக்குமென்று கங்கையைமுடிசூடிய விமேசாருளாற்</p>
+<p>பத்தாம்பாலம் - முற்றிற்ற,</p>
+<p>பதனோம்பாவம்</p>
+<p>இலாப்பன்</p>
+<p>(உ அசு) கங்கை குழுபர்கவ் லா பகர்க் தரு த</p>
+<p>களத்தலாபாதாட்பாட்கியுச்சராய்த்</p>
+<p>தங்கள்கோடனகேக்தாபாக்கியம்</p>
+<p>தாணியாள் விக்குமேயொன் ஆகோடியா</p>
+<p>இப்பிதக்கோளிருக்கினுக்காரக</p>
+<p>பிலங் தி ஹங்கோடி சையிலெல்லாக் தருஞ்</p>
+<p>செங்கதில் பராகவள் பிறைக்</p>
+<p>Coperis as a constant of Cu</p>
+<p>(இ-ன்) கங்கைகுடிய வீடேசர்கண்களாகிய இரவிமதிகள் லாபாதி க்கொகங்கவென்றபெயர் இவர்களும் இந்த லாபஸ்தானத்திலிருந்தகிரக மும் லாபன் காகு தபதியும் கட்பாட்கியுச்சம்பெற்றும் பெலத்டாய் உ. த்தமன்தானங்களிலிருக்க ஆல்லது இந்தஸ்தானகோகங்களுடன் கூடியி குக்கிலம் இவர்கள் பாக்கினும் இவர்களிருந்தா நியாதபடுக் காகல்க ரைம் தலைபகேக்தாத் தமிகோனங்களில் இருந்தால் இந்த தேக்கு ஆயுசுப் ஐஸ்வரியமும் வெகு இராச்சியமும் உண்டாகும் கிருஷிஸ் கான திபதிக_ஆமி களில் கிற்கினும் - கட ஆமி கன் கியாத பதியுடன்கு கட் பனையிருக்காஸ்இக்ககேகிக்குப்பாதருலாபமுன்மி ஐஸ்வரியமுன்ட ய் எம்கோன் விமேசர்க்களாய் மோட்சத்துக்கினியவாட்ட எ- ற (கசி)</p>
+<p>(உஅஎ)தேசிகன்முடிப்பூலாயர்பொன்புகர்</p>
+<p>தேறிக்கூட கோக்கப்பெருஞ்செல்லமா</p>
+<p>கேசதலை படு ந்கோளக்கோன தி</p>
+<p>னிற்காட் பர்நட்கோடேறிமோக்கினும்</p>
+<p>பூசகன்வெகுபோகசம்பன் னராம்</p>
+<p>பூ மிலாப்புச்சம் முறப்பூணமே</p>
+<p>யாசகன்லாடியாட் இயின்மாதன</p>
+<p>மற்றகட்புமுக்கால்வாசிமன்னுமே</p>
+<p>(இ-ள்) தேசிகராகிய வீமேசர்முடிக்கப்பட்டமதியுடன்-குரு-கக்கி ான்-லாபாதியாய்க்கூடியிருக்கினும் இலர்கள் பார்க்கினும் வெகு ஐஸ்வரி யமும் தனதான்னியமும் வஸ்தோலாபமுன் சிவபூசையுமாய்யாகனமுத லா பிய வன் தலாபமுன் சம்பூர்ண மாகவுகள் பெலாபாதப னெக்குக்காக மோ அந்தக் கிரகத்தை யாதல் தனலாபஸ்தானத்தையாதல் குறுக்கிகுக் பார்க்கினும் கிழ்கினும் உத்தமபலன்லாடஸ்தானக்கிரகம் உச்சுடஸ்தான மானல்முக்கால் வரிசைப்பலன் கொடுக்கும் - எ- மு.</p>
+<p>இதுவுமது.</p>
+<p>(உஅஅ) கன் னும்லாடுதோதியைத்தேகியே</p>
+<p>மகிழ்ந்துகூடத்தன பூமிலாபமு</p>
+<p>முன்னூசர்தோட சம்பூர ையுக</p>
+<p>முற்றலாபாதிபாக்கியாட்புச்சரேற்</p>
+<p>பெரன்னிலாபம்வெகுவாமிலாடியே</p>
+<p>புக்கவுவிற்றினட்புச்சமாய்க்கேறிடக்</p>
+<p>கன் துடன் மேபெரிதா முறத்</p>
+<p>தழைக்குமெங்கோனடிமைத்திடிங்களே</p>
+<p>(இ-ள்) இலாபாதியதொட்பதைக்கோக இலக்கினக் திலாதல் தோதி யுடனுகல்கூடி கட்பன பிருக்கால் இக்கதேகின் வரியமும் அர்த்தலாய மும் தேகபுஷ்டியுள் வாந்தியும்சந்தோஷமும்பூர்ளையுக்கையு இரு ப்பன் இம் கலாபாதபத் மித்தருவாம் தனஸ்தானத்தல் தான் தனஸ் தா of Busy is aliang a un of the state and the second of a sur as the மும் வெகுசம்பத்துமுண்டுலாறத்தி நட்டாட்சியுச்சமாய் போதருஸ் தானமாகிய நடதும் இராசியில் திற்கினும்-நட ஆ மிராசியா திய தியுடன்கூ டி கட்பனு இருக்கால் இக்கதேகிக்குப் பிரா தாருலாபமும் ஐஸ்வரியமுமு வடாய் எங்கோன் விமேர்க்காளாய் மோட்சத்துக் கினிய வராம் — எ. று.</p>
+<p>இதுவுமத.</p>
+<p>(2 அக) ஏ மருன்று தலா பாத தேறியன்</p>
+<p>தருக்கப்போ துருவால்வரும்லாபமே</p>
+<p>பிறதேவத்தேலைப் திபன்</p>
+<p>மேவுமூன் மின் மூன் முதிக் சாத் தனுய்க்</p>
+<p>கூறபோகியொருட்டோபொகித்திக்க</p>
+<p>குலவுதேகலைபடி தியைமுன் மற</p>
+<p>வா றமூன்றுதிபனியனுக்கிடு</p>
+<p>மயர்கட் சேனளித்தக்குறிப்பதே</p>
+<p>(இ-ன்) போ தருஸ்காதைபதியும் லாபாதிபதியும்தேறிகட்பாய்ப் பாதருஸ் கானத்தலிருக்கில் போதருலாபமுண்டு கோதபதிபோபல ைபிருக்க தேகியிட லாபாதிபதி பொதாருஸ்தானத்திலிருக்கப்போதா த்பத் சிணாயிருக்க இர்ததேயிட தனத்தை இர்தப்போ துருபொசிக் கும் இனிப் போது எது பதி போலைய் தோதியதி சீணலைிருக்க தே கிபிடலாபாதபத போதாரஸ் கானக்திலிருர்தால் இர்தப்பொதாரதனக் தை இவன் பொசிக்கு மென்ற சர்வேசு எனுகிய விமேசு ரமூர் த்தி அவரவர் க்கமைத்தது—எ-று.</p>
+<p>இ ഇരു വ ഇ,</p>
+<p>(உசும) குறித்தலாபாதமன்றிலைக் தறக்</p>
+<p>குணசகோதார்வாகனவித்தைலீ</p>
+<p>டெறித்தலாபாதயெங்கணிக்கினும்</p>
+<p>தேறிகின் றேலையா தியும்பொன் மரும்</p>
+<p>பறிக்குப்பைப்பகையினிய்றேறிடல்</p>
+<p>பகைமன்சிணாசிற்பலனிட்பலன்</p>
+<p>சிறக்கவியு மிலா பிதன முறல்</p>
+<p>தேதிக்காயுருதேவன்செலுத்துமே</p>
+<p>(இன்) லாபாதிபன் போ தருஸ்தானம் பூயிஸ்தானம்களில் மிக்தா ைபிருக்கினும் அல்லத-ச-ஆம் இசாசியில் இந்தப்புக் இவனுக்குகட்ப ையிருக்தால் - சு - ஆம்இடத்ததி பதியுடன் கூடியிருக்கினும் அல்ல த உத்தமன் தானங்களில் இருக்கினும், உத்தபன் தோ ை தி பு திக்கிரகம் ருடன் கடி போலைய் இருக்கினும் இவனிட சகோதார்க் குள்ளான ன சவுக்கியமூம்வித்தையும் புத்தியும் சம்பூர்ணமாகவுண்டு இக்தலாபா தபன் போபலனையிருக்கவேனும் இந்த லாபாதிபன் எந்தொதன்தான ங்களிலிருந்தான் அந்தந்த ஸ்தானத்திற் கடுத்தபேர் ஐஸ்வரியமும் அர த்தலாபமும் இந்த ஸ்தாதையதிக்குக் கொடுக்கும் லாபா திபன் சத் தரு ஸ் தானம் கே து போபலனு பிருக்க சத் தருஸ் தா ைதிபன் பலட்சின ஹமா யிருக்கால் அக்க சத்தாரதனம் இக்கதேகாதபதிக்குச் சேரும் லாபாதி பன்பகை கீசட்சிணனுப் சத்தூருஸ் தானத்திலிருக்க இந்ததேகியின்ற ஸ்வரியமும் அர்த்தலாபமுஞ் சத்தருவுக்கே சேரும்,இந்தலாபாதுபன் சனஸ்கானஞ் சேர்ந்தால் இந்ததேகிக்குசர்வேசுரளுகிய வீமநாதர்தீர்க் காயுசு கொடுப்பர்----எற,</p>
+<p>இதவுமது,</p>
+<p>(உசுக)செலுத்தாட்சேகாதிபன்பதினென்றமத்</p>
+<p>தேறங்ட்புறிற்றேகசவுக்கியம்</p>
+<p>பலிக்கு முன் ஓள் எலம் தத்தா தையன்</p>
+<p>பரிக்திலாபத்திறக்கனவான் தொ</p>
+<p>ஙிலத்தன்லாபத் துமலாப்பொன்பதி</p>
+<p>னிற்கத்தர்தையைப்பார்க்கத்தைதிப</p>
+<p>னிலேக்கொள்புக்தாரதலாபத்திற்றேற</p>
+<p>க்டுமைந்தர்வி மேசருரைக்குமே</p>
+<p>(இ-ள்) தேகாதிபன் லாபஸ்தானத்தல் நட்பாட் சியுச்சம் பெய்று ற்கில் தேக சவுக்கிய மும் தேககாக் தியும். ஐஸ் வரியமும் இலனுள்ள மட்டு முண்டாய் வாழும் தனஸ்தானையில் லாபஸ்தானத்தல் கட்பாட்சியுச்ச மபெற்ற நிற்கில் வெகுதனம்தேடும், இந்தலாபாதிபதி பதுருன்தான மாகிய-கு-ஆ மிடஞ்சேர்க்கால் இவன் பிதாக்கேடின தனக்தைப்பார்க் கினும் அதுகமாகத் தேடும் இவன் புத்தாதகளுக்கும் இவன்ஐஸ்வரிய மும் அர்த்தலாபமுழுக்கி இர்த புத்தாஸ்தா ைதுபுதி லாபஸ்தானத்த ல் கட்பாட்சி யுச்சம்பெற்றச் சேரில் வீமேசர் கிருபையால்வெரதபுக்</p>
+<p>(In To) தா புத்தரீலாபமுண்டாம் – எ-ற.</p>
+<p>இதுவுமது.</p>
+<p>(உகஉ)ஙிளாக்கு மூன்று நாக்தேறிலா பத்து ந</p>
+<p>கீள்சகோதாசா ஹெட் டீரா மறத்</p>
+<p>தெரிக்கலாபத்துறத்தன்றிசையினிய</p>
+<p>சிறக்கு வன்னமயே மூற்றிலா பக்கு ம assistant Carety Carety Carety</p>
+<p>யு வாத்தனேப்பாகியு கப்பனே</p>
+<p>விக்களிப்படியா நாறம்லாபன</p>
+<p>விரும்பிய ஞானவே ந் தனே வேல் கமே</p>
+<p>(இ-ன்) போ தாருஷ்டானமான-ாட- ஆ மிராசியாதியன்லாயஸ்தான த்தல் பெலனையிருக்கால் இந்தப் பிராதான் பல முண்டான துஎ ஸ்லாம் இவன துபவிக்கும் இப்படி எந்தஸ் தா தைபதி சேர்ந்தா லுட்வெ குலாப முன்கு, சஷ்டாஷ்டமம் வியாதபதக் காகங்கள் இப்படிலாபன் தானத்த விருக்தால் தங்கள் திசையில் தங்கள் சம்பந்தமானபலள்களே கன்மையே பல் ஹவாக்க் பாரிடஸ் கானதி பித் போபலனுப்லாபஸ் தா எம் சேர்தால் அர்தலாபல்தானத்த லெத்தனேகிரகம் கட்பராய்க்குடி இருக்தார்கள் அத்தனேப் பாரியர்களுண்டாம்இப்படி அவரவர்க்கு-லஉ- பாவகத்தக்குப்லாபாதபனிருக்கும்வகை கன்மை இமைபார்த்து ஞான வேக்தாகிய விமோருளாம் கான்பத--- எ- அ</p>
+<p>இதுவுமது,</p>
+<p>(உகாட)ஞானவேக்தனிருகிழிலாபாய்</p>
+<p>கயக்குமன் வப்பாற்செவ்வாய்க ஆகையபே</p>
+<p>யாமைல்விர்த்தியல்ராசமக்களா</p>
+<p>லக்தனைன்புதமைக்தர் சேதானியால்</p>
+<p>வான மாரிபோதானியிருகாதகள்</p>
+<p>லத்தாம்கலாத்தனவர்க்குகஞ்</p>
+<p>குனகுக்தா பற்பணியீன பற்</p>
+<p>சோத்தால்கெகுலாபமிலக்குமே</p>
+<p>(இன்) ஞானவேக்தாகிய விடேசர் கண்களாகிய இரவி மதிகள் லாப் தகவாலல் சிக்காசனன் ஆனவனன்பையிலே சிவிக்கும் குஜன் வலிலினுல் தனம்வரும் பூமியின்லுமுன்டாம் புதனைல் வித்தையி ைலும் குமார்களாலும் பக்துக்களாலும்கெணிதாண்டு எல் பேகளாலும் எழ தனம் வந்து சேரும்,குருவானல் தன் புத்தமின்லும் மக்களாலு ம் பேதானினாலும் வேதாப்யா சங்களாலும் அர்த்தலாபமுன்டாய் சிவிக்கும், கக்கி ைல் பாதானியாலும் ஸ்திதேனங்களாலும் பிருகா தேகளாலும் மன்தாங்களாலும் நலரத்நங்களாலும் கோஅசுவகொத்தி சட விக்கிரயங்களிஞல் ஐசுவரியமும் அர்த்தலாபமு முண்டாம், சனியா குக் தாக்காலம் ஈனவிர்த்த் பினைம் ஸ் தான பேதத் திலைம் உன விருட்சத்தில் காஷ்ட காயவிக்காங் களின்லும் சோரபுத்தியாலும் இங் கொசகளிலும் சனரிடத்தச் சேவகத் இறையம் ஐசுவரியமுழுல்கடு-எ- அ</p>
+<p>இதுவுமது.</p>
+<p>(உசுச)இலங்குதேகாதலாபாதிகட்பா</p>
+<p>பிசைந்திலா பதேகம் முத்தமம் மதி</p>
+<p>துலங்கிற்கவல்வோளைபதிபனுக்</p>
+<p>துய்யதேறிற்சுகதேதிசெல்வா</p>
+<p>மலங்கதேகா தலாபத்திதையு</p>
+<p>டதினின்றோ்பகைகோக்கைத் தச்சராய்ப்</p>
+<p>பலன்கொளஞ்சிவயோகியுகக்கருள்</p>
+<p>பாக்கியதேகியைன நூற்பகருமே</p>
+<p>(இ-ன்) தேதாதிபதியும் மிலாபாதியதியும் கட்பராய்க்கூடி பிலாப ஸதானத்திலே தான் தேசஸதானத்திலே தான்உத்தமஸ் தானத்திலேதா னிருந்த யிவர்களிருந்த யிராசியாதபதியும் பால்லியாயிருந்தால் யில ன்தேகமிருக்குமளவும் ஐஸவரியமும் அர்த்தலாபமுமுண்டாய் சுகியா யிருக்கும் உச்சனை முர்தால் மஹா ஐசுவரியமும் அர்த்தலா மமுமுன் டு பிருவரும் கட்பாபிருக்கவனிட லாமஸ்தானத்திலிருக்காலும் உத்த மபலன் உச்சத்துடன் கூடியிருக்கினும் பார்லையுண்டானும் நூணைய லன் இந்ததோதிபதியும் லாபாதிபதியும் இவர்களிருவருடனேயும்எக் கொந்த அதியதி கட்பாட்சியுச்சமாகச் கூடி மிருந்தார்களே அவர்கள்லா பத்திலிருக்தால் எல்லாருமவர்களிட மகாதிசையில் பலம் அக்தாதிசை யிலும்போபலனைகல் தன்னிட அந்தாதிசையில் சிவபோகியாய் புகங்க ளேக் கடங்திருக்கவல்லவனுய் பாக்கியதோதி பதியாயிருக்கும் – எ- ற(</p>
+<p>ത്ര ക്രഖ്യം</p>
+<p>(உகூடு) பகரும்லா பாதிமூடகீசாத்தாரப்ப்</p>
+<p>பரிக் தால்கோளகத் துறு நத்திய</p>
+<p>கிகரும்லாடுயாதெட்டுப்பன்செண்டி லு</p>
+<p>கீசதுடங்கைசேரிற்கானியே</p>
+<p>சகலலாபாத சத்துருமடத்திற்</p>
+<p>சாரச்சத் தாருவுக்கேயிலன்றன</p>
+<p>பிகலும்லாபிவிய முறவொன்னலர்க்</p>
+<p>கியுமெங்கோனுக்காளாவதில்லேயே</p>
+<p>(இ-ன்) லாபஸ்தானக்கொகங்கள் மூடநீசாய் ஈனாய் உத்தமல்தா னத்திலிருந்தால் மத்தியமலன் லாபஸ்தானக் தொகங்கள் பலயீனராப்சு _____க-லிருந்தால் மீஷ்பலன், லாபாதியதி பகைநீசசிணமுடமாய் சத்து. ருஸ்தானத்தல் கிற்க இவன்தேடின தனமெல்லாம் சத்தருவுக்கேயிடும் லாபாதபன்வியன்தானத்தற்சேரில் சத்துருக்களுக்கே தனமெல்லான் வெடுக்கும் எங்கோனையவிமேசர்க்கானாகாதவர்கள்பெறும்பேறவ-ற</p>
+<p>தைனோம்பாவட்-முற்றிற்று.</p>
+<p>பனிசன்டாம்பாலம்,</p>
+<p>9 u . 9.</p>
+<p>(உக்கு) இல்லவன் பரிதயம்வீ மேசருக்</p>
+<p>கொங்குவாக்கும்பத்தென்றிலிக்கரி</p>
+<p>கல்லபாக்கியகேக் தொத்திரிகோண மு</p>
+<p>வைக்கும்பன் னி எண்டோ ையிறைமமே</p>
+<p>செஸ்லும்பவம்வியஞ்சத்ருங்கமாக்</p>
+<p>தக்கச்சிக்தாசரீரம்வியாதியன்</p>
+<p>வல்லகற்கோணட் பாட் சியுச்சம்மதின்</p>
+<p>மன்ன தட்மமுக் தானம் உழங்குமே</p>
+<p>(இ-ள்) உள்ளமே பொருங்கோயிலாருக்கும் விமேசர்க்கன் பாய்இ ரக்குவாக்கு லாபஸ் தானத்தில் காகங்கள்-இரவி-மதி-கட்பாய் தனவா பகேக்தாக் தரிகோணங்களிற் றேறிகிற்கில் வெகுகன்மையாமென்றறிக இனி-மட-ஆம் இராசிக்கு வியஸ் தானம் பாபஸ்தானம் சர்வாசஸ் நான ம்தக்கன்தானம் சிக்தாஸ்தானம் சரீரஸ்தானமென்ற பெயர் இந்த விய ஸ்தானை நபதியும் வியஸ்தானத்திலிருந்த திரகமும் சுயக்கிரசமாய் விய யாதக்காகங்களாகிய சுயக்கொகங்கள் கட்பாட்சியுச்சம்பெற்று</p>
+<p>கியஸ் தானத்தில்தில் தர்மதானம்வழங்கித் இயாகியாம்-வ-அ.</p>
+<p>(1.32)</p>
+<p>தொகபலன்,</p>
+<p>(உசுள) வழக்கின் மாரியொன் மாலும்ப வக்கலம்</p>
+<p>வகியலா மதன கேந்த சகோகன முக்</p>
+<p>தழைக்கபாக்கியசம்பன்னராபிட்டுணுஞ்</p>
+<p>சாற்றபாயக்கோளில் நெறிதங்கு பேன்</p>
+<p>முழக்கமாகப்பொன் சேடுமறன்செயார்</p>
+<p>முபன்றசுத்த முடன்சுக்கியாம்</p>
+<p>குழைக்கும்வியாதப்பினத்தனேகோளுடன்</p>
+<p>கடிலத்தனமாளிகைகோளுமே</p>
+<p>(இ-ல்)சுக்கான்-குரு-புகன்-இவர்கள் -லஉ-ஆம் இராசிக்காகங்களா ப் தலைாபகேக்தாத் தரிகோதைதல்கிற்கில் பாக்கியசம்பன்னாய் இட் Om Gary is a province and an and and Control of an an a side of the second ஒருவருக்குக் தானதர்மஞ்செய்யாதவாய் மூக்காய்த் தன்சுற்றமும்தா னம் வாழம் வியயாதிபனைத்தனே காகங்களுடன் கூடியிருந்தான் அத் தனே இடத்தில் மாளிகைக்கட்டி வாழும்---ன-று.</p>
+<p>இதுவுமது. (உகூஅ)கோலுமேதாக்கன்னூர்க்குளேசாங்</p>
+<p>கோலுமேபாதேசத்துபயமேற்</p>
+<p>கோலுமே கன தூரிலய விலுங்</p>
+<p>குருபுகாவியங்தேறிற்றொடனார்</p>
+<p>பாலகம்பட்ட வேர் தர் இது ருக்கோன்</p>
+<p>பாவமேவிடச்சூத்திரப்பாலுகள்</p>
+<p>சாலுமாற்றிற்பிதுருபாக்கியர்வியர்</p>
+<p>தருக்கிரிற்கவிமோதீருவமே</p>
+<p>(இ-ன்) வியன் தானமாகிய-ம2-ஆம் இராசி தாராசியானல் தன்னூ ரில் வீசேட்டும் சராசியானல் பாதேசத்தில் வீசேட்டும். உபய இராசி யானல் தன்னூரிலும் மாதேசத்திலும் வீடுகட்டும், குரு-சுக்கிான்-வியஸ் தானை திபதியாய் உத்தமஸ்தானத் திலிருந்தால் பொமணாண் கடயில் வீடு கட்டி பட்டவேக் தனு வெ சிங்காசன முடையவனும் க் கள மாக்கியவான யிருக்கும் வியயாதிறது பிதாக்கொடியாய் லாபஸ்தானத்தில் மித்தாருவுமா பிருக்கால் சூத்தாக்காடைத்தில் தான்சூத்தாசம்பக்தங்களில் தான்விடுக ட்டும்கியஸ்தானையின் வாதாரகேஷத்தாக்கலே தான்பதாரகேஷக்தா த்திலே தான்கட்பாபிருந்தாலும்அந்த அதிபதியேடு கூடிபிருந்தாலும் அக்கக்கக் காகங்களே அடுத்தனேர்க்கு போப்தியுன்டென்ற விடேசா</p>
+<p>(M 54) Waff an 5-5-51.</p>
+<p>പിസ്ഥാരങ്.</p>
+<p>(உகூகூ)வீமா தனாப்போற்றுர்கியாத பர்</p>
+<p>வெய்யபாவப்பகைக்சமூடாாய்க்</p>
+<p>தாமிருக்காற்கோட்டனபாக்கியஞ்</p>
+<p>சாரவி ராறிற்சத்வ நீசத்தாடிய்த்</p>
+<p>தீனமகோளுறச்செல்வம்பொருளெலாஞ்</p>
+<p>சினத்தகோணேக்கச்சோசாற்சே, தடி</p>
+<p>டிகம்கல்லர்பொல்லார்சர்வாச சமே</p>
+<p>னீசவுச்சஞ்சரிகொடுதீங்கதே</p>
+<p>(இ-ன்.)வீமாரகளாப்போற்றுமல் தாஷிப்போர்கள் தெனிக்கும்போத வியஸ்தானமாகிய-யிஉ-ஆம் இராசிசம்பாதக் கொகங்கள் பாயாய்ப்பு கைகீசங்களாய் கீசதிண மூடாபிருக்ககற்கோள் தனபாக்கியங்களிலிருக் க வியன்தானத்தில் பகைச்சாய் பாபக்கோட்கள் கிற்க அவன்செல்வழு ம்பொருளுமெல்லாம் சத்தருக்களேக் கொண்டுபோம் இயன் தாவிய மெல்லாத் சோரால் சேதமாம் கபக்காகம் கீசவுச்சராப்கிற்கில் வை யுக்கிமையுஞ்சரியாய் வாழுமென்ற அவாவர்திசைவருங்கால்கொகைய விக்துகிச்சயமாக-மிஉ-இராசிக்கும் பலக்சொல்லுவது---எ-ற, (ான)</p>
+<p>பனிசன்டாம்பாலம் - முற்றிற்று, zisaiu mie-upp mie</p>
+<p>யோகபடலம்.</p>
+<p>அங்கசபலன்.</p>
+<p>இரவியங்கிசம்-மதியங்கிசம்.</p>
+<p>(நா) தியா வென் பன் சிவக் கண் டெய்ப்பிறைச்</p>
+<p>செல்லன்கோடுமோவாய்ச்சிறியன் மெய்யன்</p>
+<p>போகக்கட்களுக்குக்குக்குக்கு</p>
+<p>போகுகஞ்சான்புகழ்பகற்காலனே</p>
+<p>வாகு வெய்க்கு மன் செங்கவ் முகல</p>
+<p>மத்தன்சோக்கவர்க்கன் மன் வாசாலகன்</p>
+<p>மேகீவ்புனலாடலிரும்புவன்</p>
+<p>வீமர்பணஞ்சக்திரவங்கிசத்தனே</p>
+<p>(இ-ள்) சிங்கத்துக்கத்பதியானஇாவியங்கிசத்தான் குணம்தியாகி அன்பன், சிவக்தகண்ணன்-சிவக்தமேனியன்-இசவிவலியனுக்லமாட்டு க்கு அரசலம் அல்ல தலூக்கு அதிபனம்செல்லமுடையன் முன்கோ 4 போவப் இறியன் மெய்விரும்பும் போகி கூக்தற்கருண்டு கீண்டவன்வ ழிக்கைட்க்கள் சான் புகழுகைடயன் என்பன, மதியங்கிசந்தான் குணம் அழ கபன், குறவன் செங்கண்ணன்,முகத்தில்-வங்கள்-மத்தன்-சேர்ந்தவர்க் கன் பன் வாய்ச்சாலகன் எக்கோமும்புனலாடி விரும்புவன் என் பன - எ- அ</p>
+<p>குஜன் அங்கிசம்- புதன் அங்கிசம்.</p>
+<p>(ILMA) Milderin Carlo Consciencie Stations</p>
+<p>ைற்பன் றக்கிலி சன் வென்ம றச்சேயன்</p>
+<p><em>Scan pages 107–168 of the <a href="https://archive.org/details/dli.rmrl.035478">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p116-1">
+<p>தைக்கு ரித்தாங்களுமன்கள் செய்யுகல்</p>
+<p>வி மகாதர்பொழ்றுளே விரும்புமே Digitized By Roja Muthiah Research Library&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p129-1">
+<p>இவனுக்குப் புக்கியுக் புக்கி னம்-புக்கிக்கைம் உண்டாய்பூர்ளையசுமு ை எட்கம் இம் காதா வாதா விர்தை தா பட்ட 67-று. Digitized By Roja Muthiah Research Library&#160;<a class="footnote-backref" href="#fnref:p129-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-1">
+<p>வைர்க்கும்பொன்மதியாபாக்கியப்புகர்</p>
+<p>wissi; will als wir mind Gut Gt Digitized By Roja Muthiah Research Library&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-10.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. தெருட்சிப்படலம்">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. தெருட்சிப்படலம்
+</div>
+</div>
+</a>
+<a href="chapter-12.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. யோகபடலம்">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. யோகபடலம்
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,865 @@
+
+<!doctype html>
+<html lang="ta" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-dli-rmrl-035478-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. பொதுப்படலம் - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. பொதுப்படலம்
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">வீமேசுரஉள்ளமுடையான் (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+மார்க்களிங்கஜோதிஷர்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+கீமேசாஉள் பாடையான
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+பாயிரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+வீமேசாஉள்ளமுடையான்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. கணிதப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. பொதுப்படலம்
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. பொதுப்படலம்
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 பொதுப்படலம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. பஞ்சபூதப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. முகூர்த்தப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. தொட்சிப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. தெருட்சிப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ஜாதகப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. யோகபடலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. அரிஷ்டபடலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. மகாதிசைப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ஷிடவர்க்குப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. கால்சக்கரப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. உண்டிப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. படைவரவுப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. யாத்திரைப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+சாதிருத்தலின் அவையடக்கம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 பொதுப்படலம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2">Chapter 2: பொதுப்படலம்<a class="headerlink" href="#chapter-2" title="Permanent link">&para;</a></h1>
+<h2 id="21">2.1 பொதுப்படலம்<a class="headerlink" href="#21" title="Permanent link">&para;</a></h2>
+<p>துன் லுமுச்சமாமத் துச்சம்பத் துடன்</p>
+<p>றுப்பகு என்றைக் து கூலைக் திருப து</p>
+<p>மென் ஹாகா லேழிருபத்தோர் சூரிய</p>
+<p>ளிக்கபொன்புகன் சன்னெரிவெள்ளியே</p>
+<p>(இ-ள்) உச்சமறியும்படி இரவுக்குமேஷம், பரிவேடத் திற்கு மி துன ம், குருவுக்குக் கர்க்கடகம், தாமத்துக்குச் சிங்கம். புதனுக்குக்கன் னிச னிக்குத் தலாம், இய கவுக்கு விருட்சிகம், இம்தி தனுசுக்கு தனுசு கு ஜனுக்கு மகாம், நட்பத்துக்குச் கும்பம், சுக்கி தைக்கு மீனம் இனி அச் துச்சம் அறியும்படி இசவிக்கு மேஷத்தில்-றி-ம் பாகம், மதிக்குரிஷபத் தல் டு-ம் பாகம்,குருவுக்கு கர்க்கடகத்தில்-நு-ம்பாகம், புதனுக்குக்கன் னியில்-யிடு-ம் பாகம, சனிக்குத் தலாத்தில்-உயி-ம் பாகம், குஜனுக்கு மகாத்தல்-உ வ-ம் யாகம், சுக்கொனுக்கு மீனத்தல்-உஎம் பாகம், என்ற றிக, இனி அதிரீசம் அறிவது அம்தங்கக் கொகங்கள் உச்சாசிக்கு-எ-ம் இராசுயிற் காகங்கள் வருகிறபோது அவரவர்க்குச்சொன்ன பாகங்களி ல் ஆதிகீசம்---எ.ற.</p>
+<p>(textcircled{B})</p>
+<p>உதயவல்து.</p>
+<p>(ாகசு)விளங்கும்வீமேசர்மெய்லடிவானசேய்</p>
+<p>வெய்யவன்சுன்பிறகுடைவெள்ளிமால்</p>
+<p>களங்கில்பொன் பணிகல் சிரங்கே தவேன்</p>
+<p>கதாவள்கடைவால்வடிகாணுமே</p>
+<p>வளங்கொண்மேடமொதனிமான் சில</p>
+<p>வரு பிறகு மீன வாற்றலேயுமா ந்</p>
+<p>து வங்கொள்யாழரிபெண்டுலேதேன் குடங்</p>
+<p>துய்யதாம்பக்ன்முன் சொஞ்சொல் லுமே</p>
+<p>(இ-ள்) சோதடமயமான வீமேசரிட கிர்மலஸ்வேத விக் தவிறைற் போளிபயமான குஜன் இரவி சனி இவர்கள்பிருந்டோதயின்கங்க ள் சுக்கிான், புதன், குரு, இராகு இவர்கள் கிரோதயக்கிரகங்கள், கேது மதி இலர்கள் சொடிருஷ்டோதய கொகங்கள், மேஷம் ரிஷுபம் கடகம்-ம காம், தனுசு, இவை பிருஷ்டோதய இராசிகள். மீனம் சொபிருஷ்டோத யாசி-யிதனம், சிங்கம், கன்னி, தலாம்,விருட்சிகம், கும்பம்இலைசி ோதயாரிகள்—எ-ற, சிரோதயம்- தலேயாலு தப்பது, பகற்கன் உடை ய ஆ ஆதலால் பகுல்வலியது. பிருஷ்டோதயம் வாலாறு திப்பத இாக்க ல் உடையத் ஆதலால் இராவலிது சொடிருஷ்டோதயம். தலேயுட்பாலு மாய் இப்பது அந்தக்கள் உடையது. ஆகலால் அந்தியலிது.</p>
+<p>ु स्त )</p>
+<p>கால் அறியும்படி.</p>
+<p>(ளம்எ)சொல்லுபோருளாபவிமேசர்கண்</p>
+<p>சுன்ன வன் குசலு ந்ப தம் தா தவ</p>
+<p>கைல்லபொன்புகர்பாதவுபயமே</p>
+<p>காகமிக் தவுகற்பலகாலதாம்</p>
+<p>கில் லுமேட மறிவிடை காலு காள்</p>
+<p>விணேகோல்பெண்குடமிலை வெண் தொள்</p>
+<p>வல்லதேளளிதான்பல்காலதா</p>
+<p>மகா மீன மும்வாய்க் துற குல பே</p>
+<p>(இ-்ள்) வீமேசர்கல் ணுகிய இரவி குஜன் சரி இலைகாற்கால்குரு சுக்கிரன், புதன். இவை இருகால் இராகு கேது மதிஇவைபலகால் - த தைசு மேஷ்ம் சிங்கம் ரிஷமம் இலை காற்கால்யிதனம் கன்னி-துலாம் கும்பம் இசை இருவல் விருட்சிகம் இவை பலவல்மகாம் மினம் கிறகு 661 SV----- 67- D.</p>
+<p>கேந்திரங்களும் கேந்திரங்களால் சொல்வனவும் அறியும்படி.</p>
+<p>(ால் அவாய்க்கவிமேசர் தாள நுகெஞ்சமே</p>
+<p>மருவிலக்கினகேந்திரமுகயரீர்</p>
+<p>பாய்க்காலேழுபாடுச்சிபத்ததாம்</p>
+<p>பாக்ககேக்தாபத்தினிற்கிக்களே</p>
+<p>போக்தபாட்டாலிதவெதிரெட்சியாற்</p>
+<p>புரிக்தகீர்க்கீழ்களுகில் பூணுமே</p>
+<p>சோக்தவாளுடத்தாலேகெடுதயுஞ்</p>
+<p>செ நிக்கமுட்ட விப்பிறைந் செப்புமே</p>
+<p>(இ-ன்) உதயமாவது இயக்கணம் தீர்க்கிழாவது-சு-ம்இராசுமாடா தை-எ-ம் இராசி, உச்சியாலது-லம் இராசி மேற்படி உதயத்தாஸ்எ இர்கா · ஸம்சொல்க. கீர்க்கிழால் களைவேசொல்க பாட்டால் இறங்குகானம்சொல் az + Fui n Bar 3 p F i 5 an Q + 1 iv 5 1 15 - 3 AI W Q + B &amp; Q + 1 iv a a D i G சல்முஷ்டிசெல்க---எ-__.</p>
+<p>இராசிவலி தம் காகவலி தம். (ா )க)க்கிக்கிசைந்தகழுல் வி மாதனேக்</p>
+<p>EGDINTI PROTOS SUDIOL PULL</p>
+<p>புவிக்குளி கிகுகாற்களு முச் சியேழ்</p>
+<p>Lignuwerpupone ficur gauri</p>
+<p>சவிக்கொல்சமால்பொன்னு தயலையோ</p>
+<p>சசியுமாரியுகீர்க்கீழ்களுக்குவார்</p>
+<p>சவத்தசேய்சனிசெய்ததாரச்சியிற்</p>
+<p>சிறம் கபால் வழற்சஙிலாகல் தேறமே</p>
+<p>(இ-ன்.) இருகாலிராசி உதயத்தல் வலிது நாற்காலாசி உச்சுயி ல் வலிது பலகாவிராச பாட்டில்வலிது பறவை இராசி நீர்க்கீழ்வலிது புகன்- குரு உதயத்தல்வலியர் மதி சுக்கிரன் நீர்க்கீழ்வலியர் சனி பாம் பு-பாட்டில்வலியர் இரவி குசன் உச்சியில்வலியர் — எ. . . . . . . . . . . . . . . . .. கிழிலன்றி உதயத்தில்வலியன் என்றம் சனி பாட்டிலன்றி உச்சிலும் வ லியன்என்றும் கொக்தாங்களிலே சொல்லப்பட்டிருக்கின்றன.எ-று.</p>
+<p>இதாசிவடிலம்.</p>
+<p>(Me D) Camie Guarias Ge a Gio</p>
+<p>செய்யசான்குடங்கோற்றவேசெவ்வையாம்</p>
+<p>விறமால் பெல் னு வய்த்தடி தல் தெற</p>
+<p>மிக்கபெண்பாலிகைவினக்கேந்துமே</p>
+<p>கூறவின்மேற்புருடன்கு கிளை கீழ்</p>
+<p>சு. பெப்பான் ஜலேசுர் சுறு பினமே</p>
+<p>மாறிரல் டாய்க்கவிழ்வதெழுவதா</p>
+<p>மற்றாகிகடம்தம்பிலமே</p>
+<p>(இ-ள்) கும்பம் ஒரு புருஷவடி அமாகிக் குடமேக் திகிற்கு ம்கன் னி ஒருகையில் பாலிகையும் ஒருகையில் விளக்குமேர்திரீற்கும் கனசு அ ைக்குமேற் புருஷவடிவம் அசைக்குக்கிற் கு திரைவடிவுமாய்கிற்கும் ம காம் தலமான் மலேயோலும் மற்றது சுளுமீன்போலு பிருக்கும் மீனம் இால்கி மீன்கவிழ்வதும் எழுவதுமாயிருக்கும் மற்ற சாசிகள் தம் 54 வடிலமாயிருக்கும் — எ-றா, கம் தம்வடிலமாலது மேஷம் ஆட்டைப் போலவும் ரிஷபம் எருதைப்போலவுமிருக்கும் மற்றவைகளும் இப்படி . Cumuio.</p>
+<p>கடப்பன மறப்பன தல நவன.</p>
+<p>(கஉக) வடிவிலாதபெரியவிமேசர்கான்</p>
+<p>மருவுதேளளிலங்கேகலழ்வதாம்</p>
+<p>படியுமான்றலே மீனம்பறலையாம்</p>
+<p>பற்றிமற்றவைபிங்காயாடக்குமே</p>
+<p>கடியபாம்புமதியுக்கலற்கது</p>
+<p>கற்றமான்மேற்கருதிப்பறக்குமே</p>
+<p>கட வுமோர்ப்தமாகுஞ்சகிபனர்</p>
+<p>காட்ட மழ்றவர் நன் ஐய்கடப்பசே</p>
+<p>(இ-ன்) விருட்சிகம் கர்க்கடகம் தவழ்வன மகரம் மீனம் பறப்பன மற்ற-அ-சாசியும் கடப்பன இசாசி மதி தவழ்வன புகன் பறப்பனசஙி ஒ ருகாலால்கடப்பன மற்றகிரகங்களெல்லாம் கேரேகடப்பன - - - அ. ()</p>
+<p>இபாசிகிலயும் கோள்கிலயும் அறியும்படி,</p>
+<p>(கடிடி) கடக்குமெங்கள் விமேசுரர்காமமே</p>
+<p>கல்லவாழிபுவியுறக்கிழின்மேல்</p>
+<p>வடக்குதெற்காண்டாய் மூலேயேகமாய்</p>
+<p>பருவுகீழ்த்திசையேறு தமன் ஹமே</p>
+<p>படுத்தவெப்பவனுகாசமிக்துப</p>
+<p>கான தாடிரி ென் ணகு மம்பு வி</p>
+<p>கடக்கும்பா துயிரிக் தசெய்க்கண்ண தே</p>
+<p>கதிருமொற்றைமதிலாண்டைகல் கடக்</p>
+<p>(இ-ன்) இபாசிலில் கோள்கில் அறியும்படி ஒத்தகிலத்தலேகிழக்கு கோக்கியிருக்த ஆழிபோல்வட்டமாகக்கீறி வட்டத்தக்கு கடவாகக்கிழ க்கு மேற்காக இரண்டுவரையும் தெற்கு வடக்காக இரண்டுவளையும் இறி காலமூலேயிலும் ஒவ்வொருகேற்றக்கிற பன்னிகன்டனையாக கிற்கும் இ இல் கிழக்கு கிஷபமுதலாக மேஷமீருக-யிட-சாசியும் அடைவேகிற்கு ம் என்பன இரவி ஆவாசம் மதி பூமி இரவி உயிர் மதி உடல் மற்றெல் லா வற்றையும் இப்படிக்கன் கொல்லது -- எ. ற.</p>
+<p>agissugn.</p>
+<p>(கட்டி) கண்டபோருட்கண்டவிமேசர்தான்</p>
+<p>களுதுமேறவேள்யாழ்விழ்கடகமா</p>
+<p>வைக்கோனறிசால் மகன் மீன மா</p>
+<p>டாகொலமெதர்க்கமிற்குமே</p>
+<p>தில் முறற்கதிரே வ்புகர்சேய்சகி</p>
+<p>செய்யமால் மணியொன் வைன் றிங்களான்</p>
+<p>German &amp; pigary and - Curpsi</p>
+<p>கூறாஸ்ஸேனைகோனதாகடலே.</p>
+<p>(இ-ன்.) ரிழுமத்தக்கு எதிர்க்கபிற விருட்சிகம் மிதானத்திற்குத் தனும் கர்க்கடகத்திற்கு மகசம் சிங்கத்திற்கு கும்பம் கன்னிக்கு மீனம் தலாத்தக்கு மேஷம் எதர்க்கமிறென்றறி. இசவிக்குகக்கிரன் 'குகலு க்கு வி புக்கைக்கு இசாகு குருவுக்கு மதி நிஷ்யத்தை வேக்கும் காகக் Guing a Dial wind - a-a.</p>
+<p>இரகிவீ தியும் ஆரூடக்கவிப்பும் அறியும் படி</p>
+<p>(கடச)கூடுகல் லுமலானவி மேசார்</p>
+<p>குல் கட கல் டளிகே லரிகொச்சையே</p>
+<p>லாடு மீன் நல்யாயிலை முயேறதா</p>
+<p>மாவதேள் சலேமான் குடம்வின் மே</p>
+<p>ைகளியான தமட்டாளுட.</p>
+<p>கயக்தலக்கமோன்றகயக்தொட</p>
+<p>நீடுமத்தொகைய்தங்கவித்தி</p>
+<p>மெடியகோளின் றிசையின் லேமீதே</p>
+<p>(இ-ன)ரிஷபம் மிதனம் கர்க்கடகம் சம்பம் இந்த-ச- ராசியும்மே . ஆவீத்யிலுத்தக்கும், மேஷம் மீனம் கன்னி தலாம் இந்த-சு-ராசியும்கி ஷபவிதியிலுதிக்கும், விருட்செம் தனுசு மசாம் கும்பம் இந்த-சு- பசி யும் பி துனவீ தமிலுதக்கும், இனி ஆருடக்கவிப்பு அறியும்படி ஒருவன் வந்த ஆருட இராசியைப்பிடித்து ஆதித்தன் உசயவி தியட்டாக எல் ணிக்கல் ட தொகையை அப்போது உதுக்கிற ராசியிலேவை க்கெல்லை உதக்கிறஇராசு வினவினவன் ஆருடக்கைக் கவிக்குமென்றறி, கவிப்பி ராசிக்கத்பதியாகிய கோளின்லும் அப்போதுவலிபெற்றகேக்கின்கே ளினைும்நிறமும் குலமும் காதவாகல், காத்ரூலமாகில் மூலம்சிலாதுகி ல் செயன்என் துசொல்லுயது----எ-து.</p>
+<p>உதயகவிப்பும் இராசிகோக்கும்.</p>
+<p>(கஉடு) இன்னபாவரொன் (அண்ணெணதென்குமா</p>
+<p>. பெய்தும்வீமேசாரின்பத்தாடைய</p>
+<p>கன் னிகேபல் பைன் மேட முமேறதாங்</p>
+<p>கடகக் தல்எடரிகுல் வட நாலுக்ககர்</p>
+<p>மன் ஹதேள் சிலேமான் சான் மி துன மா</p>
+<p>மருவுமெட்சிகொடைமுழுமோக்குமே</p>
+<p>ழன்னபத்தாமான் முக்காலேந்தொன்பது</p>
+<p>மனாயும்பன்னெ நகு மன் நகாலான தே</p>
+<p>(இ-ள்.) கன்னி துலாம் மீனம் மேஷம் இவை உதயங்க நிஷ பட் கலிக்கும் ரிஷபம் மிதுனம் கடகம் சிங்கம் இவை உதயமாக மேஷங்க விக்கும் விருட்சிகம் தனுசு மகாம் கும்பம் இவை (உதையமாக, மிதன க்கவிக்கும், இனிவேக்கும் அறியும்படி உதயமும்-எ-ம் இசாசியும் மு<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">1</a></sup> பியம்-வ கோக்கும்-எ- ற. உ-க- அ-லஉ-ம் இராசிகளேக் காறுமையால் அற்றிற்கு கோக்கில்லே எண்பதம் கண்டுகொள்க,</p>
+<p>உதயவலி தும் கொகம்வலி தும்.</p>
+<p>(கடகு)காலமே தமிலா தவிமேசர் தான்</p>
+<p>கான வேய முலார்கணு மகல் ட மு</p>
+<p>மா லும்பொன் சாசியா திபனேக்கினும்</p>
+<p>வக் தாசிய்கி தை மெட்சி வலியதா</p>
+<p>கலன்பாம்புகஸ்பொன்னளையாரம</p>
+<p>னிறைந்தமுக்காலினீடவர்நோக்கமே</p>
+<p>சாலமால்புகர்யெய்யவன்சோமனுக்</p>
+<p>தாற்கிலா முழுவேக்கிற்றக்கோர்களே</p>
+<p>(இ-ன்.) தாகங்கள் கடக்கும் காற்காண்ட ததிலும் தயக்தில் வியா ப் புகன் நிற்கினும் கோக்கினும் இலக்கினு திபன் நிற்கினும் நோக்கினு ம் தயம் வலிதாம்-சனி-பாய்பு-வ-கோக்கில்-வலியர்-குரு-ஹ- மோக்கில் • லியன் குஜன்-முக்கால்கோக்கில் வலியன்-இரவி புதன் சுக்கான் மதி இவர்கள் முழுவேக்கில் வலியர்—ஏ-று.</p>
+<p>கோக்கி-னியல்பு.</p>
+<p>(ாஉஎ)தக்கசம்பக்தலைப்பெறலையாக</p>
+<p>் தம்போன் வி மலாதர் தான் சாரவாழ்</p>
+<p>மக்கள் சால்கோல விலையாழ்செவ்வையே</p>
+<p>டி ஓமீனம் ப நலை மேகோக்கு மே</p>
+<p>மிக்கதேளளிகீழ்மறியேறரி</p>
+<p>பிற்குசன் கத்போன் விலங்காங்கடை</p>
+<p>புக்குபென்மதிலேப்புக்புக்கிழ்</p>
+<p>பொங்காச்சனியோச்விழியோதமே</p>
+<p>(-ன்)மானிட இராசியான மிதனம் கன்னி தலாம்கும் பம் இந்தஇ பியும் செல்லைகோக்கும் விருட்சிகம் கர்க்கடகம் இழ்கோக்கும்வே ஷ ரிஷபம் சிங்கம் ததக குஜனும இசவி கடைக்கல்ணேக்கும்குருவு ம் நியும் செல்லைகோக்கும் சுக்காறம் புதனும் இழகோக்கும் இராகுவு சகியும் ஒருகிழிகோக்கும்—எ-.ற.</p>
+<p>கோக்குதினை.</p>
+<p>(பட அ)பே கல்கமோத வட புதியல்லேகிழ</p>
+<p>Logicalin walking a pile print of</p>
+<p>கோதைதென்மேலியாழ்மனழக்கோல்குடம்</p>
+<p>கொண்டன்மாறதிலண்டுகுபோன்பே</p>
+<p>லோதமீன்மணியீசணோமோக்குமே</p>
+<p>யு கயர்சுங்கணெரிபணியூ ப்சு கன்</p>
+<p>மீதவெண்டுறைமால்குருடுகாக்கமு</p>
+<p>மேவும்கலக்கீழாத்மெய்த்தலே</p>
+<p>(இ-ன்) மேஷம் கிழக்கு கோக்கும் தனுக சிங்கம் தெக்கிழக்கு கோக்கும், ரிஷயல்கெற்கு லோக்கும், கன்னி மகால் தென்மேற்கு கேடிக் கும், மிதனம் மேற்கு கோக்கும், தலாங் கும்பம் வட மேற்கு கோக்கு ம், காக்கடகம் வடக்குவோக்கும், விருட்சிகம் மீனம்பட கிழக்குகேகக் குமென்க இனிகாமோக்கு இரவி கிழக்குகேகக்கும் சுக்கிகன்குழ ச்குமோக்கும், குஜன் தெற்குகோக்கும் இசாகு தென்மேற்குகோக்கும் சகமேற்கு கேர்க்கும் மதிவடமேற்குகோக்கும் புதன் வடக்குகோக்கு ம் குருவடகழக்குகோககும்—எ.ற.</p>
+<p>ஆண் பென் அலிஒம்றை இரட்டை.</p>
+<p>(ாஉக்டெய்த்தவிடேசுராகிழியாரல்பொன்</p>
+<p>விறமாணாவெரல் மதவெள்ளியென்</p>
+<p>டத்துசுன்கொடி மாலல் தாரமான்</p>
+<p>சாலவிற்கோற்றகரானவி ராறம்பெல்</p>
+<p>சுத்தன்மால்மணிசுன்மழைொட்டையாஞ்</p>
+<p>சூரியன்கவல்சோமனுமொற்றையே</p>
+<p>வைத்ததேல் மற்சேவளிகள் வியான்</p>
+<p>மருவுமொற்றைமாற்று மிட்டையே</p>
+<p>(இ-ள்) இசவி முஜன் குரு ஆண்கோள் மதி இசாகு வெள்ளி செ ண்கோள் சங்கே தபுதன் அல்- இனி இராசியில் மிதனம் சிங்கம் தனுக • தலாம் கும்பும் மேஷம இவை ஆண் இராசி. ரிஷபம் கர்க்கடகம் கன னி விருட்சிகம் மகாம் மீனம் இவை பெண் இராசி குரு புதன் இராசூ சங்வெள்ளி இரட்டை இரவி மதி ருஜன் ஒற்றை விருட்சிகம் மேஷம் ரிஷபம்காச்சுடகம் கன்னி சிம்பம் ஒய்றை இசாசி மிதனம் துலாம் த னு கரும்பம் மகாம் மீனம் இரட்டை இராக--- எ- நு.</p>
+<p>குலம் அறியும்படி,</p>
+<p>(காலி ஆறுகந்தணியாதவிமேசர்கள்</p>
+<p>ணான் மன் எர்பொன்னம்புலியக் தணார்</p>
+<p>தேறமால்வணிகன் பணிவெள்ளியுரு</p>
+<p>செய்யகுத்தாட்சயகதிசேதுவும்</p>
+<p>கூற கீழரிவின் மற்லேக் தாரன்</p>
+<p>கொடியதேளளிமீன்மறையோர்களே</p>
+<p>வீறகோல்குடமவாழ்கணிகேசரே</p>
+<p>மிக்களுக்தார் பென்கமானவிடையமே</p>
+<p>(இ. ள்) இசவியும் குசனும் கூதத்தரியர் குருவும் மதிய பாமணர் புதன் வைசியன் இராகுவும் வெள்ளியும் சூக்தார் சங்யும்கே துவும் கீழ்ப் பட்டசாத இராசியில் சிங்கம் ததைசு மேஷம்கூதத்தியாவிருட் சிகம்கர் க்கடகம் மீனம் போமனர் மிதுனம் தலாம் குடிபம்கை சியாகன் னிமக சம் ரிஷபம் சூக்திர்—வ-று.</p>
+<p>நீறம் அறியும்படி. (ககக) விடையர்வி மேசுரர்விழிசெய்மைசேய்</p>
+<p>யிக்கசெப்பைட மத்வென் பை வெள் ளிபா</p>
+<p>லுடையா க்கணர்பொன் ஹயர் பச்சை மா</p>
+<p>லுற்றசன்னாவங்கறுப்பொக்குமே</p>
+<p>படைகொள்வில்லறிபாய்மற்செம்மையாம்</p>
+<p>பான்டில்கட்டளேயன் னியவெல்லைமையே</p>
+<p>யடையுமீன்மணிசால்செம்பசுமையா</p>
+<p>மானசேடிப்பல்லாய்க அப்பாகு மே</p>
+<p>(இ-ள்) இரவி செம்மை குஜன் மிகுந்த செம்மை மதி வெண்மை வெள்ளி பால்வெண்மை குரு பொன்னிறம் புதன்பச்சை சக்லாக றப்பு தனுசு மேஷம் சிங்கம் செம்மை ரிஷயம் துலாம் கர்க்கடகம்வெ லைமை மீனம் விருட்சிகம் கும்பம் சிறசெம்மை மிதனம் கன்னி மகா ம் கறப்பு—எ-யு,</p>
+<p>காகவடிவும் கதிரும் அறியும்படி.</p>
+<p>(காட உ)கறத்தகண்டர்விமேசுரர்கல் (முதற்</p>
+<p>கடிய வகபிறத் நாற்கோளை மே</p>
+<p>கிறத்தவட்டம் து அழும்க்கோண மே</p>
+<p>கெடியவட்ட வெண்கோணங்குளித்தகோ</p>
+<p>ண றுக்தீள்கதிலை ம்த ருபக்கொண்டு</p>
+<p>ழானவொன்பதுபத்துஙனைகுஙா</p>
+<p>லுறத்தான்டுமுக்பன்முதலதா</p>
+<p>யுனாக்குநாகமிறதியாயோதுகே</p>
+<p>(இ-ன்.) இரவி காற்கோணம் மதி வட்டம் குஜன் துடிவடிவு புதன் முக்கேலிம் கார நீண்டவட்டம் சுக்கிசன் எஸ்கோணம் சனி பிறை வடிவு இராகு கீண்டவடிவும் இனி கதாறியும்படி இரவிக்கு கதர்-டு-ம திக்கு-உடைகு ஜனுக்கு-எ-புதனுக்கு-கு- குருவக்கு-ம்-சுக்கிரனுக்கு- மசு சநிக்கு-ச-இசாக சேதுவுக்கு-2--எ-று.</p>
+<p>இராசுகதிரும் காககெடில் குறில் சமன்</p>
+<p>(ாநா) இதுவார்தொடுக்காடனாயுன் கடா</p>
+<p>போக்குமேயெட்டுப்பன்மூன் மமாறமே</p>
+<p>போதுபன்னென்றமாறுதமரறமே</p>
+<p>போக்கவேழ்பதன் மூன் றபனி என் மெ</p>
+<p>கத்தாற்று வன் மும்பத்து மால்கதிர்</p>
+<p>கெடியர்மால்பனிபொன்சமனீர்பகல்</p>
+<p>சீதவெல் இறை பரசெவ்வா பிவர்</p>
+<p>செய்யகோளிற்கிறியாாட்டீரவே</p>
+<p>(இள்) மேஷத்துக்குக்கதிர்- அ-ரிஷபத்துக்கு-லா. - மிதுனத்துக் கு-காகர்க்கட மத்துக்கு-முக-சிம்பத்துக்கு-க-கன் விக்கு-க- தலாத்துக் கு-சு-விருட்சிகத்தக்கு-எ-தனுசுக்கு-லாட-மகாத்தக்கு-லஉ-கும்பத்த க்கு-ச-மீனத்தக்கு- ந.ச - இப்படிக்கு இராசிக்கு கதாறியது, புதனும் குருவும் இராகுவும் கெடியர் சுக்கிரனும் இரவியும் சமன் மதிதனி குஜ ன் சிறியர்—-எ-ல</p>
+<p>காதம் அறியும்படி.</p>
+<p>(ாநச)த் பவேலி மங்களை க்கேறமாற்</p>
+<p>றினகானெட்டனலேழ்பொன்னென்பதே</p>
+<p>காரிகாலேக் து மாரிபன் ஜு மகான்</p>
+<p>காணுமிக் துவுக்கொன்றதாங்காதமே</p>
+<p>தாரமானருகாறபேழுகேல்</p>
+<p>சாழயாடளியெட்டாதாக்கையல்கில்</p>
+<p>கூறமேபதின் நதேனைன் குமீன்</p>
+<p>கோலமாமிருபத்தேழுகொண்டதே</p>
+<p>(இ.ள்) புதனுக்கும் இரவிக்கும் காதம்-அ-கு ஜனுக்கு-எ-குருவுக் கு.க.சனிக்கு-உல-சுக்கானக்கு லசு-மதிக்கு-க- மிதனம்-மகாம் ரித , பத்துக்கு-சு-சிம்பத்துக்கு எ- துலாம்-கும்பம்-மேஷம்-கர்க்கடகத்துக் ரத- அ-கன்னி - தனுசுக்கு-யக-விருட்சிகத்துக்கு . ச - மீனத்துக்கு . 2. எ- இப்படிக்காகம் அறியுமிடத்து உச்சத்திலுள்ள காதம்பெறம் ஆட்சியி ஸ் இரட்டி, த் தக்கொள்க நட்டில் முத்தித் தக்கொள்க- பகையிற்பாதிகா ள்க நீசத்தல் மூன்றக்கொன் நகொள்க ஒருவன் வினவினபோ துவுகிய ற்றகோட்களாலும் இராசிகளாலும் திசையுங்காதமும் கிச்சுயித்துச்சொ ஸ்ல து---எ-ற.</p>
+<p>வயதறியும்படி.</p>
+<p>(ாநிகொண்டலென்னத்தருக்தொடுக்காடர்தான்</p>
+<p>கடவம்தெழுவார்கவக்கோட்களும் in the participant Curl on Luni sichar missis fraposic and alin Geislan (gusssis Gen</p>
+<p>பின்னபன்றைடுமேதைக்கிருபதே</p>
+<p>பல் குடு பான் முப்பு தாம்பு காழ்சனி</p>
+<p>லாய்க்தனங்புதா கரும்லயதமே</p>
+<p>(இ-ன்) இசிக்குவயத-ரும்-மதிக்கு-எம்-குஜனுக்கு-ம்சு-புகளுக் கு-உல-குருவுக்கு- நடல்-சுக்கி தைக்கு-எ- சனிக்கும் இசாகுவுக்கும்வயது ா-இப்படி வகிபெற்றகோட்களால் வயது சொல்வதாம்--- எ-. (2. ச)</p>
+<p>கை மற அறியும்படி.</p>
+<p>(and a suis a suid Curizia</p>
+<p>தைங்கார் த் தல் தொயுவர்ப் ையபுன்</p>
+<p>ைமைக் தர்கைப்பாங்க றித்தல்கு ச</p>
+<p>காடுமாற்றவர்கற்கங்கனே புனிய்</p>
+<p>போகொன்னிமத்புகமேன்முகம்</p>
+<p>பொள்ப்பங்களல்வென்னுகைக்கீழ்புகள்</p>
+<p>Gasuriss SGrimmenter man-</p>
+<p>மிக்கது வக்கண்கான் மறுமேவுமே</p>
+<p>(இ-ன்) இரவிக்குச்சுவை வார்த்தல் மதிக்கு உவர்த்தல் குருவுக்கு இனித்தல் சனிக்கும் இராகுவுக்கும்-கைத்தல் குஜனுக்குக்கறித்தல் பு தனுக்குத் துவர்த்தல் சுக்கா னுக்குப்புளித்தல் இனி மறுவறியும்படி-ம இக்கு உச்சியில் சுக்கானக்கு முகத்தில் குருவுக்குக்கோளில் குஜனக் கு-முதல் புதனக்கு கைக்கிழில் இரவிக்கு அளையில் சனிக்குக்கு டையில் தொகுவுக்கும் கேதுவுக்கும் கிணக்காலில் மறு----எ-ற. மற வுக்கு பிவுமச்சம் இருக்கிறைய்-ஆம்</p>
+<p>பறவின் வலமிடமும்-விலங்கில் கொட்டிம்.</p>
+<p>(ாகா) மறவிலாவடி வோர்வி மார தர்கள்</p>
+<p>மால்கனன் மறையோன் வலை தாம் பணி</p>
+<p>வொறைகொளிக் தபுகர்கள் னிட மற</p>
+<p>ப்தியும்வின் திக்குறட்கொட்பு தான்</p>
+<p>துையில் பொல் மனழதானைடி தாகுமே al main a Court pla Carice an</p>
+<p>(Jappyiss Hains gunger</p>
+<p>முழலுவற்றாகாலுக்கும்குமே</p>
+<p>·(இ-ன்) இரவி-குஜன்-கரு-புகன்-லைப்புறத்தல்-மற்றாரு மதி சுக்கான்-சனி-இவை-இடப்புறத்தல் மற என்பன விலங்கின்கொட்பறி யும்படி-கு ஜனுக்குக் குறட்கொம்பு மதக்கு மொண்ணே-குகுவுக்கும் # க்கானக்கும்-கெடியகொம்பு புதனுக்கும் இரவிக்கும் வண்டித்கொய்பு கனி இராகவுக்கு முறிந்தகொட்டுஎன்பன இனி சாம் ஸ்திரம் உபயும் அறியும்படி மேஷம் கர்க்கடகம் தலாம் மகாம் இலை சராசி கினு படி சிம்பட்-விருட்சிகம் கும்பம் இவை ஸ்தாராசி மிதனம் கன்னி நதை மீனம்-இவை உபயாக் இலையுமுறையே தாதுமூல வேள்களாகக் கொ ыв-б-ш.</p>
+<p>கை இதில் அற்பும்படி,</p>
+<p>(ார. அ) நிற்குமெங்கள் வீமேசர்கள் சேகரி</p>
+<p>கேரிற்கடாமத்புகர்கீர்க்குரு</p>
+<p>கம்குமாலாராவுபொக்காம்விடை</p>
+<p>கழுநிகொல்எடல்வாய்க்காலாங்கடுக்தகர்</p>
+<p>ஷிற்குமேகாடரிமலேமீன்கலே</p>
+<p>யிக்கவாணிபனி ராறுமேவுமே</p>
+<p>வற்கவிண்பென் ணார்குடமோகுளம்</p>
+<p>வழுத்துதேள் திண முக்தேறன் டின் ஹமே</p>
+<p>(இ-ள்.) இடவி-குஜன்-சஙி-உதயாளடக்கவிட்பினும் கண்டங்களி ணம் வலிபெற்ற நிற்கில் கெடுதி காடுசேரும் மதி-சுக்கான்- வலிபெறில் கீர்ச்சேர்ந்தவிடம் குரு-புதன் வலிபெறில் உளர்சேரும்-பாம்பு பொத் களிலும் வளேகளிலும் சேரும் இனி இராசிகளால் அறியும் ஆகிலும் கழனி-கடகம்-வாய்க்கால் மேஷம் தனுசு-காடு சிம்பம். மலே மீனம் ப ரம் துலாம் கீர் ஆறசேர்ந்திடம் மிதுனம்-கன்னி-ஊர்-கும்பம்- குன ம் விருட்சிகம் கிண ற இவைகோக்கிற்கும் கோளின் வரிகண்டு கெ தசேரும் இடம் சொல்லுல து-வ-ற.</p>
+<p>கெடுதில் அகத்திற்கு விக்கும் அடைவு</p>
+<p>(ாந.க.) மன்னுமெங்கள்விமேசர்கண்ணேயுறின்</p>
+<p>மருவுமண்டலஞ்சோமனீர்க்காடிச்சா</p>
+<p>லுன் னுசேய்கு வேலக் கன் மல்க ணினு</p>
+<p>பொல்கபுகள் சுலர்பாடிலிடக்கிலும்</p>
+<p>பொன் ஹமட்டிட ஞ்செங்குட மாலயம்</p>
+<p>புகருகீர்க்காகஞ்சனிபோ பெ</p>
+<p>பென் ஹமேவொருவாயாங்கருங்குட</p>
+<p>யினியாகவுள்ளன் முதற்காட்டுமே.</p>
+<p>(இ-ன்) கெடுத்தில் அகத்தற்குறிக்கும்படி இசவி வலிபெறிஸ்உறி பிலும்வெய்ச் சட்டியிலும் போசனம்பண்ணுமிடத்திலும் மதி - கீர்ச்சா விலம் குஜன்-கிறகும் விலும் பூமியிடத்திலும் புதன் பாயின் கிழும் கவிடங்கிலும் கரு-அடுப்புக்களையிலும் செங்குடத்திலும் ஆலயம் களிலும் கக்கான் கீர்ச்சார்க்தவிடம் காகத்திலும்சனி உயுத்தத்தலத்தி லம் அடுப்பங்களையிலும் ஒரு வாய்க்க றப்புக்கு வெயிலும் பாம்பு சா கிலம்-பொக்துவனேயிலும் குதிரிலும்--- எ. ம.</p>
+<p>கெடுத்தேரோம் காலவளவும் கெடுத்யான</p>
+<p>ஜாமமும் முகலியவும்.</p>
+<p>(ாசல) காடுகிடெனக்கண்டுவிமேசர் தான்</p>
+<p>கரு தமுச்சங்கடிகைபன்னே ந்ததா</p>
+<p>கீமோட் சொனட்யொரு தங்களா</p>
+<p>Le Guissmannin bester firs ul 5</p>
+<p>த்டுமுன்ன நகான் மீன நதயே</p>
+<p>யருகாசேய்குருமால்புகான்சங</p>
+<p>க்கெய்புகியாம்புறமேழனை</p>
+<p>கொல்டசாமப் வருப் பொருள்கொள்ளுமே</p>
+<p>(இ-ன்.) வலி துபெற்ற சொகம் உச்சமாகில்-யிடு-காழின்கயிலும் ஆ ட் பொகல்-க-காளிலும் கட்பாகல்-க-மாதத்திலும் பகை கீசமாகில்-க- வ குடத்தலும் செடுத்கைக்கும்,மேஷமுதல் மீனமற்தியாய் ஒருகோளு த்த-கல் இயகை ஒரு பம்பாக்க கிழக்கு முக்காக இரவி ஆதியாக தாகு அக்தமாக மேஷம்-ச-காலும்-ரிஷ்யம் முன்னிருகாலும் இரவி பிற்பன்- கிஷபத்தப்பின் விருகாலும் மிதனத்து - சு-காலும்-குசன் கிற ப்பட்டிக்கு விட்டு குள்ளிருகாலும் குரு கிற்பன் சிம்பம் பி கிருகாலம்-கவ்னி-ச-காலம்-புதன்-கிற்பன் தலாய்-ச-காலும் விரு ட்செகம் முன் விருகாலும் சக்கான் கிற்பன் மிருட்சிலும் பின் னிருகாலு ம் தனுக - ச- காலும் சனி கிற்பன் மகசம்- ச- காலும் கும்பம் முன்னிரு காலும் மதிரிம்பன் கும்பம் பின்னிருகாலும் மீனம்-சுகாலும் இராகுகி ப்பன் இவ்வடைவே-ஒருகாலுக்கு-கவ- காழிகையாக -கா-காலுக்கும்-எ இ வழிகையாக ஒவ்வொரு காகங்கள்பேரும் ஆகவே யாதாமொருவன் வி வையா உதயாருடத்தல் இரவிடெலவானுகல் உத்த்தொரு சாமத்தில் செட்டதென் தம் கு ஆனுகில்-உடம்-சாமம் கருவாகில் - கடட்டசாமம் புத தைல் - சு-ம்- சாமம் கக்கானுக்ல-இ-ம்- சாமம்- சனியாகில் - க-ம்- சாமம் மதியாகல் வ-ம்-சாமம் இயகுவாகல்- அ-ம்-சாமம - தெட்டதென் அட- இப்படிக்கெட்ட ஜாமமுமலா முதலானவையும் தோகவுதய்களான் அ வர்கள் கெடுதியும் பெறதியும்வாவும் போக்கும் சொல்வது------ து</p>
+<p>கெடுத்சேரும் காலைவை.</p>
+<p>(ாசக)பொருளெலாக் தரும்வி மேசர்கெஞ்சமே</p>
+<p>போதாகாலம் வருவதொழிகலு</p>
+<p>மருடருமற்றையாரக்கோண முன்யணி</p>
+<p>யம் தநாழிகை மூன் றேமுக்காலதா.</p>
+<p>பிருளின் முன்னில் தக்கு மவெல் ணியே</p>
+<p>பெய்தமல்லவர்சாமமறிக்கு கா</p>
+<p>டி. ாளுமப்போதெழுச்சிகான் சோடைர்</p>
+<p>சேருநாளேபெரு இலக்தெய்து மே</p>
+<p>(இ-ள்) செல்காலம்-வருங்காலம்- கிகழ்காலம்- வாக்கொகம்-சக்தி போதயத்தால் இச்சித்தபதார்த்தமெல்லாக்களும், மற்றவாக்கொடிுதல கப்பாம்பிறு தியாக கூழுக்கால் மாழிகையாக-அ-கொகங்களும், பகல் கூற- வா ழிகையினும்இர்தப்படி இராத்திரிகாலமுக்கொள்வது-அ-தக்கிலும்கை த்தெகல் வி அவாவர்காலமறிக, காலமாவது-ாட-முக்கால் காழிகை, ஒரு காலம்-யிசு-காலமொன் ஹிர்த சொல்வது-மதி நின்றகானே அறிக்து அப் போதுதக்கிற இராசிகளிலே மதிலர்ங்காலத்துக்கெடுதிகளும்கெட்டல வ்பெறதியும்களும் — எ-ற</p>
+<p>வினவினது கைகூடும் கலவளவு,</p>
+<p>(ாசட)வர்தவிமேசர்தானவனங்கிலாழ</p>
+<p>மாதால் குதாறமாகிகல்</p>
+<p>டந்தணர்க்கொருதிங்கள்சேய்காண்மழைக்</p>
+<p>கானபக்கமதிக்குமுகர்த்தமாம்</p>
+<p>' புக்கியாற்கு வலிகு சன்புமனிற்</p>
+<p>போதிகன்சனிக்கேகுளுபொன்னிலுக்</p>
+<p>கந்தமாரிபுகர்க்கம்புலிசசிக்</p>
+<p>கா தவன ரிக்குப்பாம்பதிகோ</p>
+<p>(இ-ன்) சனிபெலவான கில் ஒருவன் வினவினாரியம், - அருட் த்தற் கூடும், இசவிக்கு-க-மீ புதனுக்கு - உ - மீ - குருவுக்கு - க-மீ குஜனுக்கு - கான்.சுக்கிரனுக்கு - லரு - கான், மதிக்கு - நாழக்கால்-கா ழிகையில் கைகூடும் வேல்படி காகபெலனரியும்படி. புகனக்குக்கு ஆன். வலியன் குஜஹக்குச்-சனி-வலியன். சனிக்கு-குரு வலியன் குருவுக்கு சக்கான் வலியன், சுக்கானுக்கு-மதி-வலியன்- மதிக்கு-இரவிவலியன் இாவிக்கு-பாம்பு வலியன் இவர்கள் உதயாருடக்கவிப்பொணம்கன்டங்க ளினம் கட்பாட் சி புச்சங்களினம் கிற்கு பெலமுடையகாகங்கனால்மு ன் சொன்ன குறிப்பின் படி எல்லாம் கண்டு கட்டமுட்டி இந்தனே கள் சொல்க</p>
+<p>BI BANFairair Apluintin. (ாசாட) அதி வேகடம் பென்வேச் ப</p>
+<p>ைசமம்புலி தீசங்கா துவான்</p>
+<p>கதா பல் புகர்மூலமால் பொன் ஹயிர் alonaul al Caliba Cas al 5 Casia</p>
+<p>ழுத்பட்கு மரிசாலிகை மூலமீன்</p>
+<p>முக்து பெல் சில தன்குமில் சிலனே</p>
+<p>பதயுமெம்யுயிர் திற்ற வகுலமே</p>
+<p>பாவ்தாதவுக்கோள்வலிபார்ப்பதே</p>
+<p>(இ-ள்)விமேசர்க்குப்பூணைமான-பாம்பும்-மதியும்-கு ஜனம்- சனி பும் தாதக்கோள் இரவியும் சுக்கிரனும்-மூலக்கோள் புகனும்-குருவும். செயக்கோள்- மேஷம்-காக்கட, கம்- தலாம்-மகாம்- தாதாகி- இருட்கிகம்- ரிஷபம்-செம்பம்-கும்பம் மூலவி பி சி-மீனம்-கன்னி-யி தனம்-கணுக-சிவ BIIA-0-11.</p>
+<p>ത് കുല്ലം കുട (ாசுச)பாக்கில்விடேசுராகிழிவென்கமே</p>
+<p>பதிலேதா தவாம் தொலலமால்</p>
+<p>காக்கில் வென் ஹோலன்கன் வெளி</p>
+<p>கவ்வு குலம் திலக்தா தபொன்</p>
+<p>Cariso Guiver waiysignous</p>
+<p>Biganianigeriuseingenialuriger</p>
+<p>கீர்க்கொள் வெள்ளியிரும்புகன் மாறா</p>
+<p>கேர்க்கதே வாவாகியமே</p>
+<p>(இ-ன்) விமேசார்க்குக் கல் ணன இரவிமத்தன் னிலத்தல் தா துடி நகிலத்தல் மூலமாம்- புதன்-தன்னிலத்தில்-மூலம்- முற கிலத்தல் வேனு ம் எனி-தன் னிலத்தில் கவிழ்ந்த மூலம் பிறஙிலத்தில் தா துலாம குருஎ ல்லாகிலத்திலும்சிவன்-கக்கான்- எல்லானிலத்திலும் மூலம் - இவ்வடை பில்-மத வென்கலம்- குஜன் செம்பு-குருவொன்-சுக்கி வ்வெள்ளிசனி இருப்பு- புதன்தா இாவித்தனே இராகு சயம்---எ-ற.</p>
+<p>கருகி அறியும்படி.</p>
+<p>(ா ு இ) ஈபவல்ல செல்லோர்க்கும் தி மேச சே</p>
+<p>Qui pin og 10 Derie alenan</p>
+<p>பாயதொன் மடதமால் தருவின்லா</p>
+<p>யா மால்க கெட் பாட் பெடிக் தா துகின்</p>
+<p>ஞாயஜேகன் மதியுவர்புக்கிமண்</p>
+<p>ணை செய்பல மும்புகர் முக் தமே</p>
+<p>தாயபொன்சிலைகமனேசில்</p>
+<p>சன்பணிக்கிரும்பாம்வலிசொல்கவே</p>
+<p>(இ-ள்) இரவி-சனி-குஜன்-கக்திரன்-இவர்களொருவாய்க் கருவி-ம த-புகன்-குரு-இவர்களிருவாய்க்கருவி இவரகள் கட்பாட்சி உச்சங்களி ல் வலிபெற்ற நிற்கில் தாதுவானபோது இரவிக்கு கல் மதிக்குஉவர் பு தனுக்கு மண் குஜனுக்குப் பவழம் சுக்கிரனுக்கு முத்த குருவுக்குப் பொன் பாம்பு சனிக்கு மனேசில, இரும்பு—எ-ப,</p>
+<p>இரத்தினவர்க்கம்.</p>
+<p>(ாச்சு)வேங்கையாடையணிந்தவிடேசர்கண்</p>
+<p>வீ அசூரியக்காக் தழுடன் மணி</p>
+<p>கேங்குசந்தான்வச்சிரங்காந்தமே</p>
+<p>செப்புசேய்படை நம்மாமாகத</p>
+<p>மோங்குகாஞ்சனமாமெனவேகுரு</p>
+<p>வுயர்ந்தார் தானமலையிரியம்</p>
+<p>பாங்குகள்ளவர்கீலமாகாகமே</p>
+<p>பற்றகே மேதகக்தா தபாருமே</p>
+<p>(இ-ள்) இசவிக்குச்-சூரியகாந்தம் - மாணிக்கம்-மதக்கு- சந்திரதா க்கம்-யச்சிரம்-குசனுக்குப் - பலழம்-புகணக்கு - மாகதம் குருவுக்குப் பொன்சுக்கானுக்கு- முத்தவைரியம் சனிக்கு-நீலம் - இராகுவுக்குக் கோமேதகம்-இப்படி கோளின் மலிகண்டு சொன்வது-ன-ற.</p>
+<p>பணி தெற்பம்.</p>
+<p>(แษต)ฐา ฐางกิญระบนเอเ อเ อะเวลเล่</p>
+<p>சார்ந்தமால்புகர்பொன்னிறைதையல்சார்</p>
+<p>போதவினாயுமானிடாகமே</p>
+<p>பொன்னர்தா துகிறவர் கம்பூடணக்</p>
+<p>தாதாசலையுமக்கெட்டதுக்</p>
+<p>தா துவாங்கோணி தம துசாருமே</p>
+<p>போ துமப்பொருள் பெற்றவக்கோளி</p>
+<p>இற்றவாது விருவதுளைக்கவே</p>
+<p>(இ-ல்) இரால் மானிடக்கோனான-புதன்-குரு-சுக்கான், இருகா ல்மானிட இசாசியான மிதனம்-கன்னி-தலாம்-கும்பம்-இலற்றில்குரு கிற்கதும், தாத வினவில் மக்கள்பூணப்பட்ட பூஷணமென்க-தாது ராசிகள் மேஷம்-கமகம-தலாம்-டிகாம-இலற்றைகோக்கினகோள்கிறம எந்தப்படியோ அந்தப்படி வலிபேற்ற கோளின் நிறமேபோன தய அவா வாதிசையும் அவரவர்காதமும் உளருவதும் ஆராய்ந்துசொல்வது</p>
+<p>மூல வர்க்கம. (ாசஅ)உளாக்கொணமறை தந்தவிமேசர்கள்</p>
+<p>தைச்சமாமாப்போமாங்கான தா</p>
+<p>கிளாக்குழுட்டோல்வனாமேடுசோமன்</p>
+<p>கீபேவாறைக்கிழங்குவெண்ணென்லெள்ளே</p>
+<p>கைக்குகாக்கொடிமுள்ளொ இத்தன</p>
+<p>வாகுகொள்ளத்கட வேதுவ் முட்புகள்</p>
+<p>களைக்குமேசுறதாறிலே பற்றிடங்</p>
+<p>காணுமாச்சைப்பயற்து காட்டுமே</p>
+<p>(இ-ன்) இரவி மூலமாகில் ஊர் சாந்தமாமொறம் நட்பாட்சியுச் சம பெருமாம கமிசேர்ந்த முள்மாம் தேரலுள்ளமூலம் வரைமேடுசே ர்ந்தவை மதி உச்சத்தில் வாழைக்கிழங்கு வெல்சணெல்லு- வெள்ளென் சுவெள்ள சிரத்தில் முள்ளடைய தகு ஆறுக்குப்-பு- இன-பை எகு-கொ ள்ளு கடலே- சி தமுள்ளுடைய து தெல் தம் புகனுக்கு- பச்சைப்பபத இல் கிறது றப்புற்றிடங்களும் --- எ- ற.</p>
+<p>( 8.67)</p>
+<p>இதுவுமது.</p>
+<p>(ாசக)காட்டுவார்வி மகாதனேக்கால் குரு</p>
+<p>கனிதேவெல்லுக்துவடைகல்வெள்ளியாற்</p>
+<p>றீட்டுகள்ளல்வின் செலம்வெள்ளெள்ளே</p>
+<p>செய்யவேண்டுவரைச்சனிமுண்டா</p>
+<p>மீட்டுகுளாத்தடர்கத்தாரிகாப்ப்</p>
+<p>பெப் தளுக் தவேர்பாம்பு நிலேபன</p>
+<p>யூட்டுமெட்கொடிபுற்றருகுலமே</p>
+<p>போக்காசியுக்கோள்வலியோக்குமே</p>
+<p>(இ-ன்) குருவுக்குக் - கனி தேன்-கெல் துலலை கல் சுக்கிரனக்கு மாம, கருமபு வினேக்கவிலம், வெள்வெள்ளு வெல் தலையை சனிக்கு மாம, முன் சுவை சத்திரி உளுக்கு வேர் பாமபுக்குப் டனே, என்னக் கொடி, புற்ற இக்கக்கொண்களுக்குள்ளப்டியே இராசிகளுக்கும் மேஷ ம்விருச்சிகம்-பூ, ரிஷயம்-துலாம்-காய், மிதனம்-கன்னி-இலே,கடகம்கி முங்கு, சிம்பம் கேஸ். தனுசு-மீனம்-பழம்-மகாம-கும்பம்-வேர், இப்ப மறாரியாலும் கண்டங்களாலும் உதயாருடக் கவிப்பினையும் வலிபெ ற்றதனேக்கொல்கம் இன்னதென்றுசொல்லது—ைஎ-ற.</p>
+<p>(15-9)</p>
+<p>முலகாது அறியும்படி.</p>
+<p>(கரும) பாருமேமூலதா துவேற்குரியன்</p>
+<p>பார்க்கில்வைக்கோன் மதிபுல்லெரிதின</p>
+<p>சேருஞ்சாமையாகுபுகளில்</p>
+<p>சிறியகோஸ்பொன்கடலே ொற்சீலேயுங்</p>
+<p>சுரும்வெள்ளிமாச்சோறகலிகுகொள்</p>
+<p>குருவுமக்தன் மிள குமுள்ளெட்கரி</p>
+<p>கேரும்பாம்புகொடிகாறனனை</p>
+<p>கின்யவி மேசர் தாணிறையொக்குமே</p>
+<p>(இ-ள்) மூலதா துவாய்வர்த விடத்த-இரவிக்குவைக்கோல், மதிக் குபுல், குஜனுக்கு-தனே-சாமை-வாத புகனுக்கு, இலே கிறகொம்பு, கு ருவுக்கு-கடலே-ஷெல்-வஸ்திரம், சுக்கிரனுக்கு-மாவு-சோற கமகு - கொ ள், சனிக்கு-மிளகு-முள்-எள்-கரி-பாம்புக்கு-கொடி-கபிற- இவைகளா</p>
+<p>历_ 50 ம்----எ-று.</p>
+<p>இதுவுமது.</p>
+<p>(கருக)ஒக்கவென்னெஞ்சுனறங்கவிமேசர்தா</p>
+<p>ளோதமெல்லமணிப்பிரேறகோற்</p>
+<p>றக்க ெருவ் டி வை தான் கொடிகன் வியும்</p>
+<p>தாரப்புல்லரிவின்மாமாகுயே</p>
+<p>புக்கமீன் மனுவியாழ் தலேபுல்லமும்</p>
+<p>பூலைமுள்ளிலே மற்றலைமுள்ளுளார்</p>
+<p>மிக்கபொன்புகர்மான் மதமைதாம்</p>
+<p>வி முமற்றவை தி வின் மூலமே</p>
+<p>(இ-ள்.) மேஷம்-விருட்சிகம்-பயிர், ரிதுபம்- தலாம் - கர்க்கடகம் கொடி, என்னி-மிதுனம்-புஸ் செம்பம்-தனுக-மகாம்-மீனம்-தனுக- மித னம்-தலாம்-ரிஷயம்- கன்னி-இவைரமள் வில்லா கமூலம் மற்ற-க-ம் இ பாசியும் முள்ளுள்ள கஞ்சும், கரு-புகன்-சுக்கிகன்-மதி-கல்லகு விற்றும், இ ாவி-சனி-குஜன்-இாக வலிபெறில் கொடி கள்ளமூலம்.—எ- . (சுல)</p>
+<p>Qui silcu ovie uppoping.</p>
+<p>u of e g s i u u ... N is.</p>
+<p>(குட்)மூலமா கியமூர் த்திவீமோர்கள்</p>
+<p>முதியதானதமதியுறதாயவே</p>
+<p>கேலலைஞ்செழுத்தாங்குருவென்ளிசேய்</p>
+<p>கோதற்றா துவன்வான் சங்கொண்டதே</p>
+<p>காலகற்பமுடிவுபே என்டமுக்</p>
+<p>காணமேபுல்லு பிர்பின்டகாரண ஞ</p>
+<p>சல தால் மறையாகமுக் தத் து ஆல்</p>
+<p>தேலர்கோனக்காத்தாற்செருக்குமே</p>
+<p>(இ-ன்.) இரவி உயிராகவும், மதி-உடலாகவும்-கனது தரிகேக்தா மான அன்பத்தோட்சாத் தற்கு மூலமான பஞ்சாட்சாமே பஞ்சபூகன் களுக்கும் ஆதாரமான காரமான பிருதேவு குருவாகவும் மகாரமான அ ப்பு சுக்கி கைவும், சிகாரமான தேயு கு இை வும் வகாரமான வாயு புத தைகவும் யகாமான ஆகாயம் சனியாகவும், இவற்றின் சப்தம் சனியினி டமாய்ச் செல்லவும், இரசம் சுக்கிரனிடமாய்ச்செல்லவும் ரூபம் குஜனி டமாய்ச் செல்லவும் கக்கம் குருவினிடமாய்ச் செல்லவும், இப்படி நக் தவங்களே அமைத்து உலகங்களு மூழிகளுங்காலங்களுமாக நடக்க-அ காட காடமகா விக்காகமே ஆதாரமாக இடை பிறகலே சுழிமுலா * ஸ்கிற சூக்தாக்கயிற்றின்லே இந்தக்கொகங்களேச் சாரியாகரிறத்தி திரு வியாட்டுக்கொண்டருளும் விமேசாரரளினைலே கல்விரேயிட்மாகச் சுவர்க்காதலோகங்களும் மோட்சமும் தேபக்கொகங்களால் வரும் திவின பிடமாழ் வறமையும் வாதையு காகமும் பாபக்கொகங்களால் வரும்- இப் படி அல்சட பிண்டத்துக்கும் ஆம் என் அகல்க்கெசில் வது-வ-ற. (க)</p>
+<p>தாறிலா தயசிவன்கள்.</p>
+<p>(கரி நட)செருக்குமல் தணவே ந்தறி நாகமின்</p>
+<p>மேலர் மாகிடர்புள் ளிருகாற்றிறம்</p>
+<p>பெருக்காலறிவாற்புகர்வண்டுகள்</p>
+<p>பெற்றதம்பிகொசு பேம்பேசிலே</p>
+<p>பெரிக்குமூலிவான்செல்லெரும்புமா</p>
+<p>வி வட தேசங்கலகு முசலை முதலேயுக்</p>
+<p>தாக்கு மெல் நசுன் மூலம் வி மேசர் தல்</p>
+<p>கம்போன ஞ்செழுத் துற்ச்சாற்றமே</p>
+<p><em>Scan pages 69–86 of the <a href="https://archive.org/details/dli.rmrl.035478">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p73-1">
+<p>ழுகோக்கும் வி-ம் இராசியும் ச-ம் இராசியும் முக்காலுக்குகோக்கு, இ</p>
+<p>ம இசாசியும்-கு-ம் இராசியும்-இ கோக்கும் லக-ட்-இசாசியும்-நு-ம் இசா Digitized By Roja Muthiah Research Library&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. கணிதப்படலம்">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. கணிதப்படலம்
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. பஞ்சபூதப்படலம்">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. பஞ்சபூதப்படலம்
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

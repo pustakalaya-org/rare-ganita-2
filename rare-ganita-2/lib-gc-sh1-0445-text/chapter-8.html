@@ -1,0 +1,808 @@
+
+<!doctype html>
+<html lang="ta" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-gc-sh1-0445-text/chapter-8.html">
+<link rel="prev" href="chapter-7.html">
+<link rel="next" href="chapter-9.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. சாந்தியாதக்கல - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. சாந்தியாதக்கல
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Cittāntapaṭaviḷakkam (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+சித்தாந்தப்படவிளக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+முகவுரை
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+சிறப்புப்பாயிரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+அறிவிப்பு
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. பதி இயல்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. பசு இயல்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. நடபாச இயல்
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. சாந்தியாதக்கல
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-8.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. சாந்தியாதக்கல
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 சாந்தியாதக்கல
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ஒழிபு இயல்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+அட்டவணை
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+பிழை திருத்தம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 சாந்தியாதக்கல
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4">Chapter 4: சாந்தியாதக்கல<a class="headerlink" href="#chapter-4" title="Permanent link">&para;</a></h1>
+<h2 id="41">4.1 சாந்தியாதக்கல<a class="headerlink" href="#41" title="Permanent link">&para;</a></h2>
+<p>mant on the statement E Contraction</p>
+<p>0,:29,</p>
+<p>10,2</p>
+<p>In coll on in гण, Ш ஷைஸ</p>
+<p>10001 L601 வன்னுத் துவா. சரந்தியாதத்தல்</p>
+<p>ஆகாயமண்டலம்</p>
+<p>ດລັ່ງປະຄັ້ງແ</p>
+<p>0010 LI TEN LILTER 200 MADUITER HILBAR</p>
+<p>MIDSOILOUD 63 MIDSOILOU</p>
+<p>പ.സെ</p>
+<p>வராவிதெ, மிவாய</p>
+<p>கானாய, சுநாலாய. சுநா</p>
+<p>மிதாய, மானவாய, மாழ</p>
+<p>தாய,யொறவீலலை ஆதாய்,</p>
+<p>நிதுவாதிந man</p>
+<p>வை மாய, வெதியி</p>
+<p>TU, an</p>
+<p>ຄາ,ເຫໂລກາແ..ດເບັ້ນກ</p>
+<p>58-0</p>
+<p>U-SITUL</p>
+<p>ு ஒவகாய, கஷோமற</p>
+<p>ஆ.யாய,</p>
+<p>.ຄາດອະ ລາ amanu</p>
+<p>ஜாத8 narc</p>
+<p>ณะอินเ</p>
+<p>ய, இல்</p>
+<p>பாயிபெறைவதந்தில்</p>
+<p>நகவை</p>
+<p>காதவிங்காதவிட</p>
+<p>SHILL BOOT LOND</p>
+<p>ല് സാട്ട</p>
+<p>வு,பூ</p>
+<p>नु मु झ</p>
+<p>ஜை கிஜை 201</p>
+<p>പ്രെയും,</p>
+<p>தித் சும திவ, சுநழி, சுய த</p>
+<p>8, சுலவல், காராதை, நாநா</p>
+<p>நாநா,ய திழ்தய ூய ூ</p>
+<p>ഒറ്റൊട്ട</p>
+<p>Q000 ™ a18,670</p>
+<p>ബം പം,</p>
+<p>ந,நிய</p>
+<p>சுநிய</p>
+<p>ந, நிய</p>
+<p>நொ. ஆவ,ஸ்</p>
+<p>ഖ, ശി</p>
+<p>வாகா</p>
+<p>த நு,ஃரு Balli B.B.B. 200 2ஹாசெவ, ஸ்தாவிரு ம,/2ஹாதெஜ்,</p>
+<p>1111536 யொறாயிவ வக்</p>
+<p>\~ണുംപ്യംബുംബുങ്കു. സപപ്സപപ്പു.എപ്പെപ്പ</p>
+<p>ഇപ്പുള്ള,സഖ-2ഇത</p>
+<p>வை வாநி இல்கா, வு ஹவி ക്സംഖപ,ഉ, ஹு மாஜ வா, ஆ நூலி த க நீவி க த, கலலல் த க</p>
+<p>வ வ ப வித, ஸா கூரி พึ่งญ-ุத,வ อญ่ 3 การ</p>
+<p>துறவீதல் கு องกลีลุร์ และเก.</p>
+<p>குுமு, வ</p>
+<p>பான், வை அகைவை இதை,ஒரு திராநில், ஒல்லிநிறையாநிறையாஇந்து விலுக்கு விலுக்குநிறையாகு விலுக்குகிறையாகிறையாகிறையாகிறையாகிறையாகிறையாகிறையாகிறையாகிறையாகிறையாகிறையாகிறையாகிறையாகிறையாகிறையாகிறையாகிறையாகிறைய പിര്ഗ, ജ്യാന്ദളുണ്ണംസ്ഖ, നമ്പം പുംബം പും ras</p>
+<p>வாய</p>
+<p>588</p>
+<p>பதாத்துவா. and the second second second second second second second second second second second second second second second</p>
+<p>வன்னம்.</p>
+<p>வன்னமென்பது வர்ணமென்னும் அட மொழிச் சிதைவு. வர்ணம் __ அக்கரம்.</p>
+<p>அக்கரகங்கள் முன்னர்க் கூறியபடி விந்துசத்தியின் காரியங்க ளாகும். அவை, சு, சூ, உ, ா, உ, ஊ, ಜ, ಜಿ. எ, ஸு, வன, வென, ஒ, ஒள, கூ, கூல எனும் உயிரெழுத்துப் பதினைம், க, வ, அ, வ, உ, உ, க, க, ட, ப, வ, வ, வ, க, ம, உ, ய, ந, வ, வ, வ, உ, ப, ர, , வ, ம, ஷ, வ, ஹ, உ, கூ எனும் மெய்யெழுத்து முப்பத்தைர்தும் ஆக ஐம்பத் தொன்று. அவற்றுள் கூழுதல் கூல வரை பதினும் சாந்தியா தீதகலேயிலும், க, வ, ம எனு முன்றஞ் சாந்திகலேயிலும், வ முதல் 🔄 வரை ஏழும் வித்தியாகலேயிலும், டி முதல் உ வரை இருபத்துநான்கும் பிரதிட்டாகலேயிலும், கூடி ஒன்றும் நிவர்த்தி கலயிலும் அடங்கும்.</p>
+<p>அகார முதலிய உயிரெழுத்துக்களுக்கு அதிபதி சிவமும், ககாரமுதலிய மெய்யெழுத்துக்களுக்கு அதிபதி சத்தியுமாவர். மேலும் அவைகள் எட்டு வர்க்கங்களாகப் பிரிக்கப்படின் அகா ராதி பதினைுக்கும் அதிதேவதை கணேசர்; ககாராதிக்ஷகாராந்த மான ஏழுவர்க்கங்களுக்கும் அதிதேவதை பொமியாதி சப்தமாதர் சள். அகாராதி பதிறை எழுத்துக்களும் பராசத்திக்குச் சூக்கும ரூப மென் றம், ககாரா தி முப்பத்தைர்து எழுத்துக்களும் தூலரூப மென்றங் கூறவா</p>
+<p>பதம்.</p>
+<p>மேலே கூறிய எழுத்துக்களின் சேர்க்கையாலானவை பதங்</p>
+<p>அத்துவாவின்பாற்பட்ட பதங்கள் எண்பத்தொன்றும். அவையாவன: ஒ வெறாவறா வி ந வெறா 20 - நி வாய, வா வுாவிநெ, மிவாய, கநனாய, கநாயாய, கநாமிதாய, யாவாய, மாமு காய, யொ மை வேல் காய, கிக் பாறி நெ. மிர நஹாறாய, ஒ. நல்வாய, வை ஆ வில, மிலாய, ாமாநு குகு வகாய, கவொரவறு பாய, வால்ஷெவ மு- ஹராய, வல் ஜர் ஜா க 3 - த க பிய, ஒ நசொநால் முறாயிமு வாராய, மொவெ, குகிய நாய, ஸவ-பியாமாயி கூரதாய, ஸவ-பவி ஜிராயி வாய, ஜொ காகமகை காகவையாய, கவைகாக கவைக், வெறா சிரை வெறா சிரை, வுராவிரை வறாவிரை, சுரு உவிரை சுரு ூ പിത, പ്രദ് പ്രദ്, ചെട്ടിപാട്, മെറ്റ് കിമെപ്റ്റ് കിറ്, குரு வை, க ந தி, கலலை, க நா செ, நா நா நா நா, ധാനമനകനക്ക് കാക്കം, മാതാം മും കായം മും കുന്നത്. കുന്നത്. കുന്നത്. കുന്നത്. കുന്നത്. കുന്നത്. കുന്നത്. കുന്നത്. കിയട, കിയെട ഇഖ, ശിച, ബമം, ചന8ന് ചട്ടു, 20 മെഗ്രന, ഉണ്ടെല്ല, സുന്യാസ്, ഉണ്ടെട്റ്, പെസ്സ്പെപ്ചെ, 8- ഇ 8- ഇ, പുശ് പുശ് സമംപം സമംപം, മെ മെ മം, മം മെ தவ, வை ஆவை த வா வி த வி கவா நீலி கா வி வி ஷு സൗ வா, கந்வி கை நறி கே, கலைவாக கலை ஸுத் வூவ ஆஸித வை ஆஸித, வாக்ஷி வாக்ஷி, துரு ച്ചാനം, ബക്യാ പെക്യ, പിംഗ പിംഗ, ജ്നാം ജ്നാം, സബ ஸவ, வைக் வை குக், மிவ, மவ, வை ச, ஒந்கொ நீல், ഒം ഗിചா⊔ ந3ொ ந8°, ഒംി</p>
+<p>ஒம், வ்போமவ்யாபிகே, வ்யோமரூபாய, ஸர்வவ்யாபிகே, சிவாய, அருந்தாய, அராதாய, அராச்ரிதாய, த்ருவாய, சாச்வதாய, யோகபிடஸம்ஸ் திதாய, நித்யயோகிரே, த்யாநஹாராய, ஒம்நமச்சி வாய, ஸர்வப்படவே, சுவாய, ஈசாரூமர்த்தாய, தத்புருஷவக்த்ராய, அகோரஹருதயாய, வாமதேவகுஹ்பாய, ஸத்யோஜா தமூர்த்தயே, ஒம்சமோகம:, குஹ்பாதிகுஹ்பாய, கோப்த்சே, அகிதகாய, ஸர்வ யோகாதிக்ருதாய, ஸர்வவித்யாதிபாய, ஜ்யோதிரூபாய, பாமேச் வாபாய, அசேதா அசேதா, வயோமிர் வயோமிர், வயாபிர் வயா</p>
+<p>அரூபிக் அரூபிக், ப்ரதம ப்ரதம, தேஜஸ்தேஜ:, ஜயோதர் 19.15, ஜ்யோ தில, அருப, அரக்கி, அதாம, அபஸ்ம, அநாதே, நாநா நாநா, தாதாதாதா, ஒம் பூஃ, ஒப்புவஃ, ஒப்ஸுவஃ, அநிதா, நிதா, நிக ரோத்பவ, சிவ, சர்வ, பரமாத்மர், மஹேச்வா, மஹாதேவ, ஸத் பாவேச்வா, மஹாதேஜஃ, யோகாதிபதே, முஞ்சமூஞ்ச, ப்ரகம ப்ரதம, சர்வசர்வ, பவபவ, பவேர்த்பவ, ஸத்வபூதஸாகப்ரத, ஸர்வஸார்நித்யகா, பாஹ்மவிஷ் ஹருத்பபா, அநர்ச்சித அரர்ச்சித, அஸம்ஸ் தத அஸம்ஸ் தத, பூர்வஸ் தித பூர்வஸ் தித, ஸாக்ஷி ஸாக்ஷி, தாரு தாரு, பதங்க பதங்க, பிங்கபிங்க, ஜ்ஞாமஜ்ஞாம, சப்ச சப்த, ஸூக்ஷம ஸூசு்டிம, சிவ, சர்வ, ஸர்வத, ஒம்கமோநமஃ, ஒம்சிவாய நமோநமல ஓம், என்பனவாம்.</p>
+<p>இவற்றில் சாந்தியாதீதகலேயில், ஒம் என்னும் பதம் ஒன்று; சாந்திகலேயில், வ்போமவ்யாபிரே முதல் நித்யபோகிரேயிறுக, பதம் பதன்தைன் அ; வித்தியாகலேயில், த்யாநஹாராய முதல் வ்யா பிர் வியாபிர் ஈறுக, பதம் இருபது; பிரதிட்டாகலேயில் அருபிர் அளுபிர்முதல் மஹேச்வா ஈறுக, பதம் இருபத்தொன்ற; நிவீர்த திகலேயில் மஹாதேவமுதல் ஒம் ஈருக, பதம் இருபத்தெட்டு.</p>
+<p>மர்திரம்.</p>
+<p>மர்திராத்துவாவிற்குரிய மர்தாங்களாவன: சிவ, ஈசாந, தத் புருஷ, அகோர, வாமதேவ, ஸத்போஜாத, அஸ்த்ர, கவச, சிகா, சிபோ, ஹ்ருதய எனும் பதினை று.</p>
+<p>இவற்றுள் சாந்தியாதீதகலேயில், சிவ, ஈசாந, அஸ்த்ர எனு மூன்ற; சாந்திகலயில் தத்புருஷ, கவச எனும் இரண்டு; வித்தியா கலேயில், அகோர, சிகா எனும் இரண்டு; பிரதிஷ்டாகலேயில், வாம தேவ, சுரோ எனும் இரண்டு; நிவிர்த்திகலேயில் ஸத்யோஜாத, ஹருதய எனும் இரண்டு.</p>
+<p>இங்ஙனம் கூறிப்போந்த ஆற அத்துவாக்களில் வர்ணத் துவா, பதாத்துவா, மந்தாத்துவா எனும் மூன் அம் சொற்பிர பஞ்சமாகவும், புவனத்துவா, தத்துவாத்துவா, கலாத்துவா எனும் மூன் அம் பொருட்பிரபஞ்சமாகவும் கொள்ளப்படும்.</p>
+<p>இதயதாமரை.</p>
+<p>இங்ஙனம் கூறிய ஆறத்துவாக்களில் தத்துவாத்துவாலின பாற் பட்டமுப்பத்தாறு தத்துவங்களும் சிவபெருமாண அசுந்தே பூசித்தற்குரிய இதய தாமரையா யமைந்து நிற்கும், அஃதாமா ற:-</p>
+<p>பிருதிவிதத்துவம் நாபித்தானத்திலே மாணிக்கம் போன்ற கிறக்தையுடைய கிழங்கு.</p>
+<p>அப்பு முதல்காலமீருக. 29-தத்துவங்களும் நீல நிறத்தை யுடைய நாளம் (தாமரைக்கொடி.) அது எட்டங்குல நீளமும் கவத் துவாரமும் பொருர்தியது. புத் தியின் காரியமாகிய ஐம்பது விதபாவங்களும் அத்தாமரைத் தண்டினூல்கள்.</p>
+<p>மாயைஎன்னூர் தத்துவமானது அர்தராளத்தி னுனியிலே பூவினடியிலே பொருந்திய முடிச்சு.</p>
+<p>காலாக்கினி முதல் புவனேச மீருகிய புவனம் 191-ம் தாம ைத் தண்டின்மேலுள்ள பவளம்போன்ற 191–முட்கள்.</p>
+<p>சுத்தவித் தியா தத்துவம் சுவேதரிறத் திரோ யுடைய தாமரைப் பூ. இதில் கிழக்கு முதலாகக் கொண்டு அடைவே ஒம் என்னும் எட்டக் கரங்களும் நாலங்குல நீளத்திண்யுடைய எட்டுமுழுவிதழ்</p>
+<p>இர்தாதி திக்குப்பாலகர் பீஜமான யகாரதிதை களாயுள்ளன. ராந்த மெட்டு அக்கரங்களென்றலு முண்டு. இவ்வெட்டிதழ்களே யும் அட்ட வித்தியேசுரர் அதிட்டித்து நிற்பர். இதுமலர்ந்த போது பன்னிரண்டங்குல விரிவிண்டிடையது. இதற்கு உபதளங் கள் அனேகமுள.</p>
+<p>ஈச்சு தத்துவம் ஒடவைத்த பொன்போன்றதும், துனியில் முத்துப் போன்றதுமான் கேசங்கள் 64.</p>
+<p>சாதாக்கிய தத்துவம் பூவின்மத்தியிலுள்ள கர்ணிகை (தாம ரைக்காய்) அது ஓரங்குல உயரமுடையது; பொன்போன்ற நிற புடையது.</p>
+<p>விர் ததத்துவமானது அந்தக்காணிகையிலுள்ள கூ. புதல் கூற ஈருகிய 51–அக்கா சொரூபமான 51–விதைகள்.</p>
+<p>நாததத் தவமானது அவைகளுக் குள்ளிருக்கும் மூளாயும் அப்பூவின் தந்தமுமாகும்.</p>
+<p>இவற்றுள் இதழ் முனேகளாலாகிய விருத்தம் சூரியமண்ட லம். கேசாமுன்களாலாகிய விருத்தம் சந்தோமண்டலம். கர்னிகை யின் முனே விருத்தம் அக்கினி மண்டலம். சாந்தயாததகலை 35 STULLOWITL NI சிவ,ஈசாந,அஸ்தி சாந்திகலே<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">1</a></sup><sup id="fnref:p117-2"><a class="footnote-ref" href="#fn:p117-2">2</a></sup></p>
+<p>IIIIII<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">3</a></sup><sup id="fnref:p119-2"><a class="footnote-ref" href="#fn:p119-2">4</a></sup><sup id="fnref:p119-3"><a class="footnote-ref" href="#fn:p119-3">5</a></sup><sup id="fnref:p119-4"><a class="footnote-ref" href="#fn:p119-4">6</a></sup><sup id="fnref:p119-5"><a class="footnote-ref" href="#fn:p119-5">7</a></sup><sup id="fnref:p119-6"><a class="footnote-ref" href="#fn:p119-6">8</a></sup><sup id="fnref:p119-7"><a class="footnote-ref" href="#fn:p119-7">9</a></sup><sup id="fnref:p119-8"><a class="footnote-ref" href="#fn:p119-8">10</a></sup><sup id="fnref:p119-9"><a class="footnote-ref" href="#fn:p119-9">11</a></sup><sup id="fnref:p119-10"><a class="footnote-ref" href="#fn:p119-10">12</a></sup><sup id="fnref:p119-11"><a class="footnote-ref" href="#fn:p119-11">13</a></sup><sup id="fnref:p119-12"><a class="footnote-ref" href="#fn:p119-12">14</a></sup><sup id="fnref:p119-13"><a class="footnote-ref" href="#fn:p119-13">15</a></sup><sup id="fnref:p119-14"><a class="footnote-ref" href="#fn:p119-14">16</a></sup></p>
+<p>அன்றியும் மூலாதாரத்திலே கூர்மமும், கூர்மத்தின்</p>
+<p>நடுவே ஆதாாசத்தியும், கூர்மத்தின்மேல் அனந்தனுக்குப் பத்மாசனமும் அதன்மேலே அரந்தன் நாபியளவும், அவ்வனந்தன் சிரசிலே பிரு திவியாகிய தாமரைக் கிழங்கு முதலாகக் கொண்டுங் கூறுவர்.</p>
+<p>இத்தன்மைத்தாகிய இதைய பதுமம் வாழைப் பூப்போல அதோமுகமாய் (கீழ்முகமாய்) நாலங்குலர் தாழ்ந்திருக்கும். ண உத்தம பீஜமர்தாத்தால் மேர்ஞைக்கி மலாச்செய்து அதன்மத் தியில் ஷடத்துவ சொரூப சிவலிங்கத்தில் ஈசுரணப் பூசிப்பது கட்டமையாகும்,</p>
+<p>சிவலங்கம்.</p>
+<p>முற்கூறிய ஆறத்துவாக்களும் சிவலிங்கத்தில் நிற்கு முறை மையெங்ஙன மெனின்: ங்விர்த்திகலே பிரதிட்டாகலே இரண்டுங் கொண்டது பிரம்பாகமும் வித்தியாகலே ஒன்றும் விஷ்ணுபாகமும் சாந்திகலே சாந்தியாதிககலே யிரண்டுங் கொண்டது உருத்திரபாக முமாகும். அதைச்சித்தார்தப் படத்தில் அமைர்திருக்கும் கிவ லிங்க வடிவத்தினுல் நன்கறியலாம். ஏனேயதத்துவ புவன வர்ண பத மர்திரங்களில் அவ்வக்கலேக் குரியவற்றை முன்னர்க் கூறியிருக் குமடைவிலறிக.</p>
+<p>மேலும் இவ்வத்துவாக்கள் ஆறம் ஈர்வானுக்குச் சரீரமாம். எங்ஙனமெனின், சாந்தியாதீதகலே திருமுடி, சாந்திகலே முகம், வித்தியாகலே மார்பு, பிரதிட்டாகலே குய்யம், நிவிர்த்திகலே முழந்தாளும் பாதமுமாக இவ்வாற பஞ்சகலேகளும் அங்கமாகும்: புவனங்கள் உரோமமும், வர்ணங்கள் தோலும், மர்திரங்கள் இரத் தமும், பதங்கள் நாய்பும், தத்துவங்கள் என்புக் தசையுமாகும்.</p>
+<p>அவயவங் கலேக வாகு மாதிய புவன ரோமஞ்</p>
+<p>சுவையுற துவக்கு வன்னஞ் சோரிமக் திரம தாகுந்</p>
+<p>தவமுற பதகாம்பு தத்துவக் தாது வாகுஞ்</p>
+<p>சிவமுயர் சதாசி வர்க்குச் சிறந்தவா அறுப்புந் தானே.</p>
+<p>தத்துவங்களியங்கு முறைமை.</p>
+<p>இனி ஆன்மாவைப் பற்றிகிற்கும் அசாதாரண் தத்துவங்கள் கொழிற்படுவ தெவ்வாறெனில்,</p>
+<p>இச்சாசத் தி ஈச்சுரதத்துவத்தை நடத்தும் (இயக்கும் என் றபடி). ஞானசத்தி நாததத்துவத்தையும் சுத்த வித்தியா தத்துவத் தையும் நடத்தும். கிரியாசத்தி விர்துதத்துவத்தையும் சாதாக்கிய தத்துவத்தையும் நடத்தும். இவ்விதஞ் சுத்ததத்துவங்க உேர்தும் சிவசத்திகளாலே தொழிற்படும்.</p>
+<p>இச்சை நடத்தியிடு மீச்சுர தத்துவத்தை</p>
+<p>மெய்ச்சத்தி சாதாக்கிய மேவியிடும்—கிச்சயமே</p>
+<p>பேன்ற கிரியை நடத்தியிடு மெய்ஞ்ஞான</p>
+<p>மேன்றசிவஞ் சுத்தவித்தை யாம்.</p>
+<p>சுத்தஞ் சிவமிாண்டுந் தோன்றியிடு ஞானத்திற்</p>
+<p>சத்திசா தாக்கியமுஞ் சார்கிரியை—யிச்சைதரு</p>
+<p>மீசர்தமை யிம்மூன்ற மெண்ணுபரை யிப்பரைக்கிங்</p>
+<p>காசிலரு ணற்சிவமே யாம்.</p>
+<p>இனி இர்தச் சிவதத்துவங்க கோர்தும் வித்தியா தத்துவங்க ளேழையும் நடத்துமாறு: நாததத்துவம் மாயை (காரியமாயை) என் னுர் தத்துவத்தை நடத்தும். விர்துதத்துவம் காலம் நிய தி கலே பென்னும் மூன்றையும் நடத்தும். சுத்தவித்தியா தத்துவம் வித் தையை நடத்தும். ஈச்சுரதத்துவம் அராகதத்துவத்தை நடத்தும். சாதாக்கிய தத்துவம் புருடதத்துவத்தை நடத்தும். இங்ஙனம் வித் தியாதத்துவங்களேழும் காரியப்படும்.</p>
+<p>கால நியதி கலேசத்தி தானடத்து</p>
+<p>மேலும்வித்தை வித்தையாா கம்மீசர்—சாலவே</p>
+<p>மாயை சிவம்புருடன் சாதாக்கிய மேவி</p>
+<p>நேய முடனடுத்து நின்று.</p>
+<p>இனி விந்துவிற் றேன்றிய பிரணவம் அந்தக்காணங்களே நட த்துமாறு: அகங்காரத்தை § அகாரமும், புத்தியை உகாரமும் மன தை மகாரமும், சித்தத்தை விர்துவும் நடத்தும். உள்ளமென் ற ஒர் அந்தக்காண முண்டென்பாரு முளர். அதைநாதஞ் செலுத்தும்.</p>
+<p>துகளறபோதம் நூல். 11.</p>
+<p>மன்னு மகார மனஞ்செலுத்தும் புத்தியின</p>
+<p>யுன்னு மூகார முபகரிக்கு—முன்னு</p>
+<p>மாங்கார்க் தன்னே யகாரஞ் செலுத்தியிடு</p>
+<p>ரீங்காத சித்தம்விர்து சேர்</p>
+<p>என்றும்,</p>
+<p>சவ்ஞானபோதம் 4-சூ-ம், 1-அ-ம்.</p>
+<p>அகார வுகார மகங்காரம் புத்தி</p>
+<p>மகார மனஞ்சித்தம் விர்திப்—பகாதிவற்றை</p>
+<p>நாத முளவடிவா நாடிற் பிரணவமாம்</p>
+<p>போதங் கடற்றிரையே போன்று.</p>
+<p>என்றும் வரும்.</p>
+<p>மற்றைய கருவிகள் இவ்வந்தக்காணங்களாற் நெழிற்படும். அவை தொழிற்படு முறையை அவஸ்தைவகையில் கூறப்படும்.</p>
+<p>இங்ஙனந் தத்துவங்களெல்லாம் சிவசத்திகளாலே தொழிற் UGio.</p>
+<p>தத்துவங்களின் தொழில்.</p>
+<p>சிவசத் திகளாலே காரியப்பட்ட தத்துவங்கள்</p>
+<p>அவ்வாறு ஆன்மாவுக் கறிவைப் பிரசாசிப்பிக்கும். எப்படியெனில்: கிரியா சத்தி சத்தி தத்துவத்தை யெழுப்பச் சத்தி தத்துவம் காலம் நிய தி கலேகளே பெழுப்ப கலே தழற் பொடிரீங்கினற்போலவும். பாசி மூடின குளத்தில் கல்லு விட்டெறிந்த பொழுது அந்தக்கல்லு விழுந்த விடம் பாசி நீங்கினுற்போலவும் ஆணவமலத்தை ஆன்மா வின்கன்மத்துக் கீடாகச் சிறிதே நீக்கி அதற்குச் சிறிதறிவைப் பாகாசிப்பிக்கும். அதனல் இர்திரியங்களின் பயனுகிய விடயங் களே ஆன்மாப் பொருந்தும்.</p>
+<p>ஞானசத்தி சுத்தவித்தையை பெழுப்பச் சுத்தவித்தை வித் தையை பெழுப்ப வித்தையானது அந்தவிடயங்களே ஆன்மாக் கொள்ளுமிடத்த இன்னதென் உநிரூபித்தறியத்தக்க ஞானத்தை ஆன்மாவுக்கும் விடயங்களுக்கும் நடுவே நின்ற அறிவுண்டாம் படிக் கூட்டும். விஷயதரிசனத்திலே ஆன்மாவுக்கு யாதொன்று உதவியோ அது வித்தையெனப் படும்.</p>
+<p>இச்சாசத்தியீச்சுரதத்துவத்தை யெழுப்பாச்சுரதத்துவட் அராகதத் தவத்தை யெழுப்ப அராகதத் துவம் ஆன்மாக்கள் செய் தகன்மத்துக் கீடாகப் பெற்றதலே நின்றும் பெறுததுக்காசையை மிகவு முண்டாக்கும். இந்த அராகம் அப்பியாசரூப மென்றும் அறிவு ரூபருமன்றும் இருவகைப்படும். அப்பியாச ரூபமானது ஆன்ம ஞானசம்பக்தியாயிருக்கும். அறிவுளுபமானது புத்தியோடு கூடி கிடயங்களேப் பற்றினதாயிருக்கும். ஆணவதர் மாகா தகளின் பரிபாகத்தலே விடயனைாக்கியம் தோன்றி விடயத்தி யாகம் பண்ணவே அறிவுரூபவராகம்போம். அப்போ த வாசனூப வராகமானது மோட்சத்தலே யிச்சையைச் செய்ய அதனுலே சத்தினிபாத முண்டாகத் தீக்கையினைல் அற வொழியும்.</p>
+<p>சத்ததத்துவத்தால் எழுப்பப்பட்ட நியதிதத்துவமானது அரசனுடைய ஆக்கிணயைக்கொண்டு உலகிலான்மாக்களே எல்ல விட்டுக் கடவாதபடி யர்தவாக்கிணயிலே நிறத்தி நடத்தும் மர்திரி யைப்போல் காலஙியமனத்தைப் பண்ணி ஒருவர்பண்ணின கர்ம பலத்தை வேறுவர் புசியாதபடியும் விஷயசௌர்தரியத் தினைலே அதிகப் பிரவிர்த்திகள் வராதபடியும், பிராப்தமான பாபபலபோ கம் அநிஷ்டமென்ற விடாதபடியும் பரிபக்குவமான கர்மபலத் ைத முன் பின்னுகப் புசிப்பிக்க வொட்டாமலும் ஆன்மாக்கள் செய்தக்கன்மத் தின் வழியன்றி யேறக்குறையப் போகாதப்படியும் அறதியாக நிறத்தும்.</p>
+<p>காலதத்துவமானது சத்திதத்திவத்தா லெழுப்பப்பட்டு நிகழ் காலம், இறந்தகாலம், எதிர்காலமென்ற சொல்லப்பட்டுக் கணம் நொடிமுதலிய காலங்களே யுண்டாக்கிக்கொண்டு ஆன்மாக்கள் தனு காணு திகளே பெடுத்துச் சாதாரண வசாதாரணமாகிய புவனத்து ண்டாகிய போகங்களேப் புசித்தற்குரிய அவதாங்களேக் கூட்டும்.</p>
+<p>யாதொரு காலத்தில் யாதொரு தொழில் செய்து முடிக்கப் படும் அது இறந்தகாலம்.</p>
+<p>யாதாமொருவனுல் யாதாமொரு கன்மர்தொடங்கப் பட்டு அது முடிவின்றி யிருக்கும் அது நிகழ்காலம்.</p>
+<p>யாதொருகாலம் யாதொருவனுல் ஒன்றைச் செய்யவேண்டு மென்ற விரும்பு தல் அது வருகாலம்.</p>
+<p>இனி ஆன்மாவானது காலம், நியதி, கலே, வித்தை, அராகம், இவை ஐந்தும் தனக்குடம்பாகக் கொண்டு இந்திரியங்களுடனே கூடிச் சத்தாதி விடயங்களேப் புசிக்கவருகிற அவதாத்தில் வெற் றிலே, பாக்கு, சுண்ணும்பு கூடினபோது அதிலே சிவப்புகிறம் கோன் றவது போலப் பிருடதத்துவ மென்றொன் ற தோன்றி ஆன் மாவை யாவரித்துப்பரிச் சேதித்தக்கொண்டு விபுவாயிருக்கிறஆன் மாவுக்கும் போக்குவருத்து நிகழ்த்தி விடயத்திலே அழுத்திவிக் கும். சிவதத்துவத்தால் எழுப்பப்பட்ட மாயை மயக்கத்தைச் செய்</p>
+<p>இனி ஆன்மாக்கள் முற் சனனத்திற் செய்த கன்மத்துக் கே தவாயுள்ள சுகதுக்கங்களே யிப்பொழுதுண்டாக்குங் குணங்க ளின் வடிவாய்ப் பிரகிருதி பொருந்தும். குணங்கள் சாத்துவித இராசத தாமதமென மூன்றுப்ப் பின் சாத்துவிதத்திற் சாத்து</p>
+<p>சாத்துவிதத்திலிராசதம், சாத்துவிதத்தில் தாமதம், assin, இராசதக்தில் இராசதம், இராசதத்தில் சாத்துவிதம், இராசதத் தில் காமதம், தாமதத்திற்றுமதம், தாமதத்திலிராசதம், தாமதத் திற் சாக்துவிதமென ஒன்பது வகையாய் விரியும்.</p>
+<p>இவற்றுள் சாத்துவிதம் ஸ்படிகப் பிரகாசமாகவும் ஞானமாகவுமிருக்கும். இரா சுதம் கெம்புபிரகாசமாகவும் தொழிலுமாகவிருக்கும்.</p>
+<p>தாமதம் இந்திரநீலப்பிரகாசமாகவும் மயக்கமாகவுமிருக்கும்.</p>
+<p>சாத்துவிதத் தில் சாத்துவிதமானது துறவும் சாந்தமும் உறதியும்</p>
+<p>தரிவித காணமொத்தலும் பெற்றதுகொண்டே மகிழ்தலும், பேறிழவிலும் சந்தோஷமும் கபடமின்மையும் மோட்சத்தலே மிகுந்த விருப்ப முஞ் செய்யும்.</p>
+<p>சாத்துவிதத்தி லிராசதமானது துறவுஞ் சாந்த முமிடையே நழுவ முத்தியில் முயலச் செய்யும்.</p>
+<p>சாத்துவிதத்தில் தாமதமானது துறவுஞ் சாந்தமும் மோட் சத்திலே முபலுகையின்றி விடயவிருப்பமு முண்டாக்கும்.</p>
+<p>இபாசதத்தி லிபாசதமானது (தன்மத்தில் விருப்புடன் இடை விடாமற் செய்தலும்) இலௌகிக கர்மத்தில் உத்ஸாகமும் குரூரத் துவமும் யான் செய்தேனென்னும் அபிமானமும் செய்யும்.</p>
+<p>இராசதத் தில் சாத்துவிதமான துயாவர்க்குங் கிருபையோடே யறங்களேச் செய்விக்கும்.</p>
+<p>இராசதத்தில் தாமதமானது இவையிற்றை யிகழ்தலும் பாவத் தொழிலேயியற்றலுஞ் செய்யும்.</p>
+<p>தாமதத்திற்றுமதமானது மயக்கமும், இகழ்ச்சியும், பாவமும், உறக்கமும், ஆசையும், பயமும், சோம்பலுஞ் செய்யும்.</p>
+<p>தாமதத்தி விராசதமானது தகாதனசெய்தல், ஈனவிருத்தி, கோள் சொல்லல், தகாதவுணவு, அதிகபோஜனம், கர்வம் முதலிய வைகளேச் செய்யும்.</p>
+<p>தாமதத்தில் சாத்துவிதமானது வேதாகமங்களில் விருத்தமா யிருக்கிற கிருத்தியமான சிற தேவதைகளேப் பிரதிபத்தி பண் ஹ தலேச் செய்யும்.</p>
+<p>இவ்வாறு குணங்கள் எண்ணிறந்து விரிந்து எண்ணிறந்த தொழிலேச் செய்யும்.</p>
+<p>சித்தமான து ஒரு பொருளேத் தூக்கி நினேவுமாத் திரமாய்ச் சிந்திக்கும்.</p>
+<p>புத்தியானது பாலரூபமும வியவசாயரூபமாக இருவகை யாம். பாலரூபபுத்தியானது விஷயங்களேப் பகுத்தறியும். விவசாய ரூப புத்தியானது விஷய நிச்சயத்தைப் பணணும். அவை எண் ணிறந்த விருத்தியாகிய விடயங்களே இந்திரியங்களேக் கொண்டு ஆன்மாக்கொள்ளுமிடத்து அவைகளேப் பலவகையாலும் கொள் ளத்தக்கத்து தள்ளத்தக்கதித அலட்சியம் செய்யத்தக்கத்து வென நிச்சயித்தலச்செய்து ஐம்பதுவிதமான பாவகத்தைச்செய் யும். ஐம்பது விதமான பாவகங்களாவன காணம் பதின்மூன்ற, காரியம் பத்து, இர்திரியபேதம் பதினென்று, ஆங்கார மெட்டு, புத்தி யெட்டு ஆக ஐம்பதுங் கண்டுகொள்க. இவற்றுள் புத்தி பேதமான குணபாகத்தைச் சொல்லுமிடத்து, தருமம் பத்து, ஞானம் எட்டு, வைராக்கியம் ஒன்பது, ஐசுவரியம் எட்டு, அதர்மம் பத்து, அஞ்ஞானம் எட்டு, அவைாக்கியமொன்பது, அன்சுவரி யம் எட்டு ஆகப் புத்திபேதம் எழுபது.</p>
+<p>புத்தியிணம்பது பாவகங்களுக்கும் பிரமாணம்.</p>
+<p>சதாசிவரூப வகவல்.</p>
+<p>தாங்கிய புத்தி தத்துவ மசனிற்</p>
+<p>பாங்கினி லுதித்த பாவக மைம்பதுவே</p>
+<p>காணம் பதிமூன் இருருபது காரியம்</p>
+<p>பாவுற மிர்தியப் பந்தம் பதினென்</p>
+<p>றியலாங் காரம் புத்தியெட் டெட்டே</p>
+<p>பன்னிய காணம் பதின்மூன் ருவன</p>
+<p>மன்னிய செவிமுதல் வாக்கு முதலெனப்</p>
+<p>புனேயுமீ நைக்க புறக்கா ணங்களு</p>
+<p>மனமொடு புத்தி வருமாங் கார</p>
+<p>மெனுமூன் றந்தக் காணமு மிவையே</p>
+<p>காரியம் பத்தே காசினி முதலேக்</p>
+<p>தேறிய சந்த முதலொலி மீருந்</p>
+<p>சீரிய தன்மாத் திரையைக் திவையே</p>
+<p>இந்திய பந்த மீரைந் தொன்றவை</p>
+<p>முந்தனை செலிமுதல் மொழிமுதல் மனமே</p>
+<p>கைதரு மெட்டாங் கார மியம்பிற்</p>
+<p>றைசத வைகா ரிகபூ தாதியென்</p>
+<p>றெய்தாங் கார மிவையொரு மூன்ரெடு</p>
+<p>தமமே மோகந் தனிமிக் மோக</p>
+<p>மமையுறு தாமிச் சொமே யதனு</p>
+<p>டந்த தாமிச் சொமெனு மிந்த</p>
+<p>வைந்தாங் கார பேசுமு மவையே</p>
+<p>புத்தி எட்டே புகழ்தரு மாதரு</p>
+<p>மத்திற மிருநான் கென்றறைக் தனரே.</p>
+<p>எனவரும்.</p>
+<p>இவற்றுள் தருமம் பத்தும் இயமமென்றும் நியமமென்றும் இரண்டுவிதமாம். இயமம் பத்தாவன: கொல்லாமை, சத்தியம், திருடாமை, பிரமச்சரியம், தயை, வஞ்சனேயற்றிருக்கை, பொற மை, அற்பாகாரம், சுசித்துவம் என்பனவாம்.</p>
+<p>நியமம் பத்தாவன: தபசு, சந்தோ.ஷம், தெய்வமுண் டென்கை, தானம், ஈஸ்வாபூஜை, ஞானசாத்தொத்தைக்கேட்டல். வெட்கம், புத்தி, ஜபம், விரதம் என்பனவாம்.</p>
+<p>ஞானம் எட்டாவன: ஆதியாத்மீகம், ஆதிபௌ நிகம், ஆதி தைவிக மெனப்பட்ட தாபத்திரயத்தை அறிந்து நீங்கின விடத்தி லுண்டாம் ஞானம் மூன்று, இஷ்டமா யிருக்கிறவர்களுடைய உபதேசத்திஞலே யுண்டாம் ஞானமொன்று, தானே பூர்வஜன்ம வாசஞரூபமான சாஸ்திரத்தை ஆலோசணே பண்ணுகையினுலே யுண்டாம் ஞானமொன்று, தத்தம்மதப் பிரவிருத்திகளாயிருக்கிற குரூபதேசத்திலை யுண்டாம் ஞானமொன்ற, குருமுகமாகச் சாத்திரம் அப்பியசித்தலிஞலேயுண்டாம் ஞானமொன்று, தான ஜப தீர்த்த யாத்திரா தேவதாபக்தியாதி சத்கருமங்களினுலே சித்தசுத்தித் துவாரா உண்டாம் ஞானம் ஒன்று என்பனவாம.</p>
+<p>வைாக்கியம் ஒன்பதாவன: ஜனனவைராக்கியம், தேகவை ாக்கியம், ஐஸ்வரிய வைராக்கியம், பிரபஞ்சவைராக்கியம், தாவிய வைராக்கியம், சங்கவைராக்கியம், ஸ் திரீவைராக்கியம், புசிப்புவை ாக்கியம், பொதிக்கிரக வைராக்கியம் என ஏதுவகையால் ஒன்பது வகைப்படும். இவற்றேடு நிரேது கவை பாக்கியமென் பதைக் கூட்டிப் பத்தென்றுங் கூறுவர்.</p>
+<p>ஜன்னவைாக்கியம் வியாதிபீடையாலே வரும்.</p>
+<p>தேகவைாக்கியம் தன்னுடைய தேக தோஷத்தைக் கண்டு வரும்.</p>
+<p>ஐஸ்வரிய வைராக்கியம் சகல ஐஸ்வரியங்களேயும் குறைவற அனுபவித்து இனிபோதுமென் றுவரும்.</p>
+<p>பிரபஞ்சவைராக்கியம் ஆதி ஆத்மிகம், ஆதிதைவிகம் ஆதிபெள திகங்களாகிய தாபத்தியங்களினுலே வரும்.</p>
+<p>தாவியவைாக்கியம் பொருளேத் தேடுகிற தினையும், இரட்சிக் கிறதினும், இழக்கிறதினும், கள்ளர் முதலியோர் அபகரித் துப்போகிறதினும் உண்டாகும் துக்கத்தினுல் வரும்.</p>
+<p>சங்கவைராக்கியம், மரதா, பிதா, மனேவி, புத்தான், மித்தி ான், சுற்றம் முதலியவர்களேப் பிரிர்த திரைலே வரும்.</p>
+<p>ஸ் திரீவை ாக்கியம் காமுகன் தான் மோகித்த ஸ் திரீயின் குணத்தலயாவது தேகத்திலேயாவது வைராக்கிய ஏதுவான ஒரு தோஷத்தைக் காண்டலினுல் வரும்.</p>
+<p>புசிப்பு வைராக்கியம் அன்னபானுதிகள் ஒருபொழுதில்லா திருக்கினும் தேகம் நில்லாது, எத்தீனநாள் எத்தண வகையிலே புசித்தாலும் திருப்தியை அடையாது எனவரும்.</p>
+<p>பி திக்காக வை ாக்கியம் ஒரு இடத் தக்குப்போய்த் தள்ளுண் ட் தனல் வரும்.</p>
+<p>நிரேதுக வைராக்கியம் முற்கூறியயாதொரு ஏதுவுமில்லாமல் பூர்வஜன்ம சிவபுண்ணியத்திறைலே தேகா தியான சர்வவஸ் துக்களி அம் வரும்வைராக்கிய மாகும். இதுவே உத்தமம் மற்றவை மத்தி LOLDT (JLD.</p>
+<p>ஐசுவரியம் எட்டாவன: அணிமா, மகிமா, லகிமா, கிரிமா, சுசத்துவம், வசித்துலம், பொட்தி, பொகாமியம் என்பனவாம். இவற்றுள் அணிமா வாவது பாமா ணுவிலும் சூக்குமமான தேகத் தையுடைத்தாயிருக்கை.</p>
+<p>லகிமாவாவது சிக்கிரவேகியாய்ச் சேற்றிலும் சலத்திலும் அடி அமிழ்ந்தாமற் செல்லுக்கேகத்தை யுடைத்தாயிருக்கை.</p>
+<p>மகிமாவாவது தேகேந்திரியாதிகளினலே வியாபியாய் பிரம லோக பரியர்தமுமாம் தேகத்தை யுடைத்தாயிருக்கை.</p>
+<p>இவைமூன் றம் தேகசித் தயான ஐஸ்வரியங்கள்.</p>
+<p>கிரிமாவாவது பர்வதத்திலும் பாரமாய் மகா வாயுவினுலும் அசைக்கப் போகாமலிருக்கை.</p>
+<p>பிராப் தியாவது மனசிஞலே நிணத்த பதார்த்தங்க ளெல்லாம் முன்னே வந்திருக்கை.</p>
+<p>பிராகாமியமாவது திவ்விய ரூபமான ஸ்ரீதிரீகள் அரேகரை மனச்சங்கற்பக் தினு லுண்டாக்கி யெல்லாருடனும் ஏககாலத் திலே அப்படிப்பட்ட ரூபங்களேக் கொண்டு கூடி யிருக்கை.</p>
+<p>ஈசத்துவமாவது பிரமாதிகளான சர்வரிடத்திலும் தன்னு டைய ஆக்கிணயைச் செலுத்துகை.</p>
+<p>வசித்துவமாவது சர்வஜனங்களேயும், பிரகிறதியையும் வசீக ரணம் பண்ணிக்கொண்டு சிருஷ்டியும் பண்ணுகை.</p>
+<p>இவை ஐந்தும் அந்தக்காண சித்தியாகிய ஐசுவரியங்கள்.</p>
+<p>இவ்வைசுவரியங்கள் பூலோசுத்துக்கு மேலாகப் பிசாசலோக முதற்கொண்டு மேன்மேலும் இரட்டிப்பாய் அறுபத்து நாலுகுண மாய்.</p>
+<p>அவையாவன: - பிசாசலோக வாசுகளான ருத்தா பிசாச கணங்களுக்குப் பிருதிவி தத்துவத்துள்ளிருக்கும் புவனங்களே வியாபித்த அணிமாதி எட்டு குணங்களுண்டு.</p>
+<p>மனுஷ்யரிலே சிவபூஜாதாரதம்மியத்திரைலே ருத்திர பிசாச கணபதத்தை யடைந்தபேர்களுக்கு மிவ்வாறேயுண்டு.</p>
+<p>ரக்ஷோலோக வாசிகளுக்குப் பிருதிவி அப்பு வாகிய இரண்டு தத்தவ புவனங்களேயும் வியாபித்த இருமடங்கான ஐசுவரிய முண்டு.</p>
+<p>யக்ஷலோகவாசிகளுக்குப் பிருதவி அப்பு தேயுவெனு மூன்ற தத்துவங்களுடைய புவனங்களேயும் வியாபித்த மும்மடங்கான ஐசுவரிய முண்டு.</p>
+<p>கந்தர்வலோக வாசிகளுக்குப் பிருதிவி அப்பு தேயு வாயு வாகிய நாலுதத்துவ புவனங்களேயும் வியாபித்த நான்குமடங்கான. ஐசுவரிய முண்டு.</p>
+<p>இந்தாலோக வாசிகளுக்குப் பஞ்சபூதமான தத்துவ புவனங் களே வியாபித்த பஞ்சகுணமான ஐசுவரியமுண்டு.</p>
+<p>சோமலோக வாசிகளுக்கு முன் சொன்ன பஞ்சபூதங்களு டன் மனஸ்தத்துவ முள்ளிட்ட தத்துவ புவனங்களே வியாபித்த ஆற குணமான ஐசுவரியமுண்டு.</p>
+<p>பிராஜாபத்ய லோகவாசிகளுக்கு அவற்றுடன் அகங்காரத் தையுங் கூட்டி யேழுதத்துவபுவனங்களேயும் வியாபித்த ஏழுமடங் கான ஐசுவரியமுண்டு.</p>
+<p>பிரமலோகவாசிகளுக்கு அவற்றுடன் புத்திதத்துவத்தையுங் கூட்டி எட்டு தத்துவபுவனங்களேயும் வியாபித்த எண்மடங்கான ஐசுவரியமுண்டு.</p>
+<p>இப்படியே மனிதரிலும் சிவபூஜாதாரதம்பியத்தால் அந்தந்த லோகத்தை யடைந்தபேர்களுக்கும் இவ்வாறே ஐசுவரிய சித்திக ளுண்டாம்.</p>
+<p>இனி அதர்மம் பத்தாவன:-நிஷித்த இம்சை, பாஸ் திரி வியா பாரம், அசத்தியஞ் சொல்லுகை, குருபத்தினி கமனம், தனக்கு அபகாரஞ்செய்தவனுக்குத் தானும் திரும்பப் பிரதியபகாரம் செய் கை, கோபம், நித்தியகருமா தலோபம், அசுசி, அசர்தோஷம், வக்ரதை அதாவது கோணல் என்பனவாம்.</p>
+<p>இவ்வித அதர்மங்களே யெண்ணினவன் ஈஸ்வாரஞ்ஞையாலே அஞ்ஞானத்திலே பாவிர்த்திப்பன். அந்த அஞ்ஞானம் அஞ்சு விதமாம்: அவையாவன தமசு (இருட்டு) மோஹம், மஹாமோஹம், தாமிச்சிரம் (அந்தகாரம்), அந்ததாமிச்சிரம் (காடாந்தகாரம்) எள் பவையாம்.</p>
+<p>இதிலே தமசாவது அநாத்துமாவாகிற தேகாதிகளே ஆன்மா வென்ற புத்திபண்ணுகை. அதுதான் பத்துவகைப்படும் எங்கன மெனின்:---</p>
+<p>1. நாலுபூதசம்யோகமே ஆன்மாவென்று கூறுகிறதொன்று.</p>
+<p>2. அவற்றுடன் ஆகாசமுங்கூட்டி ஐந்து பூதங்களும் ஆன்மா</p>
+<p>வென்கிறதொன்று.</p>
+<p>3. ஞானேந்திரியங்களே ஆன்மாவென்கிறதொன்று.</p>
+<p>4, பஞ்சதன்மாத்திரையே ஆன்மாவென்கிறதொன்று.</p>
+<p>5. மனமே ஆன்மா வென்கிறதொன்று.</p>
+<p>6. அசுங்காசமே ஆன்மா வென்கிறதொன்று.</p>
+<p>7. புத்தியே ஆன்மாவென்கிறதொன்று.</p>
+<p>8. குணதத்துவமே ஆன்மாவென்கிறதொன்று.</p>
+<p>9. அவ்வியத்ததோபாகமாகிய சித்தமே ஆன்மாவென்கிற</p>
+<p>தொன்று.</p>
+<p>10. புருஷதத்துவ'மே ஆன்மாவென்கிறதொன்று.</p>
+<p>மோஹ மெட்டுவிதமாயிருக்கும். அணிமா தி சித்தியே</p>
+<p>பரப் பிரபோசன மென்கிறது எட்டினுலும் எட்டுவித மென்று சொல் லப்பட்டது.</p>
+<p>மஹாமோஹமாவது சத்தாதி ஐந்து விஷயங்களும் அதிமானு ஷ்ப கிருத்தியமாக தூரசாவணு திகளுண்டாய் அஞ்சுசித்தியிலும் தேவலோசு பரியந்தம் சப்தாதிகளே கிரகிக்கையினுலும் இவ்வாறு பூலோகத்தலே தூரசிரவணுதி சித்திலீர்தம் இர்தபத்துமே பர மப் பிரயோசன மென்கை.</p>
+<p>தாமிச்சிபமாவது திவ்யாதிவ்ய பேதமாகிய சப்தாதி தச சித் தியின் பொருட்டும் அணிமாதி அஷ்ட சித்தியின் பொருட்டும் பண்ணும் சாதனம் குறைவுவந்த காலத்திலும் சித்தியாய் இவை களுக்கு நாசம்வந்த காலத்திலும் இந்தப்பதினெட்டிலும் வரும்தா பமாகும்,</p>
+<p>அந்ததாமிச்சிரமாவது திவ்யாதிவ்ய பேதத்திலே சப்தா திகள் பத்தம் அணிமாதி சித்திகளெட்டும் பெற்று அதலே அத்தியர்த மனப்பற்றுவைத்தல்.</p>
+<p>ஆக அஞ்ஞானபேதம் அறுபத்தாள லு.</p>
+<p>அவைராக்கிய மாவது வைராக்கிய குணங்களின் எதிர்மறை யான துக்கமாதி நூற குணத்தையு முடையதாய் நிர்திக்கப்பட் டப் பொருள்களிலும் நிர்தைவாராமல் இச்சையைப் பண்ணுவிக் . கும்.</p>
+<p>அகைசுவரியமாவது ஐசுவரியகுணங்களின் எதிர்மறையான எட்டுக்குணங்களேயுமூடையதாய் நூற்றெழுபத்தாற பேதமுமாம். இந்த பாவங்கள் சம்சாரியான வாத்மாவிற்குச் சாம்சித்தகங்கள் வைனயிகங்கள் பிராகிருதங்கள் என மூன்று விதமாயிருக்கும். சிறந்தகோயில் குளமுதலானவை செய்வித்த தருமவாசணயால் நின்மலமான சுத்த முள்ளவர்கட்குத் தேக நீங்கின பின்பும் முன் போலவே பிரகாசிக்கும் குணம்சாம்சித்திக மெனப்படும்.</p>
+<p>லோகத்தார் புத்தியாலும் குருமுகத்தாலும் சாஸ் திரத்தா லும் பிரகாசிக்குங்குணம் வைரயிகமெனப்படும். அதுமனேவாக்குக் காயங்களின் வியாபாரங்களால் வருவது. ஸ்வப்னமுதலான வற் றைப்போல் தேகமிருக்கும் போது மாத்திரம் தோற்றிக்கொண்டு அப்பால் தோற்றுமல் இருக்குங் குணம் பொகிருத மெனப்படும்.</p>
+<p>வைநயிகப் பிராகிருத தருமா திகுணங்களால் வரும் பயன்க ளாவன தருமத்தால் ஸ்வர்க்கமும் ஞானத்தால் முத்தியும் வைராக் யத்தாற் பிரகிருதலயமும் ஐஸ்வரியத்தால் தடையில்லாமையும் அதருமத்தால் திரியக்கு முதலான யோனிப்பிராப்தியும் அஞ்ஞா னத்தால் நாகமும் அவைராக்கியத்தால் பந்தமும் அநைசுவரியத் தால் தடையுமுண்டாகின்றன.</p>
+<p>சாம்சித்தகதருமாதி குணங்களால் வரும்பயன்களாவன:--- தருமத்தால் அவ்விலய ஞானயோகமும் வைராக்கியத்தால் போக த்தி விச்சையில்லாமையும் ஐஸ்வரியத்தால் விக்னங்களின் நீக்கமும் அதருமத்தால் போகத்திலிச்சையும் அஞ்ஞானத்தால் தாழ்வும் அவைாக்கியத்தால் தேகப்பாப்தியும் அரைசுவரியத்தால் விக் நழுமண்டாக்ன்றன.</p>
+<p>அகங்காரமான து சரீரத்திலுள்ள வாயுக்களே இயக்குவது டன் யானென தென்னும் மமதையுண்டாக்கும்.</p>
+<p>மனது, இந்திரியங்கள் விடயங்களேப் புசிக்குமிடத்து அதற்கு முர்திச் செல்லுமிச்சையே தனக்கு வடிவாய்த் தனக்கு வேண்டி யதலே சதாகாலமுஞ் சங்கற்பித்துக்கொண்டு ஆமோ அல்லவோ வென்கிற சர்தேகத்தைத் தோற்றுவிக்கும். இது இருதயத்தையே தனக்கு இருப்பிடமாகக் கொண்டு வாயுவைப்போல் சதா அசைந் துகொண்டிருக்கும். இது சலமெனவும் அசலமெனவு மிருவிதமாம். சலமாவது உள்ளே நின்று சங்கற்ப விகற்பங்களேப் பண்ணும். அசலமாவது புறம்பே யிந்திரியங்களின் வழியாய்ப் புறப்பட்டு கின்று பொருளுடன் இந்திரியங்களேச் சம்பந்தம் பண்ணிநிற்கும்.</p>
+<p>ஆன்மா விர்திரியங்களுடன் கூடி நிற்பினும் மன தொரு விட யத்திலே பொருந்தாத காலத்து இந்திரியங்கள் அவ்விடயத்தைக் காசுக்க மாட்டாவாகையால் இர்திரியங்களுக்கு மனமே பொதானம். ஆகையால் சிவஞானபோதம் 8-சூத்திரத்து 3-4-ம்அதிகாணங்க ளிற் கூறியவண்ணம் இந்திரியங்களே ஆன்மா பற்றுவதே தன்னே யுக்தலேவணியும் அறியாமைக்குக் காரணமென்றம், இக்திரியங்க ளின் பற்றறதி யுற்றுல் தன்பேய் தலேவலோயும் அறியுமென்றம் கூறுகற சிறந்த சாதனங்களப் பழகவேண்டின் மனத்தை இந்தி யங்களுடன் கூடாமலும் அசையாமலும் செய்யவேண்டிய தவசி யம். அங்ஙனஞ் செய்வதற்குரிய வழிகள் பலவுள அவற்றுட்சிறர் ததொன்றை குருமுகமாய் அறிந்து பழகல்வேண்டும்.</p>
+<p>சுரோத் திரம் கா தக்குட்பட்ட ஆகாயமிடமாக நின் ற சத்தத் தைக் கேட்டறியும்.</p>
+<p>துவக்கு சரீரத்தோலின் சூக்குமபூத வாயு விடமாக நின்று குளிர்வெப்பம் கடினம் மிருதுக்களே கிரகித்தறியும்.</p>
+<p>சட்சு நேத்திர கோளகையில் சூக்குமபூத தேயுவினிடமாக நின்ற ரூபமுள்ள பதார்த்தங்களேப்போய்க் கொகித்தறியும்.</p>
+<p>சிங்ஙுவை நாவில் சூக்குமபூத அப்புவினிடமாக நின்ற தன் வேப் பொருந்தின மது தாதி அறுவகை யுருசிகளேயுங் கிரகித்தறி யும்.</p>
+<p>ஆக்கிராணம் மூக்கில் சூக்குமபூத பிருதிவியை ஆச்ரயித்து நின்று வாயுவசத் திலை வந்தடைந்த சுகந்த தூர்க்கந்தங்களேக் கி கத்தறியும்.</p>
+<p>இங்ஙனம் ஞானேந்திரியங்கள் தத்தம் விடயங்களே யறிவ தைப்பட வாயிலாகப் பின்னர் விளக்குவாம்.</p>
+<p>வாக்கு என்பது வாய். இது வசனிக்கும், பாதம் கமனஞ் (சஞ் சார) செய்யும், பாணிஎன்பது கை; இது இடுதல் ஏற்றலேச் செய் யும், பாயருவென்பது குதமார்க்கம்; இது மல விசர்க்கம் பண் ணும்; உபத்தம் என்பத ஆண்குறி பெண்குறிகள். இது ஆனந்த த்தை யுண்டுபண்ணும்.</p>
+<p>ஆகாயமானது சர்வமுக் தன்னிடத்திலே வக்து பொருக்து கைக்கு இடங்கொடுத்த வெளியாய் நிற்கும்.</p>
+<p>வாயுவானது எல்லாவற்றையு மியக்குளித்துக் கூட்டும்.</p>
+<p>தேயுவானது உஷ்ணத்தை யுண்டாக்கித் தன்னே யடைந்த வற்றைச் சுட்டு ஒன்றபடுத்தும்.</p>
+<p>அப்புவானது தன்றேடு கூடினவையிற்றைக் குளிர்வித்து கைய்ச்சியாக்கும்.</p>
+<p>பிருதிவியானது கடினமாயெல்லா வற்றையுக் காங்கும்,</p>
+<p>மேலும் இர்தப்பஞ்ச பூதங்களும் காரணதத்துவ மென்றும் காரிய தத்துவமென்ற மிருவகைப்படும். காரணதத்துவமாவது வியாபகமாய் ஆத்மாவினுடைய அறிவிலே கட்டுப்பட்டிருப்பது. காரியதத்துவமாவது அண்டத்திலும் பிண்டத்திலும் சீவனத்தி லுமாக மூன் அவகையாயிருக்கும்.</p>
+<p>இவற்றுள் பிருதிவியானது அண்டத்தில் பஞ்சலோகமும் நவாத் திரைமும் கண்டிப்பான கேஷத் தொழுதலாகிய செல்வமாகவி ருக்கும்; பிண்டத்தில் தோல் எலும்பு நரம்பு தசை மயிராகவும், 72,000-நாடிகளாகவு மிருக்கும்; சீவனத்தில் ஆக்கிராணம் உபத் தங்களுக் கிடங்கொடுத் திருக்கும். ஆகக்காரியம் 3-க்கும் உரத்துத் தரிக்கிற குணமுண்டு.</p>
+<p>அப்புவானது ஆண்டத்தில் நெகிழ்ந்தகுணமாய் ரசபதார்த் தங்களாயிருக்கும்; பிண்டத்தில் நீர் உதிரம் மூளே மச்சை சுக்கில மாகவிருக்கும்; சீவனத்தில் சிங்குவை பாயுருவுக் கடங்கொடுத் திருக்கும். ஆகக்காரியம் 3–க்கும் குளிர்க்து பதஞ் செய்கிறகுண முண்டு.</p>
+<p>தேயுவானது அண்டத்தில் சோமசூரியாக்கினிப் பிரகாசமாக வும் ரூபவர்ணங்களாகவு மிருக்கும்; பிண்டத்தில் ஆகாரம் நித்தி ரை பயம் மைதனம் சோம்பாகவும் தச அக்கினியாகவு மிருக்கும். சீவனத்தில் சட்சுவுக்கும் பாணிக்கும் இடங்கொடுத்திருக்கும். ஆகக் காரியம் 3-க்கும் சுட்டொன்று விக்கிற குணமுண்டு.</p>
+<p>வாயுவானது அண்டத்தில் பிரசண்டவாயு 5- சூராவளி, வாடை, தென்றல், கோடை, கொண்டலாகவுஞ் சலிக்கும்; பிண் டத்தில் ஒடல், நடத்தல், இருத்தல், கிடத்தல், தத்தல் 5-ம் பிரா ணதி தசலாயுவுமாக எழுபத்தோயிரம் நாடிகளிலுஞ் சலிக்கும்; சிவனத்தில் தொக்கு பாதத்துக்கு இடங்கொடுத்திருக்கும். ஆகக் காரியம் 3–க்கும் சலித்துத் தொட்டுகிற குணமுண்டு.</p>
+<p>ஆகாயமான து அண்டத்தில் இடி.முதலாகிய சத்தங்களாயிரு க்கும்; பிண்டத்தில் குரோத லோப மோக மத மாற்சரியம் 5, ஏட ணே, மூன்றுகவிருக்கும்; சிவனத்தில் சோத்திரத்துக்கும் வாக்குக் கும் இடங்கொடுத்திருக்கும். ஆகக்காரியம் 3-க்கும் நிரந்தாமா யிடங்கொடுத்திருக்கிற குணமுண்டு.</p>
+<p>அகக்கருவி 36-ன் தொழிலாகும். இனிப்புறக் கருவிகளின் தொழில் கூறப்படும்.</p>
+<p>பிராணவாயு இடைபிங்கலே சுழுமூனேகளேப் பொருந்திஇடை பிங்கலே வழியாய்ச் சுழிமுனவை யொட்டி உச்சுவாச நிச்சுவாச ங்களேச் செய்யும். அதற் சுழுமூன வழங்காது. உச்சுவாசமாவது வாயுவை நாகித்துளே வழியாய் உள்ளே யிழுத்தல், நிச்சுவாசமா வது அங்ஙனம் உள்ளே இழுத்தவாயுவை வெளியேவிடல், பா ணவாயுவான து மூலா தாரத்தினுள்ளிருக்கும் மேனேக்கிய திரிகோ ணத்தில் கீழின்மூலேகளிரண்டினும் இடக்கோணத்திலே இடை பென்னும் நாடியும் வலக்கோணத்திலே பிங்கலே யென்னும் நாடியும் தோன்றி மேல்நோக்கும். அக்கோணத் துள்ளுக்கு கீழேஇருகோ ணத்துக்குள்ளே வலப்புறததே. ஹ0 என்றும் இடப்புறத்தே ஸ0 என்றம் அசுபாமர்தாம் நிற்கும். அதற்குள்ளாக சுழுமுனே நாடி திரிகோணத்துக் கீழ்க் கொடியைப் பற்றி ஒங்காரம்போல வலமே வளேந்து கீழே சென்று மடித்து ஒங்காரத்தின் நடுவே பிளந்து புறப்பட்டுத் திரிகோணத்திற் றலேயாலே நேரேயோட, அந்தச்சுழு முனேயை யிச்சித்த இடைகலே பிங்கலே யிரண்டும் மாறிமாறிச் சுற் றிக் கோணத்தலே யளவிலே யொருவளேவும் நாபியளவிலே யொரு வளேவும் இதயத்தளவிலே பொருவளேவும், பிடரியளவிலே பொரு வளேவும் நெற்றியளவிலே யொருவளேவுமாக வளேந்து மேற் சுழு முனேயை விட்டு விழுந்து நாசிழுணயிலே தங்கும். அந்தவளேவுக ளுக்குப் பஞ்சக்கிரந்தி பென்று பெயராம். நடுவே நேர்போன சுழுமுனே வீணத்தண்டு தொடங்கி பெலும்பூடே போய்க்</p>
+<p>கபாலத்தை முட்டி நிற்கும். அதற்குள்ளே குழலு க்குள்ளே குழல் சொருகினுற்போ லச் சுத்தா நாடியும் அதனுள் வச்சிர நாடியும் நிற்கும். இந்தச் சுழுபுன நடுவில் கிரந்தியிலே மேனேக்கியுங் கீழ் நோக்கியும் முடிந்தவுறிபோல எழுபத்தோயிரம் நாடிகளும் பேதித் தோடும். பிராணவாயு முற்கூறிய ஒங் காரத்தினடியாய்க் கோணக்கீழ்விளி ம்பிலே தோன்றி நேரே சுழுமுன்யி லோடு மளவிற் சுழுமுனத் துள்யுள்</p>
+<p>21—படம். ளே வச்சிராடி செறிந்து அதனுட்</p>
+<p>விணத்தன்டி னூடே மின் பொரு மயிர்த் திணயளவுபோ</p>
+<p>செல்லும் சுழுமுனு நாடி கும். அதனே நிணர் துன்னி அர்த</p>
+<p>யின் ஒரு துண்டு. துவாாத்தை யடைத்தபடியாலே சுழுமூணயிலோடாது ஒருகாலி டையாலும் ஒரு காற்பிங்கலேயாலும் ஒடிக் கணுக்களிலே யிடறி வாயுச்சிதறி மேலேபோய்க் கபாலத்தைச் சுற்றி நாசியாலே புறப் படும். இங்ஙனம் இயங்கும்போது நாசியினிரண்டு துவாரத்தானும் ஒரோர் பாரிசத்து ஐந்து நாழிகையாகக் கொண்டு ஒருமாத்திரை யில் நூற்றப் பன்னிரண்டரைச் சுவாசமாய் ஒருசுவாசத்திலே பன் னிாண்டங்குலம் வாயுப்பிறப்பட்டு வெளியில் நாலங்குலங் சுழிந்து எட்டங்குலம் உள்ளடங்கும், மாத்திரையாவது இரண்டரை நாழி கையை எட்டுக் கூறிட்டதில் ஒரு கூறென்றறிக. எட்டங்குலம் உள்ளடங்கிய பிராணவாயு மீட்டும் வெளிவரும்போ து நாலங்குலம் உள்ளே விளந்ததில் சேர்த்துக் கொண்டு பன்னிரண்டங்குலம் வெளிவரும். பொணவாயு உள்ளே விளேவ தெப்படியேனில் பிரா ணிகள் அயின்ற வுணவின் சாரம் இரத்தமாய் மாறிப் பின் அது சுக்கிலமாய்ப் பின் அது பிராணவாயுவாய் மாறுமெனவறிக. பிராண வாயு தன தியக்கத்தில் வெளியில் ஒவ்வொரு சுவாசத்திற்கும் நால ங்குலமாகக் கழிவதை ஒருகாரணமாகக் கொண்டும் ஆயுள் குறைவ தாகும். ஆகையாற்றுன் யோகிகள் நாலங்குலத்தையும் கழியாமல் கட்டவேண்டு மென்றும் சுக்கிலநாசங் கூடாதென்றும் அவற்றைக் கட்டப் பலவகையான முயற்சி செய்கிறூர்கள். அம்முயற்சி கைகூ டியசிலரும் நீடித்திருக்கிறாக ளென்பது அனுபவசித்தமே; ஆனுல் இதையே முடிந்தமுடிவாகக்கொண்டு முயற்சிப்பது நீர்க்குமிழிக்கு இருப்புப்பூண் கட்டுவதாகும். என்னே? தோன்றியது</p>
+<p>ஒருகாலம் மறையுமென்பது சிக்தார்தமன்றே! பாஞ்சபொதிக காரியங்களா கிய தனுவாதிகள் தங்காரணமான பாஞ்ச பௌதிகங்க ளொடுங் கும்போது கில்லாதொழிவதால் ஞானிகள் இதனே உவர்த்தார்க வைறிக. இனி முற்கூறிய பிராணவாயு, சடமாயிருக்கவும் உள் ளும் வெளியுமாகப் போக்குவாத்துச் செய்வ தெப்படியெனில், அருள் சத்தியினுற் செலுத்தப்பட்டக் கிரியா சத்தி மூலா தாரத்தின் முக்கோணத்தின் கீழ்க்கோணங்க ளிரண்டினுள்ளும் வலமிடமாக விருக்கும் அசபாமக்தாத்தை ஒருகால் ஹ0 என்றம் ஒருகால் ஸ0 என்றும் அசைத்தலிஞலே இயர்தாத் துருத்திப்போல் உள்ளும் வெளியுமாக வாங்கி விடுகிறதெனவறிக. இதனே யூகித்துணர்க.</p>
+<p>சுழு முரை நாடி இங்ஙனம் அமைந்திருப்பதற்குப் பிரமாணம் பாசாத அகவல்.</p>
+<p>போற்றிய தலேமை நாற்சதாத்துள்</p>
+<p>ஒங்காரஞ்சோ ரீங்காரத்து</p>
+<p>மூலேயிாண்டிலுஞ் சாலத்தோன்றி</p>
+<p>யிடைபிங்கலேக ளிடம்வலம் நிற்கு</p>
+<p>மேலே மூலே மூலமாகச்</p>
+<p>சுழுமூனதத்தாம் வழுவில்வச்சிர</p>
+<p>மொன்றக்கொன்ற சென்றுள்ளாகி</p>
+<p>யுரைசெய்கோணத் தொருதலேசொருகி</p>
+<p>இருத‰திரண்ட வொருவேய்போலக்</p>
+<p>கோண றநிற்கும் வீணு தண்டி</p>
+<p>னாடேயுடி நாடி முன்றும்</p>
+<p>பிரமாந்தா முருவிநிற்கு</p>
+<p>மிடைபிங்கலேக ணடுவுதண்டுடனே</p>
+<p>தொடர்வறப்பின்னி யடைவாதார</p>
+<p>மாறினுங்கூடி வேறவேருகிப்</p>
+<p>புருவமத்திம மருவிநாசிக்</p>
+<p>கிடமும்வலமு மிடமென நிற்கும்.</p>
+<p>என வரும்.</p>
+<p>மூலாதாரமானது சரீரத்தின் மையத்தானம். அதாவது சரீ ரத்தின் அளவு அவரவர்கையால் தொண்ணுச்ருறு அங்குலமா கும்; அதில் மேலே நாற்பத்தேழரை யங்குலமும் கீழே நாற்பத் தேழரை யங்குலமும் விட்டு நடுநின்ற ஒரங்குல மாகும். இதனே,</p>
+<p>துய்யவுடம் பாவன தொண்ணுற்று றங்குலியா</p>
+<p>மெய்யெழுத்த நின்றியங்கு மெல்லத்தான் --- வையத்</p>
+<p>திருபாலு நாற்பத் தெழுபாதி நீக்கிக்</p>
+<p>கருவாகு மாதாரங் காண்.</p>
+<p>என்ற வெண்பாவும் வலியுறுத்துகிறது.</p>
+<p>இனி அபானவாயு கீழ்நோக்கிக் குருநாடியைப் பொருந்தி மலசலங்களேக் கழிப்பிக்கும்.</p>
+<p>வியானவாயு காந்தாரியென்னும் நாடியைப் பொருந்திவாக்கை (வாயை) அசைவித்து அயின்ற வுணவின் சாரத்தைச் சரீரமெங் குங் கலப்பிக்கும்.</p>
+<p>உதானவாயு கண்டத்தில் அத்திநாடியைப் பொருந்தி பிராண வாயுவைத் தகைந்து விக்கல் மிடறவிம்மல்களேச் செய்விக்கும்.</p>
+<p>சமானவாயு சங்கினி நாடியைப் பொருந்தி இதய முதற் கல ந்த உடலே ஒப்புப்பண்ணும்.</p>
+<p>நாகவாயு அலம்புடை யென்னும் நாடியைப் பொருந்தி கண் ணுக்கும் நாசிக்கும் நடுவே பிராணவாயுவைக் குறுக்கிட்டுத் தும்ம லச் செய்யும்.</p>
+<p>கூர்மவாயு பூடா என்னும் நாடி (புருடநாடி) பைப்பொருந்தி கைகளேயும் அண்ணமணறையும் பற்றிச் சோம்பு கொட்டாவிகளே யுண்டாக்கும்.</p>
+<p>கிருகாவாயு சிங்ஙுவை யென்னும் நாடியைப் பொருந்தி கண்</p>
+<p>கண்ணே விழிப்பித்தும் இமைப்பித்தும் ணிமையைப் பற்றிக் நிற்கும்.</p>
+<p>தேவதத்தவாயு சங்கினி நாடியைப் பொருந்தி முகத்தைமலர் வித்து நகைப்பிக்கும்.</p>
+<p>தனஞ்சயவாயு, இவ்வாயுக்க ளியக்கமறு தலிடறுதல் செய்த போது துவக்கைப் பொருந்தி காந்தி (முடிச்சு) முதலியனவும் விக்கமுமாய் உடல் சவமானுல் உடல்முழுமையையும் விங்கவும் விரியவுஞ் செய்யும்.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0110.jpg" alt="Page 110 of the scan: a picture, a plate or a page with little text." loading="lazy" width="853" height="1429">
+<figcaption><strong>Scan page 110.</strong> Page 110 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0112.jpg" alt="Page 112 of the scan: a picture, a plate or a page with little text." loading="lazy" width="853" height="1429">
+<figcaption><strong>Scan page 112.</strong> Page 112 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0117.jpg" alt="Page 117 of the scan: a picture, a plate or a page with little text." loading="lazy" width="853" height="1429">
+<figcaption><strong>Scan page 117.</strong> Page 117 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0118.jpg" alt="Page 118 of the scan: a picture, a plate or a page with little text." loading="lazy" width="853" height="1429">
+<figcaption><strong>Scan page 118.</strong> Page 118 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 109–137 of the <a href="https://archive.org/details/gc-sh1-0445">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p117-1">
+<p>தத்புரு ஷ,கவச,</p>
+<p>1000&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-2">
+<p>Julion Lau</p>
+<p>lalla, Buntala</p>
+<p>[Skt.] </p>
+<p>an as m</p>
+<p>[Skt.] Bality B. &amp; [Skt.] 200</p>
+<p>தேவ</p>
+<p>வாம</p>
+<p>11/05/25/20/10/2011</p>
+<p>சத்பொஜாத</p>
+<p>இருதய</p>
+<p>மந்திராத்துவா. Solden &amp; Co., Printers, Madras, S.E&#160;<a class="footnote-backref" href="#fnref:p117-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-1">
+<p>இதயதாமரை [Skt.]&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-2">
+<p>. கிழங்கு . பீர்திவி&#160;<a class="footnote-backref" href="#fnref:p119-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-3">
+<p>கொடி அப்புருதல் சாலமீருக 29&#160;<a class="footnote-backref" href="#fnref:p119-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-4">
+<p>· coi · cos conus&#160;<a class="footnote-backref" href="#fnref:p119-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-5">
+<p>· முழுவிதழ் · 8 · சுத்தவித்தை&#160;<a class="footnote-backref" href="#fnref:p119-5" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-6">
+<p>- Cassio - 64 - A. + + + 10&#160;<a class="footnote-backref" href="#fnref:p119-6" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-7">
+<p>காணிகை சாதாக்கியம்&#160;<a class="footnote-backref" href="#fnref:p119-7" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-8">
+<p>. விதை . 51 . ஐம்பத்தோசக்காம்.&#160;<a class="footnote-backref" href="#fnref:p119-8" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-9">
+<p>இதழ்முன் கரியமன்டலம்&#160;<a class="footnote-backref" href="#fnref:p119-9" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-10">
+<p>கேசரமுனே சந்திரமண்டலம்&#160;<a class="footnote-backref" href="#fnref:p119-10" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-11">
+<p>. காணிகைமுனே . அக்கனிமண்டலம்&#160;<a class="footnote-backref" href="#fnref:p119-11" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-12">
+<p>. முன் . 191 . காலாத்கினிமுதல்புவனேசவீ</p>
+<p>ருக புவனம் . 191&#160;<a class="footnote-backref" href="#fnref:p119-12" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-13">
+<p>- நவத்துவாரம் 123&#160;<a class="footnote-backref" href="#fnref:p119-13" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-14">
+<p>படல். இதயதாமனா of the&#160;<a class="footnote-backref" href="#fnref:p119-14" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-7.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. நடபாச இயல்">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. நடபாச இயல்
+</div>
+</div>
+</a>
+<a href="chapter-9.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. ஒழிபு இயல்">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. ஒழிபு இயல்
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

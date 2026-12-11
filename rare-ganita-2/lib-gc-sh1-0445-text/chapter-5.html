@@ -1,0 +1,530 @@
+
+<!doctype html>
+<html lang="ta" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-gc-sh1-0445-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. பதி இயல் - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. பதி இயல்
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Cittāntapaṭaviḷakkam (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+சித்தாந்தப்படவிளக்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+முகவுரை
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+சிறப்புப்பாயிரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+அறிவிப்பு
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. பதி இயல்
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. பதி இயல்
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 பதி இயல்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. பசு இயல்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. நடபாச இயல்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. சாந்தியாதக்கல
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ஒழிபு இயல்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+அட்டவணை
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+பிழை திருத்தம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 பதி இயல்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1">Chapter 1: பதி இயல்<a class="headerlink" href="#chapter-1" title="Permanent link">&para;</a></h1>
+<h2 id="11">1.1 பதி இயல்<a class="headerlink" href="#11" title="Permanent link">&para;</a></h2>
+<p>யாவர்க்கும் தலேவர் ஆதலினுல் * கடவுள் பதியென்று சொல் லப்படுவார்.</p>
+<p>கடவுள் முற்கூறிய பதி பசு பாசமென்னு மூன்றனுள் மேலானவாாய், உருவம் அருவம் உருவாளுவமில்லா தவாாய், அவை உள்ளவாய், நித்தியாய், ஏகாய், ஒப்பற்றவாய், பரிபூரணாய், அசைவற்றவராய், சாந்தராய், நிர்க்குணராய், தன்வயம், தூய வுடம்பு, இயற்கையுணர்வு, முற்றுணர்வு, இயல்பாகவே பாசங் களினீக்கம், வரம்பிலின்பமாகிய எண்வகைச் சிற்குணங்களுடைய வாய், † பாசஞான பசுஞானங்களா னறியப்படாதவராய், சுட் டுணர்விறந்தறிதலாகிய பதிஞானமொன்றுனே யறியப்படும் ஞான சூரியாயுள்ளவர். இதற்குப் பிரமாணம். †சிவப்பிரகாசம் பொது.1.</p>
+<p>‘‘பலகலயா கமவேதம் யாவையினுங் கருத்துட் பதிபசுபாசந் தெரித்தல் பதிபாமே யதுதா, னிலவுமர வருவின்றிக் குணங்குறிக ளின்றி, நீன்மலமா யேகமாய் நித்தமாகி, யலகிலுயிர்க் தணர்வாகி யச லமாகி யகண்டிதமா யானந்த வுருவா யன்றிச், செலவரிதாய்ச் செல்கதீ யாய்ச் சிறிதாகிப் பெரிதாய்த் திகழ்வதுதற் சிவமென்பர் தெளிந்து Can Gr. "</p>
+<p>எனவரும்.<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">1</a></sup></p>
+<p>அவருக்கு அக்கினியிற் சூடும் பூவின் மணமும் பரிதியிற் காணமும்போற் பிரிவற்றுச் சமவாயமாயும் அனந்தசத்தி ரூபை யாயுமுள்ள பராசத்தி யென்றொரு சத்தியுண்டு. சத்தியென் றது வல்லமையை.</p>
+<p>சுத்தார்தப்படத்தில் மேலே சூரியணேப்போல் காணங்களே வீசிக்கொண்டிருப்பதுதான் ஞானசூரியனென்னும் சிவசூரியன்.</p>
+<p>சூழப்பிரிந்து நிற்குங் கதிர்கள் கடவுளின் அதில் தோன்றிச் அனந்த சத்திகளேக்குறிக்கும். அக்கிரணக் கற்றைகளின் தொகுப் பே பாசத்தியாகும்.</p>
+<p>சிவணச் சூரியனென்றதற்குப் பிரமாணம். உபதேசவிளக்கம்:- தரியன் சீவன்கண் சீவன் சுடரொளி யரண்ம லந்தான் கூரீந ளாதங் கண்டான் கொள்ளிந ளொளியா னீங்கிச் துரிய னெளிநேர் நீற்கிற் துரிய னுமக் காலேப் பேரிர ளொளியாய் நீத்தீயம் பெறுந்திர் பொரண்முத் தீப்பால்</p>
+<p>எனவரும்,</p>
+<p>கடவுள் தனதபின்சைத்தியாகிய பராசத்தியை யதிட்டித்து, அனு தியே ஆணவமலசம்பந்தமுற்ற அறிவற்று மூடமாய்க் கிடக் கும் ஆன்மாக்களே இரட்சிக்கத் திருவுளங்கொண்டு, பராசத்தி யின் ஆயாத் திலொரு கூற்றினின் றம் ஆதிசத்தியைத் தோற்று விப்பார். ஆதிசத்தியின் ஆயிரத்திலொருகூற இச்சாசத்தியாகும். இச்சாசத்தியின் ஆயிரத்திலொருகூற ஞானசத்தியாகும். ஞான சத்தியின் ஆயிரக்திலொருகூற கிரியாசத்தியாகும்.</p>
+<p>இங்ஙனஞ் சத்திகள் தோன் அமென்பதற்குப் பிரமாணம்.</p>
+<p>சதாசிவரூப அகவல்.</p>
+<p>அன்ன சீவமா யிரமா யத்லொன்</p>
+<p>றுன்னிய பரையதீ லாயிரத் தொருகூ</p>
+<p>றதியா யதிலோ ராயிரங் கூற்று</p>
+<p>பேத மீச்சை யதிலா யிரம்பிறி</p>
+<p>விங்கள ஞானம தீரைநீ ஞூற்றுந</p>
+<p>பங்த தொழிலிவை பத்சசத் திகளே.</p>
+<p>எனவரும்.</p>
+<p>பராசத்தி: உயிர்கட்கு அனுக்கிரக மாத்திரங் குறிக்குப் பொதுவகையான் அறிக்கும் அறிவித்தும் நிற்பதாகிய ஞானமொன் றே சிவசத்தியின் சொருபம். அதிவை பராசத்தி யெனப்படும்.</p>
+<p>ஆதிசத்தி: இதுவே திரோதானசத்தி. இர்கக் திரோதம் அவதா சத்தியாகி ஒரவதாத்திலே தோன்றுகையால் ஆதிசத்தி யெனப் பெயர் பெற்றது. இதற்கு அருட்சத்தி யென் அம்பெயர். இதுதான். மற்ற நான்கு கிருத்தியங்களுக்குங் காரணமானது; ஆன்மாக்களுக்கு மலத்தைச் செலுத்திப் பக்குவப் படுத்துவது.</p>
+<p>இச்சாசத்தி: சிவன் ஆன்மாக்களே யிரட்சிக்கத் திருவுளங் கொண்ட பொழுது அந்த நினே வெழுந்த அவசாத்துக்கு இச்சா சத்தி யென்ற பெயர்.</p>
+<p>ஞானசத்தி: அப்படி ஆன்மாக்களே யிரட்சிக்க</p>
+<p>இச்சை கொண்ட சிவன அவ்வுவ் வான்மாக்களுக்குரிய விணப்பயன்கள யறிந்த வவதாத்துக்கு ஞானசத்தி யென் றபெயர்.</p>
+<p>அவ்வாறறிர்த விணப்பயன்களே ஆன்மாக்க</p>
+<p>கிரியாசத்தி ளுக்கு ஊட்டும் கிமித்தம் அவர்களேப் பிரபஞ்ச காரியப்படுத்து மவதாத்துக்குக் கிரியாசத்தி பென்றுபெயர்.</p>
+<p>பாசத்தி ஒன்றே வியாபா பேதத்தான் இவ்வாறு நாம</p>
+<p>அல்தென் பேதத்தை யடைவதேயன்றி வஸ்து பேதமில்லே. போலவென்னில், அக்கினியினுடைய உஷ்ணசத்தி ஒன்றுயிருக் தும் உலோகம் காஷ்டம் இலவணம் அன்னமுதலான விஷயபேதத் தினைலே உருக்குகிறது கொளுத்துகிறது வெடிக்கிறது சமைக்கிற தென்று வெவ்வேறு பெயாடை திறது போலாம். ஆகையால் பஞ்ச சத்திகளும் ஒன்றக்கொன்ற சஹஸ்ராம்ஸ மென்ற த கிருத்தியதா ரதம்பியத் திரைலே உரைத்ததன்றிக் கண்டிப்பாகச் சொன்ன கனறு.</p>
+<p>இச்சத்திகளே அதிட்டித்த சிலனும் பராசத்தியை யதிட் டிக்கபோத பாசிவமென்றம் ஆதிசத்தியாகிய திரோதானசத் தியை யதிட்டித்தபோது திரோபவன் என்றம் இச்சாசத்தியை யதட்டித்தபோது இச்சிதா என்றம் ஞானசத்தியை யதிட் டித்தபோது நாதா வென்றம் கிரியாசத்தியை யதிட்டித்தபோது கர்த்தா வென்றம் பெயர் பெறவர்.</p>
+<p>சித்தார்தப் படத்தில் நேரே கீழ்ரோக்கி முதலில்மெல் லிதாயும் வர வரத்தடிப்பாயு மிருக்கிற சிவப்புக் கதிரில் மேலிருக் கும் மற்றக் கதிர்களுடைய அளவு அல்தாவது கதிர்களின் வெளி வட்டம் வரைக்கு முள்ள பாகம் ஆதிசத்தி அல்லதா அருட்சத்தி யாகும். அது முதலில் கிறுக்து மற்றக்கதிர்களுடன் ஒத்த பருமனு யிருர்து வாவா அதிகமாய்த் தடிப்பதானது ஆன்மாக்களிடத்திலே சிவபிரான்றிருவருள் அதிகரிப்பதைக் காட்டுகிறது.</p>
+<p>அதற்குமேல் நீண்டு கேழ்நோக்கும் பாகம் இச்சாசத்தியாகும். அதுவும் வர வாத் கடித் திருப்பது சிவபிரான் ஆன்மாக்களே யிரட்சிக்க இச்சை கொண்டபோது அதன் மிகுதியைத் தெரிவிக்கிறது. பெரிய வட் டத்தாள் (மாயா கோளத்தாள்) மேலே கெடியார சக்கரம்போல் பல்வைத் திருக்கும் 36-வது சக்காத் துளுள்ள வெண்மை நிறமான து ஞானசத்தியைக் குறிக்கிறது. அதற்குங்கீழே 35 - வது விக்து தத்துவச் சக்காக்துள்ளிருக்கும் செந்நிறமானது கிரியாசத்தியைக் குறிக்கிறது. இங்ஙனம் பஞ்ச சத்திகளுர் தோன்றும். இதுவரை யில் சிவ கிருட்டியாகும்.</p>
+<p>இனி சத்தி சிருட்டி எப்படியெனில்:--சிவத்தின் ஆயாத்தி லொரு அம்சம் அனு நததேவர்.</p>
+<p>அவர் வாமபாகத்தை யெப் பொழுதும் பிரியாத சத்தி அதிருதையாகும். இர்த அதிருத தேவரைச்சூழ நாலுதிக்கிலும் அனுதர், அனர்தர், வியோமரூபர், காரணவியாபகர் என்னும் நால்வர் தமது சத்திகளாகிய அனுதை, அனந்தை, வியோமரூபை, வியாபினி என்னும் நால்வர்களுடன் சேவித்துக்கொண்டிருப்பார்கள். இவர்களும் சிவாம்சமேயாவார் கள்.</p>
+<p>இவர்களே வரும் பரநாதகலேயிலிருக்கும் ஐந்து புவனங்களுக் கும் அதிபதிகளாய்ச் சுத்த மாயையில் பஞ்சகிருத்தியங்களே நடத் துவார்கள்.</p>
+<p>இவர்களில் வியாபகருடைய அம்சமான ஆடகேசுரர் சப்த பாதலங்களே அதிட்டித்து நிற்பர். வியோமளுபருடைய அம்சமான கூஷ்மாண்டர் இருபத்தெட்டுக்கோடி நாகங்களேயும் அதிட்டித்து</p>
+<p>அனந்தருடைய அம்சமான காலாக்கினிருத்தாதேவர் நிற்பர். பிரமாண்டத்தை இரட்சித்துக்கொண்டிருப்பர். இர்கள் மூவரும் பிரமாண்டத்தின் கீழ்ப்பாகத்தில் காலாக்கினி தத்துவத்திலுள்ள புவனங்கள் மூன்றினதிபதிகள். அதைதேவருடைய அம்சமான ஆதாாசத்தி அண்டத்தைச் சுமந்தகொண்டிருக்கும். அனுசிருத தேவருடைய அம்சமான அனந்ததேவர் முப்பத்தாண்டு கோடி உருத்திராலே சூழப்பட்டு ஆதாரசத்தியுடனே கூடியிருப்பர்.</p>
+<p>இனி, கண்ணுடியுள் நிழல்போலவும் ஆகாசத்தில் இந்திர தனுசுபோலவும் நிஷ்களத்திற் சகளந்தோன் அம். இதற்குச்சாதாக் கிய மென்றபெயர். இதுவே யோகிகள் ஞானிகளுக்குத் தியானம் பண்ணவுரியது.</p>
+<p>இந்தச் சாதாக்கியம் சிவசாதாக்கியம், அமுர்த்திசாதாக்கி யம், முர்த்திசாதாக்கியம், கர்த்திருசாதாக்கியம், கருமசாதாக்கிய மென ஐவகைப்படும்.</p>
+<p>இவற்றன் பராசத்தியில் பத்திலொருகூற சிவசாதாக்கியம்; இது பாாபாமாயிருக்கும். ஆத்சத்தியில் பத்திலொருகூற அமூர் த்திசாதாக்கியம்; இது பாமாயிருக்கும். இச்சாசத்தியில் பத்தி</p>
+<p>மூர்த்திசாதாக்கியம்;</p>
+<p>இது சூக்குமாகுக்குமமா Gar (IF Jan 1) யிருக்கும். ஞானசத் தியில் பத் திலொருகூற கர்த் திரு சாதாக்கியம்; இது சூக்குமதாலமாயிருக்கும். கிரியாசத்தியில் பத்திலொருகூற கருமசாதாக்கியம்; இது தூலமாயிருக்கும். இந்தப் பஞ்சசாதாக் கியங்களும் தத்துவமெனப்படும்.</p>
+<p>இவைகளுக்கு முறையே சதாசிவன், ஈசன், பிரமன், ஈச்சு ான், ஈசானன் என்னும் ஐவர்கள் அதிபதிகளாவார்கள். இவர்கள் வு த் திகள்.</p>
+<p>இந்தத் தத்துவங்களும் மூர்த்திகளும் தங்களில் ஐக்கியமான அவசாத்தில் ஈசானதிகளாய் நிற்றல் பிரபாவமெனப்படும். ஈசானு திகளாவன:-சிவசாதாக்கியமாகிய தத்துவமும் சதாசிவனென்கிற மூர்த்தியும் ஐக்கியமான அவசாம் ஈசானம். அமூர்த்திசாதாக்கிய மாகிய தத்துவமும் ஈசனென்கிற மூர்த்தியும் ஐக்கியமான அவ சாம் வாமதேவம். மூர்த்திசாதாக்கியமாகிய தத்துவமும் பிரம னென்கிற மூர்த்தியும் ஐக்கியமான அவசாம் சத்தியோசாதம். கர்த் திருசாதாக்கியமாகிய தத்துவமும் ஈஸ்வானென்கிற மூர்த்தி யும் ஐக்கியமான அவசாம் தற்புருடம். கர்மசாதாக்கியமாகிய தத்துவமும் ஈசானனென்கிற மூர்த்தியும் ஐக்கியமான அவசாம்</p>
+<p>தத்துவமென்று சொல்லப்பட்ட பஞ்சசாதாக்கியங் அகோரம். களும் நிஷ்களமாயிருக்கும். சதாசிவாதி பஞ்சமூர்த்திகளும் சகள மாயிருக்கும் ஈசானதி பஞ்சபபிரபாவங்களும் சகள நிஷ்களமா யிருக்கும்.</p>
+<p>ஈசானத இர்தும் பஞ்சப்போம மெனப்படும். இவற்றிற்கு முறைபோசானர், வாமத்தவர், சத்தியோஜாதர், தற்பருடர், அகோார் என இவர் மூர்த்திகளாவார்.</p>
+<p>ஈசானர்:—சர்வ ஐகத்திற்கும் மேலாயிருக்கிற குணத்தின்லே உலகங்களுக்கெல்லாம் ஈஸ்வானுயிருக்கிற தன்லும் தற்பதத்தை ஆன்மாக்களுக்குக் கொடுக்கையினுலும் ஈசானர் எனப்படுவர்.</p>
+<p>வாமதேவர்:-- ஆன்மாக்களேத் தர்மார்த்த காமங்களினுலே வஞ்சித்த அதோமாயையிலே கவிழ்க்கையினுலே வாமா; பிரகாச ஸ்வபாவராகையினுலே தேவர்; ஆதலாலே வாமதேவர் எனப் படுவர்.</p>
+<p>சத்தியோஜாதர்:-- ஆன்மாக்களுக்கு விஞ்ஞானைக்ககோச மாகிய காரணதேகம் முதலில் உண்டானவளவில் மனேமயாதி கோசத்திரயமான சூக்கும தால சரீரங்களேத் தம்முடைய இச்சா. மாத்திரத்திலை மர்திரேஸ்வா மர்திரங்களே அதிட்டித் துடனே யுண்டாக்குகையினுலே சத்தியோஜாதர் எனப்படுவர்.</p>
+<p>தற்புருடர்:--- ஆன்மாக்களிடத்தில் அந்தர்யாமியாய் அதிட் டித்துக்கொண் டிருக்கையிஞலே தத்புருஷர் எனப்படுவர்.</p>
+<p>அகோரர்:—கோரம் என்பது அஞ்ஞானம்; அஞ்ஞான விரோ தியாயிருக்கிற ஞானம்பாலிக்கையால் அகோரர் எனப்படுவர்.</p>
+<p>பஞ்சசாதாக்கியங்களுள் ஈசானத்தின் சத்தி ஈசானி; தற்புரு டத்தின்சத்தி பூரணி; அகோரத்தின்சத்தி ஆர்த்தி; வாடதேவத் தின் சத்தி வாமை; சத்தியோஜாதத்தின் சத்தி மூர்த்தி யெனப் White.</p>
+<p>ஈசானிக்கு:---சசினி, அங்கதை, இட்டை, மரீசி, சுவாலினி என ஐந்து கூறுகளுண்டு,</p>
+<p>பூசணிக்கு:—சாந்தி, வித்தை, பிசதட்டை, நிவிர்த்தி, யென் னும் நான்கு கூறகளுண்டு.</p>
+<p>ஆர்த்திக்கு:-- தமை, மோகை, சயை, நிட்டை, மிருத்தியு, மாயை, பயை, சனா பென்னும் எட்டுக் கூறுகளுண்டு.</p>
+<p>வாமைக்கு:-- இசனச, இரட்சை, இரதி, பாலி, காமை, சம்ப மினி, கிரைய, புத்தி, காரி, தாத்திரி, பிராம்மணி, மோகினி, பவை என்னும் பதின்மூன்று கூறுகளுண்டு.<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">2</a></sup></p>
+<p>இங்ஙனம் கூறப்பட்ட சசினியாதி முப்பத்தெட்டுக் கூல களும் அஷ்டத்தரிம்சத்கலே பெனப்படும்,</p>
+<p>இனி முன்னர்க் கூறிப்போந்த அதைருதா இ இந்துபேர்க ளும் சுத்தமாயையிலே பஞ்சதிருத் தியங்களேப் பண் ணுகையினுலே அதைருததேவர் காரியமான சதாசிவதேவ நாயனுரும் இந்த அவசாப் பட்டு அசுத்தமாயையிலே பஞ்சுகிருத்தியங்களேப் பண் ணுவர். அஃதாமாற:-ஞானமுங் கிரியையும் சமமாயொத்த அவ சாத்தில் சதாசிவனும், கிரியையிகுந்து ஞானங் குறைந்த அவச ரத்தில் மஹேஸ்வானும், ஞானம்மிகுந்து கிரியை குறைந்த அவ தாத்தில் உருத்தானும், மேற்கூறிய மஹேஸ்வார்பாற் றேன்றிய விஷ்ணுவும் பேமாவும் ஆகிய பஞ்சமூர்த்திகளும் எதிர்நிரை நிறை யாகப் பஞ்சகிருத்தியங்களேப் பண்ணுவார்கள்.</p>
+<p>இங்கே கூறப்பட்ட விஷ்ணு பிரமர்கள் சிவபெருமானது நவ வடிவங்களில் சகளவடிவம் நான்கனுட்பட்டுச் சுத்தவித்திய கத் தவத்தில் வைகும் விஷ்ணுபிரமர்களாகிய காரணேஸ்வரர்கள்; சகலரில் தவத்தாலதிகாரம் பெற்ற காரியேசுராகிய விஷ்ணு பிர மாகளன்று.</p>
+<p>நவவடிவங்களாவன: -- சிலம் சத்தி நாதம் விர்து என அரு வம் நானகும் சாதாசிவன் என்னும் அருவுருவ மொன்றும் மஹே சன் உருத்தான் விஷ்ணு பிரமன் என உருவம் நான்குமாம்.</p>
+<p>உருத்தாருள்ளும் பாளயாகலரில் தவத்தால்</p>
+<p>அதிகாபப் பெற்றுச் சுத்தவித் தியாதத்துவாதிபதியாகிய உருத்திராற் பிரே ரிக்கப்பட்டு ஸ்தால பிரபஞ்சமாத்திரையே யழிக்கும் உருத்திராந முளர். ஆனுல் காரியேஸ்வார்களாகிய இவர்களுக்கும் தத்தம் கார ணேஸ்வார்களுக் குரிய சின்னங்களும் நாமங்களுமுண்டு. காரியேன் வார்கள் அண்டங்கள் தோறும் வெவ்வேறு அதிகாரிகளா யிருப் பார்கள்; காரணேஸ்வார் பல்லாயிரகோடி அண்டங்க ளெனப்படும் உலக முழுமைக்கும் ஏசு அதிகாரிகள். அவ்வவ்வண்டத் தலேமை நோக்கிக் காரியேசுரராகிய உபவில் ஹுக்களே ஆதிலில் ஹுக்களாக வும் உபப்பிரமரை ஆதிப்பிரமராகவும் சங்கற்பிப்பார்கள்.</p>
+<p>ஆண்டங்கள் தோறும் போம விஷ்ணு உருத்திரர்கள் உண டென்பதை “இறைமை யிவ்வாய பகுத்திடத் தகாதே ஆண வொழிக் தியாண்டு முற்ற றமோ--- முறைபெறா என்டர் தொறுமா னான் பால் முவரும் வேற வேறுகிப் – பிறழுறுங் கற்பர் தொறு நவ நவடாய்ப் பிறந்து நின் ஒணேயி னடங்கி–யுறைவரேயா தியந்தமு மின்றி பொழிவற கிறைக்கவான் பொருளே ’’ என்னும் சிவதத் துவ விவேசும் 42-வது செய்யுளானும் பிறவாற்றுனும் அறிக.</p>
+<p>பஞ்சகிருத்தியங்களாவன: -- சிருட்டி திதி சங்காரம் திரோ பவம் அனுக்கிரகம் என்பனவாம்.</p>
+<p>சிருட்டியாவது:-- ஆணவமலம் பரிபாகமாதற் பொருட்டுப் பிரளயத்தில் பக்குவப்பட்ட அவரவர் கன்மங்களே முற்றும் புசிப் பித்துத்தொலக்க ஆன்மாக்களேத் தனுகாணபுவனபோகங்களுடன் கூட்டுகல். கனவென்பது பஞ்சபூதங்களும் அவையிற்றின்காரியங் களிருபத்தைந்துங்கூடினபூததேகம். காணமென்பது மனம்முதலிய உட்காணங்களும் உடம்பு முகலிய புறக்காணங்களுமாம். புவன மென்பது கன்மங்கள் புகித்தற்குரிய இடம். போகமென்பது ஆன்மாக்களுக்குப் புசிப்பாயுள்ள சத்தா தி விடயங்கள்.</p>
+<p>திதியாவது:—ஆன்மாக்களுக்குக் கன்மமலங்களேப் புசிப்பித்து இயல்பி சீல மலபாகம் வருவித்தற்பொருட்டு அவற்றை நிலேபெறச் செய்தல்.</p>
+<p>சங்காரமாவது:— சுன்மமலம் பரிபாகமாதற் பொருட்டும், தனுவாதிகளேத் தோற்றுவிக்குஞ் சத்தி குன்றியமாயைக்குத் திரும்பச் சாமர்த்தியமுண்டாக்குதற் பொருட்டும் தனுகாணதிக ளுடன் சனனமாணங்களிற் கூடுதல் பிரிதல் சுவர்க்கநாக பூயிகளிற போதல் வருதல் முதலிய தொழில் வேறுபாட்டால் அலேப்புண்ட ஆன்மாக்களே இளேப்பாற்றுகல்.</p>
+<p>திரோபவமாவது:---சிவம், ஆன்மாக்களுக்குப் போகங்களேப் புசிப்பித்துக் கன்மங்களேத் தொலேப்பிக்கு மளவும், தன்ணே மறைத் துப் பிரபஞ்சத்தை மெய்யாக்கிக் கன்மங்களே ருசிப்பித்து அவற் றை அக்கன்ம பலன்களாகிய போக்கியப் பொருளில் அழுந்தச் செய்தல</p>
+<p>அனுக்கிரகமாவது: -- மலபரிபாகமுற்ற ஆன்மாக்களேச் சிவ பிரான் தனது திருவடியிலே சேர்த்துக்கொள்ளுதல்...</p>
+<p>இனி மஹேசாதீயர் தோன்ற முறைமையாவது:— முன்னே கூறப்பட்ட கருமசாதாக்கியமூர்த்தியின் ஆயிரத்திலொருகூற் றி கின் அப் ஹேஸ்வரர் தோன் அவர். மஹேஸ்வாரின் ஆயிரத்தி லொரு கூற்றினின்றும் உருத்திரர் தோன்றுவர். மேற்கூறிய மஹேஸ்வரரின் கோடியில் ஒரு கூற்றினின் றம் விஷ்ணு தோன்</p>
+<p>விஷ்ணுவின் கோடியில் ஒரு கூற்றினின்றும் பிரமா றுவர். கோன றவர்</p>
+<p>இனி, சத்தபேதங் கூறுமிடத்தப் பாசத்தி பேதமாகும் இச்சாஞானசக்தி சொளுபிணியானசத்தி சுத்தமாயையைக் கலக்கியபோது அந்தச் சத்தியில் சஹச்ராம்சமாக நாதமூர்த்தி</p>
+<p>நாதத்திலே நின்றம் சஹச்ராம்சமாக விர்துமூர்த்தி 2 mil Tip.</p>
+<p>விர்துமூர்த்தியினது சத்தி விர்துரூபசத்தியாகும். உண்டாம். விர்துரூபசத்தியின் தசாம்சத்தில் ஒரு கூற்றினின்று உமாசத்தி யும், இவரின் பத்திலொரு கூற்றினின் அம்பிகையும், இவரின் பத்திலொரு கூற்றினின்று கணேசையும், இவரின் பத்திலொரு கூற்றினின்ற ஈஸ்வரியும், இவரின் பத்திலொரு கூற்றினின்று மனேன்மனியும் தோன்றுவர். இவர்களே வரும் பஞ்சசாதாக்கி யங்களின் சத்திகளாவர்.</p>
+<p>மனேன்மனியின் ஆயிரத்தலொருகூற்றி னின்று</p>
+<p>Dort கௌரியும், கௌரியினின் அ உடை, இலக்குமி, சாஸ்வதி முதலிய சத்திகளும், வாமை முதலிய சத்திகளும் தோன் றவார்கள். இவர் களுள் மகேஸ்வராது சத்தி கௌரி; இவரை மகேசையென்று சு றுவதும் உண்டு. உருத்திராது சத்தி உமை; இவர் உருத் தரி பென்றம் கூறப்படுவர். விஷ்ணுவின் சத்தி இலக்குமியா கும். பிரமனது சத்தி சாஸ்வதியாகும். வாமை முதலான அஷ்ட</p>
+<p>* அனந்தா தி அஷ்ட வித்தியேஸ்வார்கள து சத்திகளும்</p>
+<p>म मं की களாம்.</p>
+<p>இன்னும் சத்திபேதம் கூறுமிடத்து ‘‘†எத்திற நின்றுனீசன் அத்திறம் அவளும் நிற்பள்” என்றபடி பஞ்சகிருத்திய கிமித்தம் சத்தர், உத்யுத்தர், பிரவிருத்தர் முதலாய எவ்வெட்பெயர்பெற்று யார்யாசைக் கடவுள திட்டித் திருப்பரோ அததற்கேற்ப ஹாரிணி, ஜனனி, ரோதயித்திரி முதலாகப் பல திறப்பட்டு நிற்கும்.</p>
+<p>ஹாரிணியான து ஆன்மாக்களுடைய தனுகாணு தி சர்வுக்கை யும் மாயையிலே யொடுக்கிப் பக்குவமலரைப் பாசிவத்திலே யடை</p>
+<p>·* அவ்தட வித்தியேசுார்களேப்பற்றிப் பசுவியலில் கூறியிருக்கிறது.</p>
+<p>ர் சித்தியார் உ-ம் சூ-ம் செ-எடு. சத்தியாய்.</p>
+<p>ஆகையால் சங்காரமும் அனுக்கிரகமும் ஹாரிணியினு விக்கும். டைய கிருத்தியங்களாகும்.</p>
+<p>ஜனனியான அஜகத் தற்பத் தியைப் பண்ணுவிக்கும், ஆகை யால் கிருட்டி. ஒன்றே ஜனனியின் கிருத்தியமாகும்.</p>
+<p>போதயித்திரியான கு</p>
+<p>திதிகாலத்திலே ஆன்மாக்களுக்குப் ேபாக நியமனத்தையும், பொயத்திலே சகலர்க்கு மாயாதோபாகத்</p>
+<p>பிரளயாகலர்க்கு</p>
+<p>மாயாமத் தியிலும் விஞ்ஞானகலர்க்கு தலும் மாயோபரி (உச்சி)யிலும் வாசநியமனத்தையும் பண்ணுவிக்கும். ஆகையால் திதியும் திரோகாகமும் ரோதயித்திரியினுடைய கிருத் தியங்களாகும்.</p>
+<p>ஹாரிணியின் சுத்திமான் சுத்தர். இவரே சாந்தர்.</p>
+<p>ஜனனியின் சத்திமான் உத்யுத்தர். இவரே சதாசிவர்.</p>
+<p>போதயித்திரியின் சத்தமான் பிரவிர்த்தர். இவரே ஈசர். இவர் களே முறையே இலயி, போக, அதிகாரி என்றங் கூறுவர்.</p>
+<p>இனி, பிரமாதி பஞ்சமூர்த்திகளும் காரியப்படுவது</p>
+<p>ຜາລາລາກ றெனிஸ், சக்தியோசாதம் பிரமாவைச் சேட்டிக்கப் பிரமா கிருட்</p>
+<p>QJi</p>
+<p>வாமதேவம் விஷ்ணுவைச் சேட்டிக்க விஷ்ணு will';</p>
+<p>அகோரம் உருக்திரரைச் சேட்டிக்க உருத்திரர் சங்கரிப் ஒப்பா: பர்; தற்புரூடம் மஹேசுவாரைச் சேட்டிக்க மஹேசுவார் திரோப னிப்பர்; ஈசானம் சதாசிவரைச் சேட்டிக்கச் சதாசிவர் அனுக்கிரகிப் பர்; இவ்வாற பிரமாதி காரணேஸ்வரர்களால் ஆன்மாக்கள் பஞ்ச கிருத்தியப் படுவார்கள்.</p>
+<p>பதி இயல் முற்றிற்று.</p>
+<p>-APA.</p>
+<p><em>Scan pages 17–26 of the <a href="https://archive.org/details/gc-sh1-0445">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p17-1">
+<p>கடவுள் என்பது கட உள் எனப் பிரிக்கப்பட்டுக் கடத்தலேயுடைய வர் எனப் பொருள்தரும்; கடத்தல் என்னும் பொருளேயுடைய கட பகுதி, உள் தொழிற்பெயர்விகு தி; எல்லாத் தத்துவங்களேயும் கடந்தவர் என்பதாம்; ஆகவே தத்துவாதிதர் என்பதறிசு.</p>
+<p>ர்பாசஞான பசுஞான பதிஞானங்களே, ‘‘இருவகையாம் மாமையிலுண் டான ஞான டெவ்வளவுண் டவ்வளவும் பாச ஞானம்—மருவியதற் போதத் தாற் சித்தி முத்தி மதித்தழுந்து நிட்டைபசு ஞான மாகும்—பாவுமிவை யஞ்ஞானம் பாச ஞானம் பசுஞானஞ் சுதந்தாஹீ னன்று னென்றே—யிரு வகைஞானமுகீங்கியருளா லாவியீசனடி கூடலிறை ஞான மாமே.” என் னும் சிவஞான தீபச்செய்யுளா லுணர்க.</p>
+<p>‡ சித்தாந்த நூல்களுளொன்றுன இச் சிவப்பிரகாசமே எளிதில் ஒதி யுணர்தற்கே துவாயிருத்தலிஞல் இதையே முக்கிய உதாரணமாக எடுத்துக்</p>
+<p>அதனே, ‘‘மற்றிாண்டு மாய்ந்து மறுவிலுமா பதியார்— காட்டியதென்.க. சொற்ற சிவப்பிரகா சத்தொன் னூல்-- அற்றஙிலு-யாங்க துவே சிவன் முத்த னுக்குவிக்கு மந்நாலே—யோங்குகரீ டேழியும்பின் னும்.” என்பதலை இக.&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>மூர்த்திக்கு:--சித்தி, இருத்தி, தியுதி, இலக்குமி, யேதை, காந்தி, சுவதை, திருதி என்னும் எட்டுக் கூறுகளுண்டு&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: அறிவிப்பு">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+அறிவிப்பு
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. பசு இயல்">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. பசு இயல்
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

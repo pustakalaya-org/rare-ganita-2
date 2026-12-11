@@ -1,0 +1,941 @@
+
+<!doctype html>
+<html lang="ta" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-dli-rmrl-035478-text/chapter.html">
+<link rel="prev" href="a-note-on-this-edition.html">
+<link rel="next" href="chapter-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>மார்க்களிங்கஜோதிஷர் - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+மார்க்களிங்கஜோதிஷர்
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">வீமேசுரஉள்ளமுடையான் (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+மார்க்களிங்கஜோதிஷர்
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+மார்க்களிங்கஜோதிஷர்
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+மார்க்களிங்கஜோதிஷர்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+கீமேசாஉள் பாடையான
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+பாயிரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+வீமேசாஉள்ளமுடையான்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. கணிதப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. பொதுப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. பஞ்சபூதப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. முகூர்த்தப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. தொட்சிப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. தெருட்சிப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ஜாதகப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. யோகபடலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. அரிஷ்டபடலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. மகாதிசைப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ஷிடவர்க்குப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. கால்சக்கரப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. உண்டிப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. படைவரவுப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. யாத்திரைப்படலம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+சாதிருத்தலின் அவையடக்கம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+மார்க்களிங்கஜோதிஷர்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">மார்க்களிங்கஜோதிஷர்<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">மார்க்களிங்கஜோதிஷர்<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>es co is - 2 co " up is.</p>
+<p>Q.00 5. இரும்பிலேக்-குழக்கையானக்கசுவாழிகள்</p>
+<p>சிலியலுக்கத்துளொருவாகிய</p>
+<p>பட்சைபாக்கம்-கணித நாற்புலவர் மார்க்களிங்கஜோதிஷர்</p>
+<p>ஆவர்களா ம்பார்காவ விடப்பட்டு,</p>
+<p>AGO BLAR ASI</p>
+<p>த- தருவேங்கட பிள்வன</p>
+<p>Cal Ba Q / 15 1 min L Dy.</p>
+<p>Gressiunia,</p>
+<p>இராசுநாயகரால்</p>
+<p>சித்தார் வீரசாமி நாயுடு அவர்கள து</p>
+<p>வித்யாவினேத அச்சுக்கூடத்தற்</p>
+<p>பதிப்பிக்கப்பட்டது.</p>
+<p>Front I - Front Br. CARLE MARKER AND AND AND AND AND AND AND AND AND AND</p>
+<p>கட வுள் துணே.</p>
+<p>பொருள் - அட்டவணை.</p>
+<p>பக்கம் பொருள் பொருள் of minutania अहं कि जी द मी क मी कंड</p>
+<p>2 The of அங்கசபலன் அங்கீபோகம்-கொள்கை</p>
+<p>இரவுகாழிகை அறியும்படி</p>
+<p>&amp; 5. IS_ grätenisen</p>
+<p>Guisia</p>
+<p>67 I</p>
+<p>இாச்சுப்பொருத்தம்</p>
+<p>Di Se</p>
+<p>இாண்டாம்இடப்பலன் ஆஷ்டகலர்க்குப்படலம்</p>
+<p>2 MTTE</p>
+<p>8. Sr அல்ட்கலர்க்காயுக</p>
+<p>2.88</p>
+<p>GrootLouis</p>
+<p>MT Sta அஷ்டகலர்க்குமுன்பின்</p>
+<p>இசவியங்கிசம்மதியங்கிசம்</p>
+<p>5 (F) #1</p>
+<p>2.82</p>
+<p>இரவித்தாபலன் அஷ்டகலர்க்குப்பலாபல</p>
+<p>2 Mon</p>
+<p>3 6. 11</p>
+<p>இசவி அம்திசபலன் ai Canais-175 50 Cur</p>
+<p>Ciclo II.</p>
+<p>5 5 m au-gisse Cursis</p>
+<p>DI SUIS ON FINGILON AS miss-missinger</p>
+<p>இசவியாத கூட் சுமபலன்</p>
+<p>8 Fo So</p>
+<p>22 al Dredui Strissiumin Stall 1 1 600 + &amp; &amp; I II + 61</p>
+<p>இராச்உரிச்சொல் லை குடி க</p>
+<p>BEEF DE LOW &amp; DE DELICITE</p>
+<p>இராசிவி வை கடி கடகவா க விழை அப்பக்கம்</p>
+<p>2 15.57 அமலயோகம்-பாபயோகம்-</p>
+<p>IT.W</p>
+<p>8 60 P</p>
+<p>84 GD 5, ayd an Rog LUL Nie</p>
+<p>இரது தபதிமக்திசேனுத அற்றைப்பஞ்சாங்கவாக்பம் Sau Cui Gui a Lo - Sau Guis- asa us Cuars De sialus IEIE அன்னப்போசனம்-காதக் உருக</p>
+<p>தம்கத்பன் grisigugites gugiu arsus gisarsus</p>
+<p>15.15.</p>
+<p>applyinute.</p>
+<p>காசு இசாசிவலி தும்கிட்டில் திறம் இஅ ஆக் கணே பின் அவயலம்</p>
+<p>DIA Farge auto</p>
+<p>(15) An ஆன் பெண் அலி ஒற்றை.</p>
+<p>காச இசாகிலையும் கோன் கிலையு. இட்டை</p>
+<p>بن عب ماس بنه سام</p>
+<p>8. D Main &amp; Carstin- Sisse Garssin-Qaves + Gar : 442 gras Guisio 51 in</p>
+<p>ா. இ போகு அல் தாபலன்<sup id="fnref:p3-1"><a class="footnote-ref" href="#fn:p3-1">1</a></sup></p>
+<p>20 à si i curanà Andianiani inani</p>
+<p>8 8 6T</p>
+<p>2150 Onion cruis Grina at</p>
+<p>ஒன் பதாமிடப்பலன் m. Maran una</p>
+<p>15 44 9nuviá</p>
+<p>ச அ இன்பதாம்பானம்</p>
+<p>8 rs. (7) Ma Cursie Mill Gurs gr Dar Bufwaa</p>
+<p>67 æ in LIRG se Guisio</p>
+<p>867 P</p>
+<p>901.</p>
+<p>ஒள ஷ தசி த்தி</p>
+<p>824 2. City UDL Nie</p>
+<p>日子万 2.500000</p>
+<p>চিন Lauradin, in garagina a ac Curaiaa เมเตร Gura</p>
+<p>567 F Laundsielsends</p>
+<p>கணப்பொருத்தம் ் பசியேகம்கமையோகம் எகல் கணிதப்படலம் Lu Gussian an Gusais as BAGurain Grow Guis - ans Cos BIGulais sas man an purious</p>
+<p>உடை என்புகலருடம்சென்றதறியும்- உல LUNUAR</p>
+<p>கனத்திரம் இன் த்திரப்பன்</p>
+<p>Censens f Censeue</p>
+<p>Set</p>
+<p>62.50</p>
+<p>தற்புடைமை கம்பின்மை</p>
+<p>2. J a a gain a la SAL DUL WO ALLO</p>
+<p>289 migei e manie-e sa al in al a p u in</p>
+<p>2.50 கை கின் கிகற்கம்</p>
+<p>日日石 e.F.G</p>
+<p>· Oile wis wide saide a low a low a low a low a low a low a low a low a low a low a low a low a low a low a low a low a low a low a low a low a low a low a low a low a low a low a low a low a low a low a low a low a low a low a low a ener Carsois<sup id="fnref:p4-1"><a class="footnote-ref" href="#fn:p4-1">2</a></sup><sup id="fnref:p4-2"><a class="footnote-ref" href="#fn:p4-2">3</a></sup> kirs LIN M arsigis gis I mingply By Ba Jes Cursu</p>
+<p>களல ens scarge ulians Carpero and Ans (5 000 61 T 16</p>
+<p>85 FGEISINILL SANSGES Braz hé Grin</p>
+<p>516- Car ste inas தி சக வழ் வும் த இரும் அறியும் ப கு ச ess Curanzyona Curanas.</p>
+<p>சங்கா 1 ந்த புருடலட்சன ம</p>
+<p>TE ST</p>
+<p>சங்கிசாந்திபுருடன் அபையங்க அட e n D</p>
+<p>B B F SL BBUUL OU குஜன் அங்கிசம்புகன் அங்கி கு ஜன் அந்தி பலன்</p>
+<p>ககஞி ஆட்வர்க்கு ப்படலம</p>
+<p>0. M @ குருபலன்_தர்மயலன்</p>
+<p>கா.க ஸ் தரிவிகற்பம் e sta கரு அங்காட்-கக்கானங்க</p>
+<p>கஞ்ள</p>
+<p>ஸ்வயாங்கலக்கம் ஹோரா கரு அந்தாபலன்</p>
+<p>லக்கமான்சலக்கமது</p>
+<p>2.115</p>
+<p>E 6051 கருவுக்குசட் பூசை</p>
+<p>வாதசாங்சலக்கம a al குருபுக்தி ஹம்-குருபுக்தி</p>
+<p>சண்டாளயோகமகுமாகண் களங் ரனஸ்லாமையும்</p>
+<p>8.6.5</p>
+<p>சத்துருவின்மைடுணியின்</p>
+<p>52D</p>
+<p>சத்தாரு இன்மை ஜேஷ்ட Que apply ward</p>
+<p>En FL</p>
+<p>ஹக்கும பிதாரவுக்கும</p>
+<p>52.W</p>
+<p>சத்தாருத்துவடி</p>
+<p>8. A.A.B. கடவேசகம் குலயேசகம</p>
+<p>சத்கருமழ்</p>
+<p>களக சத்கருமனிகற்றம 2464150</p>
+<p>5.00 mon De Gasgos anges and and signed and signed as the state</p>
+<p>சமரவர்த்தனைம</p>
+<p>D. The der</p>
+<p>8. M. J.</p>
+<p>Falatu</p>
+<p>சனிக்குக் திரிழசையும் சட் செடுதில் அறியும்படி</p>
+<p>35 67 கெடு தில் அகத்தில் குறிக்</p>
+<p>சாவ மேற்கடிசட் பூசை கும அடை வு</p>
+<p>மேற்படி பூலை களின் சோதனே நுக கெடுத்சேரும் காலவனவும</p>
+<p>கூவு சனி அங்கிசமஅங்கிசமுபார் கெடுத்பான ஜாமமுதலி</p>
+<p>க்ருயவகை கெடுத்சேரும-காலைவ வு the of the still of the sure</p>
+<p>45. B</p>
+<p>ககன சாமுக்திரியோகம Company BILWON.</p>
+<p>சா ச கில அறியும் படி Constant on Constant mindrivenau and Bay Brasiler Nu</p>
+<p>கிங்சங்கலக்னம</p>
+<p>2112 Quit in</p>
+<p>திகோண்சோதன்பும்ஏ. சவன்குனருபமுதலியுடை</p>
+<p>• Bussule again e.m.g</p>
+<p>67 (J) Guaruni</p>
+<p>இசேக எணலக்னம்</p>
+<p>85-6</p>
+<p>(2. 17 6</p>
+<p>45.0 சக்காலக்குத் தரியூகையும</p>
+<p>தீட்சை</p>
+<p>2.12.21 # Lymenu</p>
+<p>திர்க்ககளத் திரம் களக் தோ # i BI i m m i BI I win</p>
+<p>த்தில்லித் விட்சேபலா</p>
+<p># 50 A</p>
+<p>822 கத்ததினம்எடுக்குமுடிடி</p>
+<p>தீர்க்காபுக தன்கைம</p>
+<p>8派2 கவைமற அற்பும்படி</p>
+<p>Sn Sr a fime is un even</p>
+<p>2. 5.50 a flass la in Sur an in sin</p>
+<p>BIBICLIEFALGUIS</p>
+<p>2.5.50</p>
+<p>ம் ஆசுவபேச்சம் இசுத</p>
+<p>8998</p>
+<p>Cer</p>
+<p>Guisio Griam (you is su</p>
+<p>2105</p>
+<p>ر قدرها Certingian</p>
+<p>85.U</p>
+<p>தெருட்சிப்படலம்</p>
+<p>_ay 67</p>
+<p>Bisignuppismesaist ma சசபொருத்தக்தினப்பொருக்</p>
+<p>உட்பன பழப்பன தலுழ்வன தரத்தி ம-ஆயுகம அக்கிணி</p>
+<p>DE &amp; BIL AB BERN இலற்றுல் வகைபடுவன்</p>
+<p>Fa 67</p>
+<p>•ட்சத்தானிதைகடினைக பற்பெலிப்பன்குருபுக்தி ois a for a pull a say and a pull the pois a so a pois a pois a pois a pois a pois a pois a pois a pois a pois a pois a pois a pois a pois a pois a pois a pois a pois a pois a pois a pois a pois a pois a pois a pois a pois a pois a pois a pois a pois a pois a</p>
+<p>கட்பாட் சியுசசம்பகைக் கடிலி-இரு</p>
+<p>கட்சத்திரப்பலன்</p>
+<p>219</p>
+<p>கல்கட்சாதகம்</p>
+<p>50 2 வைப்போப்தி ஆயுரு ஈன</p>
+<p>62 J</p>
+<p>காலாகனப் பட்டிக்கி கிறைடக் கு ما الم في الم</p>
+<p>பல்லபுத்திரீபுத்திர்களேப்</p>
+<p>பெறுகள்பதிவிச</p>
+<p>526 neusais sticuseusais தா தருகை வன் கன் அறியும்ப - எல்</p>
+<p>பாசயேகம்</p>
+<p>8 5 (F) praticularouse</p>
+<p>2 PTL</p>
+<p>Aulugain in a mage me se</p>
+<p>உலதானியம்கட்டி வைக்க</p>
+<p>A.F2_ S A Deputy</p>
+<p>2-21 Bister og og om s</p>
+<p>ATA GUTADUAT GASSIGUE - AGTIL BULW BUBIER DE MAN</p>
+<p>P. K.D.</p>
+<p>BELOSE COR LO ទ្ធារ</p>
+<p>கான்காம் இடப்புள் SAFAREL GUIELOF &amp; GUI- AGTA DI MISTARILLENIA Guingar.</p>
+<p>வக்கம் ) பொருள்</p>
+<p>Lisan Biurieucia Copis Cor</p>
+<p>IT So கிவாசஸ் கலம்</p>
+<p>4历历</p>
+<p>புஷ்கனபோகம் yoon is A ysight grade</p>
+<p>561 கோக்கிலையல்பு</p>
+<p>பு அனுக்கு கி த கி பூ ை si 9_ ேலக்குதிசை</p>
+<p>La maisari yoor</p>
+<p>புகளுக்குகட் பூகையும்குரு</p>
+<p>வக்கு தி ஆகையும் பகல் காழிகை அறியும்</p>
+<p>8 Th பஞ்சபூதப்படலம்</p>
+<p>67 F</p>
+<p>புக்காட்டி வைத்தாத்தன் e Fû 1) m L at a juic wie</p>
+<p>புக்தாட்டி படையாத்தின்இடம் e BW</p>
+<p>புக்திராட்டி கக்கபுக்தாரு பட்டாடுதேகம்</p>
+<p>2 15 50</p>
+<p>டையவள் பிருசருமை ப்லனிவிகற்பம்</p>
+<p>ன புத்தாளைப் பெறுவ பத்தோரம்பாலம்</p>
+<p>8 F AJ பதினோம்ஜடப்பலன்</p>
+<p>AT Ge</p>
+<p>புக்காஆனிபத்தாமானம்</p>
+<p>82 J யத்தாம்பாலம்</p>
+<p>क क भ)</p>
+<p>புத்தாது பதில்கும் e AD மத்தாம்இடப்பனன் íП (Гу யவுஷ்டிகம்கெஜசாந்தி e The Lind an Gand war ic &amp; Gand</p>
+<p>பூதரிசனம்</p>
+<p>250 ய தபரிமள தேகஸ்த்சகி ாய விக்கொயங்களாற் செ</p>
+<p>3 AL Q</p>
+<p>பெண்சகோதாம் வனப்பாடுசாஸ்தரி</p>
+<p>Quade Carstie Carst</p>
+<p>822 யனிவெண்டாம்பாலம்</p>
+<p>8 B P</p>
+<p>Gat பனிவெல்படாம் இடப்பலன்</p>
+<p>6िव</p>
+<p>M Sr</p>
+<p>பொதுப்படலம்</p>
+<p>பொன்னளை ஞாண் செற்று</p>
+<p>8.15.2.</p>
+<p>பொன்னோப்பூட்ட</p>
+<p>とちめ</p>
+<p>LIN</p>
+<p>பொன்னேர்பூட்ட எருவி பாக்கியபலன்</p>
+<p>டவிதைவிதைக்க</p>
+<p>SA (5</p>
+<p>2.78 பால்லியத்தலே மாதா மா</p>
+<p>மகப்பேற ணமு அதய்குக்காலமும்</p>
+<p>மகாததைப்புலன்</p>
+<p>LANLOVER at ST</p>
+<p>55.4</p>
+<p>டங்கிலிப்பொருக்கம்</p>
+<p>6767</p>
+<p>மச்சினன்மாமி மாண முய் பிணி தாக்கருமம் சிறைஆக் கின கரிக்தாம்</p>
+<p>அதற்குக்காலமும் தோ</p>
+<p>ᡏᡆ᠊ᡏᡴ பிணியோகம்கோழுத்திரி</p>
+<p>வுக்குமுன் மாதாவும் . மா</p>
+<p>தாவுக்குமுன் தொஷு Eursia</p>
+<p>367 IL பதாபலன்புக்கோடலன் வி</p>
+<p>LAJ STOT is வேகபலன்</p>
+<p>க்கள் மதி ஆக்திரடலைக் Gurgá,</p>
+<p>6 (5) 5%</p>
+<p>Gurachavio மான திக்கு</p>
+<p>STL F</p>
+<p>கஅஉ போக்கியாதகலை LA GAR GU</p>
+<p>போனிப்பொருக்கம் மறவின் வலமிமும் விலன்கின் சுசு</p>
+<p>ی ہی மற்கைப்புலன்</p>
+<p>4545</p>
+<p>யோனிப்சொருத்தமும் இ</p>
+<p>I II AUGUI (5, 5, 5 (LC)) பகேக்தாப்பொருக்கமும் in Bisa (ipis</p>
+<p>ளுபகனத்திரம்</p>
+<p>82.6</p>
+<p>வது போகமும்மு லகர்ம மாதா தோ அனுக லமாயிருக்</p>
+<p>450</p>
+<p>யோகம் களயோகம் - சசி ககூலி</p>
+<p>வடிசட்சயபோகம் ஆவியோ-கனஉ</p>
+<p>基金压 LI S (Gawa</p>
+<p>5. B</p>
+<p>வயதறியும்படி</p>
+<p>≝ச∣ வருடப்புறப்பு କ୍ଷା ମିଧରୀ ରା m ( wassigs all of as is in an in the with the suppression salis เกา อาวิยาก่อนอีนสารที่ไปเปล</p>
+<p>கக்ச வாக்கியத்து ரூவம் முகர்த்தப்படலம்</p>
+<p>எசு வாசியோகம்</p>
+<p>வித்தியாம்பம்</p>
+<p>255 Annuissio</p>
+<p>672</p>
+<p>எடி விபசாத்தாழ்சிவனம்உருத்- கங்க சுலதா த அறிபும் படி. High in Mining a00 விசயமும் முதற்கர் தாயமும்</p>
+<p>The for Lin min min</p>
+<p>ഷിവലതത് மேகவிகம்பம்</p>
+<p>விருட்சப்பொருத்தம்</p>
+<p>IL SI ursportule wi alaistettio</p>
+<p>2161</p>
+<p>2 BIT பாத்திலையுவத்திலையின் வில்கில் வைகளத்திரசங்- கஉசா</p>
+<p>வினவின் துகைகூடும்கால்வ - காக ursomiegs soului</p>
+<p>4 B 555</p>
+<p>வேசியோகம்</p>
+<p>Ame Bin mouis</p>
+<p>مع بھ</p>
+<p>வேதைக்கடிற</p>
+<p>2.GF</p>
+<p>கை கல்லியன் பதிவிரதை - கூல ur som Gensenia</p>
+<p>ዾ፝፼ቝ ur som ig al signule of</p>
+<p>பொருள் அட்டவண யாத்திலைக்குத்திதியட்சணஉ இஎ</p>
+<p>. 🕰 فر الم فر من uissonis an uis anissiguir aniss</p>
+<p>261 weil Ford is யாத்திலைகாலதோஷு விப்- உடுஅ Han ML is A Duitery</p>
+<p>456 Carson in an apply in 14-2 a</p>
+<p>പ്രഎണ് എ അന്</p>
+<p>பஞ்சாங்கவாக்கியம் க,வித்தோ நா தன்</p>
+<p>நட -பேட போகில்லா தான் உ,வைக்கோகீத்தான்</p>
+<p>ாட்டு-ஞானம்பூணேதல் ரட, வான்புலோகம்</p>
+<p>The on a of lon a cott Gun ச,வீமீதோற்கம்</p>
+<p>ந_எ_கலாவிச்சொல்லீர் ரு,ல்லத்தவன்கோமான்</p>
+<p>க_ அ-சுபதெய்லம்தே</p>
+<p>The Star Car I in in a Car I min கூ வேகயோக் தங்கால் எ, தடம்பெற்றுலாவர்</p>
+<p>சும்-கிளிபுகழும்போனம் அ,விதியோமதியோமோம்.</p>
+<p>சுக-வருகையாழ்த் தம்</p>
+<p>சடை-போகமீர்தபூவே கூலைப்போகீவானில்</p>
+<p>சாட-எலாப்வோ நாலோ ல,தேகும்பென் ஹேசீ</p>
+<p>சுசு-செய்கிற்ருஞ்செய் லக-சேலுமவாரீர் ல் உ- தே ேதா ற் பொருள்</p>
+<p>சு நு-வை தெற்கூடா தென்</p>
+<p>சுசு-சோதப்போமக்கே லாட- தால்போம்வாரும் றசு-கீடர்சுபோ நால்</p>
+<p>சுஎ-செஞ்சொல்மீதாமே லரு-பாலோசை தநால்</p>
+<p>ச' அ-வைப்பாமென்கொங்கைக்</p>
+<p>சக்-சுகியோகானப்போய் லக-குலமின்னேெபண்</p>
+<p>நில்-ஊராகிரோயோகம் லஎ-ஆனை்செல்வப்பெண்</p>
+<p>Ba-51 Garmuillini ல அ-செகாண் போடேல்</p>
+<p>திஉ-கூறு்தேனுவோம் யசு-பண்போசுகமே</p>
+<p>காட்டபாதர்பொன்னம்பலம் உய-கையாதேயால்தேன்</p>
+<p>பு -கூடாதாமாத்தலம் உக-வாழ்த்தீர்வள்ளலே</p>
+<p>ரு/ந.லைக்காகோடையான் உட-ஒதிர் கீண்டான உரட்சிலாசெம்பொற்கொள</p>
+<p>ருக-வாழுஞ்சூலக்கே வ</p>
+<p>ருஎ-கேருங்கேளாயோன் உசு-ஆளுடையோகன்</p>
+<p>ரு அ-யோகர்தாவல்லோன் உடு-சொல்லவாசொற்பனம்</p>
+<p>ருக-அறிகிற்காலம்போம் உகூ-ஐயன்னீ தற்கடல்</p>
+<p>கல-முக்கோபூவோமான் உஎ-விமானூலாம்கலம்</p>
+<p>கூக-காடுவேறற்றுல் உடி-பூண்டாரேல்போவேரம்</p>
+<p>கூட-கருவல்லோன்பிக்கோன் உசு கோழிக்கோமானே</p>
+<p>சு நடக் தம்புகமின்னே ந.ய-வேறிலாக்கோலம் ங.க.உரு இசதபோ</p>
+<p>சு ச-வெற்றீ ோவாழ்விட்</p>
+<p>சாடு-உற்றிடானந்தீர் ILE_GIIGENSIBI 55</p>
+<p>สะสะคิษ เกิงแต่ต์ ரடாடவிணேசோபர்தான் or of mayie Bra (bio</p>
+<p>ளம்...தைப்புறைபோமோ 5.5. - ST Sid &amp; Con Gui mi</p>
+<p>கமக-பற்றீர்கற்றுமோ எய்-ஊற்ஸ்விட்டாருண்</p>
+<p>கம் -கூடிர்பின்கோலம் எ க-அருளெங்கோமலன் நேம்</p>
+<p>கலாட-சேருஞ்சுகமன்றே எட-வேறபடாதென்போ ade-GanGisievCui எடி-குருபுன்கோடேன்</p>
+<p>கல் நு-போ தபோடன் பாம் ลร-CuippimewCa</p>
+<p>கலகு-உளினிற்சார்வாம் எடு-போதறிவே கொ</p>
+<p>கும் எ-தெளி நாளை எபியோ</p>
+<p>கம் அ-சருடை மணியே எட்ட-முத்தார் துலைழை ธาต-สินเติดารแข่ง</p>
+<p>கலகூ-நாறுகிற்போகீர் எ அ-எனோசயோகம்</p>
+<p>கஉய-ஆடல்செகவீடே எக்-கைழில்கீக்காப்யோகம்</p>
+<p>கஉக-அம்பாம்போதும்</p>
+<p>கஉட-வைமன்புகழும் JE-Calevinsium</p>
+<p>கஉா_-வீறிசையாமுன் AL-FINIER GLIGFIN</p>
+<p>கஉ.சு-யானுன் சிவனு போ அடைகுலச்சிலன்பொன்னே</p>
+<p>கஉரு-போகவேக்காபூல் அசு-ஐயங்குடாரோ</p>
+<p>கஉசு-புமா கா தவெண்றோ அடு-எட்ட பென்போகம்</p>
+<p>கஉ எ-யிடி பூ தா தென் அக-விட்டி காம்மலமோ az a- NI otliGuració GLON அஎ-மோகடில்போகான்</p>
+<p>கஉரு-தேனீதானே அ_-ைவத்தீர்தீ மால்</p>
+<p>காடல்-ஒருக்கன்பொய்யை ay 5- Sile Gill pain ana-Quiji Comine i eve on a கூய- இருவே பணியே ம்</p>
+<p>காடஉ-தேதேதோமோகும் 5.5-Cousias out Gove</p>
+<p>காட ட - கீட்தால்பத்தோதல் கூட-சேருவெல்றேத்</p>
+<p>காடு அறத்தான் சார்போகம் கூட-ஆசுவன்படிடா</p>
+<p>காட (நி-மூர்த்தில் வின்கழல்</p>
+<p>க்க க- தேடுமின் மா தலம் கச-ஊர்புகும்போதம், கடு-வேண்டோமோயாதும்</p>
+<p>கடவ-மின்னேடுப்கோள் கையின்டாய்க்க்கொற்புவன</p>
+<p>காட ____ மன் கேலைன் 5. a - y &amp; Bille &amp; Bari s.F. F.- C, &amp; Cour Car Car + og க அ- ஆமோ விடேகமைன்</p>
+<p>கசுய்-பூதங்டகனே கை-தி வென்பதென்ற ara-Garfinginas m-Qui i pomin Gur à Cosin</p>
+<p>கசூ - பூல் நாலோ கான் க-மேலோகுணமே</p>
+<p>கசாட-கிரின் கலல்லாடுற m2-Quin DiGen wa Gan</p>
+<p>கசுச-பூலா தாம்பொழில் ME-CEENLOWE GUE</p>
+<p>கச ர - கீதக்கு ண மிக்கே ! ன் איייישיישיישי</p>
+<p>கசுக-பெறம்பேருகில் m B-aL Cov Cursus</p>
+<p>EFOT-Ento OTIBOULOT. ாக்-மேன் போகாடே பலம்</p>
+<p>கச அ- மெய்யா நால்பாடீர் ாஎ-வீமலில்கோன்பதம்</p>
+<p>கசுக-பதமோபற்றும்போம் ள அ-யேதா முகயலா<sup id="fnref:p10-1"><a class="footnote-ref" href="#fn:p10-1">4</a></sup></p>
+<p>ககாடை உற்றப்பாராயோ க இட எர்த் தவாய் நால் eser CapfisCarou க ராட சூலியெங்கோகொன்</p>
+<p>ககாடு-ச்பகாளமெய்த்தலம் கரிச-சேடீர்கற்றுவென்</p>
+<p>கக்கூ-தேவலைக்கால் பன் கருரு-பாசு நசொல்லே</p>
+<p>สรดภา-อเทริสเปนและ கருகா-சா ஜீலாயனே at al- Canforman க இஎ-கூறுளிக்கே கே</p>
+<p>8 55 55 - 50 Will GLI Genton Cara</p>
+<p>உள- அமவோர்க்காணில் கரு அ-கருவூர்க்கதையோ BB-optimiler illiniles ovic ens-Gooffe Gove BGER கசுல-குருஞானக்கோலம்</p>
+<p>உள தர்வன்செங்கல் மா ச சாடி - சிரி துலாம்போசம்</p>
+<p>உளாடை உற்றோ பபோதும் ககை டோதேனேகவான்</p>
+<p>உளது-செஞ்சொலுணரும் கசூரட-செல்வசோவாழ்பயர்</p>
+<p>உளரு-செஞ்சடை வணும்</p>
+<p>உளக.-சிரினிகள் னூல் கக்கு-உம்றாதாமோ ககு நுறுபாதலம்</p>
+<p>உாஎ-தருமெய்யாரூர் கக்க-ஆர் வூறதே</p>
+<p>உள் அ-கடலாங்கல் வெனன்</p>
+<p>உளக-வீழான் கசுது-நூற்பலயோகம் epon sit</p>
+<p>Gail கசா அ- நால டோகாலம்</p>
+<p>Guain கக்கூ-உம்றேதல்போய்றன்</p>
+<p>உளல்-சைவாயோகல்கடேன் கஎய-ஊரில்புகலான்</p>
+<p>உகக-சித்தாசமானே களக-ஒடாகோமாலா</p>
+<p>உ கட கன்றேமென்கொங்கை</p>
+<p>உசாட-அதிகம்பானை கஎஉ-லைய+ம்பதயோ கஎநட-நீடிட்சோனியோ en-Briffordentei கஎ ஈ-கீரோ மேலொன் டா</p>
+<p>உகரு-ஒதர்செல்வரேலம் கஎரு-கை இரபல் தாடார்</p>
+<p>2. 55- ou is sai a sa i a sa coo GLI south கஎசு-பூணீர்முக்கோடுபோன்</p>
+<p>உகஎ வைத்தீர்மாதக்கடல்</p>
+<p>உக பு-பூல்ல டோர்கு ணப்பலன் களை-இடுவைக் துங்கோன் கஎ அ-வேசோகோ பு</p>
+<p>உகக்-க்கமென்போமோ கஎக-வெண்பாவேத நால்</p>
+<p>22 D- Contor is soid CLID க ஆல்-உட்சோ நசொய்கென்</p>
+<p>உடான்தைன்கோலம் க அக-போமோ செய்பேன்</p>
+<p>உட-குன்றவிரத்தரோ- க அஉ-போதகஞ்சொல்மேன்</p>
+<p>உ உரு - கீழம் துலாமதோ க அரடு - ைதபோசுகமே</p>
+<p>உஉச-தாரும்மெய்யோதான் க அச-என் றவே காவேன்</p>
+<p>உ.உரு-கல்படிபோகாய்கான் க அரு ஒதன் மறையோ</p>
+<p>225-69 66 เมื่อง (381190) க அகு-மை இறம்பானை</p>
+<p>2267-แล เองกฎต่องสายแก க அஎ-மா தசேலே லாலோகம்<sup id="fnref:p11-1"><a class="footnote-ref" href="#fn:p11-1">5</a></sup> er p-Carperis is monstar.</p>
+<p>உசாட-உற்றாதாங்கோட்டம் en G-gulini Gallani</p>
+<p>2.5-5-DEINGNIMLGUILANI</p>
+<p>உசடு-காட்டாதகாரணம் 2. The strong was about Co உரு.ஏ-கூறீர்ழுன்போலே</p>
+<p>உசசு-சுதியின்பேடிசொல்சொல் உட அ-கூறின்கைவன்பேர்</p>
+<p>2 FGT-BOOT LEIGEGUN உருக-குடியின்போலைக்கோம்</p>
+<p>உச அ-வி மீசர்வா சேர்கோன் 2. P D-ani ai Gani a Com Gur e.s.a. m Danie Gersie Connie</p>
+<p>ஆக வாக்கியம்-உச அ, உசஉ-குறிப்படமோடல்</p>
+<p>பஞ்சாத்கலாக்கிய-முற்றிற்று,</p>
+<p>வாக்கியம்புறைதீர்க்கும்வகை.</p>
+<p>எந்தவாக்கியம் பிழையாக இருக்கிறதோ அந்த வாக்கியத்தை உச அற்கழித்து, மீக்த சேடத்தன் எஸ்னோபுடைய வாக்கியத்தைக் கடை வாக்கியத்தும் கழித்துக் கண்டது, மிழைதிர்க்த வாக்கியமாம் கடை வாக்கியத்தில் எடுக்கக்கூடாமற் போமாயின்-இராசித்தானத்தில் De-கட்டிக்கொல்கு எடுக்கவும்.</p>
+<p>முருகக்கடவுன் இனே.</p>
+<p>சோதடக்ரொகிந்தாயணி ar CIDHID man was with epovação - 2. contajão ur ug r in.</p>
+<p>விகாயகருர்க்க-முருகக்கடவுள் சாள்வது.</p>
+<p>இவர்கள் வணக்கம்.</p>
+<p>Gaffine Gaim un. (க)ஐந்தாருவானதொடுக்காடர்மறைக்கே வகிகாகச்</p>
+<p>சிக்தாமணிமாலேசெப்பவே—கொக்தார்</p>
+<p>குழதுமையாடக்கக்குலவுக்குஞ்சாமுங்</p>
+<p>கழலணிவேற்வாணியுமேகாப்பு.</p>
+<p>(இ-ள்) பஞ்சதாருக்களாலும் சூழப்பெற்ற தொடுக்காடாகெய _டேசுரர்பேரில் சோதிடக்கொகசிக்காமணி என்றெரு நாடாலதொடுத்த ம்கு வாசனேகிறைக்க அளகபாரத்தின்புடைய உமா மஹேஸ்வரியான் பெற்ற மேலாகியவிகாயகருடி திரம் விசகண்டையைத் தரிக்கப்பெற்ற முருகக்கடவுளும் சாஸ்வதியும்காப்பாம் - எ. விமேசாக்குமேதாட ரத்தியென்றம் பெயர்ஆகவே மறைக்கோன் என்றனர்,இஃ. ஆபியடுக പപ്പങ്ങങ്ങ്ങ്</p>
+<p>வீமோர்வணக்கம்,</p>
+<p>எழுசேர்க்கழிலாகிரியச்சக்கவிருத்தம் (உ)கதாவனமதியுமங்காரகன்புக்கியுங்</p>
+<p>கருணேயுள்கார்கு கல ஓழங்</p>
+<p>காரவன்களியுமிராகுவுக்கே தவுக்</p>
+<p>களு தம் லைகு கபமாகாற் பதிரொமிடமுவக் துச்சஙிலைபாய் கின் ந கரிவினின் மகிழ்ந்தருள்செயப் பங்கபன்செக்கண் மான் முதலான தேவரும்</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0002.jpg" alt="Page 2 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1434" height="2388">
+<figcaption><strong>Scan page 2.</strong> Page 2 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 1–13 of the <a href="https://archive.org/details/dli.rmrl.035478">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p3-1">
+<p>ஆகாயம்- அறிபும்படி.</p>
+<p>2.DA</p>
+<p>at H S, II F &amp; M [Skt.] Jugsing I was all upin ஆருடதக்கில் பலன்</p>
+<p>அசு இலக்கின் பாவம்</p>
+<p>[Skt.] 6</p>
+<p>[Skt.] அரும் இடப்பலன். Digitized By Roja Muthiah Research Library&#160;<a class="footnote-backref" href="#fnref:p3-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p4-1">
+<p>sio g Dujio Eng.</p>
+<p>En In&#160;<a class="footnote-backref" href="#fnref:p4-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p4-2">
+<p>&#36;65&#36;&#36;</p>
+<p>見成び எட்டசம்தடப்பலன்</p>
+<p>[Skt.] S</p>
+<p>ar will win</p>
+<p>2.89 [Skt.] </p>
+<p>காமாதியஞ்சக்கிரக்கில் அறியு-இசு</p>
+<p>162 agissig</p>
+<p>fn D</p>
+<p>[Skt.]</p>
+<p>22.7</p>
+<p>siwessinow</p>
+<p>2.2.57 Tyring Linna</p>
+<p>ariv golying a priorie</p>
+<p>52.4</p>
+<p>ธิรธยุญฒ</p>
+<p>42_M_</p>
+<p>BIADOVA-FOLUIÁGUDOV Digitized By Roja Muthiah Research Library&#160;<a class="footnote-backref" href="#fnref:p4-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p10-1">
+<p>இல்-பாடிந்தோகும் Digitized By Roja Muthiah Research Library&#160;<a class="footnote-backref" href="#fnref:p10-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-1">
+<p>- 4- [Skt.] &#36; [Skt.] </p>
+<p>உஉகு-இர்கீர்பால் கண்டார் க அஅ-லைச்சிவமாம்போகம் க அக-பிறவிபோலள்ளல்</p>
+<p>உரும்-பெட்ளர் நாருஞ்சீர் ககூற-கத் நால்கல் வடனம்</p>
+<p>உதைக் தாதாடுவாகலாதம்</p>
+<p>e.r.2-muifsiGi 550 do - En Di Car Blowin</p>
+<p>உருந்து விண்டு பாற்று வி கை - ஆரும்போக ஹென் ரோ Digitized By Roja Muthiah Research Library&#160;<a class="footnote-backref" href="#fnref:p11-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-note-on-this-edition.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: A Note on This Edition">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+A Note on This Edition
+</div>
+</div>
+</a>
+<a href="chapter-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: கீமேசாஉள் பாடையான">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+கீமேசாஉள் பாடையான
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
