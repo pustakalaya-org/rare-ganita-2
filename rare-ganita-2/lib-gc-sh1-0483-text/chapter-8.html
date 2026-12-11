@@ -1,0 +1,578 @@
+
+<!doctype html>
+<html lang="ta" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-gc-sh1-0483-text/chapter-8.html">
+<link rel="prev" href="chapter-7.html">
+<link rel="next" href="chapter-9.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. ஐந்தாஞ் சூத்திரம் - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. ஐந்தாஞ் சூத்திரம்
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Civañān̲acittiyār (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+சிவஞானசித்தியார்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+உரையாசிரியர் வரலாறு
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+தருச்சிற்றம்பலம். / உரையாசிரியர் செய்த துதி
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+பாயிரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. முதலாஞ்சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. இரண்டாஞ்சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. நான்காஞ்சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. ஐந்தாஞ் சூத்திரம்
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-8.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. ஐந்தாஞ் சூத்திரம்
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 ஐந்தாஞ் சூத்திரம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ஆறுஞ்சூத்தாம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ஏ ழாஞ்சூத் திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. எட்டாஞ் சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ஒன்பதாஞ்சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. பத்தாஞ்சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. பதிறோஞ்சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. பதினோஞ்சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. பன்னி என்டாஞ்சூக் திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. பன்னிரண்டாஞ்சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+அரும்பதப்பொருள்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+பாட்டுப் பக்கக் குறிப்பகராதி
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 ஐந்தாஞ் சூத்திரம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4">Chapter 4: ஐந்தாஞ் சூத்திரம்<a class="headerlink" href="#chapter-4" title="Permanent link">&para;</a></h1>
+<h2 id="41">4.1 ஐந்தாஞ் சூத்திரம்<a class="headerlink" href="#41" title="Permanent link">&para;</a></h2>
+<p>க அ0 பஞ்சபூதங்களோடு கோத்த பஞ்சகலேகளோடு கோத்தஞ்சுபகுப்பாய்த் தத்துவான்மா வென்கின்ற தத்துவங்களிலேதான் காண்க;</p>
+<p>பஞ்ச கலேகளோடு கோத்த அந்த ரான்மா வென்கின்ற அதிசூக்கு மாதி வைகரியர்தமாகிய பஞ்ச வாக்குகளிலேதான் சாண்க;</p>
+<p>பஞ்சகவேகளோடு கோத்த தாலதா தாலசூக்கும சூக்குமதா சூக்கு மதம சீவான்மா வேன்கின்ற அகங்காரங்களிலேதான் காண்க;</p>
+<p>(பஞ்சகலேகளோடு கோத்த மர்தொன்மாவென்கின்ற மர்திரகலேக ளிலே மூலாவத்தை ஞானசித்தி வசனப்படி முன்புதானே காண்பித் தோம்.)</p>
+<p>இப்படிக்காண்பித்த சுத்தாவத்தா பேதங்களெல்லாஞ் சாக்கிராதி துரியா தீதாந்தமாய் முன்சொல்லிய அசுத்தமாகிய கீழாலவத்தை ஐந் தையும் முறைமையிற் சயம்பண்ணும் பிரத்தியாகாரம், தாரண, தியா னம், சமாதி, சாட்சாத்காரம் என்கின்ற அங்காங்கியோக ரூபமாகுஞ் சாக்கிரம், சொப்பனம், சுழுத்தி, தரியம் தரியாதீதமென்கின்ற அவத் தை யைக்தாய் ஒன்றுயிருக்கிற சுத்தாவத்தை யொன்றிலே சுருக்கப் படும்.</p>
+<p>நான்காஞ் சூத்திரம்</p>
+<p>முற்றிற்று.</p>
+<p>ஆ தருவிருத்தம்-உருரு.</p>
+<p>ஐந்தாஞ் சூத்திரம்.</p>
+<p>இவ்வான்மாக்க்ளிடத்துத் தமது முதலுபகார</p>
+<p>முணர்த்துகின்றுர்.</p>
+<p>பொறிபுலன்காணமெல்லாம்புருடனுலறிந்தான்மாவை</p>
+<p>யறிதராவவையேபோலவான்மாக்களனேத் துமெங்குஞ்</p>
+<p>செறிதருஞ்சிவன்றனுலேயறிந்திடிஞ்சிவணேக்காணு</p>
+<p>வறிதருஞ்சிவனேயெல்லாமறிக்தறிவித்து ிற்பன்.</p>
+<p>(இ-ள்) பொறி = பஞ்சேக்திரியங்களாகிய புறக்காணங்கள்; ணம்=மஞதி நான்காகிய உட்கரணங்கள்; புலன்=விடயங்கள்; புரு டனல்=ஆன்மாவால்; அறிந்து; (சிற்சத்தியோடு புணர்ந்துணர்தலால் அறிந்தென் றபசரிக்கப்பட்டது); ஆன்மாவை = பிரோகனுகிய புருடனே; அறிதாா—காணு; அவையே போல—அந்த இருவகைக் காணங்கள் போல; ஆன்மாக்கள்; அணத்தும் = எல்லா விஷயங்களேயும்; எங்குஞ் செறிதருஞ் சிவன்றன் ஒலே = எவ்விடத்தம் பரிபூரண ஒயிருக்கு மீசு வரனலே; அறிந்திடும் = தூல சூக்கும பரசரீரங்களேப் புணர்த்திப் போதிப்பவுணரும்; சிவணக் காணைபிரோகனுய் நிற்கு மீசுவரணப் பாரா; அறிதருஞ் சிவனே = சுவதந்தர வறிவனுகிய வீசுவரனே; எல் லாமறிர் தறிவித்து ரிற்பன் = முன் சொன்ன முறைமையிற் சகலமு முனர்க் துணர்த் தியிருப்பன். அருகன் ஈசுவரனறிவிப்பானுகில் அறிவு அளேவர்க்கு மொரு படித்தாக</p>
+<p>வேண்டு மென்ன மறத்துளைக்கின்றூர்.</p>
+<p>இறைவனேயறிவிப்பானேலீண்டறிவெவர்க்குமொக்குங்</p>
+<p>குறைவதிகங்கடத்தங்கன்மமேற்கோமான்வேண்டா</p>
+<p>முறைதருஞ்செயற்குப்பாருமுளரிகட்கிரவியும்போ</p>
+<p>லறை தருக் தத்தங்கன் மத்தளவினுக்களிப்பனு தி.</p>
+<p>(இ-ள்) இறைவனே யறிவிப்பானேல் = சிவனே போதப்பஞகில்: ஈண்டறிவெவர்க்கு மொக்கும்—இவ்விடத் துணர்வு எல்லார்க்கு மே ருது குறையாது ஒத்திருக்க வேண்டும்; குறைவதிகங்கடத்தங் கன்ம மேல் — அறிவின துயர்ச்சி தாழ்ச்சி புண்ணியபாக தாரதம்பியத்தா லென்று நீர் சொல்லில்; கோமான் வேண்டா=ஒரு காரியத்துக் கிரு காரணங் கற்பிப்பது கற்பனு கௌரவ மென்னுக் தோஷம் வருமாத லால் ஈசுவானறிவிப்பா னென்பது சொல்ல வேண்டுவதில்லே; (சத்தி யம் நீ சொல்லியது அநேகாந்திகனுயிற்று, அதெப்படி?) முறைதருஞ் செயற்குப்பாரும் = மர்த தீவிராதி தொழிற்கு மர்த தீவிராதி பலம் பலிக்கும் பொருட்டு வேற காரணமாகிய பூமியும்; முளரிகட்கு = பக்குவ முறைமை தப்பாத லருக்தாமரைப் பூவுக்கு; இரவியும் போல் =சூரியனு மொப்ப; அறை தருர் தத்தங் கன்மத்தளவினுக்கு அளிப் பன் — சொல்லப்பட்ட பலவித பக்குவ சககாரிகன் மங்களேப் பின்செ ன்ற உயிர்களேப் போதிப்பன்.<sup id="fnref:p189-1"><a class="footnote-ref" href="#fn:p189-1">1</a></sup></p>
+<p>மறிந்திடுந்தன்கனயுந்தானறியாமையானுந்தானே</p>
+<p>யறிந்திடுமறிவனன்றுமறிவிக்கவறிவனன்றே.</p>
+<p>(இ-ள்). அறிந்திடுமான்மா = அறியுந்தன்மையை யுடைய உயிர்; ஒ ன்றை = சத்தமுதலிய விடயங்களி லொரு விடையத்தை; மற்றென்றுல் =சோத்திரமுதலிய விர்திரியங்களி லோரிர்திரியத்தால்; அறிதலா னும்=உணர்தலானும்; அறிர்தவை மறத்தலானும்=உணர்ந்த சத்தமு தலிய விடயங்களே மலத்தோடு தமோகுண மருவ நின் வறுதலானும்; அறிவிக்க வறிதலானும் — அறிந்தவன் போதிக்க வறிதலானும்; அறிந்தி டுக் தன்னேயுக் தான தியாமை யானும் = தன்னே கானென்று சுவசம்வே தனுப் பிரத்தியட்சத்தினுற் கிஞ்சிஞ்ஞ கிஞ்சித் கர்த்தாவாகி யறிர்தா அம், சர்வஞ்ஞனுயும் சர்வகர்த்தாவாயும் சிவணப்போ லிருக்குர் தன் னே யுள்ளபடி யுணரா திருத்தலானும்; தானே யறிர்திடுமறிவனன்றும் —மலம் சிற்சத்தியை மறைத்தலால் மறைப்பில்லாத முத்தியிற் சுவ தர்தோ வறிவனுவும் பெத்தத்தற் சுவதர்திரவறிவனல்லனும்; அறிவி க்கவறிவனன்றே – சிவன் பரதேகஞ் சூக்குமதேகர் தாலதேகமாகுர் திரிதேகங்குளைக்கூட்டிப் போதிப்பக் கிஞ்சிஞ்ஞஞுடிரைப்பன்றுனே. (கூ)</p>
+<p>சிவன்போதிக்கு முறைமையைப் போதிக்கின் மூர்.</p>
+<p>கருவியாற்பொருளாற்காட்டாற்காலத்தாற்கருமங்தன்னு</p>
+<p>அருவிலைளவானூலாலொருவனுைனர்த் தலானு</p>
+<p>மருவனுபுண்மைதன்னிலறியாமனிற்றலானு</p>
+<p>மொருவனேயெல்லாத்தர் அமுணர்த் துவனருளிஞலே.</p>
+<p>(இ-ள்). கருவியால் = பிரகிருதி குணதத்துவ நீங்கலாகக் கலாதத் துவ முதல் இந்திரிய மீருகுங் காணங்களால்; பொருளால்—பூததன் மாத்திரை முதலிய தத்துவத் துதித்த மாலே சர்தனம் மகளிர் முதலிய போக்கிய வஸ்துவிஞல்; காட்டால் — சூரியப்பிரகாச முதலிய வொளி யால்; காலத்தால்—ஙியதி துணேயாகுஞ் சூக்குமகால தத்துவப்பிரே ரண சகாய தூலகால தத்துவ காரியமாகிய செல்கால நிகழ்காலம் வரு ங்கால மென்கின்ற காலத்தால்; கருமந்தன் ஞல்—புண்ணியபாவ மெ ன்கிற வதிஷ்டத்தால்; உருவினுல்=(கருவியாலென்பது சூக்கும தேகத் தாலென் அபொருளாதலால், உருவிஞலென் றது) தாலசரீ ரத்தால்; அள வால்=(முன் கருவியா லென்றது கொண்டு பொருள் மறைப்புப் பொ ருந்தாத கருவி கலக்குஞ் சிற்சத்திப் பிரத்தியட்சஞ்சித்தித்தலால், இவ் விடத்து அளவாலென்றது) பொருள் மறைப்புப் பொருந்திய கருவிகல க்கு மிலிங்கஞ் சேர்ந்த சிற்சத்தி யனுமானத்தால்; நூலால்=பொருள் மறைப்பு பொருந்திய கருவிகலக்குஞ் சத்தஞ் சார்ந்த சிற்சத்தி யாகு மாகமத்தால்; ஒருவஞல்—ஆகமத் தடங்கும் உலோகவாதத்தால்; உண ரத்தலானும்=போதித்தலானும்; உண்மைதன்னி லருவனு யறியாமனி ற்றலானும் = கேவலத்துத் தால சூக்குமபரதேகங்க ளில்லாதிருக்கவுஞ் சுவதந்திர வறிவனுய்த் தோற்று திருந்தாலும்;</p>
+<p>(சிவன் முத்திவியத்த பண்ணுமிடத்துக் கருவியின் மறையாது பண்ணி உணர்த்தி நிற்றலானும் என்றும் பொருள்) ஒருவனே = ஒப்பற் ற சிவனே; எல்லாத்தானும்=சொல்லிய கருவி முதலியவற்றுல்; உணர் த்துவன் —போதிப்பன். சிவன் கலாதத்துவாதி சுருவி விளக்குக் கலப்பின்றி நின்மல சிற்சத்தி</p>
+<p>மாத்தொத்தாற் சுவ தந்திர வறிவனுயிருப்ப னென்பது</p>
+<p>தோற்று விக்கின் ரூர்.</p>
+<p>கருவியும்பொருளுங்காட்டுங்காலமுங்கன்மக்தானு</p>
+<p>முருவமுமளவு தா அமொருவருமுணர்த் தலின் றி</p>
+<p>யருவனைகிலமெல்லாமறிந்தவையாக்கிவேறு</p>
+<p>யொருவனேயுயிர்கட்கெல்லாமுயிருமாயுணர்த்திஙிற்பன்.</p>
+<p>வெளிப்பொருள்.</p>
+<p>(இ-ள்). சிவன் சித்தசித்துக்களேச்சேட்டித்தாலும்மாயை முதலிய சடபதார்த்தத்தோடு விகாரதோஷ்மு மசேதனதோஷமும் வருமாத லாற் சம்யோகசம்பர்தியாயிரான்;மாயைமுதலிய வஸ்துவும் அவனிடத் தசேதன தோஷம் வருமாதலாற் சமவாய சம்பர்தியாயிரா; விகார தோஷமும் ஏகான்மப்பிரசங்கமு முறைமையில் வருமாதலால் ஆன்மா க்களிடத்த மவ்விருவகைச் சம்பர்தியாயிரான்; காந்தஞ் சன்னிதி மாத் திரத்தால், இரும்பிற்போற் சித்த சித்துக்களேத் தோடாது சங்கற்ப ரூப சத்தி விஷயீகரித்தலாகிய தனது சன்னிதிமாத்திரத்தாற் சித்த சித்துக் களிற் காரியங்காணு மென்று செப்புகின்றுர்.</p>
+<p>இறைவன்றன் சன்னி திக்கணுலகின்றன் சேட்டையென் னு</p>
+<p>மறைகளுமறந்தாய்மாயைமருவிடான்சிவனவன்க</p>
+<p>ணுறைதராதசேதனத்தா லருவுடையுயிர்கட்கெல்லா</p>
+<p>நிறைபரன்சன்னி திக்கணீடுணர்வு திக்குமன்றே.</p>
+<p>(577)</p>
+<p>வெளிப்பொருள். சரீரிகட்கே கர்த்திருத்துவங் காணப்படுதலாற் சரீரமில்லாத பரமசிவ</p>
+<p>தைத் பிரபஞ்சங் காரியப்படு முறைமை பெப்படி யென்ன, ஆன்மா</p>
+<p>வினது சங்கற்ப மாத்திர சன்னிதானத்தாற்றனது சரீரத்தில் நட</p>
+<p>த்தல் இருத்தல் முதலியகாரியங் காணப்படும்; இது சிவனது</p>
+<p>சங்சற்பமாத் தொசன்னிதானத்தாற் றனது சரீரமாக வுபசரிக்கப்</p>
+<p>பட்ட பிரபஞ்சத்திற் சிருட்டி முதலிய காரியங் காணப்படும் என்</p>
+<p>அம் பின்னந்தச் சிருட்டி முதலிய கிருத்தியஞ் சிவனிடத் தசைத</p>
+<p>லில்லாமற் பிரபஞ்சத்தி லசைத்தலாய்த்தோற்றுமதே நடனமென்</p>
+<p>றஞ் சொல்லுகின் மூர்.</p>
+<p>உலகமேயுருவமாகயோனிகளு அப்பதாக</p>
+<p>விலகுபேரிச்சாஞானக்கிரியையுட்கரணமாக</p>
+<p>வலகிலாவுயிர்கட்கெல்லாமிருபயனைவைந்து</p>
+<p>நலமிகுதொழில்களோடுநாடகநடிப்பதைன்.</p>
+<p>(இ-ள்) உலகமே யுருவமாக — தாத்துவிக சூக்குமதேகதத்துவ புவன பௌவன தேகச்சிறப்பு பொது பொதுச்சிறப்புப் பிரபஞ்சமே உபசார கற்பனே காட்டிய தூலசரீரமாக; (அல்லது) அந்தப் பிரபஞ்சத்திற் பரநா தப் பிரதேசத்திருக்கும் இந்திகை, தீபிகை, ரோசிகை,மோசிசை,ஊர்த்து வகை ரூப மாகத் திவ்விய லிங்கத்திலிருக்கும் நாதாந்த சூக்குமாதி சத் திகலா கர்ப்ப வபரநாத பஞ்சகலா புஞ்சமேதா ன்பசார கற்பனே காட் டிய தால சரீரமாக; (அல்லது) அந்தவிரு சரீரோ பாதியுற்ற ஈசானி பூர ணி ஆர்த்தி வாமை மூரத்தியென்கின்ற அஷ்டத்திரிம்சத்கலாபேத பஞ் சத்திகலேயேதான் உபசார கற்பனே காட்டிய தால சரீரமாக;</p>
+<p>யோனிக ளுறுப்பதாக=தேவ நாமிருக பசுபட்சி முதலியவற்றிற் றால சரீரங்களுபசார கற்பனே காட்டிய புறவுறுப் பவயலங்களாக; (அல்லது) அவ்வுறுப்பு பாதியுற்ற அனர்த சத்திகளேதா னுபசரர கற் பண காட்டிய புறவு அப்பவயவங்களாக;வியாபினி, வியோமரூபை,அன ர்தை, அனுதை, அனுசிருதை ஆசிய திவ்வியலிங்கத்துச்சத்திருக்கும் பரநாத பஞ்சகலா புஞ்சமுபசார கற்பனே காட்டிய புறக் கரணங்க ளாக; (அல்லது) அந்த விந்திரிய வுபாதியுற்ற ஆரணி சனனி ரோதயித் திரி என்கின்ற திரி சத்திகலேகளே தான் உபசார கற்பனே காட்டிய புற க்கரணங்களாக;</p>
+<p>இலகு பேரிச்சா ஞானக் திரியையுட் கரணமாக = திவ்வியலிங்கத் துச்சந்தாக்கியிருக்குஞ் சமனுகலே உபசார கற்பனே காட்டிய அந்தக் கர ணமாக; (அல்லது) அந்தச் சமதைலே யுபாதியுற்றீ ஆதி சத்தி முன் பின் ளுகப் பிரகாசித்துப் பெரிதாகிய இச்சாசத்திஞானசத்தி கிரியாசத்தித் திரிகலா புஞ்சந்தான் உபசார கற்பனே காட்டிய அந்தக்கரணமாக;</p>
+<p>புறக்கரண முட்காண மிரண்டுஞ்சூக்கும தேக மாதலால், உன்ம ளே யுபசார கற்பனே காட்டிய பரதேகமாக; அல்லது அர்த உன்மனே யுபா தியுற்ற பரா சத்தி தான் உபசார கற்பனே காட்டிய பரதேகமாக; இப்படி விசுவசரீர, வயிர்தவசரீர, சாத்தசரீரத் திரிசரீரத்திஞல்,</p>
+<p>அலகிலாவுயிர்கட் கெல்லாம் மிருபயனு=எண்ணிறந்த ஆன்மா க்களுச் செல்லாம் பக்குவா பக்குவம் பார்த்துப் புத்தி முத்திகளுண் டாகும் பொருட்டு; ஐர்து நலமிகு தொழில்சுளோடு நாடக நடிப்பனுத ன் = சிவன் பஞ்ச கிருத்திய மாகிய நிருத்தம் பண்ணுவன். சிவன் அவ்வான்ம வர்க்கத்துச்கு மலத்தின் பச்குவம் அபக்குவம் பார்த்</p>
+<p>து முறைமையிற் சிற்றறிவு பேரறிவு சிற்சத்தியில் விளங்கப்பண்</p>
+<p>ணி முறைமையிற் போகமோக்ஷங்களேப் புணர்த்துவனென் அணர்</p>
+<p>த் துகின் ரூர். தெரிந்துகொண்டொரோவொன்றுகச் சென்றைந்துபுலனும்ப புரிந்திடுமுணர் வினேடுபோகமுங்கொடுத் தியோனி</p>
+<p>[ ற்றிப் திரிந்திமே துவஞ்செய் துசெய்திகண்டுயிர்கட்கெல்லாம் விரிந்திடுமறிவுங்காட்டிவீட்டையுமளிப்பன்மேலோன். (இ-ள்). ஒரோவொன்ருச=ஒவ்வொன்ருக; தெரிந்துகொண்டு = விசாரி த்த ஐயர்திரிவற்ற அறிவிக்குக் கிருகிக்கப்படும்படி பண்ணி; சென்றைர் து புலனும்பற்றி = பஞ்சேர்திரிய வழியறிவு விளங்கச் சத்தப் பரிசரூப ரசகர்தங்களோடு சம்பத்தித்து;புரிர்திடுமுணர்வினேடும்=மாலயிது,ச ந்தனமித,வனிதையிவள்,பாம்பிது,தேளிது, முள்ளிது, விஷமிது, சிங்க நாதமித, உதாமித வென்ருென்றொன்றிற் பண்ணிடும் புத்தியத்தியவ சாயத்தினது அசிதம்ஸபுத்தி விருத்தி, சிதம்ஸ சிற்சத்தி விருத்தி மிச்சி ர சிற்றறிவோடு; போகமுங்கொடுத்து = தரும்பவதனுற் புத்தியில் மா லே முதலானவற்றில் ஒவ்வொரு வஸ்தப் பிரதிவிம்பத்தாற் பரிணமித்த சுகதுக்க மோகங்களிற் சுகமிது துக்கமிது மோகமிது வென்றுட் சுக துச்சு மோசமயமாய்வரும் உள்ளத்தியவசாயத்தினது சிதம்ஸ சிற்<sup id="fnref:p193-1"><a class="footnote-ref" href="#fn:p193-1">2</a></sup> சிற்சத்தி விருத்தி விளங்குதலாகிய போகத்தையுங் சொடுத்து; விரிர் திடு மறிவுங்சாட்டி = சர்வஞ்ஞத்துவ சர்வகர்த்திருத்துவ லட்சண சிவ த் துவரூப சிற்சத்தி விருத்த் பென்கின்ற பேரறிவு பெருந்தொழில் உள விளக்கி; வீட்டையு மளிப்பன் = தனக்கொப்பாகிய மோட்சத்தையுங் கொடுப்பன்; மற்றவை வெளிப்பொருள். கடகாரியம் பண்ணுமிடத்துக் குலாலனுக்குத்தண்ட சக்கராதபோலச்</p>
+<p>சிவனுக்குப் போக மோட்சகாரியம் பண்ணு மிடத்துப் பின்ன கா</p>
+<p>ணமில்லே சகசத்தியே காரணமென்று சாற்றுகின்றுர்.</p>
+<p>அருள து சத்தியாகு மரன் றனக்கருளே யின்றித்</p>
+<p>தொள்சிவமில்லேயந்தச்சிவமின்றிச்சத்தியில்லே</p>
+<p>மருளினேயருளால்வாட்டிமன்னுயிர்க்களிப்பன்கண்கட்</p>
+<p>கிருளின்யொளியாலோட்டுமிரவியைப்போலவீசன்.</p>
+<p>(இ-ள்). அருளது மலமுத்தி சிவத்துவ வியத்திருபவனுக்கிரக கிருத்தியமாவது; சத்தியாகும்—சிவனது சாமர்த்தியமாம்; (சத்தியீன தருளாகிய தொழில் சத்தியாகாதலால் ஆகுபெயராக்கி அருளே அனுக் கிரக கிருத்தியத்தை பண்ணுவது சத்தியென்ற தொசைப்பொருள் விரித்தப் பொருள்சொள்க).</p>
+<p>அருவேயின்றித் தெருள்சிவயில் வே = பிறப் பொருட் பிரசாசமாகிய தீப சத்தியே தற்பொருட் பிரகாசமாகிய தீபமாயுமிருத்தல் போலத் தா தான்மிய சமவாய சம்பந்தினியாய்ப் புறப் பொருளறிவாகிய சத்தியே தற்பொருளறிவாகிய சிவமுமாயிருத்தலால், அவ்வனுக்கிரகத்தைப் பண் ணுஞ் சத்தியினின்றம் பிரித்தப் பக்குவான்ம சிற்சத்தியின தறிவு தொழில்களேத் தனது சத்தியாகிய கரணத்தால் அலர்த்துஞ்சிவ மெனு மொரு பொருள் தரிசிப்பதன்று;</p>
+<p>அந்தச் சிவமின்றி சத்தியில்லே — தற்பொருட் பிரகாசமாகிய தீப மே பிறப் பொருட் பிரகாசமாகிய தீபசத்தியுமாயிருத்தல் போற் மு தான் பிய சமவாய சம்பர்தியாய்த் தற்பொருள றிவாகிய சிவமே பிறப் பொருளறிவாகிய சத்தியாயுமிருத்தலால் அந்தச் சிவத்தினின்றும் பிரி த்துச் சத்தியெனு மொரு பொருள் சாதப்பதின்று; (இப்படி யிருக்கு ஞ் சத்தியே கரணமென் அசாதித்திருத்தலால்;)</p>
+<p>் சண்கட்கிருளிணே யொளியா லோட்டுமிரவியைப் போல; ஈசன் = சிவன்; மன் ஜயிர்க்கு — கிலேபெற்ற பச்குவான்மாவின து சிற்சத்தியாகிய தருஷ்டிக்கு; அருளால் — அநுக்கிரகசத் தியால்; மருளினே வாட்டி — மறை க்கு முறைமையுடைய மலசத்தியைத் திரும்பு முறைமையுடையதாக ச்செய்து; (இருணீக்கத்தாற் கண்ணெளி காண்பதே போலென்படேதக தேசவுவமை வியத்தி கிருத்திய மின்றி யொளி காணப்படுதலால், என் றதில் விருப்பமின்றிப் படலமுத்தி கிருத்திய மாத்திரத்தாற் காணுதிரு ந்து, பின்பு வாசனு முத்தி தேசோபி வியத்திகளே முறைமையி அண் டாச்கும் அஞ்சன சேவோத்தேசன கிருத்தியத்தாற் கண்ணெளி காண ப்படுதல் போல வென்பதே முற்றுவமை யென்றெண்ணி, மலமுத்தி மாத்திரத்தாற் காணதிருக்து, மலவாசன முத்தி சிவத்துவாபிவியத்திக ீளச் சர்ப்ப கஞ்சுகமுத்தி சர்ப்ப சரீர வியத்திபோற் சடுதி முறைமையி லுண்டாகும் யோசனுகுதியோம் தத்தவியத்தியாகு தி கிருத்தியத்தாற் சிவத்துவம் விளங்கிக் காணுமென்று கழறுகின்மூர்);</p>
+<p>அளிப்பன் = (விரிர்திடு முணர்வுங் காட்டி வீட்டையு மளிப்பன் என்ற முன் சொல்லியபடி) மலமுத்தி கிருத்தியத்திற் பின் வாசஞ முத்தி சிவத்துவாபி வியத்திகளேத் தால சூக்கும பா தாரதம்மியக்கிரம கிருத்தியத்தால் பெருந்தொழில் பிரியாத பேரறிவு பெருச்கிச் சிவத்துவ விளக்கஞ் செய்வன்.</p>
+<p>ஐர்தாஞ்சூத்திரம் முற்றிற்று.</p>
+<p>ஆ திருவிருத்தம்-உசஉ.</p>
+<p>ஆமுஞ் சூத்திரம்.</p>
+<p>-mar marca- இப்படி யுபகரிக்குஞ் சிவம் அறியப்படும் பொருளோ அன்ரேவென</p>
+<p>இரண்டு பக்ஷமு மிசையா தென்றிசைக்கின்றுர்.</p>
+<p>அறிவு றம்பொருளோவீ சனறி வுரு தவனேவென்னி</p>
+<p>லறிபொருளசித்தசத்தாமறியாததின்ருமெங்குஞ்</p>
+<p>செறிசிவமிரண்டுமின்றிச்சித்தொடுசத்தாய்கிற்கு</p>
+<p>நெறிதருசத்தின்முன்னரசத்தெல்லாநின்றிடாவே.</p>
+<p>(இ-ள்) ஈசன் — சிவன்; அறிவுறும் பொருளோ — சாத்திய சிவயோ சியாகுஞ் சிவாகமிக்கு அப்பிரத்தியக்ஷக் குறிப் பரோக்ஷ லக்ஷண ஞான த்தால், சித்தசிவ யோகிக்குப் பிரத்தியக்ஷக் குறியபரோக்ஷ லக்ஷண சாக்ஷாத்கார ஞானத்தால் அறியப்படும் பதார்த்தமோ;</p>
+<p>அறி வளுதவனே _ அறியப்படும் பொருளல்லவோ;என்னில் _ என் அ வினுவில்; (இவ்விரண்டு பக்ஷத்துள்) அறிபொருள் — அறியப்படும் பொ ருள்; அசித்தசத்தாம் __ அசித்தாம் சடமாம்; (அசத்தாம் __ அசுத்தமாயை சுத்த மாபையினது காரிய மென்கின்ற காரண காரியப் பொருள் சுத்த மென்ற சொல்லப்படுமாயினும், சித்தைக் குறித்ததுவும் அசுத்தமாத ைால் அசுத்தமாம், அசத்தென்பதறகு இவ்விடத் தசுத்தமென் அபொரு ளுளையாது அசத்திய மென்று பொருளுளைக்கில், வேதார்தமாய்விடும்; அரித்தியமென்று பொருளுரைக்கில் அறியப்படும் பொருளாகிய மாயை மலம் மகாமாயையெனும் பரமகாரணப் பொருளறியப்படுதலால் அரித் தியமாய்விடும்);</p>
+<p>அறிபாததின் மும் – அறியப்படாத பொருள் முக்காலத்திலில்லாத முயற்கோடு போல அசத்தியமாம்; எங்குஞ் செறிசிவம்—எல்லாப் பொ ருளிஜுள்ளும் புறம்பும் வியாபித்திருக்கும் நிருபாதிகான்ம வர்க்கமாகும் சிவம் சிவமாகுஞ் சிவம்; (வியத்தியத்துவைதத்தா லிரு சிவம் ஒப்பாகுஞ் சாத்தியத்துவைதத்தா லொரு சிவம் ) இரண்டு மின்றி — அறியப்படும் பொருளறியப்படாத பொருளன்றி; சித்தொடு சத்தாய் நிற்கும்; (நிற குணமென்ப தறியப்படு மென்று பொருள்);</p>
+<p>சிவயோகியல்லா வுலகத்தாரிடத்தில் மல கன்ம மாயாகாரிய கலாபுத்தியாதி கலோபாதி மகா மாயாகாரிய வாக்குக் கலோபாதி பற றி அது கங்கை, இது காவேரி அறிபவனது விதுவல்லா நான் தேவதத் தன் என்பது முதலாயுதிக்கும் சவிகற்ப ஞானமெனுஞ் செயற்கைச் சிற் அச் சுட்டறிவிற் சற்றர் தோன்று திருர்தாலும், சித்தசில யோகிபோற் சித்தசிவ யோகியாய்ச் சர்வபதார்த்தமும் சாக்ஷாத்கரித்துப் பார்க்க இச்சிக்குஞ் சாத்தியசிவ யோகியிடத்திற் கண்ணெளி முதலிய கரண முதற் புறக்கருவிப் பிரத்தியக்ஷ மிசையாது சிவாகம வெழுத்துக் கண் ணிசைவு பற்றி மலவிருண் மறைப்பைச் சற்றே சிந்துங்கலே விளக்கு முதலிய வுட்கருவி பொருர்திச் சிவசத்தித் தித்தழற் சிவாகம வாக்கியப் பொருள் உழி செல்லுஞ் சிவசத்தி விளக்கிய சிவப்பிரமாண சிற்சத்தி யினது செயலாயுக் தனது செயற்சைச் சிற்றுச் சுட்டறிவினு எற்றற்றுச் சுட்டு விட்டுச் சருங்கி விரிந்துதிப்பதாயும், பிரத்தியக்ஷ மில்லாப் பரோக்ஷ மென்ற வடமொழிபடிக்கும் படர்க்கைச் செயற்கைப்பேரறி வாயும் நாதப் பிரசூதிச் சுத்த வித்தை சுத்த கலேகளே யுள்ளுறை சோதி யாய் வைத்த புத்தியகங்காரங்களினது போதகர்வப் பிரவாகக் தோய் த்து சவிசற்பமாயிருக்கு மறிவிற் பசிதாக மண முதலிய பொருள்போல</p>
+<p><em>Scan pages 188–196 of the <a href="https://archive.org/details/gc-sh1-0483">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p189-1">
+<p>கருத்தாவ றிவிக்க வேண்டி ய தில்லேக் கன் மத்துக் கீடாக ஆன்மாவே</p>
+<p>யறிவானென்ன மறுத் துணர்த் துகின் மூர். அறிந்திடுமான்மாவொன்றைமற்ொென்ருனறி தலானு மறிக்கவைமறக்கலானுமறிவிக்கவறி தலானு&#160;<a class="footnote-backref" href="#fnref:p189-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-1">
+<p>சத்திவிருத்தி அசிதம்ஸ புத்தி விருத்தியில் அமிழ்ந்தி வித்தியாதத்துவ மாத்திரத்தோடு கிளம்பியதின் மேல் விழுந்து பிரிக்கரிதாய் விளங்குஞ்&#160;<a class="footnote-backref" href="#fnref:p193-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-7.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. நான்காஞ்சூத்திரம்">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. நான்காஞ்சூத்திரம்
+</div>
+</div>
+</a>
+<a href="chapter-9.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. ஆறுஞ்சூத்தாம்">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. ஆறுஞ்சூத்தாம்
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,558 @@
+
+<!doctype html>
+<html lang="ta" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-gc-sh1-0484-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. அவத்தையிலக்கணம் - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. அவத்தையிலக்கணம்
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Civañāṉacittiyār cupakkam (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+பதிப்புரை
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. பசுவுண்மை
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. பசுவிலக்கணம் (பரபக்க மறப்பு)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. பசுவிலக்கணம் (சித்தாந்தம்)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. உயிருடற் சம்பந்தம்
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. அவத்தையிலக்கணம்
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. அவத்தையிலக்கணம்
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 அவத்தையிலக்கணம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ஐந்தாஞ் சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. பதி உயிர்களுக்கு உபகரித்தற்காரணம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. பதி உயிர்களுக்கு உபகரிக்கு முறைமை
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ஆமுஞ் சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. காரியப்பிரபஞ்சம் அசித்தசத்து
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. அறியப்படாப்பொருள் இல்பொருள்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. உபகரித்தற் பதியிலக்கணம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. எழாஞ் சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. ஆன்மா சதசத்து
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. எட்டாஞ் சூத்திரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. முதல்வன் ஞானந்தந்து முத்தியளிக்கும் முறைமை
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. உயிர்வர்க்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. தீக்கையிலக்கணம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. அத்துவசுத்திமுறைமை
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. அத்துவலக்கணம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 அவத்தையிலக்கணம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5">Chapter 5: அவத்தையிலக்கணம்<a class="headerlink" href="#chapter-5" title="Permanent link">&para;</a></h1>
+<h2 id="51">5.1 அவத்தையிலக்கணம்<a class="headerlink" href="#51" title="Permanent link">&para;</a></h2>
+<p>ர்தபற்றி அனுபவித்து நிற்கும் அவதாம் சசுலாவத்தை என்றும். சப்பிரதி பா சாக்கிரம் (உணர்த்து முறைமைச் சாக்கிரம், அறிதரு சாக்கிரம்) என் றம் சொல்லப்படும். சப்பிரதி பா - விளக்கமான அறிவ. ச - கூட. பிரதி பா - விளக்கமான அறிவு. அங்ஙனம் விடயங்களே அறிர்துபற்றி அனுபலி யாது கீழ்நோக்கிச் சென்று சாக்கிரம், சொப்பனம், சுழுத்தி, துரியம், தரி யா தீதம் என ஐந்தவத்தையும்படும். இது கீழாலவத்தை என் றும், சகலத்திற் கேவலம் என்றும், காரியகேலலம் என்றும் அப்பிரதிபா சாக்கிரம் என்றும் சொல்லப்படும், கீழாலவத்தையிலே துரியாதீதம் கேவலத்தின் தன்மையை ஒத்திருத்தலால் இவ்வவத்தை காரியகேவலம் எனப்பட்டது. ‘‘டீக்கமிலதித மாசு நிறைந்தகேவலமா கீர்மை.” (சிவப்பிர. செ. 62). அப்பிரதிபா:--அ- எதிர்மறை. பிரதிபா - விளக்கமான அறிவு.</p>
+<p>போழிப்பு. ஆன்மா இலலாடம், கண்டம், இருதயம் ஈாபி மூலாதா ரம் என்னும் இடங்களிலே முறையே சாக்கிரம் சொப்பனம் சுழுத்தி துரி யம் துரியாதீதம் என்னும் ஐர்தவத்தையு முறும்.</p>
+<p>2. கீழாலவத்தையிலே தொழிற்படுங் கருவிகள். 223. சாக்கிர முப்பத் தைக்து நதலினிற் கனவு தன்னில்</p>
+<p>ஆக்கிய விருபத் தைந்து களத்தினிற் சுழுண மூன்று</p>
+<p>நீக்கிய விதயக் தன்னிற் றுரியத்தி லிரண்டு நாபி</p>
+<p>ரோக்கிய துரியா தித துவலின்மூ லத்தி லொன்றே.</p>
+<p>(இ - ள்). சாக்கிரம் முப்பத்தைந்து நுதலினில் - சாக்கிராவத்தையில் முப்பத்தைர்து கருவிகள் இலலாடத்தானத்திலும்,—ஆக்கிய கனவு தன் னில் இருபத்தைர்து களத்தினில் - அதன்பின் உண்டாக்கப்பட்ட சொப்ப வைத்தையில் இருபத்தைர்து தத்துவங்கள் கண்டத்தானத்திலும்,—ரீக்கிய க மூன் மூன்ற இதயம் தன்னில் - இவை இரண்டும் ஒழிந்த சுழுத்தியவத் தையிலே மூன்ற கருவிகள் இதயத்தானத்திலும், — தரியத்தில் இரண்டு நாபி - துரியாவத்தையில் இரண்டு கருவிகள் நாபித்தானத்திலும்,—நோக் பிய துரியாதீதம் நுவலின் ஒன்று மூலத்தில் - முற்கூறிய துரியாதீதத் தைச் சொல்லுமிடத்து ஒருகருவி மூலாதாரத்திலும் தொழிற்படும்.</p>
+<p>தறிப்பு. 1. சாக்கிர முப்பத்தைந்து - ஞானேந்திரியம் ஐந்து, கன்மேந் திரியம் ஐந்த, சத்தாதி விடயங்கள் ஐந்து, வசனுதி ஐந்து, பிராணுதி பத்து, அந்தக்கரணம் நான்கு, புருடன் ஒன்று. ஏ?னய தத்துவங்கள் அறுபத் கொன்றுள், தன்மாத்திரைகள் ஐந்தும் பூதங்கள் ஐந்தும் புறக்கருவிகள் நாற்பதும் ஆகிய ஐம்பது கருவிகளும் தமது சத்தி மடங்கி விணேக்கீடாகத் தொழிற்படாதொழியும். சிவதத்துவம் ஐந்தும், புருடன் கீங்கலாகக் கலா திகள் ஆறும் ஆகிய பதினென்றும், கன்மமில்லா திருக்கையால் முறையே ரித்தல் - சிவதத்துவங்கள் கலாதிகளேச் செலுத்துதல். புசிப்பித்தல் - கலா திகள் போக்கியகாண்டக் கருவிகளே எழுப்பி விடயபோகங்களே அனுப விக்கச்செய்தல்.</p>
+<p>2. கனவு தன்னில் ஆக்கிய விருபத்தைர் து:--சத்தாதி ஐர்து, வசனுதி ஐக்து, பிராதை பத்து, அர்தக்கரணம் நான்கு, புருடன் ஒன்று.</p>
+<p>3. சுழுனே மூன்ற - சித்தம், பிராணன், புருடன்.</p>
+<p>4. துரியத்தி விரண்டு - பிராணவாயு, பருடன்.</p>
+<p>5. மூலத்திலொன்று - புருடன்.</p>
+<p>பொழிப்பு. சாக்கிராவத்தையுறும் இலலாடத்தானத்தில் முப்பத்தை க்து கருவிகளும், சொப்பனைத்தையுறும் கண்டத்தானத்தில் இருபத்தை ர்து கருவிகளும், சுழுத்தியவத்தையுறும் இதயத்தானத்திலே மூன்று சுருவி களும், தரியாவத்தையுறும் நாபித்தானத்தில் இரண்டு கருவிகளும், தரியா தீதாவத்தையுறும் மூலாதாரத்தில் ஒரு கருவியும் தொழிற்படும்.</p>
+<p>3. மத்தியாலவத்தையும் நின்மலாவத்தையும். 224. அறிதரு முதல வத்தை யடைதரு மிடத்தே பைர்துஞ்</p>
+<p>செறிதருங் காணர் தன்னிற் செயறுறுங் கண்டு கொண்ணீ</p>
+<p>பிறிவிலா ஞானத் தோரும் பிறப்பற வருளா லாங்கே</p>
+<p>குறியொடு மஞ்ச வத்தை கூடுவர் வீடு கூட.</p>
+<p>(இ - ள்). அறி தரும் முதல் அவத்தை அடைதரும் இடத்தே - மேற் கூறிய அவத்தை ஐர்தனுள் விடய அறிவைத் தரும் முதலவத்தையாகிய சாக்கிராவத்தை பொருந்துகின்ற இலலாடத்தானத்திலே,—ஐந்தும் செறி தரும் - சாக்கிரம் முதலிய ஐர்தவத்தைகளும் பொருர்தும்,—கரணம் தன் னில் செயல் தொறும் நீ கண்டு கொள் - கருவிகளால் விடயங்களே அறியுஞ் செய்கை தோறும் அவை அதிநட்பமாய் இடையீடின்றி நிகழும் முறை மையை நண்ணுணர்வால் கீ காண்பாயாக, — பிறிவிலா ஞானத்தோரும் - எங்கும் நீக்கமின்றி நிற்கும் திருவருளப்பெற்றோரும்,—பிறப்பு அற-லீடு கூட - பிறப்பு கீங்கி முத்தியடையும்பொருட்டு, — அருளால் - ஞானுசாரிய ரின் உபதேசப்படி.—ஆங்கே - அவ்விலலாடத்தானத்திலே,—குறி பொடும் அஞ்சு அவத்தை கூடுவர் - தமது அறிவை ஒரு குறியின்கண் நிறுத்திச் சாக் கிரம் முதலிய கின்மலாவத்தை ஐர்திணயும் பொருர்துவர்.</p>
+<p>தறிப்பு. 1. அறிதரு முதலவத்தை யடைதரு மிடத்தேயைக் துஞ் செறி தரும்: – மேற்கூறியவாறு இலலாடத்தானத்தினின் றும் டீங்கிக் கீழ்கோக்கிச சென்று கண்டம் முதலிய தானங்களில் அவத்தைப்பட்டு மூலாதாரத்தைப் பொருந்திய பருடன், மீண்டும் அவ்வாறே அவ்வத்தானங்களில் அவத் தைப்பட்டு மேலே சென்று இலலாடத்தானத்திலே அறிதரும் சாக்கிரா லத்தையைப் பொருந்துவன். அறிதரும் சாக்கிரம் - விடயங்களே உணர்க்க முறைமைச் சாக்கிரம், சப்பிரதிபா சாக்கிரம். இச்சாக்கிராவத்தை பொருந் துகின்ற இலலாடத்தானத்திலே சாக்கிரசாக்கிரம், சாக்கிரசொப்பனம், சாக்கொ சுழுத்தி, சாக்கொ துரியம், சாக்கிர துரியாதேம் என ஜர்தலத்தை கிகழும். இது மத்தியாலவத்தை என்றும், சகலத்திற் சகலம் என்றும், காரியசகலம் என்றும், கிலேயிற்படு மவத்தை என் அஞ் சொல்லப்படும்.</p>
+<p>2. காணம் தன்னிற் செயஹெற் காண்டல் - சாக்கிர சாக்கிரம் முத லிய ஐந்தவத்தையிலும் ஆன்மா அந்தக்கரணங்கள்வாயிலாக அவ்வப்பொறி களால் அவ்வவ்விடயங்களே உணர்ந்து அவ்வப்போது அவ்வவ்விடயங்களி னின்ற கீங்கு தலேக் காண்டல்.</p>
+<p>3. ஞானத்தோரும் குறியொடு மஞ்சவத்தை கூடுவர்:--- திருவருளேப் பெற்றோர் ஞானகிட்டை எய்தாவிடத்துக் குறிப்புப்பாவின செய்து உபாய கிட்டை கூடுவர். குறிப்புப்பாவினயாவது சிவன் தமக்கு அனுக்கிரகள் செய்யுமிடத்துக் கொண்டருளிய வடிவத்திலாதல் தமது அறிவை கிறுக்கி ஜந்தவத்தையுங் கூடுதல். அவை கின்மல சாக்கிரம் கின்மல சொப்பனம் ஙின்மல சுழுத்தி நின்மல தாரியம் நின்மல தாரியா தீதம் எனப்படும். இர்திரி யங்கள் பத்தும் பஞ்சபூதங்களிடமாய் கின்று விடயங்களே நேரே பற்றி அவற்றை விடப், பொருர்திய போதம் இறக்க இருர்த இடம் கின்மல சாக் திரம் எனப்படும். அவ்விர்திரியங்களிடமாய் விடயங்களேப் பகுத்தறியும் அன்மாவின் இச்சாஞானக் கிரியைகளுக்கு இடமாகிய மனம் புத்தி அகங் காரங்களின் வியாத்தி அறுமிடம் நின்மல சொப்பனம் எனப்படும். ஆன்ம சைதன் னியத்திற்கு அதிட்டானமான சித்த விசற்பம் ஒடுங்கின இடம் நின் மல சுழுத்தி எனப்படும். அச்சைதன்னிய வாகனமான பிராணவாயு நீன் கின இடம் நின்மல தரியம் எனப்படும். ஊசல் வடம் அற்றபோது வீழ்ந்த இடம் அதற்கு ஆதாரமானற்போல, இங்ஙனம் கருவிப் போதம் எல்லாங் கழிர்தவிடத்து ஆன்மா அருள் ஆதாரமாய் கின்ற சுத்தாவத்தை கின்மலா தீதம் எனப்படும்.</p>
+<p>போழிப்பு. சாக்கிராவத்தையுறும் இலலாடத்தானத்திலே சாக்கிர சாக்கிரம்முதலிய ஐந்தவத்தையுளவாம். அவை கருவிகளால் விடயங்களோ அறியுமிடத்து அதிநட்பமாய் இடைவிடாது நிகமுதல் நுண்ணுணர்வால் அறியப்படும். திருவருளேப்பெற்றோரும் அக்கருவிகள் மீண்டும் கம்மைக் தாக்காது முத்திபடைதற்பொருட்டு, இவ்விலலாடத்தானத்திலே சாக்கிரம் மூதலிய சின்மலாவத்தை ஜர்தினேயும் பொருர்துவர். 225. ஐந்தாசாக் காத்தி ஞன்கு கனவினிற் சுழுணே மூன்று</p>
+<p>வந்திடுந் துரியந் தன்னி னிரண்டொன்று துரியா தேந்</p>
+<p>தர்திடுஞ் சாக்கி ராதி யவத்தைக டானர் தோறும்</p>
+<p>உர்திடுங் காணர் தன்னிற் செயறுறை முணர்ந்து கொள்ளே.</p>
+<p>(இ - ள்). சாக்கிரத்தில் ஐந்து - மேற்கூறிய மத்தியாலவத்தையில் நிக ழும் சாக்கொத்திலே சுவதத்துவம் முதற் சுத்தவித்தை யீருகிய ஐந்து கருவி களும்,—கனவினில் நான்கு - சொப்பனத்திலே சுவதத்துவம் முதல் மகேச் சு மீருகிய நான்கு கருவிகளும்,—சுழின மூன்று - சுழுத்தியிலே சிவதத் துவம் முதற் சாதாக்கிய மீருகிய மூன்று கருவிகளும்,—வர்திடும் துரியம் தன்னில் இரண்டு - அதன்பின் வரும் தரியத்திலே சிவதத் துவம் சத்திதத்து வம் ஆகிய இரண்டு கருவிகளும்,— துரியாதீதம் ஒன்று - துரியாதீதத்திலே சிவதத்துவம் ஆகிய ஒரு கருவியும்,—சாக்கிராதி அவத்தைகள் தந்திடும் தான ர்தோறும் – அச்சாக்கிரம் முதலிய அவத்தைகள் நிகழும் அவ்வவ்விடங்களி லே, – உர்திடும் - கலாதிகளேச் செலுத்தாரிற்கும், – கரணம் தன்னில் செயல் தொறும் உணர்ந்துகொள் – கரணங்களால் விடயங்களே அறியுஞ் செய்கை தோறும் இதனே &amp; நுண்ணுணர்வால் அறிந்துகொள்வாயாக.</p>
+<p>பொழிப்பு. மத்தியாலவத்தையிலே கிகழும் சாக்கிராதியவத்தைகள் தொழிற்படும் அவ்வவ்விடங்களில் கிவதத்துவங்கள் முறையே ஐந்தும் நான் கும் மூன்றும் இரண்டும் ஒன்றுமாகக் கலாதிகளேச் செலுத்தி கிற்கும்.</p>
+<p>5. மத்தியாலவத்தை கின்மலாவத்தை யோகாவத்தைகளின் இயல்பு. 226. இருவகை சாக்கி ராதி யவத்தைக ளியல்பு தானும்</p>
+<p>ஒருவகை கீழே நூக்கி யுற்பவங் காட்டு மொன்று</p>
+<p>பெருகமே னேக்கித் தீய பிறப்பறுத் திடுமி யோகிற்</p>
+<p>றருவதோர் சமாதி தானுர் தாழ்ந்துபின் சனனஞ் சாரும்.</p>
+<p>(இ - ள்). சாக்கிராதி அவத்தைகள் இயல்புதானும் – சாக்கிராதி அவத் தைகளின் இயல்பும்,—இருவகை - மேற்கூறியவாறு மத்தியாலவத்தை ரின் மலாவத்தை என இருவகையாயிருக்கும்,—ஒருவகை கீழே நாக்கி உற்பவம் காட்டும் - மத்தியாலவத்தையாகிய ஒன்று கீழே தள்ளிப் பிறப்பினே உண் டாக்கும்,—ஒன்று பெருக மேல் கோக்கித் தீய பிறப்பு அறுத்திடும் - ரின்மலாவத்தையாகிய மற்றொன்ற முழுதும் மேலே செலுத்திக் கொடிய பிறவியை அறுக்கும்,—யோகில் தருவதோர் சமாதிதானும் - இவையன்றி யோகத்தாலுண்டாகும் சமாதியும்,—தாழ்ந்து பின் சனனம் சாரும்- கீழே தள்ளிப் பின்பு பிறவியைக் கொடுக்கும்.</p>
+<p>தறிப்பு. யோகிற் றருவதோர் சமாதி - இருதயம் கண்டம் அண்ணம் இலலாடம் பிரமரர்திரம் என்னும் தானங்களிற் புறக்காண அகக்கரணங் களேப் பற்றியும் பற்று தும் பிராணையாமம் பிரத்தியாகாரம் தாரணே தியானம் சமாதி எனப்பட்டு கிகழும் யோகாவத்தை.</p>
+<p>பொழிப்பு. மத்தியாலவத்தை பிறவியைக் கொடுக்கும். கின்மலா வத்தை பிறவியை அறுத்தற்கு ஏதுவாயுள்ளது. யோகாவத்தையும் பிறவி யைக் கொடுப்பதாம்.</p>
+<p>6. காரணுவத்தைகளும் அவற்றின் இயல்பும். 227. கேவல சகல சுத்த மென் றுடின் றவத்தை யான்மா</p>
+<p>மேவுவன் கேவ லந்தன் னுண்மைமெய் பொறிக ளெல்லாங்</p>
+<p>காவலன் கொடுத்த போது சகலனு மலங்க ளெல்லாம்</p>
+<p>ஒவின போது சுத்த முடையனுற் பவர்து டைத்தே.</p>
+<p>(இ - ள்). கேவல சகல சுத்தம் என்று மூன்று அவத்தை ஆன்மா மேஷ வன் - மேற்கூறிய காரியாவத்தைகளுக்குக் காரணமாகிய கேவலம் சகலம் சுத்தம் என மூன்று அவத்தைகளே ஆன்மா எய்துவன்,—–கேவலம் தன் உண்மை – அவற்றுட் கேவலமாவது இச்சாஞானக்கிரியைகளின் கெழ்ச்சி சிறிதுமின்றித் தான்பாத்திரம் உளனுதலாம்,—மெய் பொறிகள் எல்லாம் காவலன் கொடுத்த போது சகலனும் - பின்பு தனு காணு திகள் முதலியன முதல்வனற் கொடுக்கப்பெற்று அவ்விச்சாஞானக்கிரியைகள் சிறிது விளங் கும் அவதாத்திலே அவ்வான்மா சகலன் எனப்படுவன்,—மலங்களெல்லாம் ஒவினபோது உற்பவம் துடைத்து சுத்தமுடையன் - பின்பு பஞ்சமலங்க ளும் நீங்கியவிடத்தப் பிறவியை ஒழித்து அவ்விச்சாஞானக்கிரியைகள் எங் கும் வியாபித்து விளங்கும் அவதாத்திலே சுத்தமுடையன் எனப்படுவன்</p>
+<p>தறிப்பு. 1. மேற்கூறிய கீழாலவத்தை மத்தியாலவத்தை யோகா வத்தை நின்மலாவத்தைகள், காரியாவத்தை எனப்படும். இக்காரியாவத் தைகளுக்குக் காரணமாக மூன்றவத்தைகளுள. அவை கேவலம் சகலம் சுத்தம் எனப்படும். இவற்றுட் கேவலமாவது ஆன்மா ஆணவமலத்தோடு கூடி அறிவிச்சை செயல்கள் சுறிதும் விளங்காதுகிடக்கும் அனுதிகேவலம். இது மருட்கேவலம் என்றும் சொல்லப்படும். சகலமாவது தனு கரணங்கள் முதலியவற்றைப்பெற்று இச்சாஞானக் கிரியைகள் சிறிது விளங்கும் அவத ரம். சகலம், சகலத்திற் கேவலம் சகலத்திற் சகலம் சகலத்திற் சுத்தம் என மூவகைப்பட்டு, ஒவ்வொன்றும் சாக்கிரம் சொப்பனம் சுழுத்தி துரியம் துரி யாதீதம் என ஐவகைப்படும். அவற்றுட் சகலத்திற் கேவலம் ஐர்தும் 223-ம். செய்யுளிற் கூறப்பட்டன. சகலத்திற் சகலம் ஐந்தும் 224-ம்செய்யுளிற் கூறப்பட்டன. சகலத்திற் சுத்தம் 226-ம் செய்யுளிற் கூறப்பட்ட யோகா வைத்தையாம்.</p>
+<p>சத்தமாவது பஞ்சமலங்களும் மீங்கி ஆண்மா வியாபக அறிவு எய்தும் கிலையாம். அது சேவன்முத்தி சுத்தாவத்தை, பரமுத்தி சுத்தாவத்தை என்று இருவகைப்பட்டு. ஒவ்வொன்றும் நின்மல சாக்கிரம் நின்மல சொப்பனம் கின்மலை சுழுத்தி கின்மல துரியம் கின்மல துரியாதீதம் என ஐவகைப்படும். சீவன்முத்தி சுத்தாவத்தை ஐந்தும் 228-ம்செய்யுளிற் கூறப்பட்டன. இங்கே கூறப்பட்ட சுத்தாவத்தை பரமுத்தி சுத்தாவத்தையாம். கருவிப்போதன் கழன்ற இர்த அவத்தையிலே, அருளாலே தன்னே அறிவது நின்மல சாக் தொம். அருளாலே தன்னே அறிந்தபின் தனக்கொரு சேட்டையுமின்றி அர்த அருளே தனக்கு ஆதாரமாய் அவ்வருளிலே தான் அசைவறங்ன்று அவ்வருளேத் தரிசிப்பது நின்மல சொப்பனம். ஆன்மாவின் இச்சாஞானக் கிரியைகள் தோன்று து அவ்வருளே தானுகி எதிரீடு சிறி தமின்றியிருக்கும் அவதாம் நின்மல சுழுத்தி. மலவாசீன சற்றுமின்றி ஆனந்தவொளிதோ ன்றுமிடம் கின்மல தரியம். ஆனர்தா நபவத்தைப்பெற்று அவ்வானர்தா ந பவத்தை அறிர்த தானுமின்றி ஆனர்தமாய்ரின்ற முதலுமின்றி அவ்வானர் தமே தானுய் அதீதப்பட்டவிடம் கின்மல துரியாதீதம். சீவன்முத்தி சுத்தா வைத்தை ஐர்தும் கருவிகள் முப்பத்தாறும் நீங்குதற்கும், பாமுத்திசுத்தா லைத்தை ஐந்தும் தற்போதங்கெட்டுச் சுவத்தில் அதீதப்படுவதற்கும் எதுவா பிருக்கும்.</p>
+<p>2. தன்னுண்மை - தான்மாத்திரம் உளதாதல். உண்மை - உளதாதல்.</p>
+<p>பொழிப்பு. கேவலம் சகலம் சுத்தம் எனக் காரணவத்தைகள் மூன் ரும். அவற்றுட் கேவலமாவது இச்சாஞானக்கிரியைகள் சிறிதும் விளக்க முருத ஆன்மா ஆணவமலத்தோடுமாத்திரம் கூடிரிற்கும் கிலையாம். சகல மாவது தனு காணதிகளேப்பெற்று இச்சாஞானக் கிரியைகள் ஏகதேசவினக்க முற்றிருக்கும் கிலையாம். சுத்தமாவது பஞ்சமலங்களும் பிறவியும் ஒழிர்த இச்சாஞானக் கிரியைகள் வியாபகமெய்தியிருக்கும் கிலேயாம்.</p>
+<p>7. காரணகேவலத்தில் ஆன்மாவின் இயல்பு. 228. அமீவில னமூர்த்தனித்தனராகாதி குணங்க ளோடுஞ்</p>
+<p>செறிவிலன் கலாதி யோடுஞ் சேர்விலன் செயல்க ளில்லான்</p>
+<p>குறியிலன் கருத்தா வல்லன் போகத்திற் கொள்கை யில்லான்</p>
+<p>பிறிவிலன் மலத்தி தேடும் வியாபிகே வலத்தி லான்மா.</p>
+<p>(இ - ள்). கேவலத்தில் - மேற்கூறிய கேவலாவத்தையிலே. — ஆன்மா - ஆன்மாவான து,--- அறிவிலன் - அறிவு விளங்கப்பெரு ததும்,--- அமூர் த்தன் - தாலவுடம்பு இல்லாததும்,--- நித்தன் - தோற்றக் கேடுகள் இல்லாததும்,--- அராகாதி குணங்களோடும் செறிவிலன் – தமோகுணம் முதலிய குணங்க ளோடுக் கலப்பில்லாததும்,—கலாதியோடும் சேர்விலன் - கலேழுதலிய கரு விகளோடும் சேர்தல் இல்லாததும்,---செயல்கள் இல்லான் - தொழில்கள் வீளங்கப்பெரூ ததும்,—குறியிலன் - காரணசரீரம் இல்லாததும்.—கருத்தா அல்லன் - தனக்கொனச் சுதர்திரம் இல்லாததும்.—போகத்தில் சொள்கை இல்லான் - போகங்களிலே பற்ற இல்லாததும்,—மலத்திறேடும் பிறிவு இலன் - ஆணவமலத்தினேடு பிரிவின் நிரிற்பதம், -- (மலத்தினேடும்) வியாபி - அம்மலத் தினேடு சமவியர்பகமுடைய தமாயிருக்கும்.</p>
+<p>தறிப்பு. 1. அராகாதி குணங்கள் - தாமதம் இராசதம் சாத்துவிசும் என்னும் குணங்கள். தாமதகுணம் போகங்களில் இச்சையை உண்டாக்குத லால் அது அராககுணம் எனப்பட்டது. அராகம் - இச்சை. அராகாதி குணங்களோடுஞ் செறிவிலன் எனவே, ஏனப் போக்கியகாண்டக் சருவிக ளோடுஞ் செறிவிலன் என்பதாயிற்று. கேவலமிலேயில் ஆன்மாவுக்குக் குண சரீர சூக்குமசரீரங்கள் இல்லே என்பது.</p>
+<p>2. கலாதியோடிஞ் செறிவிலன் – பஞ்ச கஞ்சுக சரீரமில்லாதவண் என்பது.</p>
+<p>3. அறிவிலன் செயல்களில்லான் - இச்சாஞானக்கிரியைகள் விளங் கப்பெரு தவன் என்பது.</p>
+<p>4. குறியிலன் - காரணசரீரமில்லாதவன் என்பது. குறி - அடையா ளம், இலக்கணம்.</p>
+<p>5. கொள்கை - ஆசை, பற்ற, விருப்பம்.</p>
+<p>6. மலத்தி ேடும் வியாபி – ஆன்மா மலத்தளவில் லியாபகமாயிருக் கும் என்பது. இது வியாத்தி எனப்படும். வியாத்தி - சமவியாபகம்.</p>
+<p>பொழிப்பு. ஆன்மா சேலைகிலையில் அறிவுவிளக்கம் முதலியன வின்றி ஆணவமலத்தோமொத்திரம் கூடி அதனேடு சமவியாபசமுற்றிருக்கும்.</p>
+<p>8. காரணாசகலத்தில் ஆன்மாவின் இயல்பு. 229. உருவினேக் கொண்டு போக போக்கியத் துன்னல் செப்பல்</p>
+<p>வருசெயன் மருவிச் சத்த மாதியாம் விடயர் தன்னிற்</p>
+<p>புரிவதுஞ் செய்திங் கெல்லா யோனியும் புக்கு மன்ற</p>
+<p>திரிதருஞ் சகல மான வவத்தையிற் சேவன் சென்றே.</p>
+<p>(இ - ள்). சீவன் - மேற்கூறிய கேவலாவத்தையலே கின்ற ஆன்மா,--- சகலமான அவத்தையிற் சென்று - சகலாவத்தையை அடைர்து,— உருவி னேக் கொண்டு - உடம்பைப்பற்றி, ---போக போக்கியத்து உன்னல் செப்பல் வரு செயல் மருவி-போகத்துக்குரிய பொருள்களே மனம் வாக்குக் காயன் களால் கிணத்தல் உரைத்தல் இயற்றல் ஆகிய விளேகளேப்பொருந்தி,— சத்தம் ஆதியாம் விடயர் தன்னில் புரிவதும் செய்து - சத்தாதி விடயங்களே விரும்பி நசர்ர்து,---இங்கு எல்லா யோனியும் புக்கு உழன் ற திரிதரும் - இல்கே எண்பத்தாகான்கு நாறுயிர யோனிபேதங்களேயும் எடுத்துச் சுழன் ந S. Autio.</p>
+<p>தறிப்பு. 1. போக போக்கியம் - புகித்தற்குரிய பொருள்கள். போகம் - புசிப்பு, அனுபவம். போக்கியம் - புசிக்கப்படும் பொருள்.</p>
+<p>2. உன்னல் செப்பல் வருசெயல் - மனத்தின் செயலாலும் வாக்கின் செயலாலுஞ் செய்யப்படும் நல்லினே தீவினேகள்.</p>
+<p>3. புரிவதுஞ் செய்து - சத்தாதி விடயங்களே விரும்பி அனுபவித்தலால் கல் விண தீ வின்களாகிய ஆகாமியம் ஏறும் என்பது. புரிதல் – விரும்புதல். புரிவதம் என்ற உம்மையால் நகர்வது என்றது வருவிக்கப்பட்டது. விருப்பி அனுபவித்தல் - நான் கருத்தா நான் போக்தா என்னும் முனேப் போடு அனுபவித்தல். (செ. 212 பார்).</p>
+<p>சத்தாதி விடயங்கள் போக்கியப்பொருள்களாயினும், போக்கியப்பொ ருள்கள் யாவும் சத்தாதி விடயங்களல்லவாதலின், இங்கனம் பிரித்துக் and con.</p>
+<p>பொழிப்பு. சகலாவத்தையிலே ஆன்மா உடம்பைப்பொருந்தி மனம் வாக்குக் காயங்களால் நல்வினே தீவினேகளேச் செய்து, அதனுற் பல பிறவி களிற்பட்டு உழலும்.</p>
+<p>9. காரணசுத்தத்தில் ஆன்மாவின் இயல்பு. 230. இருவிணச் செயல்க ளொப்பி லீசன்றன் சத்தி தோயக்</p>
+<p>குருவருள் பெற்று ஞான போகத்தைக் குறகி முன்னேத்</p>
+<p>திரிமல மறத்துப் பண்டைச் சிற்றறி வொழிர்து ஞானம்</p>
+<p>பெருகிரா யகன்றன் பாதம் பெறுவது சுத்த மாமே.</p>
+<p>(இ - ள்). இருவிணச் செயல்கள் ஒப்பில் - மேற்கூறிய ஈல்விண தீவின களாகிய இருவிணப்பயன்களிலும் சமபுத்தி வர்தவிடத்து,—ஈசன் தன் சத்தி தோய - சிவசத்தி பதிதலால், ---குருவருள் பெற்று - ஞானகுருவின் உபதேசத்தைப் பெற்ற, —ஞானயோகத்தைக் குறுகி - ஞானயோகத்தை அடைர்து,—முன் ஊத் திரிமலம் அறுத்து - அராதியான மும்மலங்களேயும் கீக்கி,—பண்டைச் சிற்றறிவு ஒழிர்து - பழைய ஆன்மபோதம் ரீங்கி,—ஞா னம் பெருகி - வியாபக அறிவெய்தி, — நாயகன் தன்பாதம் பெறுவது - முத ல்வன் திருவடியைப்பெறுதல், — சுத்தமாம் - சுத்தாவத்தையாம்.</p>
+<p>தறிப்பு. 1. இருவிணச் செயல்க ளொப்பில்: – இருவிண யொப்பாவது நல் விண் தீ வின் களிலும் (ஆராமியம்), அவற்றின் விளேவாகிய புண்ணிய பாவங்களிலும் (சஞ்சிக்), அவற்றின் பயனுகிய இன்பத்தன்பங்களிலும் (போரத்தம்), ஒன்றில் விருப்பும் ஒன்றில் வெறுப்புமின்றி, ஆன்ம அறிவின் கண் ஒப்ப வெறுப்பு நிகழ்தலாம்,</p>
+<p>2. ஈசன்றன் சத்தி தோய்தல் - கிவசத்தி பதிதல், சத்திபோதம். சத் திரிபாதம், மர்ததரம் மர்தம் தீவிரம் தீவிரதரம் என நான்குவகை. இங்கே கூறப்பட்ட சத்திரிபாதம் தீவிரதரமாம். இதுவும் ஆன்மாக்களின் பக்கு வத்துக்கேற்ப மர்ததரம் மர்தம் தீவிரம் தீவிரதரம் என நான்குவசையா யிருக்கும். சத்திரிபாதத்திற்குக் காரணம் இருவிணயொப்பும் மலபரிபாகமு மாம். மலபரிபாகமாவது ஆணவமலத்தினது சத்தி ஆன்ம அறிவை மயக்க இயலாது வலிகுன்றி நிற்கும் அவதரம்.</p>
+<p>3. குருவருள் பெற்று - ஞானைசாரியர் கூறம் உபதேசமொழிகள் ' ஒரு பிரகாரமாயிருப்பினும், பக்குவத்துக்கேற்ப ஞானம் ஏறுவதன்றி ஒருபடித் தாய் ஏருதாகையாற் சத்திரிபாதம் நான்குவகையாயின. வாழைத்தண் டைப் பன்னைாகப் பல காட்டத்தாற் சுதெல்போல, மந்ததரபக்குவர்க்குப் பன்ளொகப் பல உபதேசமொழிகளேக்கூற ஞானம் ஏறும். சில காட்டத் தாற் பச்சைமாத்தைச் சுடுதல்போல, மர்தபக்குவர்க்குச் சில உபதேசமொ ழிசுள் கூற ஞானம் ஏறும். கரியிற் பற்றிய தீப்போலத் தீவிரபக்குவர்க்கு ஞானம் உண்டாகும். தீவிரதாபக்குவர்க்கு விளக்கின் கொழுர்திற் பிடித்த பஞ்சிலே தீப்பற்றல் போலப் பாசம் நீங்கி ஞானம் உண்டாம்.</p>
+<p>4. ஞானயோகம் - ஞானகிட்டை கூடி, அதுவென்றும் இதுவென்றும் எட்டி அறியும் சுட்டறிவெல்லாம் இறர்து, காணம் அசைவற ரிற்றல்.</p>
+<p>பொழிப்பு. தருவருள் பெற்ற ஞானயோகத்தைப் பொருர்தி வியாபக அறிவெய்தி முதல்வனது திருவடியைப் பெறுதல் சுத்தாவத்தையில் ஆன் மாவின் இயல்பாம்.</p>
+<p>அவத்தையிலக்கணங் கூறிய செய்யுட்களுள், அறிதரு முதலவத்தை, ஜந்து சாக்கொத்தின், இருவகை சாக்கிராதி (224, 225, 226) என் றற் ரொடக் கத்தனவாகிய மூன்று செய்யு?ளயும் நிரை பிறழ்த்திப் பல வுரையா திரியர் களும் வைத்துள்ளார். இங்கு எடுத்தாண்ட முறை ஞானப்பிரகாசாது மூறையாகும். சிவஞானமுனிவர், சிவாக்கிரயோகியர், நிரம்பவழகியர் மூவ ரும், இவற்றுள் ஈற்றதை முன்னும் மற்றையிரண்டையும் கிரையே பின்னு மாக (226, 224, 225) வைத்துள்ளனர். மறைஞானதேசிகர் நடுவதை முன் னம் மற்றையவைகளே நிரையே பின்னுமாக (225, 224, 226) வைத்துள் ளார். இவ்வவத்தையிலக்கணத்தை நுணுகவாசித்தக் குருமூலங் கேட்டு விளங்குவதோடமையாது அநுபவத்திலும் சாதித்துக் ‘காணர் தன்னிற் செயல் தொறும்’ காண்பார்க்கு இம்முறையில் நிரைத்ததின் கியாயம் புலனும்.</p>
+<p><em>Scan pages 35–43 of the <a href="https://archive.org/details/gc-sh1-0484">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. உயிருடற் சம்பந்தம்">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. உயிருடற் சம்பந்தம்
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. ஐந்தாஞ் சூத்திரம்">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. ஐந்தாஞ் சூத்திரம்
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
