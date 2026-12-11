@@ -1,0 +1,592 @@
+
+<!doctype html>
+<html lang="gu" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-541257-text/chapter-10.html">
+<link rel="prev" href="chapter-9.html">
+<link rel="next" href="chapter-11.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>જીવનકથાનું પરિશિષ્ટ - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+જીવનકથાનું પરિશિષ્ટ
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Lilavati Jivankala (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+લીલાવતી જીવનકલા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ત્રીજી આવૃત્તિની પ્રસ્તાવના
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+પ્રસ્તાવના
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+અનુક્રમણિકા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. લીલાવતીની જીવનકથા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. પ્રકરણ ૩
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. પ્રકરણ ૪
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. પ્રકરણ ૫
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. પ્રકરણ ૬
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+જીવનકથાનું પરિશિષ્ટ
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-10.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+જીવનકથાનું પરિશિષ્ટ
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+જીવનકથાનું પરિશિષ્ટ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. સંસ્કારકલા-પાડપી
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. યરલાક
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+જીવનકથાનું પરિશિષ્ટ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">જીવનકથાનું પરિશિષ્ટ<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">જીવનકથાનું પરિશિષ્ટ<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>સ્ચન:--આ પરિશિષ્ટના એક ભાગ ગુજરાતી છે અને બીજો ર્દી ગ્રેજી છે. એના તેર ખંડ છે. પ્રથમ બે ખંડમાં આ લેખંકે લીલાવતીને લખેલા એ પત્રા છે. તે જીનાગઢમાં તેના વશુરગૃહમાં ર્હેતી સારે તેના આશ્વાસન માટે લખેલા છે. સાં તેના પડેાશમાં ત્રણ કુટુમ્ખા ર્હેતાં. એક કુટુમ્બ રા. રા. છગતલાલ હરીલાલ પંડ્યા, બી. એ., જીના- ગઢના દીવાનના સેક્રેટરીનું હતું, અને રા. છગનલાલના સંબંધ જીવન- કથામાં કહેલા છે. આ લેખક ઉપર લીલાવતીના વ્યાધિકાળમાં રા. છગનલાલે એક પત્ર લખેલા હતા. આ જીવનકથાના કેટલાક ભાગ તેમને વાંચવા અને તેએ કાંઈ સૂચના યાગ્ય ધારે તે જણાવવાની વિજ્ઞપ્તિ સાથે તેમને માકલેલા હતા. આ ભાગ વાંચીને તેમણે પાછા માકલ્યા તેની એક એક બીએ પત્ર આ લેખકને મેાંકલ્યા. પાંચમા તથા છઠ્ઠા ખંડમાં તેમના આ બે પત્રા છે તે દંગ્રિજમાં છે.</p>
+<p>જીનાગઢમાં લીલાવતીના પડેાશમાં બીજાં એ કુટુમ્બ રહેતાં તેમાંનું એક રા. રા. હરસુખરામ પંડિતરામ પંછા (તે કાળે જીનાગઢના સરન્યાયાધીશ અને હાલ કચ્છના હુઝુર જ્યુડીશિયલ આસિસ્ટેંટ ) નું અને ખીજાં રા. રા. ગણપતરામ અનુપરામ ત્રવાડી ( તે કાળે એ ભાગમાં કેળવણી ખાતાના ડેપ્યુટી એજ્યુકેશનલ ઇન્પેકટર ) નું, એમ ખે કુટ્રમ્ય ર્હેતાં. આમાંથી રા. હરસુખરામના ઇંગ્રેજી પત્ર દશમા ખંડમાં છે અને રા. ગણપતરામના ગુજરાતી પત્ર ત્રીજા ખંડમાં છે.</p>
+<p>આ લેખકના સ્નેહી રા. રા. કૃષ્ણુલાલ માહનલાલ ઝવેરી, એમ. એ., એલ. એલ. બી. ( તે કાળે મુંળાઈમાં હાઈ કાર્ટ્પ્લીડર અને હાલમાં મુંબઇની સ્માલકાઝુ કાર્ટના પાંચમાં જજ) સાથે લીલાવતી સંબંધે કાંઈ પત્રવ્યવહાર આ લેખકને થયેલા તેમના ઉપર આ લેખકના પત્ર આઠમા ખંડમાં છે, અને આ લેખક ઉપરના તેમના પત્ર સાતમા તથા નવમા ખંડમાં છે.</p>
+<p>\~ આ લેખકના નિષ્ટત્તિકાળમાં તેના નિષ્ટતિનિવાસમાં રા. રા. જન્મ- શંકર મણિશંકર ખુચના સમાગમ થયેલા. તેઓ આ લેખકનાં પુસ્તકાના કાેમળ લઘુ કાવ્યા આવે છે તેના એ નામથી પ્રસિદ્ધ થયેલા કર્ત્તા- “ લલિત ”-તે રા. જન્મશંકર જ છે. એમના આ લેખક ઉપર લખેલા ઈંગ્રેજી પત્ર ભારમા ખંડમા છે. આ લેખકનાં પુસ્તકાની પરિભાષા સ્મરહામાં લાવનારને એમના પત્ર સમજાશે.</p>
+<p>અગીઆરમા ખંડમાં નડીઆદના દેસાઇજ રા. રા ગાપાળદાસ વિહારીદાસનાે ઇંગ્રેજ પત્ર છે. તેઓ પ્રથમ ભાવનગરના રાજ્યમાં અને પછી જીતાગઢના રાજ્યમાં ઉચ્ચ અધિકારપર હૈાનથી ધણે સ્થળે પ્રસિદ્ધ છે. દેશાઇજીના કુટુમ્બ સાથેના સ્તેહ આ લેખકના કુટુમ્બને ધણા કાળના છે.</p>
+<p>આ લેખકના જ્ઞાતિયન્ધુઓમાં નડીયાદમાં એક યુવકસમાજ છે. તેમના વાષિક સમાજને પ્રસંગે તે સમાજમાં લીલાવતીને વિષયે થયેલા પદ્યાત્મક ઉદ્ગાર ચાથા ખંડમાં છે, અને તે સમાજના ઉત્સાહી અગ્રેસર રા. રા. કનૈયાલાલ ઝવેરીશંકર યાગ્નિકના પત્ર તેરમા ખંડમાં છે. તે પછી રા. કનૈયાલાલ પણ તરુણાવસ્થામાં પ્લેગને વશ થઈ દેવ- ભળે સ્વર્ગવાસી થયા છે.</p>
+<p>લીલાવતીના ઉપર પ્રીતિ રાખનાર વર્ગના શાેકાલારમાં તેના શુણુનું ભિન્ન ભિન્ન પ્રકારે કંઇક ભાન થાય છે, અને જ્યાં તેની જીવનકથા સાં તેમના ઉદ્ગારાના સુગન્ધ પણ સંગત થાય તા તે પ્રીતિપાત્ર થઈ ગયેલીના અને તે પ્રીતિ રાખનારાઓના હૃદયયોગને માટે ઉચિત છે એમ. જાણી આ પરિશિષ્ટ અત્ર ઉમેરેલું છે.</p>
+<p>સંવત્ ૧૯૬૧, જ્યેષ્ઠ શાદિ ર.</p>
+<p>ગા. કરા, ત્રિ.</p>
+<p>આ લેખકના લીલાવતી ઉપર પત્ર.</p>
+<p>ન્રડીચ્યાદ, શુક્રવાર.</p>
+<p>મહા વદ ૧૧ સંવત્ ૧૯૫૭. ચિ. અ. સા. લીલાવતી.</p>
+<p>ત્હારી ખા તરકથી તથા મ્હારા તરેકથી ધણા પત્ર તને લખ્યા પણ તહારા પત્ર નથી, તે લગભગ મહીનાે થયાં તહારાં પત્ર નથી તેથી બહુ પ્રીકર થાય છે. માટે આ પત્ર પ્હેાચે કે તરત પત્ર લખજે ને તેમાં ત્હારા શરીરના તા. ચિ. ભાણાના સમાચાર ખરેખરા ને પુરેપુરા જે વાટ જાઈને ઇચ્છાશંકરને કે કાંઈને હું જુનાગઢ તને તેડવા માકલીશ. સાટે વળતી ઢપાલે પત્ર લખજે. જો આળસથી કે એવા કાંઇ કારણથી ન લખ્યાે હાેય તાે કરી આવું આળસ કરીશ નહી ને શરીરની હરકતથી હજી લખાય એમ હાય નહીં તાે ધરમાંથી કાંઈ પાસે લખાવજે અથવા હરસુખરામને કહાવજે તે લખશે.</p>
+<p>ત્હારા શરીર ખાખતમાં તેમ ત્હારી સર્વ વાતમાં મારા છવ હમણાં- ના બહુ ઉંચા રહ્યાં કરે છે. ચચાર માસ થયાં ત્હારે ત્યાં સર્વ માંદાં છે પણ ત્યાં પડી રહેલાં છેા. તને જે કાંઇ વિદ્યા અપાઇ હશે તે વગર ખીજું કાંઈ સુખનું સાધન તને આવા વખતને માટે હું આપી શક્યો નથી તે એ વિદ્યા અને ત્હારું પાતાનું ધૈર્ય પણ આ વખત તને કામમાં લાગતાં મટે નહી, માટે ઘણે વિચાર કરી હવે તાે તને પત્રદારા કંઈ ખાધ અપાય તા કાઇ કાઇ વખત આપવા એટલું જ મારા હાથમાં રહેલું છે; ને આ નિવૃત્તિ લીધેલી છે તેમાં આટલી પ્રવૃત્તિ લેઉંછું તે ધ્વિર સક્ળ કરે એવી વાસના રાખું છું. તું સમજી છે તે સઉસમજ શાંત રહીશ તેા એ જ ત્હારૂં કલ્યાણ છે.</p>
+<p>ઇસિર મનુષ્યને દુ:ખ આપે છે પણ જ્યારે તે નઠારાં માણુસને દુ:ખ આપે છે ત્યારે તા એમ ગણાય છે કે તેનાં પાપકર્મની તેને કચિરે શિક્ષા કરી. પણ ત્હારા જેવીને શિક્ષાનું કારણ આ જન્મમાં દે- ખાતું નથી ત્યારે આપણા લાક એસ ગણે છે કે પાછલા જન્મમાં કરેલાં કર્મના ભાગ આવી રીતે આ જન્મમાં મળે છે ને તે વખત ગયા પછી આ જન્મમાં કરેલાં સત્કર્મના ભાગ સુખરૂપે મળવાના કાળ પાછે આવશે અને તેથી એક શ્લાક કહેલા છે કે</p>
+<p>कस्यात्यन्तं सुखमुपगंत द्रःखमेकान्ततो वा।</p>
+<p>नीचैर्मच्छत्युपरि च दशा चकनेमिकमेण ॥</p>
+<p>અર્થ--- સુખ કાને સર્વ કાળ પ્દાચેલું છે ? તે દું:ખ કાને સર્વ કાળ પ્લાેચેલું છે ? સુખ અને દુ:ખ બેમાંથી એક પણ એકાંત એટલે એક જ ઝાંતવાળું નથી પણ સુખ પછી દુઃખ ને દુઃખ પછી સુખ એમ વારા- ફેર દશા ખદલાયાં કરે છે તે ગાડીના ચક્ર એટલે પછડાની નેમિ એટલે ચારે પાસની ગાળ કાર ક્યાં કરે છે તે ઉપરતું નીચે આવે છે તે નીચેનું ઉપર આવે છે એમ સંસારમાં થયાં જ કરે છે. તહારા સાસરા- ના ધરમાં એક દિવસ બહુ સુખ હતું તે દુ:ખ થયું તેનું સુખ થવા તેને સુખ થશે તે કાળે તેમાં તને પ્રભુ ભાગીયણ કરશે એવા કાળ આવશે એમ સમજી ત્હારે ત્હારું ઘૈર્ય ખાવું નહી. તે ત્હારી સંભાળ લેશે જ. હું તાે એક અલ્પ મનુષ્ય છું પણ પરમાત્માની નજર આગ- ળથી તું છેટી નથી તે ત્હારી સંભાળ લેંશે; માટે તેના ઉપર પરમ વિશ્વાસ રાખી તેની કૃષા મેળવજે એટલે સઉ સારાં વાનાં થશે. આ અવતારમાં ત્હારે કર્ષ જોવું પડે તે દૂર કરવાની પણ મ્હારામાં શક્તિ નથી, પણ પરમાત્મા તા આ અને આવતા સર્વ અવતારનાં દુ:ખ દ્વર કરવાને પણ સમર્થ છે માટે માણસના ખાલ ને માણસની કૃપા કે અકૃપા સામું ન જોતાં ત્હારાે ધર્મ પાળજે કે ઇશ્વર તને આ અને આવતા સર્વ અવતારમાં સુખ અને શાન્તિ આપે. જયંતીને કાલેરા થયેા ત્યારે માત્ર માતા-મહાદેવમાં એનું ચિત્ત અંત્રે નાંખ્યું હતું. તું પરદેશમાં છે તે ત્હારી સ્થિતિ અને કાંઈ જાણતું નથી, પણ આ કાગળ વાંચવા જેટલું ત્હારું શરીર સારૂં હાય તાં એ વાંચીને તેના તું સારાે ઉપયોગ કરે એટલી તને વિદ્યાં અપાઈ છે માટે આ પત્ર લખું છું. તું પત્ર લખતી નથી ને ત્હાગ સમાચાર ખીજાું કાેઈ પણુ લખતું નથી ત્યારે એ પણ ત્હારૂં ને ભેગું અમારૂં પણ પ્રારબ્ધ જગણુંછું ને એમ જાણુંછું કે જે ઈશ્વરે તને વિદ્યા ને સદ્ગુણ મળવાના. અવકાશ આપ્યા તે જ ઈશ્વર, તને સુખદુ:ખ દેખાડી, ત્હાડતડકા વેઠાવી, આખરે ત્હારાે જન્મ સફળ કરશે. માટે સર્વ રીતે મનને સુખમાં રાખજે ને ઈશ્વર ઉપર વિશ્વાસ રાખી તેની કૃપાની આશા છેાડીશ નહી. જે ઈશ્વરના વિશ્વાસ રાખે છે તેને ઈશ્વર વીસારતા નથી ત્હારા પત્રની આઠ દશ દિવસ વાટ જેઈ કાઈને જીનાગઢ માકલીશ</p>
+<p>લી. શુભેચ્છકગેાવધેનરાસના આશીર્વાદ.</p>
+<p>આ લેખકના લીલાવતી ઉપર પત્ર.</p>
+<p>નડીગ્માદ. તા. ૧૦ માર્ચ ૧૯૦૧. ચિ. અ. સૌ. લીલાવતી.</p>
+<p>માણુસ પાસે તને લખાવેલા પત્ર પ્હાેચ્યા હશે. ત્હારા જીવને અને શરીરને સુખ છે એટલું જાણીએ છીએ ત્યારે સ્વસ્થત રહે છે ને પત્ર નથી આવતાે ત્યારે ઉંચા રહે છે. માટે ખીજું કાંઈ લખવાનું ન ખાને તેા માત્ર કાર્ડ ઉપર “ખુશીમાં છું” કે “તાવ આવે છે” એટલી ટુંકી વાત લખીને પણ પત્ર જરુર લખવાનું રાખવું. ગઈ કાલ જીનાગઢના ડાકટ્ર છગનલાલ ઉપર અને મુ. મણિભાઈ કાંકા ઉપર પત્ર લખેલા છે કે ડાકેટરની સલાહમાં તને નડીઆદ માકલવી ઠીક લાગે તે તને કાઇના સંગાતમાં માકલવી ને ત્યાં રાખી આસડ કરવું ઠીક લાગે તા તેમ કરવું. માટે ડાક્ટરના અભિપ્રાય પ્રમાણે ત્હારે જરુર ચાલવું. તમારે ત્યાંથી બધાંને તરત આવવાનું બંધ રહ્યું છે ને હવે ત્હારે તેમના સંગાતની એટલે તે આવે ત્યારે જ આવવાની વાટ જોવાની જરૂર નથી. માટે ડાકટર કૃદે તેમ કરવાને ના કૃદેવી નહી.</p>
+<p>ત્હારા પ્રથમના પત્રમાં ત્હે શ્લાક તથા શાંતિનાં વચન લખ્યાં તે ચાંચી હું બહુ રીતે સ્વસ્થ થાઉંછું. વીલાયતમાં કન્યાએ પાતાનું ભાગ્ય પાતે ખાંધે છે પણ આપણા દેશમાં પુત્રીનું ભાગ્ય માતાપિતા બાંધે છે તે પ્રસાણે મળેલા ભાગ્યમાં સંતાષ માનનારી પુત્રીઓની ઉદારતા અને પુણ્યશીલતા વધારે ગણવાનું કારણ છે. આપણામાં જે પુત્રી પાતાનાં શ્વશુરકુટું ખનું કલ્યાણ ઈચ્છવામાં અને તેમના ભાગ્યથી સંતાષી રહેવામાં પોતાના ધર્મ માને છે તે પાતાનાં જ માળાપ ઉપર ઉપકાર કરે છે. કારણ તેવી પુત્રીને એ કુટુંબ આપનાર તેનાં પાતાનાં જ માબાપ હેાય છે. તે જ પ્રમાણે સર્વનાં માબાપના પિતા જે ઇશ્વિર તે આપણને દુ:ખ આપે ત્યારે એ દું: ખ પણ ઔષધરૂપે આપે છે એમ ગણી શાંતિ વાળવી. એવા ધર્મ તું સમજે છે તે બહુ યાગ્ય છે ને એટલી સમજણ તને ઇશ્વિરે આપી એ જ એક એની અમૂલ્ય કૃપા ગણવી. સત્ય જોતાં તા આપણા મહાત્માઓ એવું કહી ગયા છે કે-</p>
+<p>अर्थमनर्थं भावय नित्धं नास्ति ततः सुखलेशः सत्यम्।</p>
+<p>पुत्रादपि धनभाजां भीतिः सर्वत्रैषा विदिता रीतिः ॥</p>
+<p>( અર્થને એટલે દ્રવ્યને તું નિત્ય અનર્થરૂપ જ ગણ, કારણ તેમાં સુખ તા લેશ પણ નથી એ વાત સત્ય છે. જેની પાસે ધન છે તેને પાતાના પુત્રની પણ બ્હીક રહે છે એવી સંસારમાં રીત પડી છે. ) थील रष्टि जेवी छे ह-</p>
+<p>विपाकः पुण्यानां जनपति भयं मे विस्वातः ॥</p>
+<p>महन्दिः पुण्यौधैश्चिरपरिगृहीताश्च विषयाः ।</p>
+<p>महान्तो जायन्ते व्यसनमिव दातुं विषयिणाम् ॥</p>
+<p>(આ સંસારમાં ઉત્પન્ન થયલું કાંઈ પણ ચરિત અંતસુધી કુશળ દેાય એવું મતે દેખાતું નથી, અને ઘણાં ઘણાં પુણ્ય કરી માણુસા જે દ્રગ્યાદિક સુખ મેળવે છે તેનું પરિણામ જોઉં છું તે વિમર્શ એટલે વિચાર કરું છુ ત્યારે મતે ભય થાય છે. કારણ કે મ્હાેટા પુણ્યના એાઘ એટલે ઢગલા વડે આપણે અનેક વિષય એટલે ૬૦ય વગેરે સંસારનાં સુખ સ્વીકારીએ છીએ તે મળે છે, અને એ વિષય વધીને એવા મહાન ઢગલા શર जिय छे ने विषयना लेगिवनार विषयीने सुभने डेडा दे व्यसन ओर से દુ:ખ આપનાર વસ્તુ થઈ પડે છે. )</p>
+<p>ઉપરના શ્લાકમાં બહુ ઉંડા અનુભવની વાત છે તે તને સમજા- બ્યાથી સમજારો એવું લાગ્યાથી હું વિસ્તારથી લખુછું.</p>
+<p>આપણામાં લાક ધર્મ કરે છે તેમાં કાઈ ઈશ્વરને પ્રસન્ન કરવાને માટે જ કરે છે ને ધણા લેાક તાે તેમાંથી કાંઇક પુણ્ય થાય ને ધન મળે કે સંસારનું સુખ મળે એવી કામનાથી ધર્મનું આચરેણું કરે છે. કામના રાખવી એ એક જાતના લાભ છે, અને કામનાથી કરેલા ધર્મ સકામ કહેવાય છે તે કામના વિના કેવળ કશ્વિરને પ્રસન્ન કરવાને ધર્મ કરીયે તે નિષ્કામ ધર્મ કહેવાય છે. જે માણસ દુ:ખમાંથી બચવાની તે સુખ પામવાની કામનાથી ધર્મ કરે છે તેના ધર્મ સકામ છે તે દશ્વિર તેની કામનાને સકળ કરે છે ત્યારે તેને ઇચ્છેલી વસ્તુ આપે છે. આ સંસારમાં સારાં કહેવાતાં સુખમાત્ર શાસ્ત્રમાં વિષય કહેવાય છે. રાજા ને કારભારની પદવી પેણ વિષય છે તે દ્રવ્ય પણ વિષય છે. આવા વિષયની કામનાથી जे पुएय करे छे के धर्म करे छे तेने ते विषय मले એટલे એ पुएय अने ધર્મ સમાપ્ત થાય છે તે તેનું કળ પુરું થઈ રહે છે એટલે વિષય પાત નુંકળ આપવા માંડે છે. મહાપુણ્ય કરી કષ્ટ વેઠી તપ કરી માણુસ દ્રવ્ય મેળવે તાે પછી દ્રવ્ય પાતાનું કળ શું આપે ? દ્રવ્યવાનના ધરમાં કંકાસ અને કલેશ હાય છે ને દ્રવ્યવાળાને અને તેનાં બાળકને એ દ્રવ્ય માટે એમ તકરાર અને વાદ થાય છે કે આ જાણે કે મને વધારે મળે ને સામાને ઓછું મળે અથવા આ મ્હારું માણુસ છે તેને વધારે મળે તે સામા પક્ષના માણુસને આહું મળે. આથી મંમતા, અહંકાર, અભિમાન, અદેખાઈ વગેરે ઉત્પન્ન થાય છે. વળી પાસે ક્રવ્ય હેાય તેવા માહાસને એ દ્રવ્ય ખાટે માર્ગે ખરચવાનું મન થાય છે તેથી અનેક કુમાર્ગે વ્હડે છે એટલે દુર્ગુણી થાય છે. આ સઉ વિચારીયે છીયે ત્યારે સકામ ધર્મને સકામ પુણ્યતું કળ દુ:ખદાયક છે એવેા ઉપલા શ્લાકતા અર્થ છે.</p>
+<p>માટે સક્રામ વસ્તુ શાધવી નહી પણ સઉ વાત ઇશ્વરને સાંપી દેઈ ઈશ્વિર ઉપર વિશ્વાસ રાખી તેને પ્રસન્ન કરવાની જ કામના રાખી જે ધર્મ કરીયે તે નિષ્કામ ધર્મ કહેવાય છે. આવેા ધર્મ કરનારને માથેદુ:ખ પડે ત્યારે તે માણુસ, ઈશ્વર ઔષધ આપે છે એવું ગણી, ધર્મનું આચ- રણ કરે છે ને તે લાભથી તે માણુસ સિદ્ધ થાય છે અને એ દુઃખને એવી મુન્દિથી વેઠવું તે એક જાતનાં યાગ ગણાય છે. તે એવાં યાગ સાધનાર ચાગી ક્હેવાય છે ને તેનું દુ:ખ તપ ક્હેવાય છે. દુ:ખમાં આવે ચાેગ સાધી એ ચોંગી સિદ્ધ થાય છે. સકામ ધર્મ શાધનાર માણસતે સુખ મળે છેં પણ તેનું પરિણામ દુ:ખ થાય છે ત્યારે નિષ્કામ ધર્મ આચ- રનારને દુઃખ પણ આષધ જેવું થાય છે તે તેને દુઃખમાંથી એવી સિદ્ધિ થાય છે કે તેને પછી દુ:ખ થઈ શકતું જ નથી. જેને આવી યાેગસિદિ પ્રાપ્ત થાય તેને માડી વ્હેલી જીવનમુક્તિ મળે એટલે બીજાને તેા મરણ પછી સ્વર્ગ મળે પણ આને તેા જીવતાં જ શાન્તિ અને મુક્તિ મળે છે. એક વાક્ય એવું છે કે</p>
+<p>श्रुतं किं तद्वास्यादुपशमफलं यन्न भवति ॥</p>
+<p>“જે શ્રુત એટલેં વિદ્યાર્થી ઉપશમ એટલે શાંતિ રૂપે કળ નથી ચતું તે તે વિદ્યા શાની ?” આવું વાકય છે પણ વિદ્વાનાને તે કળ મળતું નથી. પણ તને એવા વિચાર સુઝયા કે દુઃખને ઐાષધરય ગણવું એ તને મળેલી વિદ્યાનું દુર્લભ કળ કંઈક મળ્યું દેખાય છે ને એવાંકળનાં બીજ સરખાં રાપાય છે તેમાંથી વક્ષ ઉગ્યા વગર નથી ર્હેતાં ને કળ આવ્યા વગર નથી રહેતાં. માટે ઇશ્વિરે તને સારી સુદ્ધિરપે આટલું બીજ આપ્યું છે તે વિચારને ધર્મથી વધારજે એટલે એ યાગ- માંથી તેને આખર સુધીનું કળ મળશે ને ત્હારા દુ:ખમાંથી સુખ જાતે પ્રકટ થશે. ગીતામાં તહે વાંચેલું હશે તેા સાંભરતું હશે કે છવ અનેક જન્માે વડે સંસિદ્ધ થાય છે એટલે અનેક દુ:ખાેથી પાકાે થઈ ધાન્ય પેઠે રંધાયછે ત્યારે એની પરમ ગતિ થાય છે. એવી રીતે સંસિદ્ધ થવા આવનાર છવ દુ:ખવડે યાેગ પામે છે તે યાેગની દશાને અંતે છવ- ન્મુક્તિ પામે છે. અને જે ધર્મનું આચરણ કરેલું હાય છે તેનાથી સુખ જાતે પ્રકટ થાય છે પણ સકામ ધર્મ આચરનારના હાથમાંથી મળેલ સુખ પાછું જતું રહે છે ત્યારે નિષ્કાસ ધર્મ આચરનારનું કહ્યાણ શાશ્વત એટલે સર્વ કાળને માટે થાય છે.</p>
+<p>મ્હારે પોતાને માથે પણ ત્હારા જેટલી ઉમરમાંથી દુઃખ પડવા માંડ્યાં હતાં પણ ઇશ્વરકપાએ આપેલી બુદ્ધિથી દુ:ખને ઔષધરપ ગણતા હતા અને તેનું કલ્યાણકળ આજ અનુભવું છું અને તે વખતે એટલી ન્હાની જ ઉમરે મહે શ્લાક એડથો હતા તે લખું છું.</p>
+<p>विचारशाली च सुदूरदर्शी</p>
+<p>इःखोदधावाधुनिके सुखांय ।</p>
+<p>भविष्यते चेत्क्षिपति स्वपुत्रम्</p>
+<p>समग्रदर्शी किमु लेकनाथः ॥</p>
+<p>વિચારવાળા અને દ્રરદશી' પિતા ભવિષ્યના સુખતે. માટે આધુ- નિક એટલે હાલના દુઃખના મહાસાગરમાં પુત્રને નાંખે છે તા તેના કરતાં વધારે એટલે તેવા પિતા કરતાં વધારે તેા શું પણ સમગ્ર विश्वने जोनार पिता अने क्षेडिता नाथ पाताना आणडने म्हारां म्हारां દુ:ખ દેખાડે અને તેમાં એ બાળકના પરમ કલ્યાણની યાજના રાખે તા તેમાં શી નવાઇ છે ?''</p>
+<p>के ઉभरे म्हारा आ वियार हता ते ज उभरे तने की वियार કરતી એઈ હું પ્રસન્ન થાઉં છું તે ઇશ્વિરે જેવું મ્દ્રારૂં કલ્યાણ કર્યું છે ંતેવું ત્હારુ કરશે એવી આશા રાખજે-એ કલ્યાણ ત્હારા આત્માનું જ ઇચ્છજે તે બાકી નિષ્કામ રહી ધર્મ આચરજે. શાસ્ત્રીજ જીવરા- મનાં ત્રીછવારનાં પત્ની મુંબઇમાં તાવથી ગુજરી ગયાં છે.</p>
+<p>લી. શુ. ગાવર્ધનરામના આશીર્વાદ.</p>
+<p>રા. રા. ગણુપતરામ અનુપરામ ત્રવાડીના આ લેખકપર પત્ર.</p>
+<p>સુરત, ભરહાનપુરી ભાગળ પાંસે-પગથીઆં શેરી.</p>
+<p>ેમિ. ૧૦-૩-૫૮ તા. ૨-૨-૦૨ રવિ. સાંજના ૩. સુરા ગાવર્દ્ધનરામજ.--</p>
+<p>અલ્પ સમય ઉપર જ મારા જાણવામાં આવ્યું કે, આપે ઔષધ ઉપચારાદિના જે જે પ્રયત્ન કર્યાં, તે સર્વે વ્યર્થ ગયા, અને ખેન सीसावतीओ स्वर्भवास डर्यों !</p>
+<p>હું સવાખે વર્ષ જીનાગઢમાં હમણાં રહ્યા, તેમાં રા. રા. મણિમાઇના જોડેના ધરમાં જ હું રહેતા હેલાથી એ ખેનને મળેલી કેળવણી, તેના ઉચ્ચ સંસ્કાર અને બીજી સીઓને અનુકરણ કરવા યાગ્ય લક્ષણા જોઈને કું સાનદાશ્વર્ય પામતા હતા અને મારી અી તેની સ્વર્ગસ્થ ખેનપણી સમર્થલક્ષ્મીનું યેાગ્ય અનુરૂપ જોઈ સંતાષ માનતી હતી.</p>
+<p>એવી પુત્રીના વિયાગથી આપને જીવભાવે શાક થવા સ્વાભાષિક છે. પશુ પત્રના આરંભમાં લખ્યા પ્રમાણે આપને હું ‘સુરા’ માનું છું. એટલે આપને આશ્વાસન આપવાનું સાહસ ન કરતાં અમા ઉભય આપ આને આપના કુટું ભપ્રતિ આ સમયમાં અમારા અંતઃકરણના શુદ્ધ સદ્ ભાવ પ્રકટ કરી વિરમીએ છીએ. કેમકે</p>
+<p>सुज्ञेषु किं बहुना</p>
+<p>સે. ગણુપતરામ વ્યતુપરામ ત્રવાડીના નમસ્કાર.</p>
+<p>નડીચ્યાદ-નાગરયુવક-સમાજના ઉદ્ગાર, સંવત્ ૧૯૫૯.</p>
+<p>અ. સા. લીલાવતીસંબંધી શાકાદાર.</p>
+<p>રાગ-રામગી.</p>
+<p>લીલાવતીના મરણથી શાકાવિસ સમાજ,</p>
+<p>વીશ વરસની વય ચતાં, પામી સ્વર્ગ નિવાસ.</p>
+<p>લીલા૦</p>
+<p>લીલાવતી તે લીલાવતી, ઉદ્દક પુત્રી સમાન,</p>
+<p>ઈગ્લીશ સંસ્કૃત સાથે મેળગ્યું, નિજ ભાષામાં જ્ઞાન.</p>
+<p>शीआ०</p>
+<p>બીજા પણ ગુણ ઉત્તમ હતા, શીલ, દયા, સંતેષ,</p>
+<p>નિર્મળ ગુણ પનિવત તણા, ધર્ત્યો રહી નિદાય.</p>
+<p>લીલા૦</p>
+<p>શ્રી સરસ્વતીચંદ્રમાં આપ્યું કુસુમ–ચરિત્ર,</p>
+<p>તેવા કેળવણી દેઈને, પિતા કરજ પવિત્ર.</p>
+<p>લીલા -</p>
+<p>દેવળ બજાવી નિસ્વાર્થથી, ધન્ય ગારધનરામ,</p>
+<p>એવા મિતા તેા ચાડા થશે, જોતાં નડીઆદ ગામ.</p>
+<p>सीसा•</p>
+<p>ઈશ્વરને જે ગમ્યું તે ખરૂં, આપણા શા ઉપાય,</p>
+<p>પ્રાટ પડે જેની જગતમાં, ખાટ સ્વર્ગ મનાય.</p>
+<p>ধীধাস</p>
+<p>મરવાનું છે સઉ જગતમાં, પણ દિલગીરી એહ,</p>
+<p>પુરવાર્થક પૂર્ણ સધાય તા, ખામી ભાગ્યતી તેવ.</p>
+<p>\:Aaso</p>
+<p>શાન્તિ સ્વર્ગમાં ભાગવા. પામી વ્હાલાંના પ્રેમ.</p>
+<p>લીલા૦</p>
+<p>રા. રા. છગનલાલ હરિલાલ પંડ્યાના આ લેખક ઉપર પત્ર.</p>
+<p>JUNAGUDH.</p>
+<p>6-1-1902. My DEAR GOVARDHANBHAI.</p>
+<p>I have been watching with great anxiety the progress towards recovery of our Lilavati Ben, and the accounts which were received some days ago being hopeful, I was under the impression that she would regain her health in course of time. But I learn today from my mother that she has again had relapse and that the condition of the poor dear girl is critical.</p>
+<p>I can well imagine how you who are on the spot feel to see a dear pet child-reared with as much care and attention-fast sinking in spite of all the medical aid a fond father's love could bring to bear on the case. Verily, the privations * * and the exertions she had to make? in order to keep the family-wheel a-going are at the bottom of this</p>
+<p>* All we could do was to sympathize with her and evil. * lessen her burden as far as practicable. You have spared no pains to keep her contented and happy, but her physical constitution has proved too weak to resist the attacks of fever &amp;c. brought on by a sensitive mind and work without rest * * May God in His mercy spare her and give her long life !</p>
+<p>With best wishes to all,</p>
+<p>Yours very sincerely,</p>
+<p>C. H. PANDYA.</p>
+<p>રા. રા. છગનલાલ હરિલાલ પંછ્યાના આ લેખક ઉપર યત્ર.</p>
+<p>NADIAD, 7-8-03. MY DEAR GOVARDHANBHAI,</p>
+<p>I have gone through-with much painful interest-the portion you have already written, and let me acknowledge that I could not prevent tears from spontaneously overflowing in my eyes when I came across certain passages-episodes which I knew but too well.</p>
+<p>I had a very high regard for the dear deceased, but your present effusion of heart has disclosed certain precious traits in her character which I had not the opportunity of being acquainted with and which hardly any one else but those nearest her could expect to be acquainted with while she was alive. Such a noble self-sacrifice is indeed exemplary, and I doubt not but that the publication of this small book will benefit numerous readers who suffer more or less as she has suffered.</p>
+<p>Your exposition of her high moral character has increased my regard for her a hundredfold, and the fear that I may not be able to control my feelings if I try to speak about her to you in person deters me from seeing you again and therefore I return the manuscript herewith with thanks.</p>
+<p>Yours very sincerely,</p>
+<p>C. H. PANDYA.</p>
+<p>રા. રા. કૃષ્ણુલાલ માહનલાલ ઝવેરીના આ લેખક ઉપર પત્ર.</p>
+<p>BOMBAY, GIRGAON POST.</p>
+<p>16 January 1902. My DEAR GOVARDHANBHAL,</p>
+<p>It was only today that I learnt from Bhavnagar that poor Lilavati has in spite of all your loving care succumbed to the fell disease. It is indeed a great blow to you. Specially when one thinks of what an ideal girl she was, one feels as if one has lost a gem from our womankind. I offer to you my sincere sympathy in this bereavement, and I consider myself particularly fortunate that I was brought in contact with such a good girl only so shortly before she left us.</p>
+<p>Let us hope that Lulita Bhabhi would take it as forbearingly as you must be doing, and that it does not bear seriously on her health.</p>
+<p>Yours obediently,</p>
+<p>KRISHNALAL.</p>
+<p>(langle rangle)</p>
+<p>આ લેખકતા રા. રા. કુબ્ણલાલ માહનલાલ ઝવેરી ઉપર પત્ર.</p>
+<p>Nadiad, 17-1-1902. MY DEAR KRISHNALAL,</p>
+<p>Your letter to me and mine to you about Lilavati have crossed each other.</p>
+<p>You call her an " ideal girl " and, if I differ from you in that description, it is because I know that she would have been still more "ideal" if Providence had taught me better</p>
+<p>That a girl so " ideal " should have now been reduced into a mere " idea " of memory and that she should have suffered so much socially and in point of health,-these and other ideas now haunt me and cause at times a deep-seated agony in my heart. She had inherited not only the best traits that f am conscious of having within me or within her mother, but she had more valuable additions in her own intellectual calibre and moral stamina ------------------------------------ which credit was due to her own soul rather than to any heredity. I do not so much feel her death as her agonies in life and death, and it is an uphill task for my philosophy to conquer my mortal feelings for one so sweet, so virtuous, and, if I am not doting, so great too. Nay, the very act that I have been able to pick up my fortitude and philosophy so far as to beat all my previous record of my hardness of heart on similar occasions in my past life, makes me shudder at myself. Her mother also, though disconsolate at times, shows an unexpected fortitude which surprises all here. I am almost inclined to be superstitious' and to give credence to the idea that the stout soul now departed is extending her sacred shadow from the invisible world and screening her late parents from the frailtics of bereaved worldings. It was the great anxiety of her life while she lived to conceal her sufferings from me. and she openly and up to the last moment severely rebaked her mother for not showing that fortitude which the philosophy given to her and to her mother by me ought to have enabled them to pick up. At least the child's own example in the direction serves us for a lesson, and we try to follow. her wishes and her noble example in memory of her.</p>
+<p>The usual custom of our caste would have compelled our family to keep up a system of wailing and weeping through the year. At the risk of being disapproved by some, I minimized the whole thing into a noontime mourning and weeping for the ladies for the first nine days and substituted a sul of the Eufaue taught to her for the hour of evening Quay. Yesterday was the day for even that last shade of her death to be over. A vision of life and death has passed away from my worldly presence; and believing as I do in one all-permeating Unity of Soul Divine, I try to look upon her as still alive in a higher form and in a stage where He that has taken her will take me too.</p>
+<p>Yours sincerely.</p>
+<p>GOVARDHANRAM M. TRIPATHI.</p>
+<p>રા. રા. કૃષ્ણુલાલ માહનલાલ ઝવેરીના આ લેખક ઉપર પત્ર.</p>
+<p>Bombay, 19-1-02. MY DEAR GOVABDHANBHAI,</p>
+<p>I am in receipt of your letter. Never, since I had the good fortune of coming in intimate contact with you, have 1 seen a writing so eloquent and so feeling come from your pen. The way in which you describe the deceased and the conflict of your feeling almost brought tears into my eyes. It is true that, when out of the fulness of the mind the heart speaketh, its speech is as feeling and simple as it is eloquent. When the innermost recesses of your heart are moved-and it is only excessive grief or joy which does so ---involuntarily you speak a language which appeals to all ... Grief chastens our feelings, and, in that chastened state, one-heart responds as readily to the other as things like each other are expected to do. My feelings for her and consequently my grief for losing such an exemplary soul are ge-. nuine: they yield in no way to those that are entertained by her nearest and dearest relatives and consequently it is that I find my heart also beating in unison with yours and see the struggle that has more than unmanned you. The least tribute that I can give to her memory is the wish that, if one is fated to have a daughter born to one, may she be another Lilavati !</p>
+<p>When I was at Nadiad, I was almost tempted to tell you that it was strange to see Lilavati being the mistress of some of the best qualities of our race, which neither you nor Lalita Bhabhi possessed. But I thought I would be going far beyond the limits of my regard for you if I said so. I now see that independently of that you too have come to the same conclusion, I have no hesitation in saying that I fully agree with you in that respect.</p>
+<p>I am indeed glad that in observing these obsequies you have paid all regard you can to the favourite bent of her mind. "Sweets to the Sweet," says Hamlet somewhere in spoaking of Ophelia. Similarly Evalue reading is but the fitting offering that we mortals can give to the shade of a departed and immortal soul that had all the simplicity and all the guilelessness of the Saints and Rishis of those far off days.</p>
+<p>Time of course will do his work and the keenness of the blow become dull by and by; but the example she has. left behind her will have its brightness, I hope, never dimmed.</p>
+<p>Yours obediently,</p>
+<p>KRISHNALAL.</p>
+<p>રા. રા. હરસુખરામ પંડિતરામ પંક્રાના આ લેખક ઉપર પત્ર.</p>
+<p>JUNAGUDH.</p>
+<p>9th January. MY DEAR GOVARDHANBHAI.</p>
+<p>Extremely sorry to learn that poor Lilavati is no more. I have never seen a girl so quiet, unassuming, and virtuous. May her soul rest in eternal peace. Pray accept our symnathies and consolation. With best regards.</p>
+<p>Yours most sincerely.</p>
+<p>HARASUKHRAM.</p>
+<p>રા. રા. ગાપાળદાસ વિહારીદાસ દેશાઇજીના આ લેખક ઉપર પત્ર. MY DEAR GOVARDHANBHAI.</p>
+<p>I was much grieved to learn that after all poor Lilavati could not be spared. The memory of her lovely disposition, virtue, and wisdom will ever remain in the hearts of those who had the privilege of knowing her. May her soul rest in peace eternal.</p>
+<p>With kind regards</p>
+<p>I remain</p>
+<p>Yours sincerely SHIHORE, 15-1-02.</p>
+<p>GOPALDAS V.</p>
+<p>રા. રા. જન્મશંકર મહાશંકર છુચ, સાક્ષરવર્ગમાં પ્રસિદ્ધ નામ</p>
+<p>“ લલિત ”, તેમના આ લેખક ઉપર પત્ર.</p>
+<p>BARODA, GHEE KÂNTÂ,</p>
+<p>BHUTADI ZAMPA,</p>
+<p>21st January 1902.</p>
+<p>'I am much grieved to learn from Mr. Ramniyabhai the sad and sudden death of Lilavati Behen. The pending death-stroke 'did' befall, as it boded long since. It revives the heart-rending pathos running through the elegy of your late sister. 'It is a woe too deep for tears.' Loving parents with all their efforts to forget such an irony of fate cannot but feel the reaction bitterly.</p>
+<p>It is really 'passing strange and wonderful' that the budding blossoms of both the sexes of our present society, writhing under the 'संप्रत्ययात्मक' system of conventional life, thus wither and fade like martyrs of 'goung' before their prime and that the stern Reality converts, for a while, even the 'Philosophy's Accepted Guest' engulfed in deep sorrow, to regret the seeming failure of the active optimism bringing home the positive truth of the so styled Dream Land of सिदाश्रम wherein she, a sweet Soul, may rest in peace 'to be an echo and a light unto Eternity ' in order to guide the suffering humanity below ! Amen !</p>
+<p>Pray do convey my faltering word of condolence to my saintly and motherly Lalita Bahen.</p>
+<p>I am yours,</p>
+<p>Obediently,</p>
+<p>JANMASHANKAR M. BUCH.</p>
+<p>રા. રા. કનયાલાલ ઝવેરીશંકર યાત્રિકનો આ લેખક ઉપર પત્ર.</p>
+<p>BOMBAY, ABHYANKAR'S CHAWL,</p>
+<p>15 - 1 - 02. DEAR SIR.</p>
+<p>It was a great pain to hear of the sad and most untimely death of Lilavati who was not only your best child but was one whom I always regarded as the best of her sex in</p>
+<p>Nagarwada at least. I sympathise with you and your whole family in this sad bereavement, but I feel most particularly for Ben Lalita who by nature is least fitted to bear such a heart-rending blow.</p>
+<p>Her loss to us all is simply irreparable and it is impossible to forget her soon or to remember her except with a feeling of peculiar pain. But it ought now to be the sincere prayer of all who are bound to your family with ties of affection or relation that the misfortune-heavy as it is-may end there and be not the future cause of further misfortune. It is my earnest prayer to the causer of all causes that he may give Ben Lalita, you, Ranchhodbhai and all the members of your family strength enough to bear this heavy loss and misfortune with calm resignation.</p>
+<p>I remain.</p>
+<p>Sir.</p>
+<p>Yours obediently,</p>
+<p>KANAIYALAL J. YAJNIK. ( લીલાવતી-જીવનકલાને પૃષ્ટ ૧૨૯ મે પ્રસિદ્ધ થયેલ રા. રા. જન્મ- શંકર મહાશંકર ખુચ-( રા. લલિત ) ના પત્રના આ પ્રત્યુત્તર અપ્રસિદ્ધ રહી જતાં તે અહીં પ્રસિદ્ધ કરવા યાગ્ય લાગે છે. )</p>
+<p>Nadiad. 24-1-1902 My Dear Janmashankar,</p>
+<p>Thanks for your kind letter about Lilavati as also for the kind and tender sentiments which your affection for me and mine has evoked from your pen.</p>
+<p>My sister's memory is, no doubt, woven up in my mind with my daughter's. They both had such special affection and partiality for each other in life and it seems nowin death too. But there was all the contrast that circumstances could create, between their careers in life.</p>
+<p>While your study of my latest book has enabled you to describe their marriages in my own language, there was all that could be said in favour of my sister's conjugal blessedness. Her life was one of a sweet, happy and thankful association of soul with one whose elevated love and fortunate circumstances enabled him to make her hardly less happy than any couple of European love.</p>
+<p>To my poor Lilavati, was, however, reserved an obstinately unlucky lot in which financial difficulties played no insignificant past. And with the philosophy and sweetness that her education and innate powers were able to develop in her, her life became one of martyrdom, among other things, to her own very high sense of duty, in which point she out-distanced not only me and mine but all the characters that I have been able to spin out in my books.</p>
+<p>Hers, thus, became a life of upward spiritual ascent by sacrifice of all worldly concerns; and if her life was so continuously one of a struggle for which her slender body proved quite unequal, she had always all that superior power and elevation of soul which is inevitably born of all deliberate sacrifices of life in good and noble causes.</p>
+<p>Her yes an to which you refer was of the highest type that I have met with in life and that is a mine of consolation to my soul too.</p>
+<p>She had long since been aware of the gravity of her illness and had done her best to strengthen her poor mother's heart for the impending separation. But a mother. of course, is a mother after all.</p>
+<p>I shall be happy to know from time to time about your own progress in life.</p>
+<p>My best compliments to Mr. Manirai (T. Joshipara B. A. LL B. of Junagadh, now at Baroda )-I know him by name.</p>
+<p>Yours with best wishes,</p>
+<p>(Sd.) GOVARDHANRAM M. TRIPATHI.</p>
+<p>P. S. Ramanik goes to Bombay as there is plague here.</p>
+<p>સંસ્કારકલા-પાડપી.</p>
+<p>( यधात्मड. )</p>
+<p>સચના:--આ પદ્યાત્મક ભાગનાં કેટલાંક સ્થાનામાં લીલાવતીની છવનકચામાં વિસ્તારેલા પ્રસંગાનું અને વિષયાનું ધ્વનિત છે. એ સંબંધ</p>
+<p><em>Scan pages 139–157 of the <a href="https://archive.org/details/in.ernet.dli.2015.541257">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-9.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. પ્રકરણ ૬">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. પ્રકરણ ૬
+</div>
+</div>
+</a>
+<a href="chapter-11.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. સંસ્કારકલા-પાડપી">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. સંસ્કારકલા-પાડપી
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

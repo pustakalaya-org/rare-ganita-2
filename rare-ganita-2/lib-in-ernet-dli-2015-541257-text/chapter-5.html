@@ -1,0 +1,721 @@
+
+<!doctype html>
+<html lang="gu" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-541257-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. લીલાવતીની જીવનકથા - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. લીલાવતીની જીવનકથા
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Lilavati Jivankala (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+લીલાવતી જીવનકલા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ત્રીજી આવૃત્તિની પ્રસ્તાવના
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+પ્રસ્તાવના
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+અનુક્રમણિકા
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. લીલાવતીની જીવનકથા
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. લીલાવતીની જીવનકથા
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 લીલાવતીની જીવનકથા
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. પ્રકરણ ૩
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. પ્રકરણ ૪
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. પ્રકરણ ૫
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. પ્રકરણ ૬
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+જીવનકથાનું પરિશિષ્ટ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. સંસ્કારકલા-પાડપી
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. યરલાક
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 લીલાવતીની જીવનકથા
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1">Chapter 1: લીલાવતીની જીવનકથા<a class="headerlink" href="#chapter-1" title="Permanent link">&para;</a></h1>
+<h2 id="11">1.1 લીલાવતીની જીવનકથા<a class="headerlink" href="#11" title="Permanent link">&para;</a></h2>
+<p>√પ્રકરણ ૧.</p>
+<p>√લીલાવતીના જીવનપ્રવાહેાનાં મૂલસ્થાન 24.18 શોલી. અથવા ઉપાદ્ધાત. Film:- દરચરળ-.</p>
+<p>૧ લીલાવતીનું વય વર્ષ ૮–૯ઃ––મ્હારી પાસે રમતી રમતી લીલાવતી આવી અને પુછવા લાગી. “ મ્હાેટા કાકા, આ આપણાં પેટમાં</p>
+<p>શું હશે ? ” પેટમાં અન્ત્રજ્ળના નળ અને તેમાં ર. “ પાણીથી</p>
+<p>અન્ન આવવાના અને પચવાના વિધિ તેને આ પ્રશ્નના ન્હાવાનું તે તા ભ્રાકવું હતું બાહ્ય</p>
+<p>ઉત્તરમાં કંઈક સમજાવ્યા. આતુરતાથી અને ઉત્સાહથી મ્હાંચનું ન્હાવાનું</p>
+<p>એ ઉત્તર સાંભળા તે કાંઇક વિચારમાં પડી અને દાેડી di uled ! "</p>
+<p>ગઈ. થેાડી વારમાં તેની માતા આવી પુછવા લાગીઃ “ આ મ્હાેટીને તમે શું સમજાવ્યું ? તે કહે છે કે આપણે નાગર હ્યાલણ છીચે તે તેા આટાં, હાં, આ ! ”</p>
+<p>લીલાવતી—“ મ્હાેટા કાકા, હું ખાટું કહું છું ? આ ન્હાવા કરવાનું તે તાે બહારનું જ કે નહી ? પેટમાં તાે સઉ કચરાે અને અજીવાડ ! આ નાગર હાલણનું ન્હાવા ઘાવાનું તા અહારનું ને મ્હાંયનું ન્હાવાનું ते। भीन्तुं ! ” ખહેન, આ બાધબીજમાંથી ઉગેલા વૃક્ષ ત્હારા અલ્પ છવનમાં.અમે જોયા. બ્રામના વિશ્વાદ્ય સ્નાચ્ત નથા : સ્નાચ્ત ના સ્નાન</p>
+<p>ર. વય વર્ષે ૧૦-૧૧:-- “ મ્હાેટા કાકા, આ પરણવાનું શું કારણ</p>
+<p>હશે ? લાક ન પરણે ને કુમારા રહે તેા ન ચાલે ? ”</p>
+<p>ધીમે રહી એક દિવસ લીલાવતીએ આવેા પ્રશ્ન ર. “લાક પર્છો નહી ને કુમારા રહે</p>
+<p>આ પ્રશ્ને મને વિચારમાં નાંખ્યા. લીલાવતી વર્ષ એ વર્ષની ते। न यास ? ?? હવી ત્યારે ભાવનગરમાં આળામાં લેઇ નિદ્રામાં નાંખવા તે કાળે રચાલી “ લાવતીએ આજ કર્યા ? આના લગ્નથી એનું ભાગ્ય કેવું ખંધારો ? ‘ આ દેશમાં આ વર્ણમાં તાે એ ભાગ્ય ખાંધવાના ધર્મ મને પ્રાપ્ત “ થાય છે અને જેવું નીવડે તેવું એ ભાગ્ય સ્વીકારવાના ધર્મ લીલા- “વતીના થશે! અન્ય દેશમાં એને આ પ્રશ્ન પુછવાના પ્રસંગ ન “ આવત. ” આ વિચારા પુરા થતા પ્હેલાં તેા લીલાવતીએ વળા કરી પ્રશ્ન પુછ્યા ને કંઇક શરમાતી શરમાતી ઉભી રહી. ‘‘ ગ્યા ખાળકને શા ઉત્તર આપું ? ” મને ચિન્તા વધી ને એને આતુરતા વધી. અંતે ઉત્તર દેવેા પડયા તે, એને પાસે લેઇ વાંસે હાથ ફેરવી, દીધા. ડાયું ‘‘ અહેન, આપણે સાં તું જન્મી અને આપણે આપણા લોકના વ્યવહારમાં છીયે માટે ત્હારે પરણ્યાવિના ન ચાલે. માબાપ જન્મારા ન પહાંચે માટે દીકરીયાને માળાય ન હાય સારે કાઇ છત્ર જોઈએ. " તે ખાલી નહી ને સંતુષ્ટ દેખાઈ ચાલતી થઈ. મ્હારા હૃદયમાં ઉદ્રાર થયા. “ ખહેન, આપણા લાેકમાં હું છું અને મને સંસાર કૃત્યા છે તે लेवी धश्विरनी रूपा अर्ध छे तेवी ल रूपा त्हारा अपर तेनी थाव !” . એ આશીર્વાદ એક મનુષ્યના હૃદયના હતા. એવા આશીર્વાદ કેટલાં મહિદય દેતાં હશે ? પુત્રીઓ જેને છે તે સર્વનાં હૃદય આના ઉત્તર દે એ જ વધારે ઉચિત ગણીયે. પણ સંસારમાં સુખદુ:ખની બ્હેંચણ કેવા પ્રકારે થાય છે અને કેવા નિયમાંથી નિયમિત થાય છે એ વાત , શાસ્ત્રો અનેકધા સમજાવે છે તે નિયમામાં તા આવા આશીર્વાદનું કલિત પણ આ બ્હેંચણતે જ અનુસરે છે.</p>
+<p>લીલાવતી ! મ્હારા હૃદયના અંતભાગમાં ઉઠેલા આશીર્વાદ ત્હારા હદયમાં કેવી રીતે કળ્યા એ દર્શનના પ્રભાવ હું આજ જાઉં છું. ી ત્હારા આ પ્રશ્ન પુછવા પહેલાં, ત્હારા જન્મ પહેલાં, મ્હારી કલ્પનામાં ન્જન્મેલા એક પિતાને એ જ કલ્પનામાં જન્મેલી તેના પુત્રીએ ઉપ્છોના જુસજાતીય પ્રશ્ન પુછ્યા હતા, અને પિતાએ યાજેલા વિવાહને વિષયે મ્હારી કલ્પનાએ એ પુત્રી પાસે એવું વર્ણન કરાવ્યું હતું કે:---<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">1</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">2</a></sup><sup id="fnref:p16-3"><a class="footnote-ref" href="#fn:p16-3">3</a></sup> તુષ્ટ ઉદ્ગાર કર્યો ત્યારે ત્હારા પિતાએ કરેલા ત્હારા ઉદ્દાહને માટે 512 ત્હારા જીવનના મર્મમાત્રે, ત્હારા જીવનમાંની ગુપ્ત તથા પ્રકટ મનેામયા વાણીમયા અને કૃતિમયા ભાવનામાત્રે પરમસંતાષના જ ઉદ્દાર કર્યા છે, અને સુખવાસનાને સ્થાને ધર્મસયા, તપાસયા, પાતિવર્ત સ્તેહમયા ભાવનાવિના અન્ય વાસનાના અંકુર આ ત્હારા જીવનમાંની વાસનામાં કદી રપુર્યો નથી એ મહે અનેકધા પ્રત્યક્ષ કર્યું છે. એ જ મ્હારા હૃદયના ગુપ્ત આશીર્વાદનું કલિત ત્હારા હૃદયના ગુપ્ત મર્મભાગમાં અને પ્રકટ કાર્યોમાં પરિણામ પામ્યું. પણ આ ત્હારી સ્તુતિ હેાય તેા, આ- પણા એહિક સંબંધને વિચારતાં, પિતા પુત્રીના ગુણ જ જીવે એવા પક્ષ- પાત તહારાપ્રતિ મ્હારે નથી એવું હું કહી શકતા નથી. સાટે એ તા यदस्तु तदस्तु. આ લેખ હું કાંઈ તહારા સ્તુતિગાનને માટે લખતા નથી, પણ હારા જીવનનાં મર્મભાગના અને ઉદ્વારોના પ્રકટીકરણુમાં સંસારતે માટે કંઈક ખાધ રહેલાે છે એવા ભાવનાથા આ લેખને હું પ્રયાજું છું. બાકી એ લેખની વાસ્તવિક કર્તી તે તું જ છે. વળી ત્હારા અવસાન પછી જગતમાં હારા જેવી અનેક પુત્રીઓ અનેક સાતાપિતાને પેટ પછા જગાવના તહારા જવા અતર પુતાઓ અતર વાલાવલા વટઅવતરી જીવતી હશે અને જીવશે તે સર્વનાં હૃદયસત્ત્વમાં ત્હારું જસત્વ હું જોઉં છું, અને તે સર્વને લીલાવતીઓ જ ગણું છું. તા પ્રિયલાંચનાર ! આ લેખમાં હું 'લીલાવતી' શબ્દથી અનેક સંખાધન રૂપે સંધાધું છું એમ સમજજે.</p>
+<p>૩. કન્યાદાનથી અને કન્યાગ્રહણથી ઉત્પન્ન થતા મહાસંતાષ વિવાહવિધાનની સયાપ્તિકાળે સાંભળવાના વ્યવહાર છે; જે સંભળાય</p>
+<p>તે પ્રતીત થાય એવા હેતુ છે. છતાં તે જ પ્રસંગને</p>
+<p>3. “तमे ज रने-</p>
+<p>પરિપાકકાળે શ્વશુરગૃહભણી કન્યાને વળાવતાં તેનાં હસુદ્રામાં પ્હેલી</p>
+<p>માતાષિતાનાં હૃદયામાં અને નેત્રામાં જે વિકાર થાય કવિતામાં કહ્યું છે કે ખાતાં ઉડતાં શા-</p>
+<p>છે તે કન્યાનું ભાગ્ય કેવું રચાવાનું હશે તેના વિચા- भीने तक जनहने।</p>
+<p>રાના પ્રથમ પ્રકટ થવાનું કળ છે. તેમના હૃદયના સાથ.”</p>
+<p>આ વિકારના આ આરંભ થાય છે અને અનેક વર્ષના તેનું કુટુમ્બ આ કન્યાને કેવી રીતે સ્વજન કરી જાળવી લે છે અનુસવમાં આવે છે સાંસુધી, આ ઉક્ત વિકારજન્ય ઉત્કંઠાના અને ચિતાના અંત આવતા નથી. લીલાવતીએ તે સંબંધ પ્રશ્ન પુછી એ ચિન્તાના અનુભવ ઉક્ત પ્રકારે લગ્ન પ્હેલાં કરાવ્યા હતા, લગ્ન સમા- પ્તિએ એ અનુલવ બીજીવાર કરાવ્યા, અને ચિન્તાની શાન્તિ કરવાના પ્રયત પણ શ્વશરગૃહમાં જઈને તેણે પાતે જ આરંભ્યા અને તેના અ- વસાનકાળ સુધી એ પ્રયતને બંધ ન કર્યા.</p>
+<p>જે ચિન્તાના આરંભ લીલાવતીના પ્રથમ પ્રશ્ને કર્યો હતા તે ચિન્તાને શાન્ત કરવાના પ્રથમ પ્રસંગ તેણે તેના શ્વશુરગૃહમાં પગ સુક્રીને તરત જ શાધ્યા. ઉદ્યોગપ્રસંગે સન ૧૮૯૫ ના મધ્યભાગમાં હું પૈારબંદર હતા અને લીલાવતી તેના વશુરગૃહમાં પૈટલાદ ગામમાં હતી, તેના વિષયની કાંઈ કિંવદન્તીથી ચિન્તા ઉત્પન્ન થતાં તેનાં આ- રાગ્યાદિક જાહ્યવા તેને મહેં પારબંદરથી પત્ર લખ્યા તેના ઉત્તર તેણે સખ્યા કુ:-</p>
+<p>“ મને નડીયાદમાં એક દિવસ અને પેટલાદમાં એક દિવસ તાવ આવ્યા હતા, પણ હવે ઠીક છે. તમે જ સ્નેહસુદ્રામાં પ્હેલી કવિ- તામાં કહ્યું છે કે,</p>
+<p>" तछ डें। ५ दिल9 अवनिमां धरे नवे। अवतार,</p>
+<p>“ ખાતાં ઉડતાં શીઓને તજે જનકના સાથ.</p>
+<p>“ તે જ પ્રમાણે શકુન્તલાના ચાથા અંકના છેલ્લા શ્લાક ખબર છે. “ સુ. મ્હાેટાભાઈને મ્હારા દંડવત્ કહેશા. તમને પણુ ઘણું ખરૂંવા “ આવે છે તે કેમ છે તે લખશા. પ્રીકર ચિન્તા કરશા નહી. ઈશ્વર સૌ · साइं ज डरशे. ”</p>
+<p>ચાૈદ વર્ષની વયે તેણ આ વિષયમાં આ પ્રથમ ઉદ્ગાર કર્યો. શાસ્ત્રીજ જીવરામના હાથમાં તેનું વિદ્યાદાન સોંપતાં આ લેખકે એવા<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">4</a></sup><sup id="fnref:p18-2"><a class="footnote-ref" href="#fn:p18-2">5</a></sup><sup id="fnref:p18-3"><a class="footnote-ref" href="#fn:p18-3">6</a></sup> “ સન્મિત્રનું કામ એ જ્યાં જાય ત્યાં કરે અને લીલાવતી પાતાની “ ખુદ્ધિવડે સનાથ રહે. ” શાસ્ત્રીજીએ આ સૂચના પાળવાની કૃપા કરી અને તે કૃપાને લીલાવતીએ સક્ષળ કરી ઉપરના પત્રમાં શાકુન્તલના ચતુર્થ અંકના છેલ્લા શ્લાક ઉપર આ લેખકનું ધ્યાન ખેંચ્યું. તે શ્લાક- માં શકુ-તલાના ધર્મપિતા તેને શ્વશુરગૃહે વળાવી ક્હેછે કે,</p>
+<p>अर्थों हि कन्या परकीय एव तमद्य निक्षिप्य करे गृहीतुः ।</p>
+<p>जातः प्रकामं विशदो ममायं प्रत्यर्पितन्यास इवान्तरात्मा ॥</p>
+<p>(અર્થ:--કન્યા તાે પારકું જ દ્રવ્ય છે. તેના ગ્રહણ કરનારના હાથમાં આજ તેને આપી દેઇને, ન્યાસ ( ધરાણીયા દ્રવ્ય ) તેના સ્વામીના હાથમાં પાછે આપી દેઈ તેને સાચવવાની ચિન્તાથી સુક્ત થયેલા પુરુષનું ચિત્ત જેવું ચિન્તામુક્ત-વિશદ-થાય તેવે આજ મ્હારા આ અંતરાત્મા અત્યંત વિશદ થયા. ) વડીલ પાસે સ્વામીનું નામ નદેવાના આપણા લાકાચારને અનુસરી ‘‘ગ્રહ- ણુ કરનાર” શબ્દ પાતે ઉચ્ચારવાનું વર્જ્ય કરી માત્ર આ શ્લાકની સંખ્યા દર્શાવી લીલાવતીયે તેના પિતાનું સ્નેહવૈકલ્ય શમાવવા કણ્વ સુનિતું આ દષ્ટાંત આપ્યું, “તમે તમારા ધર્મ કરી ચુકયા અને હવે મ્હારી ચિન્તા કરાછા તે અયાગ્ય છે” એવા ભાધ આખ્યા, એ ગીતા ભણી હती तेभांना ‘‘कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ” आ वाड्यनें। સંસ્કાર જગાડચો. ઐહિક સંબંધમાત્ર ક્ષણિક છે તે ત્રુટતાં માહ કે શાક ઘટતા નથી એ સુઝાડયું, અને પિતાપુત્રીના સંબંધ તા કચિરનીરચનાના ક્રમથી જ આવા છે તેનું ભાન મ્હારી રચેલી કવિતાના અ- ક્ષરા સ્પષ્ટ લખીને જ મ્હારા કરેલા ઉદ્રાર મને પાતાને સંભળાવ્યા. મહાકવિ કાલિદાસના આ શ્લાેકમાં જેટલા સંસ્કાર અને ધ્વનિ છે તે જાગૃત કરવાને પ્રસંગે તે સર્વ પાતે યથાર્થ સમજી છે અને મને બાધ કરવાની અધિકારિણી થઈ છે એવું ભાન આણી, એ અધિકારનું ધારણ કરી. લીલાવતી, તું મ્હારી ઉપદેશક થઇ. એ ત્હારા અધિકાર હું નહીં સ્વીકારૂં તેા કાણુ સ્વીકારશે ? એ સ્વીકારને માટે જ ત્હારા પત્ર જા- ળવી રાખ્યા હતા તે આજ આમ પ્રકટ કરં છું-અથવા હું નહી પણ મ્હારા હૃદયમાં ચિરંજીવ રહેલી તું જ એ પત્રને અને તેમાંના થાધને અન્ય પિતાએાના ઉદ્ધોધને માટે પ્રકટ કરે છે. કે “ પીકર ચિન્તા કરશા નહી, ઇશ્વર સઉ સારૂં જ કરશે, ” અંને સને વા આવતા હતા તેના સમાચાર તું પ્રછાવે છે. ત્હારી ચિન્તા મ્હારે કરવી નહી અને મ્હારી ત્હારે કરવી ! લીલાવતી ! આ સ્નેહ, આ ધર્મ, અને આ બાધ તું જીવી ત્યાંસુધી તહારા હૃદયમાંથી ઉ- દુભવ્યા અને ત્હારી ક્રિયામાં અનુભવ્યા. સંસારને માટે એવું વાકય છે डे कुपुत्रो जायेत कचिदपि कुमाता न भवति. આપણા સંસારમાં એવું अन्धुं કે તને ખાધ આપવામાં ત્હારાં માતાપિતાના હૃદય કડણ થયાં અને ત્હારૂં હૃદય તેના ગ્રહણુમાં, ત્હારા સ્નેહમાં, અને તેમના પ્રતિની તહારી દયામાં અત્યંત કાેમળ રહ્યું.</p>
+<p>૪. એવા કઠિન ઉપદેશ તે અમે તને શા કર્યો ? અમે તને અ-</p>
+<p>તેક પત્ર લખ્યા હશે, હે અમને લખ્યા હશે, પણ</p>
+<p>૪ માતાનાે લ-</p>
+<p>કાંઈ સઉ પત્ર સાચવી રાખ્યા નથી. ત્હારાે પ્રથમ પદેશ પુત્રીએ</p>
+<p>પત્ર ઉપર લખેલા. અને છેલા પત્ર આપણા છેલા સ્વીકાર્ચે.</p>
+<p>ચાગ પ્દેલાંના, કાંઈ દૈવેચ્છાથી મ્હારી પાસેથી ની- કળ્યા. ત્હારા આવસાન પછી તહારી પેટીમાંથી શું નીકળ્યું ? જે જે પંત્રામાં વ્યવહારની વાત હતી તે તેમાં નથી પણ તને ઉપદેશ હતા તે સર્વ પત્ર તહે જાળવી રાખ્યા છે. તાે તને શું પ્રિય હતું તે પ્રકટ કર- વાને તેમાંના. બે નસુના ઉતારૂં છું. એ નસુના ત્હારા નિર્ધન જીવનનું પરમ ધન હેં જાળવી રાખ્યું હતું.</p>
+<p>તહારી આતા તહારા શ્વશુરગૃહારંભે તને લખે છે કે, ‘‘ જેમ પી- “ યરમાં માબાપ તેમ સાસુસસરા પણુ માબાપ કહેવાય ને જેવાં ભાઈ “ ભાજાઈ તેમ જેઠ જેઠાણી; એવી રીતે અધાં ઉપર વ્હાલ રાખી પા- “ તાનાં ગણી વર્ત્તવું. જ્યાં સુધી ભેદદષ્ટિ રાખી સાં સુધી મનને સુખ “ ન થાય. માટે તે સર્વને પાતા જેવાં ગણવાં અને ઇશ્વિરતુલ્ય ગણી ‘ કાઇને દુભાવાં દેવાં નહી એ ત્હારી કરજ છે. તું પુછતી હતી કે “ સુશીલ કાને ક્હેવાય તે સાસરીયામાં બધાંની જોડે મન ખુશીમાં “ રાખી મળી જવું તથા સાસરીયામાં ગ્હાેટાં માણુસથી ન્હાનાં છેાકરાં “ પર્યંત સઉની સાથે નમ્રતાથી વર્ત્તવું ને એની, ઇશ્વરતુલ્ય જાણી, સેવા “ કરવી. અધાંની આત્રા પાળવી. ઘરનું બધું કામકાજ હેાય તે પાતે “ કરવું. મ્હ્રાેટાંની મરજ જાળવવી. સાસુજની દયા જાણવી, માતાની “ ખરાખર ગણીને. તા ધશ્વિર આપણા ઉપર રાજી રહે. એ બધું તું “ × × આપણામાં કહેવત છે કે ઉદ્યમે દરિદ્ર નાસ્તિ તેમ નવરાં “ ના એસી રહેવું ને કંઈ કંઈ કામનાે ઉદ્યમ કરવા. ત્હારાં સાસુ- “ છતી સેવા કરજે તે એવું પેટ મ્હાેટું રાખીયે કે કશી વાત કે મન- " તા મર્મ કાંઈને કહીચે નહી. જગત તા એવું છે કે ખાટી વાત અ- “ નાવટની આપણને કહે ને આપણી પાસે વાત લે ને છાશમાં પાણી “ ઉમેરીને જ્યાં પાલું દેખે હાં સંઉ પગ ધાલે. માટે એવાંને ધ્યાન “ન દેવું તે ક્હેવું કે હું તા કાંઈ જાણતી નથી. ન ખાલ્યામાં નવ“ગુણ તે ખાલ્યામાં ખાર અવગુણ છે માટે કાંઈ પુછે તાે ન જાણ- “ વામાં સુખ છે. કહેવત છે કે ધર ભાંગવા સર્વ આવે પણ બંધાવા “ કાંઈ ન આવે. માટે જેને સાસરામાં સંપી રહેવું હાેય તેણે મારા “ રસ્તા પકડવા કે ગમે તેમ કહે પણુ સાંભાળ્યાં કરવું ને હેત વધે “ તેમ પ્રયત્ન કરવા ને સઉને રાજ રાખવાં ને રહેવું. જીઠું પણ કદી “ આલવું નહી ને કાઈ ને કાંઈ વાત પણ કરવી નહી. ”</p>
+<p>બીજા પત્રમાં તેણે તને લખ્યું કે ‘‘ ધરની વાત કાંઇને મહાંડે કરવી “ નહી તે પેટ મ્હેાટું રાખવું ને વાત પેટમાં રાખવી. આજ કાંઈ ના વિ- “ શ્વાસ નથી તે ત્હારાં સાસુજીની સેવા કરીશ તેા સુંખી ચઇશ. કારણ “ માખાપ શાસ્ત્રમાં ચાર કહ્યાં છે તેમાં પણ સાસુસસરા આવે છે. “ એમણે જે હીમતભાઇને8 મ્હાેટા કર્યાં તથા ખે અક્ષર લણાવ્યા “ તેના ખદલા હતારે તેમની આત્રા પાળીને વાળવાના છે. તેને કેટલે “ દુ:ખે ઉછેર્યા તે સુખને સારુ અને તને માગી તે પણ તેમને વી- “ સામા આપવા એ ત્હારી કરજ છે તેમાં ચુક ન પડવી જોઈએ. કાેઇની “ જોડે સૈયરપણાં ન કરવાં. જેવી માની જોડે પ્રીતિ ખાંધી તેવી સાસ ‘‘ જોડે ખાંધવી. તું આ અધું લખ્યાપ્રમાણુ વર્ત્તાશ સારે મ્હારા મનને " સંતાષ મળશે.</p>
+<p>લીલાવતી ! આ શીખામણા તહેં એવી માની અને આ સંતાષ તહે એવા વાળ્યા કે તે જ વાતનું સ્મરણ એ શાખામણ આપનારીને અને સંતાેષ પામનારીને આજ અત્યંત શાકમાં નાંખે છે અને એ શાકશમનને માટે તેને હું આજ આપું છું તે ઉપદેશ કેવળ નિષ્ફળ થાય છે. કહેનારે કહ્યું છે કે,</p>
+<p>૧. લીલાવતીના સ્વામી.</p>
+<p>प्रियत्वं वस्तूनां अवति खलु तद्राहकवशात् ॥</p>
+<p>(કાઈ પણ વસ્તુ પાતાની પ્રકૃતિથી રમ્ય કે અરમ્ય નથી, પણ તે પ્રિયંક અપ્રિય લાગે છે તે તેના ગાહકના ગુણને લીધે.) એક રીતે આ સત્ય કહ્યું છે, પણ અન્ય રીતે તેમાં અબ્યાપ્તિદાય આવે છે. તહારા જેવા ગુણ ગુણુરાને પ્રિય લાગે અને ગુણુહીનને અપ્રિય લાગે અથવા અદષ્ટ રહે તાે તેટલું સુગમ છે. જે ગ્રાહકને એક કાળે પ્રત્યક્ષરૂપે તું પ્રિય હતી તે પરાક્ષરૂપે થઈ તે તે જ ગાહકને દુ:ખનું તું કારણુ થાય છે તાે ઉપલા વાકયનું મર્મ આ પ્રસંગમાં, અવ્યાપ્ત થતું નથી ? જો તહારા સમાગમમાં પ્રિયતા હાય અને વિયાગમાં અપ્રિયતા હાય તાે તું પરદેશ જતાં વિયાગ રહેતા તે છતાં એ વિયાગ અપ્રિય ન થતા અને આ હાલના વિયાગ કેમ અપ્રિય થાય છે ? સર્વથા તને ઉપદેશ દેનારીને દુઃખ ચવાનું મુખ્ય કારણ એ જ છે કે તહેં એ ઉપદેશ પાલ્યાે જીતાં તેથી તને સુખ પામવી જેવી જોઈ એ તે પામતા પ્દેલાં તું ચાલી ગઈ !</p>
+<p>તું ચાલી ગઈ પણુ ઉપર કહેલું શાસ્ત્રવચન સર્વથા સસ છે અને તેમાં અબ્યાપ્ત-દાષ લથી આવતા એવું સિદ્ધ કરતી ગઈ. ત્હારી માતાના ઉપદેશ પાળતાં તહે કળની વાસના રાખી ન હાેય. તને એ પાળતાં પડેલા કપ્ટથી તું અસંતુષ્ટ થઈન હેાય તે৷ એ ઉપદેશમાં રહેલા સત્યની પાળ- નારી તું થતાં તું જાતે કળની ઉદાસીન રહી સ્વસ્થ રહી અને એ ઉપ- દેશ પળાવનારી ત્હારી માતા એ ફળકામનાથી આજ અનીશ અને દીન યની શાક કરે છે એમ સમજવું જેઈએ. તહે જે ઉપદેશનું પાલન કર્યુ એ પાલનનાં ગ્રાહક તું અને ત્હારી માતા ભિન્ન હતાં અને તમારી ભિન્ન પ્રકૃતિઓને ખળે ભિન્ન અવસ્થાઓ ભાગવી શું તું આમાં કળકામના રાખતી ન હતી ? શું તે અસંતુષ્ટ નથી થઈ ? તહારૂં સર્વ જીવન તપાસય અને અધ્યાત્મ હતું તેના મર્મસ્થાનમાં હું દૃષ્ટિ કરૂં છું સારે તહારી નિષ્કા- મતા, સ્વસ્થતા, અને સંતુષ્ટતા ઉપરાંત ખીજ્યું કાંઈ પહ્યુ દૃષ્ટિગાચર થતું નથી. તું શાકને તરી ઉતરી હતી !</p>
+<p>આખુ પર્વત ઉપર તને ત્હારા જેવી એક દુ:ખી બહેનના અનુભવ થયેા; પાલણપુરમાં બીજી એવી બહેનના થયા. ત્હારા વાતાનમાદ હી- સ્ટીરીયાને પ્રસંગે તું તેમને જ સંખાધી ત્હારા દઢ ખાધ જણાવતી હતી અને લવતી હતી કે— “ ખહેન, તમે આવા. બીજાં— ખહેન, તમે પશુ “ છું કે આપણે દુ:ખને ગાંઠીયે શું કરવાને જે ? દુ:ખને કહીયે કે તમારે“ જેટલું આવવું હાય તેટલું આવા, પણ અમે તાે સુખી જ રહીશું. મ્હારુ‘‘ કહ્યું માના તાે મહારી ખહેનપણીયાે થઈ દુ:ખને ગાંઠશાે જ નહી !”</p>
+<p>લીલાવતી ! શાકને તરી જતાં તને આવડ્યું. ત્હારી આ બે બ્હેના જેવી અતેક ખહેતા આ સંસારમાં-આ ભવસાગરમાં-દુ:ખના અસંખ્ય તરંગાને ધકકે ચ્હડે છે અને મનુષ્ય કે ઇશ્વર તેમને તારવાને આવતા હેાય એવું જણાતું નથી તેમ તને પણ થયું. પણ એ અનાથતામાંથી મનુષ્યને ઉગારનાર એક જ વસ્તુ છે અને તે તેમના પાતાના સંસ્કાર છે. તેમના દશ્વિર ઉપરના વિશ્વાસ છે, જે દશ્વિરને નથી દેખતા તે અનાથ થઈ રુવે છે અને ઇશ્વિરને દેખે છે તે તેટલા દર્શનની સાથે જ સુખના તેમ દુઃખના ભાેગથી મુક્ત થાય છે. એ સંસ્કાર, એ વિશ્વાસ, એ દર્શન रे त्रे वानां भणी के એક वस्तु थाय, के आत्मज्ञान थाय, ते तने થયું અને તેની સાથે तरति शोकमात्मविद् એ વચન તહેં સિદ્ધ કર્યું. શું હુંઆ અતિશયાક્તિથી કહું છું ? શું તહારા ઉપરના પક્ષપાત મ્હારી દ્રષ્ટિમાંઆવું સ્વપ્ન ભરે છે ? અથવા શું એ સત્ય જ છે ?</p>
+<p>પ. મ્હારા કરેલા ઉપદેશના પત્ર તહેં જાળવી રાખ્યા તે ત્હારી</p>
+<p>ય પિતાના</p>
+<p>પેટીમાં ત્હારા પ્રિયતમ સાવિત્રીચસ્તિ નાટક સાચે ઉપદેશ પુત્રીએ</p>
+<p>તહે રાખેલા મત્યા. તેમાંના એક પત્રમાં લેખ છે કે- પે।ताना छवन- માં વણી કીધેા. ં તને વિદ્યાભ્યાસ કરાવ્યાે તથા ઘરકામ શીખવ્યું તે પ્રસંગે“ત્હારી મા, હું, તથા શાસ્ત્રી મહારાજ તે સઉએ ત્હારા જીવને કલેશ “ કરાવેલા તે ત્હારા કલ્યાણને માટે હતા. તેમ જ હાલ તને કાઈ “ જાતની હરકત પડેકે જીવને દુ:ખ થાય ત્યારે એમ જાણવું કે એ “ રસ્તે આપણા સઉના પિતા ઈશ્વિર ત્હારા ભાવિષ્યના કેલ્યાણને “ વાસ્તે તને કેસે છે અને રાત પછી દિવસ આવે છે તેમ આખરે “તને સુખ આપશે. ઇશ્વરના ઉપર વિશ્વાસ રાખ્યે৷ કયારે ક્હેવાય કે<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">7</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">8</a></sup><sup id="fnref:p23-3"><a class="footnote-ref" href="#fn:p23-3">9</a></sup> “ રામણ થાય ત્યારે ત્હારી માની જોડે વાતા કરે તેમ તહારી મેળે “ ત્હારી યુદ્ધ ચલાવજે તે ત્હારા ગુંચવારા છેાડવશે અને તને સવળા “ રસ્તો દેખાડશે. ગમે તે થાય હોય રજ ગભરાવું નહી ને મનને “ આનંદમાં રાખી આપણા કુળના ને જ્ઞાનના ને ઇશ્વરના વિચાર કરી “ ધીરજ રાખવી. આશપાસ કાઈ માણસમાં અસત્ય કે અપવિત્રતા જો- “ वामां આવે त्यारे तेने भीयाशने ध्यिरे साइं ज्ञान आपेक्षं नथी ते “ આપ્યું હતે તેા આવા આવળા માર્ગ ઉપર જાત નહી એમ ગણી તેની “ દ્યાં આંહવી. તને એવે ૨૨તેથી બચાવવા જેટલું જ્ઞાન તને ઈશ્વિરે “ આપ્યું મોટે ઇચિરનાે ઉપકાર માનવા.</p>
+<p>“ ગુણસુન્દરીની આશપાસ કેવાં કેવાં માણસ હતાં અને તે “ સહને ગુણસુન્દરીયે પાતાની જ નીતિથી અને કળાથી કેવાં પા- “ તાનાં કરી લીધાં અને કેવાં વશ કર્યાં તે સરત રાખી તે પ્રમાણ ‘‘ કરજે, અને સામું માણુસ ગમે તેવું હશે પણ આપણે સારાં અને “ પવિત્ર હુઈશું તા અંતે ધર્મના જય છે સાટે ઇશ્વર સઉ સારાં વાનાં “ જ કરશે એમ જાણવું.</p>
+<p>“ ત્હારાં સાસુજીની સેવા તું સારી રીતે કરેછે એવી લાકમાં “ ત્હારી ક્રીર્તિ થતી સાંભળી છે તેથી સઉ રાજી છીએ ને એ પ્ર- “ માછે તું સેવા કરતી હઈશ તાે ત્હારાં સાસુજી તને આશીર્વાદ દેશ “ તે ત્હારૂં અંતે કલ્યાણ થશે.</p>
+<p>“ ત્હારી સાથે કાઇ કઠાર વાકય બાલે તા અનને દુઃખ કરીશ “ નહી પણુ સામું એવું મધુર અને કાેમળ વચન બાેલજે કે તે મા- “ હાસ આખરે આજ નહી તાે આગળ કાંઇ દિવસ પસ્તાશે અને “ આખરે ત્હારૂં સારૂં ખાલશે. કાઈના દાષ દેખે તા ક્ષમા રાખજે તે “તે દાષ કાંઈની પાસે ઉધાડા ન પાડતાં મનમાં સમજી મનમાં જ ‘‘ રાખજે અને એવા દાષમાં જાતે તું ન પડે એટલી સાવચેતી રાખજે.</p>
+<p>“ ત્હારાં સાસજીના મનમાં તહારા દાષ વસે તા તેમની પાસે “ નમ્રતાથી ખુલાસાં કરજે અને કરી એવા દાષ તેમને લાગે નહી“ એવી ચાલ ચાલજે એટલે તેમને અને તને બેને યહુ યહુ સુખ થશે.</p>
+<p>‘‘ ત્હારા ન્હાના પ્રવાએ ‘ તહારે સારુ કાદમ્બરી માકલી છે તે “ तने 'हे। यडावीशं.</p>
+<p>૧. કાદમ્બરીના ભાષાંતરકર્તા રા. રા. છગનલાલ</p>
+<p>હરિલાલ</p>
+<p>પંડયા. બી. એ. ∗‘ઉંચાે જીવ નથી. સાસુજીની સેવા એ પણ અભ્યાસ છે. પુસ્તક “વાંચવાથી જે લાભ તને ચવાના તે લાભ તને હું મ્હારા પત્રોમાં “ આપીશ એટલે એ જ તને અભ્યાસ થશે.”</p>
+<p>બીજો પત્ર: ‘‘ વધારે લખવાનું એ કે તને વાંચવાના વખત ન “ મળતાે હાેય ત્હાેયે જ્યારે પા ઘડી નવરાશ મળે ત્યારે તને જે જે “ પુસ્તકાે વંચાવ્યાં છે તેમાંથી શીખામણની કે નીતિની કે જ્ઞાનની “વાતા વાંચી હાેય તેના વિચાર કરવાં ને તે સંભારવાનું રાખવું. ‘‘ તહારી બાને જ્ઞાનમાર્ગે ચ્હડાવી છે તેા એના જીવને કેટલું સુખ થયું “ છે તે એતા વખત કેવા કેવા કથિરના વિચારમાં જાય છે તે સંભા- ‘‘ રવું ને તેવું સુખ ત્હારે પામવું. બ્હેન, તું હવે અમારાથી છુટી પડી “ અને પરદેશી થઈ ત્યાં અમારાથી તને શીખામણ કે જ્ઞાન આપવા “નહી અવાય; પણ જેટલી થાેડી વિદ્યા તને આપવાની બની તે “ વિદ્યાના ખળથી ત્હારા મનને ખળવાળું કરવું તે એવી રીતે કે આ “ સંસારનાં દુ:ખ તને શાક ઉત્પન્ન કરે નહી. ”</p>
+<p>લીલાવતી ! આ પત્રોને વિષયે શું કહું ? તેમાં ગ્હેં પાતે તને જે જે લાભ આપવા વચન આપ્યું તેમાંના એક પણ હું તને આપી શક્વા નહી. પત્રદ્વારા તને જ્ઞાન આપવાના મ્હારા વિચાર સુંબાઈમાંની મ્હારી પ્રવૃત્તિએ સિદ્ધ થવા દીધા નહી, અને તહેં મ્હારા આ પત્રો- માંના અક્ષરે અક્ષર ત્હારા જીવનમાં એવા તાે વણી દીધા કે અત્યારે ત્હારાં હૃદયનું અને સદ્દત્તનનું વણન કરવા બેસું છું ત્યારે એટલું જ સુઝે છે કે ખાલવે સ્હેલી પણ ચાલવે કઠણ એવી મ્હારા પંત્રામાંની અને ત્હારી માતાના પત્રામાંની એક એકે વાત તહે ત્હારા અંતકાળ સુધી ઉત્સાહથી સત્ય ગણીને પાળી; અને તેમાંની કેઈવાત તહ ન પાળી એ શાધવાને માટે ઉંચા આકાશ ભણી દષ્ટિ કરૂં છું ત્યારે મ્હારા નેત્ર રહામી તહારી સુખછલિ દેખું છું અને મ્હારા અને ત્હારી માતાના આયુષ્યને અંતકાળે એ છભિ જીવતી જોવાની અમારી ઇરછાને તું અનુસરી શકી નહી એટલી જ વાતમાં હું અમારી ઇચ્છાને સફળ કરી નહી એ વિના બીજી કાંઈ સુઝતું નથી. એ ત્હારાં અને અમારાં પ્રારખ્ધના દેાષ, અને આ અસારી ઇચ્છા સફળ શઈ નહી ગણી શાેક કરીયે તે અમારા ઉપરના માહના આવરણના દાેષ–કે અનુભવી વર્ણવ્યેા છે કે---</p>
+<p>वरस त्वं तु दुनोषि मेऽद्य हृद्यं येनाङ्कशय्योचित: ।</p>
+<p>करेणाकृतकृत्य एव विधिना दृष्टोसि दैवाहिना ॥</p>
+<p>(અર્થ--“હે વત્સ! મ્હારા ખાળારૂપ શબ્યામાં સુનારાે તું તે કૃતકૃત્ય થયા પ્હેલાં જ તને સર્પ જેવા ક્રૂર દૈવે દંશ દીધા તેથી મને તહારી સ્થિતિ ખુંચે છે. ”)</p>
+<p>પુત્રને સિંહાસને અથવા યૌવરાજ્યપદે જોવામાં તેની કૃતકૃત્યતા માનનાર અને પાતાનું ભાગ્ય માનનાર સત્યવાદી રાજાને પાતાની અ- વદશા કરતાં, ચાણ્ડાલને ધેર દાસત્વ વેઠવા કરતાં, પુત્રની આ અકૃત- કુસતા વધારે શાકપ્રદ લાગી અને શાકના આવેગથી ચંપાઈ જઈ દૈવને તેણું ક્રૂર કહ્યું. લીલાવતી ! એ ન્યાયે તું પણ કૃતકૃત્ય થતા પ્હેલાં ગઈ નથી ? હું પણ ત્હારી એ અકૃતાકૃત્ય દેખી દેવમાં ક્રૂરતાના આ- રાેપ મુકું ? ચાણ્ડકાશિક નાટકમાંથી ઉપરનું વાકય લીધું છે તે નાટક પણ તને પ્રિય હતું તેના સંસ્કારથી સિદ્ધ થયલી તને ગણું તા આ પ્રશ્નોના ઉત્તર તું કેવા આપે ?</p>
+<p>૬. ત્હારા વાતાે-માદમાં તું લવતી હતી અને ઇશ્વર સાથે વાતા</p>
+<p>કરતી હતી: ‘‘ હે ઇશ્વર, ત્હારી ઇચ્છા હેાય તેટલું</p>
+<p>૬. ઈશ્વરે આ.</p>
+<p>“ દુઃખ આપજે. હું તને તેની ના કહેતી નથી. પેલાં દુ:ખના તિર-</p>
+<p>“ ત્હારા આપેલા દુ:ખના તિરસ્કાર કરી આ આં- સ્કાર કરવાનું અન શાક લીલાવતીએ</p>
+<p>‘‘ ખામાંથી મહેં કાઈ દિવસ આંસુ પાડ્યું છે ? હું વર્જ્ય ગણ્યું છે.</p>
+<p>“ તે વાતમાં ત્હારા દાેષ કહાડતી નથી, કારણુ તું “ જે કરતા હઇશ તે કાંઈ મ્હાેટા સારા વિચારથી જ કરતા હઇશ. “ પહ્યુ એક વાતમાં તને પુછવાનું કે જગતને માથે આ મરકી, આ “ हुआण वगेरे आ पत्तियाने तुं वर्षांचे छे अने सर्व प्रजाने रीणावी “ રીબાવી મારે છે તેના નાશ જ ત્હારી દષ્ટિમાં યાગ્ય હાય તા આમ “ સઉને રીખાવા કરતાં એકદમ ધરતીકમ્પ આણી પ્રલયકાળ વર્ષાવી “ એક સ્ણુમાં સઉને એકદમ તું નાશ કરે તે નાશના એ માર્ગમાંથી</p>
+<p>“ આ भीले सार्ग वधारे सारे। नथी ? ”</p>
+<p>લીલાવતી ! જે નમ્રતાથી ને મધુરતાથી તું જાગૃત અવસ્થામાં મને</p>
+<p>વાતાે પુછતી હતી તેવી જ રીતે મૂર્છાકાળે તું ઈશ્વરને આમ પુછતી હતી. દૈવમાં એટલે ઇશ્વિરમાં ક્રૂરતાનાે આરોપ મુકવાની અયાેઅતાત્હારી શ્રદ્ધાએ સર્વથા માની હતી એટલું આ ત્હારાે પ્રશ્ન દર્શાવતાે ન હતા ? જાગરિત સંસ્કારથી ઉત્પન્ન થતા પ્રસય તે સ્વપ્ન એ વ્યાખ્યા વેદાંત આપે છે તેવી જ પાશ્વાસ શાસ્ત્ર આપે છે તેા તહારી ઉન્માદ- દશામાં તહારામાં પ્રકટ થતા આ સંસ્કાર પણ તહારી સ્વસ્થ દશામાં તહે કરેલા વિચાર જેવા નથી ? તું મને જે માર્ગો સ્મિત કરી ભતા-વતી હતી તેમાંથી તને ન રાચતાે માર્ગ હું દર્શાવું તે પણ તું જેવી રીતે શાન્તિથી સ્વીકારતી હતી તે જ ન્યાયે તહારા દર્શાવેલા એ માર્ગ- માંથી તને ન રાચતા માર્ગ ઇશ્વિર સંસારમાં પ્રયાેજે છે તેને ત્હારા પ્રશ્ન દૂષિત કરતાે નથી, અને એ પ્રશ્ન પુછતા પ્હેલાં જેવી શ્રહ્યાથી ઇ ચિરદત્ત દુ: ખને સ્વીકારવાની વૃત્તિ તહે જણાવી છે તેવી જગતે સ્વી- કારવી એ ઉપદેશ ત્હારા પાતાના વર્ત્તનના તહે અંહી કહેલા નિય- મમાં હું જેઉ છું. તું જગતને માટે-અન્ય જીવાને માટે-દયા આણી કથિરને આમ પ્રશ્ન કરી વિત્રપ્તિ કરે છે ને પાતાને માટે સર્વ દુઃખ રહેવામાં શાંતિને, સ્વસ્થતાને અને શ્રદ્ધાને જ, ધર્મરૂપ ગણે છે, તે ધર્મ જેવા તહે પાળ્યા તેવા અન્ય છવાએ-મ્હારે-પણ પાળવાના આ ત્હારા તહ પાઠવા તેવા અન્ય છવાઅ-મહાર-પણ પાઠાવાના આતહારા ધ્વનિત ઉપદેશ છે. મધુર રીતે કરેલા ઉપદેશ છે તે સ્મરીહું શાકમુક્ત અનું છું ને એ ઉપદેશ લેવાનું ત્હારી માતાને અને સર્વપુત્રીદુ:ખથી દુ:ખી માતાઓને સૂચવું છું. નાટકમાં હુર દેશ અને વર્ત્તનથી દષ્ટાંત આપવામાં ન્યૂનતા રાખી નથી.૭. તું શું કૃતકૃસ થયા પ્હેલાં ગઈ નથી ? જે ગઈ હેાય</p>
+<p>તા તને પ્રિય થયેલા ઉક્ત નાટકના નાયક જેવી</p>
+<p>૭. કૃતકૃત્યતા</p>
+<p>દીનતા હું પણ કેમ ધારું નહી? આના તહારી અને કૃતકૃત્ય જન-</p>
+<p>ભાવનાર્ય ઉત્તર તું મને નચિકેતાની પેઠે આપે ની જિછવિષા.</p>
+<p>કે “મહારે પ્રેય જોઈતું ન હતું પણ શ્રેય જાેઈતું હતું. " સંસારિણી સ્ત્રીયાે વસ્ત્રાલંકારથી રાચે છે, પાતાની અનેક સાંસા- રિક વાસનાઓની તૃપ્તિના યાેગક્ષેમમાં તેમનાં જીવન જાય છે, અનેપુરુષજાતિનાં મનુષ્ય તેમના મનુષ્યાવતાર સકલ કરવાના પ્રસંગ આ- પતા નથી કે આપી શકતા નથી-કારણુ જે અમૃતજળ એ મનુષ્યરૂપ કુવાએામાં ન હાય તે આવી સ્ત્રીજાતિરૂપ હવાડામાં કયાંથી આવે ? લી- લાવતી, મનુષ્યા જેને પ્રિય ગણે છે એવા ઐહિક પદાર્થોમાં તહે તૃપ્તિ રાષી નહી, એ પદાર્થો તને આપતાં તહેં સ્વીકાર્યાં નહી, પણ ત્હારાકુલ્યાણરૂપ વિદ્યા તને આપી તે લીધી અને ત્હારા જીવનમાં ઐાત- પ્રોત કરી દીધી. આનું કારણ શું ?</p>
+<p>કાેઈ મતુષ્ય સામાન્યતા રીતે મરવા ઇચ્છતું નથી, પણ છવવા અચ્છે છે, જીવનને સુખમાં ગાળવાનાં સાધન જેને શ્રુતિ પ્રેયા- वस्त इढे छे तेने। अलिसाष राभी तेने भाटे यावदायुष्य प्रयत करे छे, અને એ પ્રયતપરંપરામાં એ જીવન સમાપ્ત થાય છે. આવાં મનુષ્યની જીવવાની ઇચ્છા-વાસનાજન્ય જિજીવિષા-સંસારમાં સામાન્ય છે.</p>
+<p>આથી ઉલડી રીતે કંઈક વિરલ મનુષ્યા–મનુષ્યદેહધારી માહાત્મા- ઓ .....મનુષ્યવતારને સકળ કરવા ઇચ્છે છે. તેઓ જે વસ્તુમાં આ સકળતા દેખે છે તે હક્તપ્રકારના પ્રેયાવસ્તુથી ભિન્ન છે અને તેને શ્રુતિ શ્રેચાવસ્તુ કહે છે. પાતાના જીવનને આ શ્રેયાવસ્તુનાં સાધનરૂપ ગણી તેઓ છવવા ઇચ્છે છે અને છવવાના પ્રયત્ન કરેછે. પણ પ્રેયોવસ્તુ ન શાધતાં, સુખના યાગક્ષેમ ન શાધતાં, એમના પ્રયત</p>
+<p>એમના જવનને તપાસય કરી નાંખે છે, અને એ તપાસય જીવનની ઇચ્છા અને પ્રય- લપરતા એ પણ એક જિ ીવધા જ છે. એ છુવનને માટે આરંલેલા આ તપમાં જ એ જીવનની કર્તવ્યતા માત્ર સમાપ્ત થાય છે, એ તપમાં એ જીવનનાે ધર્મ સમાપ્ત થાય છે, એ તપ અને એ જીવન જાતે જ પરમ યાગના એક પ્રકાર છે, અને એ જીવનને પ્રેયની તેમ જીવનની પણ વાસના ન હાેવા છતાં શ્રુતિએ જિજીવિષાધર્સના વિશેષણથી વિશિષ્ટ કરી કહેલું છે,</p>
+<p>र्कुर्वन्नेवेह कर्माणि जिजीविषेच्छतं समाः॥</p>
+<p>-“ કર્મ કરતાં કરતાં સાૃ વર્ષ જીવવાની ઇચ્છા રાખવી”—અને તેની સાચે જ આ છવનને એ કર્મથી અનવલિપ્ત કહેલું છે. આવા નિષ્કામ તપામય જીવનની ઇચ્છા તે શ્રુતિએ ખાધેલી જિજીવિષા છે. લીલાવતી, જે ઈશાવાસ્ય ઉપનિષદ્ ઉપર ત્હારી પ્રીતિ હતી તેના આ ખાધ છે, અને એ જિજીવિષામાં તહેં કૃતકૃસતા માની હતી.</p>
+<p>પણ જેવી રીતે પ્રેય શાધનારી અને શ્રેય શાધનારી એમ</p>
+<p>વ્યે જાતની જિજીવિષા છે તેમ ખે જાતની સુમૂર્ષુતા</p>
+<p>८. એ જિછवि-</p>
+<p>પણ છે, એક લોકિક અને બીજી ધર્મઓધિત. લો- પાની તપામચતા</p>
+<p>કિકસુ ર્યુતા એટલે મરવાની ઇચ્છા અને મરવાના અને તેની મુમ્-</p>
+<p>પ્રયત જેને વ્યવહારમાં આત્મહત્યા કહીયે છીયે. ર્ષેતા.</p>
+<p>જેમ લાૈકિક જિજીવિષાવાળા મનુષ્ય પ્રેયને શાધ- વામાં આયુષ્ય ગાળે છે, તેમ લૌકિક સુમૂર્ણુતાવાળા મનુષ્ય અપ્રિય વસ્તુના-દુ:ખના-ભારથી ડયાઇ તેને દૂર કરવાના માર્ગ ચ્યાયુષ્યને તાેડી નાંખવામાં શાધ છે. ધર્મભાધિત જિ છવિષાવાળા લૌકિક જિ છવિષાથી તેમ લૌકિક મુમૂર્ષુતાથી દૂર ર્હેછે. ધર્મભાધિત મુમૂર્ષુતા એક રીતે કાેકિક ધર્મના સાધનરૂપે પ્રાપ્ત થાય છે. ક્ષત્રિયાને રણાંગણમાં જે મુમૂર્યુતા પ્રાપ્ત થાય છે તે ધર્મખોધિત થાય છે. જીવવાને માટે પ્રયત્ન કરતા કરતા, વિજય પામવાના પ્રયત્ન કરતા કરતા, અને યુદ્ધકાર્યમાં મરવું સાધનરૂપ હેાય તેનું ભય ન રાખતાં, આ યાહાઓ મૃત્યુની દાઢા ઉ- ધાડી મૃત્યુના મુખમાં પ્રવેશ કરેછે. કડેાપનિષદ્માં પિતાની આત્રા પાળવાને માટે નચિકતાએ, યમને-મૃત્યુને-શાધી તેની વાટ જોઈ તેનાં દર્શન કરી, તેની પાસે બાધ માગ્યા એ તેની ધર્મબાધિત સુમૂર્યુતા તેને ધર્મથી પ્રાપ્ત થઈ. એ ધર્મઓધિત સુમૂર્ણુતા પણ આ દણાંતને લેઈ શ્રુતિખાધિત કહીયે તા ઉચિત છે. એ શ્રુતિખાધિત મુમૂર્ણતા શ્રુતિખા- ધિત જિજીવિષાને અંગે પ્રાપ્ત થાય છે, કારણ જે શ્રેય શાધવામાં આ જિજીવિષા આયુષ્યને લંખાવે છે તે જ શ્રેય મૃત્યુમુખે મેળવવું પ્રાપ્તથતાં જિજીવિષાના પ્રકારાન્તરૂપે મુમૂર્ષુતા થાય છે.</p>
+<p>આવી શ્રુતિયોધિત જિજીવિષા તેમ મુમૂર્ષુતા સાથે લાગી રાખ- વાના ધર્મ, લીલાવતી, તું સમજ અને એ ધર્મ પાળવામાં તહે કૃત- કુસતા માની. આ ત્હારા અધ્યાત્મ જીવનમાં સર્વદા મળેલું અને જીવ- નને અંતે હારો સાગ ન કરે એવું હારૂં શ્રેય મહેં પ્રસક્ષ કરેલું છે તા એવી કૃતકુલ તને જોઈને હું ત્હારા શાક અપ્રાસંગિક ગણું છું. ત્હારા જીવનનું ઉન્મન્થન, તહારી ધર્મપુરાયણુતા, તહારૂં તપ, અને તહારો ચાેગ, એ સર્વ સ્મરૂં છું તેની સાથે દેખું છું. ધર્માર્થે દુઃખની ઉપેક્ષા અને તિતિક્ષા એ તપ, એ તપની અસન્ત સીમા તે મુમૂર્યુતા, ધર્માર્થે ાતાતતા અતાવ, અતાવના આવતા સામતા તો વુત્તવુતા, વમાચમૃત્યુની ઉપેક્ષા એ તપ અને મુમૂર્ષુતા; એવી ઉપેક્ષા જ્યાં સાધનર્પેપ્રાપ્ત થતી નથી તેટલા જીવનસુખના શાધ તે જિજીવિષા, જીવન-ધર્મને અંગે આટલા સુખની અપેક્ષા તે જિજીવિષા, સુખની આ એવી અપેક્ષા છતાં તેમાં નિષ્કામતા અને આવી ઉપેક્ષામાં સાધનણુદ્ધિ, એ ઉભય ગ્રન્થિઓથી ગુંથાયલું છવન; જિજીવિષાના અને મુમૂર્યુતાના આવા વિષમ સમાગમવાળા-વિરાધાભાસવાળા-જીવનપ્રવાહ: આ સર્વ- અતેક નામે અને અનેક રૂપે આ દેશના કંઇક આર્યોને અને આર્યાઓને થાય છે, અને જ્ઞાનભાવનાના અનુભવ કહી વતાવતાં અખાે કહેછે તેમ,</p>
+<p>“ અકળ કળા ખેલત નર જ્ઞાની, ધ્રુવ તારે પર રહત નીશાની !” એક કાેમળ વયની ખાળા પણુ મનાેખળની સીમાને પ્હાેચેલી અને વ્યાર્ય સંસ્કારામાં-જળમાં મત્સ્ય પેઠે-જીવેલી લીલાવતી આવી અકળ કળા કેવી રીતે ખેલી અને ખેલતી ખેલતી અદશ્ય થઈ ગઈ તે સ્વ- પ્નના સાક્ષા આ લેખક થયેલા છે. એ સ્વપ્નનું શુદ્ધ ચિત્ર દર્શાવવું તા અનેક કારણેાથી અશકય છે, અને એ ચિત્રનાં રહસ્ય વિચારતાં આ લેખક પાતાના વિષયમાં એટલા જ ઉદ્વાર કરે છે કે,</p>
+<p>“ મંગેકું સુપના ભયા, સમજ સમજ પરતાય !”</p>
+<p>તાેપણ આ લેખકના કાલ્પનિક લેખનું અભિનન્દન કરનાર વાચકવર્ગને એ જ લેખકના અનુભવચિત્રની પણ કાંઇકિ રેખાઓ પ્રિય અને વ્યાધક થશે એ જાણીને જ આ છિત્રભિન્ન લેખના આદર કરેલા છે.</p>
+<p>પ્રકરણ ૨.</p>
+<p>જીવનપ્રવાહાેનું સંગમસ્થાન.</p>
+<p>૯. લીલાવતીના વિવાહ તેના ત્રણ ચાર વર્ષને વયે ગાયકવાડી</p>
+<p>ગામ પેટલાદના એક ગર્ભશ્રીમન્ત પણ મધ્યવયે</p>
+<p>૯. પતિગૃહ.</p>
+<p>ભાગ્યવશાત્ અવળી અવસ્થામાં આવેલા રા. રા. જાણિભાઇ ગંગાશંકર શક્કાવાળાના ત્રીજા પુત્ર રા. હીમતભાઈ સાથે કર્યો હતા. ત્યાંસુધી આ લેખકની જ્ઞાતિના કન્યાવ્યવહાર તેના પાતાના રવચાસમાં જ બંધાઈ ગયાે હતા, અને પરદેશ કન્યા દેવાની અગવડાના વિચારથી તથા પુત્રીઓની ચિન્તા કરનાર વત્સલ માતાપિતાઓના સ્તેહ- વૈકલ્યને લીધે તેમનાં ચિત્ત પરદેશ કન્યા દેતાં કમ્પતાં. આ દેશના વ્યવ- હારપ્રમાણે વર્ત્તતાં વાગ્દાનરૂપ વિવાહપ્રસંગને પણ યથેચ્છ કાળસુધી લંભાવ- વાથી કન્યાઓના સ્વાર્થ સધાવાના સંભવ ઓછા થાય છે, કારણ કન્યા- ની સુખાશા તેનાથી ગ્હાટા વર જોયાથી જ છે, કન્યાના જન્મ પહેલાં જન્મેલા ભાળકામાંથી આમ વર શાધવાનું રહ્યું અને આ સંખ્યા અન્ય કન્યાએાના ગહણથી આછી થાય ત્યાંસુધી વિવાહ લંભાવવાથી કન્યાના સ્વાર્થ સુધરવાને સ્થાને ખગડેછે એવે৷ અનુભવ ધણી ગ્રાતિયાના છે તે તેવા જ આ લેખકની જ્ઞાતિના છે. પણ એ સ્વાર્થના વિચારે વધારે વાત એ સુઝાડી કે નડીઆદમાં ખપતા અને યાગ્ય વરને અભાવે લી- લાવતીનાે વિવાહ પરગામ કરવા અને તે પ્રમાણે તે કર્યો. આ રૂઢિલંગથી लेने पाताने। स्वार्थ वियारतां असंताेष थये। तेमने। ते। छपाय नહी, પણ કાળક્રમે તેમણે તેમ અન્ય ગ્રાતિજનાએ આ માર્ગતું અનુકરણ યાગ્ય ધાર્યું અને તે દિવસથી આજસુધીમાં નડીઆદના વડનગરા નાગર વ્યાહ્મણાની અનેક કન્યાએ પેટલાદ, સુરત તથા કાઠીયાવાડ ગઈ છે અને સુરત પેટલાદથી નડીઆદ આવી પણ છે.</p>
+<p>પેટલાદમાં રા. મણિભાઈ એક સમયે એક મહાશ્રીમાન્ ગૃહસ્થ હતા અને તેમનાં વૈભવ અને ઔદાર્ય પ્રશસ્ત ગણાતાં હતાં. પરંતુ તે પધ્કી આજથી પાંત્રીશ ચાળીશ વર્ષ પ્હેલાં અને શેરબજારના કાળ પછી તેમની પ્હેડી ભાગી, અને શિરપર ત્રહ્યુ અને ધનહીનતા એ ઉભયને વશ રહી તેઓ મુંખાઈમાં શેરની દલાલી તથા કંઈક વ્યાપારમાં પડ્યા. ત્યાં શેઠ પ્રેમચંદ રાયચંદ જેવાની તેમનાપર પ્રીતિ હતી તે છતાં તેમનું ભાગ્ય ઉધડી શક્યું નહી. આવા ત્રડણનાે અને આવી ધનહીનતાના ભાર આ લેખકના પૂજ્યપિતાને શિર પણ આવી પડેલા તેણુે અનુભવ્યા હતા. તે છતાં લેખકના વિવાહ પણુ એવા આપત્તિમાં થયા હતા. આપ્રમંડળે લીલાવતીના વિવાહ આવી આપત્તિવાળા કુટું- અમાં કરવામાં બાધ જણાવતાં તેના ઉત્તરમાં આ લેખકે એક જ વાત વિચારી. તે એ કે આવી આપત્તિ મ્હારા કુટું બને શિર છતાં જે વિશ્વાસથી મ્હારા થશુરે આ કુટુંબ સ્વીકારેલું છે તેવા વિશ્વાસનું પાત્ર મણુભાઇનું કુટુંબ પણુ હાેય તા પછા તેની દરિદ્રતાના વિચાર કર- વાના મ્હારે અધિકાર નથી. આ વિશ્વાસ તે એ જ કે શુષ્ક શ્રીમાન વર કરતાં શુષ્ક વિદ્યાર્થી વર સારા. ‘‘આવી સ્હારી આપત્તિને પ્ર-<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">10</a></sup><sup id="fnref:p31-2"><a class="footnote-ref" href="#fn:p31-2">11</a></sup><sup id="fnref:p31-3"><a class="footnote-ref" href="#fn:p31-3">12</a></sup><sup id="fnref:p31-4"><a class="footnote-ref" href="#fn:p31-4">13</a></sup><sup id="fnref:p31-5"><a class="footnote-ref" href="#fn:p31-5">14</a></sup><sup id="fnref:p31-6"><a class="footnote-ref" href="#fn:p31-6">15</a></sup><sup id="fnref:p31-7"><a class="footnote-ref" href="#fn:p31-7">16</a></sup> “ સારા વિદ્યાર્થી છે ” એટલાે નિર્ણય થતાં તેમની સાથે લીલાવતીનું વાગ્દાન કર્યું. લીલાવતી ઉપર ખ્હેન સમર્થલક્ષ્મીના અનેકધા પક્ષપાત હતા અને ફાઇની ભાવના પ્રમાણે ભત્રીજ દેવાઈ, એ એવું યાગ્ય લાગ્યું કે તેના શ્વશુરગૃહની નિર્ધનતા વગેરેના વિચાર યાગ્ય લાગ્યા નહી. મ્હારી ભગિનીને મ્હારી નિર્ધનતાએ દીન કરી નહી-અસ્ત કરી નહી-અને એના ભાઈની વિદ્યા ગમી. મ્હારા હૃદયે તેનું અનુકરણુ કર્યું.</p>
+<p>પણ એ ભગિની ગઈ, એ પુત્રી ગઈ, અને તેના કુટુંબની નિ- ર્ધનતા ભાગ્યવશાત એવી ને એવી રહી. પ્હેડી ભાગ્યા પછી પાંત્રીશ વર્ષે અને પાતાનાં પાણા સા વર્ષને વયે રા. મણિભાઇના ભાગ્યમાં જુનાગઢ સંસ્થાનના રાજ્યાધિકારીઓની કૃપાથી એક ટુંકા પગારની નાકરી મળી છે અને રહી છે, અને આટલે વર્ષ તેમને ઋજી્ મુક્ત ચવા વારા નથી આવ્યા. એવા જ કાળખળે હીમતભાઈની વિદ્યાર્થી અવસ્થાનું આયુષ્ય સંકેલવું પડયું અને તેમને જુનાગઢમાં વકીલાત કરવાની જોગવાઈ થઈ પણ સાંયે પ્રારબ્ધે દુષ્કાળના વર્ષ આણ્યાં, સ્તેહીયોની કપાથી એ ધંધામાં કંઈલાભ થયા તા પિતાને ત્રહ્યુમુક્ત કરવાના કંઈક પ્રસંગ આવ્યા, તે છતાં ઋણ તાે એવું ને એવું જ રહ્યું, અને વકીલાત ઉપર થયેલી દુષ્કાળની અસર મટે તે પ્હેલાં લીલાવતી ક્ષયરાગિણી થઈ</p>
+<p>પિતાની સુદ્ધિથી મળેલી આ નિર્ધનતાને લીલાવતીની સુદ્ધિએ કેવા સંસ્કારાથી સંસ્કારી લીધી તે તેની હૃદયકથા સમજાવવાને આટલી આ અન્ય કથા ઉચ્ચારી છે.</p>
+<p>૧૦. એક દિવસ રાત્રિયે લીલાવતીના હાથનું ભાજન કરી રહા</p>
+<p>પછી, સઉ જમી રહ્યા પછી, લીલાવતી વાર્તાવિનેા-</p>
+<p>१०. स्थाशा स्थते</p>
+<p>દતા પ્રસંગ શાધી આવી ને ધીમે રહી પુછવા લાગી. નિરાશા. હરિદ્રાના પ્રચાગ.</p>
+<p>“ મ્હ્રાેટાકાકા, આજ દાળ અને શાક કેવાં હતાં ?</p>
+<p>“ સારાં હતાં.</p>
+<p>લીલાવતી-“ ઠીક ત્યારે તાે.” ( તે કાંઇક હસી. )</p>
+<p>તેની માતા આવી કહેવા લાગી: “ આજ લીલાવતીએ સઉતે “ છેતર્યા. આ એ વાનામાં હળધર એણુ ન્હાેતી નાંખી. ”</p>
+<p>લી લાવતીએ ભેદ ભાગ્યા: ‘‘ મ્હાેટાકાકા, હળધર વગર</p>
+<p>२९1 ह<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">17</a></sup> વાપરીયે નહી તાે એટલાે ભયાવ થાય એમાં કાંઈ ખાટું ?”</p>
+<p>‘‘ તું ત્હારે સાસરે આવું અજમાવી જોતી હઇશ ? ”</p>
+<p>લીલાવતી-“ એમ પણ હાય.”</p>
+<p>“ ખહેન, એ ડીક છે, પણ હળધરમાં લાહી સુધારવાના ગુણ છે. ”</p>
+<p>આ ‘‘ ગુણ ’’ના સમાચારથી એ, કંઈક નિરાશ થઈ, ગયા પછી ની માતા કહેવા લાગી: “એને સાંસરે આવી ચતુરાઈ કરવા એ ‘ જાય છે તે મ્હારે ક્હેવું પડ્યું ને તમારી પાસે કાવવાની આશાથી ‘ આ વાત એણુ કરી પણ તમે તા આવા ઉત્તર આપ્યા તે એ હારી. ”</p>
+<p>લીલાવતી ! તું એ હારી નહી પણ જીતી, અને તું એ નિરાશ ઈતે નિરાશામાંથી મહેં આશા રાખી. પણ આ ક્ષણિક સંસારમાં આ- શાને સક્ળ થઈન જોઈ શકનારાઓનાં હૃદયમાં ઉદય પામતી પરલાે- કની “ અપસર આશા ”માં જ મહેં રાખેલી આ આશા ભળી ગઇ !</p>
+<p>૧૧. આ નિરાશાનું કારણ શું ? શું લીલાવતી સ્વભાવે કૃપણુ</p>
+<p>હતી અને તેમ થઈ શકી નહી ? અન્ય પ્રસંગે</p>
+<p>૧૧. “ આ</p>
+<p>તેણે એવા પ્રશ્ન ઉઠાવ્યા હતા કે “આપણા ધરની બીજાં સંસારીઓની દીકરીયા જેવી ત-</p>
+<p>“ સ્થિતિના વિચાર કરી હું મ્હાર જાઉંછું સારે મારી દીકરીયાને</p>
+<p>“ વસ્ત્ર આપણી પ્રતિષ્ઠાને હાનિ ન થાય એવાં પ્હેરું ગણશા તે ઈશ્વ-</p>
+<p>“ છું, પણ મ્હારે સાંની સ્થિતિનાે હીસાય કરી જરી રનાં અપરાધી થ- શા ! " આર્ચ હુદ-</p>
+<p>‘‘ ઘી કે દુધ એાછાં ખાઉં તેા તેમાં કાંઈ ખાટું ચની અમર આશા.</p>
+<p>“ ખરું ? ” જેવાતના હીસાય કરવાનું, કે પ્રતિષ્ઠા જ- ળવવામાં સક્ષ્મ વિચાર કરવા પડે તેવા પ્રસંગનું, ભાન આણવાનું આ ધરમાં લીલાવતી શીખી નહતી તે અન્ય ધરમાં શીખી. ‘‘अस्ति नाहतीति परयामि "-- “ વશુરના ગૃહમાં શું છે ને નથી તે જોઉંછું. "--- એવી સપ્તપદીની પ્રતિજ્ઞાને વગર-સમજાવી લીલાવતી હૃદયથી સમજે અને શાધે, અને તે પ્રતિજ્ઞા પાળવાના પ્રયતમાં ન કાવે એથી વધારે નિરાશા એના જેવીને શી થવાની હતી ? કરકસરથી નિર્વાહ કરવા અને શ્વશુર- ગૃહના સારા દિવસની આશાએ હું આશ્રય આપું તે લેવાની પહ્યુના પાડવી એ લીલાવતીના ખુદ્ધિપૂર્વક નિશ્ચય હતા. શ્વશુરગૃહની નિર્ધન- તાથી અસ્ત ન થવું અને તેના પ્રતીકારના પ્રયત્ન કરવા એ લીલા- વતીનાે ટેક હતાે. મ્હારા ધરની યત્કિંચિત્ જેવી સમૃદ્ધિના ઉપર એ આધકારમાં કાંઈ પણ રીતે ન્યૂનતા આણતાં તેની માતાને તે અટ- કાવતી તે પ્રસંગનું તેનું હૃદય હું દેખું છું; “ ખા, જે જે હાં ! ખીજાં “ સંસારીયાની દીકરીયા જેવી તમારી દીકરીયાને ગણશા માં. તેમને “ મ્હારાં ભાઈ ભાભી કરતાં વિશેષ ગણુશા તાે ઈશ્વરનાં અપરાધી થશા. “ તેમનાં જે પ્રારબ્ધ બંધાયાં છે તેથી તેમને સંતાષ રખાવન્ત્ર.” પાતાની નિર્ધનતામાં ધર્મસંતાેલ, એ સંતાેષના આનંદ, અને એની કરકસ- રમાં એણે ખાંધેલી ભવિષ્યની આશાઃ એ ત્રણુમાં લીલાવતીની જિછ- વિષા સ્પુરતી હતી. એની સ્થિતિને માટે, કંઈકે એ જિજીવિષાને અંગે, કુટુમ્પ્યના ભાવી લાભને અર્થે, વર્ત્તમાનમાં કરકસર કરવી, ‘‘ હળદર, દુધ, અને ઘી ” તાે બ્યય એાછેા કરવા, અને તે એાછાં કરવાના પ્રયાગ પ્રથમ પાતાની જાત ઉપર કરવા-એ એક તપ કહેા તા તપ અને તેને અન્ય નામ કાઈને કાંઈ આપવું હાેય તાે તે-આ પ્રયાગ જે જિજીવિષાથી કરવાના હતા તે જ જિજીવિષાને માટે લાહી સુધારનારી હરિદ્રા-હળદર- પણ આવશ્યક છે એમ જાણતાં આ પ્રયાગ નિર્શક થયા અને અન્ય પ્રયાગ શાર્ધવાના રહ્યા. નિરંધ કતા જાણ્યાથી થયેલી નિરાશા અને પ્રયાગ શા- ધવાને નવી પ્રાપ્ત થયેલી ચિન્તા એ ઉભય તેણે સ્વીકારી. તેને જિલ્લ- વિષા છે એ વાત તેની નિરાશાએ મ્હારા હૃદયમાં સિદ્ધ કરી અને તેની સાથે જ એની ચિન્તા એની ખુદ્ધિ પાસે કાંઈ ચાેગ્ય વ્યવસ્થા જ કરાવશે અને આવી જિજીવિષા તેની પાસે અકર્તવ્ય નહી કરાવે–એ મ્હારી આશા થઈ હતી. એ આશા સકળ કરવા અનેક રીતે અવસાન- કાળ સુધી લીલાવતીયે પ્રયત્નપરમ્પરા કરી, અને પાતાની દુર્ગતિથી અસ્ત ખની અકતેવ્ય કરી ખેઠી નહી પણ કર્તવ્ય જ કર્યો કર્યું એ આર્ય प्रजानं એક લक्षण છे એમ शास्त्रे કહેલું છे---न दुर्गतोस्सीति करोत्य- कार्यं तमार्यशीलं परमाहुरार्याः ॥ २५ आर्थता केनाभां कछाथ तेना सावी વિષયે આર્યો “ અમરઆશા ” રાખે છે; આ લાકમાં એ આર્યશરીર પડશે તાે પરલાેકને માટે તે સિદ્ધ થશે એવી આ આશા અમર જ છે. જ્યારે સામાન્ય લાેકવર્ગ પ્રારમ્ધલાેગના પાશમાં બંધાઈ જઈ, ભાગ્યને સઉ વાત સોંપી દેઈ, અસ્ત થાય છે, ગમે તાે મરણને ઇચ્છે છે, ગમે તાે પાપના આચરણુથી ઐહિક લાભ શાધે છે, અને ગમે તાે સિંહની ગર્જના સાંભળતાં ગાયેથી નથી નસાતું ને નથી સામા થવાતું, તેમ કેવળ શાકમય, અને ભયમાં ડુખી કમ્પમાન, જીવન ગાળે છે. આ સર્વમાં તમાગુણનું વિજાૃમ્ભણ થાય છે, અને પાપાદિના આવા આચરણ- વડેની જિજીવિષા અને બાકીનાંની આ મુમૂર્ષુતા તે ઉભય તામસી છે. ઉક્ત શબ્દામાં પાતાની માતાને ઉપદેશ કરીને તામસા જિજીવ- ષાથી લીલાવતી દૂર ર્હેતી હતી તેા ઉક્ત પ્રયત્ને વડે જીવન શાધીને તામસી મુમૂર્યુતામાંથી દૂર ર્હેતી હતી. એ દૂરતામાં જ એના કલ્યા- ણની અમર આશા સમાઈ હતી. એ કલ્યાણ મનુષ્યને પ્રેય આપે તે આપે ને શ્રેય તા આપે જ એવી ઋષિમુનિયાની બ્રહ્ય હતી.</p>
+<p>૧૨. લીલાવતીની આ સ્થિતિમાંથી તેને શી રીતે સુક્ત કરવી ?</p>
+<p>જ્ઞાતિના તથા કુટું બના આચારપ્રમાણે પુત્રીઓને પ્રસગે ૧૨. “ વડીલની</p>
+<p>પ્રસંગે જે જે લેવાના અધિકાર છે તેથી અધિક કંઈ આજ્ઞા કર્યા ન મા- નવી?”એ પ્રશ્ન-</p>
+<p>લેવાને એ સ્પષ્ટ ના પાડતી હતી. કાેઈ રીતે આ ने। इत्तर अने त-</p>
+<p>આચારથી વિશેષ આપવાના પ્રયત કરવામાં આવે તા પાેેમય જીવનની અશાકતા.</p>
+<p>તે વિશેષ એની બ્હેનેાને પણ મળે છે કે નહી તેની એ તપાસ કરતી અને બહેનાનાથી કાંઇ પણ અધિક લેવામાં અધર્મ સમ- જતી હતી, અને અધર્મમાં પડવાની ચાખી ના પોડતી હતી. તેની એક નાટ્યુંક- જેને પ્રથમ પાને “my dear book ”-“ન્હારું પ્રિયપુસ્તક ”-એવા શબ્દ ઇંગ્રેજીમાં તેના હાથના છે તેમાં એક આખા પાનામાં મ્હ્રાટા અક્ષરથી એટલું જ લખેલું છે કે “ વડીલાેની આજ્ઞા મા- નવી તે ધર્મ છે પણ ઇશ્વિર સઉનેા વડીલ છે અને તેની આગ્રાથી વિ- રુદ્ધ વર્ત્તવા માતાપિતા કે કાેઈ પણુ વડીલ આના કરે તા તે ગમે તે થાય તાે પણ પાળવી નહી.” જેણું આવાે ધર્મ જ ઇષ્ટ ગણ્યાે તેને એક પાસથી“ હળદર, દુધ ને ધી ” ની વાતમાં તંપ કરતી જોવી અને બીજી પાસથી આ સ્થિતિમાંથી ઉગારવાને હું જાતે કે તેની માતા કાંઈ આશ્રય આપવા ઇચ્છીયે તેને તે અધર્મ ગણું તેની ધર્મજિજીવિષા કેવી રીતે સિદ્ધ કરાવવી ? શ્વશુરકુટુમ્બના ભાગ્યમાં પાતાનું ભાગ્ય બાંધી રાખવામાં જ ધર્મ સમજનારીને માટે શું કરવું ? અન્તે તેની ઘણી ચિન્તા કરી આ લેખકે એવેા વિચાર કર્યો કે લીલાવતીમાં પુસ્તક લખવાની શક્તિબીજરૂપે છે તેને વધારવી અને એના લેખમાંથી એને દ્રવ્ય ઉત્પન્ન થાય એટલું સાધન કરી આપવું. આ માર્ગથી એને દ્રવ્ય અને કીર્તિ મળત, એના મતને આનન્દ રહેત, અને એનાં પુસ્તક ખપત નહીતા હું રાખી લઉં તેમાં શા બાધ ? એ મ્હારે રાખવાં પડે તા રાખવાંએટલી વાત ગુપ્ત રાખી બાક્યની યાજના એ જીનાગઢથી નડીઆદ આ પુત્રીના પિતા છું એવા દેહાભિમાની મનુષ્યે. દેવિરે બુદું જ ધાર્યું. એ નડીઆદ આવી ત્યારે એના શરીરની સ્થિતિ હાથમાંથી ગઈ હતી. અને આવ્યા પછી બીજે જ દિવસે ડાક્તરે એની ચિકિત્સા કરી અને એના શરીરમાં ક્ષયરાગનાં પગલાં સાંભોત્યાં ! ડાકૃતરે કહેલા એ વર્ત- માન સાંભળી એક પાસથી એની માતાનું હૃદય શીર્ણ થયું અને તેના નેત્રમાંથી અશ્રુધારા વર્ષવા લાગી તાે ખીજી પાસથી લ્હીલાવતીને એ જ સસાચારે વજ-હૃદયની કરી દીધી. એ રાગ થયે જાણીતે કે એ રા- ગથી સમીપ આવેલા મૃત્યુભયને દેખીને અથવા એ રાગની પીડાથી ત્રાસીને લીલાવતી દીન વચન બાેલી છે કે એનું મન અસ્ત અને દીન થયું છે, કે તે દિવસથી તે એક વર્ષ સુધીના વ્યાધિને અન્તે મરહા સુધી- અત્યન્ત વ્યથાના પ્રસંગ વિના-એના નેત્રમાંથી જાગૃત અવસ્થામાં અશુ પડ્યું છે એવું થયું નથી, અને તે પડવું જોઇએ નહી એવે એના ટેક હતા.</p>
+<p>૧૩. ‘‘ લીલાવતી ! આ હળદરની વાત ત્હારે સાસરે કાંઈ જાણે</p>
+<p>છે ? ” “ના, મ્હાેટાકાકા, ત્યાં પ્રયોગ કરતાં પ્હેલાં</p>
+<p>૧૩. ભવિષ્ય</p>
+<p>આ તેા મહેં અંહી પ્રયાગ કરી જોયા. ” બહેન, સ્થિતિને માટે</p>
+<p>ત્હારા સર્વ પ્રયાગના અને અલ્યાસ પાડવાના આરંભ વર્તમાનમાં અલ્યાસ. ભાગ-</p>
+<p>મ્હારે ઘેર કર્યો ! “ ખા, હું અહીં દુધ પીઉં તાે સાં તૃષ્ણાના ત્યાગ.</p>
+<p>“ પીવાની ટેવ પડે. તેન પડે એનાે અંહીથી જ ‘‘ અભ્યાસ પાડું છું. માટે મને આગ્રહ ન કરશા. ” ‘‘ ળા, સાસરે “મતે કાઇકાંઈ ખાવાની ના કુહેછે ?—ત્યાં તાે સઉ મને જ સોંપી “ મુક્યું છે. પણ પીયરમાં એવી ટેવ પાડીયે કે સાસરે છાજે. ” સંસા- રમાં રચી પચી રહેલી દીકરીઓનાં હૃદય પાતાના આન-દની સીમા એવું કહી ગણે છે કે ‘‘ માસાળમાં જમવું ને મા પરીસનાર, ” ત્યાં તેવા વાક્યને તા તું અધમ્ય ગણે, પણુ પીયરમાં અધિકારથી મા આપે અનેઅધિકારથી દાકરીએ આપ્યું લેવાનું ત્યાં પણુ આપતી માતાના હાથને આપતાં અટકાવવા એ ધર્મ તા, ભાગતૃષ્ણાથી રહિત લીલાવતી, તહે જ સ્વીકાર્યો ! શ્વશુરગૃહનિવાસને અંગે શાસ્ત્રવચન છે કે “ વ્યયકારિણી ભાર્યા એ સ્વામીની શત્રુ છે ” એ વાક્યના રહસ્યમાંથી પ્રાપ્ત થતા નિ- ર્વનગૃહની ગૃહિણીના ધર્મ તું સમજી છે તે ત્હારા માતાપિતા જાણે ને એ ધર્મથી તને સંતાષ છે જાણી ત્હારે વિષયે તેઓ પરિતાપ પામે તું જીવતાં તને આ પ્રશ્ન પુછ્યો હત તાે તું મંઈ પણ ઉત્તર દીધા વિના સ્મિત કરી આ વાત ઉડાવત એવા મ્હારા દઢ પ્રત્યય છે.</p>
+<p>૧૪. ત્હારા હૃદયના કીયા સંસ્કારરૂપ ધનના બળથી ત્હારા વ્યશર</p>
+<p>ગહની નિર્ધનતાના તહે આમ સંસ્કારી લીધી અને ૧૪. અશુપાતના</p>
+<p>જે નિર્ધનતાના લાક તિરસ્કાર ગણે છે તેમાં तिरस्धार धरनारीने અશ્વપાતના ધર્મ-</p>
+<p>અભ્યસ્ત થવાનું હું આમ પ્રિય ગણ્યું ? આ નિર્ધન- પ્રસંગ.</p>
+<p>તાને ત્હારી શત્રુરૂપ ગણું તેા તેના ઉપર જેવી તહારી આમ ક્ષમા હતી તેમ ત્હારી ક્ષમાનાં અન્ય પાત્ર દેખું છું લારે ત્હારા હૃદયની ઉદાર પ્રીતિને પ્રસક્ષ કરું છું. ત્હારા મરણના થોડા જ દિવસ પૂર્વે-માસ અથવા બે માસ પૂર્વે-હું તને ત્હારી માતાં પાસે એકાન્તમાં એઠી દેખું હું ને જે લીલાવતા પાતાનાં અનેક દુઃખાના ભાર નીચે ચંપાતાં કચરાતાં રાતી ન હતીં અને ન રાવામાં ટેક માનતી હતી તે લીલાવતીના નેત્રમાંથી અપ્રતિહત અશુધારા ચાલી જતી દેખું છું ! “ લીલાવતી ! આ શું ? ” એ પ્રશ્નના ઉત્તરમાં ત્હારી માતાએ ક્ષમા માગી અને પાતાનું હૃદય શાથી ઉકળી આવ્યું તે સમજાવી કહ્યું કે ‘‘ આ ઉપરથી મને ફ્રાધ ચ્હડવો ને મ્હારા મ્હોંમાંથી એનાં “ સાસુને માટે કંઇકે તિરસ્કારનું વચન નીકત્યું અને સારની મ્હેાટી “ આમ રુવે છે ! ‘‘ લીલાવતી ! આ ખરી વાત ? ’’ એ મ્હારા પ્રશ્નના ઉત્તરમાં એ વધારે રાતી રાતી કૃદે છે કે “ મ્હાેટાકાકા, હા એ ‘ વાત ખરી. પણ તેમાં શું ? મ્હારાં સાસુજી કાંઈ જ્ઞાની નથી, પામર “ છે, તેમના મ્હારામાં સ્વાર્થ છે પણ તે વાત જોઇએ તે રીતે સમ- “ જવાની તેમનામાં શક્તિ નથી પણ આ તા આવા ખાલ કાણ ખાલે “ છે ? મ્હારાં થા-જેમને તમે જ્ઞાન આપ્યું છે, જેમણુ મને જ મ્હારાં “ સાસુજ પ્રત્યેના ધર્મના ભાધ કરેલા છે-તે મ્હારાં બા-તેના મ્હોં- “ માંથી આ શબ્દ નીકળે છે તે કેમ ખમાય ? ”</p>
+<p>નિરુત્તર થઈ હું પાછે કર્યો. લીલાવતી ! તને શા ઉત્તર દેઉં ? તને ખાધ આપનારી માતાની પ્રીતિ એ ખાધના ઐહિક અપ્રેય કળને એઈ દાઝે અને માહના આવરણને વશ થાય તેને હું દાષ કેમ દેઉં ?-- એ વિચાર એક પાસથી મને સ્તબ્ધ કરેછે તાં ત્હારાં સાસુજીની નિન્દા સાંભળવામાં જે ધર્મવિચાર તને અધર્મ દેખાડતા હતા તે ત્હારી માતાપરની ત્હારી પ્રીતિ એ ક્રેહિને સ્થાને ત્હારા હૃદયમાં શાકને ભર અને તેત્રથી આંસુ વર્ષાવે તા તેમાં પહા શી નવાઈ હતી ? બીજ પાસથી આ વિચારલી તહારા દાષ પણ હું ન દેખી શક્યો, અને તું ત્હારી માતાને ક્ષમા આપશે અને એ તને કરી આમ રાતી જોવાના પ્રસંગ આ અનુભવ પછી નહી આણે એ વિચારે મને પાછે ફેરબ્યા અને તમને બેને તમારી પ્રોતિના અને ધર્મના હાથમાં સાંપી હું ચાલ્યા ગયા. ત્હારા આવા બાધ ત્હારા છેલા કાળમાં તને પારલા- કિક અભયના જ માર્ગ દેખાડશે એ બ્રહાએ મને આશ્વસન આપ્યું તા ત્હારાં સાસુજીના પ્રતિ આવી ત્હારી પ્રીતિ, આવી ત્હારી ઉદારતા, અને આવી ત્હારી ક્ષમા, એ જ તું નિર્ધનનાં સુક્ષ્મ-અસ્થૂલ-મહા- ધનરપ થયેલાં જોઈ મ્હારં હૃદય દ્રવ્યું અને દ્રવે છે! ત્હારા મરણ પછી મહીને માસે ત્હારાં સાસુજીના દેહ પડયા તે કાળે તું છવતી હત તા તને કેટલું દુઃખ થાત ? સંસારમાં બીજ વહુરા સાસુને મરણ- કાળે લ્હાવા લેછે તેમના તું કેટલા તિરસ્કાર કરત ? જે ખુદ્ધિથી સી- તાએ રામચંદ્રના વનવાસમાં કંઈ અપ્રીતિકર ન જોયું તે જ યુદ્ધિને બળે તહારા પણ અંશે તેમના ઉપરની ત્હારી પ્રીતિને ન્યૂન કરી નહી અને ત્હારી સ્થુલ નિર્ધનતામાં તને આ સૃક્ષ્મ ધનરાશિના યાગ પ્રાપ્ત કરાવ્યા.</p>
+<p>૧૫. આવા સુદ્ધમધનથી ધનવતી થયલી લીલાવતી તેની પ્રિય સા-</p>
+<p>સુની સેવામાં કેવું દાન કરતી હતી ? વશુરગૃહમાં ૧૫. સુક્રમધનથી</p>
+<p>ગયા પછી કંઈક પ્રસંગે પાછી આવી હતી ત્યારે ધનવલીનું ઐશ્વર્ચ.</p>
+<p>તેની માતાએ એને શિર આરોપ સુક્રયા કે એ એની સાસુની આત્રા પાળતી નથી. આ લેખકને શિર આના ન્યાય કરવાનું આવતાં આ પૂર્વપક્ષના ઉત્તરપક્ષ કહેતાં લીલાવતી ખાલી: “ મ્હાેટાકાકા, “ સર્વ વાતમાં સાસુછનું કહ્યું માનું છું પણ એક વાતમાં માનતી “ નથી. ઘણે પ્રસંગે તેમના મનમાં એક વાત ગમતી હાય અને ખ્હા- “ રથી તેની ના ના કહ્યાં કરે સારે હું તેમના મ્હોંનું કહ્યું ન મા- “ નતાં તેમના મનનું ગમ્યું કરૂં છું. આ વિના સઉ વાતમાં એમની ‘‘ કહેલી વાત કરૂં છું. ” આવેા મનારૂ ધર્મ સમજનારી અને મનારૂ પ્રીતિ રાખનારી લીવાવતી ! ત્હારા આ સક્ષ્મ ધનના સાગ કરવાની આર્ય સ્ત્રીઓ સમજે છે અને તેમનાં મનને તૃપ્ત કરવાના માર્ગ આ ધર્મથી શાધે છે તેવા અન્ય સ્ત્રીઓ સમજતી હશે, પશુ મહે તા એ ધર્મનું પાલન સુન્દરગિરિની સાધ્વીઓમાં કહપેલું છે અને ત્હારા જીવ- નમાં પ્રત્યક્ષ કરેલું છે તે વિચારનું ચવિતચર્વણ મ્હારં રંક હૃદય કરે છે ત્યારે ત્હારા દુ:ખમાત્રને ભુલી જઈ તે દુ:ખતિમિર વચ્ચે સંદોદિત રહેલા અને આ ધર્મના કારણસૂત ત્હારા આંતર્જ્યાતિને ત્હારા હૃદયમન્દિરમાં પ્રતિ- ષ્ઠિત થયલું જોઉંછું અને તેના દર્શનથી મ્હારા શાકને સ્થાને તૃપ્તિને અનુ- ભવું છું. ત્હારી માતાએ તહારે વિષયે અનેક આરાપસ્થાન આણેલાં તે સર્વમાં તું આવા જ ઉત્તરપક્ષ કરી જય પામતી, ત્હારી માતાને એ જ્યાતિનું દર્શન કરાવી ઉન્નતિ આપતી, અને મને તૃપ્ત કરતી. એ તૃપ્તિ જેવા રીતે વચનથી કરતી તેવી જ આચારથી કરતી. “ લીલાવતા “ ત્હારી સાડી કયાં ? ”-તેની માતાએ એક દિવસ પુછ્યું ત્યાં લીલા- વતી સ્મિત કરી ખાલી: “ ખા, એ સાડી તા તમે મને આપી દાધી “ છે તે ?” પ્રશ્ન: “ હા, પણ તે તહે કયાં મુક્રી ?” ઉત્તર—“ આ, મ્હાેટી- “ ભાએ કહ્યું કે ‘--નાતમાં બ્હેવાબુને આપવાના ચાલ નથી;’ પશુ ‘ તમારે સાંધી આપવાના ચાલ નથી તે હશે, પણ મ્હારી ચીજ હું “ તેમને આપું તેમાં મ્હારે કાંઈને પુછવાનું કારણ શું ? તેમણે તે “ માગી નથી પણ તેમનું મન સંતાષ પામ્યું એટલે મ્હારે થયું ! “ મ્હારે તે વિના ચાલશે. ” સાસુનું મન જાણી તેમણે અણુમાગી સાડી પાતાને શરીરે ન ધરતાં તેમને આપવાના મનાન આચારનું પાલન લીલાવતીએ કર્યું, તે કાંણુ આપી તે ન જણવતાં તેના સ્વીકાર થાયએવા માર્ગ લીધા, અને પાતે ભાગતૃષ્ણાથી ઉપરત થઈ સાસુની તૃષ્ણાની કહપલતા ખની.</p>
+<p>૧૬. સાસુના તિરસ્કાર માતાના મુખમાં સાંભળતાં માત્ર ભાળક</p>
+<p>પેઠે રાેઈ પડી હતી, તે અન્યે પ્રસંગે સ્વામીની</p>
+<p>१६. सीसावती-</p>
+<p>નિન્દા સાંભળતાં સુતેલી સુતેલી અવસ્થામાં નું હુદયદૈવતઅને તે દેવતના</p>
+<p>પણ સિંહગર્જના કરી ઉઠી હતી. તેના પિતામહી</p>
+<p>પૂજક પ્રાણુનું સત્વ.</p>
+<p>આદિ સ્ત્રીમંડળ તેના ખાટલા આશપાશ ભરાયલું</p>
+<p>હતું અને તેમાંથી કાેઈએ એના રાેગના પ્રસંગમાં એના સ્વામીને</p>
+<p>વિષયે કાંઇક ઘસાતું વચન કહ્યું તે તેના કાનમાં જતાં તે ખાલી ઉઠી:<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">18</a></sup> સાંભળતાં સર્વ મંડળ સ્તમ્ધ થઈ ગયું અને સિંહગર્જનાથી અન્ય પ્રાણી- ચાના સ્વર શાન્ત થાય તેમ પ્રતિવ્રતાની આ હૃદયગર્જનાથી સર્વ મંડળ શાંત થઈ ગયું. એ ગર્જનાએ ન ગણી લાકલજ્જા, ન ગણી પ્રસક્ષ એઠેલાં વહ પિતામહીની આમન્યા, ન જોઈ એક ક્ષણ પણ વિચારકરવાની વાટ, ન પાળ્યા રૂઢ લાકાચાર, અને તેના હૃદયના દેવતભૂત સત્વની પૂજા કરનાર પ્રાણે માત્ર એ હૃદયમાંથી ઉત્ક્રમણ કરી સુખદ્દારા પાતાનું સત્વ પ્રકટ કર્યું.</p>
+<p>૧૭. જે પ્રાર્ણે આ પ્રસંગે લાકાચારાદિકની આમ અવગણના</p>
+<p>કરી તે જ પ્રાણે પિતા ઉપર ભાર ન સુકવાના</p>
+<p>१७. એ हैवतने</p>
+<p>લીલાવતીના ટેક સજાબ્યા. જીનાગઢમાં તે કાળના માટે ટેકના ત્યાગ.</p>
+<p>દુષ્કાળના પછીના ચાતુમાંસમાં અતિવૃષ્ટિ થઈ અને સયરાેગની ચિ- હિત્સા.</p>
+<p>તેથી સાં સ્થળે સ્થળે જ્વરપ્રકાપ થયેા. મિત્રે એ કાળનું વણન કરતાં કહ્યું હતું કે ‘‘ ખુદ ખુદાવંદ નવાખ “ સાહેબ--આખી રયાસતના સાલીક-તેથી ઉતરી હલકામાં હલકી ‘‘ રેયત સુધી કાંઇના ધરમાં કાંઈ પણુ ન્હાના કે મ્હાેટા છવ જ્વર “ વિનાના રહ્યા નથી અને ધણાકને કરી કરી જ્વર આવે છે, અને“ ઘણાકને તા તે કાળજવર જ ચાયછે.” લીલાવતીના શ્વશુરગૃહમાં પણુ આ જ્વરે સર્વને પુનઃ પુનઃ પીડવા માંક્યાં. ત્યાંના ડાક્તર રા. છગનલાલ ગુલાયદાસ કાજી આ કુટુંય ઉપર સારાે સદ્ભાવ રાખતા. પરંતુ જ્વરે કાંઈના છેડા મુક્યા નહી ત્યારે લીલાવતીએ અંતે થાકીને તેની માતાને લખ્યું કે “ ભા, હું જાણું છું કે પિતાજી રીટાયર થયા“ છે ને તેમના ઉપર મ્હારે હવે ભાર મુકવાના કાળ નથી. પણ હવે ‘‘ મને હવાફેર વિના ખીજા કાેઈ પણ ઉપાય ઉપર ભરોંસા નથી અને “ તેથી અમે બે જણ નડીઆદ આવીયે એટલા જ ઉપાય બાકી રહ્યા “ છે તાે લખા તાે હું અહીં તેમને કહું અને ખે જણ આવીયે. તમે<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">19</a></sup><sup id="fnref:p41-2"><a class="footnote-ref" href="#fn:p41-2">20</a></sup> અને મ્હારી નિવૃત્તિના વિચારથી હું આપું તે પણ ન લેનારી લીલા- વતી આજ આમ પાતાના નિશ્વય અને ટેક છાડી આટલં માગે તેને તાે એંક વિના બીજો ઉત્તર જ શા હાય ? “ તેની પાતાની નહી પણ “ તેના પતિદૈવતની ચિન્તા કરી તેણે આ નિશ્ચય અને આ ટેક છેાડયા. “ હીમતભાઇને સત્વર તેડાવા-તેમને અત્રે આવવા આમન્ત્રણ કરા- “અને તેમના ઉપરના પત્ર લીલાવતીના પત્ર ભેગા ખીડા !” લીલા- વતી, મ્હારી પાસે ત્હારા ટુંકા પણ આખા આયુષ્યમાં તહે મ્હારી પાસે એક આટલું જ માગી લીધું છે, એ તહે માગ્યું એ જ મ્હારા પિત્રભિમાની જીવઉપર તહેં મ્હાેટામાં મ્હાેટા ઉપકાર કરેલા છે, અને ત્હારા હૃદયમાંના જે સૂક્ષ્મ ધનના ખળથી આ ઉપકાર હે કર્યો એ જ તહારૂં ધન તહારા આ પરમ વિયાગને કાળે મ્હારૂં એક મહત્ આશ્વાસન થાય છે. “ લીલાવતી ! તું અને ત્હારૂં હદયદેવત ઉલય “ મ્હારે ત્યાં નીરાંતે આવા, બ્હેલાં આવા ! ” આ અર્થનું વાકય મ્હારા સદ્ભાગ્યે મ્હારી પાસે ક્હેવડાવ્યું, પણુ એ ભાગ્યની પાછળ ઉભેલા દુર્ભાગ્યે તેમાં વિદ્ય નાંખ્યાં, લીલાવતી સત્વર આવી શકી નહી, અને અતેક પ્રયત્નાને અન્તે તેનાં સાસુજીને અને તેના સ્વામીને સાથે લેઇને નડીઆદ આવી સારે તેના શરીરની સ્થિતિ હૃદય</p>
+<p>કમ્પાવનારી થઈ હતી, અને તેને બીજે જ દિવસે ડાક્તરે વ્યાધિચિકિત્સા કરી ક્ષયરાંગના જન્તુઓ તેના સ્થૂલ હૃદયમાં દીઠા.</p>
+<p>૧૮. ડાકુતરની કરેલી આ ચિકિત્સાના શબ્દ લીલાવતીની માતા-</p>
+<p>એ સાંભળ્યા તેની સાથે તેનું પુત્રીવત્સલ ચિત્ત ૧૮. માતાના આ-</p>
+<p>અમંગળ શંકાથી કમ્પવા લાગ્યું અને સાંભળતાની સાથે શ્વાસનને અર્થે લી.</p>
+<p>તેનાં નેત્ર અશ્રુથી ભરાયાં. પણું ‘ હછ આ રાગ થતા છે લાવલીએ પાતાના</p>
+<p>અને સાધ્ય છે” એવી ડાક્તરે આશા આપી અને પાતા- હદયના ગુપ્ત મન્ત્ર પ્રકટ કર્યા. ણહ્ટિ-</p>
+<p>ને એકવાર ક્ષયરાગ થયેલા હતા અને તે મટયેા પણ હતા પૂર્વક સ્વીકારેલીસુમૂર્ણતા.</p>
+<p>તેથી તેના હૃદયમાં આશા પ્રકટી અને આશાએ અછ્યને</p>
+<p>સ્થાને ડાક્તરના ઉપચાર શાધવામાં કર્તવ્ય માન્યું,</p>
+<p>૧. વિશ્વામિત્ર વિધાઓનું સાધન કરતા હતા તે હરિશ્વન્ડ, રાજ્યની ‘ભુલઘી નષ્ટ થઇ તેના ખદલામાં વિશ્વામિત્રે’’ કંઇ એ અદલાને અનુરૂપ દક્ષિણા માગતાં સાચે જ તેને હરિશ્વન્દ્રે ઉત્સાહથી કહ્યું કે</p>
+<p>नाईन्ति सप्त भुवनान्यपि दक्षिणार्यं सर्वस्वदानविनिवेदनकुष्ठशन्तिः</p>
+<p>पूर्णा धनः कुधिवतन्द्व इग्पद्य इन्स्नामिमां वस्यतीं विनिवेद्यामि ॥ ક્ષયરાગની વાતા તેણે પ્રથમ કંઇક વાંચી હતી અને તેનાથી પાતાના શરીરને પ્રાપ્ત થયલું ભય તે વગર કહ્યે વિચારી શકી. હવેથી તેના જીવ શ્વશુરગૃહની ચિન્તામાંથી મુક્ત થઈ તેનાં માતાપિતાની ચિન્તામાં પડયા. આ ક્ષયરાગમાંથી મુક્ત થવા વારા આવે તે વિના શ્વશુરગૃહમાં જવાના વિચાર મિથ્યા હતા, અને જે વસ્તુ મિથ્યા થઈ તેની ચિન્તા કરવી એણે મુકી દીધી. જ્યાં સુધી થશુરગૃહની સેવામાં તેનાં અસ્થિ ચાલે ત્યાં સુધી તે ગૃહપ્રતિ તેને કર્ત્તન્યતા હતી; કર્ત્તન્યતાનું શક્તિરૂપ કારણ ગયું તેની સાથે કર્ત્તવ્યતાના કાર્યરૂપ ચિન્તા શાન્ત થઈ. હવે તા જિજીવિષાને અંગે માત્ર રાત્રિદિવસ ઔાષધાપચાર સ્વીકારવાના અને વૈદ્યને વશ જીવન ગાળવાના ધર્મ પ્રાપ્ત થયે৷ તે ધર્મમાં લીલા- વતી સજ્જ અને પ્રયત્નવતી થઈ. એક વર્ષ સુધી બડબડ્યા વિના તે પાતાની આ શારીરક પરાધીનતાની સાક્ષી બની જીવી, એ બધા કાળ કુપથ્યના ત્યાગ કરતાં ને પથ્યના સ્વીકાર કરતાં આચકાે ખાધા નહી, અનેકધા જિલ્હાને અને શરીરના અન્ય ભાગાને પ્રતિકૂળ થતાં ઔષધ ગળામાં અમૃત ગણી રેક્યાં કર્યાં.અને તેની સાથે એ સર્વ નિષ્ફળ થવાના પણ સંભવ છે એમ સંપૂર્ણ રીતે સમજી. આ નવી સમજણે તેના હૃદયમાં નવા ધર્મનુંભાન ઉદ્ભૂત કર્યું. જેણે જેણે એના ઉપર સ્નેહ રાખેલા તેસર્વને પ્રસંગે પ્રસંગે તે ધર્ધ અને આશ્વાસન આપવા લાગી. એની ઇચ્છાથી આમન્ત્રેલા હીમતભાઇના હૃદયમાં તેમ એના વશુરકુઠું બના હૃદયમાં એને પ્રાપ્ત થયેલું ભય સમજાય જ નહી એવા પ્રયત એક પાસથી કરવા લાગી તા બીજી પાસથી એ ભયને સંપૂર્ણપણે સમજ-નાર પાતાનાં માતાપિતાને આશ્વાસન આપવા લાગી. પિતાને શિર ભારરૂપ ન થવાના પાતાના ટેક પતિના આરાગ્યની ઇચ્છાએ છાડાંગ્યા હતા, તાે કાેમળ હૃદયની પાતાની માતા પાસે ચશુરગૃહમાં પાતે પા- ળેલા ધર્મ ગુપ્ત રાખવાના પાતાના નિશ્ચયને માતાના આશ્વાસનની ઇચ્છાએ છેાડાવ્યા. “ યા, જીનાગઢમાં તાવના આવા દિવસામાં એમાંથી “ એક પરિણામ થયા વિના તાે છુટકા ન હતા. મહે મ્હારી જાત વ્હાલી ‘‘ કરી હત અને કાેઈની સેવા કરી ન હત તાે તેના છવ જાત. અને<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">21</a></sup><sup id="fnref:p43-2"><a class="footnote-ref" href="#fn:p43-2">22</a></sup> “ કરશા, શાક ન કરશા; તમે આટલું આટલું કરાછે ને મ્હાેટાકાકા “ આટલું આટલું ખરચે છે ને ઔષધ કરે છે તે સફળ થશે તે સારી “ વાત છે, પણ તેમ થવા દેવા ઇશ્વરની ઇચ્છા ન જ હાેય તા એમ “ સમજજો કે તે જાત તેના કરતાં હું જાઉં છું, મને ઘરમાં એઠેલી તમે ‘‘ દેખત તેને ઠેકાણે આમ જતી જેશા એ મ્હારા તમારા સારા ભા-<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">23</a></sup><sup id="fnref:p44-2"><a class="footnote-ref" href="#fn:p44-2">24</a></sup><sup id="fnref:p44-3"><a class="footnote-ref" href="#fn:p44-3">25</a></sup> ભાગ્ય તેા યમસદન પાસે દેખાતાં છતાં કેવળ તહારા સાતાપિતાના હૃદયને અસંતપ્ત રાખવાને માટે જ-ત્હારા ધર્મના ભાનથી તેમને તહે આપવા ધારેલી તપ્તિમાં ત્હારાં ઐાષધાપચારની ન્યનતા રાખ્યાના સંતાપ તેમનાં હૃદયામાં રજ પણ ન ભળવા દેવાને માટે-તહ આ સર્વ -સ્વીકાર કર્યો છે તે ત્હારા વ્યાધિકાળના પ્રસંગમાત્રમાં હું પ્રત્યક્ષ કરૂં છું.</p>
+<p>૧૯, શક્તિપ્રમાણે, સ્થિતિપ્રમાણે, અને અધિકારપ્રમાણે સર્વ</p>
+<p>મનુષ્યાને માથે ધર્મભન્ધન પ્રાપ્ત થાય છે. પણ</p>
+<p>૧૯. ધર્મનં</p>
+<p>કાઇકિનાં ધર્મબન્ધન તેમની સ્થલ વૃત્તિઓના ખળ- અન્ધન અને એ</p>
+<p>થી પરાક્ષ રહેછે તેા કાે કાંકીકની ેસ્થૂલવૃત્તિએા તેમનાં અન્ધનની ઈશતા.</p>
+<p>ધર્મબન્ધનને વેશ ર્હે છે. જેમનાં ૈધર્મબન્ધન પરાક્ષ ચાય છે તેને વિષયભન્ધન પ્રાપ્ત થાય છે અને જેનાં વિષયભન્ધન છુટે છે તેને ધર્મભન્ધન પ્રાપ્ત થાય છે. ઉભયભન્ધનથી પરાધીનતા પ્રાપ્ત થાય છે, પણ વિષયભન્ધનથી સુખ તેમ દુઃખ ઉભય પરિણામ શાય છે ત્યારે ધર્મભન્ધનથી કેવળ સ્વસ્થતા જ પ્રાપ્ત થાય છે અને સખ તેમ દુ:ખ ઉભય પદાર્થોનું બળ ધર્મબન્ધન આગળ અરત થાય છે. એટલું જ નહી પણ વિષયળન્ધન જ્યારે તેમના અન્ધીવાનના હદ- યમાં દીનતા અને અનીશતા ભરે છે ત્યારે ધર્મના બંધનથી બન્ધાયલાં હૃદય દીનતાથી મુક્ત ર્હે છે અને કલ્યાણ કરવાની તેમ કલ્યાણ પામવાની દશિતાને પાંગે છે. આવા ધર્મબન્ધનથી બલવતી લીલાવતી પાતાની નિર્ધનતાથી નિર્ધન ન યની, દુઃખપ્રકાપને કાળે અસ્ત ન થઈ, અને સર્વા- વસ્થામાં કહ્યાણપ્રદ ઇશિતાને ધારી શકી. એ ઇશિતાએ એની સ્થલ નિર્ધનતારૂપ અંધકાર વચ્ચાવચ એના સુક્ષમ ધનરૂપ સુવર્ણજયાતિને પ્રક- ટાવ્યું. વિપત્તિઓના જે ભાર નીચે ચગદાતાં સંસારી સ્ત્રીઓ તા શં પણ પુરુષે પણ શાકગ્રસ્ત બની રુવે છે અથવા પાપણહિમાં પ્રવર્તે છે તેવાં જ ભાર નીંચે આવી પડેલી લીલાવતીની આવી ઇશિતાએ એને સુકૃત્યાથી જ કૃત્યવતી કરી અને આત્મસ્થ પ્રાણ્યી બલવતી રાખી. આ પ્રશિતારૂપ જયાતિએ એનામાં એવી સમૃદ્ધિ ભરી કે સ્વગાત્રમાં કે પરગાત્રમાં જ્યાં એ સ્થિતિમતી થઈ ત્યાં એ સમૃદ્ધિના અંશાનું ગુપ્ત ક પ્રકટ દાન કરતી ગઈ.</p>
+<p>ર. “ લીલાવતી ! તું ગઈ ત્યારે તને ખરચવા આપેલી રકમ-</p>
+<p>“ શું ખરચાયું છે તે ઇચ્છાશંકરને કહેજે કે ખરચા- ૨૦. લીલાવતી- ના હૃદયમાં એ</p>
+<p>‘‘યલી રકમ ખરચ ખાતે લખી વાળે.” ‘‘ લીલાવતી ! ઈશતામચ જ્યાતિ.</p>
+<p>‘‘ ત્હારે જવાના દિવસ આવ્યા માટે ઇચ્છાશંકરને ‘‘ ક્હેજે કે ત્હારી પાસે કેટલી શીલક છે ને કેટલી ખુટે છે એટલે “ ખુટતું તને આપે તે કંઈ વધારે જોઇતું હાય તા તે કહેજે. ” લી- લાવતી આવે અને જાય ત્યારે આ પ્રશ્ન થાય તેના ઉત્તર વાળતાં તેને અનેક ગુંચવારા પડતા. પાતાની પાસે શું વધ્યું છે અને શું ખરચાયુંછે એમ એ ભાગ પાડવાને ઠેકાણુે એ ત્રણ ભાગ પાડતી. ‘‘ મ્હારી ‘ પાસે-તા શાલક છે, -- શાલક નથી પણ તે મ્હારે ખાતે ઉધારજો, ‘‘ અને-ખરચ્યા છે તે તમારે ખરચ ખાતે લખી વાળવાના છે. ” હી- સાય આપતી વેળા તેના આ ઉત્તર હતા તા જતી વેળા તે ઉત્તર આપ- વાને સટે પ્રશ્ન પુછતી કે “ મ્હારે ખાતે ઉધારવાની રકમ મ્હેં કહ્યા “ પ્રમાણે ઉધારી કે નહી ? જો ઉધારી ન હાય તાે મ્હારે કાંઈ જોઇતું ‘‘ નથી, ને ઉધારી હાય તા જોઈએ તે કહીશ. ” પાતાને નામે જે આમ એની ઇચ્છા પ્રમાણે રકમ ઉધરે નહી તેા પિતાની પાસે એક પાઈ પણ માગવી નહી એવા એના નિશ્વય એવા તેા ૮ઢ હતા કે તેમાંથી તે ચળતી નહી, અને હાથખરચીને માટે કાંઈ પણ લેવાની ના પાડી ચશુરગૃહને માટે વીદાય થવાની તે આજ્ઞા માગતી. આ આગ્રહનું કારણુ તેની માતાને ધણે દિવસે તેણે જણાવ્યું ને તેનાથી તેનું મર્મસ્થાન ન સમજાતાં મ્હારી પાસે આણી અને આજ્ઞા કરી કારણ સ્પષ્ટ કરાવ્યું. “ મ્હાેટાકાકા, ત્યાં ધરનું કેટલુંક ખરચ મ્હારે હાથે થાય છે તે “ ખરચ કાઈ કાઈ વેળા ત્યાંના પઈસામાંથી ન કરતાં તમે આપેલી “ રકમમાંથી કરૂં છું. ”--“ તે વાત હારાં સાસુજી કે કાેઈ જાણે છે ?”-- ‘‘ ના, કાેઈ નથી જાણતું. સાં તાે આમ જ સમજે છે કે તેમની “ આપેલી રકમ ખરચાય છે. ”-“ તું તે તેમને જણાવતી નથી તા “ એમાં તને જસ કાણુ આપવાનું હતું અને ત્હારા પાડ પણ કાણ “ માનશે ?”—“ હશે, મ્હાેટાકાકા, જસનું ને પાડનું શું કામ હતું ? ‘ જે જેને માટે ખરચાયું છે તે તેમને ગુણુ કરશે. તેમની અવસ્થા “ હું જાણું છું.—” “ હારે ખાતે ઉધરાવેલી રકમ તું કયાંથી પાછી “ આપવાની હતી ? ”—“ આમાં એક ભાગ તાે મહેં—ને આપેલા છે ‘‘ તે તેમની હરકત સર્યે પાછે આપશે. ને બાકીનું તે થઈ રહેશે. ” -એ ન્યાયનું ત્રાજવું આવા અળથી લીલાવતી પાતાના હાથમાં રાખતા હતી; અને જે પાતાને ખાતે થયલું ખરચ ગણતી હતી તે તેની સત્તાના સ્ત્રીધનમાંથી આપવા ઇચ્છતી હતી માટે જ તેને પાતાની સ્થૂલ સમૃદ્ધિ ગણી તેનું દાન કાંઈને પુછ્યા વિના કરવાના પાતાના અધિકાર અને ધર્મ ગણતી હતી. આ જ એના ધર્મભન્ધને આપેલી એની ઇશતા કે જેહે એની નિર્ધનતામાં દાનશક્તિ મુક્રી અને તેથી તેની ધર્મ- સીમામાં આવેલાં અન્ય સંસારીઓનું કલ્યાણ પાતાની કલ્યાણવાસનાના બળથી કરી શકી. કાઈનું પણ અંકલ્યાણ કરવું એ આસુરી વાસના છે ને ન્હાનું બાળક પણ મ્હાેટા મ્હેલને આગ સળગાવવાની શક્તિ ધારે છે. પણ કાઇનું કલ્યાણ કરવાની વૃત્તિ અને શક્તિ એ ઉભયમાંથી એકની પહ્ય પ્રાપ્તિ દુર્લભ છે તા એ ઉભયના સંયોગની પ્રાપ્તિ તા ઇચિરની પરમ કૃપા વિના સંભવતી નથી. એ કૃપા ધર્મબન્ધનને સ્વીકારનાર જમેળવી શકે છે, અને ઇશિનું અને જીવનું સામ્ય શ્રુતિએ કહેલું છે તે વિષયે એમ સમજવાનું છે કે જીવ આવા સંયાગથી જે ઇશિતાને અનુ- ભવે છે અને અનુભવાવે છે તેને ઉદ્દેશીને તે કહેલું છે. યશ ઇચ્છવાનહી, ઉપકૃતજન ઉપકાર માને એમ ઇચ્છવું નહી, અને પાતે નિષ્તૃષ્ણુ રહી થશુરગૃહને પાતાના સુદ્ર ધનસંગ્રહમાંથી ( નિર્ધનના ધનસંગ્રહ સુદ્ર હાેય પણ તેને પાતાને માટે અમૂલ્ય છે-એ તેનું સર્વસ્વ છે) અવિ- જ્ઞાત દાન કરવાની શક્તિ વૃત્તિ રાખવી, તે જ આ સ્થૂલ શરીરમાં રહેલા સૃક્ષ્મ શરીર અને વાસના શરીરરૂપ આવરણને ભેદી નાંખી ઈશ- રપે પ્રકટ થતું આવિર્ભૂત થતું આત્મ-જ્યાતિ જ્યારે હું લીલાવતીમાં આમ જોતા સારે તે જ્યાતિને નમસ્કાર કરતા. એ નમસ્કાર કાને ? લીલાવતીના હૃદયમાંથી પુવારા પેઠે પુટી નીકળેલા આ જ્યાેતિને.</p>
+<p>२१. લીલાવતી પાતાને ખાતે ઉધરાવતી તે આ રકમા તેણ</p>
+<p>શામાંથી આપવી ધારી હતી ? પિતાની કે માતાની</p>
+<p>२१. तेना स-</p>
+<p>પાસે કંઈ પણ લેવું તે એ અધર્મ સમજતા ર્વસ્વ ત્યાગધર્મના</p>
+<p>હતી અને લશુરગૃહમાંથી માગવા જેવી સ્થિતિ પ્રસંગ, એ ધર્મના</p>
+<p>ન હતી. આથી એની દર્ષ્ટિ એક પોતાના સૌધન- મતિબન્ધક ધર્મ, અને હભચધર્મનું</p>
+<p>પક્ષા- ઉપર હતી. મ્હારે એક પાસથી વિત્તોપાજન ચાક્યસ્થાન.</p>
+<p>છાડી નિવૃત્ત થઈ મુંભાઈ છાડવાનાે નિશ્ચય થયે। તે લીલાવતીએ જાણ્યા, અને બીજી પાસથી તેના પત્ર આવ્યા તેમાં તેણે ‘‘કે મ્હાેટી વયે પ્હાેચ્યા પછી એક વાત મહારી મરજી પ્રમાણે થવા “ દેશા તા હવે તેમ થવા દેશા કે નહી ?” તેને ઉત્તર લખ્યા: “ ખ્હેન; “ તું કેઈવાત વીશે આમ ઇચ્છે છે તે સ્પષ્ટ જાણું તા હું ઉત્તર દેઉં. ” તેના ઉત્તર આવ્યા ને તેમાં તેણે સ્પષ્ટ ઇચ્છા દર્શાવી. “ મ્હારા “ સસરાજીની સ્થિતિ તમને ખબર છે. તેમને દેવું છે તે માગવા કાઈ “આવે ને વત્તું ઓછું તેમને કહે તે મ્હારાથી ખમાતું નથી, માટે જે “ મ્હારૂં પલ્લું આપની પાસે છે તે એમને મદદ કરવા આપા તા મ્હારા “ જીવને શાન્તિ થાય. ” જે સાધનથી તેણે આ દેવું પતવવા ઇચ્છયું તે જ સાધનમાંથી મ્હારી પાસે ઉધરાવેલી રકમાં પણ મને પાછી આપવાની તેણે મનમાં ધારી હતી. પાતાના શ્વશુરગૃહને ઝહા્મુક્ત કરવાની તેની ઇચ્છા આમ તેણુ દર્શાવી તે કાળે તેના હૃદયના સ્થિતિ અતિ ચિન્તાગ્રસ્ત હતી. લીલાવતી પ્રતિ આ ધનના સંબન્ધમાં મ્હારા ધર્મ લાપ્યા વિના તેની ઇચ્છા પુરી થાય એમ ન હતું, તેમ તેને ના ક્હેતાં તેના હૃદયની અબ્યવસ્થા થવાનું ભય હતું. આ વિચાર કરવા કરાવવા અવકાશ શાધવાને માટે તેને પ્રસક્ષ મળ્યા પછી સમાધાન કરવા ઉપર વાત રાખી. મુંબાઈ છેહયા પછી તેમ મળવાનું નડીયાદમાં ચતાં એછે ઉતાવળથી આ પ્રસંગ શાધ્યા અને વાત છેડી. ‘‘ મ્હોટા- “ કાકા, આમાં તમને શી હરકત છે ? ” દયાધર્મે મંગાવેલું પાતાનું ધન તે ક્યાભરેલે મુખ્ય માગે તેને શું કહેવું ? લીલાવતી, તું કહે છે તે ‘‘ પ્રમાણે કરવા હું હા કહું, પણ આવું ધન કન્યાએાના હાથમાં ન “ મુકતાં તેમનાં માતાપિતાના હાથમાં રખાય છે તેના હેતુ એવા છે કે “ કન્યાનાં સાસરીયાં તેની પાસેથી લેઈ લે નહી અને પાતાને અર્થ ‘‘ વાપરે નહી. ”—‘‘ પણ આ તે। હું જાતે માગું છું— મ્હારી પાસે “ કાઇએ મંગાવ્યું નથી. ”—“ તું જે વસ્તુ જાતે માગે છે તે આપુંછું તા “ બીજી કન્યાએ પાસે સાસરીયાં મંગાવતાં શીખશે ને અહીકની મારી ‘‘તે બીચારીયાે માગશે તાે બહુ વિપરીત ચાલ પડશે. લીલાવતી, “નાતજાતમાં દેખાદેખી ચાલ પડતાં વાર લાગતી નથી ને તહારા દૃષ્ટાંત</p>
+<p>“ ઉપરથી નવે ચાલ પડશે તે બીજી સઉ કન્યાઓનો શાપ ત્હારે</p>
+<p>“ને મ્હારે શિર પડશે. હવે તું શું કહે છે ? ” તે વિચારમાં પડી.</p>
+<p>‘‘ એ તને એકને પરગામ દાધી તાે કેટલી કન્યાએ તહારી પાછળ</p>
+<p>‘‘ પરગામ દેવાઈ ? ચાલ આમ પડે છે. હું જાણુંછું કે તને પાતાની વિના તે એક જાળીને અહીંગી ઉભી રહી હતી તેવી ચાડી વાર રહી- પછી ખાલ્યાવગર ચાલી ગઈ. સદ્ધમ ધર્મની સમજનારી દયાળુ લીલાવતી ! ધણા વિચાર કરી સર્વસ્વ ત્યાગ કરવાના ત્હારા વિચાર આ અધર્મભયના વિચાર વડે મહેં તાેડી પાડયા, અને પાયા તુટતાં ઘર તુટી પડે તેમ તું નિરાશ થઈ. નિરાશ થવા છતાં તહેં નવી આશાના માર્ગ શાધી કહાડયા, શ્વશરગૃહમાં કંઈક ધન અચે અને સંચિત થાય તેમ બીજી કન્યાઓના શાપ લેવા જેવા ચાલ પાડવામાં તું નિમિત્તભૂત થાય નહી એવી રીતના - માગ ઉક્ત પ્રકારે ગુપ્ત દાન કરી એ દાનની રકમાે મ્હારીપાસે ત્હારે પાતાને ખાતે ઉધરાવવામાં અને અંતે “આ રકમા મ્હારા પક્ષામાંથી ∉ચાે ” એવું મને કહેવાની આશામાં—તહેં માની લીધા. મહેં તે માર્ગ સ્વીકાર્યો. “ ત્હારે ખાતે નહી પણુ ખરચ ખાતે ઉધારીશ ” એવું હું કહું છું તેા તું આ રકમાે લેતી અટકે છે અને ત્હારા હૃદયને આશાના માર્ગ રહેતા નથી. તરત ત્હારૂં કહ્યું માની અંતે ત્હારા ભાગ્યના સૂર્ય ઉગે ત્યારે એ રકમા પાછી ખરચ ખાતે માંડી વાળવી એવાે સંકલ્પ રહે કર્યા. આપણે ઉભય નિરાશ થયાં, કારણ તહે રાખેલી આશા સિદ્ધ થતા પ્હેલાં તું ચાલી ગઈ અને મ્હારા સંકલ્પ સિદ્ધ કરી તને જણાવવાની મ્હારી આશા હતી તે નકામી પડી અને તને ગયેલી જોઈ એ સંકલ્પ સિદ્ધ કરવા વારા આવ્યા એટલું જ નહી પણ એ રકમા પુરેપુરી લેઈ ઉધરા- ववाने सटे की रहमता प्रथमांश लेवाना मात्र आरम्स ज डरीने तुं याली ગઈ. એ નિરાશાનું દર્શન મનને અનેકધા કલાન્ત કરે છે. લીલાવતીની આ ઇચ્છાએ પુરી કરી હત તાે એનું હૃદય તૃપ્ત થયું હત ? તેમ થયું હત તા તેનું ભાગ્ય ઉઘડયું હત ? તેનું ભાગ્ય ઉઘડયું હત તા તેનું આયુષ્ય લંખાયું ન હત ? મ્હારી કલ્પેલી ગુણસુન્દરીના જેવી તેની સદિચ્છા પાર પાડવામાં સાધનભૂત ન થઈ શકવાનું મ્હારું કારણુ ચાગ્ય હતું ? અથવા એને સટે એના એ જ અભિલાય મ્હારા પાતાના ટુંકા સંચયમાંથી કરવાના માર્ગ મને કેમ ન સુઝયેા ? શું તે ન સુઝવાનું કારણુ મ્હારા હૃદયમાં કાંઈ જાતની કૃપણતા હતી ? આ સર્વ વિચારા હવે કેવળ તર્કવિતર્કરપ મિથ્યા છે. અને તેનું કળ નથી એટલા વિચારથી આ કલાન્તિ દૂર થાય છે. એ વિચારનું સમાધાન તાે લીલાવતી જાતે હત તા જ કરાવત, અને એ કાંઈ કરાવતી ગઈ છે. પાતાના સરણથી ચાડાક દિવસ પ્હેલાં તેણે પાતાના બાલ-પુત્ર ભણી દષ્ટિ કરી પાતાની માતાને કહ્યું: ‘‘ ળા, મ્હારા “ આનું હોં ! ” એમ જ ! લીલાવતી ! એમ જ ! જે કાળે એ બાળકનું અસ્તિત્વ ન હતું તે કાળે તેના અસ્તિત્વની આશા રાખીને, એ બાળકરપ તહારી આશાપ્રતિ તહારા ધર્મ પળાવવાની ધર્મપ્રવૃત્તિએ, મહેં તહારા ધનના વ્યય તહારે ઇષ્ટ માર્ગે થવા ન દીધા. એ બાળકને જોઇને તહારી માતાને તહેં સમજાવેલા ધર્મના સ્મરણથી હું તને નિરાશ કર્યોના તર્કવિતર્ક બન્ધ કરી, આ વિષયથી અનુતપ્ત થતાે નથી. ત્હારા શ્વશુરગૃહનું ૠણ છેાડવ- વાના ત્હારા ઇષ્ટ માર્ગ કરતાં તેમના આશાભૂત આ ખાલકપ્રતિ તેમનું ૠણ છે તેમાંથી તેમને મુક્ત રાખવાના આ સાધનમાં હું નિમિત્તભૂત થયા એ પણ ત્હારા ઇષ્ટમાર્ગના સન્નતીય માર્ગ હતા. જન્મનાર ભાળક- પ્રતિ માતા થવા નિર્મેલી સ્ત્રીને શિર પણુ આ એક ૠણુ છે તેમાંથી મુક્ત રહેવાના તહારા ધર્મ તહે શાધેલા દયાયમે કરતાં મહાટા હતા અને તે મ્હાેટો ધર્મ હારી પાસે પળાવવા એ મ્હારાે ધર્મ હતા તે મહેં પાળ્યા. ત્હારી માતાને અન્તસમે હેં કહેલા વચનથી હેં મ્હારા ન્યાય શુદ્ધ ગણ્યા એ કલ્પનાથી હું મ્હારા મનનું સમાધાન કરૂં છું. ત્હારા હૃદયમાં શ્વશુર- ગૃહપ્રતિ કામળ દયાધર્મ ઉદય પામ્યા; મ્હારા હદયમાં આ જીદા કઠાર ધર્મ ઉદય પામ્યા. એ ઉભય ધર્મ એક પરમ જ્યાેતિનાં જીદાં જીદાં સ્વરૂપ છે. પરંતુ ત્હારા હૃદયમાં પ્રકટ થયેલા સ્વરૂપમાં મને કાંઇક ઓર મનાહરતા અને ઇશતા લાગે છે.૨૨. સરસ્વતીચંદ્રના ચતુર્થ ભાગના અભ્યાસી અને મ્હારા કુટું-</p>
+<p>ખના પરિચિંત એક સ્નેહીના પત્રમાં તે લીલાવતીના</p>
+<p>૨૨. ચજ્ઞપશુ</p>
+<p>મરણ પછી લખેલાં એક ખેવાકયમાં તેના જીવનના ellaradl.</p>
+<p>આ અંશને ઉપસંહાર કરતાં કહે છે કે ‘‘ આપણાં “ इत्रिम छवनमांना संप्रत्ययात्मकं अतितंत्रना आरनुं वहन इरतां इरतां, ‘‘ આપણા વર્તમાન જનમંડળની પુરુષ અને સ્ત્રી જાતિની આવી કુસુમ- ‘ કલિકાઓ, પુરુષયર્જ્ઞ કરી તેમાં જાતે અપાયલી આહુતિઓ પેઠે, આમ “ અકાળે કરમાઈ જાય એ ખરેખર અતિ વિચિત્ર અને આશ્ચર્યકર છે.” પ્રાચીન ઋષિમુનિએ અનેક વિચારથી આપણા ગૃહસંસારમાં દમ્પતી-<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">26</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">27</a></sup> શ્વશુરગૃહની સ્થિતિ સુધરે ત્યાં સુધી માતાએ આપેલાં વસ્ત્ર વાપરવાના “ વખત નથી આવ્યા ” ગણી, એવા “ વખત આવશે ” એવી આશા રાખી, લીલાવતી માતાને નિરાશ કરતાં દીન અનતી. આવા વસ્ત્રાલંકાર યાતે ધારતી નથી એવું કાંઈન જાણે એવા સફળ પ્રયત્ન કરતી. એ પ્રયત્નમાં પાતાનું પ્રીતિઐશ્વર્ય સિદ્ધ કરતી, એ સિદ્ધિથી ભાગતૃષ્ણાને તૃણ્વત દૂર રાખવામાં અપ્રયત્ન સિદ્ધિ પામતી, એ સ્થિતિનું અભિમાન રાખતી, અને જ્યાં અન્ય સ્ત્રીઓને વસ્ત્રાલંકારના અભાવ દાન કરેછે સાં આવે અભાવ ન છતાં એ વસ્તુઓના પાતે કરેલા સાગથી પા- તાની માતાને નિરાશ કરવાના પ્રસંગથી જ માત્ર દીન અનતી. ‘ લીલા- વતી, આ ખધી આપણા ધરની પેડીયાેની તું કાંઈ ભાેમીયણ થા ” એવી વિજ્ઞપ્તિ એની માતા જ્યારે જ્યારે કરે સારે લીલાવતી એટ- ક્ષું જ કહેતી: “ ખા, એમાં જસુબ્હેનને ભાેમીયણુ કરા. મને બીજાું કામ અતાવા. ” શ્વશુરગૃહની સ્થિતિ સુધરે સાં સુધી પિતૃગૃહની વસ્તુતઃ રંક પણુ પાતાને વધારે વસતી સમૃદ્ધિ ભણી લીલાવતીની આ ઉદાસીનતાનું કારણ શું હતું ? શ્વશુરગૃહ સાથે તેનું હૃદય એવું એડાઈ ગયું હતું કે તેના ઉપરની એની સંપ્રતીત પણ શુદ્ધ પ્રીતિમાં એ ગહ એનું પાતાનું જ થઈ ગયું હતું. કંઇક સ્ત્રીઓ જ્યારે પિતૃગૃહની કે શ્વશુરગૃહની સમૃદ્ધિનું અભિમાન સ્વીકારે છે અને ખે ગૃહમાંથી જે રંક હેાયછે તેનાથી આકર્ષાંતી નથી, સારે પિતૃગૃહની સ્થૂલ સ્થિતિનીનિરભિમાનિની લીલાવતી પતિગૃહની નિષ્કિંચનતાનું એવું અભિમાન રાખતી કે પાતાની જાતને શૂંગારવામાં આ ગૃહના રંગમાં રંગાય નહી એવી સામગ્રીને વજ્ય ગણીને જ સ્વસ્થ રહેતી. એની આ ઉદાસી-નતામાં એ ઉત્સાહ ધરતી લાગતી, અને પાતાના પાતિવસના પુરુષ- યત્રમાં એ ઉદાસીનતાની જ વિભૂતિ ધરતી.</p>
+<p><em>Scan pages 15–51 of the <a href="https://archive.org/details/in.ernet.dli.2015.541257">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p16-1">
+<p>પણ્ડિત પિતાતણીં આત્મના કંઈ ભણીં હું તાતપ્રતાપથી,&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>મન વિકસીયું, ઉર ચંદ્રાર્ટીયું, સદ્યુણું વીંશે બહુ ભાવથી,&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-3">
+<p>હું ન્હાનપણ્યી આશ આથી ઘણોં ધરી મન માણતી,“ પણ હાય! હીન્દુતણે લક્ષાટ લખ્યા ન લેખા નભણતી.&#160;<a class="footnote-backref" href="#fnref:p16-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>ઉદ્દેશ દર્શાવ્યા હતા કે “ શાસ્ત્રીજ, લીલાવતા પરદેશ જવાને નિર્મેલી&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-2">
+<p>છે સાં મ્હારાથી કે એની માતાથી એનાં સુખદુ:ખપ્રસંગે સદ્વિગર&#160;<a class="footnote-backref" href="#fnref:p18-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-3">
+<p>આપવા નહી જવાય અને સંસારીયા તા તે શી રીતે આપવાના</p>
+<p>૧. દ્વિજ એટલે પક્ષી, કાષમાંથી એટલે ઇડામાંથી નીકળી બીજો અવ- તાર ઘરે છે. ર. આ અને બીજા પત્રમાં લેખનપદ્ધતિ (જોડણી) ગ્રન્થ- લેખકની પાતાની છે.&#160;<a class="footnote-backref" href="#fnref:p18-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>તેનાં આપેલાં કષ્ટ વખતે ધૈર્ય રાખીયે તેા. એમ જ જાણવું કે ઇ-“ ધરને આપણું પ્રસન્ન કરીશું તા ઈલિર ત્હારું અને સઉ આપણુનું“ કલ્યાણુ જ કરશે. માેડું વ્હેલું ત્હારું કલ્યાણુ થશે એવું ઇલિર કરશે“ એટલા વિશ્વાસ રાખી આનંદમાં રહેજે&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>તું અમારાથી છુટી પડે ત્યારે તને કામમાં લાગે એવી સુ-&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-3">
+<p>શિક્ષિત યુદ્ધિ તને આ પા છે. તે મુદ્ધિ અને વિઘા તને પરદેશમાં&#160;<a class="footnote-backref" href="#fnref:p23-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>સંગે, આવી મ્હારી નિર્ધનતાને પ્રસંગે, મ્હારા વિવાહને કાળે મ્હારી . ‘‘ પ્રિય ભગિનીએ મ્હારે માટે આ જ અર્થનું એડકણું પાતાના હૃદય-&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-2">
+<p>માંથી જોડી કહાડી ગાયું હતું કે,&#160;<a class="footnote-backref" href="#fnref:p31-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-3">
+<p>હું તાે સઘળા નીશાળીયાને જોઈ વળી,&#160;<a class="footnote-backref" href="#fnref:p31-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-4">
+<p>નીશાળીયા ન આવે જીયા વરને તાેલ કે સાેઈ રંગ હ્યા. ”&#160;<a class="footnote-backref" href="#fnref:p31-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-5">
+<p>હું જાણુંછું કે હું એક મધ્યમ પ્રકારતાે વિદ્યાર્થી હતા, પણુ તેના&#160;<a class="footnote-backref" href="#fnref:p31-5" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-6">
+<p>ગર્વ કરનારી મ્હારી પ્રિય કનિષ્ઠ ભગિની સમર્થલક્ષ્મીના આ શખ્દે&#160;<a class="footnote-backref" href="#fnref:p31-6" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-7">
+<p>મ્હારા હદયમાં ભરેલાે ઉત્સાહ મ્હારા હદયમાંથી સુકાયા ન હતા,&#160;<a class="footnote-backref" href="#fnref:p31-7" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>ગં. સ્વ. લલિતાગૌરી.</p>
+<p>[ સાક્ષરવર્ય સ્વ. ગાવર્ધનરામ મા. ત્રિપાઠીનાં ધર્મપત્ની. ] [ ત્હેમનાં અવસાનકાળ પહેલં થાેડાક જ સમય પૂર્વેની છળી. ] શ્રાવણુ વદિ ૫, સંવત્ ૧૯૨૧.</p>
+<p>અવસાન:—</p>
+<p>વૈશાખ વદ ૫, સંવત્ ૧૯૭૦.&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>મ્હાેડીબા, કાેઈ આપણને સ્વામીની નિન્દા સંભળાવે તેનું તા માર્શ&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>એમ જાણુજો કે સારા વખતમાં આટલા દિવસ તમારે માથે ભાર“ મુક્યો છે તેમાં છ માસ વધારે મુક્યો હતા અથવા તમે ધર્મદાન&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-2">
+<p>કરા છે તેમાં આટલું વધારે કર્યું હતું. ” લીલાવતીની માતા આ પત્ર લેઈ મ્હારી પાસે આવી. એવા પત્રને તે શા બીજો ઉત્તર હાય ? પાતાની વિદ્યાઐાના નાશથી થયેલેા કાેપ શાન્ત કરી વિશ્વામિત્ર હરિ- શ્વન્દ્ર પાસે દક્ષિણા માગી ત્યારે એ દાતાએ પાતાના રાજ્યનું દાન પણ&#160;<a class="footnote-backref" href="#fnref:p41-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>મ્હારી જાત બ્હાલી ન કરી તેા હવે મ્હારૂં જે ચાય તે ખરૂં. ત્યા,&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-2">
+<p>ગમે તેા તેના જીવ જાત કે ગમે તાે મહારા જાત, એ જ્યાં નક્કી&#160;<a class="footnote-backref" href="#fnref:p43-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>ગ્યની જ વાત છે. આ, આટલી વાત સરત રાખજો ને શાક ન કરશા.&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-2">
+<p>મને સારં કરવા માટે તમે તમારં ચાલે તેમાંનું શું નથી કરતાં ?”&#160;<a class="footnote-backref" href="#fnref:p44-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-3">
+<p>એકદમ સાથે લાગી જે વાત કરતાં લીલાવતીની જીભ ઉપડી નહી ને માતાની દયાથી હૃદય ચાલ્યું નહી તે તેણે વ્વુદે વ્વુદે પ્રસંગ, પ્રસંગ શાધી, પ્રસંગ આણી, કડોકે કડકે, કડકે બચકે, તેની માતાને કહી દીધી હતી તે સર્વને એકઠી કરતાં તેના આવા સરવાળા હતા અને તે સરવાળાની રકમાે તેના પાતાના જ શબ્દામાં ઉપર મુકેલી છે. પાતાના સ્વામીનું આરાગ્ય ઇચ્છી પાતાના જીવ એણે જેખમમાં નાંખ્યા- તે જાણી જોઇને નાંખ્યા, અને તે જોખમ-તે ભય-પાતાને પ્રાપ્ત થયું તેથી તે ચમકા નહી, દુઃખી થઈ નહી, પશ્ચાત્તપ્ત થઈ નહી, અને સટે તે ભય સ્વીકારવામાં જ પાતાની કૃતકૃત્યતા સમજી એ એનાે મુમૂર્ધુ- ધર્મ અને એના મુમૂર્ષુધર્મના નિર્વાહા લીલાવતી ! ત્હારાં માતાપિતાએ તને દર્શાવેલા ધર્મને અંગે નચિકેતાની પેઠે તહે શાધેલું આ ત્હારા મૃત્યુનું દ્વાર, અને એ દ્વાર પાસે પ્હેાચી મૃત્યુએ તને આપેલું હારૂં ઇષ્ટ શ્રેય. એ ત્હારા શ્રેયનું દર્શન કરવાના અને તેથી શાંત ચવાના ત્હારી માતાને 🖧 આમ અધિકાર આપ્યા તે તેણે લીધા અને તેના દારા હું પણ લેઉંહું. પતિના જીવનને સાચવવા સ્વજીવનને અર્પવામાં ધર્મ અને ભાગ્ય માનનારી પતિવતા ! ત્હારા શ્વશુરગૃહધર્મનું આ શિખર- સ્થાન ! ત્હારા સૂક્ષ્મ-ધન-ભંડારની આ પરિસીમા---ગુજરાતી ભાષાએ કહેલી “ અપન ઉપર વાગે ભેર ” તે આ ત્હારા સૂક્ષ્મ અપન કાર્ટિ ધન- લંડાર ઉપર વાગતી ભેર ! એ શિખર દેખી, એ ભેરી-નાદ સાંભળી, હું તૃપ્ત થઉં છું. જ્યારે વળી વિચારું છું કે તું ત્હારા આરોગ્યકાળે અમારી પાસે કંઈ પણ માગતી ન હતી, લેતી ન હતી, તે ત્હારા વ્યાધિને અંગે અનેક ઔષધાપચારવડે અમારાથી તહારી જે કાંઈ સેવા ખની તે સર્વ ત્હેં સ્વીકારી, હસતે મ્હાેયે સ્વીકારી, ધૈર્ય આપી આપી સ્વીકારી, માગી માગી સ્વીકારી, ત્યારે ત્યારે એ સ્વીકાર ત્હારી પાતાની&#160;<a class="footnote-backref" href="#fnref:p44-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>સૃષ્ટિને માટે જે પ્રીતિતંત્ર વારસામાં મુક્રી ગયા છે તેને કામસૂત્રકાર&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>સંપ્રત્યયાત્મક ” અથવા “સંપ્રતીત ” કહે છે. માતાપિતાઓએ</p>
+<p>૧. સરસ્વતીચંદ્ર ભાગ ૪, પૃષ્ઠ ૭૨૫-૭૨૬. ૨. સરસ્વતીચંદ્ર ભાગ ૪, ૪૪૩-૪, ૪૬૪-૮. ૩. આ પત્ર ઇંગ્રેજમાં છે. પરિશિષ્ટ ( અ )&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: અનુક્રમણિકા">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+અનુક્રમણિકા
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. પ્રકરણ ૩">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. પ્રકરણ ૩
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

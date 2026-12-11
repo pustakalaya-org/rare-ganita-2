@@ -1,0 +1,1473 @@
+
+<!doctype html>
+<html lang="gu" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-541208-text/chapter-7.html">
+<link rel="prev" href="chapter-6.html">
+<link rel="next" href="chapter-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. રાશિ : શાશ્વત સર્જનશીલતા - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. રાશિ : શાશ્વત સર્જનશીલતા
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Jyotish Vidhya (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+જ્યોતિષવિદ્યા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+વિશ્વની જ્યોતિષ પદ્ધતિઓ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+વિષયવસ્તુ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. જયોતિષની ક્ષિતિલ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ભારતીય જયોતિષ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ભારતીય જયોતિષ : ઉત્ક્રાંતિથી ક્રાંતિ
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. રાશિ : શાશ્વત સર્જનશીલતા
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. રાશિ : શાશ્વત સર્જનશીલતા
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 રાશિ : શાશ્વત સર્જનશીલતા
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. સ્થાન કે ગ્રહ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. વિશ્વની અન્ય સ્વ-ખોજ પદ્ધતિઓ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ટેરોટ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+વિશ્વની અન્ય પધ્ધતિઓ યાદી સ્વરૂપે
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 રાશિ : શાશ્વત સર્જનશીલતા
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4">Chapter 4: રાશિ : શાશ્વત સર્જનશીલતા<a class="headerlink" href="#chapter-4" title="Permanent link">&para;</a></h1>
+<h2 id="41">4.1 રાશિ : શાશ્વત સર્જનશીલતા<a class="headerlink" href="#41" title="Permanent link">&para;</a></h2>
+<p>રાશિ : શાશ્વત સર્જનશીલતા</p>
+<p>આમ તો પૌર્વાત્ય અને પાશ્વાત્ય એવી બન્ને પરંપરાઓમાં કેટલાક ખ્યાલો અને પદ્ધતિઓ સરખી જ છે. તેમાંના કેટલાકની વાતો અગાઉ કરી છે અને કેટલાકની ચર્ચા હવે કરીશું. તેમાંના બે ખ્યાલો છે રાશિ અને ભુવનનો આકાશને બાર ભાગમાં વહેંચી નાખ્યું, તેને રાશિમંડળ અથવા ઝોડીઆક કહેવામાં આવે છે. તેને બાર ભુવનો અથવા ઘરો પણ કહેવામાં આવે છે. આ વિસ્તારોમાં ગ્રહો ફરતા રહે છે જે દરમ્યાન ક્યારેક પોતાનું ઘર ક્યારેક શત્રુનું અને ક્યારેક મિત્રનું. આ તથ્યને ચોરસ કે ગોળ જન્મપત્રિકા દારા દર્શાવી શકાય છે. સવારે સૂર્ય ઉદય થાય ત્યારે ઉદયના વખતથી બે કલાક સુધી તે એક રાશિમાં રહે છે. આ રાશિઓના તે સમયના પ્રભાવો એટલે ફળાદેશ. તે સિવાય દરેક ભુવન શું સૂચવે છે તેવી પણ રૂપરેખા હોય છે. સૌ પ્રથમ રાશિઓની વિગતો જોઇએ અને ત્યારબાદ ભુવનોની.</p>
+<p>આલેખ :ં</p>
+<p>સુઝિન</p>
+<p>સુઝિન</p>
+<p>र्था अम</p>
+<p>પૃશ્વી</p>
+<p>สาราปา</p>
+<p>પૃશ્વી</p>
+<p>પુર્શ્વી</p>
+<p>વાય</p>
+<p>ਨੀਹ eEE</p>
+<p>প্থ</p>
+<p>প্রপ্র</p>
+<p>915-27</p>
+<p>મંગળ-28°</p>
+<p>21-5-30</p>
+<p>313-5°</p>
+<p>રાહુ-14</p>
+<p>રવિ-19</p>
+<p>બુધ-15°</p>
+<p>શાન-2િ</p>
+<p>કેતુ-14</p>
+<p>હયેલ</p>
+<p>नीय</p>
+<p>રાહુ - 1°</p>
+<p>બુધ-15°</p>
+<p>215-27</p>
+<p>2-2-30</p>
+<p>213-5°</p>
+<p>શાન-26</p>
+<p>น้อเด-280</p>
+<p>2[9-199</p>
+<p>32-10</p>
+<p>હષેલ</p>
+<p>મંગળ</p>
+<p>1-43</p>
+<p>ખીબીત</p>
+<p>તું.કુ</p>
+<p>શામિ</p>
+<p>സ്റ്റി</p>
+<p>શાનિ</p>
+<p>ವ್ಶಿ</p>
+<p>વૃષભ</p>
+<p>3-211</p>
+<p>કુન્યા</p>
+<p>भूरसुर</p>
+<p>મીન</p>
+<p>મીન</p>
+<p>સિહ</p>
+<p>લેલા</p>
+<p>. स्भा</p>
+<p>त्स्</p>
+<p>મુષ</p>
+<p>સ્વામી</p>
+<p>મંગળ</p>
+<p>મંગળ</p>
+<p>માર</p>
+<p>Filt</p>
+<p>শ্ব</p>
+<p>ವ್)ತ್)</p>
+<p>ভ্ৰু</p>
+<p>રાશિઓની સમજુણ - ૧</p>
+<p>લાલ-લીલો</p>
+<p>લીલો-ભરે</p>
+<p>સફદ-પીળો</p>
+<p>કાળો-ભૂરો</p>
+<p>ઉગોજરુ</p>
+<p>ઉરમજી</p>
+<p>સફેદ</p>
+<p>લાલ-</p>
+<p>સર્કદ</p>
+<p>ભુરો</p>
+<p>સુરોસુરો</p>
+<p>નીજીંન</p>
+<p>લાલ</p>
+<p>કાળો</p>
+<p>લાલ</p>
+<p>મસ્પ</p>
+<p>મેન્ડપુરુષ</p>
+<p>ካየአ</p>
+<p>ખુરુષ</p>
+<p>પુરુષ</p>
+<p>જાતિ</p>
+<p>પુરુષ</p>
+<p>પુષ્સ</p>
+<p>ીલ્સ્</p>
+<p>Iky</p>
+<p>પુષ્ટર</p>
+<p>Ress</p>
+<p>પ્રસ્</p>
+<p>માશ્-મોઢ્</p>
+<p>આતરડા</p>
+<p>કમર-ગુદા</p>
+<p>હોજરી-</p>
+<p>આચળ</p>
+<p>ઇન્દ્રિયો</p>
+<p>તળીઆ</p>
+<p>- 1125</p>
+<p>Il-Ich</p>
+<p>અંગુઠા holdl</p>
+<p>શસીર</p>
+<p>ວເປີຍອູ</p>
+<p>ર્સ્ટય</p>
+<p>હાથ</p>
+<p>່ທີ່ໄດ</p>
+<p>જાંઘ</p>
+<p>લેટીન નિશાન</p>
+<p>ગ્યુપીટર્ચ</p>
+<p>નેપ્યયુન</p>
+<p>મીનરવા</p>
+<p>મગ્કપુરી</p>
+<p>દિએનાં</p>
+<p>વીનસ</p>
+<p>જનો)</p>
+<p>સીરસ</p>
+<p>विहिन</p>
+<p>વેસ્તા</p>
+<p>માશ</p>
+<p>સોલ</p>
+<p>મિથુન</p>
+<p>9, थि। ५</p>
+<p>સસ્કત</p>
+<p>વરામ</p>
+<p>કુન્યા</p>
+<p>મીમ</p>
+<p>.ગુસ્ટ</p>
+<p>मुखा</p>
+<p>भुरु<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">1</a></sup></p>
+<p>કાળજીવાળો કરકસરીઓ</p>
+<p>વેવિદયવાળો</p>
+<p>મહેનતુ</p>
+<p>વિચક્ષણ</p>
+<p>સાવધ</p>
+<p>પ્રેમાળ</p>
+<p>અમીરી સાહસી</p>
+<p>સતક શું સૂચવે છે ?</p>
+<p>ષડાયતન</p>
+<p>ઉપાદાન</p>
+<p>નામરૂપ</p>
+<p>4 wall</p>
+<p>જાતિ</p>
+<p>વંદના અવિદ્યા</p>
+<p>વિજ્ઞાન</p>
+<p>নূব</p>
+<p>સસ્કાર</p>
+<p>સ્પશ</p>
+<p>The experience "I use"</p>
+<p>The knowledge "I see"</p>
+<p>The Idealism "I know"</p>
+<p>The adult "I analyze"</p>
+<p>The teenager "I wiil"</p>
+<p>The sex "Idesire"</p>
+<p>The submission</p>
+<p>The Child "I think"</p>
+<p>The baby "I have"</p>
+<p>The marriage"I balance" The Infant "I am"</p>
+<p>The adolescent"I Feel"</p>
+<p>"I believe" State of being</p>
+<p>Suggitarius</p>
+<p>Gemini</p>
+<p>Capricom</p>
+<p>Aquarius</p>
+<p>Cancel</p>
+<p>Taures</p>
+<p>Pisces</p>
+<p>Aries</p>
+<p>Scorpio Star</p>
+<p>Virgo રાશિઓની સમજણ - ર</p>
+<p>Libra</p>
+<p>Communicators</p>
+<p>Communicators</p>
+<p>Communicators</p>
+<p>Communicators</p>
+<p>Organizers</p>
+<p>Organizers</p>
+<p>Organizers</p>
+<p>Leaders</p>
+<p>Leaders organizers</p>
+<p>Leaders</p>
+<p>Leaders Quality</p>
+<p>Negative</p>
+<p>Negative</p>
+<p>Negative</p>
+<p>Positive</p>
+<p>Positive Po-Ma ne-Fem negative negative</p>
+<p>. Positive</p>
+<p>Positive negative</p>
+<p>Positive</p>
+<p>Positive mutable</p>
+<p>Cardinal mutable mutable</p>
+<p>Cardinal mutable</p>
+<p>Fixed</p>
+<p>Fixed</p>
+<p>Cardinal</p>
+<p>Cardinal</p>
+<p>Fixed signs</p>
+<p>Fixed</p>
+<p>Ma = Masculine fem, = feminine</p>
+<p>વસ્થિક ne = negative</p>
+<p>Po = Positive</p>
+<p>મકર</p>
+<p>મીમ</p>
+<p>મિશુન</p>
+<p>વુષભ</p>
+<p>કુન્યા</p>
+<p>برت</p>
+<p>ઉલા</p>
+<p>भूहसिर्फ</p>
+<p>મુષ રાશિ કુમ કર્મા – મેખમાં અને ત્યારબાદ ક્રમમાં બે-બે કલાક લેખે દરેક રાશિમાં રહે છે. આ રાશિઓ અને તેના ભુવનો પરથી જાતકો વિશે જાણી શકાય છે. લ્યક્તિના જન્મના સમયે જે રાશિ હોય તે તેનું જન્મલગ્ન)અને ત્યારથી મૃત્યપર્યંત અસંખ્ય બનાવો, ઘટનાઓ અને સંબંધો પર તેના અનેક રીતે પ્રભાવો પડે. તેના શરીર, દેખાવ, વિચાર, વલણ, માન્યતા, ખ્યાલો, અભિગમો, વગેરે પર સીધી-આડકતરી, નાની-મોટી અસરો પાડે છે. શરીરમાં પણ આ રાશિઓને સ્થાનો આપ્યા છે અને દરેક રાશિઓના વિશિષ્ટ રોગો પ્રત્યેના ઝૂકાવ (inclinations) પણ હોય છે. રંગો તરફનો પણ લગાવ રાશિઓને કારણે જોવા મળે છે. બાર ભુવનો પણ રાશિઓ સાથેના જોડોણોની અલગ અલગ અસરો દર્શાવે છે. જ્યારે ઘણીવાર એક જ ભુવનમાં અનેક ગ્રહો અને તેની અસરો હોય છે. અલબત્ત આ બધી વિગતો દ્વારા કાઢવામાં આવતા અર્થઘટનો એ જ્યોતિષનો વ્યક્તિલક્ષી (subjective) વિસ્તાર છે. પણ જે તે રાશિ સાથે આપણે કેટલાક વિશેષણો જોડી તેનું બંધારણ સ્પષ્ટ કરી શકાય. ટૂંકમાં જે તે રાશિનો ઘારક કેવો હોઇ શકે તે જાણી શકાય.</p>
+<p>॥ भेष ॥</p>
+<p>મુસાફરી - બહાદૂર - ઉતાવળીઓ</p>
+<p>મહત્ત્વાકાંક્ષી - ઝઘડાખોર - કામઢું</p>
+<p>મક્કમ - જીદ્દી - ગુસ્સાખોર</p>
+<p>અગ્નિતત્ત્વનું પ્રાધાન્ય - અતિ ભાવાત્મક</p>
+<p>સ્થૂળ કે ભૌતિક કે ઇન્દ્રિયગત આનંદનું વલશ</p>
+<p>પૌરુષત્વનું પ્રાધાન્ય - પશુ રાશિ</p>
+<p>આશાવાદી - અત્યંત ચંચળ</p>
+<p>આજ્ઞાકારી-સત્યવાદી</p>
+<p>સાંસારિકઆસક્તિઓછી અ : - સત્વગુણ</p>
+<p>શીલવાન - વૈરાગ્યવાન - સત્કુર્મી - સાહસી • નેતાગીરી - મદદકર્તા - સત્ય બ્રોલનારા •ં અપ્રિય પણ સત્ય બોલનારા - ધાર્મિક બ :- રજો ગુણ</p>
+<p>આદર-સ-માનની અપેક્ષાવાળા આસ્તિક- विशाणमित्रोधरावनार - ક : તમોગુણ દ્વેષ - આત્યાંતિક રીતે ક્રોધી સમાજમાંતિરસ્કૃત • કુસંગતીવાળા શાશ્વતરીતે અસંતૃષ્ટ ક્યારેક્વિઘ્નસંતોષી</p>
+<p>નીચેના શબ્દો દ્વારા આવા વ્યક્તિત્વ રજૂ કરી શકાય. આદર્શવાદીક્રાંતિકારી • સ્વકેન્દ્રી,અહંકારી,ઇર્ષ્યાળ્ अति संवेहनशी स अने स्नेहाण • તીક્ષ્ણ અને ધારદાર, મક્કમ મનોબળ • નિખાલસ,નિર્દોષ,ઉત્સાહી • ખંતીલા, હિંમતવાન, સર્જનકરનારા માલિકીભાવઉતાવળા ઉદાર,હુંજ્ઞળા,અન્યને માફકરનારા वर्तमान साथे संબंध राजनारा • પ્રત્યાઘાતીવાણી.આક્રમક • સન્માન અને પ્રતિષ્ઠ્ઠ માટે મથનારા</p>
+<p>અન્ય માટે સમય સંપત્તિ અને સ્નેહ આપનારા અતિવકાદાર પાયાની ઈંટો જેવા</p>
+<p>જન્મજાતસ્ધારક</p>
+<p>આ સાથે આ સમય દરમ્યાન જન્મેલી કેટલીક પ્રતિભાઔના નામો નીચે આપ્યા છે. જેના પરથી અર્થઘટનો સહેલા બને છે. વ્યક્તિત્વની એક નિશ્ચિત રૂપરેખા ઉપસાવી શકાય છે.</p>
+<p>ર૧ માર્ચ - ૨૦ એપ્રીલ</p>
+<p>• માર્લોબ્રાન્ડો</p>
+<p>આંબેડકર</p>
+<p>જ્યુથિકારે</p>
+<p>• બિસ્માર્ક</p>
+<p>લિઓનાર્દ - દ - વિન્ચી</p>
+<p>ચાર્લીચેપ્લીન</p>
+<p>ગુરૂનાનક</p>
+<p>કાસાનોવા</p>
+<p>સ્નેહરશ્મિ</p>
+<p>ડેન્માર્ક</p>
+<p>• ઇંગ્લેન્ડ</p>
+<p>રોબર્ટ ફ્રોસ્ટ</p>
+<p>જર્મની</p>
+<p>• विन्सेटवानगोग</p>
+<p>હેરી હુડીની</p>
+<p>આઇલેન્ડ</p>
+<p>• પ્રથમવિશ્વયુદ્ધ</p>
+<p>• વિલ્હેમરીક</p>
+<p>ટેનેસીવિલિઅમ્સ</p>
+<p>બિસ્મિલ્લાખાન</p>
+<p>સુંદરમ્</p>
+<p>• રામ મનોહર લોહીઆ</p>
+<p>• મેકસીમગોર્કી</p>
+<p>એરીકફ્રોમ</p>
+<p>એડવર્ડકિટઝજિરાલ્ડ</p>
+<p>• નીકોલાઇગોગોલ</p>
+<p>ચં. ચી. મહેતા</p>
+<p>હાન્સએન્ડરસન</p>
+<p>વર્ડઝવર્થ</p>
+<p>રવિશંકર</p>
+<p>કે. એલ. સાઇગલ</p>
+<p>જેકરસન</p>
+<p>અલી અકબર ખાન</p>
+<p>ટોયન્બી</p>
+<p>॥ तेगल ॥ અ : સત્વ પ્રામાણિકતા,હિંમત,ઘીરજ શાંતિપ્રિય, સ્થિર બુદ્ધિ, નિર્લોભી મુદ્ભાષી,ત્યાગી,ક્ષમાશીલ આસ્તિકવિશ્વાસનિય. 'બં- રજસ - ને ને નિર્વેશના સંપત્તિ માટે માલિકીભાવ વ્યાવહારિક,રજોગુણ્રી,ઈન્દ્રિયગામી સાંસારિકઆસક્તિઘણી શ્રરવીર ને ધનવાન, સ્વમાની मित्रोनाशोजीन ક : તમસ્ આળસુપશું, ઠંડું, સ્થિર, ઉદાસીન અભાવાત્મકરાશિ,જડત્વ ભૂમિરાશી, શારીરિક શ્રમ ન ગમે વિલાસપ્રિય,અધર્મી લોભી, કોઘી, મંદબુદ્ધિ કૃતધ્ની,અતિસ્વાર્થી અન્યને કષ્ઠ આપવાની હિંસાખોર વૃત્તિ વ્યક્તિત્વની રૂપરેખા દર્શાવતા શબ્દો સ્થિર, શાંત, મજબૂત, નિષ્ક્રિય હઠીલા, વિનાશકારી, ડરાવી શકે તેવા ઘરેલુ, પ્રેમાળ, આગતા - સ્વાગતા કરનાર તેમના વર્તન અંગે અનુમાન કરી શકાય પૃથ્વી કે પ્રકૃતિ પ્રેમી ઘૈર્યવાન કુંટુંબ પ્રેમી અને વજ્ઞદાર સમુદ્ધિ અને જાહોજલાલીના ચાહક કલાપ્રેમી ઞાવનરીપૂર્વકઅનેસંભાળપૂર્વકનુંવર્તન • ઘીમા, મક્કમ મનોબળ ઘરાવનાર વ્યવહારુવિચારક सलामती अने स्थिरता आपनार प्रेभी મુદ્ અને પ્રેમાળ औदिक्स्स्त्रीने यासनार સ્થૂળ હાસ્યને ચાહનારા અને કરનારા રંગો, ફૂલો, વનસ્પતિ, ખેતરો, વૃક્ષો, ખોરાક બગીચાઓ વગેરેને ચાહનારા ચાલવાનાશોખીન સરળ, સીધો અને પ્રામાણિક પ્રેમ કરનારા દુશ્મનો સામે ઠંડા ક્રુર અને ઉદાસીન शक्तिशाणी दे उक्तवान ક્યારેક સત્તા, સંપત્તિ અને જાતિય ભૂખ ધરાવનારા वडाहार अने प्रामाणि क ંઆળસ અને આત્મ - રાગી</p>
+<p>વૃષભ (Taurus)</p>
+<p>૨૧ એપ્રીલ - ૨૨ મે.</p>
+<p>શાર્લોટબ્રોન્તે</p>
+<p>જોસેકએડીસન</p>
+<p>જેમ્સ બેરી</p>
+<p>બલરાંજસહાની</p>
+<p>રોબર્ટબ્રાઉનિંગ</p>
+<p>સત્યજિતરે</p>
+<p>ઓલીવરક્રોમવેલ</p>
+<p>ત્યાગરાજ<sup id="fnref:p113-1"><a class="footnote-ref" href="#fn:p113-1">2</a></sup></p>
+<p>हान्ते</p>
+<p>હો ચી મિન્હ</p>
+<p>બટ્ટાન્ડરસેલ</p>
+<p>કાર્લમાર્કસ</p>
+<p>• નિરંજનભગત</p>
+<p>ગોલ્ડા મેર</p>
+<p>• મેક્રીઆવેલી</p>
+<p>રામ મનોહર રાય</p>
+<p>• आर्थ२ झेनन डोईद</p>
+<p>• भिनेसोटा</p>
+<p>भेरी सेन्उ</p>
+<p>• પર્સીઆ</p>
+<p>• સોક્રેટીસ</p>
+<p>• अन्थोनीडिवन</p>
+<p>• શેક્સપીઅર</p>
+<p>ચાઇકોવસ્કી</p>
+<p>• ઇમેન્ય્એલકાન્ટ</p>
+<p>લિઓનાર्દી - ६ - विन्यी</p>
+<p>મેનહિન</p>
+<p>સચ્ચિદાનંદ</p>
+<p>ા મિથુન ા अ : सत्व :- પરમાર્થ માર્ગી, ત્યાગી, દયાળ, તત્વજ્ઞ જ્ઞાની, નમ્ર, દાની, ન્યાયી, ઉદાર, સુશીલ ગૌરવ અને આદરપૂર્કા ભાષા બોલનાર</p>
+<p>શાસ્ત્રજ્ઞ બ : ૨૪સ • દ્વેત સ્વભાવ કલાત્મક, સાહિત્યિક દિદેહ, વાયુ તત્ત્વનું પ્રાધાન્ય, દ્વિપદ</p>
+<p>ભાવાત્મક રાશિ, પૌરુષ તત્ત્વ, બૌદ્ધિક</p>
+<p>ર્ચિ વૈવિધ્ય, અન્વેષક, કલાકાર, તાર્કિક • સંરક્ષક, પાલક, જ્ઞાન સંવર્ધક, સ્વમાની</p>
+<p>ભોગી,કામી,દીર્ઘસૂત્રી,પ્રસન્નચિત્ત</p>
+<p>સ્ત્રી વિલાસમાં કુશળ, માર્મિક અને રસિક ક : તમસ્</p>
+<p>અસત્યવાદી,વાજ્ઞીના કઠોર,કટ્વચની બેફ્કિરાએપીક્યુરીઅન વ્યક્તિત્વની શાબ્દિક રૂપરેખા પરિવર્તનશીલ્વ્યક્તિત્વ બહુમુખિતા,બહુશ્રૃત અતિશયબોલકણા ઉતાવળા વાચક, અદ્ભુત ગ્રહણશક્તિ રૂઢિવાદીઓસાથે અધીરાઈદેખાડનારા ચંચળ આંખો અને સતર્ક ચેતના જીવંત દેખાનારા, હંમેશાં નાના લાગે ક્યારેય વૃદ્ધ ન દેખાય તેવા આશ્ચયોઆપનારા વર્તન અંગે ભવિષ્યકથન ખોટું પાડનારા स्मित अने तर्န साथें समलावी हेनारा સંબંધોમાં સફળ - સત્તામાં સફળ થનાર શબ્દોના સ્વામી, અનેક ભાષા જાણનાર આદર્શવાદી,વેદનાજનકરીતે પ્રામાં શિક સક્રિય મનોવ્યાપારને કારણે અનિદ્રાના રોગી દૈનિક ઘટમાળ ધિક્કારનારા ને નાવીન્યને ચાહનારા સમૃદ્ધ અને સૂક્ષ્મ હાસ્યવૃત્તિ ધરાવનાર પૃથ્વી પર અજાણ્યા મુલાકાતી લાગે, કારણ કે વાયુમાં સતત નિવાસ એક સૂત્રતા ને ધીરજનો અભાવ હંમેશાં ઉત્તે જના, નવિનતા, રસ શોધના રા એક કોયડા જેવા અનંત તર્કોના માલિક, શાશ્વત વિચારોકરનારા મંત્રીભર્યા પ્રવાહિત અને અસ્થિર પ્રેમ કરનારા રંગીન કલ્પનાઓ, સમૃદ્ધ સ્વપ્નાઓ અને અસંખ્ય તરંગોના સ્વામી ઉડી શકતા હોય તો, ન દોડનારા પગમાં પાંખ અનુભવનારા,સ્વપ્નીલ તેઓ શોધે છે, ઝંખે છે, અનુભવે છે. વિચારે છે, શિખે છે અને જીવે છે માલિકીભાવ અને જડતાનો અભાવ જીવંત પ્રજ્ઞા, ચાતુર્ય, વલણો, અભિગમો</p>
+<p>મિથુન (Gemini)</p>
+<p>રડ મે - ૨૧ જૂન</p>
+<p>રોબર્ટસ્કોટ</p>
+<p>આરકન્સાસ</p>
+<p>આર્થરકોનન ડોઈલ</p>
+<p>• ઇજિપ્ત</p>
+<p>જે. એફ. કેનેડી</p>
+<p>• ઈઆનફલેમિંગ</p>
+<p>• ડીનમાર્ટીન</p>
+<p>• હેન્રીકિસીન્જર</p>
+<p>• દક્ષિણકેરોલીના</p>
+<p>• નોરમન વિન્સેંટપિલ</p>
+<p>• રાણીવિકટોરીઆ</p>
+<p>• વોલ્ટવ્હીટમેન</p>
+<p>• विस्झेनसीन</p>
+<p>• વેલ્સ</p>
+<p>• તેનસિંગનોરગે</p>
+<p>• કાઝી નઝરૂલ ઇસ્લામ</p>
+<p>• હેરીઅટબિચર સ્ટોવ</p>
+<p>સ્રેશજોષી</p>
+<p>• શેગ્વારા</p>
+<p>યાસુનારીકાવાબાતા અ:સત્વ આનંદી સ્વભાવ, અહિંસક ને નિરુપદ્રવી ક્ષમા,સહાનુભૃતિ,હૃદયનું પ્રાધાન્ય યોગી થવા જેટલી સ્થિરતા ન્યાયપ્રિય,ધાર્મિક,તત્ત્વજ્ઞાની આચાર - વિચાર શુદ્ધ, એકાંતપ્રિય નિ:સ્વાર્થી બ : ૨જસ સ્થિતિ સ્થાપક મન, મૈત્રચારીનું વલણ ભાવાત્મક,શક્તિમાન,સત્તાધારી ડરપોક,સ્વાર્થી કૌટુંબિક આસક્તિ ખુબ ક: તમસ પોતાને ખાતર અન્યને નુકસાન કરવાની વૃત્તિ છલકપટ દારા પૈસા એકઠા કરવાની વૃત્તિ આત્મવિશ્વાસ અને અન્ય પર ઓછો વિશ્વાસ</p>
+<p>તેઓનું શબ્દચિત્ર ચન્દ્ર જેવા અસ્થિર, ઉગતા અને આથમતા परिवर्तन न पामनाश પાગલ હાસ્ય કરનારા, સરસ હાસ્યવૃત્તિ સજ્જનશાંત, પેંસો અને પ્રતિષ્ઠાની તીવ્ર ઝંખના કરનારા નિરાશાવાદી,અતિસંવેદનશીલ અસલામતી અને ઉદાસી અનુભવનારા અનિશ્ચિત,એકલતામાં ચાલ્યા જનાર ઉદાસ મૌનમાં ચાલ્યા જનાર પ્રાચીન વારસો જાળવનારા, અવશેષોના મોટા સંગ્રાહક કરુણાવાનઅંતર્જ્ઞાની પંરોક્ષઅભિગમધરાવનારા</p>
+<p>ગૃહપ્રેમી,સ્વસ્થ,સદ્ગૃહસ્થ જલતત્ત્વઆજુબાજુરહેનારા</p>
+<p>સાંવેગિક અને આર્થિક અસલામતી અનુભવનારા, તેથી જ સંગ્રહવૃત્તિ હોય છે.</p>
+<p>ખાનગીરાખવાનીવૃત્તિ ચન્દ્ર ગાંડપણની થોડી અસર</p>
+<p>રંગીન સ્વપ્નવાદી, કલાત્મક પ્રેમી • स्त्रेश स्टय धरवानारा • જાતે વિકસેલા, ધૈર્યવાન, સેવા વૃત્તિવાળા</p>
+<p>માલિકીભાવ ખરો પણ આક્રમકતા નહિ</p>
+<p>અતિશય પ્રવાહિત મન, રિસાળ પ્રકૃતિ</p>
+<p>ઇર્ષ્યાથી કયારેક આધિપત્ય જમાવે.</p>
+<p>કर्ड (Cancer)<sup id="fnref:p118-1"><a class="footnote-ref" href="#fn:p118-1">3</a></sup><sup id="fnref:p118-2"><a class="footnote-ref" href="#fn:p118-2">4</a></sup><sup id="fnref:p118-3"><a class="footnote-ref" href="#fn:p118-3">5</a></sup><sup id="fnref:p118-4"><a class="footnote-ref" href="#fn:p118-4">6</a></sup><sup id="fnref:p118-5"><a class="footnote-ref" href="#fn:p118-5">7</a></sup><sup id="fnref:p118-6"><a class="footnote-ref" href="#fn:p118-6">8</a></sup><sup id="fnref:p118-7"><a class="footnote-ref" href="#fn:p118-7">9</a></sup><sup id="fnref:p118-8"><a class="footnote-ref" href="#fn:p118-8">10</a></sup><sup id="fnref:p118-9"><a class="footnote-ref" href="#fn:p118-9">11</a></sup></p>
+<p>જોન ડી. રોકકેલર</p>
+<p>થોરો</p>
+<p>• સ્કોટલેન્ડ</p>
+<p>• પાબ્લોનેરદા</p>
+<p>• યુ. એસ. એ.</p>
+<p>• આર.આમુંડસન</p>
+<p>• વર્જીનીઆ</p>
+<p>અર્લ સ્ટેન્લી ગાર્ડનર</p>
+<p>ઉમાશંકરજોષી</p>
+<p>• એડમંડહિલેરી</p>
+<p>ા સિંહ 11 અ : સત્વગુણ ધાર્મિક વલણ, સંકલ્પવાન, ગંભીર સ્થિર બુદ્ધિ, મિત ભાષી, ઘૈર્યવાન ઉદાર,આત્મસંતોષી બ : રજોગુણ સ્વતંત્ર મિજાજ, બહાદૂર, કરવાના શોખીન આત્મનિર્ભર,સ્વમાની,અતિતેજ હકારાત્મકરાશિ,વિશ્વાસ્ મિલનસાર,શોખીન,મહત્ત્વાકાંક્ષી પરમાર્થી નહિ, પણ મૈત્રાચારી બધા સાથે આરામપ્રિય,અન્યાયનાવિરોધી ક : તમોગુણ ઝઘડાખોર ભોજનપ્રિય,ભૌતિક,ઇન્દ્રિયગામી મિથ્યાભિમાની,ક્ષુદ્રાકાંક્ષા,અહંકારી અકર્મ્ય, પ્રશંસા પ્રેમી કોઘી, ખોટું બોલનારા</p>
+<p>આ લોકોની શબ્દ - કુંડળી અભિમાનીગોરવશીલ</p>
+<p>બહિમુખીગુરુતાચંઘી</p>
+<p>व्यर्थ प्रसंशाथी राજी थनारा</p>
+<p>બાદશાહી વર્તણૂક ક્યારેક નાટકીય લાગે</p>
+<p>श्रेष्ठयथभान</p>
+<p>હ્રદયથી જુગારી જેવા સાહસિક</p>
+<p>અતિખર્ચાળ કદર ભૂખ્યા, પ્રેમ ભૂખ્યા ટીકાઓ અને ગપ્પા માટેનું વલણ તકલીફ્વાળા અને નબળાને મદદ કરનારા ંવફાદાર મિત્ર અને શક્તિશાળી દુશ્મન</p>
+<p>સર્જનશીલ,મૌલિક,ઉર્જાવાન • અભિમાનીથમિથ્યાભિમાની • ભાવુકઅને લાગણીશીલ બાદશાહી કેદ જેવો તેમનો પ્રેમ ઉદાર અને વિશાળ હૃદય • પાર્ટીઓ અને ટોળાના શોખીન • આદેશાત્મકવલણ સૌન્દર્યચાહક અને ન્યાય પ્રેમી નિખાલસ મૈત્રીભર્યા અને સાચા હૃદયના ભાગીદાર • જન્મજાતઅભિનેતા</p>
+<p>સિંહ (Leo)</p>
+<p>ર૩ જૂલાઇ - ૨૨ ઓગષ્ટ</p>
+<p>નિલઆર્મસ્ટોંગ</p>
+<p>રોબર્ટરેડકોર્ડ</p>
+<p>જેમ્સબાલ્ડવીન</p>
+<p>• સુપરમેન</p>
+<p>હેલેનાબ્લાવાટસ્કી</p>
+<p>બાલ ગંગાધર તિલક</p>
+<p>એમીલીબ્રોન્તે</p>
+<p>સાઇમનબોલિવર</p>
+<p>જીમ કોરબેટ</p>
+<p>ફિડેલ કાસ્ટ્રો</p>
+<p>• જ્યોર્જબનાર્ડશો</p>
+<p>કોલોરાડો</p>
+<p>• રવિશંકરરાવળ</p>
+<p>આલ્કેડહિચકોક</p>
+<p>• શેલી</p>
+<p>हवार्श</p>
+<p>હોલીવુડ</p>
+<p>આલ્ડસહકસલે</p>
+<p>• કાર્લ યુંગ</p>
+<p>• ટેનીસન</p>
+<p>લોસએન્જલ્સ</p>
+<p>એલેકઝાન્ડસ્કલેમિંગ</p>
+<p>•ં બેનીટોમુસોલીની</p>
+<p>વિક્રમસારાભાઇ</p>
+<p>• ન્યૂયોર્ક-રાજ્ય</p>
+<p>ચુનીલાલમડીઆ</p>
+<p>જેકવેલીનકેનેડી</p>
+<p>ગાલ્સવર્ધી</p>
+<p>• वोस्टरस्रोट</p>
+<p>રોમ</p>
+<p>• શ્રીઅરવિંદ</p>
+<p>શ્રી ઝવેરચંદ્ર મેઘાણી</p>
+<p>विજयासक्ष्मीपंडित</p>
+<p>ઓરવીલરાઇટ</p>
+<p>II 문요되 II अ: सत्व: શુદ્ધતા,કર્તવ્ય,જવાબદારી,વિનયશીલ દયાળ,મિલનસાર,સત્યવાદી બ : ૨૪સં કૌશલ્ય, મજબૂત મન, ઓછું બોલનારા, વિશ્વાસ્ દિ સ્વભાવ, ઠંડા, અભાવાત્મક રાશિ વિવેચક, વિવેક, અતિ વિચારનારા અપરણિત રહેનારા, અલ્પ સ્વાર્થી ક : તમસ્ ભાંતિક કે સ્થળ આનંદમાં માનનાગ ંદાસીન,તામસી, અન્યને ઇજા પહોંચાડનાસ as Farmer શાંત,એકાંતપ્રિય સક્ષ્મ વિગતોના શોખીન • અન્યને માપનારા અને મૂલવનારા પૂર્શતાનાઆગ્રહી,વાસ્તવવાદી દિવા-સ્વપ્નવાદીપજ્ઞાનોસાવઅભાવ ટોળામાં ન જ્ઞવે, અતિ નમ્ર ચિંતામાં રહેનારા, શુષ્ક લાગનારા વિચારનીસ્પષ્ટતાધરાવનારા પવિત્રતા અને તેની અભિવ્યક્તિ કરી શકનારા સંનિષ્ઠ,આકર્ષક,ભરોસાપાત્ર,ડાહ્યા निर्सान्त अने स्पष्ट विચार धरावनारा કરુણાથીસંભાળરાખનારા અવ્યવસ્થામાં પણવ્યવસ્થાલાવનારા પોતાની ક્ષતિઓ પ્રત્યે અંધ સમુદ્ધિ અને સ્નેહમાં ખર્ચાળ નહિ શાંત પ્રેમી, દેખાડાવૃત્તિનો સદંતર અભાવ सेवा આપનારા અને ભાગ્યેજ લેનારાં ઉદાર,નિયમિત,સત્યવાદી,કરકસરીઆ ભૌતિકવાદી,વ્યવહાર,તર્કનિષ્ઠ ભક્તિભાવવાળાનિસ્વાર્થી ક્યારેક બરક અને લોખંડના બનેલા લાગે સંખ્યામાં નહિ પણ ગુણવત્તામાં રસ લેનારા નિષ્ફળ પ્રેમ - સંબંધોવાળા, માલિકીભાવ વાળા પૃથ્વી અને પ્રજ્ઞાનુ સંમિશ્રણ સાંવેગિક રીતે ઘણા જ સ્વસ્થ મુર્ખતા અને અજ્ઞાનને ધિક્કારનારા મજબુતમનોબળઅને અંતરાત્મા ધરાવનારા નૈતિક માપદંડ આધારિત વર્તન કરનારા દંભનેધિક્કારનારા મધ્યમમાર્ગી ને સમ્યક ઓછુંબોલનારા,ઓછુંદર્શાવનારા વિવેકી, અતિ જવાબદાર સત્ય એ જ સૌન્દર્યમાં માનનારા • ઠંડી હિંમત ઘરાવનારા • સ્વ - કેન્દ્રી, ઠંડા स्व प्रत्ये ध्याथी श्रोनार</p>
+<p>કન્યા (Virgo)</p>
+<p>ર૩ ઓગષ્ટ - ૨૨ સપ્ટેંબર</p>
+<p>એથેન્સ</p>
+<p>• કેલીફોર્નીઆ</p>
+<p>ગ્રેરાગાર્બો</p>
+<p>• ડી.એચ.લોરેન્સ</p>
+<p>સોફીઆલોરેન</p>
+<p>• મિકીમાઉસ</p>
+<p>ઓ.હેનરી</p>
+<p>પેરીસ(ફ્રાન્સ)</p>
+<p>પીટરસેલર્સ</p>
+<p>તર્કી</p>
+<p>લિઓતોલ્સતોય</p>
+<p>એચ. જી. વેલ્સ</p>
+<p>વોંશીગ્ટન ડી.સી</p>
+<p>તારાશંકરઅંદોપાધ્યાય</p>
+<p>શ્રી નર્મદ</p>
+<p>નરસિંહરાવદિવેટીઆ</p>
+<p>દાદાભાઇનવરોજી</p>
+<p>ડૉ.એસ.રાધાક્રંખ્યાન</p>
+<p>સ્વામીઆનંદ</p>
+<p>સ્વામીશિવાનંદ</p>
+<p>ગુણવંતરાયઆચાર્ય</p>
+<p>મંગો પાર્ક</p>
+<p>विनोभासावे</p>
+<p>વિભ્તિભૂષણબંદોપાધ્યાય</p>
+<p>• સેમ્યુઅલજોન્સન</p>
+<p>હરી-દ્રદ્વે</p>
+<p>એચ જી વેલ્સ</p>
+<p>• અપ્ટયનસિંકલેર</p>
+<p>• માઇકલકેરેડે</p>
+<p>॥ तुला ॥ અ : સત્વ :-</p>
+<p>સ્વસ્થ મન કે ચિત્ત, સમાધાનકારી વલણ • સદ્રગુણી,બૌદ્ધિક • ભલાઇ, આત્મ - સન્માની</p>
+<p>સૌન્દર્ય પ્રેમી,મિલનસાર,ન્યાયપ્રિય દયાળુ,વિશ્વાસપાત્ર,પરોપકારી</p>
+<p>સંકલ્પવાનમદભાષી બ : ૨જસ :- કલા - સાહિત્ય પ્રત્યે ર્ચિ, અંતર્મુખી • ભાવાત્મક,સમતા,સહિષ્શ્તા • અસંખ્યમિત્રોધરાવનારા વ્યવહારકુશળ,અભિમાની,કુલાભિમાની • દુરાગ્રહી - ક : તમસ :- • ઇર્ષ્યાખોરઅસત્યવાદી</p>
+<p>અતિ ચંચળ, વ્યભિચારી</p>
+<p>અવિશ્વસનિયપ઼રસ્ત્રીગામી • વિતંડાવાદી,ઘમંડી • पोताने सर्वज्ञ समळना श</p>
+<p>આ રાશિના કેટલાક મહત્ત્વનાં લક્ષણો</p>
+<p>ધીર,સમન્વયી,સંદર,આકર્ષક મીઠો અવાજ, સરસ સ્મિત સ્રેખ શરીર, તંદુરસ્ત મન, સંઝવાળા અને ડાહવા એકાગ્ર ચિત્તવાળા, તેથી ઊંડા અભ્યાસ્ કલા-સાહિત્યપ્રેમી,કામકલાનાનિષ્ણાત • ઇન્દ્રિયોનો આનંદલેનારા, રંગીન તબીઅતના કાંઇપણ સ્વચ્છ, સુંદરતા પ્રેમી</p>
+<p>ન્યાયી,તર્કનિષ્ઠ,બૌદ્ધિક</p>
+<p>પ્રેમમયજીવનમાંમાનનારા</p>
+<p>મૈત્રી અને પ્રેમ વચ્ચે ગુંચવાનારા</p>
+<p>અતિ ખર્ચાળ કે ઉડાઉ વસ્તુલક્ષી અને સત્યનિષ્ઠનિર્ણયો • જૂથમાં સફળ - એકલા કાર્યમાં અઘરું પડે</p>
+<p>સતત પ્રત્યાયનની ઝંખના કરનાર</p>
+<p>પ્રાકૃતિક રીતે ન્યાયનિષ્ઠ અભિગમ</p>
+<p>સમાનતા અને સમ્યકતાના આગ્રહી સુસંવાદિતસર્જનશીલ,</p>
+<p>સ્નેહાળ અને મુદ્</p>
+<p>સારાવિવેચકો</p>
+<p>તુલા (Libran)</p>
+<p>ર૩ સપ્ટેબ્ર - ૨૨ ઓકટોબર</p>
+<p>ચીન</p>
+<p>જિમી કાર્ટર</p>
+<p>એક - સ્કોટ ક્ટિજિરાલ્ડ</p>
+<p>આર્થરમિલર</p>
+<p>યુજીનઓનિલ</p>
+<p>તિબેટ</p>
+<p>વિએના</p>
+<p>ઓસ્કરવાઇલ્ડ</p>
+<p>• કન્ફ્યુશીઅસ</p>
+<p>પં.સુંદરલાલ</p>
+<p>• ફ્રાન્સિસપાલ્ગ્રેવ</p>
+<p>• એનીબિસેન્ટ</p>
+<p>• એસ.ડી.બર્મન</p>
+<p>• મહાત્માગાંધી</p>
+<p>• દેની દિદેરો</p>
+<p>• લાલ બહાદૂર શાસ્ત્રી</p>
+<p>• થોરહાઈરડાલ</p>
+<p>• કિશોરલાલ્મશરૂવાળા</p>
+<p>• જોસેફમેકવાન</p>
+<p>• મિલ્ખાસિંહ</p>
+<p>• એક.નાનસેન</p>
+<p>• જયપ્રકાશનારાયણ</p>
+<p>• સુરેશદલાલ</p>
+<p>• વર્જિલ</p>
+<p>• જે. કે. ગાલબ્રેથ</p>
+<p>• મનુભાઈપંચોળી</p>
+<p>ગોવર્ઘનત્રિપાઠી</p>
+<p>વેબસ્ટર</p>
+<p>જ્યોતીન્દ્રદવે</p>
+<p>પ્રહ્લાદપારેખ</p>
+<p>ાા વુશ્ચિક ા અ : સત્વ :- ન્યાયી,સંકલ્પવાન,પરોપકારી • સમતોલવૃત્તિવાળાનિર્ભય અન્યમાટેઘસાનારા બ : ૨૪સ વસ્તુલક્ષી મન, ખૂબ જ ઉદ્યમી • પૈસાકમાવવામાં હોંશિયાર • સ્ત્રી - આસક્ત, વિલાસી, આસક્ત • આધિપત્ય અને માલિકી ભાવવાળા • સત્તાભિલાખી,નિગ્રહી,શંકાશીલ<sup id="fnref:p126-1"><a class="footnote-ref" href="#fn:p126-1">12</a></sup> દ્રાચારી,મિતભાષી,કુતઘ્ની, 🕐 ઘમંડી, કોધીત ઘૂર્ત, કપટી • દગાખોરનેબદલાનીભાવનાવાળા</p>
+<p>વૃશ્વિકનો શબ્દ-વિસ્તાર આવેગશીલ,આક્રમક,ડંખીલા,ક્રૂર અજાણ્યાની જેમ કરનારા, સંયમિત</p>
+<p>આરપાર જોઈ શકે તેવી આંખો (વેધક)</p>
+<p>અતિ ઉર્જાવાન, અતિ અહંકાર</p>
+<p>મજબૂત,ભાવહીન ચહેરો,મજબૂત સંકલ્પ</p>
+<p>ભાગ્યે જ હસનારા, અતિ મલ્યવાન હાસ્ય</p>
+<p>પ્રત્યાધાત ન આપનારા</p>
+<p>રમતો કે દાવ પેચ કરી શકનારા તીક્ષ્ણસત્યઉચ્ચારનારા,તીવ્રતાવાળા</p>
+<p>અતિ વજ્ઞદાર - ભયંકર દુશ્મનો હિંમતવાનનિર્ભય ભેટ - ઇજા, પ્રેમ - તિરસ્કાર બન્ને યાદ રાખનાર</p>
+<p>કાં પાપી - કાં સંત, જીવન - મૃત્યુનો ભેદ જાણનાર</p>
+<p>અજેય,વિજેતા,મનોબળનો માણસ</p>
+<p>અદેશ્ય અને અનિર્ણિત એવા</p>
+<p>આવેગ - તર્ક, બુદ્ધ - સંવેદનાનું મિશ્રણ</p>
+<p>અતિના શોખીન - બધા જ ક્ષેત્રોમાં</p>
+<p>સ્વમાનના અતિ આગ્રહી - કોઇ પણ કિંમતે જાહોજલાલી, વૈભવ, જાતિય આનંદનું વલગ્ર ા કબ્દી ઇન્દ્રિયની લમતા</p>
+<p>તીવતા - આવેગ વધુ, તેથી તટસ્થ ન ગહે • ધૈર્યવાન, પ્રચંડ ઉર્જાનો ભંડાર • રહસ્યવાદમાં રસલેનાર • હેતુ કે ઇરાદાને ગુપ્ત રાખનાર • લાગણીવેડાનેધેક્કારનારા<sup id="fnref:p128-1"><a class="footnote-ref" href="#fn:p128-1">13</a></sup><sup id="fnref:p128-2"><a class="footnote-ref" href="#fn:p128-2">14</a></sup><sup id="fnref:p128-3"><a class="footnote-ref" href="#fn:p128-3">15</a></sup><sup id="fnref:p128-4"><a class="footnote-ref" href="#fn:p128-4">16</a></sup><sup id="fnref:p128-5"><a class="footnote-ref" href="#fn:p128-5">17</a></sup><sup id="fnref:p128-6"><a class="footnote-ref" href="#fn:p128-6">18</a></sup><sup id="fnref:p128-7"><a class="footnote-ref" href="#fn:p128-7">19</a></sup><sup id="fnref:p128-8"><a class="footnote-ref" href="#fn:p128-8">20</a></sup><sup id="fnref:p128-9"><a class="footnote-ref" href="#fn:p128-9">21</a></sup><sup id="fnref:p128-10"><a class="footnote-ref" href="#fn:p128-10">22</a></sup><sup id="fnref:p128-11"><a class="footnote-ref" href="#fn:p128-11">23</a></sup><sup id="fnref:p128-12"><a class="footnote-ref" href="#fn:p128-12">24</a></sup><sup id="fnref:p128-13"><a class="footnote-ref" href="#fn:p128-13">25</a></sup><sup id="fnref:p128-14"><a class="footnote-ref" href="#fn:p128-14">26</a></sup><sup id="fnref:p128-15"><a class="footnote-ref" href="#fn:p128-15">27</a></sup><sup id="fnref:p128-16"><a class="footnote-ref" href="#fn:p128-16">28</a></sup><sup id="fnref:p128-17"><a class="footnote-ref" href="#fn:p128-17">29</a></sup><sup id="fnref:p128-18"><a class="footnote-ref" href="#fn:p128-18">30</a></sup><sup id="fnref:p128-19"><a class="footnote-ref" href="#fn:p128-19">31</a></sup><sup id="fnref:p128-20"><a class="footnote-ref" href="#fn:p128-20">32</a></sup></p>
+<p>વીલદ્યુરાન્ત</p>
+<p>કાઘરવાલેસ</p>
+<p>આલ્બેરકામ્યુ.</p>
+<p>સી. વી. રામન</p>
+<p>દોસ્તોવસ્કી</p>
+<p>મહમ્મદઇકબાલ</p>
+<p>અબુલ કલામ આઝાદ</p>
+<p>શ્રીમદરાજચન્દ્ર</p>
+<p>સૂન - યાત - સેન</p>
+<p>भुकरन्दृ हुवे</p>
+<p>11 Elot 11 અ : સત્વ :- વિશાળ મન અને હૃદયવાળા ધર્મ - સત્વની ખોજવાળા, જ્ઞાની ન્યાયપ્રિય,નિસ્વાર્થી,સદૃગુણી વિશ્વબંધુત્વનીમાવનાવાળા બ : ૨૪સ :- મહત્વાકાંક્ષી,ભાષાપ્રભુત્વ • ન્યાયપારંગતવિદ્વાન • જ્ઞાનનોઅહંકાર ક : તમસુ :- મિથ્યાભિમાની</p>
+<p>પશુવૃત્તિ તેમના અંગે અન્ય વર્ણનો :-</p>
+<p>પ્રામાણિક</p>
+<p>સરસ હાસ્ય ધરાવનારા</p>
+<p>અસ્થિ • પડકારનાશોખીન ખરાબઈરાદાનોઅભાવ</p>
+<p>બહિર્મુખી;વાતોડીઆ,આગળપડના લુચ્ચાઈ,છેતરપિંડી,દંભનો અભાવ ખુલ્લું મન, હાસ્ય અને હેત</p>
+<p>થોડાકઅધીરા-ઉતાવળા,ઉદ્વેગી સાહસ અને જોખમના શોખીન, જુગારી • નિરૂપદ્રવી, આનંદીઅનેસમુહાચારી • સ્થાપિત હક્કો અને સત્તા સામે બળવાખોર વાણી - વર્તન પહેલા પાછળથી વિચારનારા જાહેરજીવનમાંવધુદેખાનારા • મુસાફરીના શોખીન, અતિ તરંગી • ખાવા - પીવાના અતિ શોખીન • ઠંડી અને તર્કબદ્ધ દલીલો કરનારા સ્મૃતિ - શક્તિ સારી, કલ્પના શક્તિ સારી • જીવનને સર્કસમાનનારા આતુર ઉત્સાહી અને આદર્શવાદી • ગાંડા લાગે તેવા અને તેટલા આશાવાદી ક્યારેક અવિચારી અને અસભ્ય લાગે<sup id="fnref:p130-1"><a class="footnote-ref" href="#fn:p130-1">33</a></sup><sup id="fnref:p130-2"><a class="footnote-ref" href="#fn:p130-2">34</a></sup> (१) अने निराशानो सहंतर अलाव વિશ્વાસુ,પ્રામાણિક,પ્રેમાળ • રમતીઆળમિજાજના સ્વાતંત્ર્યનાચાહક ધર્મમાં ઊંડો અને ગંભીર રસ હંમેશાં કોઇ હેત્ કે કારણ માટે લડનારા અતિ વિસ્તૃત પ્રકારનું મિત્ર - વર્તુળ નસીબદારમહત્ત્વાકાંક્ષી</p>
+<p>મૌલિક સર્જક અને વિચારક प्रवास अने परिवर्तनना शो भीन પાણી - પ્રેમ ઘણો</p>
+<p>રીતભાતનોઅભાવ માયાળુમહત્ત્વાકાંક્ષી • પ્રાણી-પ્રવાસપ્રેમ • परिवर्तननाशोणीन</p>
+<p>સ્વાતંત્ર્યપ્રેમી,સ્વાર્થને ક્રૂરતા ધિક્કારનારા</p>
+<p>પ્રત્યાઘાતી</p>
+<p>આ સમય દરમ્યાન અવતરેલી પ્રતિભાઓ:</p>
+<p>ધન (sagittariaus)</p>
+<p>૨૨ નવેંબર - ૨૨ ડિસેંબર</p>
+<p>• લોત્રા</p>
+<p>• ઓસ્ટ્રેલીઆ</p>
+<p>• માર્ક પ્રેન</p>
+<p>• અલાબામા</p>
+<p>• સિઓનિદયેઝનેવ</p>
+<p>• બીજવિશ્વયુદ</p>
+<p>· [Galan</p>
+<p>કાલેલકર</p>
+<p>• નંદલાલબાઝ</p>
+<p>• વિલીઓમબલેક</p>
+<p>The second state of the second second and had a second second second second second second second second second</p>
+<p>સલધિલ વિન્સટનચર્ચીલ ચીલી</p>
+<p>• ક્રિસ્ટીનારોઝેટી કર્ક ડગ્લાસ</p>
+<p>• સિઆમ<sup id="fnref:p132-1"><a class="footnote-ref" href="#fn:p132-1">35</a></sup><sup id="fnref:p132-2"><a class="footnote-ref" href="#fn:p132-2">36</a></sup><sup id="fnref:p132-3"><a class="footnote-ref" href="#fn:p132-3">37</a></sup><sup id="fnref:p132-4"><a class="footnote-ref" href="#fn:p132-4">38</a></sup><sup id="fnref:p132-5"><a class="footnote-ref" href="#fn:p132-5">39</a></sup><sup id="fnref:p132-6"><a class="footnote-ref" href="#fn:p132-6">40</a></sup><sup id="fnref:p132-7"><a class="footnote-ref" href="#fn:p132-7">41</a></sup><sup id="fnref:p132-8"><a class="footnote-ref" href="#fn:p132-8">42</a></sup><sup id="fnref:p132-9"><a class="footnote-ref" href="#fn:p132-9">43</a></sup><sup id="fnref:p132-10"><a class="footnote-ref" href="#fn:p132-10">44</a></sup><sup id="fnref:p132-11"><a class="footnote-ref" href="#fn:p132-11">45</a></sup><sup id="fnref:p132-12"><a class="footnote-ref" href="#fn:p132-12">46</a></sup><sup id="fnref:p132-13"><a class="footnote-ref" href="#fn:p132-13">47</a></sup><sup id="fnref:p132-14"><a class="footnote-ref" href="#fn:p132-14">48</a></sup></p>
+<p>ખાઉધરા,આસક્તિ,વિલાસી</p>
+<p>અભાવાત્મકદંભી</p>
+<p>અતિ અહંકારી, લોભી, સ્વાર્થી</p>
+<p>દુષ્ટ,વ્યસની પરસ્ત્રી અભિલાખી</p>
+<p>અતિ ઘમંડી ને અતિ સ્વાર્થી</p>
+<p>મિથ્યાભિમાની</p>
+<p>તેમને અંગે અન્ય વર્શનો</p>
+<p>મકરની શબ્દ રૂપરેખા :- • ઉદાસી, નિરાશા, ગંભીરતા છવાયેલી રહે ेस्व, ने नक्षरनारो वर्ग કરોળીઆ જેવા ઉદ્યમી અને ધૈર્યવાન • અપમાનો,દબાણો,નિરાશા પચાવનારા</p>
+<p>પોતાના નિંધીરિત રસ્તેથી ઈંચ પણ ન હટનારા</p>
+<p>परंपरा शाળवनारा - सत्ताने सन्भाननारा ક્યારેક ઠંડા, સ્વાર્થી, હતાશાવાદી</p>
+<p>પ્ર્વજોની મૂર્તિ બનાવીને પૂજનારા</p>
+<p>કરજ અને જવાબદારી નિભાવનારા</p>
+<p>સત્તા, સમૃદ્ધિ, પ્રતિષ્ઠા માટે સંબંધ બાંધનારા</p>
+<p>સલામતી માટે ઘણું બધું વિચિત્ર કરનારા</p>
+<p>અદ્ભુતસહનશક્તિ,જાતેવિકસનારા</p>
+<p>શરમાળ,મજબૂત,ઓછુંબોલનારા</p>
+<p>સ્વપ્નોમાં અતિ રંગીન સ્વભાવના</p>
+<p>જીવનની પાછલી અવસ્થામાં વિકસનારા</p>
+<p>આદર્શ તરીકે પરંપરા અને વંશવેલો નજરમાં રાખે, ઇતિહાસને પૂજનારા</p>
+<p>ભવિષ્યની ખૂબચિંતા કરનારા</p>
+<p>આત્મવિશ્વાસનોઅભાવ • કરકસરીઆઅભ્યાસુ • લાંબુઆયુષ્યભોગવનાર • સંવેદનશીલ</p>
+<p>મકર (Capricon)</p>
+<p>ર૩ ડિસેંબર - ૨૦ જાન્યુઆરી</p>
+<p>માઓત્સેતુંગ</p>
+<p>અલાસ્કા</p>
+<p>• નારાયણદેસાઇ</p>
+<p>• અફઘાનીસ્તાન</p>
+<p>• ઇશુખ્રિસ્ત</p>
+<p>• નોસ્ત્રાદામસ</p>
+<p>• ઇઝાકએસીમોવ</p>
+<p>• રીચાર્ડનિકસન</p>
+<p>• મહમદઅલી</p>
+<p>• ન્યુટન</p>
+<p>• બેન્જામીનફેન્કલીન</p>
+<p>• એરીસ્ટોટલ</p>
+<p>• કેરી ગ્રાન્ટ</p>
+<p>• લુઇપાશ્ચર</p>
+<p>• હાવર્ડહયુજીસ</p>
+<p>• એલ્વીસપ્રેસલી</p>
+<p>• એડગર એલન પો</p>
+<p>• આયોવા</p>
+<p>• મેકસીકો - ન્યુમેકસીકો</p>
+<p>• કાર્લસાન્ડબર્ગ</p>
+<p>• જોન ઓક આર્ક</p>
+<p>• જોસેક્સ્ટાલિન</p>
+<p>• રૂડયાર્ડકિપલીંગ</p>
+<p>• આલ્બર્ટસ્વાઇત્ઝર<sup id="fnref:p134-1"><a class="footnote-ref" href="#fn:p134-1">49</a></sup><sup id="fnref:p134-2"><a class="footnote-ref" href="#fn:p134-2">50</a></sup><sup id="fnref:p134-3"><a class="footnote-ref" href="#fn:p134-3">51</a></sup><sup id="fnref:p134-4"><a class="footnote-ref" href="#fn:p134-4">52</a></sup><sup id="fnref:p134-5"><a class="footnote-ref" href="#fn:p134-5">53</a></sup><sup id="fnref:p134-6"><a class="footnote-ref" href="#fn:p134-6">54</a></sup><sup id="fnref:p134-7"><a class="footnote-ref" href="#fn:p134-7">55</a></sup> જ્ઞાની,મિતભાષી બ : રજસ :- શોઘખોળનીવૃત્તિ, કાયદો અને તત્વજ્ઞાનનો અભ્યાસ સમાયોજનની દેષ્ટિ,શોધખોળ,કુતૂહલ દુનિયાથી અજાણ, પોતાના કાર્યમાં ખોવાયેલા ક : તમસ :- ક્યારેકવાણીમાં તીખાપશું નિષ્ક્રિયતા,જડતા,પ્રમાદ કુંભનો વ્યક્તિત્વવિસ્તારઃ- स्वर्ण्नो अने वास्तवनो समन्वय स्वलावे शांत अने लखा • વિચિત્ર વર્તનારા, પ્રસંગે અપ્રસ્તુત લાગે મેઘઘનુષ્યશોધવાનીકળનારા કપડાનો પણ વિરોધ દર્શાવવામાં ઉપયોગ કરનારા, પરંપરા વિરોધી મૈત્રીને કેન્દ્રમાં રાખનારા, માનવ પ્રેમી જ્ઞાન ઝંખના તીવ્ર, કાયમ વસ્તુલક્ષી અને તટસ્થ આંખોમાંઅજાણ્યાપણુંદેખાય સ્વાતંત્ર્ય પ્રેમી, જન્મજાત બળવાખોર ક્યારેક ઉદાસ એકલતામાં ઉતરી જનાર સંબંધો, સ્થિતિઓનું પૃથ્થકરણ કરનારા • સીધાસવાલો પૂછનારા • અંગત મિત્રો ઓછા જેમના અંગે ગેરસમજો ખૂબ જ હોય તેવા આગોતરં વિચારી શકનારી પ્રતિભા વ્યવહારુપણું અને તરંગીપણું બન્ને સાથે અન્યને સ્વસ્થતા અને સમજ આપનારા • तेमना એ शंतमां ખલेલ न पाउवी • સમાનતા, ભાઈચારો, જીવો અને જીવવા દો, સત્ય શોધો, બધા માટે પ્રેમમાં માનન • હિંસક પરિવર્તનમાં માનનારા, પણ હિંસા અન્ય પર છોડી દેનારા • अन्यने आश्चयो हर्ध शर्द तेवा પૃથ્થકરણ સિવાય ભરોસો ન કરનારા અતીન્દ્રિય અનુભવોની શક્યતા અને ક્ષમતા ધરાવનારા, રહસ્યવાદી વલગ્ર • અત્યંતસંવેદનશીલ • ભૂલકણા અજ્ઞાતમાં ઝંપલાવીને રહસ્યો યોજનારા रહस्यमय स्पंदनो जीवनार अने मोक्वनार • એક્ષગ્રચિત્ત • દંભ, જૂઠ, છેતરપિંડી, ઉછીનાની વૃત્તિ વગેરેને ધિક્કારનારા • सत्ताने परंपरानो विरोध करनारा • સંકુલ હેતુઓ અને પ્રત્યાઘાતો તેની માટે દરેક વિશિષ્ટ છે. • વિવાદો, પરિવર્તનો અને અસામાન્ય ઘટનાઓ ભરેલું જીવન જીવનારા • નિરીક્ષણ, પરીક્ષણ અને વિશ્લેષણમાં જીવનારા • તેમના ચહેરા પર દેખાતી શાંતિ, મુગજળ સમાન છે. • તેઓ પોતાને એક વિશાળ આદર્શનો અંશ ગણે છે. • असामान्य रीते प्रत्यायन કरनारा • પ્રથમ પ્રેમ ક્યારેય ન ભૂલી શકનારા • તેમની નજરની બહાર એટલે મનની બહાર • કપડામાંપરંપરાઅનુસરનારા • જનકલ્યાણવાદીહેતુવાદી</p>
+<p>આ સમયદરમ્યાન અવતરેલી પ્રતિભાઓ 21 જાન્યુઆરી - 19 ફેબ્રુઆરી</p>
+<p>ચાર્લ્સલિન્ડબર્ગ એરીઝોના</p>
+<p>નવાંગગોમ્બ્ બર્ટરેનોલ્ડઝ</p>
+<p>હેવલોકએલીસ • મોત્ઝાર્ટ</p>
+<p>મેકાર્થર ફ્રાન્સીસબેકન<sup id="fnref:p137-1"><a class="footnote-ref" href="#fn:p137-1">56</a></sup><sup id="fnref:p137-2"><a class="footnote-ref" href="#fn:p137-2">57</a></sup><sup id="fnref:p137-3"><a class="footnote-ref" href="#fn:p137-3">58</a></sup><sup id="fnref:p137-4"><a class="footnote-ref" href="#fn:p137-4">59</a></sup><sup id="fnref:p137-5"><a class="footnote-ref" href="#fn:p137-5">60</a></sup><sup id="fnref:p137-6"><a class="footnote-ref" href="#fn:p137-6">61</a></sup><sup id="fnref:p137-7"><a class="footnote-ref" href="#fn:p137-7">62</a></sup><sup id="fnref:p137-8"><a class="footnote-ref" href="#fn:p137-8">63</a></sup><sup id="fnref:p137-9"><a class="footnote-ref" href="#fn:p137-9">64</a></sup><sup id="fnref:p137-10"><a class="footnote-ref" href="#fn:p137-10">65</a></sup><sup id="fnref:p137-11"><a class="footnote-ref" href="#fn:p137-11">66</a></sup><sup id="fnref:p137-12"><a class="footnote-ref" href="#fn:p137-12">67</a></sup> સાત્વિક, દયાળુ, ઉદાર, બુદ્ધિમાન • સહિષ્ણ બ : રજસ :- વાકઃછટાદિસ્વભાવ • વિશ્વાસપાત્ર, અન્ય માટે સહન કરનારા • ન્યાયપ્રિય,કલાનોજીવ અતિસંવેદનશીલ કે : તમસ • અસ્થિર, ઉદ્વેગ, ચંચળ • આવેગશીલ</p>
+<p>મીનનું શબ્દચિત્ર :- • દુન્યવી મહત્ત્વાકાંક્ષા સાવ ઓછી • લોભ - મોહનો અભાવ • આવતીકાલનીચિંતાનોઅભાવ • ગઇકાલનું અંતઃસ્ક્રિત જ્ઞાન, આજ પ્રત્યે સહિષ્ણ્ • સુંદરરીતભાત • સંઘર્ષ ન ગમે સ્વપ્નનીસ્વતંત્રતામાગનારા • હિંસક આઘાત - પ્રત્યાઘાતનો અભાવ</p>
+<p>શારીરિક અને માનસિક સ્થિતિ સ્થાપકતા</p>
+<p>પ્રવાહિત જીવન, જીવનને રંગમંચ ગણનારા</p>
+<p>સ્મૃતિશક્તિસરસ</p>
+<p>મૃત્યુ અને અમરત્વને કેન્દ્રમાં રાખનારા</p>
+<p>બધાને મદદ કરનારા •ં માનવ મન અને અનુભવની ઊંડી સમજ</p>
+<p>તે વિચારે છે તે કરતા વધારે બહાદૂર છે. અંગતભવિષ્ય સંતોષકારકરહે સરસસર્જક,રંગીનકલાકાર પૂર્વગ્રહોથીદૂર રહસ્યમયસિદ્ધાંતોનીસમજ આજ્ઞા અનુસરનારા, સૂચન સ્વીકારી લે તેવા અનંતમિજાજધરાવનારા,થોડાખર્ચાળ निर्ભય • લુચ્ચાઇનોસદંતરઅભાવ • तेनी क्षतिओ ओणजे छे અનન્યસારસંભાળરાખનારા •ં કમનસીબોમાટેકરુણારાખનારા સોનાનું હૃદયધરાવનારા.</p>
+<p>મીન (Pisces)<sup id="fnref:p139-1"><a class="footnote-ref" href="#fn:p139-1">68</a></sup><sup id="fnref:p139-2"><a class="footnote-ref" href="#fn:p139-2">69</a></sup><sup id="fnref:p139-3"><a class="footnote-ref" href="#fn:p139-3">70</a></sup><sup id="fnref:p139-4"><a class="footnote-ref" href="#fn:p139-4">71</a></sup><sup id="fnref:p139-5"><a class="footnote-ref" href="#fn:p139-5">72</a></sup><sup id="fnref:p139-6"><a class="footnote-ref" href="#fn:p139-6">73</a></sup><sup id="fnref:p139-7"><a class="footnote-ref" href="#fn:p139-7">74</a></sup><sup id="fnref:p139-8"><a class="footnote-ref" href="#fn:p139-8">75</a></sup><sup id="fnref:p139-9"><a class="footnote-ref" href="#fn:p139-9">76</a></sup><sup id="fnref:p139-10"><a class="footnote-ref" href="#fn:p139-10">77</a></sup><sup id="fnref:p139-11"><a class="footnote-ref" href="#fn:p139-11">78</a></sup><sup id="fnref:p139-12"><a class="footnote-ref" href="#fn:p139-12">79</a></sup><sup id="fnref:p139-13"><a class="footnote-ref" href="#fn:p139-13">80</a></sup><sup id="fnref:p139-14"><a class="footnote-ref" href="#fn:p139-14">81</a></sup><sup id="fnref:p139-15"><a class="footnote-ref" href="#fn:p139-15">82</a></sup></p>
+<p>(અ) Cardinal -(leaders) Aries, Cancer, Libra, Capricorn</p>
+<p>(4) Fixed (organizers) Taurus, Leo, Scorpio, Aquarius</p>
+<p>(5) Mutable (Communicators) Gemini, virgo, pisces sagittarius</p>
+<p>(અ) Positive or Masculine so all are aggressive, dynamic idealists.</p>
+<p>Aries, Gemini, Leo, Libra, Sagittarius, Aquarius</p>
+<p>(4) negative or Feminine so all are secretive, reflective stractegists.</p>
+<p>Taurers, Cancer, Virgo, Scorpio, Capricorn pisces</p>
+<p>(અ) Fire (inspirational) Aries, Leo, Sagittarius</p>
+<p>(બ) Air (mental) Libra, Aquarius, Gemini</p>
+<p>(5) Earth (material) Capricorn, taurus, virgo</p>
+<p>(5) Water (Sensitive) Cancer, Scorpio, Pisces</p>
+<p>ઉપરોક્તત્રહોયવર્ગી કરણોના પ્રકારોના શીર્ષકોનો ઉપયોગ કરીએતો અર્થઘટન વધુ સ્પષ્ટ અને સરળ બને. દા.ત. Taurus એટલે Fixed organizer, negative, secretive, reflective strategist of the earth. આ શીર્ષકો દારા આપણને અસંખ્ય દેષ્ટિબિંદુઓ મળે છે. આ અંગે જ્યારે બે વ્યક્તિઓ વચ્ચેના આંતરસંબંધોની વાત આવે ત્યારે આ તત્ત્વોનું મનોવિજ્ઞાન ખૂબ મદદરૂપ થાય છે. જેના દ્વારા ભવિષ્યકથન શક્ય બને છે. આ તાત્ત્વિક સમજ સહેલી રીતે સમજી લઇએ. અગાઉ પ્રથમ પ્રકરણમાં તત્ત્વોની ઉડી ખોજ કરેલી છે, તે મદદરૂપ થશે.</p>
+<p>(अ) अग्नितत्तवः-</p>
+<p>અગ્નિ - અગ્નિ અને અગ્નિ - વાયુ આસાનીથી ભળી જાય છે અને અંધકાર</p>
+<p>ંદૂર કરી બઘું અતિ પ્રકાશમય કરે છે પણ અગ્નિ સાથે જલ અને પૃથ્વીનું સમાયોજનશક્યનથી. (भ) वायु तत्तव :-</p>
+<p>વાય - વાય અને વાય - અગ્નિ આસાનીથી સમાયોજીત થાય છે, પણ પૃથ્વી</p>
+<p>અને જલ તત્વ સંયોજીત થતા નથી. વાયુને તો મર્યાદાઓ નથી, પણ બસે પૂર્શ</p>
+<p>સ્વતંત્રતા જ છે. જો તે ચક્રવાત ન બની જાય તો.</p>
+<p>(५) पृथ्वी तत्त्व :-</p>
+<p>પૃથ્વી - પૃથ્વી અને પૃથ્વી - જલ આસાનીથી હળેમળે છે પણ તેવી જ</p>
+<p>સહજતાથી તે વાય અને અગ્નિ સાથે મળતું નથી. પૃથ્વી - જલ જીવન સર્જે છે.</p>
+<p>પૃથ્વી - પૃથ્વી શ્રદ્ધાની નક્કર ઇમારતો સર્જે છે. પૃથ્વી ક્યારેક ધરતીકર્પો</p>
+<p>સર્જે છે.</p>
+<p>(3) ४ सतत्त्व :-</p>
+<p>જલ - જલ અને જલ - પૃથ્વી એ સરસ મૈત્રી છે. પગ્ન વાયુ અને અગ્નિ સાથે</p>
+<p>તે ખાસ મજામાં નથી. કયારેક વાયુઓ જલ પર લહેરખીઓ તો કયારેક વમળો</p>
+<p>સર્જ છે. જલમાં જીવન અને પ્રવાહિતા બને છે અને તેમાં પૃથ્વીનો આધાર છે.</p>
+<p>ते सिवाय • વાયુ-અગ્નિમાં જો પ્રમાણ જળવાય તો બન્ને બરાબર અને તીવ્રતા કે પ્રમાણ વધે તો</p>
+<p>બાળે દઝાડે, વિનાશ કરે. • પૃથ્વી - અગ્નિમાં અગ્નિનો મજબૂત આધાર પૃથ્વી બને, તેથી અગ્નિ પ્રજવળે અને</p>
+<p>પ્રસરં • જલ અને અગ્નિમાં બન્ને એકબીજાને ભય અથવા સમજને કારણે આદર આપે છે.</p>
+<p>કારણકે બન્ને જાણે છે કે બન્ને એકબીજાનો સર્વનાશ લાવી શકે તેમ છે. • પૃથ્વી - વાયમાં બન્ને લગભગ અનાસક્ત છે. વાયુ નિજાનંદી છે. સ્વતંત્ર છે. ક્યારેક</p>
+<p>વૃક્ષો - છોડવાઓને નચાવી કે ઘ્રુજાવી જાય છે. કયારેક વાયુનો ઓટલો પૃથ્વી બને છે.</p>
+<p>અલબતબિનશરતી પ્રેમછે. • પૃથ્વી - જલ સંયોજન વસંત અને જીવન સરજે છે. બન્ને પરસ્પર આધારિત છે. બન્ને</p>
+<p>એકબીજા થકી ધબકે છે. અને ચૈતન્યમય બને છે. પૃથ્વી માટે જલ એ ગતિ અને જીવન</p>
+<p>છે જ્યારે જલ માટે પૃથ્વી એ દિશા અને આધાર છે. વાયુ અને જલ એ આકાશી ઘટના છે. કારણકે વાયુ જલને સ્પર્શે છે, ઘ્રુજાવે છે,</p>
+<p>ચલાવે છે જ્યારે જલ વાયુને સ્પર્શે, ભેદે, ચીરે અને વિભાજીત કરે છે. Sign of :-</p>
+<p>Craftsmancritic</p>
+<p>The kingpresident inventor Warrior oroducer prophetteacher Builder The artist metal</p>
+<p>QuickSilver cooper</p>
+<p>QuickSilver</p>
+<p>Silver lron</p>
+<p>Gold</p>
+<p>Patience Hope Peace Keynote</p>
+<p>Purity glory yol Moss-agate</p>
+<p>Pink-JasperHyacinth</p>
+<p>Mossaga-teemerald</p>
+<p>Aquamarine Amethy-st andDimond</p>
+<p>RubyDimond emerald</p>
+<p>Beryl નંગો રાશિઓની સમજણ - ૩</p>
+<p>Sympathy Stability</p>
+<p>Variety આધાર service action</p>
+<p>Faith 3015 comprehe-nsion</p>
+<p>Discrimin-ation Steadfast-</p>
+<p>Imagina-tion માનસિક sorrow Enter-prize લક્ષણ ness</p>
+<p>Joy</p>
+<p>Radiation</p>
+<p>Crystall-ization contraction</p>
+<p>Expansion</p>
+<p>Flexibility શારીરિક Impetus Inertia લક્ષણ Signs</p>
+<p>TheTwins The Ram</p>
+<p>Thevirgin લક્ષણ Thebull</p>
+<p>Thecrab</p>
+<p>Thelion</p>
+<p>રર જુન થી</p>
+<p>ર૩જુલાઇ રવ માર્ચ થી</p>
+<p>રઉઓગષ્ટ</p>
+<p>અાગજ ૨૦ એપ્રીલ થી ર૧ મે</p>
+<p>રર મે થી ર૧એપ્રીલ</p>
+<p>રવ જુન</p>
+<p>ર૪ જુલાઇ</p>
+<p>ર૩સપ્ટે. સમય વૃષભ</p>
+<p>મિથુન રાશિ</p>
+<p>કુન્યા मुष</p>
+<p>ગુસં</p>
+<p>يېس د مريسهمريد د</p>
+<p>Truth-seeker ambassador</p>
+<p>Poetinterpreter Governorinspector Statesman counsellor Sign of :- Manager scientist</p>
+<p>Sage</p>
+<p>Priest The</p>
+<p>Alumi-nium</p>
+<p>Alumi-nium Cooper metal</p>
+<p>Lead steel Beauty wisdom Justice</p>
+<p>Revere- Keynote</p>
+<p>Truth</p>
+<p>Love nce onyxMoon Stone Topaz-Malachitę</p>
+<p>Chrysoliteand</p>
+<p>Moon-stone</p>
+<p>Carbuncle turquoise Diomond</p>
+<p>Sapphire white opal નંગો opal harmony investig-ation</p>
+<p>Law and</p>
+<p>Liberty excelsior આધાર power 3015 unity માનસિક</p>
+<p>Creativethought</p>
+<p>Concentrabalance determinrelaxation</p>
+<p>Curiosity લક્ષણ tion - insight ation</p>
+<p>Absorption શારીરિક Combus- Equilib-</p>
+<p>Rotation</p>
+<p>Vibration લક્ષણ</p>
+<p>Solution rium tion</p>
+<p>The water- Signs balance</p>
+<p>Scorpion લક્ષણ archer The The</p>
+<p>The bearer</p>
+<p>The goat</p>
+<p>TheFish ર૪ સપ્ટે. થી ર૩ઓકટો. થી રર નવે. ર૪ઓકટો.</p>
+<p>ર૩ નવે. થી</p>
+<p>૨૦%ા-પુ.</p>
+<p>ર૧ જાન્યુ.થી ૧૯ ફેબ્રુ.</p>
+<p>૨૦ કેબુ. થી૨૦ માર્ચ</p>
+<p>રર ડિસે. થી સમય</p>
+<p>૨૧ ડિસે. વૃશ્ચિક સાશિ ઉલા</p>
+<p>EHE</p>
+<p>મકર</p>
+<p>મીન</p>
+<p>ື ຫຼ</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0107.jpg" alt="Page 107 of the scan: a picture, a plate or a page with little text." loading="lazy" width="732" height="1172">
+<figcaption><strong>Scan page 107.</strong> Page 107 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0137.jpg" alt="Page 137 of the scan: a picture, a plate or a page with little text." loading="lazy" width="732" height="1172">
+<figcaption><strong>Scan page 137.</strong> Page 137 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0142.jpg" alt="Page 142 of the scan: a picture, a plate or a page with little text." loading="lazy" width="732" height="1172">
+<figcaption><strong>Scan page 142.</strong> Page 142 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0143.jpg" alt="Page 143 of the scan: a picture, a plate or a page with little text." loading="lazy" width="732" height="1172">
+<figcaption><strong>Scan page 143.</strong> Page 143 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 106–143 of the <a href="https://archive.org/details/in.ernet.dli.2015.541208">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p107-1">
+<p>[Skt.]</p>
+<p>Saggit-arius</p>
+<p>Cancer</p>
+<p>Scorpio</p>
+<p>Pisces</p>
+<p>Gemini</p>
+<p>Taurus</p>
+<p>Bick?</p>
+<p>Capri-</p>
+<p>Aries</p>
+<p>Virgo</p>
+<p>Libra</p>
+<p>Leo</p>
+<p>[Skt.]</p>
+<p>Aqi&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-1">
+<p>હેનરી કોન્ડા</p>
+<p>કાર્લમાકર્સ</p>
+<p>સિગ્મંડફ્રોઇડ</p>
+<p>રવીન્દ્રનાથટાગોર</p>
+<p>ગ્રીનલેન્ડ</p>
+<p>ગોપાલકૃષ્ણગોખલે</p>
+<p>ગ્રીસ</p>
+<p>પંકજમલ્લિક</p>
+<p>એડોલ્કહિટલર</p>
+<p>જે.કૃષ્ણમૂર્તિ</p>
+<p>ઇઝરાએલ</p>
+<p>ક્લોરેન્સનાઇટીંગેલ</p>
+<p>ઇરાક</p>
+<p>ર, વ, દેસાઇ&#160;<a class="footnote-backref" href="#fnref:p113-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-1">
+<p>જુન - ૨૨ જુલાઇ</p>
+<p>ઇન્ગમારબર્ગમેન</p>
+<p>ઓમકારનાથઠાકુર</p>
+<p>ગ્યોર્જઓરવેલ&#160;<a class="footnote-backref" href="#fnref:p118-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-2">
+<p>સોલ બેલો</p>
+<p>પર્લ એસ. બેક&#160;<a class="footnote-backref" href="#fnref:p118-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-3">
+<p>બંક્મિચન્દ&#160;<a class="footnote-backref" href="#fnref:p118-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-4">
+<p>હેલન કેલર&#160;<a class="footnote-backref" href="#fnref:p118-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-5">
+<p>જુલીઅસસીઝર&#160;<a class="footnote-backref" href="#fnref:p118-5" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-6">
+<p>અર્ને સ્ટહેમિંગ્વે</p>
+<p>ઝાં ઝાક રુસો</p>
+<p>હેરોલ્ડલાસ્ક્રી&#160;<a class="footnote-backref" href="#fnref:p118-6" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-7">
+<p>હોલેન્ડ</p>
+<p>હરિપ્રસાદ્યોરસીઆ&#160;<a class="footnote-backref" href="#fnref:p118-7" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-8">
+<p>હરમનહૈસ</p>
+<p>ન્યુયોર્કસીટી&#160;<a class="footnote-backref" href="#fnref:p118-8" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-9">
+<p>વિષ્સુપ્રસાદત્રિવેદી</p>
+<p>ગેરીબાલ્ડી</p>
+<p>જ્યોર્જ્ઝોરવેલ&#160;<a class="footnote-backref" href="#fnref:p118-9" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-1">
+<p>પરાક્રમી, નિડર, કાર્યશીલ અને મહેનતુ</p>
+<p>મૈત્રી વધારે 🖊 ક : તમસ્ :-</p>
+<p>હઠીલા,સખતગુસ્સાખોર&#160;<a class="footnote-backref" href="#fnref:p126-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-1">
+<p>ઇરાદાપૂર્વક કે ગણતરીપૂર્વક વર્તી શકે&#160;<a class="footnote-backref" href="#fnref:p128-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-2">
+<p>શરણાગતિને બદલે લડી મરનાર યૌદ્ધા&#160;<a class="footnote-backref" href="#fnref:p128-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-3">
+<p>છેલ્લું એક કાર્ડ હંમેશા બાકી રાખનારા</p>
+<p>વૃશ્ચિક (Scorpio)</p>
+<p>ર૩ - ઓક્ટોબર - ૨૧ નર્વેબર 🦾</p>
+<p>•ં જવાહરલાલનહેરૂં</p>
+<p>સેંટઓગસ્ટાઇન</p>
+<p>એન્ડ્રકાર્નેગી</p>
+<p>બ્રાઝીલ&#160;<a class="footnote-backref" href="#fnref:p128-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-4">
+<p>ગિંજુભાઈબધેકાં&#160;<a class="footnote-backref" href="#fnref:p128-4" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-5">
+<p>રીચાર્ડબર્ટન&#160;<a class="footnote-backref" href="#fnref:p128-5" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-6">
+<p>વી.શાંતારામ&#160;<a class="footnote-backref" href="#fnref:p128-6" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-7">
+<p>પ્રિન્સ ચાર્લ્સ&#160;<a class="footnote-backref" href="#fnref:p128-7" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-8">
+<p>મેરી કયુરી&#160;<a class="footnote-backref" href="#fnref:p128-8" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-9">
+<p>ઇન્દિરાગાંધી&#160;<a class="footnote-backref" href="#fnref:p128-9" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-10">
+<p>કાઉન્ટડ્રાકયુલા&#160;<a class="footnote-backref" href="#fnref:p128-10" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-11">
+<p>झंस्वा मेरी वोस्तेर&#160;<a class="footnote-backref" href="#fnref:p128-11" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-12">
+<p>ચાર્લ્સ દગોલ&#160;<a class="footnote-backref" href="#fnref:p128-12" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-13">
+<p>કેન્કેસ્ટેઇન&#160;<a class="footnote-backref" href="#fnref:p128-13" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-14">
+<p>ગોલ્ડીહાઉન&#160;<a class="footnote-backref" href="#fnref:p128-14" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-15">
+<p>રોકહડસન</p>
+<p>રોબર્ટ કેનેડી&#160;<a class="footnote-backref" href="#fnref:p128-15" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-16">
+<p>દિંગ કોંગ</p>
+<p>માર્ટીનલ્યુથર&#160;<a class="footnote-backref" href="#fnref:p128-16" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-17">
+<p>भेरीआंत्वानेत</p>
+<p>માર્ગારેટમિચલ&#160;<a class="footnote-backref" href="#fnref:p128-17" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-18">
+<p>नोर्वे</p>
+<p>ઉ. ડાકોટા&#160;<a class="footnote-backref" href="#fnref:p128-18" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-19">
+<p>ઓકલાહોમા</p>
+<p>પનામા&#160;<a class="footnote-backref" href="#fnref:p128-19" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-20">
+<p>પાલ્લોપિકાઓ</p>
+<p>થિઓડોર</p>
+<p>૩ઝવેલ્ટ</p>
+<p>કાર્લસેગન</p>
+<p>સોવીએતયુનીઅન</p>
+<p>ડાઈલાનથોમસ</p>
+<p>બ, ક, દાકોર&#160;<a class="footnote-backref" href="#fnref:p128-20" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-1">
+<p>સ્પષ્ટ વકતા, વાગે તેવું બોલનારા સંબંધોમાંગંભીરતાનોઅભાવ છીછરો એવો રંગીન સ્વભાવ પરિવાર પ્રત્યે નિરસ, સ્વતંત્ર મિજાજના&#160;<a class="footnote-backref" href="#fnref:p130-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-2">
+<p>થોડાખર્ચાળ જીવનની તકો ઉપાડી લેનારા હૃદય અને મનથી વિચારનારા ક્યારેક અતિશય ગુસ્સો કરનારા&#160;<a class="footnote-backref" href="#fnref:p130-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-1">
+<p>ક્રેડરીકમેક્સમ્યુલર</p>
+<p>બેન્જામીનડિઝરાએલી</p>
+<p>હોરેસ&#160;<a class="footnote-backref" href="#fnref:p132-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-2">
+<p>વોલ્ટડિઝની&#160;<a class="footnote-backref" href="#fnref:p132-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-3">
+<p>એ ડિકીન્સન</p>
+<p>કીનલેન્ડ&#160;<a class="footnote-backref" href="#fnref:p132-3" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-4">
+<p>એસોલ્ત્જેનિત્સીન</p>
+<p>જેન ફોન્ડા</p>
+<p>ધૂમકેત્</p>
+<p>હંગેરી</p>
+<p>મુલ્કરાજઆનંદ</p>
+<p>ઇન્ડીઆના&#160;<a class="footnote-backref" href="#fnref:p132-4" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-5">
+<p>શ્યામબેનેગલ&#160;<a class="footnote-backref" href="#fnref:p132-5" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-6">
+<p>ઇલીનોઇસ</p>
+<p>વિજયઅમૃતરાજ</p>
+<p>મોનાકો&#160;<a class="footnote-backref" href="#fnref:p132-6" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-7">
+<p>જેનઓસ્ટીન</p>
+<p>જોનમિલ્ટન&#160;<a class="footnote-backref" href="#fnref:p132-7" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-8">
+<p>રામાનુજન&#160;<a class="footnote-backref" href="#fnref:p132-8" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-9">
+<p>મિસીસીપી</p>
+<p>ઉત્તરકેરોલીના&#160;<a class="footnote-backref" href="#fnref:p132-9" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-10">
+<p>ન્યુ જર્સી</p>
+<p>ફાન્કસિનાત્રા&#160;<a class="footnote-backref" href="#fnref:p132-10" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-11">
+<p>પેનીસીલ્વાનીઆ</p>
+<p>સ્પેન&#160;<a class="footnote-backref" href="#fnref:p132-11" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-12">
+<p>7252 11 અ : સત્વ :-</p>
+<p>શ્રદ્ધા</p>
+<p>સેવાધર્મી બ :- રજસ :-</p>
+<p>અસ્થિરતા, પ્રસિદ્ધી માટેની ઝંખના&#160;<a class="footnote-backref" href="#fnref:p132-12" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-13">
+<p>દેખાડો કરવાની વૃત્તિ, પૈસા પ્રત્યે લગાવ વ્યવહાર કુશળ, રખડુ સ્વભાવ&#160;<a class="footnote-backref" href="#fnref:p132-13" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-14">
+<p>સ્ત્રી - બાળકો પ્રત્યે અતિ લગાવ</p>
+<p>સ્કૂર્તિવાન, એકાગ્ર, ચિત્ત - વૃત્તિ&#160;<a class="footnote-backref" href="#fnref:p132-14" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-1">
+<p>વૃડ્ડોવિલ્સન&#160;<a class="footnote-backref" href="#fnref:p134-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-2">
+<p>હેનરીમિલર&#160;<a class="footnote-backref" href="#fnref:p134-2" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-3">
+<p>સાનેગુરૂજી&#160;<a class="footnote-backref" href="#fnref:p134-3" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-4">
+<p>એલન વોટસ</p>
+<p>ા કુંભ ા અ : સત્વ :-&#160;<a class="footnote-backref" href="#fnref:p134-4" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-5">
+<p>પ્રતિભા,લેખનકાર્ય&#160;<a class="footnote-backref" href="#fnref:p134-5" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-6">
+<p>અતિ નમ, વૈજ્ઞાનિક દેષ્ટિકોણ તરફ ભક્તિ&#160;<a class="footnote-backref" href="#fnref:p134-6" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-7">
+<p>સ્વતંત્રમિજાજના,સહિષ્ણુતા</p>
+<p>ધૈર્યવાન, સંત્ય તરફ લગાવ, શાસ્ત્રજ્ઞ&#160;<a class="footnote-backref" href="#fnref:p134-7" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-1">
+<p>લુઇ કેરોલ</p>
+<p>ચાર્લ્સલિન્ડબર્ગ</p>
+<p>મિશિગન</p>
+<p>બિરજુમહારાજ</p>
+<p>સમરસેટમોમ</p>
+<p>એન્ટોનચેખોવ&#160;<a class="footnote-backref" href="#fnref:p137-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-2">
+<p>ચાર્લ્સલિન્ડબર્ગ</p>
+<p>મિશિગન&#160;<a class="footnote-backref" href="#fnref:p137-2" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-3">
+<p>ચાર્લ્સડિકન્સ</p>
+<p>ચાર્લ્સડાર્વીન&#160;<a class="footnote-backref" href="#fnref:p137-3" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-4">
+<p>પોલન્યુમેન</p>
+<p>જોનરસ્કીન&#160;<a class="footnote-backref" href="#fnref:p137-4" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-5">
+<p>થોમસએડીસન&#160;<a class="footnote-backref" href="#fnref:p137-5" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-6">
+<p>ઓરેગોન</p>
+<p>જુલે વર્ન</p>
+<p>ગેલેલીઓ&#160;<a class="footnote-backref" href="#fnref:p137-6" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-7">
+<p>૩ઝવેલ્ટ</p>
+<p>કૈયાઝખાં&#160;<a class="footnote-backref" href="#fnref:p137-7" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-8">
+<p>શેરલોકહોમ્સ</p>
+<p>રોનાલ્ડરેગન</p>
+<p>ચાર્લ્સલેમ્બ</p>
+<p>જેમ્સ જોટય</p>
+<p>આયન રેન્ડ</p>
+<p>ઇશ્વરપેટલીકર&#160;<a class="footnote-backref" href="#fnref:p137-8" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-9">
+<p>કન્સાસ</p>
+<p>ગટ્ટડસ્ટેઇન&#160;<a class="footnote-backref" href="#fnref:p137-9" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-10">
+<p>સરોજિનીનાયડ્</p>
+<p>અબ્રાહમલિકન&#160;<a class="footnote-backref" href="#fnref:p137-10" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-11">
+<p>વર્જનીઆવુલ્ફ</p>
+<p>ભીમસેનજોષી</p>
+<p>રામકૃષ્ણપરમહંસ</p>
+<p>કોપરનિકસ&#160;<a class="footnote-backref" href="#fnref:p137-11" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-12">
+<p>भीन 11&#160;<a class="footnote-backref" href="#fnref:p137-12" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-1">
+<p>ફેબ્રુઆરી - 20 માર્ચ&#160;<a class="footnote-backref" href="#fnref:p139-1" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-2">
+<p>એ. ગ્રેહામ બેલ</p>
+<p>એલીઝાબેથબેરેટબ્રાઉનિંગ</p>
+<p>આઇન્સ્ટાઇન&#160;<a class="footnote-backref" href="#fnref:p139-2" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-3">
+<p>ક્લોરીડા&#160;<a class="footnote-backref" href="#fnref:p139-3" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-4">
+<p>વિકટરહ્યુગો&#160;<a class="footnote-backref" href="#fnref:p139-4" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-5">
+<p>રેકસહેરીસન&#160;<a class="footnote-backref" href="#fnref:p139-5" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-6">
+<p>માઇકલએન્જેલો&#160;<a class="footnote-backref" href="#fnref:p139-6" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-7">
+<p>નેબ્રાસ્કા&#160;<a class="footnote-backref" href="#fnref:p139-7" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-8">
+<p>વોસ્લોનિંજિસ્પ્રી&#160;<a class="footnote-backref" href="#fnref:p139-8" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-9">
+<p>डेवीडनिवेन&#160;<a class="footnote-backref" href="#fnref:p139-9" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-10">
+<p>ઓહાયો&#160;<a class="footnote-backref" href="#fnref:p139-10" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-11">
+<p>પોર્ટુગલ&#160;<a class="footnote-backref" href="#fnref:p139-11" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-12">
+<p>રૂડોલ્કસ્ટેઇનર</p>
+<p>જોન સ્ટાઇન બેંક&#160;<a class="footnote-backref" href="#fnref:p139-12" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-13">
+<p>દ.આફિકા&#160;<a class="footnote-backref" href="#fnref:p139-13" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-14">
+<p>એલીઝાબેથટેઇલર&#160;<a class="footnote-backref" href="#fnref:p139-14" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-15">
+<p>જ્યોર્જ્સોશિંગ્ટન રાશિ : તાત્ત્વિક સંયોજનના સમીકરણો અને સંભવિત અર્થઘટનો</p>
+<p>વ્યક્તિની રાશિઓ,ગ્રહો અને નક્ષત્રો જુઓત્યારબાદતેના અર્થઘટનોની વાત આવે છે. અલબત દરેક રાશિ પાછળ પોતાનું તર્કબદ્ધ મનોવિજ્ઞાન છે. આ માટે તે રાશિઓના વર્ગીકરણભોઈઓ&#160;<a class="footnote-backref" href="#fnref:p139-15" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. ભારતીય જયોતિષ : ઉત્ક્રાંતિથી ક્રાંતિ">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. ભારતીય જયોતિષ : ઉત્ક્રાંતિથી ક્રાંતિ
+</div>
+</div>
+</a>
+<a href="chapter-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. સ્થાન કે ગ્રહ">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. સ્થાન કે ગ્રહ
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

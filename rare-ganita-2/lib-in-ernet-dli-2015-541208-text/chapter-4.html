@@ -1,0 +1,651 @@
+
+<!doctype html>
+<html lang="gu" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-541208-text/chapter-4.html">
+<link rel="prev" href="chapter-3.html">
+<link rel="next" href="chapter-5.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. જયોતિષની ક્ષિતિલ - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. જયોતિષની ક્ષિતિલ
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Jyotish Vidhya (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+જ્યોતિષવિદ્યા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+વિશ્વની જ્યોતિષ પદ્ધતિઓ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+વિષયવસ્તુ
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. જયોતિષની ક્ષિતિલ
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-4.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. જયોતિષની ક્ષિતિલ
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 જયોતિષની ક્ષિતિલ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ભારતીય જયોતિષ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ભારતીય જયોતિષ : ઉત્ક્રાંતિથી ક્રાંતિ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. રાશિ : શાશ્વત સર્જનશીલતા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. સ્થાન કે ગ્રહ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. વિશ્વની અન્ય સ્વ-ખોજ પદ્ધતિઓ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ટેરોટ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+વિશ્વની અન્ય પધ્ધતિઓ યાદી સ્વરૂપે
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 જયોતિષની ક્ષિતિલ
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1">Chapter 1: જયોતિષની ક્ષિતિલ<a class="headerlink" href="#chapter-1" title="Permanent link">&para;</a></h1>
+<h2 id="11">1.1 જયોતિષની ક્ષિતિલ<a class="headerlink" href="#11" title="Permanent link">&para;</a></h2>
+<p>ल्योतिषनी क्षितिल</p>
+<p>યાત્રા જયોતથી જયોતિર્મયની</p>
+<p>विस्तार स्वथी सर्वस्वनो श्योतिषः</p>
+<p>સૌ પ્રથમ એક સ્પષ્ટતા કરવાની ઈચ્છા થાય છે કે આ વિષય અત્યંત ગહન છે અને વિશાળ છે એટલે સમગ્રની વિસ્તૃત રજુઆત શક્ય નથી અને અભિપ્રેત પણ નથી. અલબત વિશ્વના અતિ પ્રાચીન વિષયોમાં એક છે. આ વિષયનો ઈતિહાસ પણ ખુબ લાંબો છે. અહીં પ્રથમ તો તેનો જન્મ અને વિકાસ કેવી રીતે થયો તેને અત્યંત સપાટી પરથી જોવું છે અને તેના વિકાસ પાછળ કર્યું મનોવિજ્ઞાન કામ કરે છે તે તપાસવું છે. તેની વિશાળ ક્ષિતિજોં અને તેની મર્યાદાઓ અંગે જોઈશું. તે સિવાય ગ્રહો, રાશિઓ, નક્ષત્રોની વિશિષ્ટ અને રહસ્યમય આધ્યાત્મિક અસરો તપાસીશું. જયારે તેના સંદર્ભમાં પરમ જ્ઞાની, ધ્યાની, સંતો, મહંતો, અવતારો, સંન્યાસીઓના જન્મ અને મરણ સમયની સ્થિતિઓ અને તેના સુચિતાર્થોની વાત કરવી છે. આધુનિક સમયમાં ભવિષ્ય કથન માટે અનેક પહ્કતિઓ વપરાય છે. તેની ટેકનીકસ જોઈશું. કેટલીક અંત્યત પ્રાચીન પદ્ધતિઓ પણ જોઈશું. આખરે જન્મો અને પુર્નજન્મો પણ જયોતિષના સંદર્ભમાં જોઈશું.</p>
+<p>સૌ પ્રથમ વિશ્વના બધા દેશોમાં જયોતિષનો વિકાસ કેવી રીતે થયો તેની છૂટી છવાઈ વિગતો જોઈએ. અલબત્ત ત્યારે જયોતિષ અને ખગોળ એવી ભેદરેખા બંધાયેલી ન હતી તેથી પરિપ્રેક્ષ્ય વિશાળ હતો અને ઉડાઈ ઓછી હતી. હેતુઓ અલગ હતા અને સાધનો भर्यादित હता. જચોતિષના આધારો બે પરંપરાઓ છે વિશ્વમાં - એક પૂર્વની અને એક પશ્વિમની. પશ્વિમની પરંપરામાં રહ્યો છે તેવી ખબર પડી ત્યારે તેણે પોતાનું જ્ઞાન ન ડૂબી જાય તે માટે બે વિશાળ સ્તંભો બનાવરાવ્યા અને તેના પર રાશીઓ કોતરાવી અને અન્ય મૂળભૂત માહિતીઓ કોતરાવી. આ વાતની સંમતિ જોસેફસ (70 ઈ.સ.) ના લખાણ દ્વારા મળે છે, જેમાં તે કહે છે કે તેણે સિરીઆમાં આવો એક સ્તંભ જોયેલો, તે એમ પણ કહેતો કે અબ્રાહમે ઇજિપ્તના લોકોને જયોતિષનું જ્ઞાન શીખવેલું. આ પશ્વિમની પરંપરામાં જયોતિષની પ્રાચીનતાનો એક પુરાવો છે આગાડીનો, સારાગોન પ્રથમ (3800 ઇ. પુ.) ની ટેબ્લેટસ જેમાં જયોતિષ અંગેની માહિતી છે આમ તો ઈજિપ્તના લોકોએ સૌર વર્ષ (Solar year) ને માપેલું. જેનેસીસના પ્રથમ પ્રકરણ અને સોળમી પંકિતમાં એક વાકય એમ આવે છે, "And God made two great lights; the greater light to rule the day, and the lesser light to rule the night; the made the stars (planets) also" ફારાઓહ (Pharaoh) જે પિરામિડનો સર્જક કહેવાય છે. જેનો પુત્ર મિસરેઈમ (Misraim) જયોતિષનો વિદ્વાન હતો. પિરામિડમાં તેનો પણ ફાળો હતો. આમ તો પિરામિડ એટલે "The astronomical wonder of all time" બેઈઝ (પાયો) ના ચાર ભાગનો સરવાળો 365,24 ઈંચ થાય છે. જે સો ટ્રોપિકલ વરસનો સરવાળો થાય છે. (દિવસોનો ) અને એક વરસના દિવસો લગભગ 365.24 જ થાય છે. પ્રાચીન રોમમાં તો જયોતિષના ઘણા વિદ્વાનો હતા. જેમાં વર્જીલ, સીસરો હોરેસ, ફિગુલસ મુખ્ય હતા. પ્રાચીન સમયમાં ઉરનું શહેર નિનેવાહ, બેબિલોન વગેરે જયોતિષના જાણીતા કેન્દ્રો હતાં ટોલેમી, કેટલર, બેકન ફલેમસ્ટીડ, વિલિયમ લીલી એ બધા જાણીતા જયોતિષ- ખગોળ-વેત્તાઓ હતા, અરે, ઈંગલેન્ડનો પ્રથમ એસ્ટ્રોનોમર સર આઈઝાક ન્યુટને તો ગ્રિનિચ વેધશાળા બાંધવાના સમયની કુંડળી કઢાવેલી. નેપોલીઅન સૈનિકમાંથી કોન્સલ થયેલો ત્યારે તે વાત તેને અગાઉ જ એક મુફલિસ જયોતિષીએ કરેલી, ત્યારબાદ નેપોલિયનનો મૃત્યુઘંટ વગાડનારી વોટર લુની લડાઈની આગલી રાત્રે તે જ જયોતિષી નેપોલીયનની કુંડળી લઈને તેને મળવાનો અને ન લડવાની સલાહ આપવાનો પ્રયત્ન કરે છે, પણ તે મળી શકયો નહી. લડાઈ હાર્યા બાદ તેનો મૃતદેહ એક ખાડામાંથી મળી આવે છે. અને હાથમાંથી ફાટેલી નેપોલિઅનની કમનસીબ કુંડલી પણ મળી આવે છે જે ‘‘આર્કાઈવ્ઝ ઓવ પેરીસ’’માં રાખવામાં આવી છે. સ્વરૂપે સાચવવા અને સમજવા માટે છ વેદાંગોને તૈયાર કરવામાં આવ્યા હતા. જે આ</p>
+<p>પ્રમાણે છે.</p>
+<p>1. શિક્ષા</p>
+<p>2. કલ્પ</p>
+<p>3. છન્દસ્</p>
+<p>4. જયોતિય</p>
+<p>6. નિરકત</p>
+<p>5. વ્યાકરણ</p>
+<p>અલબત્ત જયોતિષ વેદાંગ તરીકેનો ઉપયોગ અતિ મર્યાદિત હતો. આ વિધાન આધારે અમુક યજ્ઞક્રિયા કયારે શરૂ કરવી ? ખેતી કયારે શરૂ કરવી ? પાક કયારે લણવો ? વગેરેનો કાલ નિર્ણય કરવામાં આવતો હતો. આ જયોતિષ વિદ્યાના પુરસ્કર્તા ‘લગથ’ નામના ૠષિ હતા. આ જયોતિષ વેદાંગ તરીકે બે ગ્રન્થો મળી આવે છે. ૠગવેદ સંબંધિત ‘‘આર્ય જયોતિષ'' અને યજુર્વેદ સંબંધિત ‘'યાજુષ જયોતિષુ''. આ ગ્રંથોના સર્જનકાળ અંગે ઘણા મતો છે. તેમાં બે મતો મુખ્ય છે. એક મેકસમ્યૂલરનો - જે એમ માને છે કે આની રચના ઈ.સ. પૂ. 300 માં થયેલી અને બીજો મત પ્રોફે. વેબરનો - જે એમ માને છે કે આની રચના ઈ.સ.પૂ. 500 માં થયેલી હશે. કેટલાક પરંપરાગત આચાર્યો એમ માને છે કે વેદોનો મુખ્ય વિષય યજ્ઞ છે અને તે કયારે કરવા એનો નિર્ણય કરવા માટે કાલગણના, તિથિ-ૠતુ, વર્ષ, પ્રાતઃ સાયંકાળના મુહૂર્તો જુદા જુદા નક્ષત્રોની સ્થિતિ વગેરે જાણવું. ઉપરોકત ગ્રંથોમાં શ્લોકોની સંખ્યા બહુ નથી. ૠગવેદિય કે આર્યજયોતિષમાં 36 અને યાજુષ જયોતિષમાં 43 છે.અલબત્ત હવે એક ‘અથવવદ જયોતિષ’ નામનો 162 શ્લોકવાળો ગ્રંથ મળી આવ્યો છે. વેદાંગ જયોત્તિષની એક આશ્વર્યજનક વાત એ છે કે તેમાં રાશિઓનો ઉલ્લેખ નથી અને સમયની ગણના 27 નક્ષત્રોને આધારે કરવામાં આવે છે. આ વૈદિક દ્રષ્ટા ૠષિઓ ૠત, 👙 સત્ય અને તપને અનુસરીને જીવતા, તેથી તેમની વાણીમાં સત્ય અને ૠતનું પ્રાગટય થયેલું. આ વૈદિક ૠષિઓ તો વૈજ્ઞાનિક ખોજ માટે ૠતંભરા પ્રજ્ઞાને જાગ્રત કરવાનું જ અત્યંત મહત્વનું લેખતા.</p>
+<p>આ બધી પરંપરાઓની અછડતો ઉદ્વેખ આપણે માત્ર એક પશ્વાદ મળે તે હેતુસર કર્યો છે અને નહિ કે જ્ઞાન મળે તે હેતુસર. આ પશ્વાદ પર જ આપણે આગળ ઉપર એ • જોવાના છીએ કે આધુનિક સમયમાં જયોતિષ્ની કે ભવિષ્ય જોવાની કેટલી પદ્ધતિઓ આવી અને તે બધામાં કેટલું તથ્ય, સત્ય અને વાસ્તવિકતાઓ છે. તે બધી પદ્ધતિઓમાં કેટલી ક્ષમતાઓ કે શકયતાઓ છે. આ બધી વિગતો વિચારીએ તે પહેલાં સોથી મહત્વનું તો એ છે કે જયોતિષ્ની વૃતિ અને પ્રવૃતિ પાછળ કયું મનોવિજ્ઞાન કામ કરે છે ৷ આખરે શા માટે માણસ સમય કે કાળના પગલાંઓ જોવા માગે છે ? ત્રિકાળને સ્પર્શ્યા એટલે શું ? તેની બાદ શું ? આખરે જયોતિષનો હેતુ અને ઉપયોગ શું ? નિરપેક્ષ જયોતિષ જેવી કોઈ વસ્તુ છે ખરી ?ં શ્રેષ્ઠ છે. તે કહે છે કે જયોતિષ એ અસ્ત થઈ રહેલું કે બુઝાઈ રહેલું જયોતિર્મયનું વિજ્ઞાન છે. એક એવી જબરદસ્ત ઈમારત કે જેના હવે ખંડેરો જ બચ્યાં છે. આ ઈમારત નષ્ટ થવાનું કારણ તેના કહેવા પ્રમાણે એક જ છે અને તે તેનો મદારીગીરી જેવો ઉપયોગ, ખરેખર તો જયોતિષનો ઉપયોગ પરમના પ્રવેશદ્વાર તરીકે થવો જોઈએ. જયોતિષના ત્રણ વિભાગ છે: અનિવાર્ય, અર્ધ-અનિવાર્ય અને પરિવર્તનીય. આપણા સંદર્ભમાં અનિવાર્યને સમજી લેવાથી અર્ધ-અનિવાર્ય અને પરિવર્તનીયની દિશા બદલી શકાય છે અને સાધના ઝડપી બનાવી શકાય છે.</p>
+<p>સર્જન અને ઉત્ક્રાંતિની દષ્ટિએ જોઈએ તો આપણે આપણી અંદર જ આંતરતારકીય અવકાશ, બહ્માંડકીય વિકિરણો, અવકાશમાં વિચરતા જયોતિઃપુંજો, ગ્રહો, ધૂમકેતુઓ, નક્ષત્રોના અંશો લઈને બેઠા છીએ. મારી, તમારી અને આપણી સૌની અંદર ઘટકતત્વો તરીકે આ આકાશીય તત્વો અને અસરો છે. સૂર્યનો અંશ પૃથ્વીમાં અને પૃથ્વીનો અંશ આપણા બધામાં છે.જાણે કે એક મા-બાપના અનેક સંતાનો. આધુનિક વિજ્ઞાન એમ કહે છે કે જે વ્યકિતઓ કે વસ્તુઓ એક જ સ્રોતમાંથી સર્જન પામી હોય તે બધામાં એક સમાન પ્રકારની સંવેદના અને અનુભૂતિ જોવા મળે છે, જેને Empathy કહે છે. તે દષ્ટિએ સૂર્ય આપણો મહાપિતા છે અને તેથી તેના દરેક સંતાનોમાં તેના અંશો અને અસરો હોય છે. આ સુર્ય પૃથ્વી અને આપણી વચ્ચે સૂક્ષ્મ પ્રકારનું પ્રત્યાયન (Communication) કે સંવાદ છે. અને આ ત્રણેયના જીવન ઘબકારામાં એકસૂરતા છે, સુસંવાદિતતા છે, સાયુજય છે. આ બધા અન્યોઅન્ય ને પ્રતિબિંબિત કે પ્રતિધ્વનિત કરે છે, જેને આપણે Empathy પણ કહી શકીએ. આ અંગેનું એક સામાન્ય દ્રષ્ટાંત જોઈએ. અમેરીકાનું વૃક્ષ સંશોધન કેન્દ્ર એમ કહે છે કે દર અગીઆર વરસે સૂર્ય પર રેડીયો એકટીવીટી અત્યંત તીવ્ર બની જાય છે. તેથી ઉર્જાની માત્રા અને તીવ્રતા વધી જાય છે. તેની સામે સ્વરક્ષણ કરવા પાટે પૃથ્વી પરના તમામ વૃક્ષો પોતાની ચામડીની જાડાઈ વધારી દે છે. તેથી પૃથ્વી પરના વૃક્ષને આડું છેદવામાં આવે તો તેની અંદરના વર્તુળો (જેના લારા તેનું આયુષ્ય નિશ્વિત થાય છે)માં દર અગિયારમું વર્તળ જોવા મળે છે. તેને લીધે તે સંસ્થાનના ડાયરેકટર શ્રી ડગ્લાસે "Climate of the earth" એવો શબ્દ વાપરવાનો શરૂ કર્યો છે. વૃક્ષ પાસે શરીર છે પણ એટલું સંવેદનશીલ ચિત્ત નથી. તેથી તે આવી ઘટનાઓને શરીર પર રેકર્ડ કરે છે. જયારે મનુષ્ય પાસે અત્યંત સંવેદનશીલ ચિત્ત છે. તેથી તે આવી અસરો ચિત્ત પર નોધે છે. આ અગિયારની જેમ એક નેવુ વરસનું વર્તળ છે જેને ધરતીકંપ સાથે આંતરિક સંબંધ છે. માનવજીવનમાં બદલાહટનું આવું એક વરસનું વર્તળ પણ કામ કરે છે. પરમ વિજ્ઞાનોમાં એવું એક અઢી હજાર વરસ પછી નિયમિત રીતે આવતું બુદ્ધત્વનું વર્તુળ પણ છે, એક એવો ગુહય વિચાર પણ છે કે દર ૧ થી ૪૫ વરસ સુધી સૂર્ય વિકરો છે કે જુવાન થાય છે અને પછી ૪૫ થી ૯૦ સુધી તે સંકોચાય છે, અસ્ત થાય છે કે મૃત્યુ પામે છે. આ બે તબક્કાઓ પૃથ્વી પર અનુક્રમે તંદુરસ્તી અને બિમારી લાવે છે. પ્રાચીન ઈજિપ્તના ફેરો રાજા એમ માનતા કે સૂર્ય અને નદી વચ્ચે સતત સંવાદ હોય છે. તેથી તેણે નાઇલ નદીનો ચાર હજાર વરસનો ઇતિહાસ લખાવ્યો અને કેટલાક અનુમાનો તારવ્યા.</p>
+<p>આપણા ઉપર આ પ્રભાવો અને અસરોનો સતત મારો ચાલે છે. જેને આપણે Cosmic influence કહી શકીએ. અલબત્ત એ અલગ વાત છે કે આવી સૂક્ષ્મ સંવેદનોના પ્રત્યક્ષીકરણની એક સીમા છે. આપણી બધી જ જ્ઞાનેન્દ્રિયોની લઘુત્તમ અને મહત્તમ એવી બે મર્યાદાઓ છે. જેને આપણે કયારેય પણ ઓળંગી શકતા નથી. પછી જે અવાજ હોય કે દશ્ય હોય. જન્મ લેતુ બાળક એ tabula rasa અથવા વાગલખ્યો કાગળ છે. તેના બે જન્મો થાય છે. એક ગર્ભધારણ સમયે કે જયારે જીવનું પ્રથમ અવતરણ થાય છે અને બીજું જયારે તે જગતમાં પ્રવેશે છે. આ બે તેની ફિલ્મ પરના એકસપોઝર છે. જે તેના છેલા શ્વાસ સુધી ટકી રહે છે. આ બે એકસપોઝર કે બે ઘટનાઓ તેના ચિત્ત પર અંકિત ચાય છે. આ દષ્ટિ એ જોઈએ તો તેના પર સ્ટ્રીણ કે માતૃત્વની છબી કાયમી રહે છે. અને તેનો જન્મ સમય એટલે કે દિવસ કે રાત્રી એ પણ અંકિત થાય છે. મનોવિજ્ઞાનની પરિભાષામાં તેને Trauma કહે છે. અસ્તિત્વ કે જીવન એ સંતત લહેરાતો અને ઉછળતો એવો ઉર્જાનો દરીઓ છે જે Energy Fields માં આપણો જન્મ થાય તેની અસર આપણી પર કાયમી રહે છે. એ દૃષ્ટિએ જીવનની કે શ્વાસની પ્રથમ ક્ષણ અત્યંત મહત્વની છે. કેમેરાની ફિલ્મની જેમ જ. જનમના સમયે જ (જન્મ લગ્ન) આપણા ગમા, અણગમા, શકયતા, ક્ષમતા વ. નિક્ષિત થઈ જાય છે, જે પછીની જિંદગીમાં આપણે નિભાવવાના છે. આ દષ્ટિએ આપણે શુલામ છેીએ, જન્મ સમયે ધનભાર અને ૠણભાર એટલે કે સ્ત્રી અનેપુરૂષ એ બન્નેનું સપ્રમાણ એકસપાઝર આપણને મળવું જોઈએ; પણ એમ બનતુ નથી, કારણ કે દરેક બાળકને સ્ત્રીનું એકસપોઝર મળે છે એટલે સમુગ્રં જીવનમાં આ અસમતુલાને કારણે भिंचाव हे तनाव रहे हे.</p>
+<p>આધુનિક ખગોળશાસ્ત્ર, ભૌતિકશાસ્ત્ર અને રસાયણશાસ્ત્રોના તથ્યો નજર સામે રાખીએ તો એક વાત સ્પષ્ટ બને છે કે આપણા બ્રહ્માંડમાં પથરાયેલા દરેક આકાશી તત્વોના ઉર્જાક્ષેત્રો, ગેસ, રેડીઓ એકટીવીટી, તાત્વિક ક્ષમતાઓ અને શક્યતાઓ અલગ અલગ છે. તેથી બાળકના જન્મ સમયે તેના અંતર (આકાશી તત્વોના) પ્રમાણે તેના પ્રભાવો અને અસરો આપે છે. આ પ્રભાવો એ માત્ર હારીરસ્તરનો સ્થુળ પ્રભાવોનથી, પણ હિંતન્ય સ્તરનો ર્સ્ક્રમ પ્રંભાવ પાગ છે. એક સ્થૂળ દ્રષ્ટાંત લઈએ. હિરોશીમા અને નાગાસાકિ પર ફેંકાયેલા એટમ બોમ્બની ક્ષમતા તો ખાસ હતી પણ નહિ (આજના સંદર્ભમાં) છતાં લાખો મર્યા અને વરંસો સુધી જન્મતા બાળકો અપંગ જનમ્યા. હવે આપણે કલ્પના કરી શકીએ કે આવા અબજો - અબજો બોમ્બનું દ્રવ્ય ધરાવતાં ગ્રહોની પ્રભાવિત કરવાની ક્ષમતા કેટલી ? સમકાલીન સમયમાં ઉર્જા પર ઘણું સંશોધન અને પ્રયોગ થઈ રહ્યો છે, ત્યારે એક વાત નોંધવા જેવી છે કે આપણી આસપાસમાં અને અંતરિક્ષમાં પથરાયેલી બહુ ઓછી ઉર્જાનો આપણે ઉપયોગ કરીએ છીએ. જયોતિષ એટલે આ આકાશીય તત્વોની ઉર્જાને જાણવી, સ્વીકારવી, આવકારવી અને પરમની સાધનામાં તે તથ્યો અને સત્યોનો ઉપકરણો તરીકે ઉપયોગ કરવો. જચોતિષના દષ્ટિભિંદુઓ :-</p>
+<p>આ પરમની સાધનાં તેનો ઉપયોગ કરતાં પહેલા જયોતિષની મર્યાદાઓ અને વિસ્તારો સમજી લેવા જોઈએ. તે માટે જયોતિષના ત્રણ વિભાગો કે વિસ્તારો સમજવા પડશે.</p>
+<p>અનિવાર્ય જયોતિષ :- અનિવાર્ય એટલે એવું કે જેમાં કાઈ જ ફેરફાર શક્ય નથી. (mathbf{I})</p>
+<p>ેતેના અંગે જાણવું પણ અત્યંત મુશ્કેલ છે. ધર્મોએ વેદાંગ તરીકે આ તત્વને જાણવા</p>
+<p>માટે જયોતિષ રચેલું. અત્યંત ગહન અને રહસ્યમય છે, જેની સાથે તાલમેલ અને</p>
+<p>સહયોગ સિવાય કોઈ ઉપાય નથી.</p>
+<p>અર્ધ અનિવાર્ય જયોતિષ :- આ એવો વિસ્તાર છે કે જે જાણી લેવાથી પરિવર્તન</p>
+<p>શકય છે અને ન જાણવાથી પરિવર્તન શકય નથી. આ અંગે અજ્ઞાની રહીએ તો</p>
+<p>પણ બનવાનું છે તે બનશે અને જો જાણી લઈએ તો વિકલ્પો છે. બદલાહટ કે</p>
+<p>પરિવર્તનો શકય છે. સારવાર કે ચિકિત્સાં કરવાથી કેટલાક રોગ નિવારી શકાય છે</p>
+<p>અને જીવન વધુ સારી રીતે જીવી શકાય છે.</p>
+<p>નિવાર્ય જયોતિષ :- સામાનાય રીતે જેને લોકો જયોતિષ કહે છે તે આ વિસ્તાર</p>
+<p>છે.આ નિવાર્ય છે. આમાં બધું પરિવર્તનીય છે. આ બિનજરૂરી કે નિરર્ધક તથ્યો કે</p>
+<p>વિગતોનો વિસ્તાર છે. આ વિસ્તાર સાંયોગિક વિગતોનો છે. આવી ઘટનાઓના</p>
+<p>હજારો કારણો હોઈ શકે પણ આ બનાવો અનિવાર્ય નથી. તમારા ‘‘હોવા’’ સાથે</p>
+<p>તેને કોઈ નિસ્બત નથી. તમારા આત્મા કે અંતરંગ સાથે તેને કોઈ લેવા-દેવા નથી.</p>
+<p>આ ઘટનાઓ છીછરી કે ઉપરી છે. તે સપાટી પરની છે. દા.ત. હું કઈ તારીખે,</p>
+<p>કયા મહિનામાં અને કઈ સાલમાં લગ્ન કરીશ ? અથવા તો મારે કેટલા સંતાનો</p>
+<p>થશે ? અથવા તો ગુરૂનો નંગ પહેરવાથી મને પુત્રરત્ન પ્રાપ્ત થશે ? આવી વિગતોમાં</p>
+<p>અટવાઈ જવાને કારણે જયોતિષ્ ખલાસ પ્રેઈ ગયું. કોઈપણ શાસ્ત્રને સ્થિર રહેવા</p>
+<p>માટે આધારની જરૂર હોય છે. અને બિનજરૂરી વિગતો પાયામાં હોય તો તે ઈમારત</p>
+<p>પડ જાય દર્શ.</p>
+<p>ઉપનિષદોના ૠપી એમ કહેતા કે " I am the substratum of the whole universe" તેવી જ રીતે ગૌતમ બુદ્ધ પણ કહેતા કે જયારે પણ તમે પ્રજ્ઞા પામો ત્યારે સમસ્ત બ્રહ્માંડનો આભાર માનો અને ત્રાગેય કાળના બુદ્ધ પુરૂપોને નમો, કારણ આ બધાનો તેમાં ફાળો છે.જયોતિષ પણ આ વાત કરે છે કે આપણે બધા અલગ - અલગ નથી પાગ-કોઈ એક પરમ અસ્તિત્વના અંશો છીએ. કદાચ આ કારણે જ ઓશોએ જયોતિષને અદ્વૈતનું વિજ્ઞાન કહ્યું હશે. આપણી અંદર જોડાયેલા ત્રણ કાળને દર્શાવે તે જયોતિષ, બાકી બિનજરૂરી તથ્યો પર ભમ્યા કરે તે ભવાઈ છે. જયોતિષ નથી. આપણે નાકથી શાસ લઈએ અને સમગ્ર શરીરના રૂંવાડા જીવંત રહે છે. તેવી જ રીતે સૂર્ય ધબકે છે. અને આપણે જીવીએ છીએ. આ જયોતિષ આપણી બધારણીય ક્ષમતાઓ અને શકયતાઓ સુચવે છે. આપણી મર્યાદાઓ અને સરહદો પ્રુચવે છે. જેને ધ્યાનમાં રાખીને આપણે. સ્વતંત્રતા ભોગવવાની છે અને તે સ્વાતંત્ર્ય સાધકનું અને સાધનાનું શિસ્તબદ્ધ અને સંયમી સ્વાતંત્ર્ય છે. કારણ કે જેવું આપણે જાણી લઈએ છીએ કે આપણે પરમ નથી પણ તેના નામમાત્ર રૂપી અંશ ત્યારે આપાગી વૈયક્તિક અસ્મિતા અને અહંકારનો લોપ થાય છે.</p>
+<p>આમ જયોતિષ એટલે પરમનું પ્રવેશદાર, અદ્વૈતનું વિજ્ઞાન, જયોતિર્મયનું જ્ઞાન.</p>
+<p>જયોતિષ એક વાત ભારપૂર્વક સૂચવે છે કે આખું બ્રહ્માંડ એ એક ઝંગ અથવા શરીર છે. બધુ જ અન્યોઅન્ય આશ્રિત અને આધારિત છે. દા. ત. પગમાં ઈજા થાય છે. ત્યારે તેનીવેદના મન દારા અનુભવાય છે. આમ Cosmic કેમીસ્ટ્રી કે organic unity એ બન્ને આ સંદર્ભમાં વાપરવા જેવા શબ્દો બને છે. તે સિવાય planetary heredity અથવા ઉપગ્રહી વારસો પણ કહી શકાય. આ બધા અંગોની પોતાની લયબઘ્દતા કે સુસંવાદિતતા છે. તે તૂટે ત્યારે માણસ અસ્વસ્થતા અને જીવન અરાજકતા અનુભવે છે. એ અંગે પ્રાચીન સમયથી જ ખુબ સભાનતા હતી આ અંગે બે ગ્રીક વિદ્વાનોના દષ્ટાંતો પૂરતા છે.</p>
+<p>પાઈથાગોરસ એમ કહેતા કે દરેક ગ્રહો, નક્ષત્રો, તારાઓ જયારે પણ અંતરિક્ષમાં</p>
+<p>ભ્રમણ કરે છે ત્યારે એક વિશિષ્ટ ધ્વનિ પેદા થાય છે. દરેક નક્ષત્રનું પોતાનું એક</p>
+<p>સંગીત છે, પોતાનો એક ધ્વનિ છે. અને તે બધા ધ્વનિઓ વચ્ચેની એક તાલબદ્ધતા</p>
+<p>છે. જાણે એક ઓર્કેસ્ટા. આ દષ્ટિએ જયારે બાળક જન્મે ત્યારે તે સમયના નક્ષત્રોનું</p>
+<p>વિશિષ્ટ છતાં નિશ્વિત સંગીત તેના નિર્દોષ અને કોરા ચિત્ત પર કાયમી ધોરાગે</p>
+<p>અંકિત થઈ જાય છે અને સમગ્ર જીવનકાળ માટે તેની સ્વસ્થતા અને સ્વસ્થતાનું</p>
+<p>કારણ બને છે.</p>
+<p>પેરાસેલ્સસે તો દર્દીઓને દવા તેની કુંડલીઓ જોઈને આપવાનો નિયમ કર્યો હતો.</p>
+<p>અંગત રીતે મને પણ એમ લાગે છે કે તમારા બંધારણમાં પંચતત્વો (આકાશ,</p>
+<p>વાય, જલ, અગ્નિ અને પૃથ્વી)માંથી શેનું પ્રાધાન્ય છે તે જાગી લીધા બાદ વ્યક્તિના</p>
+<p>રોગોને ઓળખવા અને નિવારવા સહેલા છે.</p>
+<p>ભારતીય પરંપરામાં તેથી જ વૈદિક અને જયોતિયને જોડયું હશે. તે સિવાય વિશ્વની</p>
+<p>તમામ ચિંતન પરંપરાઓમાં કર્મ અને પુર્નજન્મ અંગે આટલું ગહન અને વિસ્તૃત ગઈકાલમાંથી નીકળે છે અને તમારી આવતીકાલ આજમાંથી નીકળશે. તેનો અર્થ એ થયો કે સુક્ષ્મ નજરે જોવામાં આવે તો આવતી કાલ અને ગઈકાલને આજે જોઈ શકાય. મહાવીર પણ એમ કહે છે કે જે થવાનું છે તે એક અર્થમાં બની જ ગયું છે. એ ક્રિયમાણ છે. આધુનિક ભૌતિકશાસ્ત્ર "Quanta" નામનો શબ્દ વાપરે છે જેનો અર્થ થાય છે. Simultaneous અથવા ‘સાથે-સાથે’ એટલે કે બે ઘટનાઓની સમાંતરતા. આઈન્સ્ટાઈન તો એમ કહે છે કે સ્થળ, સમય, ગતિ એ બધું સાપેક્ષ છે. જો પ્રકાશ કરતાં તમારી ગતિ વધારે હોય તો ભવિષ્ય ? કે ભુતકાળના બનાવો તમે જોઈ પાગ શકો. બનાવોની કેડી (Time track રેન હબાર્ડના શબ્દોમાં) પર તમે ચાલો તો ક્રમબહ્દ રીતે બધા જ બનાવો તમે જોઈ શકો. જૈનો પ્રતિક્રમણ કરે છે જેમાં તેઓ સમયમાં પશ્વાદ ગતિ કરે છે, અલબત તેમાં તેનો હેતુ અલગ હોય છે. મહાવીર જાતિ - સ્મરણના પ્રયોગો કરાવીને તેના શિષ્યો ને તેનો ભૂતકાળ દેખાડતા. આ વાતને મનોવૈજ્ઞાનિક regression કહે છે. અલબત્ત આં બધામાં થોડાક તફાવતો છે.</p>
+<p>જયોતિષ એવી વિદ્યા છે કે જેમાં ભૂતકાળની જે અસરો, નિશાનો, પ્રભાવો, રેખાઓ વગેરે વર્તમાનમાં જોવા મળે છે. તેના લારા ભવિષ્ય જોઈને પરમ સાધના સાકાર કરવી. પરમ ચૈતન્ય તરફની અંતરયાત્રા શરૂ કરવી. આપણે ગુલામ છીએ :-</p>
+<p>આખરે આખા એવા વિસ્તૃત બ્રહ્માંડનો ખ્યાલ મેળવવા વિશ્વભરના ખગોળશાસ્ત્રીઓ મચી પડયા છે, અને તેમાંથી જે વિગતો સાંપડી છે તે કોઇપણ સંવેદનશીલ વ્યક્તિને હલબલાવી નાખનારી છે. તેમાંથી કેટલાક નમુનાઓ સપાટી પરથી જોઈએ.</p>
+<p>આઈન્સ્ટાઈને એમ પુરવાર કર્યું છે કે પ્રકાશને પણ પોતાનું દબાણ હોય છે. તારાઓ</p>
+<p>પ્રકાશ-ઉર્જાઓ એટલી બધી ફેંકે છે કે તારાથી લાખો કિ.મી. દૂર હો તો પણ એક</p>
+<p>કાગળના ટુકડાની જેમ ઉડી જાવ. અરે તારાથી 6 કરોડ દૂર આવેલા ગ્રહો પરના</p>
+<p>બધા જ પદાર્થીને શેકીને વાયુ કરી નાખે છે.</p>
+<p>કાર્બોનેશિયસ કોન્ડ્રાઈટ નામે ઓળખાતી ઉલ્કાઓના અભ્યાસ દ્વારા ખ્યાલ આવ્યો</p>
+<p>છે કે તેમાં સેન્દ્રિય રેણુઓ હોય છે. આ રેણુઓનું આપણું શરીર બનેલું હોય છે.</p>
+<p>આવી ઉલ્કાઓ 4 અબજ અને 60 કરોડ વર્ષ જૂની છે. કદાચ તેથી જ પ્રો.</p>
+<p>યશપાલ (સ્પેસ એપ્લીકેશન સેન્ટર અમદાવાદ) કહે છે."We have a stellar ancestry"</p>
+<p>સુર્ય અન્ય ગ્રહો, આકાશગંગા, તારાવિશ્વ અને બીજા અબજો સૂર્યો અને ગ્રહો એમ</p>
+<p>આખો કાકલો સેકન્ડના વીસ કિ.મીની ગતિએ અનંતતા માપી રહયો છે. આપણું</p>
+<p>.તારા વિશ્વ ત્રણ લાખ પ્રકાશ વર્ષ જેટલું વિસ્તરેલું છે. અલ્ટ્રાવાયોલેટ કિરણો વગેરેના કિરણોત્સર્ગ સામે આપણું રક્ષણ કરે છે. સૂર્યમાળાની બહારના શાસ્ત્રને ‘‘એકઝો-બાયોલોજી’’ કહે છે. આપણી પોતાની ગેલેક્ષી - આકાશગંગા તારા વિશ્વમાં 150 અબજ જેટલા તારાઓ છે. પ્રકૃતિને ખાસ એકાંત ગમતું નથી. તેમાં પછી સમગ્ર સૃષ્ટિનું સર્જન થયુ તેવી અણુ બેલડી હોય (પ્રોટીન - ઈલેકટ્રોન) કે આવા અબજો તારાએા. સ્વ. રા. પાઠકે એક કાવ્યમાં ગાયું છે, ‘‘જગત બધું બેલડીએ વિહરે’’ • આપણાં સૂર્યનું આયુષ્ય 10 અબજ વર્ષનું ગણાય છે. • આપણા તારા વિશ્વો જેવાજ અન્ય 200 અબજ તારા વિશ્વોની કલ્પના વૈજ્ઞાનિકોએ કરી છે. • હુબલે એટલું સાબિત કર્યુ છે (તારાના રંગપટલો પરથી) કે તારા વિશ્વો આપણાથી દૂર ભાગે છે. • ઓસ્ટ્રેલિયાના રાઈડિંગ હિલ નામના પર્વત પરના એક દૂરબીને આપણાથી 18 અબજ પ્રકાશવર્ષ દૂરનો એક જયોતિપિંડ - કવસાર શોધી કાઢો છે. એક હેઈલ નામનું ટેલિસ્કોપ 10000 માઈલ એટલે આશરે 16000 કિ.મી દૂરની સળગતી મીણબત્તી પણ જોઈ શકે. પલ્સાર એટલે નિયમિત સમયાંતરે રેડીઓ તરંગો છોડતા પિંડો. • એક ગેલેક્ષી (જે આપણાથી 10 અબજ પ્રકાશવર્ષ દૂર છે) સેકન્ડના બે લાખ</p>
+<p>કિ.મી.ના વેગથી પૃથ્વીથી દૂર ભાગે છે. 🔎 A Theory of chemical origin of life એમ માને છે કે પૃથ્વી પર કેટલાક</p>
+<p>પ્રાથમિક દ્રવ્યોનાં દ્રાવણના સમુદ્ર પર વિજળીના સ્પાર્ક પડવાથી એમાઈનો અસિડ</p>
+<p>ઉત્પન્ન થયો અને ધીમે ધીમે તેમાંથી જીવન ઉત્પન્ન થયું. ન્યુટ્રીનો ઇલેકટ્રોનના ભાઈ જેવો સૂક્ષ્માતિસૂક્ષ્મ કાગ છે. પણ એના પર કોઈ</p>
+<p>વિજભાર નથી. આ ન્યુટ્રીનો સચરાચર છે. બધા જ તારાઓ, ગેલેક્ષીઓ વ.ન્યુટ્રીનો</p>
+<p>છોડે છે. આ ન્યુટ્રીનો ઉર્જાવાન છે.</p>
+<p>જો એ પૃથ્વી પર પડે તો પૃથ્વીના પિંડમાંથી આરપાર સોંસરવો નીકળી જાય. આપણો સુર્ય દર ,સેકન્ડે અબજો ન્યટ્રીનો છોડે છે અને એ બધા પૃથ્વી પર પડે છે. આપણા શરીરમાંથી પ્રતિક્ષણ એક હજાર અબજ ન્યુટ્રીનો પસાર થયા જ કરે છે. આ રીતે વ્યકિત પર 360° ના ખુણાની જેમ 360 પ્રભાવો પડે છે.</p>
+<p>વ્યકિત પર પડતી વિવિધ અસરો સમયની</p>
+<p>ધાતુઓ</p>
+<p>અવકાશીપિંડો</p>
+<p>ઉર્જાઓ</p>
+<p>શારીરિક 912</p>
+<p>નક્ષત્ર તિથિ</p>
+<p>રાશિ</p>
+<p>ગેલેક્ષીઓ કાળની</p>
+<p>રંગો</p>
+<p>કણો</p>
+<p>મનોવૈજ્ઞા.</p>
+<p>કરણો</p>
+<p>નંગો</p>
+<p>આકાશીઉર્જાઓ</p>
+<p>સામાજિક માસ</p>
+<p>તરંગો કલાક મિનિટ</p>
+<p>આકાશીરસાયણો ૪-ફોર્સ</p>
+<p>અયનો યોગ</p>
+<p>તત્વો</p>
+<p>આર્થિક</p>
+<p>ગોલ સેકન્ડ</p>
+<p>કવાસાર્સ અજ્ઞાતઉર્જાઓ આધ્યાત્મિક 13K ગતિની</p>
+<p>તારાઓ વરસ</p>
+<p>પલ્સાર ભૌતિકશાસ્ત્રીય</p>
+<p>ધાર્મિક</p>
+<p>तन्मात्रा ઝશો</p>
+<p>રસાયણીય</p>
+<p>ગ્રહો</p>
+<p>કર્મો</p>
+<p>ધૂમકેતુઓ પક્ષ દિશા</p>
+<p>મજ્જાતંત્રીય</p>
+<p>ઉપગ્રહો મહત</p>
+<p>વિચારો</p>
+<p>બ્લેકહોલ્સ ભૂત ખાગાઓ</p>
+<p>વાસનાઓ</p>
+<p>રૂધિરાભિસ-</p>
+<p>ડવાર્ફ ભવિષ</p>
+<p>ઈચ્છા</p>
+<p>વિક્રિણો</p>
+<p>રણીય વર્તમાન</p>
+<p>જયોતિઃપુંજો</p>
+<p>હેતુઓ પૂર્વજન્મો</p>
+<p>આકાંક્ષા</p>
+<p>જયોતિપિંડો</p>
+<p>સ્વપ્તા ચાર મળભત ફોર્ગ છે.</p>
+<p>Force of gravitation - ગુરૂત્વાકર્પણ</p>
+<p>Electro - magnetic - વિદ્યુત ચુંબકીય</p>
+<p>Strong nuclear - એકબીજાને ધકેલવાની સ્વભાવગત વૃતિ</p>
+<p>ધરાવનાર પ્રોટોનને આણુ કેન્દ્રમાં એકઠા રાખનારું બળ</p>
+<p>Weak nuclear Force - મૂળભૃત કાગોને એકમાંથી બીજામાં</p>
+<p>ઘતાં પરિવર્તન સમયે વ્યક્ત થતું બળ ન્યુટ્રીનો એ એક Fundamental particle છે. આ પણ પદાર્થનો એક મૂળભૂત કણ છે. (પ્રોટોન, ન્યટ્રોનની જેમ.)આ ન્યુટ્ટીનોનો દ્રવ્ય સંચય ૩5 ઈલેકટ્રોન વોલ્ટ જેટલો છે. આ ન્યુટ્રીનો પણ તરંગ અને કણ બન્નેના ગુણ ધરાવે છે. સમસ્ત હાથ્યાંડમાં દર ઘન સેન્ટિમિટરે 360 ન્યુટ્રીનો છે. વિજ્ઞાનીઓ તો એમ ન્યુટ્રિનો ત્રણસો કિ.મીના વેગથી ઘુમરી મારી રહ્યા છે. તારાઓ અનેક પ્રકારના છે. વિરાટ, વામન, રૂપવિકારી, સ્ફોટક, મહાસ્ફોટક, રેડીઓ તરંગ છોડતા તારાઓ, કેવળ ક્ષ. કિરણ છોડતા અદ્રશ્ય પિંડો. આપણી ગેલેક્ષીની બહારથી પ્રચંડ ઉર્જાવાળા રેડીઓ તરંગ છોડનારા પિંડો ઘણા - આને ‘‘કવેસાર્સ’’ કહીએ છીએ. આ કવેસાર્સ એટલે કવાસી સ્ટેલર રેડીઓ સોર્સ. કેટલાક કવેસાર્સ તો પૃથ્વીને એક અબજ વર્ષ સુધી ચાલે એટલી ઉર્જા એક સેકન્ડમાં છોડતો પિંડ છે. સેકન્ડના બે-અઢી લાખ કિ.મી. નો વેગ છે. કેમ્બ્રીજ યુનિ. એ આવા કવેસાર્સની યાદી બનાવી છે. અવકાશી પિંડોમાંથી અનેક પ્રકારના કિસ્ણો નીકળે છે. જેમાં ગામા, ક્ષ, પ્રકાશ, અલ્ટ્રાવાયોલેટ, ઈન્ફારેડ, માઈક્રોવેવ્ઝ, રેડીઓ તરંગ વગેરે મુખ્ય છે. બ્રિટીશ - ઓસ્ટ્રેલિયન વિજ્ઞાનીઓએ એક એવો પિંડ નોંધ્યો છે જે આપણાથી વીસ અબજ પ્રકાશવર્ષ દૂર છે. અને સૂર્ય જેવા એક હજાર અબજ પિંડો જેટલી ઉર્જા પ્રતિક્ષણે અવકાશમાં ફેંકે છે. એક હજાર અબજ - 1000000000000 આપણો સૂર્ય એની સપાટીના ક્ષેત્રફળના દર ચોરસમીટરે 70000 હોર્સપાવર જેટલી ઉર્જા ઉત્પન્ન કરે છે. મેગ્નીટયુડ અથવા તેજાંકની ગણતરી વિચિત્ર છે. જેમ પ્રકાશ વધે તેમ તેજાંક શુન્યથી પણ નીચે ઉતરે. મૃગશીર્ષ, રોહિણી અને કૃતિકાઓમાં અનેક તારાઓ જન્મી રહયા છે. તારાઓ મરે ત્યારે તેઓ બ્લેક ડવાર્ફ, વ્હાઈટ ડવાર્ફ, ન્યુટ્રોન સ્ટાર, બ્લેક હોલ એવા મડદાં બની જાય છે. આપણે બ્રહ્મ સંયોગ અને બ્રહ્મ ઉત્કાંતિ ના ફરજંદો છીએ.</p>
+<p>45761 પૃથ્વી અને સૂર્ય વચ્ચે 9 કરોડ 30 લાખ માઈલનું અંતર છે સૂર્યમાંથી અપાર શક્તિશાળી વીજભારયુકત કણો કલાકના 16 લાખની ઝડપે છૂટે છે. તેને સૂર્યવાત કહે છે, પણ પૃથ્વી આસપાસનું ચુંબકીય કોચલું (magnetosphere) તેંને પેસવા દેતું નથી. બ્રહ્મસ્ફોટ દ્વારા જયારે બ્રહ્માંડનું સર્જન થયુ ત્યારે એ બ્રહ્માંડનું પંચોતેર ટકા દ્રવ્ય હાઈડ્રોજનને પચ્ચીસ ટકા દ્રવ્ય હિલિયમનુ જ હતું. જાણે બાળકના જન્મ પહેલાનું ગર્ભ પરનું આવરણ પ્લાસેન્ટા. There are millions of black holes in the universe "ડૉ. ચન્દ્રશેખર</p>
+<p>ઘણીવાર એમ બને છે કે પરમ ચૈતન્યવાન પ્રજ્ઞા પુરુષો કે બુદ્ધ પુરુષોની કુંડળી અતિ સામાન્ય દેખાતી હોય છે. અથવા એવી જ કુંડળી કે રેખાઓ ઘણાને હોય છે. તો આની પાછળનું કારણ શું. સૌ પ્રથમ એક વાતની સ્પષ્ટતા કે મોટા ભાગની બધી જ ભવિષ્યવાણી કરતી પદ્ધતિઓ મનુષ્યના અર્ધચેતન અથવા અતીતનો અભ્યાસ કરે છે અને ભવિષ્ય કથન કરે છે. કારણ, સમય અને સંસારની ગતિ રેખાકાર નથી પણ વર્તુળાકાર છે તેથી બેહોશ (સામાન્ય માણસ) માણસ સતત, જન્મો સુધી બધી જ માર્યાદાઓ, આવેગો, સંબંધોનું પુનરાવર્તન કર્યા કરે છે. તેને લીધે તેના ભૂતકાળને જોઈને તેનું ભવિષ્યકથન કરી શકાય છે. જે સંભાવના સ્વરૂપે હોય છે. પણ પેલા ભવિષ્યવેત્તાને કારણે તે કથન આત્મસંમોહનને કારણે સાચું પડે છે. વ્યક્તિ જો ચૈતન્યમય અને ધ્યાનમય હોય તો તે બનાવ કે ઘટના જે સંભાવના માત્ર હતી તે નીવારી શકે છે. કમનસીબે માણસો આ કથનને પત્થર પરની લકીર માને છે. તેથી તે કથન તેની સંભાવના પર મયાર્દા બનીને રહે છે. જો ભવિષ્ય કથન સરસ ભવિષ્ય અંગેનું હોય તો તે વ્યક્તિનું આશ્વાસન બને છે. અને બીજરૂપી સંભાવના રૂપી પડેલો વિકાસ પણ થતો નથી. તેની પાછળ કરવો પડતો શ્રમ કે આયાસ કરવાને બદલે વ્યકિત અહંકેન્દ્રી બની ફર્યા કરે છે. કે તેની સફળતાનું કામ લાખો કરોડો પ્રકાશ-વર્ષ દૂર રહેલા ગ્રહો અને નક્ષત્રો કરશે. બીજો એક ભામ તેના પર સવાર થાય છે. કે તે સમગ્ર બ્રહ્માંડનું કેન્દ્ર છે, તમસવાળી વ્યકિત તો આને લીધે પરિશ્રમ અને સ્વાતંત્ર્યપૂર્ણ પ્રયાસોની ભવ્યતા અને ગરીમા ચૂકી જાય છે. તેથી સ્વાતંત્ર્ય પણ પામતી નથી અને પોતે નસીબ દ્વારા ચાલતું રમકડું છે તેમ માનવા લાગે છે. બ્રહ્માંડમાં માણસ જ એક એવી જાતિ (species) છે, જે હિટલર પણ થઈ શકે અને ગૌતમ બુદ્ધ પણ થઈ શકે. જયારે કાગડો એ કાગડો જ છે, અને ભૂંડ એ ભૂંડ જ છે. પછી તે આજનું હોય કે પચાસ હજાર વરસ પહેલાનું. ચૈતન્ય અને ડહાપણ સાથે સ્વાતંત્ર્ય પણ હોય, જે વિકાસની ગતિ અને પરિમાણ બન્ને આપે છે. મોટાભાગના જવાબદારી સ્વીકારી ન શકવાને કારણે અને પોતાને નિર્ણયો લેવાની નપૂંસકતાને કારણે પોતાનો હવાલો ગ્રહોને સોંપે છે અને માણસ હોવાનો ઈન્કાર કરે છે. માણસ જ્યાબદાર સ્વાતંત્ર્ય વગર પ્રાણીકક્ષાએ આવી જાય છે. અનિવાર્ય જયોતિષ સમજીને પરમ પ્રયાસો કરવા તે જ માણસ માટે ગૌરવરૂપ ઘટના છે. આ વ્યકિતગત અને જવાબદાર સ્વાતંત્ર્યવાળા પ્રયાસો એક એવી ક્ષમતા આપે છે કે જન્મ સમયે અને મૃત્યુ સમયે વ્યકિત પોતાની ક્ષણ, ૠતુ, ગ્રહો, નક્ષત્રો તારાઓ, વિસ્તાર, વ્યકિતઓ પસંદ કરી શકે. આવી પરમ આધ્યાત્મિક વ્યકિત જયોતિષ પાસે ન જાય પણ જયોતિર્ધર પાસે જાય. ગ્રહ-નક્ષત્રોના હિસાબ રાખનાર પાસે ન જાય પણ તે ગ્રહ-નક્ષત્રો બનાવનાર પાસે જાય પલટ્ટાસેનામના એક ભકત તો કહે છે કે જો પકડવાં જ હોય તો જયોતિયને શું પકડવાં ? જયોતિર્ધરને ન પકડીએ.! શકયતાઓના અંધકારમાં તમને પ્રકાશ દેખાડીને માર્ગ કરે છે. તેના ઘારા કેટલાક અંતિમ ધારાઓ (Ultimate law) નો ખ્યાલ આવે છે. જેને સમજવાથી આગળની યાત્રા આસાન 63 440</p>
+<p>પૃથ્વી પરની નદીઓ કેમ આખરે સાગરમાં વિલિન થાય છે. તેવી જ રીતે આપણા હાથમાં રહેલી આયુરેખા, મસ્તિષ્કરેખા, હદયરેખા, ભાગ્યરેખા, સૂર્યરેખા, સ્વાસ્થ્યરેખા વગેરે લંબાતી રહે છે અને અંતે તેની યોગ્ય ક્ષણે તે પરમ ચૈતન્યના અનંત સાગરમાં અને શાશ્વત લહેરોમાં વિલિન થાય છે. જચોતિષ : વિસ્તુત પરિપ્રેક્ષ્ચો :-</p>
+<p>આ વિભાગમાં જયોતિષને અન્ય વિષયના સંદર્ભમા જોઈને તેનો આધુનિક પરિપ્રેક્ષ્ય વિસ્તૃત કરવાની ઈચ્છા છે. જે તેના અન્ય આધારો બની ગયા છે.</p>
+<p>જયોતિષ એટલે અનિવાર્ય ભાગ્યવાદ એવો અર્થ નથી થતો. બે પસંદગીઓ છે, (Fatalism કે Free will) ભાગ્યવાદ કે સ્વતંત્રતા. સાચી વાત તો એ છે કે બન્ને સાપેક્ષ છે. આ સાપેક્ષતા (relatedness of relativity) જ જયોતિષનો સૌથી મોટો આધાર છે. વિશ્વની બધી વ્યક્તિઓ અને વસ્તુઓ એકબીજા સાથે જોડાયેલી છે. આખરે માનવી એ યાંત્રિક મશીન નથી પણ સ્વતંત્ર ઈચ્છા અને બુદ્ધિશકિત ધરાવતું જીવન તત્વ છે. છેલા પાંચ હજાર વરસમાં જયોતિષના ત્રણ તબક્કાઓ આવી ગયા.</p>
+<p>Animistic :- પ્રેતનિષ્ઠ જયોતિષ કે જેમાં લોકો એમ માનતા કે પ્રકૃતિનું</p>
+<p>સંચાલન કોઈ જીવંત વ્યક્તિ કરે છે.</p>
+<p>Mechanical :- યંત્રનિષ્ઠ જયોતિષ કે જે દરમ્યાન લોકોએ એમ</p>
+<p>માન્યું કે સંચાલન માટેની એક નિર્જીવ વ્યવસ્થા છે.</p>
+<p>Mathematical :- ગણિતનિષ્ઠ કે જેમાં લોકો એમ માનતા કે આ</p>
+<p>આખી વ્યવસ્થા ગાણિતિક રીતે આયોજીત છે.</p>
+<p>અલબત્ત આ બધા જ મર્યાદિત અને એકાંગી દષ્ટિબિંદુઓ છે. આ બધાથી હવે આપણી દષ્ટિ વધારે આગળ ગઈ છે.</p>
+<p>લાપ્લાસ (Laplace) એમ કહે છે કે પ્રકૃતિમાં એવો નિયમ છે કે એક જ પ્રકારના કારણોનો પ્રભાવ એક જ રીતે પડતો હોય છે, તેથી કાર્ય-કારણ (Cause and effect) જેવું કશુક નિશ્વિત માળખું છે. બીજું સમગ્ર બ્રહ્માંડમાં કોઈ એક પ્રબુદ્ધ શકિત કે ઉર્જા, એક નિશ્વિત રૂપરેખા, શક્યતાઓ કે સંભાવિતતાઓ સ્વરૂપે હોય છે. અહિં મહાવીરનો સ્યાદવાદ અનેકાન્ત દષ્ટિ યાદ આવે છે. છતાં અસ્તિત્વમાં કાર્લ ગુસ્તાવ યુંગના શબ્દોમાં કોઈ સાપેક્ષ સમકાલીનતા (relative simultaneity) જેવું પણ અસ્તિત્વમાં હોય છે. જેના પરથી ‘‘સમકાલીન’’ અથવા "synchronistic" શબ્દ બન્યો હશે. તેનો અર્થ એ થયો કે સમાંતરે બનતી ઘટનાઓની પાછળ સમાન કાર્યો અને સમાન કર્મો હોય છે ગ્રિહોનો પ્રભાવ એટલે જન્મના કર્મો કે કાર્યોની અસર આપણા અજ્ઞાત કર્મોના ફળને ‘ભાગ્ય’ અથવા ‘અદષ્ટ’ કહેવામાં આવે છે. દરેક જન્મોમાં વ્યક્તિ નવાં કર્મો દ્વારા પોતાનાં ધ્યેય તરફ અગ્રેસર થાય છે. અને આખરે વર્તુળ સમાપ્ત થતા તે ધ્યેય પ્રાપ્ત કરે છે.</p>
+<p>આ કર્મોને આપણે ત્રણ રીતે આળખીએ છીએ.</p>
+<p>(1) સંચિત કર્મ :- એવાં કર્મો જે ગત જન્મોમાં થયાં છે.</p>
+<p>(2) પ્રારબ્ધ કર્મ :- એવા કર્મો કે જે તે અત્યારે કરી રહ્યો છે.</p>
+<p>(3) આગામી કર્મો :- એવાં કર્મો કે જે કરવાનો તેણે વિચાર કર્યો છે.</p>
+<p>આ બધા કર્મો વ્યક્તિના વર્તમાન અને ભવિષ્યનો આકાર ઘડે છે. તે રીતે વ્યક્તિ જ ભાગ્ય કે દુર્ભાગ્યનો સર્જક છે.</p>
+<p>લાખોવસ્કી (Lakhovsky) પોતાના ગ્રંથ "Matter" માં એક સરસ વાત કરે છે અને તે એ છે કે એક ગ્રહ અથવા નક્ષત્ર પરથી આવતી અસર કે કિરણો એ અન્ય ગ્રહ કે તારા પરના વાતાવરણ પર અને તેના પર ધબકતા જીવનના જીવાણુંઓ (Chromosomes)માં સંવેદન (સમ + વેદન) Sympathetic vibration કે resonance પેદા કરે છે. આમ પ્રકાશના કિરણો દ્વારા એક પરથી બીજા ગ્રહો અથવા તારાઓ પર જીવન તત્વ અને સત્વ સંપ્રેષિત કરી ષકાય છે. તેના પ્રમાણ ગર્ભધારણ અને જન્મ સમયે અનેક વિશ્વ રશ્મિઓ (Cosmic Radiation) ફલિત અંડ અને દેહ પર અસરોનો મારો ચલાવે છે. તે જીવ પછી તે જ વિવિધ અને વિશિષ્ટ અસરો નીચે વિકસે છે. પરમ ચૈતન્ય આવી જ રીતે પોતાનો ચેતોવિસ્તાર અનંત સુધી વિસ્તારે છે.</p>
+<p>આદિમથી માંડીને આધુનિક સમયની, બધી જ પ્રજાઓએ મનુષ્ય પરની આકાશી અસર શોધવાના બે રસ્તાઓનો ઉપયોગ કર્યો છે.</p>
+<p>(1.) અંતરદષ્ટિ - (Intution)</p>
+<p>(2.) निरीक्षण - (Observation)</p>
+<p>અલબત્ત આ બન્નેનો ઉપયોગ કરીને વધુ સચોટ રીતે વ્યકિત અંગેની માહિતી તારવી −શકાય અને ત્યારબાદ તેનો યાત્રાપથ દોરી શકાય. આ વાત સાવ સાદી છે કે પાણીના પ્રવાહની દિશા અને પવનના પ્રવાહની ગતિ અને દિશા જાણી લીધા બાદ બોટ કયારે અને કેવી રીતે ચલાવવી તેનો ખ્યાલ આવે અને યાત્રા સરળ બને. કયા ગ્રહોની મદદ મળી રહે છે કયા ગ્રહોના આધિપત્ય નીચે તે છે તે જાણવાથી સાધના સહેલી બને.</p>
+<p>જયોતિષ એ માત્ર ભૌતિક કે વૈજ્ઞાનિક તથ્યો, તારણો અને વિગતોનો સમૂહ નથી. હિટલરની માત્ર તથ્યપૂર્ણ, ભૌતિક અને શારીરિક વિગતો આપીએ તો કેવી લાગે તેનો નમુનો જોઈએ.</p>
+<p>પ્રોપ્લાવોપિથેકસ</p>
+<p>ડાયોપિથેકસ mathbf{V}</p>
+<p>રામાપિથેકસ</p>
+<p>ઓસ્ટ્રેલોપિથેકસ</p>
+<p>હોમો ઈરેક્ટસ</p>
+<p>હોમોસેપીઅન્સ</p>
+<p>આધુનિક માનવ</p>
+<p>કેલ્શીઅમ - 2%</p>
+<p>પ્રાણવાયુ -65%</p>
+<p>કોલસો - 1%</p>
+<p>ફોસ્ફોરસ -1%</p>
+<p>અંગારવાયુ - 3%</p>
+<p>પોટેશીયમ</p>
+<p>સોડીઅમકલોરીન</p>
+<p>મેગ્નેશીયમ</p>
+<p>લોખંડ</p>
+<p>આયોડીન</p>
+<p>સિલિકોન</p>
+<p>માનવજાતિની વાત માત્ર શરીર અને કદના સ્તરે કરી શકાય તેમ નથી. તો પછી તેની ગુરૂ અને શનિના ગ્રહ પર પહોંચવાની વાતો આપણે ભૂલી જવી જોઈએ. માનવી પોતાની વાત કરવા બેસે ત્યારે તેણે તેના શરીર, કદ, તાકાતની વાત નથી કરવાની પણ શક્યતા,કલ્પના, હેતુ, વિચાર, સ્વપ્ન અને ક્ષિતિજની વાતો પણ કરવાની છે. Cosmo-electrial resonators તરીકે કામ કરે છે. તેથી આ અસર નીચે તેનામાં જીવ-વિદ્યુત (Vital electricity) પેદા થાય છે. આ રહસ્ય ઉર્જાને આપણે ‘‘જીવન’’ કહીએ છીએ. તે એમ પણ કહે છે કે આપણા મગજના ઉભારો (Cells Projections)પણ radio-antennae જેવું કામ આપે છે.વ્યક્તિના જન્મ સમયે જીવાણ (Chromosomes) પર જે તરંગલંબાઈ (Specific wave - length) અને તીવ્રતાથી પ્રતિબદ્ધ (Conditioned) થાય છે અથવા ટેવાય છે તે આંદોલન દર (vibratory rate) સાથે હકારાત્મક પ્રત્યાયન (postive communication) કાયમી રહે છે. જયારે જયારે આવી કે અન્ય આંદોલન દર વાળી પરિસ્થિતિ આવે છે ત્યારે તે વિશિષ્ટ રીતે વર્તે છે. કદાચ આવી અસરો આપતા સૂર્યને જગદાત્મા કે કાલાત્મા કહ્યો હશે.</p>
+<p>આપણો વિદ્યુત દ્વારા આકાશી પિંડો સાથેનો સંપર્ક, સતત હોય છે. જેના રાસાયણિક ઘટક તત્વોના પ્રમાણમાં સતત બદલાહટ થતી હોય છે પણ આ સંપર્ક છતાં રહે છે. આપણને ગામનો કલેકટર ઓળખતો હોય છે. તેનો રાજીપો વધારે હોય છે અને આવા પ્રચંડ આકાશી તત્વોના સંપર્ક વિશે અજાણ હોઈએ છીએ. કદાચ આ વાત યાદ કરાવવા માટે જ વેદો सानवीने 'अमृतस्य पुत्र' ४७ छे.</p>
+<p>સૂર્ય અને ચન્દ્રની વધુ અસરકારક યુતિઓ અમાસ અને પૂનમની હોય છે, તેથી તે સમય દરમ્યાન આપણું માનસિક સમતુલન, ઈચ્છાઓ, ભાવો, આવેગો, વિચારોમાં વધુ ચડ-ઉતર જોવા મળે છે. કેટલાક સર્વેક્ષણોમાં એ જોવા મળ્યું છે કે પૂનમ દરમ્યાન મનનું, કલ્પનાનું, તરંગોનું આવેશોનું આધિપત્ય વધી જાય છે. અને આવેગાત્મક કૃત્યોનું પ્રમાણ પણ વધી જાય છે. દા.ત. આત્મહત્યા, ખૂન, પાગલપન (ઉન્માદ) આ કારણને લીધે જ પાગલો માટે હિન્દીમાં ‘‘ચાંદમારા’’ અને અંગ્રજીમાં 'Lunatic' (Luna - ચંદ્ર) શબ્દ આવ્યો છે. આનું કારણ એ છે કે લોહી એ એવું પ્રવાહી છે કે જેમાં 80 ટકા સોડીયમ, 4% કેલ્શીઅમ, 4% પોટેશીઅમ. આમ તો આપણી ઉૈતે સમુદ્રના પાણીમાંથી થઈ એમ કહેવાય છે. તેથી લોહી અને સમુદ્રના પાણીમાં ઘણી સામ્યતા છે. તેને પરિણામે સૂર્યનો જ પ્રભાવ પણ બન્ને પર સરખો જ પડે છે. ઉનાળામાં અગાશી પર પડેલી ડોલનું પાણી ધગધગી જાય છે. કારણકે સૂર્યના ગભકેન્દ્રનું તાપમાન 5500 સે.ગ્રે. અને જવાળાઓ (Corona) નું 5500 સે.ગ્રે. છે. તો આ તાપમાનની આપણા સંવેદનશીલ ચિત્ત પર કેવી અસર થતી હશે. તેની કલ્પના કરો. આ સૂર્ય-ચન્દ્રની આવી અગત્યતાને લીધે જ જન્મ-<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">1</a></sup> અને સાત રંગોની વિવિધ અસરો. આને spectrum અથવા વાર્ગછટા કહે છે કે જેમાં દરેક રંગને અલગ તરંગલંબાઈ, તીવ્રતા અને અસર હોય છે. આ દરેક રંગોને પોતાનું મનોવિજ્ઞાન છે. તે વિગતો અહિં પ્રસ્તુત છે.</p>
+<p>પ્રાચિન વનસ્પતિશાસ્ત્રમાં પણ એવા કેટલાય વૃક્ષો કે ખેતી અંગેના નિયમો છે જેમાં એવું દર્શાવામાં આવ્યુ હોય કે જે તે વૃક્ષ કે ખેતીને અમાસ કે પૂનમ દરમ્યાન વાવી કે શરૂ કરવી અથવા તો તેની વૃદ્ધિ અને વિકાસ આ સમય દરમ્યાન ઝડપી હોય છે. આધુનિક સમયમાં આ સંશોધન અને પ્રયોગ ડૉ. એલ. કોલિસ્કોએ અત્યંત સફળતાંપૂર્વક કર્યો છે. ્રુદા.ત. તેના પ્રમાણે કર્ક - સંક્રાન્તિ પછી પૂનમ સુધીની ચડતી કલા (ચંદ્રની) એ (ગોધૂમ) ઘઉંની ખેતી સરસ થાય છે.</p>
+<p>શ્રી વરાહમિહિરાચાર્યે પોતાના ગ્રંથ ‘‘બૃહત્-સંહિતા’’ માં રોગચાળાઓ અને પ્લેગને આકાશી પરિવર્તનોની અસર રૂપે દેખાડયા છે. આધુનિક સમયમાં પ્રો. ચિજેવસકી (Prof. Tchijevsky) એ influenza ને 11.3 વરસે દેખાતા સૂર્ય - કલંકની અસરથી થતો રોગ કહ્યો છે. ડૉ ફાઉર અને ડૉ સાર્દ્રએ (Dr. Faure and sardou) તો એમ પણ સર્વેક્ષણ કર્યુ છે કે જયારે સૂર્ય-કલંકો મહત્તમ હોય છે. ત્યારે spinal meningitis પણ મહત્તમ હોય છે. તેવી જ રીતે આપણે શીતળાને મંગળ - જન્ય બિમારી કહેતા હતા. એક એવું પણ તારણ કાઢવામં આવ્યું છે કે ચુંબકીય વિક્ષેપો અને તોફાનો ત્યારે વધી જાય છે. જયારે ગ્રહો વચ્ચે 90° નો 180° ખૂણાઓ બને છે. આવી જ રીતે asteroids અને meteors સાથે પણ ઘટતી હોવી જોઈએ.</p>
+<p>ડૉ. સેવેન્ત અરીહનિયસ (Dr. sevente Arrhenius) તો સર્વેક્ષણ બાદ એમ જણાવે છે કે મોટાભાગની સ્ત્રીઓનો માસિક-ધર્મ ચંદ્રમાસની એક નિશ્વિત તિથિ પર થતો હોય છે. વ્યક્તિગત રીતે જોઈએ તો માસિક - ધર્મ એવા સમયે ઘાય છે કે જયારે ચંદ્ર જન્મ -પત્રીમાંના એક નિશ્વિત સ્થિર બિંદુ પર આવી પહોંચે છે.</p>
+<p>ઉપરોકત દષ્ટાંતો સિવાય એ નિર્વિવાદ વાત છે કે પંચમહાભૂતના પાંચેય તત્વો આપણાં સમગ્ર અસ્તિત્વને જબરદસ્ત રીતે અસર કરે છે. આ બધા ઉદાહરણો એ વાત સાબિત કરે છે કે આપણે સ્વતંત્ર ટાયુ જેવાં એકમ નથી પણ બધા સાથે જોડાયેલા અને પ્રભાવ સ્વીકારતા અને પ્રભાવ પાડતા એવા ચૈતન્યવાન એકમો છીએ. તથ્યો બદલાઈ શકે છે, અને બદલાણા છે, પણ આ પાછળનો તર્ક એ વાસ્તવિકતા છે.</p>
+<p>આધુનિક વિજ્ઞાન અને જયોતિષશાસ્ત્રે તાલમેલ બેસાડીને કેટલાક સંશોધન કર્યો છે. જેમાં કેટલાક નવા તથ્યો બહાર આવ્યા છે દા.ત.</p>
+<p>ડૉ. ફ્લીઝે (Dr. Fliess) જંતુઓ પર ૨૩ અને ૨૮ દિવસના વર્તુળો અસર આપે</p>
+<p>છે. તેવું સંશોધન કર્યુ છે.</p>
+<p>અંદર ચન્દ્ર પ્રમાણે પુનરાવર્તિત થવાની પ્રવૃત્તિઓ (Lunar periodicities) નું</p>
+<p>અસ્તિત્વ સાબિત કર્યુ છે.</p>
+<p>ન્યુયોર્કના શ્રી એચ. એલ. મુરે વરસાદ અને આર્થિક સ્થિતિના વર્તુળોને શુક્રના અષ્ઠ</p>
+<p>-વર્ષીય વર્તુળ નો સહસંબંધ સાબિત કર્યો છે.</p>
+<p>ડૉ. બુડાઈ તો એમ કહે છે કે સમગ્ર જીવ જગતની કામેન્દ્રિય સૌથી વધુ સક્રિય પૂનમ</p>
+<p>દરમ્યાન હોય છે. તે વધારામાં એમ પણ કહે છે તે દિવસે અત્યંત કઠોર છાલ મૃદ્</p>
+<p>બની જાય છે.</p>
+<p>ત્વચા રોગ (Skin), ઉન્માદ (Schizophrenia) અને મૃગી (epilepsy) રોગ પર</p>
+<p>ચન્દ્રની અસર વધારે થાય છે.</p>
+<p>સંશોધન દ્વારા એમ જાવવા મળ્યું છે કે ચન્દ્રની ઘટતી કલા સમયે વાવેલાં વૃક્ષો કરતા</p>
+<p>વધતી કલા સમયે વાવેલા વધુ ઝડપે ઉગે છે.</p>
+<p>અમાસ ઉપર ઝેરની અસર વાળા દર્દીઓનો દુખાવો વધી જાય છે.</p>
+<p>સમુદ્રના જીવોનું જાતિય જીવન ચંદ્ર પર પણ નિર્ભર હોય છે.</p>
+<p>પૂનમ અને અમાસની ભરતી સમયે ભરતી-ઓટનું બળ વધારે હોય છે. જે અન્ય પર</p>
+<p>તેની વધુ અસરો આપે છે. બે પ્રબળ ગ્રહોની યુતિ દેખીતી રીતે જ વધુ પ્રભાવકારી</p>
+<p>હોય છે. આ પાટે પ્રાકૃતિક ઘટનાઓ જેવી કે ધરતીકંપ, જવાળામુખી, વાવાઝોડા,</p>
+<p>ભૂ-સ્ખલનની એક તિથિ પ્રમાણે યાદી બનાવીએ તો ખ્યાલ આવે.</p>
+<p>અલબત્ત ઉપરોકત દષ્ટાંતોમાં અન્ય પરિબળો પણ ભાગ ભજવતા હોય છે. પણ આ પરિબળો, સહસંબંધો પણ દુર્લક્ષ સેવવા જેવા નથી. આવા થોડાક આંકડાકીય અભ્યાસો પર પણ નજર નાખીએ. દા.ત. શ્રી કે. ઈ. ક્રાફટે (K. E. Kraeft)ઝયુરિચમાં જન્મ- મરણના આંકડાઓનો અભ્યાસ કરી તેને અલગ તારવ્યા. જે નીચે પ્રમાણે છે.</p>
+<p>પુરુષોની સરખામણીમાં સ્ત્રીઓના જન્મ, દિવસના બધા જ સમયમાં સપ્રમાણ રીતે</p>
+<p>ેંથતા હોય છે.</p>
+<p>ચન્દ્ર નીચલા યામ્યોતરવૃત પ્રાપ્ત થયા પછીની ૪૦ મિનિટ બાદ જાતકોની સંખ્યા ૨૦</p>
+<p>ં થી ૫૦ % ઘટી જાય છે અને દેશાન્તરવૃતની સાથે જયારે ક્ષિતિજ થી ૬૦°ના અંતરે</p>
+<p>પહોંચે છે ત્યારે તે સંખ્યા ફરી વધી જાય છે. આ નિરીક્ષણ તેણે ૨૨૧૮ જાતકો પર</p>
+<p>કર્યું છે.</p>
+<p>પુનમને દિવસે પુરુષ જાતકોની સંખ્યા ઘટી જાય છે અને પૂનમ બાદ અઢી દિવસે તે</p>
+<p>સુખ્યા વધી જાય છે.</p>
+<p>ચન્દ્ર દક્ષિણથી સૂર્યમાર્ગ પર (ecliptic)જાય છે ત્યારે જન્મ સંખ્યા વધે છે અને</p>
+<p>જયારે તે પાતબિંદુ પર હોય છે. ત્યારે તે મહત્તમ હોય છે.</p>
+<p>સૂર્યથી પ્રભાવિત થનાર જન્મો પુરુષોના છે અને ચન્દ્રથી સ્ત્રીઓના.</p>
+<p>આવી વાત - સિદ્ધાંતો શ્રી મહર્ષિ પારાશરના ‘‘પ્રાણપદ સિદ્ધાંત’’માં આવે છે. એક અન્ય અભ્યાસપૂર્ણ ઉદાહરણ લઈએ. ફ્રાંસના એક ગણિતજ્ઞ પોલ શોઈનાર્દનું (paul Choisnaurd) જેણે ૧૧૯ પ્રતિભાશાળી વ્યક્તિઓની કુંડળીઓ જોઈ તો ઘણા તથ્યો બહાર આવ્યા.</p>
+<p>એક પણ કુંડળીમાં ચન્દ્ર વૃશ્વિક રાશિમાં ન હતો.</p>
+<p>તેણે જ ૧૪૫૦ સામાન્ય માણસોની કુંડળી જોઈ તો એક અન્ય તથ્ય જોવામાં આવ્યું</p>
+<p>૧૪૦ ની કુંડળીમાં ચન્દ્ર વૃશ્વિક રાશિમાં હતો</p>
+<p>એ તો એક સર્વ સ્વીકૃત વાત છે કે સૈનિકોની કુંડળીમાં મંગળની પ્રચંડ અસર હોય છે પ્રો. એલ્સવર્થ હટિંગટન ( Prof. Ellsworthe Huntington) અન્ય સંશોધનાત્મક તારણો આપ્યા છે.</p>
+<p>આત્મહત્યા, ઉન્માદ અને જાતિય ગુનાઓની સંખ્ય જુલાઈ એને ઓગસ્ટમાં વધે</p>
+<p>સંસારના પ્રસિદ્ધ માણસો ફેબ્રુઆરીમાં વધારે જન્મે છે</p>
+<p>સૌથી વધારે ગંભીધાન જૂન મહિનામાં થાય છે.</p>
+<p>અલબત્ત આવા તથ્યો કયારેક અતિ સામાન્યકરણ કરી નાખતા હોય છે. આવા કેટલાક ઐતિહાસિક તથ્યો અને તારણો પણ જોઈ લેવા જોઈએ. દા.ત. છેલ્લા સેંકડો વરસ દરમ્યાન ઘૂમકેતુઓ (અસંખ્ય પ્રકારનાં) દેખાય છે અને તે દરેક સાથે અનેક પ્રકારની પ્રાકૃતિક, રાજકીય, સામાજીક ઘટનાઓ-દુર્ઘટનાઓ યોગાનુયોગ જોડાયેલી તેની નોંધો. ઈતિહાસકારોએ લીધેલી છે. તેના અછડતા ઉલ્લેખો આપણે જોઈએ.</p>
+<p>1665 ની લંડનની મહામારી</p>
+<p>1666 લંડનની જબરદસ્ત આગ</p>
+<p>1193 ઈ.પૂ. મિથુન રાશિમાં એક ઘૂમકેતું દેખાયેલો ત્યારબાદ તરત જ મિસરના</p>
+<p>મહારાજા અમેનેમસ (Amenemas) નું મૃત્યુ થયું.</p>
+<p>430 ઈ.પૂ. માં એથેન્સ પર 75 દિવસ સુધી એક ધૂમકેતુ દેખાયા કર્યો અને તરત જ</p>
+<p>પેલોયોન્નીશીઅન યુવ્ક શરૂ થયું.</p>
+<p>365 ઈ.પૂ. માં એક ઘૂમકેતુ દેખાયો અને ત્યારે એલેકઝાન્ડર ધ ગ્રેટનો જન્મ થયો.</p>
+<p>લ્યુસિઅસ પર વિજય મેળવ્યો • ઈ.સ. 539 માં ડિસેમ્બરમાં ધન રાશિમાં એક ઘૂમકેતુ દેખાયો જે લગભગ ચાલીસ</p>
+<p>દિવસ દેખાયો. તે સમયે એન્ટીઓક (Antioch) માં ૩ લાખ લોકો ધરતીકંપને</p>
+<p>લીધે મરી ગયા.</p>
+<p>ઈ.સ. 546 માં એક ઘૂમકેતુ કોન્સેન્ટીનોપલ પર દેખાયો અને દેખાયો ત્યાં સુધી</p>
+<p>દરરોજ દસ હજાર માણસો મરતા રહ્યા.</p>
+<p>ઈ.સ. 1106 માં પૂર્વ દિશામાં એક ધૂમકેતુ દેખાયો અને ધર્મયુદ્ધો શરૂ થયાં.</p>
+<p>જુન 1453 નો ઘૂમકેતુ (જે હેલીનો ઘૂમકેતુ મનાય છે) તે સમયે તુર્કો એ કોન્સ્ટેટીનોપલ</p>
+<p>પચાવી પાડ્યું. 1682માં દેખાયો ત્યારે કેટાનામાં ધરતીકંપ અને 60000 લોકો મર્યા.</p>
+<p>કરી જયારે તે 1759માં દેખાયો ત્યારે ત્રિપોલી, સીરીઆ વગેરેમાં ભૂકંપ થયો.</p>
+<p>એક વાત ફરી વખત કહેવાની ઈચ્છા થાય છે કે આવી ઘટનાઓમાં યોગાનુયોગ વધુ બળવાન હોય છે, અતિ સામાન્યીકરણ હોય છે અને અસંખ્ય પરિબળો પણ કામ કરતા હોય છે. અગાઉ વિસ્તૃત રીતે ચચયિલો બધા જયોતિષશાસ્ત્ર પાછળના વૈજ્ઞાનિક, મનોવૈજ્ઞાનિક, રાસાયણિક, ભૌતિકશાસ્ત્રીય, આંકડાકીય, ઐતિ ડાસિક એવા આધારો કે યાત્રાઓ છે. જેના પર તેની આખી ઉમારત ઉભી છે. આખરે એક સવાલ તો અનંત સમયથી પૂછતો આવ્યો છે કે માનવીને ભવિષ્યમાં શા માટે રસ છે ? જ્ઞાનીની ભૂખ, આતુરતા, ઉત્કંઠા, સલામતી, ચિંતા, ભય કદાચ જવાબની યાદી પણ અનંત સુધી લંબાવી શકાય. એ નવાઈની અને આનંદ પમાડે તેવી હકીકત છે કે સમયને કે કાળને જાણીને જીતી ગયા છીએ તે બાદ પણ ‘હુકમનો એક્કો’ કે ‘જોકર’ તો કાેઈ અન્ય જ ઉતરે છે. કોઈ ત્રીજા પુરુષ એક વચન આખી બાજીને, અંત આપે છે, આકાર બીજો આપે છે અને છતાંય આખી જીંદગી મળેલાં પાનાં ઉતર્યાં કરવાનાં, રમ્યા કરવાનું મને અથવા કમને, ઈચ્છાએ અનિચ્છાએ.</p>
+<p><em>Scan pages 15–34 of the <a href="https://archive.org/details/in.ernet.dli.2015.541208">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p30-1">
+<p>પત્રિકામાં આપણે સૂર્ય-ચન્દ્ર અને લગ્નને આપણે આત્મા, મન અને શરીરને વ્યકત કરે છે. આ સૂર્ય પર દર અગીઆર વર્ષે સૂર્ય-કલંકો કે ધાબાઓ (Sunspots) ના લઘુત્તમ-ગુરૂત્તમ સાથે પણ પુષ્કળ માનવીય પ્રભાવો જોડાયેલા છે. જેનો અભ્યાસ વરાહમિહિરાચાર્યથી માંડીને એલોટ સુધી બધાએ કર્યો છે.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-3.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: વિષયવસ્તુ">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+વિષયવસ્તુ
+</div>
+</div>
+</a>
+<a href="chapter-5.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. ભારતીય જયોતિષ">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. ભારતીય જયોતિષ
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
