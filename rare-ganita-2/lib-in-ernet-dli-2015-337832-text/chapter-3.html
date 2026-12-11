@@ -1,0 +1,955 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-337832-text/chapter-3.html">
+<link rel="prev" href="chapter-2.html">
+<link rel="next" href="chapter-4.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>সূচীপত্র - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+সূচীপত্র
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Jyotish-ratnakar (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভূমিকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+প্রকাশকের নিবেদন
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+সূচীপত্র
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-3.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+সূচীপত্র
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+সূচীপত্র
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. জ্যোতিষ-রত্নাকর
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. তিথি-চক্র
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. পিশাচ-প্রশ্ন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. রাক্ষসী-বিচা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. প্রত্যঙ্গ-বিবেক
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. বদন-দর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. দৈব-জ্ঞান
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. দৈব-শান্তি
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+সূচীপত্র
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">সূচীপত্র<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">সূচীপত্র<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>সূচীপত্র</p>
+<p>পষ্ঠা বিষয়</p>
+<p>বিষয়</p>
+<p>PÈI</p>
+<p>সংজ্ঞাও পরিভাষা</p>
+<p>ষড,বৰ্গ ক্রাদি সংজ্ঞা</p>
+<p>মুন্সত্রি কোণ পুরুষাদি সংজ্ঞা</p>
+<p>হোৱা যুগ্মাদি সংজ্ঞা</p>
+<p>নেৰান বিষমাদি সংজ্ঞা</p>
+<p>ৰুগ দেকাণ চরাদি সংজ্ঞা</p>
+<p>শহন দ্বেকাণ দিবাদি সংজ্ঞা</p>
+<p>মিশ্ৰ-দ্ৰেকাণ অগ্যাদিসংজ্ঞা</p>
+<p>সৌম্যরণ-দ্রেকাণ পূৰ্বা দি সংজ্ঞা</p>
+<p>ফলপুষ্পযুত দ্ৰেকাণ রাশিদিগের বর্ণ</p>
+<p>রত্বভাণ্ডান্বিত দ্রেকাণ সপ্তবিংশ নক্ষত্ৰ<sup id="fnref:p10-1"><a class="footnote-ref" href="#fn:p10-1">1</a></sup></p>
+<p>বিষয়</p>
+<p>981</p>
+<p>বিষয়</p>
+<p>প্ৰষ্ঠা</p>
+<p>শরান্দিত গ্রহ</p>
+<p>নবতারা-চক্র</p>
+<p>2 505</p>
+<p>মাৰ্গগত গ্ৰহ<sup id="fnref:p11-1"><a class="footnote-ref" href="#fn:p11-1">2</a></sup> বিষয়</p>
+<p>পঠা</p>
+<p>পঠা</p>
+<p>বিষয়</p>
+<p>দিবা-পরিমাণ</p>
+<p>গ্রহসঞ্চার-গণনা। প্রত্যেক দিবা কত দণ্ডে শেষ হয়,</p>
+<p>রবি</p>
+<p>তাহারই বিবরণ দিবামান-চক্র</p>
+<p>রবি চন্দ্র ভিন্ন অন্ত গ্রহ অর্থাৎ</p>
+<p>মঙ্গল, বুধ, বৃহস্পতি, শুক্র, শনি,</p>
+<p>স্থার উদয়ান্ত নিরপণ</p>
+<p>রাছ এবং কেতুর সঞ্চার গণনা ( ঘড়ী মিলাইবার জন্ম ঘণ্টা মিনিট</p>
+<p>কোষ্ঠী-প্রকরণ হিশাবে)</p>
+<p>জন্মমাস</p>
+<p>অয়নাংশনির্ণয়</p>
+<p>জনাপক অন্ননাংশ-নির্ণয়</p>
+<p>জন্মবার ঐ ( অসমতে )</p>
+<p>ৰনাতিথি অয়নাংশ-চক</p>
+<p>জনানকত সন-তারিখ-গণনা</p>
+<p>জন্মযোগ</p>
+<p>201</p>
+<p>পৃষ্ঠা</p>
+<p>বিষয়</p>
+<p>বিষয়</p>
+<p>বিপুতাব</p>
+<p>জায়াভাৰ</p>
+<p>মক্ত</p>
+<p>নিধনভাব</p>
+<p>ৰুখ</p>
+<p>991</p>
+<p>981</p>
+<p>বিষয় বিষয়</p>
+<p>মঙ্গন্থ দশায়ামন্তদিশা</p>
+<p>200 মকলস্য</p>
+<p>( তস্থ নিজ্ঞান্তদিশ৷ ) ৰুধস্য</p>
+<p>মন্দলন্দ্র দশায়াৎ বুধস্তান্তর্দ্দশা শনেঃ</p>
+<p>মজসস্থ দশায়াং শনেরস্তদ্দশা বৃহস্পতে:</p>
+<p>মঙ্গলস্য দশায়াং ওবোৰস্তদ্দশা রাহো:</p>
+<p>মক্ষপন্থ দশায়াং ৰাহোৰন্তদ শা ভক্রস</p>
+<p>মঙ্গলন্দ্র মন্দ্রাং শুক্রন্দ্রারদ্র না</p>
+<p>অথ অফ্রিণা। দামান্তান্তদিশা-বিভাগ</p>
+<p>মঙ্গলস্থ দশায়াং রবেরন্তদ শা</p>
+<p>270 রবেদ্দশায়াং রবেরন্তর্দশা</p>
+<p>মঙ্গনন্দ্র দশায়াং চন্দ্রতান্তদশা রবেন্দর্শারাং চন্দ্রস্থান্তদর্শা</p>
+<p>অথ বুধস্থ দশায়ামহন্দ শা</p>
+<p>223 ৰবেদ শায়াং বুজন্তান্তদ শা</p>
+<p>( তন্ত নিজান্তদ্র শা )</p>
+<p>220 রবেন্দ শায়াং বুধস্তান্তদ শা</p>
+<p>বুধস্ত দশায়াং শনেরন্ডফ শা ৰবেন্দ শায়াং শনেৰস্তন্দ শা</p>
+<p>বুধস্য দশায়াং বৃহস্পতেরস্তদ্দ শা রবেন্দ শায়াং বৃহস্পতেরন্তদ শা</p>
+<p>ৰুধস্য দশায়াং রাহোরস্তদ্ধ শা ৰবেৰদ্দ শায়াং ৰাহোৰন্তদ শা</p>
+<p>বুধস্ত দশায়াং শুক্রস্তান্তদ্ধ শা</p>
+<p>225</p>
+<p>১১৯ রবেন্দ শায়াং শুরুস্থান্তদ শা</p>
+<p>বুখস্ত দশায়াং রবেরন্তর্দ্দশা অথ চন্দ্রশ্র দশায়ামন্তদ শাঞ্চলম্</p>
+<p>বুধস্ত দশায়াং চন্দ্রস্তান্ডদিশা</p>
+<p>121</p>
+<p>(চন্দ্রস্থ নিজ্ঞান্ড শা)</p>
+<p>বুধস্ত দশায়াং মঞ্চলস্তান্তদ্দিশা</p>
+<p>অথ শনেদ্দশায়াংমন্তৰ্দ্দশা চন্দ্রস্থ দশায়াং কুজন্থান্ডদ শা</p>
+<p>( তন্স নিজাওদিশা) চন্দ্রন্থ দশায়াং বুধস্তান্তদ শা</p>
+<p>শনেদ্দশায়াং গুরোরন্তদিশা চন্দ্রন্থ দশায়াং শনেরন্তদ শা</p>
+<p>270</p>
+<p>শনেৰ্দ্দশায়াং রাহোরন্তর্দ্দশা চন্দ্রন্থ দশায়াং 'গুরোরন্তদ'শা চন্দ্রন্থ দণায়াং রাহোরস্তন্দ শা</p>
+<p>শনেদশায়াং অক্রস্যান্তদশা</p>
+<p>274</p>
+<p>শনেদশায়াং দ্ববেদ্বন্তদ শা চন্দ্রন্থ দশায়াং শুক্রন্থান্ডদশা</p>
+<p>শনেদ শায়াং চন্দ্রপান্তদ শা চন্দ্রন্থ দশায়াং রবেরস্তর্দ্দশা</p>
+<p>[ xii ] ৰিষয়</p>
+<p>পঠা</p>
+<p>বিষয়</p>
+<p>901 শনেন্দ শায়াং মকসন্তান্তদ শা</p>
+<p>শুক্রন্থ দশায়াং রাহোরস্তদ শা</p>
+<p>224</p>
+<p>285 শনেন্দ শায়াং বুধস্তান্তদ শা</p>
+<p>173</p>
+<p>অথান্তদ্দশারিষ্টম্ অথ গুরোদ্ধ শায়ামস্তদ্দ শা</p>
+<p>দশারিষ্টভঙ্গযোগ গুরোদ শায়াং রাহোরন্তদ শা</p>
+<p>१२९ গুরোদ শায়াং শুরুস্তান্তদ শা</p>
+<p>অথ প্রত্যন্তদ্দশা গুৰোদ্দ শায়াং রবেরন্তদ শা</p>
+<p>অথ রবেন্দ্র শায়াং রবের্ন্ডরে গুরোন্দ শায়াং চন্দ্রসান্তদ শা</p>
+<p>প্রত্যস্তদ শাফলম</p>
+<p>129 গুরোদ শায়াং কুজন্সান্তদ শা</p>
+<p>রবেদ্দ শায়াং চন্দ্রস্রান্তরে গুরোদ শায়াং বুধস্তান্তদ শা</p>
+<p>প্রতান্তদ শাফলম<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">3</a></sup> বিষয়</p>
+<p>পৃষ্ঠা</p>
+<p>বিষয়</p>
+<p>পটা চন্দ্রন্থ দশায়াং বুধস্তান্তরে</p>
+<p>মঙ্গলন্দ্র দশায়াৎ রবেরস্তরে</p>
+<p>প্রত্যন্তর্দেশাফলম্</p>
+<p>প্রত্যন্তর্দশাফলম</p>
+<p>১৩৬</p>
+<p>181<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">4</a></sup></p>
+<p>[ xiv ] বিষয়</p>
+<p>পৃষ্ঠা</p>
+<p>বিষয়</p>
+<p>পঠা শনেন্দ শায়াং রাহোরস্তরে</p>
+<p>গুরোদ শায়াং বুধস্ঠান্তরে</p>
+<p>প্রত্যন্তদ শাফলম্</p>
+<p>প্রত্যন্তদ শাফলম</p>
+<p>196<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">5</a></sup> ৰিষয়</p>
+<p>পৃষ্ঠা</p>
+<p>ৰিষয়</p>
+<p>পৃষ্ঠা শুক্রন্স দশায়াং চন্দ্রসান্তরে</p>
+<p>অথ জাতচক্ৰম্ ( তন্ত ফলম্ )</p>
+<p>220</p>
+<p>প্রত্যস্তদ শাদলম্</p>
+<p>বামাকোষ্ঠী অথবা ব্বিজ্ঞাতক</p>
+<p>592</p>
+<p>228 শুক্রন্স দশায়াং মঙ্গলন্সান্তরে</p>
+<p>মঙ্গলের ক্ষেত্র</p>
+<p>294</p>
+<p>প্রত্যন্তদ শাফলম্</p>
+<p>বধের ক্ষেত্র শুক্রন্থ দশায়াং বুরস্রান্তরে</p>
+<p>বৃহস্পতির ক্ষেত্র</p>
+<p>প্রত্যন্তদ্দ শাফলম,</p>
+<p>300</p>
+<p>জক্তেৰ কেত</p>
+<p>226 জ্যুন্দ্র দশায়াং শনেরন্তরে</p>
+<p>শনির ক্ষেত্র</p>
+<p>প্রত্যস্তদ শাফলম,</p>
+<p>রবির ক্ষেত্র</p>
+<p>363 শুক্রস্থা দশায়াং গুরোরস্করে</p>
+<p>চন্দ্রের ক্লেন্দ্র</p>
+<p>প্রত্যস্তদ শাফলম,</p>
+<p>28-5</p>
+<p>দম্পতি-বিবেক রবির দশার অন্তদ্দ শা</p>
+<p>200</p>
+<p>ৰৱকন্সার কোষ্ঠীবিচার চন্দ্রের দশার অন্তদ্দশা</p>
+<p>234</p>
+<p>228</p>
+<p>বৰ্ণ মকলের দশার অন্তর্দ্বশা</p>
+<p>200</p>
+<p>ৰিপ্ৰবৰ্ণ বুধের দশার অন্তদ্দশা</p>
+<p>366</p>
+<p>ক্ষত্ৰিয়বৰ্ণ শনির দশার অন্তদ্ধিা</p>
+<p>366</p>
+<p>বৈশ্ববৰ্ণ র্হস্পতির দশার অন্তদ্শা</p>
+<p>শুখ্রবর্ণ ৰাছৰ দশাব অন্তদ’শা</p>
+<p>269</p>
+<p>দম্পতি-মিলন গুক্রের দশার অন্তর্দ্দ শা অন্তদ্ধ শাবিষ্ট</p>
+<p>366 রিষ্টভকযোগ</p>
+<p>দেবগণ</p>
+<p>নরগণ</p>
+<p>নাক্ষত্রিকী দশাচক্র</p>
+<p>রাক্ষসগণ ক্তর চি</p>
+<p>নাড়ীনক্ষত্র</p>
+<p>749 নিত্যদশা</p>
+<p>নৰতারা</p>
+<p>191</p>
+<p>200 ডিম্বচক্র</p>
+<p>রাশি</p>
+<p>195</p>
+<p>[ xvi ] '</p>
+<p>বিষয়</p>
+<p>901</p>
+<p>বিষয়</p>
+<p>পৃষ্ঠ</p>
+<p>রাজঘোটক</p>
+<p>বুধবিষ্টি</p>
+<p>200</p>
+<p>209</p>
+<p>ষডষ্টক</p>
+<p>গুৰুৰিষ্টি<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">6</a></sup><sup id="fnref:p19-2"><a class="footnote-ref" href="#fn:p19-2">7</a></sup></p>
+<p>পৃষ্ঠা</p>
+<p>পৃষ্ঠা</p>
+<p>বিষয় বিষয় রোগীর জীবন-মরণ-গণণা</p>
+<p>পিশাচ প্রশ্ন</p>
+<p>226 তান্ত্রিক প্রশ্ন-গণনা</p>
+<p>অঙ্গবিষ্যা</p>
+<p>200 লাভ-ক্ষতি-গণনা</p>
+<p>229</p>
+<p>রাক্ষসী-বিতা স্থা- য়:খ-গণনা</p>
+<p>সাংজ্ঞান্টক</p>
+<p>202 যুদ্ধে অস্বপরাজয়-গণনা</p>
+<p>२२৮</p>
+<p>পরমাযুর্গণনা xviii ]</p>
+<p>পৃষ্ঠা</p>
+<p>731</p>
+<p>বিষয়</p>
+<p>বিষয়</p>
+<p>245</p>
+<p>যাত্রাকাল</p>
+<p>সিন্ধিযোগ</p>
+<p>288</p>
+<p>951</p>
+<p>বিষয়</p>
+<p>গৃষ্ঠা</p>
+<p>বিষয়</p>
+<p>বলি</p>
+<p>200</p>
+<p>२७৮</p>
+<p>'লিন্</p>
+<p>ৰিহ্বা</p>
+<p>२७२ Txx ] বিষয় 231 বিৰন্ন আয়ুরেখা 235 জন্মকালীন গ্রহসন্নিবেশ পিতৃরেখা 220<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">8</a></sup></p>
+<p>পষ্ঠা</p>
+<p>731</p>
+<p>বিষয় বিষয়</p>
+<p>দকিণ গুহ</p>
+<p>900</p>
+<p>তিলকান্ধ দর্শন</p>
+<p>বক্ষঃস্থল দেহন্থিত তিলাদি চিহ্ন</p>
+<p>650</p>
+<p>দক্ষিণবক্ষ: দক্ষিণভাগ</p>
+<p>400 অস্থুরূপ তিলাঙ্কের অবস্থিতিস্থান</p>
+<p>333.</p>
+<p>দক্ষিণ নান্তি অমুরণ তিলাক-দক্ষিণাক</p>
+<p>ৰাম পৃষ্ঠ</p>
+<p>৬৩৮ দক্ষিণ বাহ</p>
+<p>নিম্ন বামবক্ষঃ পৃষ্ঠদেশ</p>
+<p>ৰাম পৃষ্ঠ দক্ষিণ উদর</p>
+<p>308</p>
+<p>বাম স্বন্ধ দক্ষিণ বক্ষ:স্থল</p>
+<p>বাম উদর</p>
+<p>600 দক্ষিণ উদর</p>
+<p>বাম পাৰ্শ বাম প্ৰষ্ঠ</p>
+<p>বাম নাভি বামজঠর</p>
+<p>দক্ষিণ উদর বাম বাহু</p>
+<p>0.94</p>
+<p>দক্ষিণাক বাম বক্ষ:</p>
+<p>দক্ষিণ পাশ্ব</p>
+<p>080 ৰামস্বন্ধ</p>
+<p>দক্ষিণ জামু বামপার্শ্ব</p>
+<p>বামজজ্যা বামনাভি</p>
+<p>বামাক মধ্যস্তঠৰ</p>
+<p>004</p>
+<p>নিম্ন বাম পৃষ্ঠ মধ্য বক্ষঃস্থল</p>
+<p>ৰাম জন্সা</p>
+<p>680 বাম উদর</p>
+<p>দক্ষিণ উদর মধ্য-উদর</p>
+<p>দক্ষিণাৰ</p>
+<p>082 মধ্য-বক্ষান্থল</p>
+<p>নিয় দক্ষিণাজ বক্ষঃস্থল"</p>
+<p>ৰাম উদৰ দক্ষিণ জভযা</p>
+<p>নিয় বামাক</p>
+<p>দকিণ গুৰু দক্ষিণ বাছমধ্য</p>
+<p>981</p>
+<p>বিষয় বিষয়</p>
+<p>পৃষ্ঠা</p>
+<p>580</p>
+<p>ৰায়ু-প্ৰকৃতি মধ্য-অক</p>
+<p>ৰুৰু-প্ৰব্ৰুতি গুহুদেশ</p>
+<p>অতিশিত্ত ও বিষণ্ণ প্রকৃতি বাম গুরু</p>
+<p>385</p>
+<p>উষ্ণমন্তিষ্ঠ দক্ষিণ গুহ ৰস্তির নিয়তল</p>
+<p>শীতলমন্তিম্ব</p>
+<p>শুক্বমন্তিক দক্ষিণ উদর দক্ষিণ নাডি</p>
+<p>আর্দ্রমন্তিঙ্গ</p>
+<p>080</p>
+<p>082 বাম উদর</p>
+<p>উষণ্ড- ( কঠিন ) হাগয় বামাক</p>
+<p>শীতল- ( কোমল ) স্তুদয়</p>
+<p>080 দক্ষিণাল</p>
+<p>080</p>
+<p>ছমজ-সভ</p>
+<p>আর্দ্র-জন্ম বামগুহ ৰাম জভ্যা</p>
+<p>তীক্ব-প্রতিভা</p>
+<p>088 দক্ষিণ পাশ</p>
+<p>মলিন-প্রতিডা</p>
+<p>000 গুহুদেশ</p>
+<p>প্ৰবল-শ্বতি</p>
+<p>চৰ্বাল-শ্বতি বামাৰ</p>
+<p>003</p>
+<p>উৎকৃষ্ট-বিচারশক্তি শুহাদেশ</p>
+<p>প্ৰজ্ঞা ও বিবেক জারদেশ</p>
+<p>অবিবেৰু ( বিবেচনাশক্তিহীনতা ) 🖉 MINCHM</p>
+<p>380</p>
+<p>ধান্দিকতা দক্ষিণ নিতম</p>
+<p>500</p>
+<p>অধাশ্বিকতা নাভি ও ওহের মধ্যভাগ</p>
+<p>ন্তায়পরায়ণতা ভঙ্ঘা নিতম্ব</p>
+<p>অক্তারপরায়ণতা</p>
+<p>শক্তি ও নাহন</p>
+<p>৫৫৩ চরিত্রান্থমান-বিন্থা</p>
+<p>অসামৰ্থ্য ও ভীকতা পিত্ত-প্রকৃতি</p>
+<p>নিৰ্ভীৰতা</p>
+<p>980</p>
+<p>পৃষ্ঠা</p>
+<p>ৰিষয় বিষয়</p>
+<p>পৃষ্ঠা</p>
+<p>পরশ্রীকাতরতা ৰ্মিতাচাৰ</p>
+<p>018</p>
+<p>000</p>
+<p>ক্ষিপ্রকারিতা অমিতাচার মদনোরাদ ( কামুকতা)</p>
+<p>ৰীৱত্ব ও মহত্ব</p>
+<p>ৰৰ্বাৰ প্ৰক,তি বিশ্বন্ততা</p>
+<p>092 শবিশন্ততা</p>
+<p>দৈব-জ্ঞান বিনয় ও শিষ্টাচার</p>
+<p>কাকচরিত্র</p>
+<p>200 অশিষ্টাচার ও অবিনয়</p>
+<p>প্রথম প্রহর</p>
+<p>৩৬৩ নমুহ; ও স্থুশীলতা</p>
+<p>দ্বিতীয় প্রহর নিষ্ঠুরতা, হঠকারিতা ( গোঁয়ারতামী ),</p>
+<p>ততীয় প্রহর</p>
+<p>অস্থা, অহিতকাজ্ঞা প্রভৃতি</p>
+<p>চতুৰ্থ প্ৰহয়</p>
+<p>068</p>
+<p>তৃষ্টাচরণ</p>
+<p>010</p>
+<p>RUCOR</p>
+<p>360 অষত্ব ও অনবধানতা</p>
+<p>স্বরভেগ</p>
+<p>৩৬৬ সাধুতা ও সত্যকথন</p>
+<p>কাকষাত্রা মিথ্যাকথন</p>
+<p>049</p>
+<p>সাধারণ ফল</p>
+<p>৩৬৯ প্রতারণা ও প্রবঞ্চনা</p>
+<p>বৰ্যফল</p>
+<p>090 চাটুতা ( খোনামোদ )</p>
+<p>স্পন্দন-চবিত্ৰ</p>
+<p>093 উদারতা ও সদাশয়তা</p>
+<p>ক্ষৎপল্পীজ্ঞান</p>
+<p>393 প্রলোভনপরায়ণতা</p>
+<p>909</p>
+<p>জ্যেষ্ঠীপতন-সংবাদ</p>
+<p>390 সভ্যতা ও সমাজকতা</p>
+<p>300</p>
+<p>নরাঙ্কিত বা পতাকা</p>
+<p>096 অমার্জ্জিত বা ইতরপ্রকৃতি</p>
+<p>স্বপ্ন-সিদ্ধি শ্রমনীনতা আলন্ত ও বিশ্রামলিঙ্গ।</p>
+<p>ৰ্যক্তি-বিৰেক</p>
+<p>399 ওঁশান্স, দীর্ঘস্তরতা, উত্তমহীনতা ও</p>
+<p>অবস্থা বিবেক</p>
+<p>ক্ষণ-বিবেক</p>
+<p>অসন্তোষ</p>
+<p>395</p>
+<p>তিথি-বিবেক অতিবিনয়, নিরহঙ্কার ও নীচতা</p>
+<p>690</p>
+<p>বস্তুবিবেক অহঙ্কার ও গর্ব্ব</p>
+<p>ৱাশি বিবেক অতিবিশ্বন্ততা</p>
+<p>690 বাচালতা</p>
+<p>আনন্দে</p>
+<p>বস্তাদিদর্শনে হিতৈষিতা অহিতৈবিতা</p>
+<p>জল দৰ্শনে</p>
+<p>ەران</p>
+<p>প্রচা</p>
+<p>901</p>
+<p>বিষয় বিষয় জনমধ্যে জীবিত-জন্তু দর্শন</p>
+<p>ৰত্বধাৰণ</p>
+<p>640</p>
+<p>392</p>
+<p>বিহিত নক্ষত্রে রত্নধারণের ব্যবস্থা সৌভাগ্যদর্শনে</p>
+<p>গ্রহ বিরুদ্ধে রত্নধারণের কথা অটালিকাদিদর্শনে</p>
+<p>070</p>
+<p>গ্রহশান্তি</p>
+<p>160 সঙ্গীতে</p>
+<p>আবাস বন্ধসমাগমে</p>
+<p>শ্রীরামচন্দ্রের জন্ম-পত্রিকা</p>
+<p>560 ন্থান-পরিবর্ত্তনে</p>
+<p>শ্রীক ফের জন্ম-পত্রিকা</p>
+<p>020 অগ্রিদর্শনে</p>
+<p>শ্রীচৈতন্তদেবের জন্ম পত্রিকা অশ্বাদি আরোহণে</p>
+<p>পণ্ডিত ঈশ্বরচন্দ্র বিষ্যানাগর হত্যাদর্শনে</p>
+<p>৩৮১</p>
+<p>মহাশয়ের জন্ম-পত্রিকা</p>
+<p>028 শবদশনে</p>
+<p>বৰ্দ্ধমানাধিপতি মহাৱাজ মহাতাৰ ধনদর্শনে</p>
+<p>চাঁদ বাহাতুরের যন্ধাদিদশনে</p>
+<p>জন্ম-পত্রিকা</p>
+<p>028 পীড়াদিদর্শনে</p>
+<p>ইংলণ্ডের স্বপ্রসিদ্ধ কবি লর্ড</p>
+<p>৫৮১ ক্রদানে</p>
+<p>বায়রণের জন্ম-পত্রিকা car</p>
+<p>665 ভয়ে</p>
+<p>ফ্রান্সদেশের সম্রাট তৃতীয় মিত্র-মিলনে</p>
+<p>নেপোলিয়নের পুত্রের চম্বনালিপনে</p>
+<p>জন্ম-পত্রিকা</p>
+<p>দৈব-শান্তি</p>
+<p>660</p>
+<p>রুশদেশের সম্রাট তৃতীয় আলেক- গ্রহদোষ-শান্তি প্রভৃতি</p>
+<p>0-10</p>
+<p>জাণ্ডারের জন্ম-পত্রিকা ৰবিচন্দ্রাদির উদ্দেশে</p>
+<p>000</p>
+<p>236</p>
+<p>ভারতেশ্বরী মহারাণী ভিক্টোরিয়ার গ্রহবিকদ্ধের সংক্ষিপ্ত ফলাফল</p>
+<p>৩৮৬</p>
+<p>জন্ম-পত্রিকা গ্রহদোষশান্তির জন্ম,</p>
+<p>৩৮৭</p>
+<p>ফরাসী দেশের সম্রাট, জগদ্বিগ্যাত</p>
+<p>অভয়</p>
+<p>ৰীয়চুড়ামণি নেপোলিয়ন শরীররক্ষাদির নিয়ম</p>
+<p>৬৮৮ নিষিদ্ধ ডোজন</p>
+<p>বোনাপার্টির জন্ম-পত্রিকা</p>
+<p>640</p>
+<p>960 শাচার</p>
+<p>গ্রহসঞ্চার চক্র</p>
+<p>026</p>
+<p>দৈৰ-বাণী চক্ৰ ৰ্বচ</p>
+<p>স্থচীপত্র সম্পুর্ণ</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0010.jpg" alt="Page 10 of the scan: a picture, a plate or a page with little text." loading="lazy" width="527" height="739">
+<figcaption><strong>Scan page 10.</strong> Page 10 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0022.jpg" alt="Page 22 of the scan: a picture, a plate or a page with little text." loading="lazy" width="527" height="739">
+<figcaption><strong>Scan page 22.</strong> Page 22 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 10–27 of the <a href="https://archive.org/details/in.ernet.dli.2015.337832">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p10-1">
+<p>রৌদ্র-দ্রেকাণ</p>
+<p>উদ্ধমুখগণ নক্ষত্র</p>
+<p>উন্ততাম্ব দ্ৰেকাণ</p>
+<p>অধ্যেমুখগণ নক্ষত্র</p>
+<p>নিগড়-দ্ৰেৰাণ</p>
+<p>ধ্রুবগণ নক্ষত্র</p>
+<p>ব্যাড় দ্বেকাণ</p>
+<p>ভীক্ষগণ নক্ষত্র</p>
+<p>পাশধর-ব্রেকাণ</p>
+<p>উগ্রগণ নক্ষত্র</p>
+<p>পক্ষী দ্রেঙ্গাণ</p>
+<p>লঘুরণ নগত</p>
+<p>তুৰ ও মৃতৃৰ স্থান</p>
+<p>মৃতগণ নকত্র</p>
+<p>নীচ ও স্থনীচ স্থান</p>
+<p>মৃহতীক্ষগণ নক্ষ্য</p>
+<p>নবাংশ</p>
+<p>চরগণ নক্ষত্র</p>
+<p>ষাদশাংশ</p>
+<p>পুরাম নক্ষত্র</p>
+<p>ত্তিংশাংশ</p>
+<p>গ্ৰহসংজ্ঞা</p>
+<p>ষুহুর্ত্তমান</p>
+<p>বারাধিপত্য</p>
+<p>নক্ষত্রবিভাগ জনাতারা গ্রহের মিত্রামিত্র ও সম সংজ্ঞা Herory-Stat গ্রহমিত্র-১ক্র বিপদ তাবা&#160;<a class="footnote-backref" href="#fnref:p10-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-1">
+<p>50 ডাংকালিক মিত্ৰতা ক্ষেম তারা পাণ-তাৰা</p>
+<p>চিরগঞ্জিকা াচাত-ভট বষ্ট-তাৰা মিত্র-তারা বাৰগণনা ন্দতিমিত্র-তারা প্ৰকারান্তৰ ( শকাৰ্বামতে ) ( বাঙ্গালা সনমতে ) নারী-নক্ষ্ত্র ( ইংরাজী সনমতে ) নক্ত্রণাদ বিষুবরেখা</p>
+<p>তিথি গণনা শতপদ-চক্র শকাস্বামতে বাঙ্গালা সনমতে à 500 ইংরাজীমতে অয়নমঙল কান্তিপাত অয়নান্তবিন্দ</p>
+<p>নক্ষত্র গণনা ঐ উদাহরণ অয়নান্তবৃত্ত উত্তরায়ণ ও দক্ষিণায়ন</p>
+<p>মাস-পরিমাণ অস্বন শায়ন ও নিরয়ন অয়নাংশ কোন মান কত দিনে শেষ হয়, দীপ্তাংশ ভাহারই বিবরণ দগ্বিত বা অন্তমিত গ্ৰহ মাৰমান চক সূক্ষ পঞ্চাঙ্গগণনা অন্মকরণ সঞ্চার ও স্থিতিপলাদির সহিত জন্মরাশি সংক্রাস্তি, বার তিথি, নক্ষত্র, জনালগ্ন যোগ ও করণ-নিরপণ, অয়নাংশ-বিযুক্ত লগমান সংক্রান্থি-নিরপণ ন্ধনাপত্রিকা কুট-সংক্রান্তি জাতক-চক্র ও তদগত গ্রহগণের শংক্রান্তি-চক সাধাৰণ বিৰৱণ বারগণনা তহুভাব তিথি, নক্ষত্র ও যোগ-পণনা ধনভাব তিথি-চক্র সহজভাব ত্ত্যহম্পর্শ-গণনা বস্তাব রাশি-গণনা পুত্ৰভাব বুহস্পতি ধৰ্মভাব কৰ্মডাব শনি আৰম্ভাব রাশিগণ কর্ত্তক নরদেহ-বিভাগ 505 ব্যয়ভাব রাশিগত গ্রহুগণ ৰুর্ত্তক নরদেহ- লগ্ন বা প্রথম স্থান বিভাগ ( রবি ) দ্বিতীয় স্থান তৃতীয় স্থান (চন্দ্র) চতুৰ্থ স্থান (মক্ল) পঞ্চম স্থান ( ৰুধ ) ষষ্ঠ স্থান ( রুহুম্পতি ) সপ্তম স্থাস ষষ্টম স্থান নবম স্থান দশাফলবিচার 208 নাক্ষত্ৰিকী দশা দশম স্থান একাদশ স্থান স্থলদশার ফল ৰাদশ স্থান অন্তৰ্দ্দশাৰ ফল 204 গ্ৰহণের যোগ ও দুষ্টিস্থান ওকন্ত দশায়াং রাহোরন্তরে সৌভাগ্যযোগ প্রত্যন্তর্দশাফলম, 204 হুৰ্ভাগ্যৰোগ গ্রহাণাং স্থলদশাফলম্। গ্রহ প্রকৃতির সহিত মানব-প্রকৃতির 200 সমস্ব বিচার ( ब्रादः ) রবি ( গ্রহগণের শ্বরণকথন ) 623&#160;<a class="footnote-backref" href="#fnref:p11-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>গুরোদ্দ শায়াং শনেরন্তদিশা</p>
+<p>রবেন্দ শায়াং মঙ্গলন্তান্তরে অথ রাহোদ শায়ামন্তদ শা</p>
+<p>555</p>
+<p>প্রত্যন্তদ শাফলম</p>
+<p>252 রাহোন্দ শায়াং শুক্রস্যান্ডন্দ শা</p>
+<p>রবেদ্দ শায়াং বুধস্তান্তরে ৰাহোন্দ শায়াং রবেরতক শা</p>
+<p>প্রত্যন্তদ শাফলম</p>
+<p>500 ৰাহোন্দ শায়াং চন্দ্ৰসান্তদ শা</p>
+<p>রবের্দ্দশায়াং শনেরস্তরে রাহোন্দ শায়াং মঙ্গলস্যাতদ শা</p>
+<p>প্রত্যন্তদশাকলম</p>
+<p>101 রাহোন্দ শায়াং বুধস্তান্তদ শা</p>
+<p>রবের্দিশায়াং গুরোরন্তরে</p>
+<p>555 ৰাহোন্দ শায়াং শনেরস্তন্দ শা</p>
+<p>প্রতাতদিশাফলম</p>
+<p>505 রাহোদ্দ শায়াং গুরোরন্তদ শা</p>
+<p>ৰবেৰ্দ্দশায়াং রাহোরস্তরে</p>
+<p>555 অথ গুৰুতা দশায়াং গুৰুতান্তদ শা</p>
+<p>প্রত্যন্তদিশাফলম্ তকন্দ্র দশায়াং রবেরতক্ষণা</p>
+<p>ববেদিশায়াং শুক্রসান্তরে তকত দশায়াং চন্দ্রতান্তদ শা</p>
+<p>প্রত্যন্তর্দেশাফলম্</p>
+<p>550</p>
+<p>100 তক্রত্য দশায়াং মঙ্গলস্থান্তদ শা</p>
+<p>অধ চন্দ্রন্থ দশায়াং চন্দ্রন্থান্তরে অক্রন্থ দশায়াং বুধস্থান্তদ শা</p>
+<p>প্রত্যস্তর্দ্ধশায়লম্</p>
+<p>208 শুরুস্ত দশায়াং শনেরস্তদ্র্দশা</p>
+<p>অথ চন্দ্রতা দশায়াং মকনন্তান্তরে শুক্রত দশায়াং গুরোরস্তদ শা</p>
+<p>প্রত্যস্তর্দশাফলম্</p>
+<p>258 চন্দ্রন্থ দশায়াং শনেরন্তবে মঙ্গলন্দ্র দশায়াং চন্দ্রান্দান্তরে প্রত্যস্তর্দশাফলম্ 209 প্রত্যন্তর্দশাফলম্ 284 চন্দ্রন্থ নশায়াৎ গুরোরন্তরে অথ বুধস্ত দশায়াং বুধস্তাস্তরে প্রত্যস্তর্দশাফলম্ প্রত্যস্তদশাফলম্ 702 চন্দ্রন্থ দশায়াং রাহোরস্তরে বুধস্ত দশায়াং শনেরন্তরে প্রত্যন্তদশাফলম, প্রত্যহদ্দশাফলম্ 202 282 ৰুধস্ত দশায়াং গুরোরহুৰে চন্দ্রস্য দশায়াং শুক্রস্যান্তবে প্রত্যন্তদ শাফলম্ প্রত্যন্তদশাফলম্ চন্দ্রদ্য দশায়াৎ রবেরস্তরে বুধস্ত দশায়াং রাহোরস্তরে প্রত্যন্তর্দশাফলম প্রত্যন্তদ শাফলম্ 505 অথ মঙ্গলস্য দশায়াং মঙ্গলস্যান্তরে বুধস্ত দশাগাং শুক্র তান্তরে প্রত্যন্তদ শাফলম্ প্রত্যন্তদশাফলম্ 285 202 মঙ্গলস্য দশায়াং কুজন্যান্তরে ৰুধস্য দশায়াং রবেরন্তরে প্রত্যন্তদশাফলম, প্রত্যস্তদশাফলম্ 282 200 ৰুধস্ত দশায়াং চন্দ্রস্তান্তরে মঙ্গলস্য দশায়াং শনেরন্তরে প্রত্যস্তদশাফগম্ প্রত্যস্তদশাফলম্ 280&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>6 8</p>
+<p>বুধস্ত দশায়াং মঙ্গলস্তান্তরে মঙ্গলস্য দশায়াং গুরোরস্তরে</p>
+<p>প্রত্যন্তদশাফগম্</p>
+<p>প্রত্যস্তদশাফলম্</p>
+<p>306</p>
+<p>288</p>
+<p>অথ শনেন্দ শায়াং শনেরন্তরে মঙ্গলস্য দশায়াং রাহোরন্তরে</p>
+<p>প্রত্যস্তদশাফলম্</p>
+<p>প্রত্যস্তর্দগাফলম্</p>
+<p>300</p>
+<p>শনেদ শায়াং গুরোরস্তরে মঙ্গলস্য দশায়াং শুক্রস্যান্তরে</p>
+<p>প্রত্যন্তদ শাফলম</p>
+<p>প্রত্যস্তদশাফলম্</p>
+<p>385 365 শনেদ শায়াং ভক্রস্তান্তরে গুরোদ্দ শায়াং শনেস্তান্তরে প্রত্যন্তদ শাফলম্ প্রত্যন্তদশাফলম 366 200 শনেন্দ শায়াং ৰবেৰন্তরে অথ রাহোন্দ শায়াং রাহোরন্তরে প্রত্যন্তদ শাসলম্ প্রত্যন্তদ শাফলম, 102 590 শনেদ্দ শায়াং চন্দ্রন্তান্তবে রাহোদ্দ শায়াং ওক্রন্সান্তরে প্রত্যন্তদ শাফলম প্রত্যন্তদশাফলম্ 100 191 শনেদ শায়াং মঙ্গলন্তান্তরে রাহোন্দ শায়াং রবেরন্তরে প্রত্যন্তদশাফলম্ প্রত্যন্তদ শাফলম, ১৬১ শনেন্দ শায়াং বুধস্ঠান্তরে রাহোদ শায়াং চন্দ্রসান্তরে প্রত্যন্তদ শাফলম্ প্রত্যন্তদর্শাফলম্ 165 592 অথ গুরোদ্দ শায়াং গুরোরন্তরে রাহোর্দশায়াং মঙ্গলতান্তরে প্রত্যস্তদ শাফলম্ প্রত্যস্তর্দশাফলম 300 590 গুরোদ শায়াং রাহোরস্তরে ৱাহোর্দ্রশায়াং বুধস্তান্তরে প্রত্যন্তদ শাফলম্ প্রত্যস্তর্দশাফলম 298 318 গুরোদ্র শায়াং ভক্রসান্তরে রাহোদ্দশায়াং শনেরন্তরে প্রতান্তদ শাফলম্ প্রত্যস্তর্দশাফলম, 398 গুরোন্দ শায়াং রবেরুরুরে রাহোদ্দশায়াং গুরোরন্তরে প্রতান্তদ শাফলম প্রত্যস্তদ শাফলম্ 360 196 গুরোদ শায়াং চন্দ্র সান্তরে অথ শুক্রন্দ দশায়াং শুক্রন্দান্তরে প্রত্যন্তদ শাফলস্ প্রত্যস্তদ শাফলম্ 100 399 গুরোদ্ধশোয়াং মঙ্গলন্তান্তরে শুক্রন্থ দশায়াং রবেরন্তরে&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>প্রত্যন্তদ শাফলম</p>
+<p>প্রত্যস্তদ শাফলম্ 160</p>
+<p>296&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>অরিষডষ্টক ভক্তৰিষ্ঠি মিত্ৰবড়ষ্টক শনিরিষ্টি দি-বাদশ রাহরিষ্টি</p>
+<p>204 অরি-ধি-চাদশ কেতৃৰিষ্টি মিত্র-দ্বি-দ্বাদশ নগাধিপতিৰিষ্টি নবপঞ্চম ভত্রহারিষ্টি সাধারণ বিধি পাপগ্ৰহরিষ্টি দম্পতি-মিলন-চক্র জ্ঞেৰাণবিষ্টি 200 অকালমৃত্যু ( বিষ্টকোষ্ঠী ) সর্বারিষ্টভঙ্গ পতাকীচক্র २०४ পরমাযুকোষ্ঠী ও যোগজায়ু গওরিষ্টি 200 আদর্শকোষ্ঠী</p>
+<p>230 দিবাগও পঞ্চতত্বজ্ঞান ও স্বরসাধন নিশাগণ্ড নাগাদিপঞ্চ</p>
+<p>328 সন্ধ্যাগও ইড়া</p>
+<p>239 গওরিষ্টশান্তি পিন্দলা পিছরিষ্টি 200 ক্ষুমা</p>
+<p>274 মাত্রিষ্টি&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-2">
+<p>र्या तिष्ठि</p>
+<p>গণক চূড়ামণি চন্দ্রপ্তি প্রশ্নগণনা</p>
+<p>२२० 209 পাপযুক্ত চন্দ্ররিষ্টি ফলাফল-গণনা</p>
+<p>२२८ লগন্ধ ক্ষীণ চন্দ্ৰৰিষ্টি সময়-গণনা ত্রিংশাংশবিশেষে চন্দ্রবিষ্টি नहेवखन महान ७ कारतन नाम ভৌমরিষ্টি নিরণণ</p>
+<p>254 গমনাগমন-গণনা সত্তামিথাা-গণনা २८० জীবন ও মৃত্যু-গণনা গর্তস্থ-সন্তান-গণনা গর্তসঞ্চার-গণনা কাৰ্য্যসিদ্ধি-গণনা যাত্রাগণনা লাভালাভ-গণনা লান্বিক প্রশ্ন-গণনা 252 ব্যবহার ( মোকদ্দমা ) গণনা শত্রু হইতে জয় পরাজয়-গণনা শত্ৰুৰ আগমন-গণনা 285 কার্যাসিদ্ধি-গণনা প্রবাসীর কুশলাকুশল-গণনা কাৰ্য্যসিদ্ধির কালগণনা 200 প্ৰবাসিৰ গতি-গণনা বিৰাহ-গণনা মাস-গণনা প্রবাসীর কুশলগণনা দিন-গণনা স্থঙ্গাতক-বিজ্ঞাতক-গণনা 205 বৃষ্টি গণনা পঞ্চতত্ত-প্রশ্নগণনা २७२ বছবিষয়-প্রাপ্তি-গণনা সন্তান-গণনা ২৩৩ সামাত্ত-বিষয়-প্রাপ্তি-গণনা পুত্র-কন্যা-গণনা মানসিক চিন্তা গণনা সাধবা-বিধবা-গণনা অপযশ-গণনা ( অর্থাৎ স্ত্রী পুরুষের অগ্রপশ্চাৎ নষ্টত্রব্য-গণনা মৃত্যু নির্ণয় ) শুভদিন দিব্য নারী-গণনা २७८ বারবেলা-কালবেলাদি-নির্ণয় 280 আযুৰ্গণনা গঞ্চতিথি 288 যাত্রাবিধি অমৃতৰোগ ণাপযোগ প্রত্যঙ্গ-বিবেক দিনদগ্ধা 284 কালঘণ্টাযোগ দীৰ্ঘাযুৰ লক্ষণ ২৫৩ মধ্যমায়ুৰ লক্ষণ বিষ্টিভন্তা অল্লায়ুর লক্ষণ মাসম্বা 268 অবম ও ত্রাহম্পর্শ स्ड्या 284 নক্ষামৃতযোগ জামু নিত্ৰ 244 ত্রামুন্ডযোগ নাডি বিষযোগ 289 বৰ্জ্জিত যোগ উদর বন্থি 266 ৰজ্জিত মাস কটি 260 কোন বাবে কোন্ দিক্ গমনে শুভ „ দিকশুল 284 যোগিনী-নির্ণয় ন্ত 269 রাহ-কালানল চক্র শ্বদ্ধ লালাটিক যোগ বাহ কোন ডিথিডে যাত্রায় কিরণ ফল „ 266 মণিবন্ধ কোন নক্ষত্রে যাত্রায় কিরণ ফল ৰজ্জিত নক্ষত্ৰ বা নক্ষত্ৰশূল কর্তন 280 পাণিপৃষ্ঠ ষান্ত্ৰিক কৰণ অঙ্গুলী 202 যাত্রিক লগ্ন কোন্ লগ্নে কোন্ দিকে ৰাত্ৰায়. রোময়াজী তানু মণি চিবুক কোষ শুক্র 592 বোনি 290 মুক্ত নাসা રહર পাৰ্শ্ব নাসাপুট 195 পষ্ঠ কর্ণ গাত্র নেত্ৰ স্বেহ 260 . 295 र्क ৰ ঠঘন্টা কেশ ঞ্জীবা পদাঙ্ক জ্ঞান রুকাটিকা বামপদ ও দক্ষিণপদাদির চিহ্ন 290 কপাল-দর্শন ৰদন দৰ্শন ললাটস্থ চিহ্ণাদি 296 মন্তক 200 সপ্তচত্বারিংশদ্বিধ ললাটলিখন বদন কর-কোষ্ঠী হাস্ত 145 করকোষ্ঠীর প্রকারভেদ শ্বর 266 শৰুকোষ্ঠী २৮७ ক্ষৎ ৰেখা-কোষ্ঠী অধরোষ্ঠ প্রকোষ্ঠরেখা 100 সংস্থাপন মাত্রেখা २३८ উদ্ধৰেখা শনি 226 036 শুক্রের শিখাস্থান রাহ ও কেন্ত 520 রহম্পতির শিখান্থান রহম্পতি २२७ শনির শিখান্তান ৰৰি ও চন্দ্ৰ 229 ৰবির শিখাস্থান&#160;<a class="footnote-backref" href="#fnref:p19-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>8 800 २२৮ রাক্ষনী বিভামতে নষ্টকোষ্ঠী উদ্ধার বুধের শিখান্থান 222 সামূদ্রিকমতে নষ্টকোষ্ঠী উদ্ধার মন্দলের ক্ষেত্র</p>
+<p>020 কৰ, কপাল ও মুখতিলাভ এৰং চন্দ্রের ক্ষেত্র দেহস্থিত চিহ্নের পরস্পর সম্বন্ধ ৰিবিধ বেখা</p>
+<p>৩২২ 500 হন্ত কণাল বেখা</p>
+<p>৩২৩ নষ্টকোষ্ঠী উদ্ধার বৰ্ত্তমান ৰয়োৰেখা লাগ্নিক-প্রশ্নমতে হস্তাঙ্গুলীর নাম এবং অঙ্গুলীর মাস</p>
+<p>পৰ্ব্ব</p>
+<p>028 তিথি ও পক্ষ বয়োপণনা ৩১৪ নক্ষত্র জ্যাপক</p>
+<p>028 রাশি ৰৱপক ন্মতিথি [Skt.] লগ্ৰ-পৰীক্ষা জনমাস দিবা-রাত্রি জন্মবার 074</p>
+<p>950 ৰুৱতারিখ 039 জন্মতাবিধ কেবলিমতে 239</p>
+<p>029 জন্মবাৰ সৌৰ-জগতে গ্ৰহসন্নিবেশ 975</p>
+<p>035&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: প্রকাশকের নিবেদন">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+প্রকাশকের নিবেদন
+</div>
+</div>
+</a>
+<a href="chapter-4.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. জ্যোতিষ-রত্নাকর">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. জ্যোতিষ-রত্নাকর
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

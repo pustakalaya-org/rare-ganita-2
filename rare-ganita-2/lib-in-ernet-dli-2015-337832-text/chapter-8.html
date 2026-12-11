@@ -1,0 +1,537 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-337832-text/chapter-8.html">
+<link rel="prev" href="chapter-7.html">
+<link rel="next" href="chapter-9.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. প্রত্যঙ্গ-বিবেক - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. প্রত্যঙ্গ-বিবেক
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Jyotish-ratnakar (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভূমিকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+প্রকাশকের নিবেদন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+সূচীপত্র
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. জ্যোতিষ-রত্নাকর
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. তিথি-চক্র
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. পিশাচ-প্রশ্ন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. রাক্ষসী-বিচা
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. প্রত্যঙ্গ-বিবেক
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-8.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. প্রত্যঙ্গ-বিবেক
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 প্রত্যঙ্গ-বিবেক
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. বদন-দর্শন
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. দৈব-জ্ঞান
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. দৈব-শান্তি
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 প্রত্যঙ্গ-বিবেক
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-">Chapter 5: প্রত্যঙ্গ-বিবেক<a class="headerlink" href="#chapter-5-" title="Permanent link">&para;</a></h1>
+<h2 id="51-">5.1 প্রত্যঙ্গ-বিবেক<a class="headerlink" href="#51-" title="Permanent link">&para;</a></h2>
+<p>প্রত্যঙ্গ-বিবেক</p>
+<p>মানবদেহের হস্ত, পদ, মস্তক প্রডৃতিকে অঙ্গ এবং অঙ্গুলী, বাস্থ, গ্রীবা, ললাট, নখ, কর্ণ ও নাসা ইত্যাদি অঙ্গের অবয়বসকলকে ‘প্রত্যঙ্গ’ কহে 🕫 মানবের অবয়ব অর্থাৎ এই প্রত্যঙ্গ-সমুদয়ের লক্ষণাদি দৃষ্টে তাহার চিরজীবনের শুডাশুভ লক্ষণাদির বিনির্ণয় হইয়া থাকে। পরিমাণ, প্রকৃতি ও গঠনাদিভেদে প্রত্যঙ্গসকলের লক্ষণভেদ হয়। প্রত্যঙ্গের প্রকৃত পরিমাণ আপন অঙ্গুলীর হুই অঙ্গুল। মধ্যমা তর্জ্জনীর পাঁচ ভাগের চারি ভাগ; অনামিকা মধ্যমার পাঁচ ভাগের চারি ভাগ এবং কনিষ্ঠা অনামিকার পাঁচ ভাগের চারি ভাগ হয়। পদতলের আয়তন চারি অঙ্গুলীও বিস্তার পঞ্চাঙ্গুল, পদতলের উপরিভাগ হইতে অঙ্গুলীর মূলদেশ পর্য্যন্ত স্থানেরও এই পরিমাণ। পার্শদেশ চারি অঙ্গুলী বিস্তীর্ণ এবং আয়তনে পঞ্চাঙ্গুল। সমগ্র পদতলের দৈর্ঘ্য চতুর্দিশাক্ষুল। গুল্ফ, জজ্যা ও জানুর মধ্যবর্ত্তী স্থানের বিস্তার চতুর্দ্দশাঙ্গুল। জন্তথার দৈর্ঘ্য অফীদশাঙ্গুল ও জানুর উপরিভাগের পরিমাণ দ্বাজিংশদঙ্গুল। এইরপে সমগ্র পরিমাণ পঞ্চাশং অষ্ণুলী হয়। জন্ডা ও উরু উভয়ের দৈর্ঘা একরপ। কোষ. চিবুক, দন্ত. নাসিকাপুট, কর্ণমূল এবং নয়নের মধ্যস্থলের পরিমাণ গুই অস্থুল। শিশ্ন, মুখনিবর, নাসাপুট, কর্ন, কপাল, গ্রীবার উচ্চতা ও চক্ষুর আয়তন চতুরঙ্গুল। যোনির বিস্তার দ্বাদশাস্থুল। শিল হইতে নাভি ও নাভি হইতে গ্রীবাস্থলের পরিমাণ দ্বাদশাস্থল। স্তনদ্বয়ের অন্তরস্থান ও মুখমণ্ডলের দৈর্ঘা ধাদশাস্থুল। প্রকোষ্ঠ ও মণিবন্ধের স্থুলতা ধাদশাস্থুল। বস্তি ( তলপেট) ষোড়শাঙ্গুলী বিস্তীর্ণ এবং স্কণ্ধদেশ হইতে কনুইয়ের অন্তর 🗳 ষোড়শাঙ্গুল। উরুদ্ধয় ও ভুজদ্বয়ের দৈর্ঘন দ্বারিংশদন্ধুল। মণিবন্ধ হইতে কন্ইয়ের অন্তর যোড়শাস্থুল, হন্ততলের দৈর্ঘ। ষড়ঙ্গুল এবং প্রসারে চতুরস্থুল অস্থৃষ্ঠ ও তজনার অতরস্থান এই মধ মাস্থুলার পরিমাণের সমান। কর্ণ হইতে অপাঙ্গ (চন্ধুর কোণ) পঞ্চাঙ্গুল। অনামিকা ও তের্জ্জনীর অন্তরন্থান সাগ্ধ এই অঙ্গুল এবং অঙ্গুঠ ও কনিষ্ঠার অত্তর সাগ্ধ তিন অঙ্গুল । এাবা ও ম্থমগুল উভয়ের বিস্তার প্রতেংকের দ্বাদশাস্থুল। নাসিকারস্ক একাস্থ্বনীর চারি ভাগের তিন ভাগ, চক্ষুর তারার পুত্তনীর পরিমাণ ভারার নয় ভাগের একভাগ। মন্তিঙ্গ হইতে ললাটের উদ্ধিস্থ কেশস্থান পর্যান্ত একাদশাঙ্গুল ও পশ্চান্তাগের কেশান্ত পর্যান্ত দশাঙ্গুল। কর্ন ও গ্রীবারু অন্তর সন্তাঙ্গল। পুরুষের বক্ষঃস্থল ও নারীর কটিতল পরিমাণে একরপ</p>
+<p>জ্যোতিষ রহাকর</p>
+<p>280 - নারীর বক্ষঃস্থল ও পুরুষের কটি, এ হয়েরই পরিমাণ অষ্টাদশাস্থুল। পুরুষের সর্ব্বশরীর একশত বিংশতি অঙ্গুল।</p>
+<p>ষে পরিমাণ লিখিত হইল, পুরুষ বা নারীর সমুদয় প্রত্যঙ্গ তাহার নিজাঙ্গুলী ধারা যদি ঐরপে পরিমিত হয়, তবে সেই পুরুষ বা স্ত্রী সংসারে দীর্ঘজীবন ও বহুখন সন্তোগ করে। অধিকাংশ অঙ্গের উক্তরণ পরিমাণ হুইলে মধ্যবিধরূপে আয়ু: ও ধনের অধিকার প্রাপ্ত হয়। ষদি উক্তরূপে পরিমিত প্রত্যঙ্গ অতি অল্পই হন্ন অথবা একেবারেই না থাকে, তবে সে সংসারে অতি অল্লায়ুঃ ও অল্পবিত্ত হইয়া থাকে।</p>
+<p>প্রত্যঙ্গের মধ্যে তিনটি বিশাল, তিনটি গভীর, পাঁচটি দীর্ঘ, পাঁচটি সৃক্ষ, ছয়টি উন্নত, চারিটি হ্রম্ব এবং সাতটি রক্তবর্ণ হইলে, মহা সুলক্ষণ হয়। কপাল, মুখমগুল ও বক্ষঃস্থল বিশাল ; নাডি, কণ্ঠশ্বর ও বুদ্ধি গন্ধীর; স্তনম্বয়ের মধ্যস্থান, বাহুযুগল, দন্তপংক্তি, নেত্রম্বয় ও নাসিকা, এই পঞ্চস্থান দীর্ঘ; দন্ত, অঙ্গুলিপর্ব্ব, নখ, কেশ ও ত্বক্, এই পঞ্চস্থান সৃক্ষ; চক্ষ, কর্ণ, নাসিকা, দস্ত, মুখ ও ঘাড়, এই ছয় স্থান উন্নত ; জন্জ্যা, গ্রীৰা, লিঙ্গ ও পৃষ্ঠ, এই চারি স্থান হ্রম্ব এবং করতল, তালু, অধর, ওষ্ঠ, নখ, নয়নপ্রান্ত, চরণতল ও জিহ্বা, এই অষ্টস্থান রক্তবর্ণবিশিষ্ট হইলে সেই ৰান্তি রাজা বা রাজবৎ মাত্র ও মহাভাগ্যবান্ পুরুষ হইবে সন্দেহ নাই ।</p>
+<p>দীর্ঘায়ুর লক্ষণ--- হস্ত, পদ, পার্থ, পৃষ্ঠ, স্তনাগ্র, দস্ত, বদন, ক্ষম ও ললাট দেশ রুহৎ; অঙ্গুলিপর্বের উচ্ছাস, বাহু ও চক্ষুদ্ব'র দীর্ঘ; জ. স্তনগ্রের মধ্যস্থান 9 বক্ষঃস্তল বিস্তীর্ণ; জিহ্বা, মেচ্ এবং গ্রীবাদেশ খর্বন, নাভি এবং বুদ্ধি গন্তীর ; স্তনদ্বয় অনুচ্চ ও দৃঢ় ; এবণদ্বয় বিস্তৃত ও দীর্ঘ রোমাধৃত; মস্তিষ্কস্থল মস্তকের পশ্চান্তাগে অবস্থিত এবং রানান্তে অঙ্গে অনুলেপন প্রদান করিলে প্রথমে মস্তক হইতে আরম্ভ করিয়া ক্রমেই পদতল পর্যান্ত শুষ্ক হইলে অবশেষে বক্ষাস্থল গুষ্ক হয়। স্বীরসন্ধিস্থান, শিরা স্নায়ুসকল অপ্রকাশিত, অঙ্গপ্রতাঙ্গ দৃঢ়, ইন্দ্রিসমৃদয় স্থির, দেহ উত্তরোত্তর সুন্দর, আক্ষম রোগশৃহা এবং শরীর জ্ঞান ও বিজ্ঞান উত্তরোত্তর সংবর্দ্ধিত।</p>
+<p>মধ্যমায়ুর লক্ষণ—চক্ষুর নিয়তাগে তিন বা ততোধিক ব্যক্ত ও বিস্তৃত (तथा। अम्बद्ध 9 कर्नबन्न भाष्त्रन, भूरहे उर्कात्रथा, नांभिका उन्नछ।</p>
+<p>অল্লায়ুর লক্ষণ—অঞ্চলীর পর্ব্বসকল হ্রস্ব, শিশ্ন বৃহৎ, বক্ষংস্থল রোম এবং মাংসবিহীন, পৃষ্ঠদেশ অপ্রসর, কর্ণযুগল কিঞ্চিদুদ্ধে সন্নিবিষ্ট, নাসার অগ্রভাগ উন্নত, কথা কহিতে বা হাস্য করিতে দত্তের মাংস দৃষ্ট হয় এবং াত্রান্তলকণ হয় অর্থাৎ যে ব্যক্তি উন্নতত্তবং দৃষ্টিপাত করে।</p>
+<p>জ্যোতিষ-রত্নাকর</p>
+<p>প্রত্যঙ্গসকলের আকৃতি-প্রকৃতি ও গঠনাদিভেদে মানবের যেরপ শুডা-- শুভ লক্ষণের বিনির্ণন্ন করা যায়, তাহার সহজবোধের নিমিত্ত প্রত্যঙ্গ ও ভাহার সংক্ষিপ্ত বিবরণ পৃথক পৃথক সংজ্ঞায় লিখিত হইন।</p>
+<p>জন্তবা</p>
+<p>জজ্যার গঠন হস্তিণ্ডের স্থায় হইলে সুলক্ষণ, আর শৃগালের জজ্যার: তুল্য হইলে কুলক্ষণ হয়। যদি আল রোমযুক্ত হয়, তবে সেই ব্যক্তি অগম্যাগমনে বড়ই সন্তুষ্ট থাকে ; ষদি অধিক লোমযুক্ত হয়, তবে নিশ্চয় সে হর্ভাগ্য ভোগ করে; যদি হস্তিগুখাকার জজ্যার প্রতি লোমকুপে এক একটি লোম থাকে, তবে সোভাগ্যের চিহ্ন ও সুলক্ষণ ; শৃগাল-জজ্ঞার তুল্য জন্তবার প্রতি লোমকুপে এক একটি লোম থাকিলে তাহা দরিদ্রের চিহ্ন ও কুলক্ষণ। জজ্ঞার প্রতি লোমকুপে সাধারণতঃ ১ইটি করিয়া লোম থাকিলে মনুষ্ঠ ধীমান, পণ্ডিত, লক্ষীযুক্ত, যশদ্বী ও ভূপতিতুল্য হয়, তিনটি করিয়া থাকিলে দরিদ্র হয় এবং চারিটি করিয়া থাকিলে মহাদরিদ্র হয় জানিবে ৷</p>
+<p>স্ত্রীলোকের জজ্ঞা রোমশূন্স, শিরাবিহীন, সরল, সুগোল ও স্থুল হইতে ক্রমশঃ সূক্ষ, সমান আকার ও স্নিগ্ধ হইলে রাজপত্নী হয়। জজ্যা লোমশূন্য অথবা প্রতি লোমকুপ একটি করিয়া লোমবিশিষ্ট হইলে রাজরাণী, এইটি করিয়া হইলে সুখভাগিনী এবং তিনটি করিয়া হইলে বিধবা ও বহু ১:খভাগিনী হয়।</p>
+<p>জান্থ</p>
+<p>জানুমাংসহীন অর্থাং কৃশ হইলে মনুয়া রুগ্ন ও অল্প ভোগসম্পন্ন হয়, নিম হইলে মনুষ্ঠ স্ত্রীরত হয় ; বিকট হইলে দরিদ্র হয় ; মাংস্যুক্ত হইলে ধনবান্ হয় এবং জানু ও উরুত্বল সমানায়ত হইলে রাজা বা রাজতুল্য সৌঙাগাযুক্ত হয় ৷</p>
+<p>স্ত্রীজ্ঞাতির জানু যদি সুগোলগঠন ও পিশিত লগ্ন ( অর্থাৎ হাড়ে মাসে ড়িত ) হয় ও সন্ধিন্থান উচ্চনীচ না হয়, তবে সেই নারী সোভাগ্যবতী হইয়া থাকে; জানু কৃশ হইলে নারী স্বেচ্ছাচারিণী এবং শিথিল হইলে গ্ৰঃৰভাগিনী হয়।</p>
+<p>জ্যোতিষ-রত্নাকর</p>
+<p>200</p>
+<p>নিতম্ব</p>
+<p>নিতম স্থল হইলে পুরুষ দরিদ্র; মাংসল হইলে সুখডোগী এবং সিংহের তুলা সুদৃঢ় হইলে মহাসৌভাগ্যবান্ হয়।</p>
+<p>স্ত্রীজাতির নিতম মদি সমুরত ও চতুই স অর্থাং উন্নত এবং বিস্তৃত ও মাংস্যুক্ত হয়, তবেই সে সোভাগ্যভাগিনী হয় ; নতুবা আজীবন তাহার অস্থে অতিবাহিত হইয়া থাকে। নিতম্ব কপিথের (কংবেল) ক্রার মুনোল, মাংসল, বিপুল, ঘন ও বলিরেখাহীন হইলে সেই কামিনী রতিসুখবর্দ্ধিনী ও গৃহের লক্ষীম্বরূপা হয়।</p>
+<p>নাভি</p>
+<p>নাভি এশস্ত, গভীর ও দক্ষিণাবর্ত্ত হইলে সুলক্ষণ এবং অপ্রশস্ত, ৰ জেগ্রস্থিৰিশিষ্ট ও কুংসিত বা বামাবর্ত্ত হইলে অতি অলক্ষণের হয়। নাভির মধ্যস্থান মংস্যোদরাকৃতি হইলে মনুষ্ঠ বিপুল ধনাধিপতি হয়; নাভি বিস্তৃত হইলে মনুষ্য সুখী; পাশ্বভাগে বিস্তৃত হইলে দীৰ্ঘজীৰী: সিগ্ন হইলে বহুভোগী; নিয় হইলে ক্লোডোগী; এই বলির মধ্যস্থিত হইলে শূলরোগী; উন্নত হইলে অল্পজীবী; দক্ষিণাবর্ত্ত রেখাযুক্ত হইলে অভি মেধাৰী; ৰামাৰ্ব্ত চিহ্নিত হইলে পভশক্তিসম্পন্ন; ঊৰ্ধমুৰ হইলে ধরদৃষ্ট; অধোমুখ হইলে ওভাদৃষ্ট এবং অভ্যন্তরভাগ পদাকোষের ঙায় ও মনোরম হইলে ভূপতি হয়।</p>
+<p>ষাহার নাভি বিস্তৃত, মাংসল, পদ্মকোষের তুল্য, দক্ষিণাবন্ত এবং মধ্যভাগে ত্রিবলীবিশিষ্ট, সেই ব্যক্তি কখনও জীবনে গুখেডোগ করে না।</p>
+<p>छेन्त</p>
+<p>উদর সমানাকার হইলে মনুষ্য ভোগী, ঘটের ত্যায় দীর্ঘাকার হইলে নিঃর, সর্পতুকা প্রকামত হইলে দরিদ্র এবং রেখাঙ্কিত হইলে দীর্ঘজাবী হয়।</p>
+<p>গ্রীভাতির উপর স্নিগ্নচর্শ্ব, অনুরত, শিরাহীন, কোমল ও সমাকৃতি হটলে সুলকণ হয়। উদর কুন্তাকার বা মৃদলাকার হইলে দরিয়া, ৰবতুল্য বা কুন্মান্তবং হইলে অসংকুকজাতা, অতি বৃহৎ হইলে বন্ধ্যা ও হুৰ্ভান্যৰতী এবং এলম্বিত হইলে স্বতর ও দেবরঘাতিনী হয়।</p>
+<p>জ্যোতিষ-রব্নাকর 366</p>
+<p>বস্তি</p>
+<p>ৰত্তি অৰ্ধাং তলপেট প্ৰশন্ত, কোমল ও শিৱাযুক্ত রেখাছিত হুইলে</p>
+<p>ব্যক</p>
+<p>কটি সিংহকটির তুল্য হইলে সোঁভাগ্যতোগ এবং বানরকটির ভুল্য হেলৈ হণ্ডাগ্যডোগ হইরা থাকে।</p>
+<p>ব্রীজ্ঞাতির কটি ক্ষীণ ও মনোজ্ঞ হইঙ্গে সুসক্ষণ। যে নারীর কটিদেশ অবনত, দীর্থন, চেন্টা ও মাংসবিহীন হয়, তাহার বিপদ উপস্থিত হয়, আর যাহার কটি অভি ধর্বে ও রোমযুক্ত, তাহার বৈধব্য ও হু:খভোগ ছইয়া থাকে।</p>
+<p>বক্ষ:</p>
+<p>ৰক্ষ: বিস্তৃত, উন্নত, মাংসল, অকম্প ( অর্থাৎ বাহা সামাত্র কারণে ৰন্দিত হয় না.) সমাকৃতি ও স্থুগতাসম্পন্ন হইলে সুলক্ষণ। ৰক্ষ: সমতল হইলে ধনবান, কর্কশ, রোমশ ও স্পষ্ট শিরাযুক্ত হইলে দরিয় এবং বন্ধুর বা বিষম অর্থাৎ অসমতল হইলে হণ্ডাগ্যডোগী হয়। যাহার ৰক্ষঃস্থল অভিশন্ন বন্ধুর (উচ্চনীচ) তাহার অন্ত্রাঘাতে মৃত্যু হন্ন।</p>
+<p>ব্রীজাভির বক্ষ: অষ্টাদশ অঙ্গুগী বিস্তৃত, স্থুল, উন্নত, সমতল, লোমশুক্ত ও অনিম্ন হইলেই প্রশস্ত হয়, এরপ নারী কখনও বিধবা হয় না; প্রভাগ পতিপ্রেমভাগিনী ও ঐশ্বর্য্যশালিনী হয়। যে নারীর বক্ষ: इन সমতল, সে ভোগৰতী; যে নারীর নিম্ন, সে দরিদ্রা এবং যে নারীর বক্ষ: বিশাল, সে নির্দায় ও কুলটা হয়। স্ত্রীলোকের বক্ষে লোম উৎপন্ন হইলে সে অচিরাং পতিখাতিনী হয়।</p>
+<p>পুরুষের স্তনের অগ্রডাগ উন্নত না হইলেই সুলক্ষণ জানিবে। বে পুরুষের তানাগ্র বিষম, দীর্ঘ, পীতাভ, স্থল, বিস্তৃত ও উন্নত, সে ব্যাতি निर्मन इस ।</p>
+<p>૨૯૧</p>
+<p>ত্রীৰাতির অনময় বৃত্তাকার, লোমশুরু, স্থূল, খন ও সমোচ্চ হইলেই স্থলকণ আর ডিয়াকার, বিষম, বিংল, উপান্তবিস্তৃত, উপরিভাগ স্থুল, তঙ্গ বা রুল হুইলে মতি কুলক্ষণা হয়। ষাহার বিপুল তনযুগল উদরের উপর পতিত হয়, সে ম্বামিঘাতিনী হয়। ষাহার তনযুগল মূলভাগে সুল হইয়া ক্রমশ: অগ্রভাগে সুন্দ ও রুশ, সে প্রথমাবস্থায় অর্থভোগ করিয়া শেষান্ড্রায় হুংখে পতিত হয়। যাহার দক্ষিণ ন্তন উন্নত, সে পুত্রবতী ও ৰাহার বামগুন উন্নত, সে কয়াবতী হয়। ধাহার ন্ডনময় শোমযুক্ত ও উচ্চনীচ, সে ত্রভাগাবতী ৫ইয়া থাকে।</p>
+<p>গুনহয়ের মগ্রভাগ অনুখ, খামবর্ণ ৬ স্বার্ত্ত হলৈ তাহা ওভ এবং অন্তর্মা, দীৰ্ঘ ও ৰুশ হলৈ তাহা অন্তভজনক হইয়া থাকে।</p>
+<p>স্বন্ধ</p>
+<p>পুরুষের স্বন্ধ কদলীস্কন্ধ ভুল্য বা গরস্কন্ধ ভুল্য হইলে সেই ব্যক্তি রাজা অথবা রাজ্বলা দ্রীভাগ্যবিশিষ্ট হয়।</p>
+<p>ন্ত্রাজাতির স্বদ্ধ গুঢ়সন্ধি, থক্ষ, স্থল, অবনত ও জ্বাটি হইলে ভাহারা অতি ভাগ্যবতী হয়। যে নারীর স্কম বরু, স্কুস ও লোমাবুত, সে ধিবা হয় ও দাসার্ত্তি দারা দিনপাত করে। ক্ষাদেশের অগ্রতাগ উচ্চ ও রুণ হটলে সে নারী বিধবা ও চিরহাঝিনী হয়।</p>
+<p>বান্ত</p>
+<p>বাছদ্বয় বিপুল, হুপোল, নাতিস্থুল, ঈধং বক্র, হন্ডিশুওবং ও আকারুপ্রলম্বিত হইলে অতি স্থদকণ হয়। বাহু লোমযুক্ত হইলে মহয় দরিস্থ ও লো হাঁন হইলে স্থী হয়। হান্তণততৰ বিপুল বাছ অৱ বোমাবৃত হইলে মঙ্গলদায়ক</p>
+<p>স্ত্রীজাতির বাস্ত্রস্থ শির: ও লোমপুরু, নিগুঢ়ান্বি, কোমলগ্রন্থি এবং দোষহীন ও সরল দৃষ্ট হহলে তাহারা অতি শুভলক্ষণ। হয় ; বাছ স্থুল, লোমাবালা ও থব্ব इरेल म नावी विश्व वर कर्म &amp; निर्वावनिष्ठे रहेल क्रम आणिना व्य । 200</p>
+<p>হস্ত</p>
+<p>হন্ত স্তবৃত এবং স্কোমল ও স্কার হটলে শুভ হয়; বানর-ব্যাঘ্র-কাক রাক্ষ্পাদির তুল্য হটলে অন্তভরনক হয়। হন্ত শিরাময়, শুদ্ধ ও বিষম হইলে মহয় দ্বিদ্র হয়, ব্যায়ের হন্ডের তুলা হন্ড হইলে বলবান ও বানরের হন্ডের তুলা হন্ত হইলে নিধন হয়।</p>
+<p>স্ত্রীজাতির হত্তময় দীর্ঘ হইলে স্বামিঘাতিনী হয় এবং যাহার হন্তের মাংস ক্লফবর্ণ, সে নারী চৌর্যাবুত্তি আশ্রায় করে।</p>
+<p>মণিবন্ধ</p>
+<p>মণিবন্ধ ( কব্জি ) নিগুড়, স্তগঠন ও সম্বদ্ধ বিশিষ্ট হইলে জ্বাকণ ; , ছেমযুক্ত ও শব্দবিশিষ্ট হইলে মন্নুয়া অধম ও নিধন হয়।</p>
+<p>স্ত্রীঝাতির মাণবন্ধ অর্থাৎ হাতের কন্তি নিগৃঢ় ও পদ্মপুষ্পের অভ্যন্তরের ন্তায় মনোহর হটলে, সে মহা অলক্ষণ। হয়। ষাহার মণিবন্ধে উদ্ধনাড়ী থাকে, সে নারী পাপাসক্রা, দুঃপভাগিনী এবং ডাকিনী অর্থাৎ ডাইন হয়।</p>
+<p>ক ২ তল</p>
+<p>করতল সিগ্ধ, সম ও লাক্ষার তায় বর্ণবিশিষ্ট হইলে গুভলকণ হয়। বাহার করতল নিম, সে পিতৃধনবিনাশী; মাহার উচ্চ. সে দাতা; মাহার লাক্ষাবর্ণযুক্ত, সে ধনবান; যাহার বিষম, সে দুর্জাগ্যবান; যাহার সংবৃত অথচ নিয়, সে ধনশানী ; যাহার পীতবর্ণ, সে পরস্ত্রীরত এবং যাহার রুক্ষ, সে নির্ধন হইয়া থাকে জানিবে। খ্রীজাতির পাণিতন মৃত্, রক্তবর্ণ, ছিন্তশৃত্ব, প্রশন্ত, মধ্যভাবে উন্নত ও শ্বন্ন রেখাবিশিষ্ট হইলে শুভলকণ হয়।</p>
+<p>পাণিপৃষ্ঠ</p>
+<p>পুরুষের পাণিপৃষ্ঠ সমোচ্চ, ম্বরলোমযুক্ত ও স্থন্দর হইলে শুভলক্ষণ হয়।</p>
+<p>ন্ত্রীজাতির পাণিপৃষ্ঠ সমূহতে, শিরাহীন এবং রোমহীন হইলে স্থলকণ হয়। ৰাছাৰ পাণিপৃষ্ঠ ৰোমবিশিষ্ট, সে পতিঘাতিনী এবং যাহাৰ ৰুশ ও শিবাৰিশিষ্ট, সে অভডভাগিনী হয়।</p>
+<p>জ্যোতিয-রতাকর</p>
+<p>202</p>
+<p>অঙ্গুনী।</p>
+<p>অকুলা রুশ হইলে মন্ত্র বিন্যী হয়, স্থুল চইলে ধনবান, বিরল হইলে দীঘজীৰী, অপত্যবান এবং নিধন হয় ও যাহার অসুসার পর্বসকল দীঘ, সে বাকি প্রবান হুইয়া থাকে। যাহার অঙ্গন্ধর মূলে বা মধ্য ভাগে তামবর্ণের খবরেখা থাকে, দেই ব্যক্তি ৰাজা বা বাজতুলা দৌ ভাগ্য ভোগ করে। যাহার মণিগন্ধ হইতে তিনটি রেখা উঠিয়া করতলমধ্যে প্রসারিত হয়, সেই ব্যক্তি রাজা হইয়া থাকে।</p>
+<p>প্রীজাতির অঙ্গুলী হক্তর্থা, হুগোল, নথবিশিষ্ট, ক্রমস্থন্ন, দীর্ঘল, সরল, উচ্চ, কোমল ও হৃন্দর পর্বযুক্ত হইলে হুলক্ষণ জানিবে। অন্তুষ্ঠ পর্যনুকুসসদৃশ, ক্ষাণাগ্র, অন্তলী গুলি বক্তবর্ণ, শিধাবিশিই, ও উচ্চ ২ইলে নারী দৌভাগ্যবতী হয়। থাহার অঙ্গলী অতিশয় ধর্বাকার, কুশ, বক্র ও বিরল, সে নাবী আজাবন বোগ ভোগ করে, যাহার অক্সলীতে ভিনের অধিক পর্য্য থাকে, সে চিরদিন ত্র্পেডোগ করে। ষাহার অন্থলী সকল চিপ্রিটাগার ( ১০৫৫)), বিষম, রুক্ষ, পৃষ্ঠভোগে রোমবিশিষ্ট, দে অতি এণ্ডভভাগিনী হয় এবং যাহার সকল অস্থনীই নিম্ন, থিবর্ণ অথবা পীতবর্ণ বা শুক্তির ক্রায় বর্ণবিশিষ্ট, সে নারা নিশ্চয় নির্ধন। হইয়া থাকে সন্দেহ নাই।</p>
+<p>নথ হুগোল, কোমল ও উত্তমবর্ণবিশিষ্ট হইলে স্থলকণ হয় ; তুবের আয় অতি লঘু নথ হইলে ক্লীব হয় ; নথ ক্ষুটিত, বক্ৰ ও কুংসিং দৰ্শন হইলে দৰিদ্ৰ হয় এবং · বিবর্ণ নথবিশিষ্ট মন্ত্র্যা পরতর্ককারী অথাৎ পরের কথা লইয়া বিত্রত হয়।</p>
+<p>ৱোমৱাজী</p>
+<p>শরীরের লোমসকল স্থন্ন, কোমল ও হান্দর হইলে শুভগায়ক হয়। উদরে কোমল, স্থন্য ও দক্ষিণাবস্তু রোমখেণা থাকিলে সেই পুরুষ রাজা বা রাজতুল্য দৌভাগ্যশালা হয়, আর উদরে কর্কশ, কুংনিত ও বামাবর্ত্ত রোমশ্রেণা থাকিলে পুরুষ পরদেবক, নির্ধন ও ছাথী হইয়। থাকে।</p>
+<p>স্ত্রীজাতির শরীরে স্থন্ন, সবল ওকোমন লোমশ্রেণী পাকিলে তাহায়া সর্বস্থে- ভাগিনী হয়; আৰু কণিলবৰ্ণ, কুটিল, স্থল ও বিচ্ছিন্ন ৰোমবাজী থাকিলে, 260 छर्छागावछी, विश्वा, इःश्विनी ७ ठोग्राइन्डि-बाखन्नकांत्रिणी हन्न । नात्रीत छम्दात्र উর্দ্বদেশে গোলাকারে এরপ লোমশ্রেণী যদি দৃষ্ট হয়, তবে সে রাজহুলে জন্মগ্রহণ কবিলেও দাসীবৃত্তি কবিয়া থাকে।</p>
+<p>উদরের বলি যদি সরল ও পার্বদেশে মাংসল হয়, তবে এরপ একটি বলি থাৰিলে মন্তয্য শতায়ু;, হুইটি থাকিলে শ্ৰীসম্পন্ন এবং তিনটি থাকিলে রাজাবা অধ্যাপক হয়। যাহাদিগের বলি স্ক্রতাবিশিষ্ট, ভাহারা অগম্যাগামী হয়।</p>
+<p>( a 37</p>
+<p>লিঙ্গ রুশ, গর্বাও রক্তবর্ণ হইলে, সেই পুরুষ মহাদৌ ভাগ্যবান হয়। যদি স্থূল ও রক্তরণ হয়, তাহা হইলেও পুরুষ ভাগ্যবান হয়। লিঙ্গ বৃহৎ হইলে পুরুষ আয়ুমান হয়, ক্ষুদ্র হইলে ধনা হয়, শিরাবে শষ্ট হইলে স্বধী হয় ; বিবর্ণ, স্থল অথবা গ্রন্থিময় হেটলে পুত্রগন্তা-সম্থিত হয়; দাঁঘ ও রুশ হেটলে দ্বিন্দ্র হয়; কুল, বক্র ও দক্ষিণদিকে নত হলৈ পুত্রবান হয়। ক্ষুগ্রালঙ্গ হলৰ বলবান ও যোদ্ধা হয় এবং ৰুৰ্কশ, কঠিন ও স্বাভাবিক পরিমাণ অপেক্ষা অধিকতর বন্ধিত হইলে, পুরুষ দরিন্দ্র, কামুক ও নাচন্ত্রারত হইয়া থাকে।</p>
+<p>ત્ર લ লিকমনি সিগ্ধ, উগত, সমান ও জনর হইলে অলমণ হয়। মণি অওম্বরের উপর পতিত থাকিলে পুরুষ দীর্ঘায় হয়; কুংসিত ও পাও বর্ণ হইলে জব্যহীন ও দরিত্র হয়, মলিন হইলে স্বর্থী হয়; মধ্যভাগ নিয় হইলে কন্তাবান হয় এবং ধাহার রক্তবর্ণ লিক্ষমণি, সে পুরুষ অনেকের গ্রন্ত হয়।</p>
+<p>কে: য</p>
+<p>অওষয় পরস্পর সমান ও অপ্রকাশিত হইলে স্থক্ষণ হয়। কসমান হইলে জ্বীলোকের ন্যায় চকলপ্রকৃতি হয় ; • ম্ববান হইলে অল্পভীবী হয়, দীর্ঘ ও বক্র হুইলে ৰলহীন হয় এবং পরস্পর অসমান ও বৃংসিতদর্শন হইলে পুরুষ এভট ও নিংশ্ব হয় ৷</p>
+<p>জ্যোতিষ-রত্বাকর</p>
+<p>२७३</p>
+<p>100</p>
+<p>শুক্র দরদ, স্থগন্ধ ও উত্তম বর্ণবিশিষ্ট হইলে অভলকণ হয়। পুল্পবৎ স্থগন্ধ হইলে পুৰুষ বাজা, মধুর আয় মিষ্ট গদ্ধ হইলে মহাবনী, আমিষগন্ধ হইলে কণ্ডা- বান, মামিষগন্ধ ও শ্বেতবর্ণ হইলে পুত্রবান, মাংদগন্ধ হইলে অভিশয় ভোগবান, मनगन्त रहेला पाछिक धरः कार्रगन्नगु क रहेला भूक्य पतिष रुवा। वाहात देवथून- কালে ভক্র সম্বর শ্বলিত হয়, দে পুরুষ দীর্ঘজীৰী হইয়া থাকে ।</p>
+<p>যোনি</p>
+<p>বোনি অথপাত্রবং উপ্নভাগে চিন্তৃত ও নিয়ভাগে থম্ম, বিশাল, ত্রিকোণা- কৃতি, সংমিলিতমুধ, স্থপুঢ়বার অপ্রকাশিত ও অন্তর্ম্যামণি, মুষিকগারাবৎ ক্ষুত্র. বিরল ও কোমল, অধ্যকুন্তলারত, উন্নতমধ্য, পদ্মনলতুল্য মনোরম বর্ণ ও পর্শসম্পন্ধ এবং মন্থণ, স্নিন্ধ দক্ষিণাবস্তু রেখাঙ্গিত হইলে অতি শ্রেষ্ঠ লক্ষণাক্রাও ০য়।</p>
+<p>অগভার ও বামাবর্ত্ত রেখান্দিত হইলে নারী হুঃবিনী হয়, বামভাগে উন্নত হইলে কন্তাবতী ও দশ্বিভাগে উন্নত হইলে পুদ্ৰবতা হয়, শঙ্খাবৰ্ত্তৰ২ চিহ্ ধাকিলে বন্ধ্যা হয়, ঝর্পার বা চিল্ট্রাক্তি হইলে দাদারত্তি হয়, বংশ বা বেতস- পত্রবং মপ্রসর ও বক্র এবং হন্তিলোমাং কুৎসিত, অধ্যকুম্ভলাবিষ্ট ও ভীষণ হুইলে অতি অমললগায়না হয় এবং অবথুবাত্বতি, উননিগহুৱতুলা, বছলগোমাচ্চর ও ব্যক্তমুখ হটলে দেই নারী মহাকুপকণ। ও পনর্থনায়িনী হয়।</p>
+<p>মূত্র</p>
+<p>প্রস্রাব নিংশব্দে পতিত হইলে বা দক্ষিণাবর্ত্ত হইয়া পতিত হইলে এথবা একার্বিক ধারাবিশিই চুইলে জলকণ হয়। যাহার প্রস্রাবশতন কালে শব্দ উৎপন্ন হয়, দে দরিন্দ্র ; বাহার মুত্রপতনকালে কখনও শব্দ হয়, কখনও হয় না, দে হুর্তাগ্য এবং ৰাহার প্রস্রাস বিস্তার্ণ হইয়া পতিত হয়, সে কখনও স্থপী হয় না।</p>
+<p>স্ত্রীজান্তির মুত্র একধারায় পতিত হুইলে তাহারা স্থলকণ। ও স্থগায়িনী হয়। २७२</p>
+<p>জ্যোতিষ-রত্নাকর</p>
+<p>অখখপআকৃতি, খল্প-সুন্ধ-উদ্ধ-রোমাবৃত, স্থগদ্ববিশিষ্ট, গভীর শিহাযুক্ত ও ঘর্মাক্ত কক্ষ হইলে কুলক্ষণ হয়। বছল নিয়-রোমারত, হুর্গন্ধবিশিষ্ট ৬ গভীর कक मुद्रिखित लक्ष्म धवः बाहाद विषम कक, (म वाकि कृषिम टहेग्न) थारक।</p>
+<p>স্ত্রীজাতির উভয় কক স্নিধ ও সমোনত হইলে স্থকণ। যে নারীর াক গর্তর নিয়, সে চিরছ:খিনী হয়।</p>
+<p>পাৰ্শ্ব</p>
+<p>পার্শ্বর বিস্তৃত, উন্নত ও মাংসল হইলে কলকণ হয়। বিস্তৃত পার্শ হলে ধনবান হয়, উন্নত পার্শ হইলে দয়ালু হয় এবং পার্থদেশ মাংসল হটলে পুরুষ ৰছভোগী হয়। পার্খ নিম, রক্তবর্ণ ও বক্ত হইলে পুরুষ দরিন্দ্র ও নানা গ্রংখ ত থী হয়।</p>
+<p>ষে নারীর তুই পার্খ সমান, সেই নারী সৌভাপ্যবতী ও চিরস্থপিনী হয়। ষাহার পার্খ শিরাযুক্ত, রোমাবুত ও উন্নত, সে স্থশীলা, তুঃপভাগিনী ও বন্ধ্যা হয়</p>
+<p>পষ্ঠ</p>
+<p>পৃষ্ঠ রোমরহিত ও অভগ্ন হলৈ ভাতনকণ এবং রোমশ ভগ্ন হটলে অমঙ্গলের কাৰণ হয়।</p>
+<p>ষে নারীর পৃষ্ঠ অবনত, রোমরহিত, মাংসল ও অপ্রকাশিত অন্ধিবিশিষ্ট সেই নারী অতি হুলকণা ও ওওপ্রদায়িনী হইয়া থাকে আর শিরাবিশিষ্ট রোমযুক্ত ও ৰিষমপষ্ঠ হইলে, নাৰী ৰহুছু:খ পীড়িতা হয়।</p>
+<p>গাত্র</p>
+<p>গ্রী অথবা পুরুষের গাঁত্র পরীক্ষা করিতে হটলে, যে যে অঙ্গ রক্ষ, শিরাল ও मारमवब्किछ, (महे तरहे चान मुट्टे खण्ड कन बतर चलवान मुट्टे एडकन निक्ता !</p>
+<p>২৬৩</p>
+<p>ন্মেহ</p>
+<p>ম্বেহ ধারা নেত্রের শোভা হইলে সৌভাগ্য, দল্তের শোভা হইলে ভোজন, আকের শোভা হইলে দিব্যাখনা, পদের শোভা হইলে বাহন এবং হন্তের শোভা হটলে এখখালাভ হয়।</p>
+<p>কণ্ঠ মাংসল বৰ্ত্তন ও চতুৰস্থলী-পৰিমিত হইলে নারী স্থলক্ষণা হয়। গ্রীবা স্থগঠন, ত্রিরেখান্বিত ও অপ্রকাশিত অস্থি হইলে শুভ হয়; আর বিষম উন্নত, চিশিটাকার এবং দীঘ ও রুশ কণ্ঠ নিশ্চয় অন্ত চদায়ক।</p>
+<p>কপ্ঠঘন্টী</p>
+<p>কণ্ঠৰন্টী অৰ্থাৎ উপজিলা অস্থুল, স্থবুত, সম্মাগ্ৰ, স্থলোহিত ও ধৰ্ম হটলে নারীর উভলক্ষণ হয়। স্থল ও কৃষ্ণবর্ণ হটলে নারী দুর্ভাগ্যভাগিনী हहेव्र: थारक।</p>
+<p>গ্রীবা</p>
+<p>গ্রীবা যদি কঠিন, মৃত্ব, রোমশ, অংশস্প ও শঙ্গতুল্য হয়, তবে স্থলকণ জানিবে।</p>
+<p>নারীর গ্রীব: অতিথর্ব্ব হইলে নিধন, দীর্ঘ চুইলে কুলনাশিনা, ধিন্তৃত হুইলে প্রচণ্ডা, স্থল হইলে বিধবা, বক্র হইলে দাসী, চিপিটাকার হইলে বন্ধ্যা এবং ধর্ব হইলে সম্ভানহীনা হয়।</p>
+<p>ককাটিকা</p>
+<p>কুকাটিকা অৰ্থাৎ ঘাড় যদি সৱল, স্তুল ও উন্নত হয়, তবে শুভ লক্ষণ আৰু যদি তদ, শিহাল, লোমশ, বিস্তৃত বা বক্র হয়, তবে অন্তুত লক্ষণ জানিবে।</p>
+<p>প্রথম বয়সে বে ব্যক্তি অভিশয় মেধাৰী, যশস্বা, বিক্রমশালী ও স্থথভোগী হয়. সে নিশ্চয় অৱায়: হইবে।</p>
+<p>ৰাহার দন্ত বিরল ও গওন্থল কুপবিশিষ্ট, দেই ব্যক্তি পঞ্জীরত ও পরধনে ধনী হইবে। 208</p>
+<p>र श्रुक्राव नाडि, भागिडन ७ शृष्ठेग्रधा करे जिन ज्यान शजीब खतः कभान, হাদয়, পদতল এই তিন স্থান বিস্তীর্ণ, তাহার সর্বানা সম্পদর্দ্ধি হইবে।</p>
+<p>যাহার চিবুকে মঞ্চ নাই ও হৃদয়ে লোম নাই, সে ধুন্ত হইবে, তাহাতে সন্দেহ নাই। যাহার কণাল উচ্চ ও ভাষ্র্যণ এবং উগরে কোন বেখা নাই, সে উন্মত্ত হইয়া পথে পথে ভ্ৰমণ কিবে ৷</p>
+<p>স্থল, খল্প, বধির ও কেকরচক্ষু ( টেরা ) চিরদিন তর্রাভসন্ধিবিশিষ্ট থাকিবে ।</p>
+<p>যে ব্যক্তি ধৰ্ম, তাহার দোষ ষষ্ট প্রকার; যে ভণ্ড বা চৌর, তাহার স্মনীতি প্রকার; যে খল্প বা একচক্ষু, ভাহার শত প্রকার এবং যে কুজ, তাহার দোষ গণনার অতীত হইবে।</p>
+<p>যে নারীর অধরোষ্ঠ দরল, বাজ রেখাযুক্ত এবং তিলচিহ্নবিশিষ্ট, সে অৱকালমধ্যেই বিধবা হইবে।</p>
+<p>নারীর কপাল প্রলম্বিত হইলে শশুর্ঘাতিনী, উদর প্রলম্বিত হইলে দেবরম্বাতিনা এবং ভগ প্রদম্বিত হুইলে পতিঘাতিনী হুইবে।</p>
+<p>যে নারার বক্ষংস্থল বিস্তৃত এবং উপরোষ্ঠ লোমবিশিষ্ট অথবা ঘাঁহার দল্ত ও জিহব। রুষ্ণবর্ণ এবং নাগাগ্র ডিল ও মলকযুক্ত, সে নাথী বিধাহান্তে দল দিনের মধ্যে বিধবা হইবে।</p>
+<p>যে কামিনীৰ অস্থলী বিরল ফাক ফাক ), গাত্র কর্কশ ও রোমশ, এক গুন ভেকের স্থায় এবং আরুতি ধর্ব, সে কখনও স্থলকণা হটবে না।</p>
+<p>নাৰীর ললাটে প্রলম্ব (লম্বমান) বেখা থাকিলে দেবরবিনাল, উদরে থাকিলে ভাহার খন্তরবিনাশ এবং নিতত্বে থাকিলে পতিবিনাশ চইবে।</p>
+<p>যে নাবী মন্ত্রণায় মন্ত্রীর স্তায়, আদেশপালনে স্ব্রীর স্তার, স্নেহে জননীর স্তায় এবং স্থরতকালে বারাখনার স্তায় ব্যবহার করে, তাহাকেই সর্বাহলকণা বলিয়া জানিবে।</p>
+<p>ৰে পুৰুষের নয়নের প্রান্তদেশ রক্তবর্ণ, লক্ষ্মী তাহাকে ক্ষ্যিৎ পরিত্যাগ করেন। যাহার শরীর তপ্তকাঞ্চনের স্তায় গৌরবর্ণ, সে ব্যক্তি কচিৎ নির্ধন হয়। বে বাক্তি দীৰ্ঘবাত, সে কচিং এৰ্থাচাত হয়। ৰাহাৰ বদন হাস্তপূৰ্ণ, েল কচিৎ ছুঃখ ভোগ করে। খাহার দল্ভ উন্নত, কচিৎ লে মুর্থ হয়; বাহার পদ লোমাচ্চর, কচিৎ দে অথভোগ করে এবং বে নারী তুন্দিল (ভূঁড়ি- বিশিষ্ট ), কচিৎ সে পতি পরায়ণা হইয়া থাকে।</p>
+<p><em>Scan pages 277–289 of the <a href="https://archive.org/details/in.ernet.dli.2015.337832">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-7.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. রাক্ষসী-বিচা">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. রাক্ষসী-বিচা
+</div>
+</div>
+</a>
+<a href="chapter-9.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. বদন-দর্শন">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. বদন-দর্শন
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

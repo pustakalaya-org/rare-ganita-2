@@ -1,0 +1,752 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-336469-text/chapter-2.html">
+<link rel="prev" href="chapter.html">
+<link rel="next" href="chapter-3.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. আমাদের পৃথিবী - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. আমাদের পৃথিবী
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Graha-nakshatra (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+নিবেদন
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. আমাদের পৃথিবী
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. আমাদের পৃথিবী
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 আমাদের পৃথিবী
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. গ্রহ-উপগ্রহ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. সূর্য্য
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. সূর্য্যের কলস্ক
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. সূর্য্যের গ্রহণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. সূর্যোর বর্ণমণ্ডল
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. সূর্য্যের ছটা-মণ্ডল
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. সর্য্যের আলোক ও তাপ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. মহাপ্রলয়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. দাব
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. চাঁদ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. চাঁদের আগ্নেয় পর্ববত
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. চাঁদের উপরকার অবস্থা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. চাঁদের কলঙ্ক
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. চাঁদের কলা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. চাঁদের গ্রহণ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. চাঁদে মানুষ আছে কি গ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. চাঁদের দিবা-রা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. চাঁদের মৃত্যু
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. পৃথিবীর মৃত্যুভয়
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. সূর্য্যের ছোট গ্রহ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. বুধ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. শুক্র
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. মঙ্গল
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. মঙ্গলের চাঁদ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. সূর্ষ্যের বড় গ্রহ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. গ্রহকণিকা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. রহস্পতি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. রহস্পতির চাঁদ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. শনি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. শনির চক্র
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. শনির চাঁদ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. ইউরেনস্
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. নেপচুন্
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. ধূমকেতু
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. হালির ধূমকেতু
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. ধূমকেতুর আকৃতি-প্রকৃতি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. উল্কাপিণ্ড
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. নক্ষত্র
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. নক্ষত্রদের সংখ্যা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. নক্ষতদের দূরত্ব
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-43.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. নক্ষতদের অবস্থা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-44.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. যমক নক্ষত্র
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-45.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. নক্ষত্রদের আলো বাড়ে কমে কেন 🗸
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-46.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. নক্ষত্রদের জন্ম
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-47.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. নীহারিক
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-48.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. সর্যা-জগতের উৎপত্রি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-49.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. নক্ষত্র-চেনা
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-50.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. আমাদের জ্যোতিয
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 আমাদের পৃথিবী
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1">Chapter 1: আমাদের পৃথিবী<a class="headerlink" href="#chapter-1" title="Permanent link">&para;</a></h1>
+<h2 id="11">1.1 আমাদের পৃথিবী<a class="headerlink" href="#11" title="Permanent link">&para;</a></h2>
+<p>গ্রহ-নক্ষত্র</p>
+<p>আমাদের পৃথিবী জ্যোতিম্বীরা বলেন, আকাশে যে হাজার হাজার ছোট-বড় নক্ষত্র আছে, আমাদের পৃথিবী তাহাদেরি মত একটি। সূর্য্য এবং বড় বড় নক্ষত্র যেমন সর্ববদাই গরম ধাকিয়া জ্বলিতেছে, পৃথিবী অবশ্যই সে-প্রকার জ্বলিতেছে না। ইহার ভিতর গরম থাকিলেও উপর বেশ ঠাণ্ডা হইয়া গিয়াছে। সূর্য্যের আলো আসিয়া পৃথিবীতে পড়িলে, পৃথিবী সেই আলোতে আলো পায়। পৃথিবী ছাড়িয়া যদি তোমরা চাঁদে বা নিকটের কোনো নক্ষত্রে গিয়া দাঁড়াইতে পার, তবে সেখান হইতে সূর্য্যের আলোতে আলোকিত এই পৃথিবীকে চাঁদের মত উজ্জ্বল দেখিবে।</p>
+<p>এখন জিজ্ঞাসা করিতে পার, যে প্রকাণ্ড পৃথিবীর উপরে আমরা বাস করিডেছি, তাহার আকার কি রকম ?</p>
+<p>খোলা মাঠের মাঝে দাঁড়াইয়া চারিদিকে তাকাইলে মনে হয়, যেন পৃথিৰীটা আমাদের ফুট্বল্খেলার মাঠের মত সমতল।</p>
+<p>গ্রহ-নক্ষত্র প্রকৃত ব্যাপার কিন্তু তাহা নয়। পৃথিবী কখনই ফুট্বলের মাঠের মত সমতল নয়,--ইহা ফুট্বলেরই মত গোল।</p>
+<p>মনে কর. একটা বড় টেবিলের উপরে চুইটি পিপীলিকা মিষ্টায়ের খোঁজে ঘুরিয়া বেড়াইতেছে। টেবিল সমতল.</p>
+<p>টেৰিলের উপরে ছইটি পিশীৰিকা মিষ্টানের গোঁৰে যুরিয়া বেডাইতেছে এদিকের পিশীলিকা ওদিকের পিশীলিকাকে দেখিত পাইবে না কি শ--- নিশ্চয়ই দেখিতে পাইবে।</p>
+<p>এখন মনে করা যাউক্ বেন একটা ফুটবল সৃতা দিয়া</p>
+<p>আমাদের প্রথিবী ঝুলাইয়া রাখা গিয়াছে এবং তাহার উপরে তুইটি পিপীলিকা ছাড়িয়া দেওরা হইরাছে। ছবিটি দেখিলেই বুঝিতে পারিবে,</p>
+<p>ফুটবলের উপরে চুইটি পিপীলিকা ন্তুইটি পিপীলিকা একই বলের উপরে আছে, কিন্তু কেহ কাহাকেও দেখিতে পাইতেছে না।</p>
+<p>আৰার মনে কর, যেন নীচেকার পিপীলিকা উপরের পিপীলিকার সহিত দেখা করিতে উপর দিকে উঠিতে আরম্ব করিয়াছে। এখানে অবশ্যই চইয়েরই দেখা-শুনা হইবে: কিন্তু হঠাৎ হইবে না। উপরের পিপীলিকাটি প্রথমে নীচের পিপীলিকার সেই লম্বা লম্বা শুঁয়ো দুটি দেখিতে পাইবে। তার পরে তাহার দেহের সর্ববাংশই দেখিতে পাইবে।</p>
+<p>গ্ৰহ-নক্ষত্ৰ</p>
+<p>যে-সকল সাঁকোর উপরকার রান্তা হাতীর পিঠের মত ঢালু, ভাহাতেও ঠিক আগেকার মত ব্যাপার দেখা যায়।</p>
+<p>মনে কর, একটি লোক এইরকম একটা সাঁকোর এক- প্রান্তে দাঁড়াইয়া আছে এবং অপরপ্রান্ত হইতে একটা গাড়ী সাঁকোর উপরে আসিতেছে। লোকটি প্রথমে গাড়ীখানা দেখিতে পাইবে না। কারণ, সাঁকোর ঢালু অংশ দৃষ্ঠি আট্কাইয়া দিবে। ইহার পরে গাড়ী সাঁকোর উপর অগ্রসর হইতে থাকিলে, প্রথমে গাডোয়ানের পাগড়ীটা, তার পরে গাড়ীর ছাদ এবং সকলের শেষে গাড়ী, গরু ও চাকা নজরে পড়িবে।</p>
+<p>তোমরা যদি কলিকাতায় ভাগীরথীর উপরকার হাওড়ার পুল দেখিয়া থাক, তবে ঐ কথাগুলি বেশ বুঝিবে। এই পুলের উপরকার রাস্তা হাতীর পিঠের মতই ঢালু। কলিকাতার দিকের রাস্তায় দাঁড়াইয়া যদি হাওড়া ফেঁশনের গাড়ীগুলা কি-রকমে আসিতেছে দেখ, তবে প্রথমে গাড়ী- গুলাকে দেখিতেই পাইবে না। তার পরে সেগুলি ক্রমে অগ্রসর হইতে থাকিলে, একএকটু করিয়া শেষে তাহাদের সর্ব্বাঙ্গ দেখিতে পাইবে।</p>
+<p>আমাদের প্রথিবী যে হাতীর পিঠের মত সত্যই ঢালু, তাহা ঐ-প্রকার পরীক্ষাতেই স্পষ্ট বুঝা গিয়াছে।</p>
+<p>সহরের মধ্যে বা অপর জায়গায় এই পরীক্ষা তরা যায় না, কারণ ঘর-বাড়ী পাহাড়-পর্ববত সম্মুখে দাঁড়াইয়া পরীক্ষার ব্যাঘাত জন্মাইয়া দেয়। সমুদ্রই এই পরীক্ষার আমালের পৃথিৰী ଜକମି ଜୋଟି ଜନୀ । ୧୧୧୮୫ ଟିବାସ ଏକଟି ମିନ୍ଦା । ମିନ୍ଦୋସ ଏକ ଆଷ ୧୧୦୦ ଏକଟି ଜୋକ ବ ଷଦାନ୍ତ ଆଷ ୧୬୦୦୦ଏକଖାଳି ମାତ୍ରୀ ମିନ୍ଦାରେ ଆହି ମିନ୍ଦିରୀ ମିନ୍ଦାରେ ଜନାସେ ଭାନିମରେ ହେ ।</p>
+<p>গ্রহ নকরে গ উপযুক্ত স্থান। সেখানে ম্বর-বাড়ী নাই, পাহাড-পর্বত প্রায়ই দেখা যায় না; বৃহৎ জলরাশি চারিদিকে ধু ধু করে। জাহাজে চড়িয়া যখন সমুদ্রের উপর দিয়া যাওয়া যায়, তখন খুব দুরের জাহাজগুলিকে দেখা যায় না। পৃথিবীর উপরটা হাতীর পিঠের মত ঢালু, তাই ঐ ঢালু অংশ মাঝে দাঁড়াইয়া থাকিয়া দুরের জাহাজগুলিকে আড়াল দিয়া রাখে। তার পরে সেগুলি যতই নিৰুটে আসিতে থাকে, একে একে তাহাদের সকল অংশই নজরে পড়ে। প্রথমে জাহাজের চোঙ কিংবা মাস্তল দেখা যায়, তার পরে জাহাজের কাম্রা ইত্যাদি এবং সকলের শেষে তাহাদের তলাটা নন্ধরে পডে।</p>
+<p>ফুট্বলের পরীক্ষাতেও আমরা উহাই দেখিয়াছিলাম। নীচের পিপীলিকা যখন উপরের পিপীলিকার সহিত দেখা করিতে চলিয়াছিল, তখন তাহাদের মধ্যে হঠাৎ দেখা-শুনা হয় নাই। প্রথমে তাহার শুঁয়ো দেখা গিয়াছিল, তার পরে আরো অগ্রসের হইলে তাহার পা-গুলি পর্যান্ত ক্রমে ক্রমে দেখা গিয়াছিল। সাঁকোর উপর দিয়া গাড়ী আসার উদাহরণেও আমরা ঐ-রকমটাই দেখিয়াছিলাম। গাড়ীর সকল অংশ একেবারে দেখা যার নাই; প্রথমে গাড়োয়ান, তার পরে গাড়ীর চাদ, তার পরে গরুর মাধা এবং শেষে গাডীর সকল অংশ দেখা গিয়াছিল। খোলা সমুদ্রের উপর দিয়া জাহাজের যাওয়া-আসাতেও ঐ-প্রকার দেখা গেল। কাঞ্চেই স্বীকার করিতে হইতেহে, আমাদের পৃথিবীটা ফুট্বলের মত ঢালু।</p>
+<p>আমাদের পৃথিবী</p>
+<p>ছ'চার মাইল জমিতে এই ঢাল বুঝা যায় না; সমুদ্রের মাঝে জাহাজের উপরে দাঁড়াইয়া যখন অনেক দুরের জাহালকে আসিতে দেখা যায়, তখনি উহা জানা যায়।</p>
+<p>ফুট্বলের বেড় মাপিলে তাহা দেড় ফিট্ বা চুই ফিটের অধিক হয় না; কিন্তু পৃথিবীর বেড় প্রায় পঁচিশ হাজার মাইল এবং মাটির ভিতর দিয়া মাঝখানটা মাপিলে প্রায় চারি হাজার মাইল হইয়া দাঁড়ায়। আমাদের পৃথিবীকে ফুট্বলের সঙ্গে তুলনা করা গেল বটে, কিন্তু এই ফুটুবলটি যে কত বড় তাহা অনায়াসে অনুমান করা যাইতে পারে। তার উপরে আবার পণ্ডিতেরা বলেন, বিনা সূতায় ফুট্বলকে আকাশে ঝুলাইয়া রাখিলে যেমন হয়, আমাদের গোলাকার বৃহৎ পৃথিবীটি ঠিক সেই-রকম আকালে বিনা-সূতায় ঝুলিয়া দৌড়া- দৌড়ি করিতেছে। আমরা পৃথিৰীর উপরকার ক্ষুদ্র প্রাণী, কাজেই আমরাও পৃথিবীর ঘাড়ে চাপিয়া ছুটিয়া চলিয়াছি।</p>
+<p>তোমরা হয় ত ভাবিতেছ, পৃথিবী যে সত্যই চলিতেছে তাহার প্রমাণ কোথায় ?--ইহার প্রমাণ আছে। গাড়ী. নৌকা বা স্তীমারে চাপিয়া চলিবার সময়ে চাকার শব্দে, ৰলের শব্দে এবং তাহার হেলা-দোলাতে আমরা বুঝিতে পারি, যে আমরা চলিতেছি। পৃথিবী চলিবার সময়ে সে-প্রকার কাঁপুনি দেৱ না, হেলে না, দোলে না এবং শব্দও করে না; কাব্বেই আমরা পৃথিবীডে চাপিয়া চলিন্নাও বুঝিতে পারি না বে, আমরা চলিতেছি। মহাসমুদ্রের মাঝে যদি এমন</p>
+<p>গ্ৰহ-নক্ষত্ৰ একখানি ষ্টীমারে চড়িয়া যাওয়া যায় যে, যাহার কলের অন্- ঝনানি নাই, হেলা-দোলা নাই, তাহা হইলে যেমন আমরা বুনিতে পারি না যে, ষ্টীমার চলিতেছে কি দাঁড়াইয়া আছে, তেমনি নিঃশব্দ অচঞ্চল পৃথিবীর উপরে চড়িয়া দৌড়াদৌড়ি করিয়াও আমার তাহার চলা বুঝিতে পারি না। এই কথাটা থুব অন্তত, কিন্তু অন্তৃত হইলেও সম্পূর্ণ সত্য।</p>
+<p>প্রাতে বিছানা ছাড়িয়া উঠিলেই আমরা সূর্যাকে পূর্ব্বদিকে আকাশের গায়ে দেখিতে পাই। তার পরে যত বেলা বাড়িতে থাকে, সূর্য্য তত আকালের উপরে উঠিতে থাকে; শেষে বারোটার পরে পশ্চিমে হেলিয়া সন্ধ্যার সময়ে পশ্চিম আকাশে সূর্য্য অস্ত যায়। রাত্রিতেও দেখা যায়, চাঁদণ্ড সেই রকম করে। চাঁদ যেখানেই থাকুক্, এক-একটু করিয়া পশ্চিম দিকেই চলিতে থাকে এবং শেষে পশ্চিম আকাশে অন্ত যায়। কেবল চাঁদ নয়, রাত্রিতে যে-সকল ছোট-বড় নক্ষত্র আকাশে উদিত হয়, তাহারাও পূর্ববদিক্ হুইতে ধারে ধীরে চলিয়া পশ্চিমে অস্ত যায়।</p>
+<p>চন্দ্র, সূর্য্য এবং নক্ষত্রদের এই পূর্ব্ব হইতে পশ্চিমে গিয়া অন্ত যাইবার কারণ ডোমরা বলিতে পার কি ? পাখী যেমন আমাদের বাড়ীর পুর্ব্বদিকের আম গাছ হইতে উড়িয়া মাথার উপর দিয়া চলে এবং শেষে পশ্চিম দিকের বটগাছে গিয়া বসে, চন্দ্র সূর্য্য এবং নক্ষত্রগুলি কি সেই-রকমে আকাশের উপর দিয়া উড়িরা চলে ? ইহারা পূর্ব্ব হইতে</p>
+<p>আমাদের পৃথিবী সভাই যে পশ্চিমে চলিয়া অস্ত যায়, তাহা অস্বীকার করা যার না, কারণ, ইহা আমরা নিজের চোখেই দেখিতে পাই। কিন্তু পণ্ডিতেরা বলেন, ঠিক উল্টা কথা। ইঁহারা বলেন, সূর্য্য ও নক্ষত্রেরা আকাশে স্থির হইয়া দাঁড়াইয়া আছে; আমাদেরপৃথিবীই কেবল লাটুর মত ঘুরিয়া ঘুরিয়া এক গোলাকার পথে সূর্য্যের চারিদিকে ঘুরপাক্ খাইতেছে। ইহাতেই সূর্য্যের ও নক্ষত্রদের উদয়-অস্ত দেখা যায়।</p>
+<p>বোধ হয় এই কথাটা বুঝিলে না। আচ্ছা মনে কর, তুমি যেন সূর্য্য হইয়া এক জায়গায় স্থির হইয়া দাঁড়াইলে এবং ডোমার বন্ধু ধরণীকে বলিলে, ‘‘আমার চারিদিকে যুরিয়া বেড়াও।” ধরণী তোমাকে ঘুরিয়া বেড়াইতে লাগিল। এখন যেন তুমি তাহাকে বলিলে, “উঁহুঁ:। হ’ল না। তুমি নিজে যুরপাক খাও এবং সঙ্গে সঙ্গে আমার চারদিকে ঘুরে বেড়াও।” ধরণীর থুব ঘুর লাগিল বটে, কিন্তু মনে কর, যেন সে তোমার কথায় নিজে ঘুরপাক খাইতে খাইতে তোমার চারিদিকে যুরিতে লাগিল এবং তৃমি মাঝে স্থির হইয়া দাঁড়াইয়া আমোদ দেখিতে লাগিলে।</p>
+<p>এই ঘুরপাক-খেলা হইতে বুঝা ষাইতেছে যে, তুমি স্থির আছ, ধরণীই ঘুরিতেছে। পণ্ডিডেরা বলেন, পৃথিবীকে লইয়া আমাদের সূর্য্য মহাকাশে এই-রক্ষম একটা ঘুরপাক খেলা করে। সূর্য্য তোমারি মত আকাশে স্থির হইয়া দাঁড়াইয়া থাকে এবং আমাদের পৃথিবী ধরণীর মত সূর্য্যের</p>
+<p>215-377.8 চারিদিকে খুরিয়া বেড়ায়। কেবল খুরিয়া বেড়ানো নয়, ধরণী যেমন নিজে যুরপাক খাইতে খাইতে তোমার চারিদিকে যুরিয়াছিল, আমাদের পৃথিবীও ঠিক সেই-রকষেই নিজে যুরপাক খাইতে খাইতে সূর্য্যকে প্রদক্ষিণ করে।</p>
+<p>আর একটা উদাহরণ দেওয়া ষাইতে পাবে।</p>
+<p>মনে কর, যেন একটি পরিকার টেবিলের মাঝে একটা ল্যাম্প্রাখিয়া, সেই টেবিলের উপরেই একটা লাটু ঘুরানে। যাইতেছে। এখন যদি এই লাট্রুকে ল্যাস্পের চারিদিকে চালাইয়া লওয়া হয়, তবে আমাদের সেই ঘুরপাক-খেলার ধরণীর মত লাট্র নিজে ঘুরিতে ঘুরিতে ল্যাম্পের চারিদিকে প্রদক্ষিণ করিতে থাকিবে। পণ্ডিতেরা বলেন, সূর্য্য ল্যাম্পের মত স্থির হইয়া আকাশে দাঁড়াইয়া আছে ; আমাদের পৃথিবী- টাই কেবল নিজে যুরপাক খাইতে খাইতে সূর্য্যের চারিদিকে দিবারাত্রি ঘুরিয়া মরিতেছে। ধরণী হয় ত এক মিনিটে তোমার চারিদিকে ঘুরিয়া আসিতে পারে, কিন্তু পৃথিবী এই রকমে সূর্যাকে প্রদক্ষিণ করিতে তিনশত পঁয়ষট্টি দিন লয়।</p>
+<p>পণ্ডিতেরা এ-সব ৰুণা স্থির করিয়াছেন বটে, কিন্তু কি- রকমে স্থির করিলেন, এখন তাহাই তোমাদিগকে বলিব।</p>
+<p>আমরা ধখন রেলের গাড়ীতে চড়িয়া কোনো স্থানে যাই, তখন পথের পাশের তারের বেডা, টেলিগ্রাফের থাম ও গাছ- পালার দিকে তাকাইলে মনে করি, আমরা যেদিকে বাইতেছি, পথের ধারের এ জিনিযগুলা যেন ঠিক তাহার উল্টা দিকে</p>
+<p>আমাদের পৃথিবী ছুটিয়া চলিয়াছে। নৌকায় চড়িয়া যখন যাওয়া যায়, তখনে। নদীর ধারের গাছ-পালা, ঘর-বাড়ী ও ঘাটে-বাঁধা নৌকা- গুলিকেও ঐ-রকম উল্টা দিকে চলিতে দেখা যায়। বলা বাহুল্য, খর-বাড়ী ও গাছ-পালা চলে না, চলি আমরাই। কিন্তু মনে হয়, যেন পথের পাশের সব জিনিষই ছুটিয়া চলিয়াছে।</p>
+<p>পণ্ডিতেরা আমাদের চোখের এই ভুলটাকে দেখিয়া বলেন, আমরা যেমন রেলের গাড়ী বা নোকায় চড়ি, আমরা সকলেই দেই প্রকারে পৃথিবীতে চড়িয়া বসিয়া আছি। কিন্তু পৃথিবী স্থির নাই, সে আমাদের ঘাড়ে লইয়া লাটুর মত বন্-বন্ করিয়া ক্রমাগত পশ্চিম হইতে পূর্বব দিকে খুরিতেছে। কান্ধেই, সূর্য্য তারা প্রভৃতি বে-সকল জিনিষ আকাশে স্থির হইয়া দাঁড়াইয়া আছে, তাহাদিগকে আমরা উল্টাদিকে অর্থাৎ পূর্ব্ব হুইতে পশ্চিম-দিকে চলিতে দেখি।</p>
+<p>গাড়ী বা নৌকায় চড়িলে যাহা দেখিতে পাই, পৰিবীর মত একটা প্রকাণ্ড গাড়ীতে চড়িলে যে, আমরা তাহাই দেখিতে পাইব, এ-সন্থন্ধে কোনো সন্দেহই হইতে পাবে না। আমরা পূর্ব্বে বলিয়াছি, গাড়ী বা নৌকা যখন ঝাঁকুনি না দিয়া নিঃশব্দে চলে, তখন চোখ বুজিয়া বসিয়া থাকিলে, চলিতেছি কি না তাহা আমরা বুঝিতে পারি মা। জানালায় উঁকি দিলে যখন দেখা যায় যে, পথের পাশের গাছ-পালা বা নদীর ধারের খর-বাড়ী চলিতেছে, তখন এই সব দেখিয়াই ঠিক করিতে হয় যে, গাড়ী বা নৌকা চলিতেছে। পৃথিবী ঝাঁকুনি</p>
+<p>গত-নক্ষিত্ৰ না দিয়া তাহার উপরকার মান্যুষ-গরু, ঘর-বাড়ী ও পাহাড়- পর্বতকে বুকে লইয়া নি:শব্দে লাটুর মত ঘুরিতেছে, কাজেই পৃথিবীর ঘোরা আমরা বুন্ধিতে পারি না। পথের ধারের গাছ-পালা স্থির আছে, কি চলিতেছে দেখিয়া যেমন আমরা গাড়ী চলিতেছে কি না বুঝিয়া লই, এখানেও তেমনি আকাশের চন্দ্র সূর্য্য ও নক্ষত্রেরা চলিতেছে কি না দেখিয়া, পৃথিবী চলিতেছে কি না বুকিতে হয়। কিন্তু প্রতিদিনই সূর্য্য পূর্ব্বে উদিত হইয়া পশ্চিমে অন্ত যাইতেছে এবং রাত্রিতেও নক্ষত্রেরা দলে দলে পূর্ব্ব হইতে পশ্চিমে ডুবিতেছে। কাঞ্চেই স্বীকার করিতে হয় যে, আমাদের পৃথিবী পশ্চিম হইতে পূর্ববপাকে লাটুর মত যুরিতেছে বলিয়াই, তাহাদিগকে আমরা পূৰ্ব্ব হইতে পশ্চিম দিকে চলিতে দেখিতেছি।</p>
+<p>সুর্য্যের উদয় হইলে দিন হয় এবং তাহা অস্ত গেলেই রাত্রি হয়। কাজেই সূর্য্য আমাদের দিন ও রাত্রির কারণু, এ- 💵 আমরা স্পষ্ট বুঝিতে পারি। পৃথিবী লাট্রুর মত ঘুরপাক খায় ৰলিয়াই যে, দিন-রাত্রি হয়, তাহা এখন বুঝা যাইবে।</p>
+<p>মনে করা যাউক, যেন টেবিলের উপরে একটা ল্যাম্প্ জ্বলিতেছে। এটা বেন আমাদের ছোট সূর্য্য। সূর্য্য বেমন আকাশের মাঝে দাঁড়াইয়া তাপ ও আলোক ছড়ায়, টেবিলের উপর দাঁড়াইয়। ল্যাম্পও চারিদিকে সেই প্রকারে ডাপ ও আলোক ছডাইতেছে।</p>
+<p>ভার পরে মনে করা যাউক, এই ল্যাম্পেরই পাশে একটা বড় রকমের লাটু, তার হুলের উপরে দাঁড়াইয়া বন্-বন্ করিয়া খুরিভেছে। এই লাট্রু যেন আমাদের পৃথিবী। ইহারি উপরে যেন আমাদের ভারতবর্ষ এবং পৃথিবীর সব</p>
+<p>টেবিল-ল্যাম্প ও লাই দেশ ও নদ-নদী পাছাড়-পর্বাত সকলি রহিয়াছে। লাট্র ও ঘুরপাক-খায়, পৃথিবীও ঘুরপাক খায়, কালেই লাট্রকে পৃথিবী বলিয়া মনে করা ভুল হইল না।</p>
+<p>এখন ছবির দিকে একবার তাকাইলেই তোমরা বুঝিতে পারিবে, লাটুর যে আধখানা ল্যাম্পের আলোর দিকে আছে,</p>
+<p>া গ্রহ-নক্ষত্র ৰেবল তাহাতেই আলো পড়িতেছে; পিছনের দিকটায় একে- বারে অন্ধকার। লাট্রু বলি ক্রমাগত না ঘুরিয়া স্থির হইয়া দাঁড়াইয়া থাকিত, তাহা হইলে চিরদিন ধরিয়া উহার এক অংশের উপরেই আলো পড়িত। কিন্তু লাটু, স্থির নাই; কাজেই হৈ আধখানায় এখন আলো পড়িতেছে, একটু পরে তাহাই পিছনে গিয়া অন্ধকারে ডুবিতেছে এবং যাহা পিছনের অন্ধকারে ছিল, তাহা ল্যাম্পের সম্মুখে আসিয়া আলোকিত হইতেছে।</p>
+<p>এখন লাটুর আলোয় থাকাকে যদি দিন ধরা যায় এবং অন্ধকারে যাওয়াকে রাত্রি বলা যায়, তাহা হইলে স্পষ্ট বুঝা ষাইতেছে যে, লাটুর প্রত্যেক অংশে একবার দিন হইয়া একটু পরেই রাত্রি হইতেছে। আমাদের পৃথিবী সত্যই একটা বড় লাটুর মত ঘুরপাক খাইতেছে এবং সূর্য্য মাঝখানে দ্বাডাইয়া একটা প্রকাণ্ড ল্যাম্পের মত আলো দিতেছে। কালেই, পৃথিবীর প্রত্যেক অংশ একবার আলোকিত হইয়া বে, নামে অন্ধকারে ডুবিতেছে, তাহা সহজে বুঝা যায় না কি ? ঠিক এই-রকমেই দিনের পর রাত্রি এবং রাত্রির পর দিন চিরকাল ধরিয়া পৃথিবীতে চলিয়া আসিতেছে। পৃথিবী একবার ঘুরপাক দিতে চবিবশ ঘণ্টা সময় লয়। এই জন্ম আমাদের দিনরাত্রির পরিমাণ চবিবশ ঘণ্টা।</p>
+<p>ছবিতে লাটু তাহার হুলের উপরে ঠিকু সোজা হইয়া খুরিতেছে না। পৃথিবীও তাহার মেরুদণ্ডের উপর ঠিক সোজা হইয়া ঘূরে নান তোমাদের খেলার লাটু, যেমন কথনো কথনো</p>
+<p>আমাদের পৃথিবী ঘাড় বাঁকাইয়া ঘুরে, পৃথিবী ঠিক সেই-রকমেই ঘাড় বাঁকাইয়া ঘুরপাক খায়। গ্রীত্মকালের দিন যে কিরূপ দীর্ঘ এবং শীতকালের রাত্রি যে ৰুত বড়, তাহা তোমরা নিশ্চয়ই দেখিয়াছ। পৃথিবী তাহার মেরুদণ্ডের উপরে বাঁকিয়া খুরপাক খায় বলিয়াই, দিন-রাত্রির পরিমাণের এই-রকম কমিবেশি হয়। তা ছাড়া, পৃথিবীর উত্তর ও দক্ষিণ মেরুর যে ছয় মাস দিন ও ছয় মাস রাত্রির কথা তোমরা গল্পে শুনিয়াছ, তাহাও পৃথিবী ঘাড় বাঁকাইয়া ঘুরে বলিয়া হয়।</p>
+<p>পৃথিৰীর মেরুদণ্ড কতটা বাঁকিয়া থাকে, তোমাদের স্কুলের একটা গ্লোব্ দেখিলেই তাহা বুঝিবে। আমরা এখানে সেই গ্লোব, লইয়াই দুখানা ছবি দিলাম।</p>
+<p>ল্যাম্প ও গোৰ---&gt;ম চিত্ৰ</p>
+<p>প্রথম ছবিখানিতে একটি ল্যাম্প জলিতেছে এবং</p>
+<p>গ্রাহ-নক্ষত্র ল্যাস্পের পাশে গ্লোব রহিয়াছে। ল্যাস্প যেন সূর্য্য এবং গ্লোব্ খেন তোমাদের পৃথিৰী।</p>
+<p>গ্লোব পৃথিবীরই মত মেরুদণ্ড বাঁকাইয়া আছে বলিয়া, ল্যাম্পের আলো উহার উপরের মেরু-প্রদেশকে আচ্ছন্ন করিয়া রহিয়াছে। এখন যদি তোমরা গ্লোব্টিকে বন্-বন্ করিয়া যুরাইতে থাক, তাহা হইলে দেখিবে, যুরপাক খাওয়ার সময়ে উহার উপরকার মেরুপ্রদেশ কখনই অন্ধকারের মধ্যে যাইবে না। পৃথিবী যথন এই-রকম অবস্থায় দাঁড়াইয়া ঘুরপাক খায়, তখন তাহারো উত্তর মেরুতে রাত্রির অন্ধকার আসে না। এজন্ম সেখানে বহুকাল রাত্রি হয় না।</p>
+<p>ল্যাম্প ও গোব — ২র চিত্র</p>
+<p>দ্বিতীয় চিত্রে দেখিতে পাইবে, গ্লোবের উপর দিকের মেরুতে অন্ধকার আসিয়া পড়িয়াছে। পৃথিৰী যখন এই-</p>
+<p>আমাদের পৃথিবী রকম অবস্থায় আসিয়া দাঁড়ায় তখন তাহারো উত্তর-মেরুতে অন্ধকার আসে। এই অবস্থায় ঘুরপাক খাইতে থাকিলে একটুও দিনের আলো উত্তর মেরুতে আসিয়া পড়ে না। মেরু-প্রদেশে এই রকমে অনেক দিন ধরিয়া রাত্রিই চলে।</p>
+<p>তাহা হইলে বোধ হয় তোমরা বুঝিতে পারিতেছ. পৃথিবী ঘাড় বাঁৰুাইয়া ঘুরপাক খায় বলিয়াই দিন-রাত্রির পরিমাণের এত কমিবেশি হয়। প্রতিবৎসরে গ্রীষ্ম বর্ষা প্রভৃতি যে-সব ঋতু পৃথিবীতে একে একে দেখা দেয়, তাহারাও কতকটা ঐ কারণে পৃথিবীতে উপস্থিত হয়। দিন বড় হইলে মাটি-পাথর খুব গরম হয়; তখনকার ছোট রাত্রিতে মাটি-পাথর তাপ ছাড়িয়া ঠাণ্ডা হইতে পারে না, কাজেই খুব গ্রীম্ম হয়। ইহাই গ্রীম্মকাল। যখন দিন ছোট হয়, তখন মাটি-পাথর গরম হইতে না হইতে রাত্রি আসে এবং বড় রাত্রিতে পৃথিবীর সব জিনিস ভয়ানক ঠাণ্ডা হইয়া পড়ে। ইহাই শীতকাল। এই কারণ ছাড়া, ঋতু- পরিবর্তনের আরো অনেক কারণ আছে। তোমরা যখন প্রাকৃতিক ভূগোল পড়িবে, তখন সেগুলি বুঝিবে।</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0018.jpg" alt="Page 18 of the scan: a picture, a plate or a page with little text." loading="lazy" width="383" height="559">
+<figcaption><strong>Scan page 18.</strong> Page 18 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 14–30 of the <a href="https://archive.org/details/in.ernet.dli.2015.336469">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: নিবেদন">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+নিবেদন
+</div>
+</div>
+</a>
+<a href="chapter-3.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. গ্রহ-উপগ্রহ">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. গ্রহ-উপগ্রহ
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

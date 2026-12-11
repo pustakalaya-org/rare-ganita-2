@@ -1,0 +1,854 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-338102-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. অথ তৃতীয়োইধ্যায়ঃ। - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. অথ তৃতীয়োইধ্যায়ঃ।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Shri Surjya Siddhanta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভূমিকা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+অনুক্রমণিকা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+শ্রীসূর্য্যসিদ্ধান্তঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. প্রথম অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. দ্বিতীয় অধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. অথ তৃতীয়োইধ্যায়ঃ।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. অথ তৃতীয়োইধ্যায়ঃ।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 অথ তৃতীয়োইধ্যায়ঃ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. অথ চতুর্থোইধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. পঞ্চমোইধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ষষ্ঠোইধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. সপ্তমোইধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. অষ্টমোইধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. নবমোইধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. দশমোইধ্যায়ঃ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 অথ তৃতীয়োইধ্যায়ঃ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3">Chapter 3: অথ তৃতীয়োইধ্যায়ঃ।<a class="headerlink" href="#chapter-3" title="Permanent link">&para;</a></h1>
+<h2 id="31">3.1 অথ তৃতীয়োইধ্যায়ঃ।<a class="headerlink" href="#31" title="Permanent link">&para;</a></h2>
+<p>অথ তৃতীয়ো২ধ্যায়ঃ।</p>
+<p>ত্রিপ্রশাধিকারঃ-</p>
+<p>শিলাতলে২ম্বুসংশুদ্ধে বজ্রলেপে২পি বা সমে।</p>
+<p>তত্র শঙ্ক স্কুলৈরিফিঃ সমং মণ্ডলমালিখেৎ ॥ ১ ॥</p>
+<p>তন্মধ্যে স্থাপয়েচ্চক্লুং কল্পনাদ্ধাদশাস্থুলং।</p>
+<p>তচ্ছায়াগ্রু: ম্পুশেদ্ যত্র রত্তে পূর্ব্বাপরার্দ্ধয়োঃ ॥ ২ ॥</p>
+<p>তত্রবিন্দু বিধায়োভোঁ রুত্তে পূর্ব্বাপরাভিধোঁ।</p>
+<p>তন্মধ্যে তিমিনা রেখা কর্ত্তব্যা দক্ষিণোত্তরা ॥ ৩ ॥</p>
+<p>যাম্যোত্তরদিশোর্মধ্যে তিমিনা পূর্ব্ব পশ্চিমা।</p>
+<p>দিত্মধ্যমৎস্যৈ: সংসাধ্যা বিদিশস্তদ্বদেব হি ॥ 8 ॥</p>
+<p>চতুরস্রং বহিঃ কুর্য্যাৎ সূত্রেম ধ্যাদ্বিনির্গ তৈঃ।</p>
+<p>ভুজসুত্রাঙ্গুলৈ স্তত্র দত্তৈরিফ প্রতা শ্বৃতা ॥ ৫ ॥</p>
+<p>প্রাক পশ্চিমান্রিতা রেখা প্রোচ্যতে সমমগুলম্।</p>
+<p>উদ্মগুলঞ্চ বিযুবদ্মগুলম্পরিকীর্ত্তাতে ॥ ৬ ॥</p>
+<p>রেখা প্রাচ্যপরাসাধ্যা বিষুবন্তাগ্রগা তথা।</p>
+<p>ইষ্টচ্ছায়া বিষুবতোম ধ্যমগাভিধীয়তে ॥ ৭ ॥</p>
+<p>শঙ্কুচ্ছায়া কৃতিযুতে মূ লং কর্ণোহস্থবর্গতঃ।</p>
+<p>প্রোজ্ব্য শঙ্কুরুতিং মূলং ছায়া শঙ্কুর্বিপর্য্যয়াৎ ॥ ৮ ॥</p>
+<p>বঙ্গান্থবাদ। ত্তিপ্রর—কাল, ক্ষেত্র এবং গতি সম্বন্ধীয় প্রশ্নাদির উদ্ভর কি প্রকারে বাহির করিতে হয়।</p>
+<p>মাধ্যাহ্নিক রেখা, পূর্ব্ব পশ্চিম রেখা এবং ক্ষিতিজের উপর অন্যান্য দিক্ সকল কি প্রকারে নিরূপণ করিতে হয় তাহার বিষয়।—শিনাতলকে জনের বারা নেভেন্ অর্থাৎ ঠিক সমতল করিয়া উহার উপর, অথবা সমান পাকা চুলের মেঝের উপর ইষ্ট অন্থুলি পরিমাণ ব্যাসার্দের একটা বৃত্ত অক্ষিত করিবে॥ ১॥</p>
+<p>তৃতীয় অধ্যায়। তন্মধ্যে ছাদশাঙ্গুলি পরিমাণ একটা শঙ্গু বা কীলক লম্বভাবে হাপন করিবে। পূর্বাক্তে ৰা অপরাক্তে ঐ কীলকের ছায়ার অগ্রভাগ পুর্ব্বোক্ত বৃত্তকে যে স্থানে স্পর্শ করিবে তথায় ছইটা পূর্ব্বাপর সংজ্ঞা বিন্দু বিধান করিবে। পরে তিমি দ্বারা ( ছই রন্তের ছেদে উৎপন্ন মৎস্থাকার স্থানের নাম তিমি ) তন্মধ্যে দক্ষিণোন্তর রেখা আন্ধিত করিবে ॥ ২—৩ ॥ দক্ষিণোত্তর বিন্দুম্বরকে কেন্দ্র করিয়া ব্যাসার্দ্ধ পরিমাণে বৃত্ত অঙ্কিত করিলে তিমি হইবে। তদ্ধারা পূর্ব্ব পশ্চিম রেখা প্রাপ্ত হওয়া যায়। এই প্রকারে নির্ণীত বিন্দুর( পূর্ব্ব, দক্ষিণ ইত্যাদির) মধ্যস্থ তিমি দ্বারা অন্তান্ত মধ্যবর্ত্তী ঈশানাদি দিক্ নির্ণয় করিবে ॥ ৪ ॥</p>
+<p>শঙ্গুচ্ছায়া এবং উহার ভুজ দেওয়া আছে; ছায়ার দিকৃ নির্ণয় কর। 🐃 ছায়া পরিমাণ বৃত্ত রচনা করিয়া পূর্ব্ব পশ্চিম রেখা দিয়া বৃত্তের বহির্দ্ধেশে অথচ ব্রন্তকে স্পর্শ করে এমন একটা সমচকুক্ষোণ আন্ধিত করিবে। বৃত্ত মধ্যে ছায়া অন্ধুসারে ভুজ পুর্ব্বে বা পশ্চিমে, উত্তরে বা দক্ষিণে অঙ্কিত করিয়া ছায়াগ্রের সহিত কেন্দ্র পংযোগ করিলে ইষ্ট ছায়ার দিক্ নির্ণীত হইবে। ( শঙ্গ, গ্র ছায়ার দুরত্ব পরিমাণকে ভুজ ( co-ordinate ) কহে ) ॥৫॥ সমমগুল, উন্মগুল, বা বিষুবন্মগুল রেখা পূর্ব্বপশ্চিমান্ত্রিতা রেখা। অর্থাৎ পূর্ব্ব ও পশ্চিম বিন্দু দিয়া যাইয়া থাকে ॥ ৬ ॥</p>
+<p>অগ্রাজ্যাকে অভীষ্ট ছায়াকর্ণে পরিণত কর। উক্ত হতে পূর্ব্ব পশ্চিম রেখা হইতে বিষুবচ্ছায়। প্ররিমাণ দুরে একটী সমরেখা টানিবে। এই সমরেখা হইতে ইষ্টচ্ছায়। প্রান্তের অন্তরকে অগ্রান্ধ্যা বলে। এই অগ্রান্ধ্যা ইষ্টচ্ছায়াকর্ণগত জানিবে॥ १ ॥ শক্ষ্ণচায়াবর্গ ও শক্ষুবর্গ ( ১৪৪ ) যোগ করিয়া মূল করিলে ছায়াকর্ণ হয়। কর্ণবর্গ হইতে শস্থবর্গ হীন করিয়া মুল করিলে ছায়া ও তদ্বিপরীত অর্থাৎ কর্ণবর্গ হইতে ছায়াবর্গ হীন করিলে শন্থৰগ হইবে ॥ ৮ ॥</p>
+<p>৫ শোকের টীকা-- বখন হর্য্যের ক্রান্তি উত্তর দিকে, তখনকার পূর্বাহ্নের শঙ্গহায়া কথ দ্বারা দেখান হইয়াছে। এই শঙ্ছায়াপরিমাণু ব্যাসার্র একটি বৃত্ত উপদপ্ অঙ্কিত করা হইয়াছে। পূপ, পূর্বে পশ্চিম রেখা; উদ, উত্তর দক্ষিণ রেখা; খগ কে ছায়াভুজ এবং ধ ঘ কে ছায়াকোটী কহে। ছায়া অমুদারে ভুজ্ঞ উত্তর বা দক্ষিণ হয় এবং কোটী পূর্ব্ব বা পশ্চিম হয়। শহু ও শহুছায়ার যে দিগংশ সমতল, (vertical plane) স্থ্য তাহাতেই অবস্থিত জানিবে। এই দিগংশ সমতল ও ক্ষিতিজের ছেদ খচ রেখা দ্বারা দেখান হইরাছে। পৃকচ কোণ অথবা' পৃচ ধন্মই 诸 সময়ের স্থা্যের অগ্রা ( amplitude ) বলিয়া জানিবে। আর উচ ধহুকে দিগংশকোটি ৰা কোটিঅগ্ৰা ( azimuth ) বলিয়া জানিবে।</p>
+<p>9 স্লোকের টাকা—বিরুবছোয়াকে 'পলভা' বলে। হেগ্য যখন নিরক্ষরত্তে এবং মাধ্যাহিকে স্থিত, তখন কোন ইউদেশে মাধ্যাহিক রেখার উপর যে হারা পড়ে, তাহাকে</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। পলভা কছে। ইষ্টদেশের অক্ষাংশের সহিত এই পলভার বিশেষ সম্বন্ধ আছে। দিগংশ রন্ত এবং নিরক্ষরুত্তের মধাস্থ কোণকে সেই স্থানের অক্ষাংশ ( latitude ) কছে। তাহা হইলেই দেখা ৰাইতেছে বে, অক্ষজ্যা পলভা ৰাৱা জানা যায়, এবং অক্ষকোটীজ্যা শঙ্গু ৰাৱা জানা যায়। অৰ্থাৎ</p>
+<p>পল্ডা=শঙ্কু × অক্ষজ্যাঅক্ষকোটিজ্যা = শঙ্কু × অক্ষম্পর্শ রেখা (gnomon × tan latitude )</p>
+<p>এই অধ্যান্নের প্রথম চিত্রে কড কে বিযুবছায়ার সমান করিয়া থডচ একটী রেখা পূর্ব্বাগর রেখার সমাস্তর করিয়া টান। খগকে ধ বিন্দুতে বাড়াইয়া দেও। খতই ( ছায়াকর্ণগত ) অভীষ্ট অগ্রাজ্যা (sine of amplitude reduced to the hypotenuse of the givenshadow.) হইবে। এই অগ্রাজ্যাকেই অগ্রাও বলা হয়। ৭ প্লোকের প্রমাণ আরও বিশদ রূপে দেওয়া যাইতেছে যথা – নিমের চিত্র দেখ। খটঅন্দি, উত্তরাক্ষ কোন ইষ্ট দেশের মাধ্যাহ্নিক ৰা যাম্যোন্তর বুত্ত। চভূক্ষি, ক্ষিতিজের ব্যাস; ধ, ধমধ্য বা ধশ্বস্তিক; ঞ, জন। বিভূ, বিষুৰ বৃত্তের ব্যাসাদ্ধ। গ্রুভছ, উন্মগুলের ব্যাস; খভু অ, সমমগুলের বা পুর্ব্বাপর বৃত্তের ব্যাস। টতদ রেশা ( রুন্ত সংলগ্ন ), অহোরাত্র বৃত্তের ব্যাস। হু, হুর্যা। হুক, হুগ, ধ অ, চন্দির উপর হু হইতে যথাক্রমে লম্ব রেখা। এথানে ভূতই অগ্রা (sine of the sun's amplitude)।</p>
+<p>ন্থগ শঙ্কুৰা স্তর্য্যের উন্নতাংশের জ্ঞ্যা বলা হয়। স্থক বা ভূগ কে ভূজ্ব অর্থাৎ পূর্ব্বাপর হত হুইতে স্র্য্যে দুর্ঘ জ্যা কহা যায়। গত কে শঙ্কুতল বলা হয়। উদয়ান্ত স্ত্র হুইতে অর্থাৎ ক্ষিতিন্ডের ( horizon ) সহিত অহোরাত্রবৃত্ত যেখানে দ্বিলিয়াছে তথা হইতে, ক্ষিতিন্সের উপর স্হ্ব্য হইতে লম্ব রেখা বেখানে পড়ে সেই বিন্দু পর্য্যন্ত দুরত্বকে শব্ধুতল বলে। চিত্ৰ হইতে স্পষ্ট দেখা ৰাইতেছে যে</p>
+<p>ভূত= তগ±ভূগ;</p>
+<p>অর্থাৎ অগ্রা = শহুতল ± ভুজ। পূর্ব্বাপর রন্তের উত্তরে ধখন হুব্য থাকেন অর্থাৎ খন্বত্বিকের বে দিকে গ্রু থাকে সেই দিকে বধন স্থ্য থাকে, তখন যুক্ত চিহু লইতে হইৰে আৰু পুৰ্বাপর ৰুত্তের দক্ষিণে অর্থাৎ শশ্বন্ধিক হইতে যে দিকে ধ্ৰু নাই সেই দিকে স্থ্য যদি থাকে তাহা হইলে বিয়োগ চিহ্ন গ্ৰহণ করিতে হইবে। এখন এই অগ্রা, শঙ্কুতন, ও ভূজ বৃহৎ বৃত্তের সংজ্ঞা দ্বারা পরিমিত জানিবে। ইহাদিগকে শহু ও শহুছহায়ার সংজ্ঞায় পরিণত করিলে কি হয় দেখা বাউক। পূর্বাপর</p>
+<p>তৃতীয় অধ্যায়। রেখা হইতে ছান্না প্রান্ধের দূরত্বই যে ভূজ হইতেছে তাহা চিত্র দ্বারা স্পষ্ট প্রতীত হইতেছে। কিন্তু শঙ্কুতলকে ছায়াকর্ণের সংজ্ঞাতে পরিণত করিলে ইহা পলভা হইবে। ইহার প্রমাণ দেওরা যাইতেছে। যথা ;---বৃহৎবৃত্তের ব্যাসকে র ধর। ছারাকর্ণকে, ণ ধর। এখন</p>
+<p>ণ : র : : ১২ : হুগ; স্নতরাং স্থগ= ২ংর; আর ইষ্ট দেশের অক্ষাংশ ( latitude )= ত্রিভুজ স্তগ র তন্থগ কোণ। frac{1}{2} স্থতরাং frac{3}{2} জ frac{3}{2} frac{3}{2} স্থ্য frac{3}{2} frac{3}{2} frac{3}{2} frac{3}{2} frac{3}{2} frac{3}{2} frac{3}{2} frac{3}{2} frac{3}{2} frac{3}{2} frac{3}{2} frac{3}{2} frac{3}{2} frac{3}{2} frac{3}{2} frac{3}{2} frac অর্থাৎ তগ times frac{1}{2 times 3} = frac{2}{2 times 3}; অর্থাৎ তগ times frac{mathbf{q}}{mathbf{q}} = mathsf{A} mathbf{q} mathbf{e} mathbf{j};</p>
+<p>এখন তগ times frac{q}{a} = ছায়াগত শঙ্কৃতল (reduced to equinoctial shadow); ন্থতরাং ছায়াগত শঙ্কুতল = পলভা। কিন্তু পূৰ্ব্বে দেখান-হইয়াছে যে</p>
+<p>অগ্রা = শঙ্কুতল ± ভুজ; অৰ্থাৎ ছায়াগত অগ্ৰা = ছায়াগত শঙ্কুতল ± ছায়াগত ভুজ; অর্থাৎ ছায়াগত অগ্রা=পলভা±ছায়াগত ভুঙ্গ। ইহা দারা ৭ শ্লোকের প্রমাণ করা হইল।</p>
+<p>ত্রিংশৎ কুত্যো যুগে ভানাং চক্রং প্রাক্ পরিলম্বতে।</p>
+<p>তদগুনাদুভূদিনৈর্ভক্তাৎ ত্যুগণাৎযদবাপ্যতে ॥ ৯ ॥</p>
+<p>তন্দোন্ত্রিষ্মা দশাপ্তাংশা বিজ্ঞেয়া অয়নাভিধাঃ।</p>
+<p>তৎসংক্ জাদগু হাৎ ক্রান্তিচ্ছায়া চরদলাদিকম্।</p>
+<p>ষ্ফুটং দৃক্তুল্যতাং গচ্ছেদয়নে বিষুবন্বয়ে ॥ &gt; ॥</p>
+<p>প্রাক্ চক্রং চলিতং হীনে ছায়ার্কাৎ করণাগতে।</p>
+<p>অন্তরাংলৈ রথাব্বত্য পশ্চাচ্ছেয়ৈন্তথাধিকে॥ ১১॥</p>
+<p>এবং বিষুব্তিচ্ছায়া স্বদেশে যা দিনাৰ্দ্ধজা।</p>
+<p>নক্ষিণোন্তররেখায়াং সা তত্ত্র বিষুবৎপ্রভা ॥ &gt;২ ॥</p>
+<p>শ্ৰীসূৰ্য্যসিদ্ধান্ত।</p>
+<p>বঙ্গারুবাদ।</p>
+<p>অয়নাংশ ভাগ (Precession of the Equinoxes)। এক মহাযুগে ভচক্র অর্থাৎ নক্ষত্রপুঞ্জ ৬০০ বাগ্ন তুগাদণ্ডের ন্যায় এক বার পূর্ব্বদিক আবার পশ্চিম দিক ছলিতে থাকে। (অর্থাৎ সব নক্ষত্রপুঞ্জ প্রথমে ২৭ অংশ পশ্চিম দিকে যায়। এই সীমা হইতে প্রত্যাবর্ত্তন করিয়া তাহাদের পূর্ব্বের স্থানে আইসে। ঐ স্থান হইতে ২৭ অংশ পূর্ব্ব দিকে ষান্ন। এই অপর সীমা হইতে প্রত্যাবর্ত্তন করিয়া তাহাদের পূর্ব্বের স্থানে আইসে। এই প্রকারে তাহাদের একবার দোলন বা ঘূর্ণন হয়। এক যুগে পূর্ব্বোক্ত দোলন ৬০০ বার ষটিয়। থাকে অর্থাৎ এক কল্পে ৬০০,০০০ বার হয় )। উক্ত দোলন সংখ্যাকে অহর্গণ অর্থাৎ গত দিন সংখ্যা দারা গুণ করিয়া এক করের সাৰন দিন সংখ্যা দিয়া ভাগ কর। ভাগফলের দ্বারা গত দোলনের পূর্ণ সংখ্যা আর রাশ্যংশ ৰুত, তাহা জ্বানা যাইবে। ১। দোলনের পূর্ণ সংখ্যা ত্যাগ করিলে, বাকি রাশ্রুংশ যাহা হয়, তাহার ভুজ ২ অধ্যারের ০০ শ্লোক অন্মথাশ্বী বাহির কর। এই ভুজকে ৩ দিয়া গুণ করিয়া ১০ দিয়া ভাগ করিলে অয়নাংশ ভাগ পাওয়া যাইৰে। ইংরাজীতে ইহাকে precession of the equinoxes কহে। এই অন্ননাংশ গ্ৰহের স্থানে যোগ বা তাহা হইতে বিয়োগ কর। এই যোগ বা বিয়োগ- ফল হইতে ক্রান্তিজ্যা, শঙ্কুছায়া, চর প্রভৃতি নির্ণয় করিবে। ৰথম নক্ষত্রপুঞ্জ পুর্বাদিকে ছলিতেছে, তখন অয়নাংশ গ্রহ স্থানে যোগ করিবে, আর যখন নক্ষত্রপুঞ্জ পশ্চিম দিকে, ত্তখন গ্রহের স্থান হইতে বিয়োগ করিবে। যোগ বা বিয়োগফল গ্রহের ভুজাংশ হইতেছে। বিষুব বিন্দুৰয়ে (equinoxes) এবং অৱনাস্ত বিন্দুতে (solstitial points) যখন স্থ্য থাকেন তথন স্থ্যকে নিরীক্ষণ করিলে এই নক্ষত্রপুঞ্জের দোলন বা অন্ননাংশের গতি দুক্গোচর হয়। ১০।</p>
+<p>গণনা দ্বারা প্রাপ্ত ক্ষর্যের স্পষ্ট স্থান যদি ছায়াগত (অর্থাৎ স্পষ্ট) অর্কস্থান ( হুর্য্যের ভূঞ্জাংশ ) হইতে যত অংশ ন্যন হয়, নক্ষত্রপূঞ্ল তত অংশ পৃর্ব্ব দিকে এবং যত অংশ অধিক হয়, নক্ষত্রপুঞ্জ তত অংশ পশ্চিম দিকে স্থিত। ১১।</p>
+<p>পলভা কাহাকে কহে। এই রূপে বিষুব দিনের মধ্যাহের ছায়া দক্ষিণোভর রেখাতে দৃষ্ট হয় ; তাহাই তথাকার বিষুৰচ্ছারা বা পলভা। ১২।</p>
+<p>৯ শ্লোকের টীকা।—এক মহাযুগে অর্থাৎ ৪,৩২০,০০০ বৎসরে ভচক ৬০০ বার পরিগন্ধমান হয়। একৰার দোলনে ১০৮ অংশ অস্কিত হয়। এক ৰৎসরে কত অংশ অস্কিত</p>
+<p>১০৮ × ৬০০ অংশ অর্থাৎ ৫৪" বিকলা ত্রৈরাশিক হটতে পাওরা যাই- হইবে নির্ণন্ন কর। তেছে। ইহাই ৰাৎসৱিক অৱনাংশ ভাগ লানিৰে। (mean annual precession of of the equinoxes ).</p>
+<p>তৃতীয় অধ্যায়। ১০ ক্লোকের টীকা।—৩৬০ অংশে যদি ১০৮ অংশ দোলন হয়, নিরপিত ভুদ্ধে কত দোশন হইৰে ? অৰ্থাৎ ভূজকে ১০৮ দিয়া গুণ এবং ৩৬০ দিয়া ভাগ কর অৰ্থাৎ ভূজকে &gt; দিয়া গুণ এবং &gt;০ দিরা ভাগ কর। তাহা হইলে সেই ভুজের অন্ননাংশ পাওয়া যাইবে। হো গ্রহে সংস্থার করিরা ক্রান্তিজ্ঞা, চরাদি নিদ্ধারণ কর। নিম্নলিধিত চিত্রে ও টীকাতে ভচক্রের দোলনের বিষয় আরও স্পষ্ট করিয়া বুঝান যাইতেছে। খদতথ, রবিমার্গ; ক, কদম্ব (অর্থাৎ াবিমার্গের মেরু ( pole of the ecliptic ) হতৈছে। अ, अन ( pole of the equaur)। এই ধ্রুব বক্রগামী হইরা অর্থাৎ হুৰ্য্যের বিপরীতগামী হইয়া কদম্বের চতুর্দ্ধিকে গরিভ্রমণ করিতেছে। যে বৃহৎ বৃত্ত কলম্ব ও গ্রুব দিয়া বাইতেছে, তাহাকে অয়নাস্তবৃত্ত কহে। যথন গ্রুব ‘ঞ্ৰ’তে অবস্থিত, অন্ননান্ত বৃত্ত তথন কঞ্ৰথ ৰাৱা স্থচিত হইতেছে। খ, কৰ্ক অন্ননান্ত বিন্দু ত্রত্যের । ২৭ অংশ পরিমাণ খন্ব ধন্তু মাপিয়া লও। এই প্রকার খচ ২৭ অংশ পরিমাণের কাটিরা লও। ম্বজ্ব ও পজচ হুটী বৃহৎ বৃত্ত এমত আৰুত কর যে, উহারা ধ্রুবটপ রত্তকে ম্পর্শ করে। 'জ' বিন্দুতে এই ছই বৃত্তের ছেদ হইয়াছে। ঞ্জর্ঞখ ধর কোন সময়ের অয়নাস্তর্তত। গ্রুবটপ বৃত্তে গ্রু বিন্দু যে সময়ে ৩৬০ অংশ অঙ্কিত করে, ধ বিন্দুও সেই সময়ে ধ হইতে ঘতে ফায়; পুনরার দ হইতে ধতে আসিয়া চএ যায় ; এবং পুনরায় প্রত্যাবর্ত্তন করিয়া পূর্ব্ব স্থান ‘খ’তে আইদে। অতএব ‘জ’ বিন্দুর ছই দিকে নক্ষত্রপুঞ্জের দোলন ( Libration ) কদম্বের চতুর্দ্ধিকে গ্রুবের ঘুর্ণনের দরুণ প্রতীত হইতেছে। আর জ বিন্দুই এখানে দোলনের আলম্ব ( কীল ) Fulcrum হইতেছে। খ ঘ ও খচর পরিমাণ বেধ অর্থাৎ প্রত্যক্ষ দর্শন ( observation ) দারা পাওয়া গিয়াছে।</p>
+<p>ঘখন্ধ এবং কবন্দ ছই চাপীর সমকোণী ত্রিভূত্বে খঘর পরিমাণ ২৭ অংশ; কবর পরিমাণ রবিপরমার্কারি অর্থাৎ ২৪ অংশ এবং 'জ'র হুটী অভিমুখী কোণ যেহেতু পরস্পর সমান, রবিমার্গের 💐 হইতে জ বিন্দুর দুরত্ব ধজ অনারাসে নির্ণীত হইতে পারে।</p>
+<p>এই প্রকারে আমরা লগর পরিমাণ ৪৫ অংশ ৩০ কলা ৬ বিকলা পাই। এবং ধ্রুকব কোণের পরিষ্যাণ ৬৬ জংশ ( অর্ধাৎ ২৭ জংশের অবশিষ্ঠ ) পাইয়া থাকি। এই প্রকারে ing in some some some</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। ' ষধন বটপ চাপীয় বৃত্ত অর্থাৎ ২৩৪ অংশ জ অঙ্কিত করে, নক্ষত্রপুঞ্জ 'গ' 'ঘ' হইতে 'চ'তে ৰক্ৰগামী হইয়া ৫৪ অংশ ভ্ৰমণ করে; আৰার যখন ধ্রু ‘প’ হইতে ‘ৰ’তে ভ্রমণ করে তথন গ, চ হইতে ঘতে রাশিদিগের ক্রমান্নযায়ী ভ্রমণ করে। ঞ্জকব কোণ যে ঘজ্ঞ কোণের কোটি হয় তাহা নিম্নলিখিত হুটী সমীকরণ হইতে পাওয় যায় যথা :---</p>
+<p>ট্যান জথ = সাইন থম্ব কট কৰ; ( )</p>
+<p>কন বকজ = ট্যান কৰ ট্যান জথ; ( ২ )</p>
+<p>১ এবং ২কে গুণ করিলে আমরা পাই</p>
+<p>কস বকজ = সাইন খ্ব। এই ব্যাখ্যা সাধারণ হইতেছে। দোলন ২৭ অংশ ছাড়া অস্ত কিছু হইলেও এই ব্যাখ্যা খাটিতে পারে। তবে প্রত্যক্ষ দর্শন দ্বারা দেখা গিয়াছে যে, দোলনের পরিমাণ ২৭ অংশ হইয়া থাকে। ন্ত্র্য্যসিদ্ধান্তে এই নক্ষত্রপুঞ্জের দোলনের কথা আছে। অন্তান্ত সিদ্ধান্তে এই সম্বদ্ধ বাহা পাওয়া যায়, তাহা সংক্ষেপে নিম্নে উল্লিখিত হইতেছে যথা নিম্নের চিত্র দেথ। অয়নান্ত রত্তের চিত্র ; ২৮০০ বি, সি ; ১৫৯০ বি, সি ; ১৮২২ এ, ডি !</p>
+<p>১৫৯০ বি, সিতে অশ্বনাস্তবৃত্ত মঘা নক্ষত্রপুঞ্জের প্রাথমিক বিন্দুতে ছিল। এই মঘা নক্ষত্রপুঞ্জের প্রধান নক্ষত্রকেও মদা কহে। প্রাথমিক বিন্দু হইতে ৯ অংশ অন্তরে এই প্রধান মঘা নক্ষত্র স্থিত। পর পৃষ্ঠায় চিত্র দেখ। এই সময়কার অরনাস্তবৃত্ত সগুর্যির ব্রুতু ও পুলহ নক্ষত্রের মধ্য দিয়া গিয়াছিল বলিয়া ন্সামাদের জ্যোতির্ব্বিদেরা এই রেথাকে ঋষিরেশ (The Line of the Rishis) কহিতেন। এই রেখা হইতেই অন্ননাস্তরন্তের বক্রীগমন তাঁহারা ধরিতেন; যেমন পরবর্ত্তী জ্যোতির্ধি দেরা অশ্বিনী নক্ষত্র হইতে গ্রহাদির ভুজাংশ গণনা করিতেন। ইহার মধ্যে একটি জানিবার কথা আছে। অন্য জ্যোতিঃশাস্ত্রাদিতে এইরপ বচন আছে যে, ঋষিরা (অর্থাৎ সপ্তর্ধির নক্ষত্ররা) ভ্রমণ করেন ; স্নতরাং ঋষি রেখারও গতি দৃষ্ট হয়। ইহার তাংপর্য্য এই যে, ঋষিরা অচল থাকেন এবং ঋষি রেখাও স্থির থাকে; তবে যেংতৃ আরনাস্ত বৃত্ত (great circle passing through the solstices ) খুরিতেচে, মনে হয় ঋষিরা পশ্চাতে অপস্ত হটতেছেন। এই প্রকার অর্থ গ্রহণ করিলে শান্ত্রীয় বচনে ৰিরোধ ঘটিৰার আর সম্ভাবনা নাই। শাকল্য রুত ব্রহ্মসিদ্ধান্ত হইতে বচনের তাৎপর্য্য নিম্নে দেওয়া গেল :— “যুগের আরভে ক্রতু শ্রবণা নক্ষত্রের সন্নিকট ছিলেন। তাঁহার তিন অংশ পূর্বা দিকে পুলহ নক্ষত্র, পুলংর লশ অংশ পূর্ব্বে পুলস্তা ; অত্রি পুলস্তোর তিন অংশ পূর্ব্বে ; অঙ্গিরা অত্রির আট অংশ পূর্বে; ৰশিষ্ঠ আলিরার ৭ অংশ পূর্ব্বে এবং মরীচি বশিষ্টের দশ অংশ পূর্ব্বে ছিত। এই ধাইদিগের</p>
+<p>তৃতীয় অধ্যায়। গতি ৰৎসৱে ৮ কলা করিরা হইরা থাকে। কদহুপ্রোতবৃত্ত (great circle passing through the poles of the ecliptic ) हरेएड «e°, «o°, «o°, «u°, «o°, wo°, wo° অংশ ধর্থাক্রমে হইতেছে। ঋষিদিগের ডগণ (উত্তরগামী) ২৭০০ বৎসর। কোন বিশেষ সময়ে তাঁহাদের অবস্থান কোথায় হইবে তাহা পূর্ক্ষোক্ত সংখ্যা হইতে অনায়াসে জানিতে পারা যায়।”</p>
+<p>xetototo</p>
+<p>×उन्नदम् । এই নক্ষত্রাদিরা ত স্থির; তবে ইহাদিগের পতি পুনশ্চ কেন লিখিত হইল; তাহার ব্যাখ্যা নিন্নে লেওয়া যাইতেছে। যথা—অরনাস্তয়ত রাশিচক্রের বিপর্যায় ক্রমে ঘুরিতেছে; সেই কারণ ইহার একবার ভগণ কালে ইহা কথন না কথনই প্রত্যেক নক্ষত্রের সহিত একবার মিলিত হইৰে। ৪২৪৮ বি, সি তে ইহা মগ্নীচি নক্ষত্তের সহিত মিলিত ছিল। পরে ৩৫১০ বি, সি তে ইহা উত্তর ফক্তনী নক্ষত্রের সহিত মিলিত ছিল। ১৬০ বৎসর পরে ইহা পূর্বা ফন্তনীর প্রাথমিক বিক্লুর সহিত মিলিত ছিল। এবং ৯৬০ বৎসর পরে ইহা মহা নক্ষত্রের প্ৰাথমিক বিস্তে আলিবাছিল।</p>
+<p>শ্রীসূর্যাসিদ্ধান্ত। 300 এই সময়ে অর্থাৎ ১৫৯০ বি, সি তে অয়নাস্তবন্তকে ঋষিরেখা বলিয়া ধরা হইয়াছিল। ৩৩৫ বৎসর পরে অর্থাৎ ১২৫৫ বি, সি তে এই অয়নাস্তবন্ত ঋষিরেখা ত্যাগ করিয়া ক্রতব সহিত আসিয়া মিলিত হইয়াছিল। এখন দেখা যাইতেছে যে, ঋষি রেখা স্থির আর অয়নান্ত রন্তই চলিতেছে। শাস্ত্রকারেরা এই অন্ননাস্তরন্তকে ঋষি রেখা মনে করিয়া স্থির বোধ করিয়া নক্ষত্ররেখা ভ্রমণ করিতেছে এই প্রকার অন্থমান করিয়াছিলেন। খৃষ্ট শতাব্দির প্রারন্ডের পুর্ব্বে ১০এবং ১৪ শতাব্দীতে ক্যোতির্ব্বিদ্যার অনেক তত্ত্ব আবিস্কত হইয়াছিল। তন্মধ্যে অস্তরনাস্তর্ত্ত রাশিচক্রে যে বিপর্যায় ক্রমে ঘুরিতেছে এই তত্ত্বীও আবিস্কৃত হইয়াছিল। শাস্ত্রকারেরা গণনার দ্বারা ইহার বক্রগতির পরিমাণ নিরপণ করিয়া- हिल्लन। &gt;&gt;&gt;&gt; वि, ति उ अग्रनाखन्र राथांत हिल, &gt;१८ वि, ति उ अर्था २८११ वर्षत. এবং এক মাসে উহা ৩ অংশ ২০ কলা পিছনে অপস্থত হইয়া গিয়াছে অর্থাৎ এক বংসরে ৪৮ ৫৮২৯৯ বিকলা গড়ে সরিয়া আদিয়াছে। এক এক নক্ষত্র পুঞ্জের পরিমাণ ১০ অংশ ২০ কলা অর্থাৎ ৪৮,০০০ বিকলা; অয়নাস্ত বৃত্তের বাংসরিক গতি যদি ৪৮ বিকলা ধরা ষায়, তাহা হইলে এই নক্ষত্রপুঞ্জ অতিক্রম করিতে অন্ননাস্ত বুত্তের (১০০০) এক হাজার ৰৎসর লাগে। ( ইয়ুরোপীয় মতে ৯৬০ বৎসর লাগে ) । ২৭ নক্ষত্র ভ্রমণ করিতে অর্থাৎ এক ভগণে ২৭০০০ ৰৎসর লাগে। এখন হিন্দু জ্যোতিঃশাস্তে যে ঋষিদিগের ভগণের পরিমাণ ২৭০০ ৰৎসর উল্লিখিত আছে, তাহাতে এই সন্দেহ হয় যে, একটা শুভা, ঋষিদিগের মূল গ্রন্থ হইতে সংখ্যা উঠাইবার সময়, উঠাইতে ভুল হইয়া গিয়াছে। ইহা কিছু অস্বাতাৰিক নহে। যদি অয়নের গতি গড়ে আমরা ৫০" ধরি তাহা হইলে ভগণের পরিমাণ ২৭০০০ বৎসর না হইয়া ২৫,০২০ বৎসর হয়। উপসংহারে এই ৰক্তব্য বে, ১৫৯০ বি, দি তে অয়নাস্তব্বত যে মঘার প্রাথমিক বিন্দৃতে আসিয়া মিলিত হইয়াছিল, ইহা তথনকার জ্যোতির্ব্বিদেরা বেধ (প্রত্যক্ষ দর্শন) দ্বারা সিদ্ধ করি রাছিলেন। মন্ধা নক্ষত্র স্থ্যাের সহিত উদিত হইলেই সেই সময়ে তাঁহারা বলিতেন যে এখন কর্ক অন্ননাস্ত বিন্দু আদিয়াছে। এবং সেই সময়ে পুরু ইত্যাদি ধর্ম্মকার্য্য যাহা করিবার তাহা করা হইত। মন্বা নক্ষত্র পুঞ্জের প্রধান নক্ষত্র রবিমার্গের অতি সন্নিকটেই স্থিত; সেই সময়ে এই নক্ষত্র তাঁহাদিগের খড়ীর কাঁটার ন্তায় কর্কায়ণ প্রদর্শন করিরা দিত। আমাদের শান্ত্রীয় মতে বিযুৰ বিন্দু ষয়ে অর্থাৎ মহাবিষুব, জলৰিষুৰ সংক্রান্তিতে, ও হক এবং মকর অরনান্ত বিন্দুৰয়ে ধর্শ্নকর্শ্নের এতই আবশ্রক হয় বে, ইহার প্রকৃত স্থান জানা আমাদের অতি আৰশ্রক হইত; এবং বখন ঋষিরা মধ্যে মধ্যে ছোষণা করিয়া দিতেন (ম, &lt;ি বিরেধা এখন মন্বাতে; ইত্যাদি ইত্যাদি, তথন আমাদের জ্যোতিঃশান্ত যে গ্রীক জ্যোতি: শাদ্ধ অপেক্ষা অধিক পুরাতন, তৰিবরে আর কোন সন্দেহ হটতে পারে না। অবশ্য ইয়ুরোপ- ৰাসীয়া গ্ৰীক এইনমির পুরাতনম্ব প্রমাণেই সতত বন্ধৰান কিন্তু ভাষাতে প্রকৃত তথেঁ ৰিশু মাত্ৰও হানি হইতে পারে না। তবে ১০০০ বৎসর গত হইলে আমাদের জ্যোতি: শাত্রের</p>
+<p>ততীয় অধ্যায়।</p>
+<p>203 অবস্থা একেবারে হীন হইয়া পড়িয়াছিল। এখন আমাদের কর্ত্তব্য এই যে, ঋষিদিগের গ্রন্থের পুনরুদ্ধার যাহাতে হয়, এবং পুরাতন প্রণালীর সহিত নৃতন ইয়্রোপীয় প্রণালীর যোগ করিয়া জ্বারও উন্নতি যাহাতে আমরা করিতে পারি তদ্বিষয়ে আমাদের দেখা একাস্ত আবশ্রুক।</p>
+<p>শক্ষুচ্ছায়াহতে ত্রিজ্যে বিষুবৎ কর্ণভাজিতে।</p>
+<p>लम्त्रांकरका उग्रांम्ठांत्य लम्त्रांको नकिली मना ॥ &gt;७ ॥</p>
+<p>মধ্যচ্ছায়া ভুজন্তেন গুণিতা ত্রিভমোর্বিকা।</p>
+<p>স্বকর্ণাপ্তা ধন্মলিপ্তা নতাস্তা দক্ষিণে ভুজে ॥ ১৪ ॥</p>
+<p>উত্তরাশ্চোত্তরে যাম্যা স্তাঃ সূর্য্যক্রান্তিলিপ্তিকাঃ।</p>
+<p>দিগভেদে মিশ্রিতাঃ দাম্যে বিশ্লিষ্টাশ্চাক্ষলিপ্তিকাঃ ॥ ১৫ ॥</p>
+<p>নাভ্যোহক্ষজ্যা চ তদ্বর্গং প্রোজ্ব্য ত্রিজ্যাকৃতেঃ পদং।</p>
+<p>लघकार्क छनाकका वियुवहांथ लघरा ॥ &gt;७ ॥</p>
+<p>স্বাক্ষার্কনতভাগানাং দিক্সাম্যেহন্তরমন্তথা।</p>
+<p>দিগ্ভেদে২পক্রমঃ শেষস্তস্থ জ্যা ত্রিজ্যয়া হতা ॥ ১৭ ॥</p>
+<p>পরমাপক্রমজ্যান্তা চাপং মেষাদিগো রবিঃ।</p>
+<p>কর্কাদৌ প্রোজ্ব্য চক্রাদ্ধাৎ তুলাদো ভার্দ্ধসংযুতাৎ ॥ ১৮ ॥</p>
+<p>মৃগাদে প্রোজঝ্য ভগণাম্মধ্যাহ্লে ক্র্টো ভবেৎ।</p>
+<p>তন্মান্দমসরুদ্বামং ফলং মধ্যো দিবাকরঃ ॥ ১৯ ॥</p>
+<p>স্বাক্ষার্কাপক্রমযুতি দি ক্সাম্যেন্তরমন্যথা।</p>
+<p>শেষং নতাংশাঃ সূৰ্য্যস্থ তদ্বাহুজ্যা চ কোটিজা ॥ ২০ ॥</p>
+<p>শক্ষমানাঙ্গলাভ্যন্তে ভুজত্রিজ্যে ষণাক্রমম্।</p>
+<p>কোটিজ্যয়া বিভজ্যাপ্তে ছায়াকর্ণাবহদ লে ॥ ২১ ॥</p>
+<p>ক্রান্তিজ্যা বিষুবৎকর্ণ গুণাপ্তা শঙ্কুজীবয়া।</p>
+<p>অৰ্কাগ্ৰা স্বেষ্টকৰ্ণন্নী মধ্যকৰ্ণোদ্ধৃতা স্বকা॥ ২২॥</p>
+<p>বিষুবন্তাযুতার্কাগ্রা যাম্যে স্থাত্বতরোভুজঃ।</p>
+<p>বিষুবত্যাং বিশোধ্যোদগ গোলে আদ্বাহুরুত্তরঃ ॥ ২৩ ॥</p>
+<p>বিপর্য্যরাদ ভুক্তো যাম্যো ভবেৎ প্রাচ্যপরান্তরে।</p>
+<p>শাধ্যাকিকো ভূজো নিত্যং ছায়ামাধ্যাহিন্কী স্মৃতা ॥ ২৪ ॥</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত।</p>
+<p>লম্বাক্ষজীবে বিষুবচ্ছায়া দ্বাদশ সঙ্গুণে।</p>
+<p>ক্রান্তিজ্যাপ্তে তু তৌ কর্ণে। সমমণ্ডলগেরবৌ ॥ ২৫ ॥</p>
+<p>সোম্যাক্ষোনা যদা ক্রান্তিঃ স্থাত্তদান্ত্যদলশ্রবঃ।</p>
+<p>বিষুবচ্ছায়য়াভ্যস্তঃ কর্ণোমধ্যাগ্রয়োজ তৃঃ ॥ ২৬ ॥</p>
+<p>স্বক্রান্তিজ্যা ত্রিজীবাশ্নী লম্বজ্যাপ্তাগ্রামৌবি কা।</p>
+<p>স্বেষ্টকর্ণহতা ভক্তা ত্রিজ্যয়াগ্রাঙ্গলাদিকা॥ ২৭॥</p>
+<p>বঙ্গারুবাদ।</p>
+<p>পলভা দেওয়া আছে; লম্বাংশ ও অক্ষাংশ বাহির কর।--বিযুব দিনের শঙ্কু ( ১২ ) ও ছায়াকে ত্রিজ্ঞা ( ৩৪৩৮ ) দ্বারা পুথক গুণ করিয়া পলকর্ণ দ্বারা ভাগ করিলে ক্রমশঃ লম্বজ্যা ও অক্ষজ্যা হইবে। তাহার ধন্তু করিলে দক্ষিণ লম্বাংশ ও অক্ষাংশই হইবে। এখানে অভীষ্ট স্থানের নিরক্ষব্রন্ত থস্বস্তিক হইতে দক্ষিণ দিকে অবনত। ১৩।</p>
+<p>মধ্যাহ্ন ছায়া এবং রবিক্রান্তি জানা আছে ; অভীষ্ট দেশের অক্ষাংশ নির্ণয় কর। — মধ্যাহ্ন ছারার ভুজ আর মধ্যাহ্ন ছারা এক অর্থাৎ মধ্যাহ্ন ছারাই ভল্প। ভাহাকে ত্রিজ্ঞা দ্বারা গুণ করিয়া ছায়াকর্ণ দ্বারা ভাগ করিয়া ধন্মু নির্ণয় করিলে নতাংশ হইবে। ছায়া দক্ষিণে হইলে উত্তর নতি ও উত্তরে হইলে দক্ষিণ নতি। উহা বিভিন্ন দিগন্থ হইলে হুৰ্য্য ক্ৰান্তিতে যোগ করিলে অভীষ্ট দেশের অক্ষ হইবে। সমদিকে হইলে বিয়োগ করিবে । ১৪-১৫ ।</p>
+<p>আক্ষাংশ হইতে পলভা নির্ণয় কর। - পূর্বা বিধি অহুবায়ী প্রাপ্ত অক্ষাার বর্গ ত্রিজ্ঞা বর্গ হইতে বিয়োগ করিয়া বিয়োগফলের বর্গমূল করিলে লম্বজ্ঞা হয়। অক্ষ জ্যাকে ৰার দিয়া গুণ এবং লম্বজ্যা দ্বারা ভাগ করিলে পলভা হয়। ১৬।</p>
+<p>কোন দেশের অক্ষ জানা আছে এবং মধ্যাহ্রে সূর্য্যের নতাংশ জানা আছে। সূর্য্যের ক্রান্তি এবং ভুজাংশ বাহির কর। পরে রবিম্পষ্ট হইতে রবিমধ্য বাহির কর। অভীষ্ট দেশের অক্ষ ও হুর্যানতাংশ যদি এক দিকস্থ হয়, তবে উহাদের ৰিয়োগ করিলে এবং যদি বিভিন্ন দিকস্থ হয়, উহাদের যোগ করিলে স্থর্যার ক্রান্তি পাওরা যাইবে। এই ক্রান্তিজ্যাকে ত্রিজ্ঞা দারা গুণ করিরা পরমক্রান্তিজ্ঞা (১৩৯৭) দারা ভাগ করিয়া জ্যা করিলে মেবাদিতে সায়ন রবির স্পষ্ট ভুজাংশ পাওয়া বাইবে। কর্কটাদিতে চক্ৰাৰ্দ্ধ ( ৬ রাশি ) হইতে উক্ত জ্ঞা বিয়োগ করিলে, তুলানিতে ৬ রাশিতে উক্ত জ্ঞা যোগ ৰুরিলে ও মকরাদিতে ১২ রাশি হইতে উক্ত জ্যা বিরোগ করিলে ( সান্নন ) রবিম্পষ্ট হইবে ।</p>
+<p>তৃতীয় অধ্যায়।</p>
+<p>300 এই সায়ন রবিস্পষ্টে অন্যনাংশ ভাগের বিপরীত সংক্ষার করিলে নিরয়ণ রবিস্পষ্ট হুইবে। এই (নিরশ্বণ) ববিস্পষ্ট হুইতে মান্দ্যফল নির্ণয় করিয়া বিপরীত ভাবে অসক্ৎ সংস্কার করিলে রবি মধ্য লাভ হইবে, অর্থাৎ রবি স্পষ্টকে রবি মধ্যের ভাল গণ্য করিয়া মন্দোচ্চ সংস্কারাদির বারা মান্দ্যফল প্রাপ্ত হইয়া বিপরীত সংস্কার করিলে রবির ন্থলমধ্য হইবে। তাহাকে মধ্য জ্ঞান করিয়া মান্দ্য ফল পুনর্ম্বার উক্ত প্রকার রবি- স্পষ্টে বিপরীত ভাবে সংস্কার করিবে। অর্থাৎ মান্দ্য ফল ২ অধ্যায় অন্থযায়ী যদি বিয়োগ স্থচক হয়, তাহা হইলে এধানে ঐ মান্দ্য ফল যোগ করিবে ; আর যদি যোগস্থচক হয়, তাহা হইলে বিযোগ করিবে। এই প্রকার বারমার করিতে হইবে যতক্ষণ না স্থর্যোর ঠিক মধ্য গ্ৰধ্বা যায় ৷ ১৭-- ১৯ ৷</p>
+<p>দেশের অক্ষ এবং রবিক্রান্তি জানা আছে, সূর্য্যের মধ্যাহ্ল নতাংশ বাহির কর।---স্বদেশীর অক্ষাংশ ও স্থ্য ক্রান্তি এক দিকে হইলে যোগ, অন্তথা হইলে বিয়োগ করিলে মাধ্যাহ্লিক স্থ্যনতাংশ পাওয়া যাইবে। তাহার ভুজজ্ঞা ও ফোটজ্ঞা করিবে। ২০।</p>
+<p>সূর্য্যের মধ্যাহ্ন নতাংশ জানা; ছায়া এবং ছায়াকর্ণ বাহির কর।— শঙ্কমানাঙ্গুলি ( ১২ ) দ্বারা ভুজজ্যা ( নতাংশের ) ও ত্রিজ্যাকে পৃথক্ গুণ করিয়া কোটিজ্ঞ্যা দ্বারা বিভক্ত ক্রিলে মধ্যাহ্লের ছায়া ও কর্ণ হইবে। ২১।</p>
+<p>সূর্য্যের ক্রান্তি ও ছায়া জানা; সূর্য্যের অগ্রা এবং কর্ণাগ্রার জ্যা নিরপণ কর। ক্রান্তিজ্যাকে পলকর্ণ দিয়া গুণ করিয়া শঙ্খ (১২) দ্বারা ভাগ করিলে স্থর্য্যের অগ্রাজ্যা হয়। অগ্রাজ্যাকে ইষ্ট দিবশীয় মধ্যাহ্ন ছায়াকর্ণ দ্বারা গুণ করিয়া ত্রিজ্ঞা দ্বারা ভাগ করিলে স্বরুগাগ্রা হইবে। ২২।</p>
+<p>পলভা এবং কর্ণাগ্রা জানা আছে; ভুজ বাহির কর। দক্ষিণ গোলে গলভাতে স্বকর্ণাগ্রা যোগ এবং উত্তর গোলে পলভা হইতে বিরোগ করিলে উত্তর ভুৱাহয়। ২৩। ’</p>
+<p>পলভা হইতে ৰিম্নোগ অসন্তৰ হইলে স্বকৰ্ণাগ্ৰা হইতে পলভা বিয়োগ করিলে দক্ষিণ ভুঞ্জ হয়। মধ্যাহু ভুজকে ছায়া বলে। ২৪।</p>
+<p>অক্ষ এবং ক্রান্তি জানা; রবি পূর্ব্বাপর ব্নতন্থ হইলে ছায়াকণ বাহির কর। যখন হুখ্য পুর্বাপর বৃত্তত্ব হন, তখন লম্বজ্ঞাকে পলভা দারা গুণ অথবা অক্ষ্ম্যাকে বার ধারা গুণ করিয়া ক্রান্তিক্সা ধারা ভাগ করিলে ছায়াকর্ণ বাহির হইবে। ২৫।</p>
+<p>অন্য উপায়। যখন স্বোর উত্তর ক্রান্তি অক্ষ হইতে ন্যন হয়, তখন মধ্যাহ ছায়- কর্ণকে পলভা দ্বান্না গুণ করিয়া ক্রোন্ডিজ্যা দ্বারা ভাগ করিলে পূর্বে স্লোকোক্ত কর্ণহটবের কেন रहेता २७।</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। রবির ক্রান্তিজ্যাকে ত্রিজ্যা ছারা গুণ করিরা লম্বজ্যা ছারা ভাগ করিলে অগ্রা হইবে। উহাকে স্বীয় ইষ্টকৰ্ণ ছাৱা গুণ করিয়া ত্রিজ্ঞ্যা ছারা ভাগ করিলে অঙ্গুলাদিক হইবে অর্থাৎ ঐ সমরের ছান্নাকর্ণে পরিণত অগ্রা অঙ্গুলাদিতে হইবে। ২৭।</p>
+<p>১৩ শ্লোকের টীকা।—পলকর্ণকে ব্যাসাদ্ধ ধরিলে অক্ষর্য্যা পলভার ছারা পরিমিত হর এবং অক্ষকোটিজ্যা অর্থাৎ লম্বজ্যা শঙ্কু দ্বারা পরিমিত হয়। ব্রিজ্যা ( ০৪৩৮ ) কে ব্যাসার্দ্ধ ধরিয়া ত্রৈরাশিক হারা অক্ষজ্যা ও লহজ্যা পাওয়া যাইতে পারে যথাঃ… পলৰুৰ্ণ : ত্ৰিজ্যা : : অক্ষজ্যা ( পলভা) : ত্ৰিজ্যাতে পরিণত অক্ষজ্যা কভ 🕈 অর্থাৎ পলভা× ত্রিজ্যাপলকর্ণ = অক্ষজ্যা;</p>
+<p>এবং শক্তু × ত্রিজ্যাপলকর্ণ = অক্ষকোটিজ্যা অর্থাৎ লম্বজ্যা। ইহাদের ধন্থ যথাক্রমে অক্ষাংশ ও লম্বাংশ হইবে। পুনন্চ পার্শ্বন্থ চিত্র দেও। ধদ একটা চতুর্থাংশ বৃত্ত দেখাইতেছে; খ, খস্বস্থিক ; দ, দক্ষিণ বিন্দু (কুমেরু); ক, মধ্যকেন্দ্র ; বিক, নিরক্ষবৃত্তের প্রল- মাক্তৃতি ( projection ) ; কৰ, শঙ্গু; ইহা গৰ্ভকেন্দ্ৰে স্থিত; ছায়া তথন বভ হইতেছে ; ইহাকেই পলভা কহে ; কন্ত 🚛 কে পলকণ কহে।</p>
+<p>ত্রিভূব্বের স্বজাতীয়ত্ব গুণামুযায়ী</p>
+<p>কভ : বভ : : কৰি : বিছ...( ১ )</p>
+<p>এবং कछ : क्व : : कवि : कह...( २ )</p>
+<p>এখানে অক্ষাংশ খৰি ও লম্বাংশ বিদ হইতেছে ; সেই কারণ বিছ অক্ষাংশজ্যা এবং কচ লম্বাংশজ্যা জানিবে। অতএব ১ম সমীকরণ হুইতে ৰিছ = অক্ষাংশজ্যা =</p>
+<p>ৰভ × কৰি ____পলডা × ত্ৰিজাকন্ত _____পলকৰ্ণ</p>
+<p>धदः (२) ग्रीकेत्रन हरेटा कह अर्थाः नवका = क्व× कवि;</p>
+<p>= শঙ্ক × ত্রিজ্যাপরত্র্ব</p>
+<p>তৃতীয় অধ্যায়।</p>
+<p>300</p>
+<p>&gt;৪-১৫ স্লোকের টীকা-এখানে হেখ্য নিরক্ষরতে নাই; হু তে আছেন। শঙ্ব- ফায়া এখানে ৰম; নিয়লিখিত অন্থপাত কর;</p>
+<p>কম:মৰ::কস্থ:স্চ ইহা হইতে স্থচ অর্থাৎ নতাংশজ্যা থস্থ জ্যা জানা যায়। স্থতরাং খস্থ জানা গেল। এখানে খন্থ দক্ষিণ দিকস্থ এবং স্থর্যোর ক্রান্তি স্থবি উত্তর দিকস্থ। ইহাদিগকে যোগ করিলে ধবি অর্থাৎ অভীষ্ট দেশের অক্ষাংশ পাওয়া যায়। যদি স্থ্যা 'গ' বিন্দুতে থাকেন অর্থাৎ স্থ্যক্রাস্তি দক্ষিণ দিকস্থ হয়, তাহ৷ হইলে ধগ হইতে বিগ বিয়োগ করিলে খবি পাওয়া যহিৰে। - 29-22 स्नोर्कित गिका... कोन গমন্ধে মেকতৃম রাবমার্গে স্থ ধর স্থর্যের স্থান; সমকোণী চাপীয় ত্রিভুক্ত মস্থপ তে, মেস্থ, স্থ্য্যের ভুজাংশ অর্থাৎ সায়ন রবিস্পষ্ট, স্থপ-, কান্তি; মেগ, হুর্য্যের বিষুবাংশ। এখন ত্রিজ্ঞা × স্থপজ্ঞা = মেহুজ্ঞা × স্থমপজ্ঞা</p>
+<p>... ভূলাংশজ্যা = বিজ্ঞা × ক্রান্তিজ্ঞারবি পরমাক্রান্তিজ্ঞা সিদ্ধান্তমতে রবি পরমাক্রান্তিজ্যা=২৪ অংশের জ্যা=১৩৯৭ এবং ত্রিজ্যা=৩৪৩৮ অতএব ভূকাংশক্যা=frac{20805}{3000} times ক্রান্তিজ্যা; ইহা কিন্তু প্রথম বৃত্তচতুর্থে হইতেছে অর্থাৎ মেষাদিতে হইতেছে। স্থ্য যদি কর্কাদি চতুর্থে থাকেন তাহা হইলে তুপ র মৃন্য উক্ত ভূজাংশ হইৰে ; এবং মেষ হইতে ধরিলে উহা ১৮০° — ভূজাংশ হইবে। স্থা যদি তুলাদি চতুৰ্থে থাকেন তাহা হইলে মপর মৃল্য উক্ত ভুজাংশ হইবে; এবং মেষ হইতে ধরিলে, উহা ১৮০°+ভূষাংশ হইবে। স্থ্য যদি মকরাদি চতুর্থে থাকেন তাহা হইলে মেপর মূল্য ( কিন্তু বিপরীত দিকে) উক্ত ভুর্বাংশ হইবে এবং মেষ হইতে পর্য্যায়ক্রমে ধরিলে ৩৬০°—ভূজাংশ হইৰে। ইহা সামন রবি স্পষ্ট জানিবে ; ইহাকে নিরয়ণ রবিস্পষ্টে পরিণত কর; পরে নিরম্বণ রবিমন্দ বাহির কর।</p>
+<p>२०-२&gt; द्भी (कत होका। &gt;० भी कित किव प्रिलिट (२०) ७ (२) মোকের অর্থ অনায়াসে বুঝা বাইবে।</p>
+<p>২২-২৪ ক্লোকের টীকা-- ৭ লোকের টীকার চিত্র দেখ।</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। 305</p>
+<p>এখানে ভূত, অগ্রা, ভূড, ক্রাস্তি এবং ধ্রুভূক্ষি কোণ, অক্ষাংশ। চাপার ত্রিভূজ তভূড হইতে আমরা নিম্নলিখিত সমীকরণ পাই। গ্রুভূ এবং টদ রেখার ছেদবিন্দুকে ড ধর।</p>
+<p>ডভূ=তভূ×ঞ্জ্বিক্ষ কোণের কোটিজ্যা ( কোসাইন্ )</p>
+<p>=তভূ× কোসাইন অক্ষাংশ</p>
+<p>= তভ্× পঁছু;</p>
+<p>অর্থাৎ তভ্ = frac{overline{u} overline{v} times gamma overline{v} overline{v} overline{v}}{2 overline{v}};</p>
+<p>অথবা ভূতড এবং ভূবিচ হটী সন্ধাতীয় ত্রিভুঙ্গ ; ভূথ র উপর বিচ, লম্ব রেথা টান।</p>
+<p>স্নতরাং ভূত = ভূব = প্লকর্ণ ; ভূড = ভূচ = শঙ্গু;</p>
+<p>অতএৰ ভূত=ভূড× পলকৰ্ণ;</p>
+<p>অর্থাৎ অগ্রাজ্যা = ক্রাস্তিজ্ঞা × প্রাকর্ণ এখন ত্রিজ্ঞা বুত্তে এই অগ্রাজ্ঞার পরিমাণ পাওয়া গিয়াছে; ইষ্ট দিবসের মধ্যাহ ছারাকর্ণের বুত্তে ইহা কত হইবে ? ত্রিজ্যা : ছায়াকর্ণ : : অগ্রাজ্যা : কত অর্থাৎ অগ্রাজ্যাকে ছায়াকর্ণ দিয়া গুণ এবং ত্রিঙ্গা দিয়া ভাগ করিলে পুর্ব্বোক্ত অগ্রাজ্যা ইষ্টছায়াকর্ণে পরিণত হইবে।</p>
+<p>ণলোকে ইহাও প্রমাণিত হইয়াছে যে, ( স্বকর্ণাগ্রা ) ছায়াগত অগ্রাজ্যা = পলডা ± ছায়াগত ভুজ্ব। ষর্থাৎ ছায়াগত ভুজ = স্বর্নাগ্রা – পলভা এবং = পলঙা – স্বর্নাগ্রা ; চিত্রে স্থ্যকে উত্তর গোলন্থ দেখান হইয়াছে ; এবং এখানে যখন স্বকর্ণাগ্রা পুলভা অপেক্ষা অধিক, তখন স্বকর্ণাগ্র হইতে পলভা বিয়োগ করিবে; আর এখানে ভূজ উত্তর হইতেছে কেঁননা স্থ্য ধস্বঞ্চিবের দক্ষিণে অবস্থিত। অত্ত স্থলে ভুজ দক্ষিণ হইতেছে ; তখন স্থ্য খস্বস্তিকের উত্তরে থাকেন। এই প্রকারে স্থ্য যখন দক্ষিণ গোলে থাকেন তখন ১০ সোকের চিত্র দেখিলে ব্যাগার -স্পষ্ট বুঝা যাইবে। স্থ্য যথন স্তে, ভূজ ওখন উত্তরাভিষুখে। স্থ্য যখন বতে, ভূজ তথন দক্ষিণাভিমুথে। স্থ্য যথন দক্ষিণ গোলে অর্থাৎ গ তে, ভুক্ব তথন উত্তরাভিমুথে।</p>
+<p>২৫ সোঁকের টীকা। প্রমাণ যথা :--- অ, অক্ষাংশ ধর; প, পলভা; ক্রা, ক্রান্তিলা ( বখন স্থ্য পূর্বাপর বৃদ্ধস্থ); উ, রবিয উন্নতাংশজ্যা যখন স্থা পূর্বাপর বৃত্তস্থ ; ক, ইষ্টছারাকণ ( বখন স্থ্য পূর্বাপের বৃত্তস্থ); সৰাতীয় ত্ৰিভুৰ হইতে আময়া নিয়লিখিত অন্থপাত পাই,</p>
+<p>তৃতীয় অধ্যায়।</p>
+<p>209</p>
+<p>অক্ষজা: ক্রা:: ক্রিজ্যা: উ;</p>
+<p>এবং जिल्ला उ :: क : &gt;२;</p>
+<p>frac{1}{2} प्रजार phi = frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2} frac{1}{2 ( কারণ লম্বজ্যা : অক্ষজ্যা:: ১২ : প )। ২৬ লোকের প্রমাণ:-- ছ মধ্যাক ছারাকর্ণ ধর; খ, মধ্যাকের কর্ণে পরিণত অগ্রা; ত্রিজ্যাতে পরিণত করিলে এই খ এর মৃ্ল্য - * * আহ্বাজাৰ্মাণ্ড ৭ লোকের চিত্রে ভূত র বারা দেখান হইয়াছে। দ্রবন্দ নকাতীয় ত্রিভুজের গুণামুযায়ী</p>
+<p>খ× ত্রিজ্যা : উ ( রবি পূর্ব্বাপর বৃত্তস্থ হইলে উহার উন্নতাংশজ্যা )</p>
+<p>\: : অক্ষজ্যা : লম্বজ্যা</p>
+<p>\: : পলভা : ১২</p>
+<p>☆ উ= 32 ଏ× ত্রিজাছ×প কিন্তু উ : ত্রিজ্যা :: ১২ : ক ( রবি পূর্ব্বাপর বৃত্তস্থ হইলে ছায়াকর্ণ)
+&lt;math display="block"&gt;therefore quad mathbf{a} = frac{52 times overline{text{Gassl}}}{overline{text{Gassl}}} = frac{52 times overline{text{Gassl}} times overline{text{S}} times overline{text{S}}}{52 times 2 times 4 times overline{text{Gassl}}} = frac{overline{text{S}}^2}{24} ২৭ শোকের টীকা।—সঙ্গাতীয় ত্রিভুষ্বের গুনাহুযায়ী</p>
+<p>অগ্রা : ক্রান্তিজ্যা : : ত্রিজ্যা : লম্বজ্যা</p>
+<p>भूख्यां भूखां = कांखिकां × विकां; কিন্তু ত্রিজা যখন ব্যাসান্ধ, তখন অগ্রার মূল্য উপরোক্ত হইতেছে জানিবে। ইষ্ট কর্ণ ব্যাসাদ্ধ হুইলে ঐ অগ্রা ছত হইবে ? অর্থাৎ যদি ত্রিজাতে এত অগ্রা হয়। ইষ্টকৰ্ণে অগ্ৰা কত হইৰে ? অৰ্থাৎ ইষ্টকৰ্ণ× অগ্ৰা</p>
+<p>ত্রিজ্যাবর্গার্দ্ধতোহগ্রজ্যাবর্গোনাদ্দাদশাহতাৎ।</p>
+<p>পুনম্ব দিশনিশ্বাচ্চ লভ্যতে যৎফলং বুধৈঃ ॥ ২৮ ॥</p>
+<p>শহুবর্গার্জনেযুক্তরিযুবদ্বর্গভাজিতাৎ।</p>
+<p>তলেৰ করণী-নাম তাং পৃথক্ স্থাপয়ে মুখঃ ॥ ২৯ ॥</p>
+<p>জীসুৰ্য্যসিদ্ধান্ত। 200 অর্কন্নী বিষুবচ্ছায়াগ্রজ্যয়া গুণিতা তথা। ভক্তাফলাখ্যং তদ্বর্গ-সংযুক্ত করণী পদম্ ॥ ৩০ ॥ ফলেন হীন সংযুক্তং দক্ষিণোত্তরগোলয়োঃ। যাম্যযোর্বিদিশোঃ শঙ্ক্ষরেবং যাম্যোত্তরেরবো ॥ ৩১ ॥ পরিভ্রমতি শঙ্কোস্তু শঙ্কুরুত্তরয়োস্তু সঃ 🛚 🗮 🖷 🦟 তজিজ্যাবর্গবিশ্লেষামালং দৃগ্জ্যাভিধীয়তে 🕰 🛚 স্বশঙ্গনা বিভজ্যাপ্তে দৃষ্ট্ৰিজ্যে দ্বাদশাহতে। ছায়াকণো - তু কোণেষু যথা স্বং দেশকালয়োঃ॥ ৩০.... - ত্রিজ্যোদক চরজাযুক্তা যাম্যায়াং তদ্বিবর্জিতা। অন্ত্যা নতোৎক্রমজ্যোনা স্বাহোরাত্রাদ্ধি সঙ্গুণা॥ ৩৪॥ ত্রিজ্যাভক্তা ভবেচ্ছেদো লম্বজ্যাম্বোহথভাজিতঃ। ত্রিভজ্যয়া ভবেচ্ছক্লস্তদ্বর্গং পরিশোধয়েৎ। ত্ত্রিজ্যাবর্গাৎ পদং দৃগজ্যা ছায়াকণোঁ তু পূর্ব্ববৎ ॥ ৩৫ ॥ 🗸 অভীফচ্ছায়য়াভ্যস্তা ত্রিজ্যা তৎকর্ণভাজিতা। দৃগ্ জ্যা তদ্বর্গসংশুদ্ধাৎ ত্রিজ্যাবর্গাচ্চ যৎপদম্ ॥ ৩৬ ॥ শঙ্কঃসত্রিভজীবাস্থং স্বলম্বজ্যা বিভাজিতঃ । ছেদঃ স ত্রিজ্যয়াভ্যস্তঃ স্বাহোরাত্রার্দ্ধভাজিতঃ ॥ ৩৭ ॥ উন্নতজ্যা তয়াহীনা স্বান্ত্যা শেষদ্য কাৰ্ম্য কম্। উৎক্রমজ্যাভিরেবং স্থ্য: প্রাকৃ পশ্চার্দ্ধনতাসবঃ॥ ৩৮॥ ইফাগ্রান্নী তু লম্বজ্যা স্বকর্ণাঙ্গুলভাজিতা।. ক্রান্তিজ্যা সা ত্রিজীবাদ্বী পরমাপক্রমোদ্ধৃতা। তচ্চাপং ভাদিকং ক্ষেত্রং পদৈস্তত্র ভবোরবিঃ ॥ ৩৯ ॥ ইফ্টেইহ্নিময়ে প্রাক্ পশ্চাদ্ধৃতে বাহুত্রয়ান্তরে। মৎস্বদ্বান্তরমুতে স্ত্রিম্পুক সূত্রেণ ভালমা ॥ ৪০ ॥</p>
+<p>্বকাহুবাদ।</p>
+<p>তিজাৰগাৰ্গ. পলভা এবং অগ্রা জানা, সূর্য্যের কোণশঙ্কু বাহির কর। হটতে ( ১৯০৯৯২২ ) তাৎকালিক অপ্রাজ্যার বর্গ বিযোগ কর ; বিরোগফলকে ১৪৪ দিয়া গুণ</p>
+<p>তৃতীয় অধ্যায়।</p>
+<p>202 কর; গুণফলকে শঙ্কুবর্গার্দ্ধ ( ৭২ ) সংযুক্ত পলভাবর্গ দিয়া ভাগ কর। এই ভাগফলের নাম করণী। তাহা পৃথক্ করিয়া রাখিবে। ২৮ ২৯।— ( যথন স্থ্যোর অগ্রা বা কোটিঅগ্রা ৪৫ অংশ, তথন দিওমগুলবৃত্ত হইতে তাঁছার উন্নতাংশজ্যাকে কোণশস্থু কহে। ) পলভাকে ১২ দিয়া গুণ কর; গুণফলকে অগ্রাজ্যা দ্বারা গুণ করিয়া পুর্ব্বোক্ত শস্থুবর্গার্দ্ধ (१२) সংযুক্ত পলভাবর্গ ধারা ভাগ করিলে ভাগফলকে 'ফল' কহা যায়। এই ফলের বর্গের স’হত করণী বোগ কর। এবং এই সমষ্টির বর্গমূল বাহির কর। এই বর্গমল হইতে দক্ষিণগোলে ফল হীন ও উত্তরগোলে ফল বোগ করিলে কোণশঙ্খ (Sine of Sun's altitude when his azimuth is 45°) হইবে। স্থ্য দক্ষিণে থাকিলে কোণ শঙ্গু দক্ষিণকোণদ্বয়ে ও উত্তরে থাকিলে উত্তরকোণদ্বয়ে থাকিবে। কোণশঙ্গুর বর্গ আর তিজ্যার বর্গ ইহাদের অস্তরের বর্গমূলকে দৃগ্জ্যা (Sine of the zenith distance) कड़ा यांग्र 1100-02 11 / উক্ত দুগজ্যা এবং ত্রিজ্যাকে ১২ দিয়া গুণ কর; গুণফলকে কোণশঙ্গু দিয়া ভাগ কর; ভাগফলম্বয়ই ইপ্তস্থানে যথাসময়ে ছায়া ও কর্ণ হইবে ৷ ৩৩ ৷</p>
+<p>অক্ষ, ক্রান্তি, জানা; মধ্যাহ্ন হইতে কোন অভীষ্ট সময়ে সূর্য্যের উন্নতাংশ, নতাংশ ইত্যাদি বাহির কর। উত্তর দিকে স্থ্য থাকিলে ত্রিজাতে চরজ্ঞা যোগ ও দক্ষিণে থাকিলে ত্রিজ্ঞা হইতে চরজা বিয়োগ করিলে অস্ত্যা হয়। মধ্যাহু হইতে ইষ্টকাল বিয়োগ করিয়া অংশাদিতে পরিবর্ত্তন করিলে নত হয় ; নতান্থসারে উৎক্রমজ্ঞা অন্তা হইতে ৰিয়োগ করিয়া ক্রান্তিকোটিজ্ঞা দ্বারা গুণ করিয়া ত্রিজ্ঞা দিয়া ভাগ করিলে ছেদ হইবে। ছেদ লম্বজ্যা দ্বারা গুণ করিয়া ত্রিজ্যা দ্বারা ভাগ করিলে শঙ্কু হইবে। ত্রিজ্যা বর্গ হইতে (১১৮১৯৮৪৪) শঙ্কবর্গ (১৪৪) বিয়োগ করিয়া মূল করিলে দুগজ্যা। ইহার ছায়া ও কর্ণ পুর্ব্ধাবৎ হইবে ॥৩৪ – ৩৫॥</p>
+<p>ইষ্টছায়া এবং কর্ণ দেওয়া আছে ; মধ্যাহ্ন হইতে কত সময়, বাহির কর। ইইচ্ছায়াকে ত্রিজ্ঞা দ্বারা গুণ করিয়া তাহার কর্ণ দ্বারা ভাগ করিলে দৃগজ্ঞা হয়। ত্রিজ্ঞাবর্গ হইতে ধুগ্জ্যা বর্গ বিয়োগ করিয়া মূল কবিলে শঙ্কু হয়। শঙ্কুকে ত্রিজ্ঞা দারা খণ করিয়া স্বীয় লম্বজ্ঞা দ্বারা ভাগ করিলে ছেদ হয়। ছেদকে ত্রিজ্ঞা দ্বারা গুণ করিরা জান্তিকোটিজ্ঞা দ্বারা ডাগ করিয়া স্বীয় অস্ত্র্যা হইতে বিরোগ করিলে শেষ উন্নতজ্ঞা হইবে। তাহা হইতে ধন্থ করিবে। উন্নতজ্ঞার উৎক্রমজ্ঞা পরিমাণে, বন্ধ করিলে পূর্ব্বাপর নতিপ্রাণ সাধিত হইবে 100-051</p>
+<p>অক্ষা এবং পরিণত অগ্রা জানা; সূর্য্যের ক্রান্তি এবং স্ফুট বাহির কর। ইষ্টাগ্রা বারা লম্বজ্যাকে খাণ করিয়া স্বীয় কর্ণাকুল বারা ভাগ করিলে রবিক্রান্তিজ্যা হইবে। তাহাকে অব্যা দিয়া গুণ করিয়া পরমক্রান্তিব্যা বারা ভাগ কর। এই লব্বজ্যা সংখ্যার খছ নির্ণর কর। পরে ইট সমরে চক্রের কোন পদে ত্র্ব্য আছেন নির্ণর কর। এ</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। 220 লকজ্যাসংখ্যার বন্ধু এবং চক্রপদ হইতে ওর অধ্যায় ১৮---১৯ স্লোকান্ধবারী রবির সায়নক্ষ ট ৰাহির কর ৷৩৯৷</p>
+<p>শঙ্কুচ্ছায়াপ্রান্তবিন্দুর ভ্রমণমার্গ কি ? ইষ্টদিনে ক্ষিতিজের উপর শঙ্ স্থাপন কর। ভিন্ন ভিন্ন তিনটা সময়ে ( যথা পুর্ব্বে, মধ্যে এবং অপরাক্ষে ) ছারাপ্রাস্ত ক্ষিতিজের উপর কোধায় পড়ে নির্ণয় কর। এই তিনটী বিন্দু দিয়া যায় এমন একটা ব্যন্ত আছিত কর। সেই দিনে ছান্নাপ্রাস্ত এই ব্রতের পরিধিতে ভ্রমণ করিবে ॥৪০॥</p>
+<p>টীকা । &lt;math display="block"&gt;ver = frac{22 times 9 even}{92 + 9 even} frac{22}{3};</p>
+<p>(कांगमङ् =√ कत्रेगे+ कन ! ∓ कन ! ইহার প্রমাণ নিন্নে দেওরা বাইতেছে। ধর প, পলভা; অ, অগ্রা; ক, করণী; ফ, ফল; শ, কোণশঙ্ক; র, ত্রিজ্যা। এখন ১২ : প :: শ : প × শ ( প্রমাণ সরপতা ; identity ) কিন্তু প×শ = শঙ্কুতল ( ৭ শ্লোকের টীকাতে প্রমাণিত হইরাছে ) আরও সেই টীকাতে ইহাও স্পষ্ট প্রতীত হইতেছে যে,</p>
+<p>ভুক্ত=frac{n times n}{1 times 1} pm infty (নিরক্ষের দক্ষিণে বা উন্তরে বেমন হুর্য্য থাকে) কিন্তু ধৰন স্থ্য উত্তরপূর্ব্ব, উত্তরপশ্চিম, দক্ষিণপূর্ব্ব বা দক্ষিণপশ্চিম কোণে থাকেন তথন পূর্ব্বাপরবৃত্ত এবং মাধ্যাহ্লিক, এই উভরবৃত্ত হুইতে তাঁহার দুরন্ধ সমান। সেই কারণ, বে সমকোণী ত্রিভূজের এক বাহু ভূজের সমান আর এক বাহু ইহারই ভূল্য, সেই ত্রিভূজের কৰ্ণ-দ্বারা রবির নতজ্য। দর্শিত হইয়াছে ।</p>
+<p>&lt;math display="block"&gt;therefore , mathfrak{a} mathfrak{q}^{mathfrak{q}} = mathfrak{r} left( frac{mathfrak{q} times mathfrak{q}}{mathfrak{r}} pm mathfrak{q} right)^{mathfrak{r}}</p>
+<p>&lt;math display="block"&gt;=frac{gamma^{2}timesgamma^{2}}{gamma^{2}}pmfrac{varpitimesgammatimesgamma}{2}+2varpi^{2}=overline{gamma}overline{sigma}overline{sigma} এখন যে হেতৃ নতজ্ঞাবর্গের এবং উন্নতজ্ঞাবর্গের ( কোণ শঙ্খ বর্গের ) সমষ্টি = ত্রিজ্ঞাবর্গ। &lt;math display="block"&gt;therefore</p>
+<p>তৃতীয় অধ্যায়।</p>
+<p>শং±২ ফল×শ≕ করণী;</p>
+<p>भ=√क्तर+कर्गी ± कल। ৩০ শ্লোকের টীকা। নিম্নলিখিত অন্থপাত দেখ। যদি কোণশস্থতে এত নতজ্যা ( দৃগ্জ্যা ) ার, তাহা হইলে ১২ তে কত ছায়া হইবে। যদি কোণশস্কৃতে এত ত্রিজ্যা ( ৩৪৩৮ ) হয়, গ্রহা হইলে ১২ তে কত ছায়াকর্ণ হইবে। এই অমুপাওদ্ব হুইতে অভীষ্ঠ ফল বাহির হইয়া আসিবে।</p>
+<p>হইতে মাধ্যাহ্নিক স্থ্যা কত দুরে আছেন, ঠানার ক্রান্থি</p>
+<p>এৰং স্থানীয় অক্ষাংশ এই গুলি জানা থাকিলে, কোন ইষ্ট সময়ে স্থ্যোর উন্নতজ্যা কত হইবে তাহা নির্ণয়</p>
+<p>এই লোকের করাই</p>
+<p>চিত্ৰ &gt;</p>
+<p>চিত্ৰ ২</p>
+<p>ন্থৰ্য্যের স্থান উন্দেশ্র। চিত্রে হু দারা দেখান,হইতেছে; হুট, শঙ্কু, অর্থাৎ উন্নতজ্যা; ইহা নির্ণয় করিতে হইবে। হুৰ্য্যের মাধ্যাহ্নিক হইতে দুরন্ধ, স্থর্য্যাদয় এবং ইষ্ট সময় এই ছই এর মধ্যে যে সমর তাহা দিবার্দ্ধ হইতে বিয়োগ করিলে পাওয়া যাইবে। পরে ক্রান্তিও অক্ষাংশ হইতে চরজ্যা ২ অধ্যায়ের ৬১-৬৩ লোকাত্মবায়ী বাহির করিতে হইবে। অহোরাত্র ব্যাসার্দ্ধ ২ অধ্যায় ৬০ মোকের দ্বারা বাহির করাও হইয়াছে। পরে উপরের ছই চিত্র দেখিতে হইবে। প্রথম চিত্রে ন স্থানে ম পাঠ করিতে হইবে।</p>
+<p>২র চিত্রটী ১ম চিত্রের সঙ্গে সঙ্গেই দেখিতে হইবে। ২র চিত্রের অক্ষর ও পরিমাণ ১ম চিত্রের অক্ষর ও পরিমাণের সহিত এক হইতেছে। ম ম' ভূঁচ ধর নিরক্ষতলের (plane of the equator ) একটা অংশ; ভূ ইহার কেন্দ্র; এবং মচ, নিরক্ষতল ও মধ্যাহিকতলের ছেদ রেখা দেখাইতেছে। কর্কর্যগ এই প্রকারে অহোরাত্রবৃত্তের অংশ। নিরক্ষরতে ইহা প্রদান্ধিত ( projected ) হইলে যে প্রকার দেখায়, তাহাই দেখাইতেছে। হুটী কেন্দ্র ও মাধ্যাহ্নিক ছেদ রেখা মিলিয়া গিয়াছে। এখন ধর ভূম চরজ্ঞা। এবং অংহারাত্রবৃত্তে ইহার তুলা কলকে ধর কুজা। ধর হু, কোন ইষ্ট সমরে হুর্যোর স্থান। তাহা হইলে হু ভূগ কোণ ৰ্ব' চ নিরক্ষ ধন্থ দারা পরিমিত হুইলেই ইহাকে নতকাল (hour angle ) কহে।</p>
+<p>র্থ হইতে ভূচ রেখার উপর ঝ’ঝ লহুরেখা টান। তাহা হটলেই ঝ’ঝ নতজ্যা এবং ঝচ নত- কালের উৎক্রমন্সা হইতেছে। ভূষ চরন্সা ত্রিজ্যা ভূচতে যোগ কর; ইহাদের সমষ্টি চমকে জন্তা কছে। , গক কে ত্রিজ্যাবৃত্তে পরিণত করিলে চম হইয়া থাকে এবং সেই কারণ ইহা</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। দিৰদের পরিমাপক ; স্নতরাং অন্ত্যা কহে। চম হইতে চঝ নতকালের উৎক্রুমজ্যা বিয়োগ কর; বিযোগফল মৰই কন্থকে ত্ৰিজ্যাবৃত্তে পরিণত করিলে যাহা হয়, তাহাই হইতেছে। স্থতরাং মৰকে অষ্টোৱাত্র বৃত্তে পরিণত করিলে কি হয় বাহির করা চাই। নিমলিখিও অন্থপাত কর—</p>
+<p>ভূচ : ধগ : : মঝ : কস্থ এই অনুপাত হইতে আমরা কন্থ পাই। ইহাকেই শ্লোকে ছেদ বলিয়া উল্লেখ করা হইয়াছে।</p>
+<p>কিন্তু &gt; চিত্ৰ হইতে দেখা যাইতেছে যে</p>
+<p>ज्रुहः हलः ः कश्रुः श्रुहे স্থতরাং কন্থ ছেদকে চল লম্বজ্যা মারা গুণ করিমা ভূচ ব্যাসান্ধ দিয়া ভাগ করিলে হুট হুর্য্যের উন্নতজ্ঞা পাওয়া যায়। ছায়া ও ছায়াকর্ণ পূর্ব্ববৎ অন্থপাত দ্বারা পাওয়া যাইবে। ৩৩ শ্লোকের টীকা দেখ। ৩৪—৩৬ শ্লোকের অন্ত প্রমাণ দেওয়া যাইতেছে। ধর থচদউ, মাধ্যাহ্নিক ; দপুকউ, ক্ষিতিজ ; ক, স্থর্য্যের উদয় স্থান; হু, কোন ইষ্ট সময়ে হুর্য্যের স্থান। হুগ্রখ নতকালকে, ন ধর। নতাংশ স্থ কে, শি ধর। ক্রা, ক্রাস্টি; স্থ্যুর অবশিষ্ট অর্থাৎ হ্যাজ্যা চাপের কোটি । অ, অক্ষ, = ৯০ – খঞ্জ। র, ব্যাসাদ্ধ। এক্ষণে হুখঞ চাপীয় ত্রিভুব্বে</p>
+<p>কস্ন=রংকস্শিকস্অ কস্কা∓র ট্যান অ ট্যান জা (১) আরও পুনক সমকোণী চাপীয় ত্রিভূজ্বে 'পুন (ক চরখণ্ডা ( ascensional difference ) কছে; 'নক' কে জান্তি কছে</p>
+<p>ৰুপুন কোণ কো = ৯০° – অ। নেপীয়ার সাহেবের নিয়মান্থযায়ী চরজ্ঞা (সাইন চরখণ্ডা) = ±র ট্যান অ ট্যান ক্রা (২) (১) ও (২) সমীকরণের সমষ্টির ম্বারা</p>
+<p>কস্ন±চরজ্ঞা=র*×কন্শিকন্অ×কন্জা অৰ্থাৎ কন্ শি কিমা উন্নতজ্যা</p>
+<p>= ( कन् न± 5 तका) क्नु ख कन् काद्र'</p>
+<p>তৃতীয় অধ্যায়।</p>
+<p>220</p>
+<p>= ( র – নত উৎক্রমজ্যা ±চরজ্যা) লম্বজ্যা × ক্রান্টিজ্যাবং</p>
+<p>= (অন্ত্যা-নত উৎক্রমজ্ঞা)×ক্রান্তিকোটিজ্ঞার স্ব</p>
+<p>= লোকেরই বিধি।</p>
+<p>৩৬-৩৯ শ্লোকের টীকা।--এই মোকগুলি পূর্ব্ব বিধির ঠিক বিপরীত হইতেছে; স্নতরাং ইহা বুঝিতে কোন কণ্ঠ হইবে না।</p>
+<p>বিজ্যা × শঙ্কক্রান্তি কোটিজ্যা × লম্বজ্যা = অস্ত্যা — নত উৎক্রমজ্ঞা, ন্থতরাং অর্থাৎ নত উৎক্রমজ্যা=অস্ত্যা— ত্রিজ্যা1 × শঙ্কক্রাস্তি কোটিজ্যা × লম্বজ্যা</p>
+<p>নতকাল (প্রাণে) = ধমুকলা যাহার উৎক্রমজ্যা</p>
+<p>=অস্ত্যা— ব্রিজ্যা• × শঙ্ক্রান্তি কোটিজা × লম্বজ্যা ৩৯ স্নোকের টীকা।—৭ স্নোকের টীকার চিত্র দেখ। নিম্নলিখিত অন্থণাত ছারা ক্রান্টিজ্ঞা বাহির কর। বথা:--- অগ্রাজ্যা : : ক্রান্তিজ্যা : : ত্রিজ্ঞা : লম্বজ্ঞা অর্থাৎ ক্রান্তিজ্যা = •লম্বজ্ঞা × অগ্রাজ্যা = লম্বজ্ঞা × ছায়াতে পরিণত অগ্রাজ্যাত্রিজ্ঞ্যা = ছায়াকর্ণ কারণ অগ্রাজ্যা : ত্রিজ্যা : : ছায়াতে পরিণত অগ্রাজ্যা : ছায়াকর্ণ। এখন রবিক্রাস্তি হইতে রবিক্ষট নির্ণয় কর। চাপীয় ত্রিভুজ কখগ মনে করনা কর; খগ, ক্রান্তি; খকগ কোণ=২8°; এখন ত্রিজা × ক্রান্তিজ্ঞা = ২৪°জ্ঞা × কথজ্ঞা অৰ্ধাৎ ক্ষুটজ্যা = ত্ৰিজ্ঞা × ক্ৰান্তিজ্ঞা২৪°ক্ষ্যা</p>
+<p>৪০ ক্লোকের টাকা-উত্তর ও দক্ষিণ হিমরুত্তের মধ্যে (between the arctic and antarctic circles ). ভ্রমণ-মার্গ বুক্তাকার হয় না, অভিপরবলয় (Hyperbola) চ্টয়া থাকে। ভাৰুরাচার্ব্য তাঁহার গোলাধ্যারে এই লোকের ভুল সপ্রমাণ করিয়াছেন।—</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত।</p>
+<p>ত্রিভদ্যুকর্ণার্দ্তগাঃ স্বাহোরাত্রার্দ্রভাজিতাঃ।</p>
+<p>ক্রমাদেক দ্বি ত্রিভজ্যাস্তচ্চাপানি পৃথক পৃথক্ ।৪&gt;!।</p>
+<p>স্বাধোধঃ পরিশোধ্যাথ মেযাল্লক্ষোদয়াসবঃ ॥ 😂 ॥</p>
+<p>খাগান্টয়োহর্থগোহগৈকাঃ শরত্র্যঙ্ক হিমাংশবঃ ॥ ৪২ ॥</p>
+<p>স্বদেশ চরখণ্ডোনা ভবন্তীফৌদয়াসবং।</p>
+<p>ব্যস্তাব্যস্তৈযু তাঃ স্থৈ: সৈঃ কর্কটাদ্যাস্ততন্ত্রয়: ॥ ৪৩ ॥</p>
+<p>উৎক্রমেণ ষডেবৈতে ভবন্তীফীস্তলাদয়ঃ ॥ ৪৪ ॥</p>
+<p>গতভোগ্যাসবঃ কার্য্যা ভাস্করাদিষ্টকালিকাৎ।</p>
+<p>স্বোদয়াস্নহতা ভুক্তভোগ্যা ভক্তাঃ স্ববহ্নিভিঃ ॥ ৪৫ ॥</p>
+<p>অভীষ্ট ঘটিকাস্থভ্যো ভোগ্যাসূন্ প্রবিশোধয়েৎ।</p>
+<p>তদ্বৎ তদেষ্যলগাসূনেবং যাতান্ তথোৎক্রমাৎ ॥ ৪৬।</p>
+<p>শেষংচেৎ ত্রিংশতাভ্যস্তমশুদ্ধেনবিভাজিতং।</p>
+<p>ভাগহীনঞ্ঞ যুক্তঞ্ঞ তল্লগং ক্ষিতিজে তদা ॥ ৪৭ ॥</p>
+<p>প্রাকপশ্চান্নতনাড়ীভিস্তমালক্ষোদয়াস্তুতিঃ।</p>
+<p>ভানে ক্ষয়ধনে রুত্বা মধ্যলগং তদাভবেৎ ॥ ৪৮ ॥</p>
+<p>ভোগ্যাসুনুনকস্থাথ ভুক্তাসুনধিকস্থ চ।</p>
+<p>সম্পিণ্ড্যান্তরলগ্নাসূনেবং স্থাৎ কালসাধনম্ ॥ ৪৯ ॥</p>
+<p>সূর্য্যাদুনে নিশাশেষে লগ্নেহর্কাদধিকে দিবা ।</p>
+<p>ভচক্রাদ্ধযুতান্তানোরধিকে২স্তময়াৎ পরম ॥ ৫০ ॥</p>
+<p>ইতি শ্রীস্থর্যাসিদ্ধান্তে ত্রিপ্রশাধিকার:।</p>
+<p>বঙ্গাহুবাদ।</p>
+<p>প্রথম তিন রাশির বিষুবাংশ নিরূপণ কর। রাশিচক্রের প্রথম তিন রাশির অর্থাৎ মেষ, রুষ, মিথুন রাশির প্রান্তবিন্দুর বিষুবাংশ নির্পণ করিতে হইলে উক্ত প্রান্ত ৰিন্দুর ক্রান্তি প্রথমে বাহির কর। এই ক্রান্তির কোটিজ্যাই স্থ স্থ রাশির অহোরাত্রার্মজ্যা বা ছ্যন্স্যা হইডেছে। পরে এক, ছই ও তিন রাশির জ্যাকে ক্রমশঃ ত্রিরাশির হাজ্যা (১০১৭) দারা অর্থাৎ পরমক্রাস্তিকোটিজ্ঞা দ্বারা গুণ করিয়া স্থ স্থ অহোরাত্রার্জজ্ঞা দ্বারা ভাগ করিলে ৰিষুৰাংশজ্ঞা হইৰে। ইহার ধন্থ বাহির কর। উহারাই রাশি চক্রের প্রথম তিন রাশির প্রাস্তবিন্দুর বিষুবাংশ যথাক্রমে হইবে। ৪১।</p>
+<p>তৃতীয় অধ্যায়।</p>
+<p>336</p>
+<p>প্রথম বিষুবাংশে যে কয় কলা (minutes) আছে তাহাই লঙ্কাতে মেষ রাশির উদয় কাল ( প্রাণে); পরে দ্বিতীয় বিষুবাংশ হইতে প্রথম বিষুবাংশ বিয়োগ কর; এবং তৃতীয় বিষবংশ হইতে দ্বিতীয় বিযুবাংশ বিয়োগ কর; এই বিযোগফলই বুষ আর মিথুন রাশির লঙ্কাতে অর্থাৎ নিরক্ষরতে উদয় কাল ( প্রাণে ) হইবে। প্রাণ সংখ্যা মেষ ১৬৭০, বৃষ ১৭৯৫, মিথুন ১৯৩৫ || ৪২ || উহা হইতে স্বদেশ চরথণ্ডা বিয়োগ করিলে ইপ্টদেশের উদয়প্রাণ হইবে। পশ্চাৎ হইতে ক্রমণ: লক্ষোদয়প্রাণের সহিত পশ্চাৎ হইতে চরথণ্ডা যোগ করিলে কর্কাদির উদয় প্রাণ इट्टे(द । 80 )</p>
+<p>মেষাদি ছয় রাশির উদয়প্রাণ পশ্চাৎ হইতে তুলাদির উদয়প্রাণ হইবে। ৪৪।</p>
+<p>অথ লগ্নানয়ন। অর্থাৎ কোন অভীফ্ট সময়ে পূর্ব্ব দিকের ক্ষিতিজে কোন রাশ্যংশ উদিত হইতেছে তাহার নির্ণয় করণ।--- কোন ইষ্ট সময়ে স্থর্য্যের ভুজাংশ হইতে উহার ভুক্ত এবং ভোগ্য সময় নিম্নলিথিত ভাবে বাহির কর। স্থর্য্য কোন রাশিতে আছেন বাহির কর; পরে সেই রাশির কত অংশ স্থ্য ভোগ করিয়াছেন অর্থাৎ তাঁহার ভুক্ত অংশ এবং কত অংশ তাঁহার এখনও ভোগ করিতে বাকী আছে অর্থাৎ ভোগ্য অংশ বাহির কর। এই ভুক্ত আর ভোগ্য অংশকে পৃথক পৃথক উক্ত রাশির উদয়কাল দ্বারা গুণ কর; গুণফলকে (৩০) ত্রিশ দিয়া ভাগ কর। তাহা হইলে ভুক্ত ও ভোগ্য প্রাণ হইবে। ৪৫। স্বভীষ্ট ঘটিকার প্রাণ হইতে ভোগ্য প্রাণ বিয়োগ করিবে। পরে ক্রমশঃ পর পর রাশির উদয়প্রাণ যতক্ষণ পর্য্যস্ত বিয়োগ হইতে পারে, করিবে। শেষকে ৩০ দিয়া গুণ করিয়া অশুদ্ধরাশির প্রাণসংখ্যা দিয়া ভাগ করিলে যে অংশাদি হইবে তাহা গত রাশির সংখ্যায় যোগ করিলে লগ্ধস্পষ্ঠ. হইবে। এই লগ্ধস্পষ্টে অয়নাংশ ভাগ ( যোগস্থচক হইলে ) বিয়োগ এবং ( বিয়োগস্থচক হইলে ) যোগ করিলে প্রকৃত লগ্নস্পষ্ট হইবে। আর যদি স্বাভীষ্ট সময় হর্ষ্যোদুয়ের পূর্ব্বে হয়, তাহা হটনে স্বাভীষ্ট ঘটিকার প্রাণ হইতে ভুক্ত প্রাণ ৰিয়োগ করিবে। পরে ক্রমশঃ পূর্ব্ব রাশির উদয় প্রাণ যতকণ পর্যান্ত ৰিয়োগ হইতে পারে, করিবে। শেষকে ৩০ দিয়া গুণ করিয়া অঙদ্ধ রাশিব প্রাণ দিয়া ভাগ করিবে। ভাগফলাংশ মেষ হইতে অগুদ্ধ রাশি পর্য্যস্ত রাশ্রুংশ হইতে বিয়োগ কর; এই বিয়োগফলে অন্বনাংশ বিপরীত ভাবে প্রয়োগ কর। তাহা হইলে লগ্ন স্পষ্ট পাওন্না যহিবে। 86-891</p>
+<p>মধ্যাহ্ল হইতে অগ্রে বা পরে কোন অভীফ সময় দেওয়া আছে; এই সময়ে রাশিচক্রের মধ্য বা দশম লগ্ন কোথায়, নিরপণ কর। ইষ্ট সময়, এই সময়ের রবিষ্ণুট, এবং লয়োদয় প্রাণথণ্ডা হইতে রবি ও মাধ্যাছিক বৃত্তের মধ্যবর্তী</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। 236 রাখ্রখন্দ বাহির কর; উহারবিক্ষুটে বিয়োগ বা যোগ করিলে মধ্য বা দশম লগ্ন হইবে পুর্ব্বাহ্নে বিয়োগ এবং অপরাহু হইলে যোগ করিতে হইবে। ৪৮।</p>
+<p>লগ্ন এবং রবিস্ফুট দেওয়া আছে; সূর্য্যোদয় হইতে ইষ্ট সময় বাহির কর। লগ ও রবিস্পষ্টের মধ্যে ন্যনের ভোগ্য এবং অন্যের ভুক্ত এবং তহভারের মধ্যস্থিত রাশিগণের প্রাণসংখ্যা একত্রিত করিলে যে প্রাণসংখ্যা হইবে তাহা হইতে কাল সাধিত হইবে॥ ৪৯॥</p>
+<p>লগ্মম্পষ্ট স্থ্যস্ফুট হইতে ন্যন হইলে নিশাশেষ ও অধিক হইলে দিবায় এবং ছয় রাশি যুক্ত হৃষ্য হইতে লগ্ন অধিক হইলে সন্ধ্যার পর হইবে। ৫০।</p>
+<p>ইতি তৃতীয় অধ্যায়ের বল্লামুবাদ সমাপ্ত।</p>
+<p>ঢীকা ।</p>
+<p>৪&gt;-৪৪ শ্লোকের টীকা—রাশিচক্রের ভিন্ন বিন্ন রাশির উদয়াদৰ অর্থাৎ উদয়কাল (প্রাণেতে) কত হইবে নিরপণ করাই এই শ্লোক গুলির উদ্দেশ্ত। নিরক্ষবৃত্তে বার্টী রাশির উদয়কাল ২১,৬০০ প্রাণ। ছয়টা মেষাদি রাশির উদয়কাল ১০৮০০ এবং তিনটা মেষাদি রাশির উদয়কাল ৫৪০০ প্রাণ হইয়া থাকে। এক্ষণে এক একটা রাশির উদয়কাল অর্থাৎ ক্ষিতিক্ষের উপর উঠিত কত প্রাণ লাগে তাহাই নির্ণয় করা যাইতেছে। প্রথম—নিরক্ষরত্বে এক একটা রাশির উদয়াসৰ কত নির্ণয় করা থাইতেছে।</p>
+<p>চিত্রদেখ। নিরক্ষবুত্ত হইতে দেখিলে খগোলকে ঠিক সমগোল ( Right sphere ) দেখায়। মাধ্যাহ্নিক বুন্তে যদি এই খগোলের প্রলম্বাকুতি (projection) করা যায়, তাহা হইলে উহা পার্শ্বস্থ চিত্রের তার দেখাইবে। ধ্রুদ এখানে ক্ষিতিজ হইতেছে অর্থাৎ ধ্রুব ( স্থমেরু ) এখানে ক্ষিতিক্সে স্থিত। ' বিষুববৃত্ত চ বি হুইতেছে। এবং অহোরাত্ররুগুলি ফিতিব্বের সহিত লম্বভাবে স্থিত। মেষ রাশির প্রাধমিক বিন্দু এখানে ঠিক পুর্ব্বে উদর হইবে; চিত্রে ‘মে’ দ্বারা দর্শিত হইতেছে এবং রাশিচক্র কম রেখা হঠবে। এই চিত্তে ষেথানে ড লেখা আছে সেথানে মি পাঠ কর; আর বু, মি, ক হইতে যে তিনটী লগ রেখা মেঞ্চ রেখাকে যেথানে যেথানে কাটিয়াছে, তাহাদিগকে ড, ঢ, এবং ৭ পাঠ কর। ধ্বৰ এবং দক্ষিণ ধ্বৰ উন্মণ্ডল রেখা এখানে ফিভিন্সই হইতেচে এবং ইহাকে অক্ষ (axis) করিয়া গোলের আহ্নিক ঘূর্ণন হইতেছে। রুষ, মিথুন এবং কর্ক রাশির প্রাথমিক বিন্দু ক্ষিতিক্ষে ড, ঢ, গ তে আসিয়া উদয় হইবে। যদি ধ্রু হইতে ধ্রুবুট, ধ্রুমিঠ বৃহৎ বৃত্ত টানা যায়, তাহা হইলে মেয় রাশির উদয়কাল মেট ধন্থ দ্বারা পরিমিত হইবে জর্থাৎ মেট ধন্মতে</p>
+<p>তৃতীয় অধ্যায়।</p>
+<p>229 যত কলা আছে তত সংখ্যক প্রাণই মেষের উদয় কাল হইবে। মেষ এবং রম্ব রাশির উদয় কাল মেঠ ধন্থ দ্বারা পরিমিত হইবে এবং মেষ, বৃষ, মিথুন রাশির উদয় কাল মেচ ধন্থ অর্থাৎ চক্রের চতুর্থাংশ দ্বারা পরিমিত হইবে। স্থতরাং মেযের উদয় মেট ধন্থ, রষের উদয় ট ঠ ধন্থ, এবং শ্বিথুনের উদয় ঠ চ ধহুতে যত কলা আছে তত সংখ্যক প্রাণ হইবে। ইহাদিগকে ‘লক্ষোদয়াসৰ’ কহে অর্থাৎ নিরক্ষবুত্তে রাশিদিগের উদয়কাল ( প্রাণে ) ইহারাই হইতেছে। গ্রুমের চাপীয় ত্রিভুল্সে—চাপীয় ত্রিকোণমিতির নিয়মান্তুযায়ী</p>
+<p>ধ্বৰ্জ্যাধ্ৰুমের্ জ্যা = মের্জ্যা = মের্জ্যাধ্ৰুমের্ জ্যা = মেগ্র্জ্যা = মেট জ্যা;</p>
+<p>হুতরাং মেটজ্যা = মের্জ্যা ধ্রুমের্জ্যা _ মের্জ্যা ২৪• কোটিজ্ঞা</p>
+<p>ক্রান্তি কোটিজ্যা</p>
+<p>ধ্ৰুবুজ্ঞ্যা</p>
+<p>= ৩০° জ্ঞা ২৪° কোটিজ্ঞানিরপিত হইল ।ক্রান্তিকোটিজ্ঞা এখন মেটজ্যা হইতে মেট ধন্থ কলা বাহির করিলে উদয়াসব পাওয়া ষাইবে। ইহার অন্ত প্রমাণ যথা :--- মেরড এবং মেকণ হটী সজাতীয় ত্রিভুজ; মেক ত্রিজ্ঞা।</p>
+<p>্ত্রিজ্যা : কণ : : মেরু . রুড ..(১) স্বতরাং কিন্তু</p>
+<p>বৃড় : পড় : : মেট : ত্রিজ্যা…(২)</p>
+<p>স্বতরাং ( ১ ) এবং ( ২ ) এর মিশ্রণে।</p>
+<p>পড় : কণ : : মেরু : মেট</p>
+<p>অর্থাৎ মেট= মের্× কণপড এখানে কণ=তিন রাশির অহোরাত্রাদ্ধিজ্যা অর্থাৎ পরমক্রাস্তিকোটিজ্যা ২ অধ্যায়ের ৬০ শোকারুযারী হইতেছে। এবং পড= স্বাহোরাত্রার্দ্ধজ্যা অর্থাৎ ক্রান্তিকোটিজ্যা হইতেছে। এই প্রকারে মেঠ এবং মেচ বাহির করা হয়। যদি মেঠ হইতে মেট বিয়োগ করা হয়, টঠ ধন্থ কলার দ্বারা বুষ রাশির উদর প্রাণ পাওয়া যাইবে এবঃ মেচ হুইতে মেঠ বিয়োগ করিলে ঠচ ধন্থ কলার ছারা মিথুন বাশির উদয় প্রাণ গাওয়া যাইবে। উপরের অঙ্কপাত হুইতে মেরু, মেমি, মেকর মূল্য যথাক্রমে ৩০, ৬০, ৯০ অংশ হুইতেছে; পরম ক্রান্তিকে ২৪ অংশ ধরা হইয়াছে। পরে রু, মি, ক বিন্দুর ক্রান্তি ৩র অধ্যায় ৪০ লোক অন্নুযায়ী গণনা করা হইয়াছে; ইহাদের মূল্য ধর্ণাক্রমে</p>
+<p>&gt;&gt; 80', 20°05', aqt 28° 225</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। হইতেছে; ইহাদের কোটিজ্যা যথাক্রমে ৩০৬৬', ৩২১৭', এবং ৩১৪১'। পরে অরপাত হইতে মেট, মেঠ, মেচ বিষুবাংশগুলি ১৬৭০', ৩৪৬১', এবং ৫৪০০' অথবা ২৭°৫০', ¢9°8¢'. এবং ৯0°</p>
+<p>এই তিনটী বিষবাংশের প্রভেদ অর্থাৎ</p>
+<p>১৬৭০’, ১৭৯৫’ এবং ১৯৩৫’ ধন্থ কগাই তত সংখ্যক নাক্ষত্ৰিক উদন্ব প্ৰাণ হইবে।</p>
+<p>ইহা কিন্তু ঠিক সমগোলের পক্ষে হইল। অর্থাৎ নিরক্ষদেশে ক্ষিতিজের উপর উঠিতে কিম্বা কোন সাক্ষ দেশে মাধ্যাহ্রিক সংক্রমণ করিতে রাশিদিগের উদয়াসব হইবে ।</p>
+<p>আরও ইহা স্পষ্ট প্রতীত হইতেছে যে উক্ত সংখ্যা গুলিকে পশ্চাৎ হইতে অর্থাৎ বিপর্যায় ক্রমে লইলে কর্ক, সিংহ, কন্যা রাশির উদরাসৰ হইবে ; আরও তুলাদি ছন্ন রাশির উদ্যুকাল মেষাদি ছয় রাশির উদয়কালের সহিত বিপর্য্যয় ক্রমে সমান হইবে।</p>
+<p>এখন ক্রাস্ত্যংশে ( oblique ascensiOn ) রাশিদিগের উদয় প্রাণ বাহির করিতে হুইলে অর্থাৎ কোন অভীষ্ট সাক্ষ দেশে ক্ষিতিজের উপর রাশিদিগের উদয় হইতে কত প্রাণ লাগিবে তাহার নিরপণ করিতে হইলে সেই অনভীষ্ট দেশের কত চরকলা তাহা প্রথমে নিরপণ করা চাই। চিত্রে র, মি এবং কর চরকলা নিরপণ করা আবগ্রস্ক। দ্বিতীয় অধ্যায় ৬১,৬২ শোকের দ্বারা এই চরকলা বাহির করা হয়। দ্বিতীয় অধ্যায়ের ৬১, ৬২ শোকের টীকা দেখ। মেষরাশির চরকলাধর প; মেষ এবং বুষ রাশির চরকলা ধর ফ; মেষ, বুষ, এবং মিথন রান্দির চরকলা ধর ব ; তাহা হটলে প, ফ-প, এবং ব--ফ কে প্রত্যক রান্দির চরথণ্ডা কহে। নিরক্ষে রাশিদিগের উদয়প্রাণ হইতে সেই সেই রাশির উক্ত চরপণ্ডা বিয়োগ করিলে, সাক্ষদেশের উদযুপ্রাণ হউরে। কর্ক, সিংহ, কন্তা রাশির লক্ষোদয়াসবে উহাদের স্বীয় চরথণ্ডা বিপর্যায় ক্রমে যোগ কবিতে হটবে। এই যোগফলট উক্ত রাশির সেই সেই দেশে উদয়কাল হইবে। এই মেযাদি ছয় রাশির উদয়কালকে বিপর্য্যয় ক্রমে রাখিলে তুলাদি ছয় রাশির উদয়- কাল হইবে। দৃষ্টান্ত দারা ইহা আরও বিশদরপে বুঝান যাইতেছে যথা, নিরক্ষ রত্তে ক্ষিতিজের উপর রাশিদিগের উদয় হটতে কত সময় লাগিবে বা কোন সাক্ষ বা নিরক্ষ প্রদেশে মাধ্যাহিক সংক্রমণ করিতে কত সময় লাগে (এই উভয় কালই সমান ) তাহা পুৰ্ব্বে নিৰ্ণীত হইয়াছে। এই সময়কে লঙ্কোদয়াসৰ কহে।</p>
+<p>তৃতীয় অধ্যায়।</p>
+<p>550 অন্ত কোন সাক্ষ প্রদেশে ক্ষিতিজের উপর রাশিদিগের উদর কাল নির্ণয় করিতে হইং ল, প্রথমে প্রথম তিন রাশির শেষ বিন্দুত্তয়ের চরাংশ্ (২,৬১-৬২) নির্ণয় করিতে হইবে। ওয়াশিংটনের অক্ষাংশ ৩৮ অংশ ৫৪ কলা । এক্ষণে মেষের শেষ বিন্দুর চরাংশ ৫৭৮ কলা, বুষের শেষ বিন্দুর চরাংশ ১০৬১' এবং মিথনের শেষ বিন্দুর চরাংশ ১২৬০ কলা। লক্ষোদয়াসবের সহিত চরাংশ কি প্রকারে প্রয়োগ করিলে আমরা সাক্ষদেশের উদয় কাল গাইব তাহা উপরের চিত্র এবং নিম্নলিখিত ব্যাখ্যাদি দেখিলে বুঝা যাইবে । ক্ষজ ধর রাশিচক্রার্জ ; ইহা ছয় রাশিতে বিভক্ত। কজ ধর বিষুববুত্ত ; ইহাতে কথ, থফ ইত্যাদি রাশিদিগের লঙ্কোদয়াংশ চিহ্নিত করা আছে। ত, প, ইত্যাদি বিন্দুখ, গ, বিন্দুর সহিত সম সময়ে উদিত হয়। এখানে তথ এবং ডচ, খ এবং চ বিন্দুর চরাংশ হইতেছে ; ইহাদের মূল্য ৫৭৮ কলা এবং পফ, টঠ ১০৬১ কলা এবং বভ ১২৬০ কলা। কথ রাশির তির্য্যগোদয়াংশ ‘কত’ হইতেচ্চে ; অর্থাৎ কথ—তথ অর্থাৎ ১৬৭০—৫৭৮= ১০৯২ কলা হইতেছে। ইহার পর তপ তির্য্যগোদয়াংশ বাহির করিতে হটলে সিদ্ধাস্তমতে পফ এবং তথ এই ছটীর অস্তর থফ হ5তে বিয়োগ করা চাই; পফ এবং তথর অক্তরকে চরগওা কহে অর্থাৎ ‘গ’র চরাংশ এবং ‘থ’র চরাংশের প্রভেদকেই চরগওা কহে।</p>
+<p>অতএব তপ = থফ – (পফ – তথ);</p>
+<p>= 외자 + 5의 - প자;</p>
+<p>= 3 - 여자 = 2022' ||</p>
+<p>= म्लेहेरे (मथा यारेटाउए ।</p>
+<p>এবং প্লব = ফভ - (বভ - পফ);</p>
+<p>= ফভ + পফ - বভ;</p>
+<p>=পড- বৃত্ত= ১৭৩৩'।</p>
+<p>পরে দ্বিতীয় পদের তিষ্যগোদয়াংশ নির্ণয় করিতে হইলে, লক্ষোদয়কে বিপর্য্যয় ক্রমে ধরিয়া উহাতে উহাদের চরখণ্ডা যোগ করা চাই। যথা:--</p>
+<p>बडे= र्ड + (बज - हेर्ठ);</p>
+<p>= 5/ + 30 - 65;</p>
+<p>= बर्ठ- टेर्ठ= २ २ ७१'।</p>
+<p>; (00-00)+00=00</p>
+<p>; 22 - 65 + 25 =</p>
+<p>- रि१९८ = छर्च = राग - रार्च uat &amp; क= 58+ 65= २२86'</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। উক্ত ছয় রাশির তির্যাগোদয়াংশ বিপর্য্যয ক্রমে ধরিলে অপর ছয় রাশির তির্য্যগোদয়াংশ</p>
+<p>নিয়ে রাশিদিগের লক্ষোদয়াসব এবং ওয়াশিংটনের তির্য্যগোদরাসব দেওয়া হইল। হটৰে ।</p>
+<p>ওয়াশিংটনে</p>
+<p>রাশি</p>
+<p>রাশি</p>
+<p>চরাংশ</p>
+<p>সংখ্যা সংখ্যা</p>
+<p>লক্ষোদয়</p>
+<p>তির্যাগোদয়</p>
+<p>১০৯২ প্রাণ</p>
+<p>মীন</p>
+<p>695 219</p>
+<p>2890 etta</p>
+<p>মেষ</p>
+<p>শুষ</p>
+<p>۵۹۵۴ ,,</p>
+<p>কুম্ব</p>
+<p>মিথুন</p>
+<p>&gt;900 ,,</p>
+<p>মকর</p>
+<p>&gt;240 ,,</p>
+<p>2309 „</p>
+<p>কৰ্কট</p>
+<p>ধন্ম</p>
+<p>বুশ্চিক</p>
+<p>२२१४ ,,</p>
+<p>সিংহ</p>
+<p>&gt;926 .,</p>
+<p>2285 ,,</p>
+<p>তলা</p>
+<p>কন্সা</p>
+<p>3690 অক্স দৃষ্টান্ত :--- ধর উত্তর গোলে কোন দেশের অক্ষাংশ ২২°৩০'। এবং ধর মেষ, মেষ ও বৃষ, মেষ, বৃষ, ও মিথুন রাশির চরকলা ২৯৭', ৫৪১' এবং ৭৪২' হইতেছে। স্থতরাং মেষ, বুষ, মিথুন রাশির চরখণ্ডা ২৯৭, ২৪৪, এবং ১০১ হইতেছে। এখন নিম্নলিখিত তালিকা দেখিলে দাদশ রাশির উদয়প্রাণ জানা যাইবে।<sup id="fnref:p135-1"><a class="footnote-ref" href="#fn:p135-1">1</a></sup><sup id="fnref:p135-2"><a class="footnote-ref" href="#fn:p135-2">2</a></sup></p>
+<p>তৃতীয় অধ্যায়।</p>
+<p>222 কোন সাক্ষদেশে মধ্যাহু হাইতে স্থ্যের উদয়কাল এবং নিরক্ষদেশে মধ্যাহু হাইতে স্থ্যের উদয়কাল এই ছই এর অন্তর করিলেই তাহাকে অভীষ্ঠ দেশের চর বা চরকলা কহে। এই প্রকারে নিরক্ষে কোন রাশির উদয় কাল আর সাক্ষে সেই রাশির উদয়কালের অন্তরকেই চবখণ্ডা কহে। দিদ্ধান্তশিরোমণি গ্রন্থ হইতে ৭ম অধ্যায়ের কতকগুলি মোকের বঙ্গামুবাদ এখানে দেওয়া হইল। ইহাদের পাঠে চরকলার ও লগানখনের বিষয় আরও স্ফুটীক্বত হইবে। ১। ক্ষিতিজ ও উন্মগুল রেখার মধ্যবর্ত্তী অহোরাত্রব্রতাংশ হইতে চরখণ্ডা সময় নির্নাপিত ১টয় থাকে; এই অহোরাত্রব্রতাংশের জ্ঞ্যাকেই কুজ্যা কহে; এই কুজ্যাকে বৃহৎবৃত্তে পরিণত করিলে, চরজ্যা কহে ( Sin cof ascensional difference )। ২। নিরক্ষরত হইতে দেখিলে যে ফিতিজ দেখা যায় তাহাকেই নিরক্ষের উত্তরত্ব বা দক্ষিণস্থ প্রদেশে উন্মণ্ডল (উত্তর দক্ষিণ রেখা) রেখা কহে; যেহেতু কোন প্রদেশের ক্ষিতিজে স্বৰ্য্য উদিত হইতে দেখা যায়, তথায় এৰং সেই মধ্যাহ্নিকের নিরক্ষব্রন্তন্থ প্রদেশে স্থ্যের উদ্য কালের প্রভেদকে চর ( ascensional difference ) কহে। ০। স্হর্য্য যথন উত্তর গোলে থাকেন, তথন উত্তরাক্ষ দেশে হুর্য্যোদয়, নিরক্ষে হুর্য্যোদয় অপেক্ষা শীঘ্র শীঘ্র হইয়া থাকে, এবং স্থ্যান্ত নিরক্ষবৃত্তে অন্ত হইয়া গেলে পর, হইয়া থাকে। দেইজন্ত নিরক্ষরতে স্থায়ের উদয় কাল হইতে চরখণ্ডা বিয়োগ করিলে অভাষ্ট প্রদেশে হুৰ্য্যোদয় কাল পাওয়া যাইৰে। এবং নিরক্ষবুত্তে হুৰ্য্যান্তের সময়ে চরখণ্ডা যোগ করিলে অভীষ্ট প্রদেশে স্বর্য্যান্ত কাল পাওয়া যায়। ৪। ষথন হুৰ্য্য দক্ষিণ গোলে স্থিত, পুৰ্ব্বোক্ত শ্লোকের বিপরীত প্রক্রিয়া করিতে হইবে। যেহেতু এখানে ক্ষিতিজের নীচে উন্মণ্ডল রেখা থাকে। নিরক্ষের উত্তর দিকে যে গোলার্দ্ধ থাকে, তাহাকে উত্তর গোল এবং দক্ষিণ দিকে যে গোলার্দ্ধ থাকে, তাহাকে দক্ষিণ গোল কহে ৷ ১৬। প্রত্যেক রাশির উদয় কাল ভিন্ন ভিন্ন।—যেহেতু রাশিচক্রের কোন অংশ অন্ত কোন অংশ অপেক্ষা অধিক বক্র ( বেশী টেড়া ) সেই হেতু ঐ বেশী টেড়া অংশ অপেক্ষাক্নত কম সময়ে উদিত ৰা অন্তমিত হইবে। আর যে অংশ অধিক সরল ( সোজা ) উহার উদয় ব। অন্ত অপেক্ষাক্নত অধিক সময়ে হইবে। এই কারণ এমন কি নিরক্ষ প্রদেশেও ভিন্ন ভিন্ন রাশির উদয় কাল ভিন্ন ভিন্ন হইবে। ১৭। পৃথিবীষ্ম উপরে যে ছয় রাশি পরিদৃষ্ট হয়, তাহাকে উদিতার্দ্ধ রাশি আর উহার নিম্নে অদৃষ্ঠ ছয় রাশিকে অন্তমিতার্দ্ধ রাশি কহে। নিরক্ষবুত্তে মকর, কুন্ত, মীন, মেষ, বুষ মিথুন এই ছয়টী উদিতাৰ্দ্ধরাশি দক্ষিণ দিকে হেলান থাকে এবং উত্তরাক্ষ দেশে উহারা আরও অধিক পরিমাণে দক্ষিণ দিকে হেলান থাকে; এই কারণ উত্তরাক্ষ দেশে ইহাদের উদয় কাল নিয়ক্ষে উদয় কাল অপেক্ষা কম হইয়া থাকে।</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত।</p>
+<p>১৮। নিরক্ষদেশে কর্কটাদি অন্তমিতার্দ্ধ ছয় রাশি উত্তর দিকে হেলান থাকে, কিন্ত উত্তরাক্ষ দেশে ইহারা অনেক কম হেলান থাকে। এই কারণ উত্তরাক্ষ দেশে অন্তুমিতার্দ্ধ ছর রাশির উদয় কাল নিরক্ষরতের উদয় কাল অপেক্ষা অধিক হইয়া থাকে। কোন ১৯ সাক্ষদেশে কোন রাশির উদয়কাল এবং সেই মাধ্যাহ্লিকের নিরক্ষদেশে সেই রাশির উদয কাল এই চুই এর প্রভেদকে সেই রাশির চরখণ্ডা কহে।</p>
+<p>১৯। নিরক্ষ প্রদেশে রাশিচক্রের পদের (quadrant) উদয় অর্থাৎ তিন রাশির উদয \: দেও অর্থাৎ ৬ ঘণ্টা লাগে। কোন সাক্ষ প্রদেশে ছয় রাশির উদয় ৩০ দণ্ড অর্থাৎ ১২ ঘণ্টা লাগে।</p>
+<p>২০। মেযের প্রথম হইতে মিথুনের শেষ পর্যাস্ত যে রাশিচক্রের প্রথম পদ উর উন্মগুলকে ১৫ দণ্ডে সংক্রমণ করে। কিন্তু উত্তরাক্ষ দেশে ক্ষিতিক উন্মগুলের নীচে থাকে: সেই জন্স ঐ রাশি গুলি ১৫ ঘটিকা অপেক্ষা অল্প সময়েই অতিক্রম করিয়া যায়। চরখণ্ডা পরিমাণ সময় কম হইয়া থাকে।</p>
+<p>২১। রাশিচক্রের তৃতীয় পদে কন্তার শেষ হুইতে ধন্যুর শেষ পর্য্যস্ত যে তিন রাশি তাহারা উন্মণ্ডলকে ১৫ খটিকাতে অতিক্রম করে কিন্তু তাহারা ফিন্ডিক্সকে ১৫ ঘটকা এবং চরগুপ্তায় সমষ্টি প্রাপ্ত সময়ে সংক্রমণ করে ; কারণ তথন উত্তরাক্ষ দেশে ক্ষিতিজ উন্মণ্ডলের উপরে থাকে। ২২। যে সময়ে প্রথম ও তৃতীয় চক্র-পদ ক্ষিতিজকে অতিক্রম করে, উহা ০০ ঘটকা হইতে যথা-ক্রমে বিরোগ করিলে যাহা হয়, সেই সময়ে ষথাক্রমে দিতীয় (মিথুনের শেষ হইতে কন্তার শেষ পর্যান্ত) ও চতুর্থ পদ (ধহুর শেষ হইতে মীনের শেষ পর্যান্ত) ফিণ্ডিক অতিক্রম করে। এই কারণ কোন প্রদেশে প্রথম ও চতুর্থ পদ অর্থাৎ উদিতাদ্ধ কিয় দ্বিতীয় ও তৃতীয় পদ (অন্তমিতার্দ্ধ) ক্ষিতিজ্ঞকে অতিক্রম করিতে যে সময় নেয়, তাহা উহাদের নিরক্ষুব্ত অতিক্রম করিবার সময়েতে ষথাক্রমে চরথগু। বিযোগ বা যোগ করিলে পাওরা যায়। ২৫। যখন লম্বাংশ (complement of latitude) ২৪ অংশের অর্থাৎ রবিপরশা- ক্রান্তির কম হয়, তখন পূর্ব্বোক্ত রাশিদিগের উদয় কাল কিম্বা চর এবং অন্তান্ত নিয়মের প্রায়াগ আর করা যাইতে পারিবে না। সেই সব প্রাদেশের (যাহাদের অক্ষাংশ ৬৬ আংশের অধিক) অবস্থা সম্পূর্ণ স্বতন্ত্র হওয়াতে ঐ সব নিয়ম খাটিবে না। আর যেহেতু ঐ সব প্রদেশে মন্থযোর বসতি নাই, সেই কারণ উহাদের সম্বন্ধে এখানে আর কিছু বলা হইল না। ৫৫-৪৭ স্লোকের টীকা—উদাহরণ যথা—অভীষ্ট দিনে তৃর্য্যোদয় হইতে &lt; ঘটা &gt;৫ মিনিট সময়ের লগ নিরপণ কর। সেই প্রদেশের অক্ষাংশ ২২ অংশ ৩০ কলা দেওয়া আছে। এই প্রদেশে রাশিদিগের উদর প্রাণ পুর্বোরিখিত তালিকাতে অগ্রেই দেওয় হইয়াছে।</p>
+<p>তৃতীয় অধ্যায়।</p>
+<p>220</p>
+<p>এখন অভীষ্ট দিনে অভীষ্ট সময়ে রবিস্পষ্ট অষ্টম রাশির কুড়ি (২০) অংশ দ্বিতীয় অধ্যায়ের বিধি অন্নযায়ী পাওয়া গিয়াছে। ধন্নু রাশির ৩০ অংশ উঠিতে যদি ২০০৮ প্রাণ হয়, তাহা হালে উহার দশ অংশ উঠিতে কত লাগিবে ? ত্রৈরাশিক করিলে ৬৭৯১ প্রাণ হইবে ; অর্থাৎ ভোগা সময় ৬৭৯ প্রশাণ হইতেছে। এই প্রকারে ভুক্ত সময়ও বাহির করা হয়। ette</p>
+<p>ইষ্ট কাণ (সুর্য্যোদয় হইতে)</p>
+<p>8924</p>
+<p>ভোগ্য প্রাণ বিয়োগ কর</p>
+<p>592</p>
+<p>এই সময়ে মকরের আদি উদিত হইয়াছিল</p>
+<p>80843 মকরের উদয় প্রাণ বিয়োগ কর</p>
+<p>1000 এই সময়ে কুন্ত রাশির প্রথম বিন্দুর উদয়</p>
+<p>&#36; 2023 কুন্তের উদয়কাল বিয়োগ কর এই সময়ে মীনৱাশি প্রথম উদয় হইয়াছিল</p>
+<p>6603 এখন মীনের উদয় কাল= ১৩৭০; ইহা আর ৫৬০% হইতে বিয়োগ করিতে পারা যায় না: সেই জন্ত এই মীন রাশিকে অণ্ডদ্ধ রাশি কহে। ইহার কত অংশ উদ্দয় হইয়াছে নিরপণ করিতে হইবে। নিম্নলিখিত ত্রৈরাশিক কর, যথা- ১৩৭৩ প্রাণে যদি মীনের ৩০ অংশ উদয় হয় তাহা হইলে ৫৬০ঃ প্রাণে মীনের কত অংশ উদয় হইবে। অর্থাৎ মীনের উদিতাংশ = ৫৬০ ট১৩৭৩ × ১০ = -২ অংশ ১৫ কলা ১ বিৰুলা। মীনের শেষ হইতে ধরিলে, অর্থাৎ ক্রান্তিপাত হইতে ধরিলে ২৭ অংশ ৪৫ কলা হইতেছে। বাপুদের শান্ত্রী মহাশরের মতে প্রথমেই রবিস্পষ্টে অরনাংশ যোগ করিতে হয়; পরে পূর্ব্বাৎ প্রক্রিয়া করিয়া শৈষে লগ্মস্পষ্ঠে অয়নাংশ বিয়োগ করিলেই হয়; তাহা হইলে নিরয়ণ মেষ হইতে লগ্ধানয়ন করা হইল । এই প্রক্রিয়াকে ক্রম প্রক্রিয়া করে। পুনশ্চ যদি ইষ্ট সময় স্থ্য্যাদয়ের পুর্ব্বে দেওয়া থাকে, তাহা হইলে উক্ত বিধির উল্টা প্রক্রিয়া করিতে হটবে। ইহাকে ব্যুৎক্রম প্রক্রিয়া কহে। অল্প চিন্তা করিলেই এ বিষয় বুৰা যাইবে। ষ্ট্রি ইষ্টদেও ঘটকা যন্ত্র হাইতে নিরুপিত হয়, তাহা হইলে উহাকে নৌরকালে পরিণত করিয়া কার্য্য করিতে হইবে। যে দিবস স্থর্যোর গতি দ্রুত হইবে, ঘটিকার নির্দিষ্ঠ সময়ে উদ্দিৰসীয় বিভিন্নতার পরিমিত আত্ত (কাল সম করণ, Equation of time) যোগ করিলে কালের সমতা প্রার্গ্ত হওরা যাইবে। এখন ঘটকা ঘারা সচরাচর সময় নিরপিত হয়; কিন্ত এদেশীর পঞ্চিকাতে দণ্ডাদি ব্যবহৃত হইয়া থাকে। ২॥ বিপলে</p>
+<p>ত্রীসূর্য্যসিদ্ধান্ত। 328 ১ সেকেও হয়; ২॥. পলে ১ মিনিট হয়; ২॥• দণ্ডে ১ ঘণ্টা হয়।</p>
+<p>এখানে ইহা বিশেষ করিয়া বলা যাইতেছে ৰে, এই লগতে ১০ অংশ যোগ করিলে আমরা ত্রিভ লগ্ন (nonagesimal point ) পাইয়া থাকি। স্থ্যাগ্রহণে, গ্রহযুতিতে, এবং স্র্যোদন্নের সহিত গ্রহাদির উদয়ে এই ত্রিড লগ্নের আবশ্যক হইয়া থাকে। ইয়ুরোপীয় জ্যোতিঃশান্তে ইহার গণনা অপেক্ষাক্নত অধিক জটিল।</p>
+<p>৪৮ শোকের টীকা া—মধ্য বা দশম লগ্ন কি প্রকারে বাহির করিতে হয় 📍 প্রথমে মধ্যাক্ত কাল হইতে ইষ্ট সময় কত বাহির কর। ইহাকে নত নাড়ী কহে। ইহাকে প্রাণে পরিণত কর। এই প্রাণেতে কত রাশির উদর প্রাণ হইতে পারে এবং ভুক্ত ও ভোগ্য প্রাণ কত নিরপণ কর। পূর্ব্ববৎ প্রক্রিয়া করিতে হইবে। ঐ নত নাড়ীতে যত রাষ্ঠংশ আছে তাহা রবিস্পাষ্ট, পুর্ব্বাহ্ন হইলে যোগ এবং অপরাহ্ন হইলে বিয়োগ কর। তাহা হইলেই মধ্য বা দশম লগ্ন পাওয়া যাইবে।</p>
+<p>৪৯ লোকের টীকা।—কোন ইষ্ট প্রদেশে ( ধর ওয়াশিংটনে ) স্থ্য্যাদয় হইতে ১৮ নাড়ী ১২ বিনাড়ী ৩ প্রাণ স্থানীয় সময় অতীত হইয়াছে। সায়ন রবিম্পষ্ট ৪২ অংশ অর্থাৎ ১০২; সেই সময়ে পুর্ব্ব ক্ষিতিজের লগ্ন স্পষ্ট নির্ণয় কর।</p>
+<p>পুর্ব্ব চিত্র দেখ। শধর হৃযোর স্থান; দধ,ধর, ফিতিজ। আর ধর নিরফর্তের ম ৰিন্দু হুৰ্যোৱ সহিত এক সময়েই উদিত হইয়াছিল। তাহা হইলে ১৮ নাড়ী ১২ বিনাড়ী ত প্রাণ অর্থাৎ ৬৫৫৫ প্রাণ সময়ে, ইহা মধ ধন্তুর দারা দর্শিত হইতেছে। হুগ্য থগ রাশিতে অধিষ্ঠান করিতেছেন ; উহা দ্বিতীয় বা বৃষ রাশি। ইহার তির্য্যগোদয়াসব মপ ১০১২ প্রাণ। নিমলিখিত ত্রৈরাশিক দ্বারা উহার মপ অংশ নির্ণয় কর।</p>
+<p>খগ : শগ :: তপ : মপ</p>
+<p>অর্থাৎ ৩০ অংশ: ১৮ অংশ:: ১৩১२ প্রাণ: १৮१ প্রাণ</p>
+<p>মধ হুইতে অর্থাৎ ৬৫৫৫ প্রাণ হুইতে মপ অর্থাৎ ৭৮৭ প্রাণ বিয়োগ কর; পরে ক্রমান্বয়ে গম্ব, ঘচ রাশির তির্ব্যগোদয়াসব বিয়োগ কর অর্থাৎ •১৭৩৩ প্রাণ এবং ২১৩৭ প্রাণ বিয়োগ কর যে পর্য্যন্ত না শেষ বিয়োগফল পরবন্তী রাশি হইতে আর বিয়োগ করিতে পারা যায় না। এখানে শেষ বিয়োগফল ১৮৯৮ প্রাণ হইতেছে ইহা হইতে ২২৭৮ প্রাণ বিংগ্য করিতে পারা ষার না। এই তির্যাগোদয়ের সহিত কত ভূজাংশ সমান হয়, তাহা বাহির কর। নিম্নাধিত তৈরাশিক দ্বারা পাওরা যায় যথা --</p>
+<p>টড: টধ: চছ: চদ</p>
+<p>কিশ্বা ২২৭৮ প্রাণ: ১৮৯৮ প্রাণ:: ৩০ অংশ: ২৫ অংশ</p>
+<p>কচ তে অর্থাৎ ৪ রাশিতে এখন যদি ২৫ অংশ যোগ করা যায় তাহা হইলে লগ ‘দ’র ভূজাংশ পাওরা যাইবে; যথা লগ্ন ৪।২৫।০। এখানে মপ ধন্থকে ভোগ্যাসৰ কহা যায়। আর তম ধমুকে ভুক্তাসৰ কহা যার।</p>
+<p>তৃতীয় অধ্যায়।</p>
+<p>254 যদ্দি এই লগ্ধানয়ন স্থ্য হইতে বিপয়ীত দিকে গণনা করিয়া বাহির করিতে হয়, তাহা হুইলে উপরোক্ত প্রক্রিয়ার পরিবর্ত্তন কিছু করিতে হইবে। সময়ে সময়ে বিপরীত দিকে ন্হগ্য লগের অতি নিকটে থাকায় বা অন্ত কোন কারণবশতঃ এইরপ করিতে হয়। ধর কদ হুয্যের ভূজাংশ এবং মশ পূর্ব্ব ক্ষিতিজ রেথা। লগ্ন বাহির কর। প্রথমে ধম কত ভাহা বাহির করিতে হইবে। দিৰামান হইতে অতীত দিন বিয়োগ করিলে ইহা পাওয়া যাইবে। সিদ্ধান্তে ইহা লেখা হয় নাই। মধ হইতে এক্ষণে টধ ভুক্তাসৰ বিয়োগ কর় ; পরে বিপর্য্যযক্রমে ভুক্তরাশির তির্য্যগোদরাসব বিয়োগ কর ; বে -পর্য্যস্ত না অবশেষে মগ থাকে। এই মপকে ক্রান্তির্ত্তের শগ ভূঙ্গাংশে পরিণত করে। পরে কগ হইতে শগ ৰিয়োগ করিলে শ বিন্দুর অর্থাৎ লগ্নের ভুজাংশ পাওয়া যাইবে। কিন্ধ যদি লগ্ন ৰাহির না করিয়া মধ্যলগ্ন বাহির করিতে হয় তাহা হইলে প্রাত:কাল হইতে সময় না ধরিয়া মধ্যাক্ত হইতে কাল গণনা প্রথমে করিতে হইবে। অন্তান্ত প্রক্রিয়া সমস্ত পুর্ব্বোক্ত প্রক্রিয়ার সহিত সমান।</p>
+<p>भक्षम ज्यधांत्र २-- २ सीरिक; १ ज्यधारित्र १ सीरिक; २म जयगांत्र ८-- २२ सीरिक; দশম অধ্যায়ের ২ লোকে পূর্ব্বোল্লিখিত প্রক্রিয়ায় ব্যবহার দেখিতে পাওয়া যায়।</p>
+<p>৫০—৫১ শ্লোকের টীকা। পূর্ব্বোক্ত শ্লোকের বিলোমাহুযায়ী এই শ্লোক লিখিত হইরাছে। এখানে লগ্নস্পষ্ঠ এবং রবিস্পষ্ঠ দেওয়া আছে ; স্থ্যোদয় হইতে লগ্নোদয়ের অন্তর্ব্বর্ত্তী সময় নিরপণ কর।</p>
+<p>রবিষ্পষ্ট ধর কল, ১ রালি ২০ অংশ (১৷২০), লগ্মস্পষ্ট অর্থাৎ ‘দ’র ভুজাংশ ৪৷২৫ অংশ; প্রশ্ন এই যে, কেন্ সময়ে লগ্ন 'দ' এর উদয় হইবে ? নিরক্ষরতে হর্যোর সহিত বে ম বিন্দু উদ্নয় হইয়াছে এবং ধ বিন্দুর অস্তবর্তী যে ধন্থ তাহার নির্ণয়ই প্রধান উদ্দেশ্ত। কারণ ইহার শারাই জ্ঞাতব্য বিষয় নির্ণীত হইবে। রবিস্পষ্ট এবং লগস্পষ্টের মধ্যে বেটী ন্যুন তাহা ভোগ্যাসৰ অৰ্থাৎ মণ এবং যেটা অধিক তাহা ভুক্তাসৰ অৰ্থাৎ টধ বাহির কর এবং ইহাদের সমষ্টিতে অস্তরলগ্রাসবগুলি পব ,এবং বট যোগ কর। এই সমস্ত যোগফলের সমষ্টিই আবগুকীয় সময় হইবে। অর্থাৎ ১৮ নাড়ী ১২ বিনাড়ী ৩ প্রাণ হইবে। এত বেলা হইলে ‘দ’ লগ ক্ষিতিক্ষে উদয় হইবে।</p>
+<p>যদি 'দ' হুর্য্যের স্থান হয়, এই ১৮ নাড়ী ১২ বিনাড়ী ৩ প্রাণ হুর্য্যোদয়ের পুর্ব্বে হইত এবং গণিতলৰু দিবামান হইতে উক্ত ১৮ নাড়ী ১২ বিনাড়ী ৩ প্রাণ বিয়োগ করিলে, স্থানীয় সময় পাওয়া যাইবে।</p>
+<p>কোন সময়ে গ্রহ ক্ষিতিজ দিয়া যাইবে অর্থাৎ গ্রহের দিন কোন সময়ে আরম্ভ হইবে তাহা বাহির করাই চাই; ইহাই এই শ্লোকের প্রধান উদ্দেশ্ত। আরও অধোনধ্যাহ্লিক হইতে যদি অহোৱাত্তের আরস্ত ধরা হয়, তাহা ছইলেও কোন্ স্থানীর সময়ে উহা আরস্ত হইৰে তাহাও নির্ণন্ন করিতে পারা যার।</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। 226</p>
+<p>শেষের শ্লোক হইতে কোন সময়ে ইষ্ট লগের উদয় হইবে তাহা ইষ্ট লগ্ন দেখিয়াই বলিতে পারা যায়। ইহা পাঠ করিলে সহজ্বেই বোধগম্য হইবে।</p>
+<p>নিয়ে কতকগুলি ত্রিভুল্লের কথা উল্লেখ করা হইয়াছে। ত্রনাস্তি, অগ্রা, ইত্যাদি গণনা কালে ইহাদের প্রায় ব্যবহার হইয়া থাকে। ন্থতরাং ইহাদের এক প্রকার কণ্ঠস্থ করিয়া রাধা উচিৎ। পার্শ্বস্থ চিত্র দেখ। ভূথ এবং ৰড র ছেদ বিন্দুকে ম ধর। প্রথম ত্রিভুজ-ভূবিল; ভুল অক্ষর্যা এখানে</p>
+<p>The second छुछ ; लबका दिल, काछि ; विका कर्ग।</p>
+<p>২য় ত্রিভুঙ্গ—ভূডচ ; ভূচ ক্রান্তিজ্যা কোটি; চড কুজ্যা, ভুজ ; ভুড অগ্রা, কর্ণ;</p>
+<p>৩য় ত্রিভুজ—ভূমড; পুর্বাপর বৃত্তের শঙ্কু ভূম, কোটি; অগ্রা ভুড ভুজ; অহোরাত্র বৃত্তের তদ্ধৃতি ( Tadhriti ) মড, কর্ণ।</p>
+<p>8র্থ ত্রিভুজ-ভুমচ ; ক্রাস্টিজা। ভূচ, ভুজ ; (তদ্ধৃ তি-কুজ্যা) মচ, কোটি ; সমশস্থ ভূম, কর্ণ।</p>
+<p>৫ম ত্রিভুর—ভূচঠ, উন্মণ্ডল শঙ্কু চঠ, ভুজ; অগ্রাদিথণ্ড ভূঠ কোটি, ক্রান্তিজ্যা ভূচ, কর্ণ।</p>
+<p>৬ষ্ঠ ত্রিভুদ্ধ—চঠড; উন্মণ্ডন শস্কু চঠ, কোটি; অগ্রাগ্রথণ্ড ঠড, ভুদ্ধ; কুল্সা চড, কর্ণ।</p>
+<p>৭ম—শঙ্কু, কোটি ; শঙ্কুতল ভুত্ন, ছেদক কিম্বা হৃতি কর্ণ। ইহা ৩য় ত্রিভুত্ন হইতে এই সম্বন্ধ ভিন্ন যে, হুৰ্য্য যখন পুৰ্ব্বাপর বৃত্তে থাকেন তথনকার শঙ্কু, কোটি, আর তথনকার অগ্রা ৩র ত্রিভূজের অগ্রা অপেক্ষা অধিক বা ন্যন হয়। এই অগ্রাই ভুজ; এবং তথনকার হৃতিই কর্ণ।</p>
+<p>৮ম; দ্বাদশাস্থলি শন্থু, কোটী; পলভা, ভুজ; অক্ষকর্ণ কর্ণ।</p>
+<p>৯ম; ক্রান্তিজ্ঞা, ভুঙ্গ; হাজা কোটি; ত্রিজা, কর্ণ।</p>
+<p>১০ম; সরল গোলে---&gt;, ২, ৰা ৩ রাশির জ্ঞা, কর্ণ, ১, ২, ৩ রাশির জ্রাস্তি ( বিষুব রেখার উপর ), ভুজ ; অহোরাত্র বুন্তের যে কোন ধন্ম তাহাঁর জ্ঞা ( এ ক্রান্তি অনুযায়ী ), কোটি; এই ধহুজ্য। গুলিকে ত্রিজ্যাতে পরিণত করিলে আমরা নিরক্ষরুত্তে প্রত্যেক রাশির উদয়াসৰ (উদয় প্ৰাণ) পাইয়া থাকি। প্ৰথম রাশির উদয়াসৰ যদি প্ৰথম ও দ্বিতীয় রাশির উদরাসৰ হইতে বিয়োগ করা যায়, তাহা হইলে দ্বিতীয় রাশির উদরাসৰ পাওয়া যাইবে। এই প্রকারে যদি প্রথম ও দ্বিতীয় রাশির উদয়াসব প্রথম, দ্বিতীয়, ও তৃতীয় রাশির উদয়াসব হুইতে বিয়োগ করা যায়, তাহা হুইলে তৃতীয় রাশির উদয়াসৰ পাওয়া যাইবে। ৯ম ও ১০ম ত্রিভুজ ছটিকে কাস্তি ক্ষেত্র কহে; আর ১ম হইতে ৮ম ত্রিভুজ গুলিকে অক্ষ কেত্র কহে। সাধারণতঃ এই ১০টা ত্রিভুঙ্গকে সিদ্ধান্ত ত্রিভুঙ্গ কহে। অন্তান্য ত্রিভুঞ্জও ধরিতে পারা যায়।</p>
+<p>তৃতীয় অধ্যায়।</p>
+<p>229 এই সকল ত্রিভুঞ্জের সহায়ে চাপীর ত্রিকোণমিতির অনেক আত্ত সহজে বাহির করা ষাইতে পারে। উদ্দাহরণ ; যথন কোন নক্ষত্র পূর্ব্ধাপর বৃত্তে স্থিত সেই সময় নক্ষত্রের নতাংশ দেওয়া আছে ; ইষ্ট অক্ষাংশ নির্ণয় কর। ভূখ রেথার উপর ব বিন্দু হইহে বচ লম্ব রেথা টান। বমচ এখানে অক্ষ ক্ষেত্র হইতেছে। এখানে বঢ, নতজ্যা হইতেছে, ভূচ কোটিনতজ্যা হইতেছে; ভূম এখানে সমশস্থ হইতেছে । am(1 = sqrt{45^2 + 45^2} = sqrt{45^2 + (95 - 94)^2}</p>
+<p>এবং বম: বচ:: ভূবি: ভূল। অর্থাৎ</p>
+<p>√ বঢ² + (ভূঢ—ভূম)३ :নতজ্যা :: ত্রিজ্যা : অক্ষজ্যা জর্থাৎ অক্ষজ্যা = নতজ্যা × ত্রিজ্ঞা
+√ নতজ্যা * +(কোটী নতজ্যা – শঙ্খ):</p>
+<p>ইতি তৃতীয় অধ্যায়ের টীকা সমাপ্ত।</p>
+<p><em>Scan pages 107–142 of the <a href="https://archive.org/details/in.ernet.dli.2015.338102">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p135-1">
+<p>ই উত্তরাক্ষদেশে&#160;<a class="footnote-backref" href="#fnref:p135-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p135-2">
+<p>🕏 উত্তরাক্ষদেশে</p>
+<p>নিরক্ষে নাক্ষত্রিক</p>
+<p>রাশি</p>
+<p>নাক্ষত্রিক উদয়কাল</p>
+<p>উদয় প্রাণ</p>
+<p>চরখণ্ডা</p>
+<p>2090</p>
+<p>- 2 29</p>
+<p>2890</p>
+<p>মেষ</p>
+<p>2682</p>
+<p>-288</p>
+<p>2920</p>
+<p>বুষ</p>
+<p>3506</p>
+<p>- 202</p>
+<p>2209</p>
+<p>মিথুন</p>
+<p>2005</p>
+<p>ককট</p>
+<p>2209</p>
+<p>2009</p>
+<p>+288</p>
+<p>সিংহ</p>
+<p>2920</p>
+<p>2266</p>
+<p>+229</p>
+<p>3890</p>
+<p>কন্স</p>
+<p>2269</p>
+<p>+229</p>
+<p>3690</p>
+<p>তুলা</p>
+<p>2009</p>
+<p>+288</p>
+<p>রশ্চিক</p>
+<p>2920</p>
+<p>2005</p>
+<p>2209</p>
+<p>ধম্যু</p>
+<p>3606</p>
+<p>- 202</p>
+<p>2209</p>
+<p>মকর</p>
+<p>2682</p>
+<p>-288</p>
+<p>2920</p>
+<p>কম্ব</p>
+<p>2090</p>
+<p>মীন</p>
+<p>-229</p>
+<p>3990&#160;<a class="footnote-backref" href="#fnref:p135-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. দ্বিতীয় অধ্যায়ঃ।">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. দ্বিতীয় অধ্যায়ঃ।
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. অথ চতুর্থোইধ্যায়ঃ।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. অথ চতুর্থোইধ্যায়ঃ।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,601 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-338102-text/chapter-10.html">
+<link rel="prev" href="chapter-9.html">
+<link rel="next" href="chapter-11.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. সপ্তমোইধ্যায়ঃ। - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. সপ্তমোইধ্যায়ঃ।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Shri Surjya Siddhanta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভূমিকা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+অনুক্রমণিকা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+শ্রীসূর্য্যসিদ্ধান্তঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. প্রথম অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. দ্বিতীয় অধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. অথ তৃতীয়োইধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. অথ চতুর্থোইধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. পঞ্চমোইধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ষষ্ঠোইধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. সপ্তমোইধ্যায়ঃ।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-10.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. সপ্তমোইধ্যায়ঃ।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 সপ্তমোইধ্যায়ঃ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. অষ্টমোইধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. নবমোইধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. দশমোইধ্যায়ঃ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 সপ্তমোইধ্যায়ঃ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7">Chapter 7: সপ্তমোইধ্যায়ঃ।<a class="headerlink" href="#chapter-7" title="Permanent link">&para;</a></h1>
+<h2 id="71">7.1 সপ্তমোইধ্যায়ঃ।<a class="headerlink" href="#71" title="Permanent link">&para;</a></h2>
+<p>সপ্তমোহধ্যায়ঃ।</p>
+<p>গ্রহযুতি অধ্যায়ঃ। তারা গ্রহাণামন্তোন্থং স্থাতাং যুদ্ধসমাগমোঁ। সমাগমঃ শশাক্ষেন সূর্য্যেণাস্তমনং সহ । &gt; ॥ শীঘ্রে মন্দাধিকে২তীতঃ সংযোগো ভবিতান্যথা। দ্বয়োঃ প্রাগ্যায়িনোরেবং বক্রিণোস্ত বিপর্য্যয়াৎ ॥ প্রাগ্যায়িন্যধিকেহতীতো বক্রিণ্যেষ্ণ সমাগমঃ॥ ২॥ গ্রহান্তরকলাঃ স্ব স্থুক্তিলিপ্তাসমাহতাঃ ॥ ৩ ॥ ভুক্ত্যন্তরেণ বিভজেদুরুলোম বিলোময়োঃ। দ্বয়োব ক্রিণ্যথৈকস্মিন্ ভুক্তিযোগেন ভাজয়েৎ ॥ 8 ॥ লব্ধং লিপ্তাদিকং শোধ্যং গতেদেয়ং ভবিষ্যতি। বিপর্যায়াদ্বক্রগত্যোরেকস্মিংস্ত ধনব্যয়ো ॥ ৫ ॥ সমলিপ্তো ভবেতাং তো গ্রহো ভগণসংস্থিতো। বিবরং তদ্বন্থুন্ধৃত্য দিনাদি ফলমিয়তে ॥ ৬ ॥ কৃত্বা দিমক্ষপামানং তথা বিক্ষেপলিপ্তিকাঃ। নতোন্নতং সাধয়িত্বা স্বকালগবশান্তয়োঃ ॥ ৭ ॥ বিষুবচ্ছায়য়াভ্যস্তাদ্বিক্ষেপাদ্বাদশোদ্ধৃ তাৎ। ফলং স্বনতনাড়ীষ্ণ স্বদিনাৰ্দ্ধ বিভাজিতম্ ॥ ৮ ॥ লব্ধং প্রাচ্যামুণং সৌম্যাদ্বিক্ষেপাৎ পশ্চিমেধনং। দক্ষিণে প্রারুপালে স্বং পশ্চিমেতু তথা ক্ষয়ঃ ॥ ৯ ॥ সত্রিভগ্রহজক্রান্তিভাগদ্বাঃ ক্ষেপলিপ্তিকাঃ। বিকলা: স্বমৃণং ক্রান্তিক্ষেপয়োর্ভিমতুল্যয়ো: ॥ ১০ ॥ নক্ষত্রগ্রহযোগেষু গ্রহান্ডোদয়সাধনে। শ্বদান্নতে তু চন্দ্রন্থ দুরুশ্বাদাবিদং স্মৃতম্ ॥ ১১ ॥</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। 200</p>
+<p>তাৎকালিকো পুনঃ কার্য্যো বিক্ষেপো চ তয়োস্ততঃ।</p>
+<p>দিক্তুল্যেম্বস্তরং ভেদে যোগঃ শিষ্টং গ্রহান্তরম্ ॥ ১২ ॥</p>
+<p>কুজার্কিজ্ঞামরেজ্যানাং ত্রিংশদদ্ধার্দ্ধবর্দ্ধিতাঃ।</p>
+<p>বিদ্বন্তাশ্চন্দ্রকক্ষায়াং ভগোঃ ষষ্টিরুদাহাতাঃ ॥ ১৩ ॥</p>
+<p>বঙ্গাহুবাদ।</p>
+<p>গ্ৰহযুতি।</p>
+<p>&gt;। গ্রহণের পরস্পরের যোগের নাম যুদ্ধ বা সমাগম। চন্দ্রের বোগের ভিন্ন ভিন্ন নাম।</p>
+<p>সহিত গ্রহগণের যোগের নাম সমাগম, হুর্য্যের সহিত যোগের নাম অন্তমন।</p>
+<p>২। হুইটা পুর্ব্বাভিমুখী গ্রহের মধ্যে শীজগামী গ্রহম্পষ্ট মন্দ- বোগ হইয়া গিয়াছে কি পরে</p>
+<p>গামী অপেক্ষা অধিক হইলে সমাগম অতীত হইয়াছে। কিন্তু ছইবে তাহার নির্ণয়।</p>
+<p>শীন্ত্রগামী গ্রহম্পষ্ট মন্দগামী অপেক্ষা কম হইলে সমাগম পরে হুইবে জানিতে হুইবে। উভর গ্রহ বক্রগামী হুইলে বিপর্যায় হয়। ০-৬। হুটী গ্রহের মধ্যে একটা বখন পূর্ব্বাভিমুখী, তখন উহার স্পষ্ট যদি পশ্চিমগামী গ্রহ ম্পষ্ট অপেক্ষা অধিক হয়, তাহা হইলে সমাগম অতীত হইয়াছে; কিন্তু পশ্চিমাভিমুখী গ্ৰহ ম্পষ্ট যদি অন্তটীর অপেক্ষা অধিক হয় তাহা হইলে সমাগম ভাব্য। সমাগমের ঠিক ঠিক সময় নিরপণ করিতে হইলে, উহারই সল্লিকটবর্ত্তী কোন ইষ্ট সময়ে</p>
+<p>হুটী গ্রহের স্পষ্ট নির্দ্ধারণ কর। গ্রহছরের অন্তরকে কলা করিয়া ইই সময়ের কতকণ পরে</p>
+<p>পৃথক স্থ স্থ দৈনিক গতি কলা দিয়া গুণ করিয়া ছই গুণফলকে সমাগম হইবে নির্ণয় কর।</p>
+<p>উভন্ন সরল কি ৰক্রী হইলে দৈনিক গতি পার্থক্য বারা এবং একটা গ্রহ বক্রী হইলে ছই গুণফলকে দৈনিক গতি সমষ্টি দ্বারা ভাগ করিলে যে ভাগফল হয়, তাহাই গ্ৰহ ৰয়ের মধ্যে পরিবর্ত্তন ৰা স্থানভেদ বলিয়া উক্ত হয়। এই পরিবর্ত্তন বা ভেদ সমাগম গত হুইলে, গ্রহম্পষ্ট হন্ন হুইতে ৰিয়োগ করিবে। এবং সমাগম ভব্য হুইলে, গ্রহম্পষ্টহুয়ে এই পরিবর্ত্তন বোগ করিবে। ইহা কিন্দু যখন চুটী গ্রহের সরণ গতি। কিন্তু যখন চুটী গ্রহেরই ৰক্র গতি তখন ইহার বিপর্যায় হয়। আর যখন একটা বক্রগামী হয়, সমাগম অতীত হইলে এই পরিবর্ত্তন ৰক্রীম্পষ্টে যোগ এবং সমাগম ভব্য চইলে এই পরিবর্ত্তন বক্রীম্পষ্ট হইতে ৰিয়োগ করিৰে । এই পরিবর্ত্তন সংস্কৃত গ্রহ ধরের স্পষ্ট তথন পরস্পরের সহিত সমান হয় : অর্থাৎ ভগণ- স্থিত সমকলা হইবে । সমকলা সময় হইতে ইষ্ট সময় ৰুত জানিতে হইলে ইষ্ট সময়ে গ্ৰহলগই</p>
+<p>সপ্তম অধ্যায়।</p>
+<p>202 ৰয়ের অস্তরকে পূর্ব্বোক্ত হারক দ্বারা (divisor) ভাগ করিলে যে দিন, ঘটকাদি হইবে তাগই আবশ্রকীয় অন্তর দিনাদি জানিবে। সমকলাকালীন তাথাদের দিনরাত্রিমান সাধন করিবে। তাহাদের তাৎকালিক ৰিক্ষেপ কলা নির্ণয় করিয়া গ্রুঃস্থানগত লগ ম্বারা নতকাল ও উন্নতকাল সাধন করিবে । ৮। ১। বিক্ষেপকে বিষুবচ্ছায়া শ্বারা গুণ করিয়া ১২ দ্বারা ভাগ করত: ধাহা হইবে,</p>
+<p>তাহাকে স্বীয় নতদণ্ড দ্বারা গুণ করিয়া স্বীয়দিনার্দ্ধ দ্বারা ভাগ</p>
+<p>আৰু দুক্ৰৰ্ম</p>
+<p>করিলে আক্ষদুক্কশ্ম হয়। (৮)। উত্তর বিক্ষেপ হইলে মধ্যোদয়ের পূর্ব্বে অক্ষদুকৃগ্রহম্পষ্টে বিয়োগ ও পরে যোগ করিবে। বিক্ষেপ দক্ষিণ হইলে মধ্যোপয়ের পুর্ব্বে যোগ ও পরে বিয়োগ করিতে হয় ( &gt; )।</p>
+<p>১০। ত্রিরাশিযুতগ্রহম্পষ্ট অন্থসারে আনীত ক্রাস্তাংশ দ্বারা</p>
+<p>আৰন দুক্ৰণ্ৰ।</p>
+<p>বিক্ষেপকলা গুণ করিলে আয়নদুক্কর্মাবিকলা হইবে। পুর্ব্বোক্ত ক্রাস্তি ও বিক্ষেপ ভিন্নদিগন্থ হইলে গ্রহে যোগ নতুনা বিয়োগ করিবে।</p>
+<p>স্কে । নক্ষত্রগ্রহগোগে, গ্রহের উদয়ান্ত নিরপণে, চন্দ্রের যুতি ৰাহির করিবার জন্ত দৃক্</p>
+<p>সুঙ্গোন্নতিতে অগ্রেই এইরূপ দৃক্কর্ম্ম সাধন করিবে, তাহা হইতে</p>
+<p>কর্ম্মের প্রয়োজন। এই সমপ্ৰোত বৃত্তে ছিত ছটীগ্ৰহুৱ পুনৱায় সমকলা ও কালনিৰ্ণয় করিবে। এবং যতক্ষণ সমকলা মধ্য কত অস্তর নিশ্বি কর। স্থির না হয়, ততক্ষণ পুন: পুন: সাধন করিবে। স্থির হইলে গ্রহণ্বরের বিক্ষেপ নির্ণয় করিবে। একদিক হইলে বিয়োগ ও ভিন্নদিক্ হইলে যোগ করিলে গ্ৰহান্তর সিদ্ধ হইবে।</p>
+<p>১৩। চন্দ্রকক্ষার মঙ্গলের ৩০ বিশ্বব্যাদ যোজন; শনি ৩१ই; গ্ৰহদিগের স্পষ্ট বিশ্বব্যাস কলা ।</p>
+<p>ৰুধ ৪৫; বৃহস্পতি ১২ই; শুক্রের ৬০ বিশ্বৰ্যাস যোজন হইবে। ৩-৬ শ্লোকের টীকা। ইষ্ট সময় হইতে সমাগম কাল কত অন্তর নিরপণ করিতে হইলে অগ্রে ইহা দেখা উচিত বে, ইষ্ট সময়টা সমাগ্রফাল হইতে বেন অধিক অন্তর না হয়। উহাদের অবস্তর এমত হওয়া চাই যেন কোন গ্রহ সেই অল্প সময়ের জন্য সমগৃতিতে গমন করে। ক, ধ ধর ছটী গ্রহ। যখন এই ছুই গ্রহের বিক্ষেপ প্রায় সমান, এমন কোন ইষ্ট সমরে ধর এই গ্রহ ছয়ের ভূজাংশ গ এবং ছ। ইহাদের দৈনিক গতি ধর যথাক্রমে চ এবং ছ হইতৈছে। চ, ছ অপেক্ষা অধিক মনে কর। উভন্ন গ্রহের গতি সরল অর্থাৎ পূর্ব্বাভিমুখী হইলে ইষ্টকাল হইতে সমাগম কালের অস্তরকে দ দিন ধর এবং গ্রহম্পষ্ট হইতে সমাগম স্থান ম্পষ্টের অন্তরকে ত ধর। এখন ৫ শ্লোক অন্ত্যায়ী</p>
+<p>5 (च- त्र) ध्वर</p>
+<p>ছ( च- গ)চ- ছ</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। 230 এই ছুই অঙ্কপাতকে গ্ৰহ ৰয়ের পরিবর্ত্তন বা স্থানডেদ কহা হইয়াছে। বদি সমাগম কাল ভব্য হয়, তাহা হইলে এই পরিবর্ত্তন গ্রহস্পটে ৰোগ করিতে হইৰে ; যথা--- • লোকাহ্যায়ী ত = গ + frac{overline{b} (overline{u} - eta)}{overline{b} - overline{v}}</p>
+<p>&lt;math display="block"&gt;left[ widehat{mathbf{v}}_{mathbf{x}} right] = mathbf{x} + frac{mathbf{v} (mathbf{v} - mathbf{v})}{mathbf{v} - mathbf{v}} এবং সমাগম কাল হইতে ইষ্ট কালের অস্তর overline{mathbf{r}} = frac{overline{mathbf{q}} - overline{mathbf{n}}}{overline{mathbf{b}} - overline{mathbf{b}}} ইহাদের প্রমাণ করিবার জন্ম বেশি বুঝাইবার আবশুকতা নাই। একটু চিন্তা করিলেই ৰোধগম্য হুইবে।<sup id="fnref:p225-1"><a class="footnote-ref" href="#fn:p225-1">1</a></sup></p>
+<p>সপ্রম অধ্যায়।</p>
+<p>233 এক পে কি প্রকারে উক্ত সমাকরণ বয় পাওয়া যায় তাহা বলা যাইতেছে। উপরস্থ চিত্র দেশ। শ জ প কি ধঁর মাধ্যাহিক। কি ভ জ ধর কিতিজ্ঞ ; ধ—থন্থতিক ; ভ কিতিজের পূর্ব্ব বিন্দু। বিভর--বিবুব রেখা। এ -- উত্তর গ্রুব এবং থ-- দক্ষিণ গ্রুব। গ্র-- গ্রহ। ট রাশিচক্রে গ্রহগত স্থান। ক গ্র ট দ—কদম্বপ্রোত বুত্ত। স্নতরাং গ্র ট বিক্ষেপ হইতেছে। ঝ গ্র এহ স্থানীয় আহোরাত্র বুত্ত। স্থতরাং ট ঠ স্পষ্ট শর হইতেছে। এখন-রাশিচক্রে গ্রহগত স্থান যথন ক্ষিতিক্বে উদিত হইয়াছে, চিত্র হইতে ইহা স্পষ্টই বুঝা যাইতেছে যে, গ্রহ তখন ক্ষিতিজের উপরে কিম্বা নীচেট গ্র পরিমাণ বারা দৃষ্ট হয়। ক্ষিতিজ্ব হইতে কত খানি উপরে বা নীচে এই গ্রহ দুষ্ট হয় ইহার পরিমাণ একেবারে বাহির করা কঠিন; সেই কারণ প্রথমে ক্ষিতিক্ল হইতে জ্রবপ্রোতরত্তে কতথানি এবং দিতীয়ত: ধ্বপ্র্বোত ব্রন্ত হুইতে কদম্বপ্রোতব্রত্তে কতথানি বাহির করিতে হয়। পরে এই ছুই অংশের যথায়ৰ যোগ বা বিয়োগ ৰাৱা ক্ষিতিজ হইতে গ্ৰহের স্পষ্ট উন্নতাংশ বা অধরাংশ (depression) নিশীত হয় :-- প্রথম অংশটা স্পষ্ঠ শর ট ঠ জন্য হইয়া থাকে ; দ্বিতীয় অংশ মধ্য বিক্ষেপ ট গ্র জনিত হইয়া থাকে। ইষ্ট দেশের অক্ষাংশ উত্তরে এবং রাশিচক্রে গ্রহগতন্থান (corresponding place of the planet in the ecliptic) পূৰ্ব্ব ক্ষিতিজে ছইলে, আক্ষ বলন উত্তর দিকস্থ হয়; আর তখন ধ্রবপ্রোতবৃত্ত ক্ষিতিক্বের উপর উত্তর নিকে থাকে। এই কারণ আক্ষ বলন উত্তরন্থ হইলে, গ্রহের ৰিক্ষেপ যদি উত্তর দিকের হয়, তবে পূর্ব্ব ফিতিজের উপর গ্রহকে উদিত দেখাইবে; আর গ্রহের বিকেপ যদি দক্ষিণ দিকের হয়, তবে পূর্ব্ব ক্ষিতিজের নীচে</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। 525 গ্ৰহকে অম্বুদিত দেখাইবে। আক্ষ বলন দক্ষিণস্থ হইলে ইহার বিপর্যায় হয়; কেন না তথন ইষ্ট দেশের অক্ষাংশ দক্ষিণ হওয়াতে ধ্রুবপ্রোতবৃত্ত ক্ষিতিজ্ঞের নীচে উত্তর দিকে থাকে এবং তথন গ্রহের বিক্ষেপ যদি উত্তর হয় তবে গ্রহকে ক্ষিতিজের নীচে দেখাইবে এবং গ্রচের বিক্ষেপ যদি দক্ষিণ হয় তবে গ্রহকে ক্ষিতিক্ষের উদ্ধি দেখাইবে।</p>
+<p>পুনন্চ গ্রহম্পষ্ট যদি উদিতার্দ্ধে অর্থাৎ মকরাদি যটকে থাকে, আয়ন বলনকে উদ্ধর কহা হয় এবং তথন গ্রহন্থানীয় এবপ্রোতরত্তের উপরে কদন্ব থাকে। এই কারণ আয়ন বলন যদি উত্তর হয়, বিক্ষেপ উত্তর বা দক্ষিণ হইলে ধ্রুবপ্রোতরতের মধ্য বিক্ষেপ পরিমান উপরে বা নীচে গ্রহ দৃষ্ট হইবে। কিন্তু যদি আয়ন বলন দক্ষিণ হয়, তাহা হইলে ইহার ৰিপৰ্য্যয় হয়। অৰ্থাৎ ধ্ৰুৰপ্ৰোত্যন্তের নীচে ৰা উদ্ধে বিক্ষেপ উত্তর দক্ষিণ অনুসারে গ্রহ দৃষ্ট হইবে। কারণ দক্ষিণ আয়ন বলনে গ্রুবপ্রোতের নীচে উত্তর কণম্ব দৃষ্ট হয়। পরিশেষে গ্রহ যধন পশ্চিম ক্ষিতিজে থাকে, রাশিচক্রে গ্রহগতস্থানের ধ্রবথোওরন্ত, ক্ষিতিজ্বের উত্তর দিকে থাকে কিন্তু আক্ষ বলন দক্ষিণ হইয়া যায়; এই কারণ পর্ব ক্ষিতিভের খটনাঞ্চলির বিপর্যায় ক্রমে পশ্চিম ক্ষিতিজে হইয়া থাকে। আয়ন বলন সম্বত্ত, গ্রহম্পষ্ট যদি উদিতার্দ্ধে বা মকরাদি ষটুকে থাকে, তাহা হইলে আয়ন বলন উত্তর হয় এবং উত্তর কদম্ব ধ্রুবপ্রোতব্রত্তের নীচে থাকে। এই কারণ বিক্ষেপ উত্তর দিকে হঠলে গ্রহ নীচে এবং ৰিক্ষেপ দক্ষিণ দিক হইলে গ্ৰহ উদ্ধি দেখাইবে। ফিন্তু যখন গ্ৰহম্পষ্ট যদি অন্তমিতাৰ্দ্ধে বা কৰ্কাদি ষটকে থাকে, তাহা হইলে আয়ন বলন দক্ষিণ হয় ; এবং বিক্ষেপ উত্তর দিকে হইলে গ্রহ উদ্ধে এবং বিক্ষেপ দক্ষিণ দিক হইলে গ্রহ নীচে দৃষ্ট হইবে। অংএক গ্রহের উদ্ধে বা নীচে হওরা পুর্ব্ব ক্ষিতিজ্বের বিপর্য্যার ক্রমে পশ্চিম দিকে হইরা থাকে। এখন---রাশিচক্রে গ্রহগত স্থান যখন ক্ষিতিত্বে উদিত, গ্রহ তখন হয় ক্ষিতিজের উর্দ্ধি না হয় নীচে থাকে। এই মধাবর্নী সময় নিম্নলিখিত প্রক্রিয়া ছারা শাওয়া যায়। উপরের চিত্র দেশ। এথানে ড হইতে ঠ বিন্দুতে উঠিতে গ্রহের সময় ড গ্রু ঠ কোণ বা বিষুণরুত্তাংশ ছণ মারা পাওরা যায়; এবং ঠ বিন্দু ইইতে গ্র বিন্দুতে উঠিতে যে সময় তাহা ঠ জ গ্ৰ কোণ বা ণচ বিষ্ববুত্তাংশ ভারা পাওয়া যায়; ছণ এবং ৭চ সময় হয়ের মথ্যে চণ সময়টা কিরপে বাহির করিতে হয় তাহা প্রথমে বলা যাইতেছে। গ্রাটঠ ত্রিভূজে গ্রাট বিক্ষেপ, গ্রাটঠ কোণ আয়ন বলন এবং গ্রাঠট কোণ সমকোণ ষথাক্রমে হইতেছে।</p>
+<p>👶 ত্রিজাা: গ্রাট জাা:: গ্রাট জাা: গ্রাঠ জা</p>
+<p>অৰ্থাৎ ত্ৰিজ্ঞা : আয়ন বলন জা :: ৰিক্ষেপ জা : গ্ৰ ঠ জা</p>
+<p>পুনশ্চ জ গ্র ঠ এবং জ্রচণ সন্ধাতীয় ত্রিভুল্পে</p>
+<p>अर्थ का : शर्र का :: अरु का : हन का</p>
+<p>वर्षात थ व सा = कासि (काहिसा वर कह जा = विसा</p>
+<p>সপ্রম অধ্যায়।</p>
+<p>230</p>
+<p>ষ্বতএব চণ জ্যা = বিক্লা × গ্ৰ ঠ জাক্ৰান্ধিকোটিজা</p>
+<p>কিস্তু গ্ৰঠ জ্যা = বিক্ষেপঞ্চ্যা × আয়ন বলন জাত্ৰিজ্যা</p>
+<p>. আয়ন দৃক্ কর্মজ্যা = চণ জ্যা = বিক্ষেপ জ্যা × আয়ন বলন জ্যাক্রান্তিকোটিজ্যা এখন ণছ সময় নিম্নলিখিত প্রক্রিয়া দ্বারা পাওয়া যায়। ট ঠ ড ত্রিভুব্জে ট ঠ স্পষ্ট শর হইতেছে। ইহার নির্ণয় করিবার কথা পরে বলা হইবে। ঠ ট ড কোণ আক্ষ বলন হইতেছে। এবং ঠ ড ট কোণ ইষ্ট দেশের লম্বাংশ কাছাকাছি হইতেছে।</p>
+<p>\: টডঠজা:ঠটডজা::টঠজা::১ঁডজা অর্থাৎ লম্বজ্যা : আক্ষ বলন জ্যা :: স্পষ্ট শর : ১ ড জ্যা পুনশ্চ ধ্ৰু ড ঠ এবং ধ্ৰু ছ ণ সন্ধাতীয় ত্ৰিভুজ হইতে ঞ ড জ্যা:ড ঠ জ্যা:: এ ছ জ্যা: ছণ জ্যা</p>
+<p>... আক্ষ দৃক্ কশ্মজ্যা = ছণ জ্যা = ড ঠ জ্যা × এ ছ জ্যাএ ড জ্যা</p>
+<p>• = স্পষ্ট শংজ্ঞা × আক্ষ বলন জা × ত্রিজ্ঞালহজ্যা × ত্র্রান্তি কোটিজ্ঞা এই হুই সময় যদি উন্নতাংশের বা অধরাংশের (depression) হয়, তবে চুই এর বোগ আর একটা উন্নতাংশের এবং অপরটা অধরাংশের হয়, তবে হুই এর বিয়োগই স্পষ্ট দুক কর্ম্ম সময় হইবে। গ্রহ যথন পূর্ব্ব, ক্ষিতিজে উদয় হইয়াছে, সেই সময়ে পূর্ব্ব ক্ষিতিজে রাশিচক্রে যে বিন্দুও উদিত তাহাকেই গ্রহের উদয় লগ্ন কহে। গ্রহের উদয় কাল বাহিন করিতে হইলে এই উদয় লগের জ্ঞান আবশ্রক। land উপায়ে ইহা জানা যায় তাহা নিম্নে বলা ৰাইতেছে। যদি পুর্ব্বোক্ত দৃক্ কর্ম্ম সময় পরিমাণ গ্রহ ক্ষিতিজের নীচে থাকে, তাহা হইলে গ্রহ যথন ক্ষিতিজ্ঞে উদিত হইবে, রাশিচক্রে গ্রহগতস্থান ক্ষিতিজের উপরে ঐ দৃক্কর্শ্ব সময় পরিমাণ উপরে যাইবে। এই কারণ গ্রহগত স্থানকে স্থ্য্য যদি ভাবনা করা বায়, এবং দৃক্কশ্ব সময় ৰারা লগ্ন নিরূপণ করা যায়, তাহাই গ্রহের উদয় লগ্ন হইবে। কিন্তু বদি ঐ সময় পরিমাণ ক্ষিতিজের উপরে গ্রহ থাকে, তাহা হইলে গ্রহ ধধন ক্ষিতিজে, রাশিচক্রে গ্রহগত স্থান (corresponding point in the ecliptic) ঐ সময় পরিমাণ ক্ষিতিজের নীচে ধাকিবে ; এবং এই গ্রহগত স্থানকে স্থ্য্য কল্পনা করিয়া ব্যুৎক্রম প্রক্রিরা বারা গ্রহের উদয় লগ্ন নিরপণ করিতে হইবে। আবার গ্রহ যখন পশ্চিম ক্ষিতিজে স্থিত, তখন পূর্ব্ব ক্ষিতিজে রাশি চক্রের যে ৰিন্দু</p>
+<p>শ্রীসুর্য্যসিদ্ধান্ত। 228 উদিত তাহাকে গ্রহের অন্তলগ্ন কহে। গ্রহের অন্ত কাল নির্ণয় করিতে যে হেত এই গ্রহের অন্তলগ্নের জ্ঞান আবস্তাক, ইহা বাহির করিবার প্রক্রিয়া নিয়ে দেওয়া যাইডেচে। পশ্চিম ক্ষিতিজের নীচে যদি গ্রহ দুক্ কর্ম্ম পরিমাণ সময় অন্তরে থাকে, গ্রহ যখন ক্ষিতিজ্ঞ ষাইবে, গ্রহগতস্থান ঐ পরিমাণ সময় ক্ষিতিজ্বের উপরে থাকিবে; স্থতরাং গ্রহ গত স্থানে ছয় রাশি যোগ করিলে যে বিন্দু হয় তাহা পুর্ব্ব ক্ষিতিজের নীচে সেই সময় পরিমাণ জন্তুরে থাকিৰে। সেই কারণ ও রাশি যুক্ত গ্রহগতস্থানকে স্থ্য কল্পনা করিয়া ব্যুৎক্রম প্রক্রিয়া দ্বারা লগ্ন নিরপণ কর; ইহাই অন্তলগ্ন হইবে। আর যদি গ্রহগতস্থান পশ্চিম ক্ষিতিজের নীচে থাকে তাহা ৬ রাশি মুক্ত ঐ গ্রহগতন্থান পূর্ব্ব ক্ষিতিজের দুক্রকর্ম্ম পরিমাণ সময় উপরে থাকিবে; এখানে ক্রম প্রক্রিয়া দ্বারা অন্তলয় নির্ণয় কর।</p>
+<p>এখন ট ঠ ড ত্রিভুজ হইতে যে ছণ সময় আমরা পাইয়াছি তাহা সম্পূর্ণ ঠিক নহে, কেন না ট ড ঠ কোণকে আমগ্র ইষ্টদেশের লম্বাংশ যে ধরিয়া লইয়াছি তাহা ভুল। স্নতরাং সময়ও ঠিক হইবার কথা নহে। কিন্তু থেহেতু গ্রহের বিক্ষেপ অতি সামান্তই হইয়া থাকে সেই জন্য ঐ ভূলকে আমরা অগ্রাহ্য করিতে পারি। ষদি কোন নক্ষত্রের বিক্ষেপ অধিক হয় তাহা হইলে ছণ সময় নিশ্চিতই ভুল। ঠিক সময় নিয়লিখিত প্রকারে ৰাহির করা হয়।</p>
+<p>মধ্যক্রান্তি টণ হইতে ভণ চর কলা বাহির কর এবং স্পষ্টক্রান্তি ঠণ বা ডছ হইতে ভছ চরকলা বাহির কর। এই ছই এর প্রভেদ বাহির কর। এই প্রভেদই শছ আবগুকীর সময় हहेरव। यथन ট এবং ঠ বিন্দু বিষুৰবৃত্তের এক দিকে হয়, তথন প্রভেদ এবং একটা এক দিকে আর একটা অন্য দিকে হইলে, যোগ করিতে হয়। এক্লণে স্পষ্ট শৱ কি প্রকারে বাহির করিতে হয় তাহা নিয়ে লেখা যাইতেছে। কোন গ্ৰহের প্রকৃত ৰিক্ষেপ বা অস্পষ্ট শরকে ছাজ্যা কিম্বা রাশিচক্রে গ্রহগতস্থানে তিন রাশি যোগ পুর্বাক প্রাপ্ত বিন্দুর ক্রান্তিকোটিজ্ঞা দ্বারা গুণ করিয়া ত্রিজ্ঞা দ্বারা ভাগ করিলে স্পষ্ট শর (কাছাকাছি) পাওয়া যায়। মধ্য ক্রান্তিতে এই স্পষ্ট শর প্রয়োগ করিতে হয় এবং আক্ষমকুকর্দ্মে এই স্পষ্ট শরের প্রয়োগ হইয়া থাকে। ষদি ছাজার পরিবর্ত্তে ষষ্টি ধরা হইত, তাহা হইলে স্পষ্ট শরের সম্পূর্ণ ঠিক মূল্য পাওয় ষাইত। নিয়ে ইহার বিষয় আলোচিত হইতেছে। পাৰ্শ্বন্থ চিত্ৰ দেখ। ৰি গ-কান্তি বন্ত। গ চ--বিকেপ গ খ---যাম্যোত্তরবৃত্তে পরিণত বিক্ষেপ ৰা স্পষ্ট শর। চ খ-ছচখ অহোরাত্র বুস্তোংশ হওয়ার ভুজ।</p>
+<p>সপ্তম অধ্যায়</p>
+<p>250 চ ব = জগ; অর্থাৎ গ্রহের ভূজাংশ গ বিন্দুর অহোরাত্রব্তাংশ। গ চ ৰ কিমা চৰুগ ত্ৰিভুজকে দিখলন ত্ৰিভুজ কছে। চ গ ম কোণকে আহন ৰলন কহে অৰ্থাৎ কদল্বোন্মুখী গ চ রেখার গ্রবোন্মুখী গ গু রেখার সহিত ভাবনতি। এই আয়ন বলনের হ্রাস বুদ্ধি ২ওয়ার এই কোণেরও হ্রাস বুদ্ধি হর। সেই জন্ত চ গ খ ত্রিভূজকে দিগ্বলন ত্রিভূজ কহে। যথন গ কর্ক রাশির প্রথম বিন্দুতে হয়, তথন য়াম্যোত্তরত্বন্ত আর ৰুদম্বপ্রোতর্ত্ত এক হইয়া যার। সেই হেতৃ কোন গ্রহের অস্পষ্ট শর এবং ৩ রাশিযুক্ত কোন নক্ষত্রের স্পষ্ট শর গ ঘ হওয়ায় অভিন্নই হইয়া থাকে। এখন চ গ ঘ ত্রিভুজকে সরল সমকোণী ত্রিভুজ ধরিলে, এবং চ গ ঘ কোণকে গ্রহগত স্থান হইতে তিন রাশির সম্মুথস্থ বিন্দুক্রাস্তি ধরিলে.( কেননা এখন এই ক্রাস্তি আন্নন বলনের সহিত প্রায় সমান হয় ), আমরা নিম্নলিখিত অরুপাত পাইয়া থাকি। চৰ গজ্যা:চগৰ কোটিজ্যা::গচঃগৰ অর্থাৎ ত্রিজ্ঞা: ষষ্টি ( কিম্বা প্রায় গ্রহগতস্থানের ৩ রাশির সন্মুথৰিন্দুর কোটিজ্ঞা ) \:: অস্পষ্টশর : স্পষ্টশর। অর্থাৎ স্পষ্টশর কি প্রকারে বাহির করিতে হয়, তাহা জানা গেল।</p>
+<p>ত্রিচতু:কর্ণযুক্ত্যাপ্রাস্তে দ্বিন্না স্ত্রিজ্যয়া হতাং।</p>
+<p>স্ফুটাঃ স্বকর্ণস্তিথ্যাপ্তা ভবেয়ুর্মানলিপ্তিকাঃ ॥ ১৪ ॥</p>
+<p>ছায়াভূমে বিপর্য্যন্তে স্বচ্ছায়াগ্রেতু দর্শয়েৎ।</p>
+<p>গ্রহং স্বদর্পণান্তন্থ: শঙ্কু গ্রে সম্প্রদৃশ্যতে ॥ ১৫ ॥</p>
+<p>পক্ত হস্তোচ্ছি তো শঙ্কু যথাদিগ্ ভ্রমনংস্থিতো।</p>
+<p>গ্রহান্তরেণ বিক্ষিপ্তাবধো হস্ত নিখাতগো ॥ ১৬ ॥</p>
+<p>ছায়াকণে তৈতো দদ্যাচ্ছায়াগ্রাচ্ছকুমুর্দ্ধগে।</p>
+<p>ছায়াকর্ণাগ্র সংয়োগে সংস্থিতস্ত প্রদর্শয়েৎ ॥ ১৭ ॥</p>
+<p>স্বশক্ষমুর্দ্ধগো ব্যোন্নি গ্রহো দৃক্তু ল্যতামিতো।</p>
+<p>উল্লেখং তারকাস্পর্শাদ্ভেদে ভেদঃ প্রকীর্ত্তাতে ॥ ১৮ ॥</p>
+<p>যুদ্ধমংশু বিমর্দ্দাখ্যমংশুযোগে পরস্পরং।</p>
+<p>অংশাদুনেহপসব্যাখ্যং যুদ্ধমেকোহত্ত চেদণুং ॥ ১৯ ॥</p>
+<p>সমাগমোংহশাদধিকে ভবতশ্চেদ্বলান্বিতো।</p>
+<p>অপসব্যে জিতো যুদ্ধে পিহিতোহণুরদীপ্তিমান্ ॥ ২০ ॥</p>
+<p>প্রীসূর্য্যসিদ্ধান্ত। 236</p>
+<p>রক্ষা বিবর্গো বিধ্বন্তো বিজিতো দক্ষিণান্ডিত: ।</p>
+<p>উদক্স্থো দীপ্তিমান্ স্থুলো জয়ীয়াম্যেহপিযোবলী॥ ২১॥</p>
+<p>আসমাবপ্যভো দীপ্তো ভবতশ্চেৎ সমাগমঃ।</p>
+<p>স্বল্লো দ্বাবশি বিধ্বন্তো ভবেতাং কূটবিগ্রহো ॥ ২২ ॥</p>
+<p>উদকৃস্থো দক্ষিণস্থো বা ভার্গবঃ প্রায়শোজয়ী।</p>
+<p>শশক্ষিনৈবমেতেষাং কুৰ্য্যাৎ সংযোগসাধনমু ॥ ২৩ ॥</p>
+<p>ভাবাভাবায় লোকানাং কল্পনেয়ং প্রদর্শিতা।</p>
+<p>স্বমার্গগাঃ প্রয়ান্ত্যেতে দূরমন্তোন্থমান্রিতাঃ॥ ২৪॥</p>
+<p>ইতি শ্রীষ্ঠাসিদ্ধান্তে গ্রহযুত্যধিকার: ।</p>
+<p>বঙ্গারুবাদ।</p>
+<p>১৪। উক্ত বিশ্বব্যাস দ্বিগুণিতত্রিজ্যা ধারা গুণ করিয়া ত্রিজ্যা ও চতুর্থ-কন্দ্র গত ( স্পষ্টানয়নে ) কর্ণের যোগফল ছারা ভাগ করিলে স্পষ্টবিশ্বব্যাস হইবে।</p>
+<p>স্পষ্টব্যাসকে ১৫ দিয়া ভাগ করিলে কগাদিমান হইবে।</p>
+<p>১৫। সমীক্বত ভূমিতে শক্ষু স্থাপন করত: কোন নির্দিষ্ট সময়ে শক্ষুর তলা হইতে গ্রহের</p>
+<p>অপর দিকে ছায়াত্র নির্দেশ করিবে। ছায়াত্রে দর্গণ রাখিলে</p>
+<p>গ্রহাছির দর্শন।</p>
+<p>দর্পণের মধ্যে স্থিত এহ ও শঙ্কু র সমন্থত্রে দৃশ্র হইবে।</p>
+<p>১৬-১৭ यथन इहे युटवा किंजिस्कित উপরে উদিত हय, তখন উহাদের দর্শনার্থ পঞ্চন্ত পরিমিত যথাদিক শঙ্গুম্বর রাম্যোত্তর রেখায় স্থাপন করত: এক হস্ত পরিমিত প্রোথিত কঃবে। এই অধ্যায়ে ১২ লোক হইতে প্রাপ্ত গ্রহ দ্বরের অস্করফে অঙ্গুলিতে পরিণত করিয়া দেই অঙ্গুলাত্মক অন্তরে শঙ্গুণ হারীবে। ছায়াগ্র হইতে শঙ্গু উদ্ধাগ্র পর্য্যন্ত ছায়াকর্ণদয নির্ণন্ন করিবে। ছান্নাকর্ণাত্র রেখান স্থিত গ্রহ লোককে দর্শন করাইবে। তিনিও শঙ্গুগ্র ছটিতে গ্রহন্বয় দেখিবেন। ১৮-২০। কোন ছইটী ক্ষুদ্র গ্রহের যুতি অবস্থায় উহাদিগের পরস্পর স্পর্শকে উল্লেখ,</p>
+<p>বিশ্ব ভেদ ঘটিলে ভেদযুদ্ধ বলে। পরম্পরের ক্বিরণ মিলিত হটলে গ্রহাদিসের যুদ্ধ বা সমাগম।</p>
+<p>অংশু বিমন্দ আখ্যা হয়। হুই গ্রহের অন্তর এক অংশের অনধিক হইলে অপসৰ্য যুদ্ধ হয় ; তন্মধ্যে একটা তারকা ক্ষুদ্রতর হইলে যুদ্ধ প্রকাশ পায়, নডুবা অপ্র- কাশ যুদ্ধ হয়। একাংশের অধিক পার্থক্য হইলে এবং গ্রহদ্ব বলি বলবান হয়, তাহা হইলে যুদ্ধকে সমাগম বলে।</p>
+<p>সপ্রম অধ্যায়।</p>
+<p>239</p>
+<p>২০। অপসব্য যুদ্ধে অরপ্রভাবুক্ত আচ্ছাদিত অল্লবিম্ব গ্রহই কোন এছ বুদ্ধে পরাজিত হয় ?</p>
+<p>পরাজিত হয়। ইহা রক্ষ, বিবর্ণ ও দক্ষিণস্থ হয়।</p>
+<p>২১। দীন্তিমান গ্রহ উন্নর দিকন্থ, ও স্থলবিম্ব এবং জন্মী।</p>
+<p>কোন গ্ৰহ অগ্নী হয় ?</p>
+<p>দক্ষিণে থাকিয়াও বলী হইলে জয়ী হয়।</p>
+<p>২২। উত্তর এছই দীপ্তিমান হেরা সরিকটন্থ হইলে সমাগম হয়। উভয়েই যদি হর দীপ্তি ও বিধ্বস্ত হয় তাহা হলৈ কুট বিগ্ৰহ বলে।</p>
+<p>২৩। উত্তরেই থাকুক বা দক্ষিণেই থাকুক তুক্র প্রায়ই জয়লাভ করেন। পূর্ব্ব নিয়ম দ্বারা গ্রহগণের সহিত চন্দ্রের সংযোগকাল নির্ণয় করিবে ।</p>
+<p>২৪। এই গ্রহাদির সমাগম এবং যুদ্ধ কেবলমাত্র কারনিক; ভবিষাতে লোকদিগের কি প্রকার শুভাশুভ হইবে তাহা যুত্যাদির দ্বারা বলা যায়। গ্রহেরা পরস্পর হইতে অনেক দুরে থাকে এবং স্বীয় স্বীয় কক্ষায় ভ্রমণ করে।</p>
+<p>ইতি সপ্তম অধ্যায়ের বঙ্গামুবাদ সমাপ্ত।</p>
+<p>৭-১২ স্নোকের টীকা—পার্শ্বস্থ চিত্র দেখ। সমতলের উপর থগোলাংশকে</p>
+<p>ন্ত প্রণন্ধিত করিলে এই চিত্র দৃষ্ট হয়। উ-ক্ষিতিজের উত্তর বিন্দু; পু ক্ষিতি জের পূর্ব বিন্দু; খ-খস্বস্তিক। বিষ যুতি সময়ের ক্রান্তিব্রুত। বি লগ্ন। ত থ ছই গ্রহ। চছ গ্রহ 'ত'র শরসমানাস্তর। জন-গ্রহ ‘থ’ র শরসমানান্তর। তদ. গ্রহ ‘ত’র বিকেশপ; পদ, গ্রহ ‘থ’র বিক্ষেপ। দ বিন্দুতে ছই গ্রহের ভূঞ্জাংশ ° এক হইতেছে ; অর্থাৎ ঐ বিশ্বুতে হই , গ্রহের সংযোগ ঘটিরাছে। ত, থ দিয়া সমপ্রোতবৃত্তব্ব উত, উথ রাশিচক্রকে ড ও ব বিন্দুতে ছেদ করত টান। এই ‘ড’ও ‘ব’ বিন্দু ছই গ্রহের স্পষ্ট ভূঞ্জাংশ হইতেছে। প্রক্নত যুতি হইতে ইৰারা এখনও ডব অন্তরে ৰইতেছে। এখন ঐ প্রক্নত যুতি কাল।নির্ণন্ন করিতে হইলে,ডওব বিক্ষু নির্ণয় করা চাই অর্থাৎ দ বিক্ষু হইতে উহাদের অস্তার জানা চাই। খন জ হুইতে ছাই গ্ৰহ দিয়া বৃহৎবৃত্ত আছিত কয়। ক্ৰান্তিবৃত্তকে এই ছাই বৃত্ত ‘প’ ও ‘ট’</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। 232 বিন্দুতে ছেদ করিয়াছে। দৰ বাহির করিতে হইলে পব এবং পদ বাহির করা চাই। এই প্রকার ডদ বাহির করিতে হইলে ডট এবং দট বাহির করিতে ২ইবে। এখন নিরক্ষরতে উথ এবং গ্রুথ মিলিয়া যায়; কাজে কাজেই বপ অস্তর তথন থাকে না। এই কারণ বপ অস্তর দ্রষ্টার অক্ষাংশের উপর নির্ভর করে বলিয়া যে ক্রিয়া ধারা বণ পরিগণিত হয় তাহাকে আক্ষদুক্কর্ম্ম কহে। পুনশ্চ ক বিন্দু যদি ধ্রু বিন্দুর সহিত এক হইত অর্থাৎ ষদি ক্রান্থিবুত্ত এবং নিরক্ষবুত্ত এক হইত কথ এবং ধ্রুথ এক হইয়া যাইত এবং দশ অন্তর তখন আর থাকিত না। এই কারণ দপ গণনাকে আয়ন দৃক্কশ্ব কহে। যদিও গ্রন্থে আয়নদক্রকর্দ্মের কথা আক্ষদুক্কর্দ্মের পরে লিখিত হইয়াছে, এথানে কিন্তু আমরা প্রথমেই আয়নদুকৃকর্ম্মের ৰিষয় বুঝাইবার চেষ্টা করিব। ধ গ্রহ দিয়া যে ধ্রুৰপ্রোতরুত্ত টান৷ হইয়াছে তাহা ক্রাস্তিরুত্তকে প বিন্দুতে ছেদ করিরাছে। এই 'প' বিন্দুকে আয়ন গ্রহ কহা হয়। এবং দপ কে আয়ন কলা কহা বায়। আরও দপ কে দফর স'হত সমান ধরিয়া দপ র পরিবর্ত্তে দফ বাহির করা হইয়াছে। এই দফ রেখা দ বিন্দুর অহোরাত্রবৃত্ত ‘শ হ’তে স্থিত। ১০ শ্লোকের বিধি নিম্নলিথিত ত্রৈরাশিক হইতে পাওয়া যায়। ত্রিভুজ দথফ হইতে আমরা পাই, যথা :--</p>
+<p>विद्या। : मथक जा। :: थम : मक থদফ ত্রিভুদ্ধ ক্ষুদ্র হওরায় উহাকে সরল ত্রিভুদ্ধ ধরা হইয়াছে ৷ যে হেতু থদ বিক্ষেপ সর্বদাই অতি অল্প পরিমাণের হইয়া থাকে, গ্রুথক কোণ গ্রুদক কোণের (ইহা চিত্রে দেখান হয় নাই) সহিত সমান ধরিতে পায়া যায়। আর গ্রুদক কোণই আয়ন বলন হইতেছে; অর্থাৎ দ বিন্দুর ৯০ অংশ সমুথ বিন্দুর ক্রান্তি হইতেছে। ধর এই নৃতন বিন্দু দ' হইতেছে। ন্ধত এব পূর্ব্বোক ত্রৈরাশিক নিম্নলিথিত ভাবে লিখিত ছইতে পারে। যথা</p>
+<p>विकााः कांखिन' कााः थनः नक এই ত্রৈরাশিকের সমস্ত সংখ্যাকে কলাতে পরিণত জানিবে। এখন পরম ক্রাস্তি ২৪ অংশের জ্যা= ১৩৯৭ কলা ; ইহা প্রায় ২৪ × ৫৮= ১০৯২ র সহিত সমান। সেই কারণ এই অন্মমান করিয়া লওয়া হইয়াছে যে, কোন ইষ্ট অংশের জ্যা কলাতে= নেই অংশ× ৫৮; পুনশ্চ ত্রিজ্যা (৩৪৩৮) = ৫৮× ৬০ = ৩৪৮০ (প্রায়)</p>
+<p>এই মূল্যগুলি পুর্ব্ধোক্ত ত্রৈঃশিকে বসাইয়া দিলে আমরা পাই</p>
+<p>৫৮×৬০: ৫৮× দ ক্রাস্ত্যংশ :: বিক্ষেপ কলা: দফ</p>
+<p>অর্থাৎ ১ : দ ক্রান্তাংশ : : বিক্ষেপ কলা : দফ × ৬০ ; অর্থাৎ বিক্ষেপকলাকে গ্রহের ১০ অংশ সম্থস্থ ৰিন্দুর ক্রান্তাংশ দ্বারা গুণ ফরিলে যাহা পাওয়া যায় তাহাকে ৬০ দিয়া ভাগ করিলে অর্থাৎ বিকলা হইতে কলাতে পরিণত করিলে আমরা গ্রহের যুতি স্থান আর ইহার ধ্রুৰপ্রোতবুত্ত স্থানের অস্তর পাই।</p>
+<p>দপ ধন্ন এখন জানা গেল; কিন্তু দ বিন্দু হইতে কোন দিকে প ৰিন্দু থাকিবে নিৰ্দ্ধাৰণ</p>
+<p>সপ্রম অধ্যায়।</p>
+<p>233 করা চাই। অস্বনাস্ত বিন্দু দ্বয়ে প বিন্দু দ এর সহিত মিলিত হইয়া যায়। মকরায়ন বিন্দু (winter solstice) হইতে কর্কায়ণ বিন্দুতে যখন গমন হয় অর্থাৎ যখন দ বিন্দু উত্তরায়ণে খাকে, গ্রহের উত্তর বিক্ষেপ হইলে এই দ বিন্দুর পশ্চাতে গ্রুবশ্রোতরন্ত আসিরা ক্রান্তিরুত্তকে ছেদ করিবে। আবার দ বিন্দু যদি দক্ষিণায়নে থাকে, তাহা হইলে উত্তর বিক্ষেপে 'দ' এর সন্মথে এবং দক্ষিণ বিক্ষেপে দ এর পশ্চাতে আসিয়া গ্রুবপ্রোতবৃত্ত ক্রাস্তিবৃত্তকে ছেদ করিবে। অর্থাৎ উত্তরায়ণে দ বিন্দু হটলে, ইহার ৯০ অংশ সন্মুথ বিন্দুর ক্রান্তি উত্তরে হইবে। এবং বিপরীত হইলে ইহার বিপরীত হইবে। চিত্রে 'দ' বিন্দুকে দক্ষিণান্বনস্থ ধরা হইন্নাছে; এখানে গ্রহের বিক্ষেপ যথন উত্তর, তথন গুতু বৃত্ত ‘দ’ বিন্দুব সন্মুথে আসিয়া ক্রাস্তিবৃত্তকে ছেদ করিয়াছে ; আর গ্রহের বিক্ষেপ যথন দক্ষিণ, তথন ধ্রুথ বুন্ত ‘দ’ বিন্দুর পশ্চাতে আসিয়া ক্রান্তিরন্তকে ছেদ করিয়াছে। শ্লোকোক্ত বিধিও বান্তবিক এই কথাই বলিতেছে।</p>
+<p>পরে ৭—৯ শোকোক্ত আক্ষদককর্ম্ম আলোচনা করা যাউক। প্রথমত: ক্রাস্তিরতের যে ৰিন্দুতে ছই গ্ৰহের সংযোগ হইয়াছে সেই বিন্দুর (চিত্রে 'দ' বিন্দুর) দিবামান এবং রাত্রিমান নির্দ্ধারণ করা চাই। উন্নত এবং নত কাল বাহির করাই ইহার উদ্দেশ্র।</p>
+<p>নিমলিখিত প্রক্রিয়া দ্বারা ইহা বাহির করা হয়, যথা---</p>
+<p>(উপরোক্ত চিত্র দেখ) ‘দ’ বিন্দুর ভুজাংশ ( প্রথম কাছাকাছি গণনার দ্বারা ) বাহির করিয়া, উহা হইতে (২, ২৮) অন্মথায়ী ‘দ’ বিন্দুর ক্রান্তি বাহির কর; ক্রাস্তি হইতে (২, ৬০) অন্মযায়ী ছ্যজ্যা বাহির কর এবং (২, ৬১) অন্মযায়ী চরকলা বাহির কর; পরে ( ২, ৬২ – ৬৩ ) অন্থয।য়ী ‘দ’ বিন্দুর দিবামান এবং রাত্রিমান বাহির কর। পুনশ্চ ‘দ’ বিন্দুর যুতিকাল বাহির করিয়া এই সময়ে স্থগ্যে ভুক্লাংশ অর্থাৎ রবিম্পষ্ট গণনা কর ; রবিম্পষ্ট এবং ইষ্ট সময় ( ‘দ’র যুতি কাল ) হইতে ( ৩, ৪৬–৪৮ ) অন্নযায়ী লগ্ন (বি) বিস্ফুর ভুজাংশ গণনা কর। এখন লগ্ন এবং রবিস্পষ্ট হইতে (৩, ৪৯—৫০) অহযায়ী 'দ' বিন্দুর উন্নত কাল ( অর্থাৎ যে সময়ে দ উদিত হইয়াছিল এবং যে সময় বি বিন্দু উদয় হইয়াছে ইহাদের অন্তর্ব্বর্ত্তী লময় ) অনায়াসে গণনা করা যাইতে পারে ; দিবার্দ্ধ হইতে উন্নত কাল ৰিয়োগ করিলে আমরা নত কাল পাইয়া থাকি। ‘দ’ বিন্দু ক্ষিতিজ্ঞের নীচে থাকিতে অর্থাৎ রাত্রি কালেই যদি যুতিকাল সংঘটিত হয়, তাহা হইলে আধোমাধ্যাহ্লিক এবং ক্ষিতিজ হইতে 'দ' বিন্দুর অন্তর সময় পুর্ব্বোক্ত প্রকারে নির্ণয় করিতে হইবে। যে হেন্তু 'পৰ' বাহির করাই আক্ষদুক্কর্মের প্রধান উদ্ধেগু, সেই কারণ উহা নির্ণন্নার্থ প্রথমেই ইহা লক্ষ্য করা চাই যে, ফিতিজেই ইহা সর্ব্বাপেফা বেশি হয়;</p>
+<p>এবং মাধ্যাহ্লিকে এই ‘পৰ’ কিছুই থাকে না। মাধ্যাহ্লিকে গ্রু থ রেখা এবং উথ রেখা, অর্থাৎ ঞ্জৰপ্ৰোত বৃত্ত এবং সমপ্ৰোতবৃত্ত এক হইয়া যায়। এখন মনে কর বে, গ্রহ যখন ক্ষিতিব্বে আছে তখন ‘পৰ’ র মূল্য আমরা জানি ; তাহা হইলে ক্ষিতিজ আর মাধ্যাহিকের মধ্যবর্ত্তী অস্ত কোন অবস্থাতে এই 'পৰ' র মূণ্য, নত কাল অন্নযায়ী হইবে ধরিতে পারা যায়।</p>
+<p>শ্রীসূর্য্যাসদান্ত। 220 গ্রহ ক্ষিতিজে যখন, তথন 'পব' র মৃল্য নিমলিখিত প্রক্রিয়া দ্বারা জানা যায়। চিত্র দেখ।</p>
+<p>A B A A A A জাস্তিবৃত্ত প ব তে ‘দ’ বিন্দু স্থিত; গ্রহ থ বিন্দুতে অবস্থিত; থদ প্রহের বিক্ষেপ হইতেছে। এই ধ বিন্দু ক্ষিতিজে স্থিত জানিবে। ‘ধ’ গ্রহস্থানীয় ধ্রুবপ্রোতরুত্ত জান্তি বৃত্তকে ‘প’ বিন্দুতে ছেন্ন করিয়াছে। পব কত ৰাহির কর। দ এর ক্ষহোরাত্র বৃত্ত ধর শহ হঠতেছে ; ইহা ধপ কে ‘ফ’ বিন্দুতে এবং ক্ষিতিজকে ‘ভ’বিন্দুতে ছেদ করিয়াছে। থ ফ ভ কে সরল সমকোণ মনে করিতে পারা যায়। ফ থ ভ কোণ এবং থ ড ফ কোণকে যথাক্রমে দ্রষ্টার অক্ষাংশ এবং লম্বাংশ জানিবে। কারণ এখানে থভ ক্ষিতিজ ; এবং থফ ৰিষুবরেধার লম্ব হইতেছে। এই ত্রিভূজে ফভ নিমলিখিত ত্রৈরাশিক দ্বারা বাহির কর। ফ থ ভ কোটীজ্যা : ফ থ ভ জা : : ফ থ : ফ ভ</p>
+<p>অর্থাৎ লম্বজ্ঞা: অক্ষজ্যা:: ফ থ : ফ ভ</p>
+<p>এখন লম্বজা : অক্ষর্যা : : ১২ : পলভা হুতরাং ১২ ঃপলভা::ফব: ফ ড হইল; পুনশ্চ থ দ কে থফ র সমান ধ্রা হইয়াছে। এবং পৰ কে ফ ভ র সহিত সমান ধরা হইয়াছে।</p>
+<p>তাহা হইলে ১২ ঃ পলভা ঃ ঃ থদ ঃ পৰ;</p>
+<p>১২ : পলভা : : ৰিক্ষেপ : পব ( ক্ষিতিজে আবশ্বকীয় অন্তর)। ক্ষিতিজে গ্রহাৰস্থানকালে ধ্রুবপ্রোত্বন্ত আর সমপ্রোতব্বন্তের অস্তর এই প্রকারে বাহির করা হটলে পর, গ্রহ যখন ফিতিব্লের উর্দ্ধে থাকিবে তথনকার উক্ত বৃত্ত ছয়ের অস্তর নিমলিখিত ত্রৈরাশিক দ্বারা বাহির কর যথা।</p>
+<p>দিবার্দ্ধ : নতকাল : : ক্ষিতিজে বৃত্ত দ্বয়ের অন্তর : ইষ্ঠ উন্নতিতে কত আক্ষনুক্ কর্ম। এখন ধ্রুবপ্রোতরন্তে গ্রহের স্থান হইতে অর্থাৎ আয়ন গ্রহ হইতে এই আক্ষদৃক কর্ম্ম কোন্ দিকে গ্রহণ করিতে হইবে তাহার নির্ণয় করা যাইতেছে ।</p>
+<p>পূৰ্ব্ব গোলে ( চিত্ৰে ইহাই দেখান ভইয়াছে ) পৰ ‘প’য় ভূৰাংশে যে যোগ করিতে হইবে তাহা চিত্র হইতে স্পষ্টই দেখা ৰােইতেছে। আর ট ড 'ট'র ভূজাংশ হইতে যে বিয়োগ করিতে হইবে তাহাও চিত্র হইতে স্পষ্টই দেখা বাইতেছে। প'ল্চম গোলে ইহার বিপরীত হইবে। ইহাই ৯ প্লোকের মন্ম।</p>
+<p>এখন আমরা ‘ৰ’ এবং ভ ৰিন্দু ৰয়ের ভুজাংশ পাইলাম অর্ধাৎ ছই গ্রহ দিয়া ছই সমশ্রোতবৃত্ত ক্রান্তিবৃত্তকে বে ব ও ড বিন্সুতে ছেল করিরাছে তাহাই পাওরা গেল।</p>
+<p>যে সময়ে গ্ৰহছইটীয় প্ৰকৃত ভূজাংশ 'ক' বিস্ হইতেছে, সেই সময়ে গ্ৰহৰয়ে পষ্ট</p>
+<p>সপ্রম অধায়ি। ভূজাংশ ‘ৰ’ এবং ‘ড’ যখন পূৰ্ব্বোক্ত উপায় দ্বারা নির্ণয় করা হইল, তখন প্রশ্ন এই লাঁড়াইতেছে বে, কেমন করিয়া আমরা স্পষ্ট যুতিকাল ( time of apparent conjunction ) ৰাহির করিব। এ বিষয়ে গ্রন্থে বিশেষ কোন নিম্নমের উল্লেখ নাই ; তবে টাকাকার ৰলিতেছেন ৰে, এই অধ্যায়ের ২—৬ শ্লোকোক্ত ক্রিয়া পুনরায় করিতে হইবে। আর হুই নতন স্থানে গ্রহহটীর গতি কোন দিকে এবং কি হারে (rate) হইতেছে, বিবেচনা করিয়া যুতিকাল ভব্য কি অতীত নির্ণয় কর। পরে বড দুরস্বকে গ্রহ ছটীর গত্যস্কর গতি দারা ভাগ করিলে স্পষ্ট যুত্তিকাল নির্ণীত হইবে। যখন এই স্পষ্ট যুতি কাল নির্ণীত হইল, তখন &gt;২ লোকাম্নযায়ী এই সময়ে গ্রহাদির বিক্ষেপ কত, তাহা আমাদিগকে নির্ণয় করিতে হুইবে। এই বিক্ষেপ ছতীর যথায়থ যোগ বিয়োগ হুইতে প্রুচ দ্বয়ের পরস্পরের দুরত্ব পাওয়া যাইবে। তবে এথানে সমপ্রোতবৃত্তে পরিমিত দুরত্বকে কদম্বপ্রোতবৃত্তের দুরত্বের সহিত সমান ধরিয়া লওয়া হইয়াছে। ইহাতে বিশেষ কিছু ভূল নাই।</p>
+<p>১৩ শ্লোকের টকা।</p>
+<p>২’, ২২’, ৩’,৩ ২’, ৪’ যথাক্রমে ঐ গ্রহাদির পরিমাণ কলাতে হইবে।</p>
+<p>১৪ শ্লোকের টীকা— গ্রহাদির স্পষ্ট বিশ্বব্যাদের তালিকা। স্থ্যা সিদ্ধান্ত, টাইকো ব্রাহী, এবং জাধুনিক মত ণ্ডলি এই তালিকাতে দেওরা হইয়াছে।</p>
+<p>হুৰ্য্যসিদ্ধান্ত</p>
+<p>আধুনিক</p>
+<p>গ্রহ</p>
+<p>টাইকো ব্ৰাহী</p>
+<p>বোজন—ধন্মকলা</p>
+<p>লম্বিষ্ঠ-গরিষ্ঠ- মঙ্গল শনি</p>
+<p>2'00"</p>
+<p>093 ৰুধ</p>
+<p>2'30" বুহস্পতি v'oo"</p>
+<p>es f</p>
+<p>2'84"</p>
+<p>0'2e"</p>
+<p>5'58" নির্বাধিত তৈরাশিকের উপর ১৪ লোকোক্ত বিধি নির্ভর করিতেছে ; যথা :--- কোন ইষ্ট সময়ে গ্রহাদির মধ্যবিশ্বব্যাস হইতে উহাদের স্পষ্টব্যাস কি প্রকারে বাহির করিতে হয়, তাহাই এই নিয়মে উল্লিখিত হইরাছে। ট্রেরাশিক বথা :---</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। 222</p>
+<p>ন্ফ,ট স্পষ্ট ব্যাস ক্ট দুরত</p>
+<p>মধ্য দুরজ্ব :</p>
+<p>মধ্য স্পষ্ট ব্যাস (true distance'.</p>
+<p>(mean mean apparent</p>
+<p>(true apparent distance).</p>
+<p>diameter diameter). এই ত্রৈরাশিকের দ্বিতীয় সংখ্যাকে ত্রিজ্ঞা ধরা হইয়াছে; প্রথম সংখ্যাকে ত্রিজ্ঞা এবং চতুর্থ সংস্ণারের চলকর্ণ ( গ্রহম্পষ্ট নির্ণয়কালে ২, ৪০ - ৪৫ দেখ ) এই ছই এর যোগাদ্ধ ধরা হইয়াছে। কিন্তু উচিত মত ত্রিচতুঃকর্ণ শব্দে তৃতীয় ও চতুর্থ সংকারের চলকর্ণের সমষ্ট। আরও এই শেষ মতটী গুরুপরম্পরা হইতে কথিত হইয়া আসিতেছে। গ্রন্থের টীকাতে ইয় কিন্তু লিখিত নাই। টীকাকার আরও বলিতেছেন যে, তৃতীয় সংস্কারে চলকর্ণ বাহির করা হয় না। সেই জন্ত ত্রিজ্ঞা ও চতুর্থ চলকর্ণের বোগান্ধ ধরা হইয়াছে। ত্রি শব্দে টীকাকার ত্রিজ্ঞা ধরিয়াছেন। কিন্তু ত্রিজ্যা ও ৪র্থ চলকর্ণের যোগান্ধ না লইয়া কেবল মাত্র চতুর্থ কর্ণ ধরিলেই ফলাফন বেশ ঠিক হইত। কারণ চতুর্থ কর্ণ গ্রহাদির বিক্ষেপ গণনাতে ব্যবহৃত হইয়াছে। আরও তৃতীয় চলকর্ণ এবং চতুর্থ চলকর্ণের যোগার্দ্ধকে গ্রহের স্পষ্ট দুরত্ব ধরিলেও চলিতে পারিত। গ্রহকক্ষার উৎকেন্দ্রতার দরুণ গ্রহের যে দূরণ্ব, তাহাই তৃতীয় চলকর্ণ<sup id="fnref:p237-1"><a class="footnote-ref" href="#fn:p237-1">2</a></sup></p>
+<p><em>Scan pages 222–237 of the <a href="https://archive.org/details/in.ernet.dli.2015.338102">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p225-1">
+<p>লোকের টীকা-পুর্ব্বোক্ত লোকে গ্রহ ষয়ের বিক্ষেপ প্রায় সমান, ইহা ধরিয়া লওয়া হইয়াছে। যদি বিক্ষেপ ধ্যের অস্তর অপেক্ষাক্তত অধিক হয় তাহা হইলে গ্রহণরের ভূঞাংশকে দুক্রব্দ্ম দ্বারা শোধন করিয়া লইতে হয়। দুক্রব্দ্ম সাধন করিলে আমরা ক্রান্তির্ভের সেই ৰিন্দু পাই যাহা গ্ৰঃস্থানীয় সমপ্ৰোতবৃত্তে (circle of position) স্থিত।</p>
+<p>এই শোধন ছই বাব্নে করিতে হয়। একটীকে আয়ন দুক্কর্ম্ম, দ্বিতীয়টীকে আক্ষ দুৰ্কণ্ম কহা হয়। আয়ন দৃক্কণ্মের দারা গ্রহম্পষ্ট শুদ্ধ হইলে অপস্থিয়তের সেই বিন্দু পাই যাহা গ্রহ স্থানীয় হোরাবৃত্তে (Hour circle) স্থিত। এই শোধিত গ্রহম্পষ্ট যদি আক্ষ দুৰুকৰ্ম দ্বারা পুন: শোধিত হয় তাহা হইলে আমরা ক্রান্তির্ত্তের সেই বিন্দু পাই যাহা গ্রহ স্থানীয় সমপ্রোতব্তত (circle of position) স্থিত।</p>
+<p>হুগ্য সিদ্ধান্তে এই হুটী শোধনের যে নিয়ম দেওয়া হইয়াছে, এখন সে নিয়মের ঘারা শোধন করা হয় না। সিদ্ধান্ত শিরোমণি গ্রন্থে ভাস্বরাচার্য্য ব্রহ্মগুপ্তকে অন্থগরণ করিয়া থে নির্মের উল্লেখ করিয়াছেন তাহারই প্রচলন এখন হয়। নিম্নে এই ভাস্করাচার্য্যের নিয়মের ৰিষন্ন উল্লিখিত হইতেছে।—তিনি হুটী হোরাকোণ (hofary angles) প্রথমে বাহির করেন। একটা হোরাকোণের নাম আয়ন দৃক্কর্ম্ম আর একটা হোরাকোণের নাম আক্ষদৃত্ কর্ম্ম। এই ছুই কোণের দ্বারা দুক কর্ম্ম সংস্কার সাধিত হয়। নিম্নলিখিত সমীকরণের দ্বারা উক্ত ছই কোণ জানা যায়।</p>
+<p>আরন দৃক্কর্ম জ্যা = বিক্ষেপ জ্যাক্রান্বি কোটি জ্যা × আরন বলন জ্যা।</p>
+<p>= ত্রিজ্যা × স্পষ্ট শর জ্যাক্রান্তিকোটি জ্ঞা × লম্বজ্যা</p>
+<p>আক্ষ দৃষ্কৰ্শ্ব জ্যা</p>
+<p>আবারন বলন জ্যা এবং আক্ষ বলন জ্যা বাহির করিবার নিষম চতুর্থ অধ্যায়ে বিরুত হইৰাছে ৷&#160;<a class="footnote-backref" href="#fnref:p225-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p237-1">
+<p>হুইতেছে। আর ভুরুক্ষায় পৃথিৰীর গতি নিবন্ধন ( অথবা ধর হুর্য্যের বার্ষিক গতি নিবন্ধন ) ধ্রহের যে দুরত্ব হয়, তাহাই চতুর্থ চলকর্ণ হার্তেছে। এই কারণ তৃতীয় ও চতুর্থ চলকর্ণের সমষ্টির অন্ধকে গ্রহের স্পষ্ট দূরত্ব বলিয়া গ্রহণ কয়িলেও বেশ চলিতে পারে।</p>
+<p>ইতি সপ্তম অধ্যায়ের টীকা সমাপ্ত।&#160;<a class="footnote-backref" href="#fnref:p237-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-9.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. ষষ্ঠোইধ্যায়ঃ।">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. ষষ্ঠোইধ্যায়ঃ।
+</div>
+</div>
+</a>
+<a href="chapter-11.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. অষ্টমোইধ্যায়ঃ।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. অষ্টমোইধ্যায়ঃ।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

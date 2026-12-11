@@ -1,0 +1,1261 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-338102-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. দ্বিতীয় অধ্যায়ঃ। - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. দ্বিতীয় অধ্যায়ঃ।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Shri Surjya Siddhanta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ভূমিকা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+অনুক্রমণিকা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+শ্রীসূর্য্যসিদ্ধান্তঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. প্রথম অধ্যায়।
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. দ্বিতীয় অধ্যায়ঃ।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. দ্বিতীয় অধ্যায়ঃ।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 দ্বিতীয় অধ্যায়ঃ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. অথ তৃতীয়োইধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. অথ চতুর্থোইধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. পঞ্চমোইধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ষষ্ঠোইধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. সপ্তমোইধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. অষ্টমোইধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. নবমোইধ্যায়ঃ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. দশমোইধ্যায়ঃ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 দ্বিতীয় অধ্যায়ঃ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2">Chapter 2: দ্বিতীয় অধ্যায়ঃ।<a class="headerlink" href="#chapter-2" title="Permanent link">&para;</a></h1>
+<h2 id="21">2.1 দ্বিতীয় অধ্যায়ঃ।<a class="headerlink" href="#21" title="Permanent link">&para;</a></h2>
+<p>দ্বিতীয়োহধ্যায়ঃ। অদৃশ্যরূপাঃ কালস্য মূর্ত্তয়ো ভগণাঞ্রিতাঃ। শীভ্ৰমন্দোচ্চপাতাখ্যা গ্ৰহাণাং গতিহেতব:॥ ১॥ তদ্বাতরশ্মিভিব দ্ধাস্তৈঃ সব্যেতরপাণিভিঃ। প্রাক্পশ্চাদপকৃষ্যন্তে যথাসন্নং স্বদিজ্বুথম্ ॥ ২ ॥ প্রবহাখ্যো মরুৎ তাংস্তু স্বোচ্চাভিমুথমীরয়েৎ। পূর্ব্বাপরাপরুষ্টাস্তে গতিং যান্তি পৃথথিধাম্। ৩। গ্রহাৎ প্রাগ্ভগণার্দ্বস্থঃ প্রাঙ্মুখং কর্ষতি গ্রহম্। উচ্চসংজ্ঞাহপরার্দ্ধস্থস্তদ্বৎ পশ্চাম্মুথং গ্রহম্ ॥ ৪ ॥ স্বোচ্চাপকৃষ্টা ভগণৈঃ প্রাঙ্মুখং যান্তি যদ্গ্রহাঃ। তৎ তেষু ধনমিত্যক্তমৃণং পশ্চাক্মথেষু তু ॥ ৫ ॥ দক্ষিণোত্তরতোহপ্যেবং পাতো রাহুঃ স্বরংহসা।• বিক্ষিপতেষে বিক্ষেপং চন্দ্রাদীনামপত্রুমাৎ ॥ ৬ ॥ উত্তরাভিমুখং পাতো বিক্ষিপত্যপরার্দ্ধগঃ। গ্রহং প্রাগ ভগণার্দ্ধস্থো যাম্যায়ামপকর্ষতি ॥ ۹ ॥ বুধভাৰ্গবয়োঃ শীন্ত্ৰাৎ তদ্বৎ পাতো যদা স্থিতঃ।" তচ্ছীদ্রাকর্ষণাৎ তৌ তু বিক্ষিপ্যেতে যথোক্তবৎ ॥ ৮ ॥ মহত্ত্বান্মগুস্যার্কঃ স্বল্পমেবাপকুষ্যতে । মণ্ডলাল্পতয়া চন্দ্রস্ততোবহুবপকুষ্যতে ॥ ৯ ॥ ভৌমাদয়ো২ল্পমূর্ত্তিত্বাৎ শীড্রমন্দোচ্চসংজ্ঞকৈঃ। দৈবতৈরপকৃষ্যন্তে স্থদূরমতিবেগিতাঃ ॥ ১০ ॥ অতো ধনর্ণং স্থমহৎ তেষাং গতিবশাদ্ভবেৎ। আরুষ্যমাণাস্তৈরেবং ব্যোন্নি যান্ত্যনিলাহতাঃ॥ ১১॥ বক্রামুবক্রা কুটিলা মন্দা মন্দতরা সমা। তথা শীদ্রতরা শীদ্রা গ্রহাণামষ্টধা গতিঃ॥ ১২॥</p>
+<p>দ্বিতীয় অধায়।</p>
+<p>তত্রাতিশীন্ত্রা শীন্ত্রাখ্যা মন্দা মন্দতরা সমা।</p>
+<p>ঋদ্ধীতি পঞ্চধা জ্ঞেয়া যা বক্রা সান্মবক্রগা॥ ১৩॥</p>
+<p>তত্তদ্গতিবশান্নিত্যং যথা দুক্তুল্যতাং গ্ৰহাঃ।</p>
+<p>প্রযান্তি তৎ প্রবক্ষ্যামি স্ফুটীকরণমাদরাৎ ॥ ১৪ ॥</p>
+<p>বঙ্গারুবাদ।</p>
+<p>গ্রহাদির গতির কারণ।--কালের মুর্ত্তি স্বরূপ অথচ নেত্রের অগোচর, শীঘ্রোচ্চ, মন্দোচ্চ, ও প্রাতসংজ্ঞক দেবতারা রবিমার্গ আশ্রন্থ করিয়া আছেন ; ইইারাই গ্রহগণের গতির কারণ 1 &gt; 1</p>
+<p>ঐ শীম্মোচ্চ, মন্দোচ্চ, ও পাতসংজ্ঞক দেবতারা স্বীয় বায়ুরূপ রজ্জু দ্বারা গ্রহ সকলকে বন্ধন করিয়া স্বাভিমুথে আকর্ষণ করেন। ঐ দেবতারা বাম ও দক্ষিণ হস্ত দ্বারা রজ্জু গ্রহণ করিয়া পুর্ব্বদিকে ও পশ্চিম দিকে আকর্ষণ করিতেছেন। যে সকল গ্রহ ঐ দেবতাদিগের বামদিকে অবস্থিত, তাহাদিগকে বামহন্তে এবং যে সকল গ্রহ দক্ষিণ দিকে অবস্থিত তাহাদিগকে দক্ষিণ হস্তে আকর্ষণ করেন।২।</p>
+<p>প্রবহ নামক ৰায়ু গ্রহ সকলকে স্বীয় স্বীয় উচ্চাভিমুথে প্রেরণ করিতেছে; তাহাতে গ্রহ- গণ কোন সময়ে পুর্ব্বে ও সেই সময়েই পশ্চিমে আরুষ্ট হয় ; এই নিমিত্ত গ্রহদিগের বিভিন্ন প্রকার গতি হইয়া থাকে। ৩। এ উচ্চসংজ্ঞক দেবতা গ্রহ স্থান হইতে পুর্ব্ব (east) ছয় রাশির মধ্যে অবস্থিত ১ইলে গ্রহদিগকে পুর্ব্বদিকে এবং অপরাদ্ধস্থ অর্থাৎ অপর ছয় রাশির মধ্যে অবস্থিত হইলে পশ্চিম দিকে আকর্ষণ করে। ৪। গ্রহগণ ভগণ দ্বারা চলিতে চলিতে স্বীয় উচ্চরপ দেবতাকর্ত্তক আক্সষ্ট হইয়া, পূর্ব্বাভিমুথে যত অংশ গমন করে, সেই অংশ তাহাদিগের মধ্যে যোগ করিতে হয় এবং পশ্চিমাভিমুখে যত অ॰শ গমন কুরে, তত অংশ মধ্য হইতে হীন করিতে হইবে। ৫। ঐরপ পাত বা রাছ স্বীয় বেগ বশতঃ চন্দ্রাদি গ্রহকে রবিমার্গে তাহাদের স্ব স্ব শেষ ক্রাস্তি স্থান হইতে উত্তরে বাদক্ষিণে বিক্ষেপ করে। যে গ্রহকে যত বিক্ষেপ করে তাহাকে সেই গ্রহের বিক্ষেপ বলা যায়। ৬। ঐ পাত যদি গ্রহের পশ্চিম বিভাগস্থ অথচ ছয় রাশির অন্তর্গত হয়, তাহা হইলে গ্রহদিগকে উত্তরাভিমুথে এবং ঐ পাত গ্রহদিগের পূর্বান্থ অথচ ছয় রাশির অন্তর্গত হয়, তাহা হইলে গ্রহদিগকে দক্ষিণাভিমুখে আকর্ষণ করে। ৭।<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">1</a></sup></p>
+<p>জীসূর্য্যসিদ্ধান্ত।</p>
+<p>ক্ষ্য্যমণ্ডলের গুরুতা প্রযুক্ত তাহার মন্দোচ্চ দেবতা স্থ্য্যকে অতি অল্প পরিমাণে আকগ করে; এবং চন্দ্রমণ্ডলের পরিমাণ অপেক্ষাক্বত লঘু, এই নিমিত্ত চন্দ্রের মন্দোচ্চ দেৰতা চন্দ্র: অধিক পরিমাণে আকর্ষণ করিয়া থাকে। ১।</p>
+<p>মঙ্গল, বুধ, বুহস্পতি, শুক্র ও শনি এই পঞ্চ গ্রহের মণ্ডলের পরিমাণ আর বিধার তাহাদিগের শীঘ্রোচ্চ, মন্দোচ্চ সংক্ষক দেবতারা ঐ মঙ্গলাদি পঞ্চ গ্রহকে অতি বেগে বহু পরিমাণে আকর্ষণ করে। ১০।</p>
+<p>পুর্ব্বোক্ত কারণ বশতঃ উক্ত গ্রহগণের উচ্চদেবতার আকর্ষণে যে গতি হয়, তাহাদিগের ধন ও ঋণ ফল অত্যধিক হইয়া থাকে। গ্রহগণ শীঘ্রোচ্চ ও মন্দোচ্চ দেবতা কর্ত্তক আক্লযা- মাণ এবং প্রবহ বায় কণ্ডক পরিচালিত হইয়া আকাশমার্গে পরিভ্রমণ করিতেছে। ১১।</p>
+<p>গ্রহগণের অপ্টপ্রকার গতি নিরুপিত আছে ; যথা,—বক্র, অন্থবক্র, কুটিল, মন্দ, সম, মন্দতর, অতিশীঘ্র ও শীঘ্র। ১২।</p>
+<p>পুর্ব্বোক্ত আট প্রকার গতির মধ্যে অতিশীঘ, শীঘ, মন্দ, মন্দতর, ও সম এই পাঁচটীকে সরল গতি, এবং বক্র ও অসম্বক্র, ও কুটিল এই তিনটী বক্র গতি বলিয়া জানিবে ৷ ১৩ ৷</p>
+<p>গ্রহগণ প্রতিদিন গমন করিতেছে; ঐ গতি কোন দিনে এক প্রকার এবং কোন দিনে বা ভিন্ন প্রকার হয়। এইক্ষণ সেই গ্রহগণের গতি ও হিতি নিরূপণার্থ ক্ষ্টপ্রকরণ বলিব। এই ক্ষ্টীকরণ দ্বারা যাহা স্থিরীক্বত হইবে তাহা দৃশ্তনান ফলের অন্ধুর্গ হইবে। ১৪।</p>
+<p>টীকা।</p>
+<p>.১-৫ শ্লোক।—স্বীয় স্বীয় কক্ষাতে গ্রহাদির মধ্যগতির যে ন্যানধিক্য ইত্যাদি স্পষ্ট বৈষম্য দৃষ্ট হয়, তাহারই কারণরূপ কোন্ কোন্ শক্তির কি কি কার্য্য, তাহা এই কগ লোকে উল্লিখিত হইয়াছে। এথানে ইহা মনে রাথা আবগ্রক যে, গ্রহাদির এই সব ভিন্ন ভিন্ন গতি হিন্দুদিগের মতে সত্য সত্যই কোন শক্তিপ্রতীতাবে ঘটিরেছে। ইয়ুরোপীয় জ্যোতির্ব্বিদ্দিগের মতে গ্রহাদির এই সকল ডিন্ন ডিন্ন গতিবৈষম্য কতকটা পৃথিবীর হুগ্য পরিত: আবর্ত্তনের দরুণ আপাত:দৃষ্ঠ প্রতীয়মান হইয়া থাকে। ইহার বিষয় ইয়ুরোপীয় জ্যোতিঃ শান্ত্রে কথিত হইবে। গ্রহাদির গতি ৰাস্তবিক বৃত্তাকার কক্ষাতে ঘটিয়া থাকে, ইহাই হিন্দুদিপের মত। তবে ৰক্ষার কোন বিন্দুতে কোন্দেবতার কত শক্তি প্রয়োগ হওয়াতে কি পরিমাণ গভিবৈষম্য ঘটে, তাহার নির্দ্ধারণার্থ উচ্চ নীচ ব্রত্তের কল্পনা করা হইয়াছে। তৃতীয় লোকের টীকাকার প্রবহ বায়ুর ছইটী অর্থ উল্লেখ করিয়াছেন। প্রথম অর্থ এই যে, প্ৰবহ ৰায়ু ভৰলয় ( firmament ) কে পশ্চিম দিকে লইয়া বাইতেছে, সেই সঙ্গে সংগ</p>
+<p>দ্বিতীয় অধায়। গ্রহদিগকেও পশ্চিম দিকে লইয়া যাইতেছে, অথচ আবার সেই সঙ্গে সঙ্গে গ্রহদিগকে স্বীয় স্বীয় উচ্চ দেবতার দিকে আক্নষ্ট করিয়া পুর্ব্ববাহী করিতেছে।</p>
+<p>দ্বিতীয় অর্থ এই যে, প্রত্যেক গ্রহকে প্রবহ নামক ৰায়ু তাহাদিগের নিজ নিজ কক্ষায় পশ্চিম হইতে পুর্বাদিকে লইয়া যাইতেছে এবং পরে যে গতিবৈষম্য দেখা যায়, উহা উচ্চাদি দেৰ কৰ্ত্তক সংঘটিত হইতেছে। যদিও এই প্ৰবহ বায়ু প্ৰথমোক্ত বায়ুৱ সহিত সমান দিকে যাইতেছে না, তত্রাচ গ্রহদিগের গতি উৎপাদন করার জন্ত ইহা প্রবহ বায় রূপে কথিত হইয়াছে।</p>
+<p>এখানে উচ্চাদি দেবতা বলিতে মন্দোচ্চ ও শীঘ্ৰোচ্চ দেবতা বলিয়া জানিতে হইবে। ধে বিন্দুতে গ্রহাদির গতি সর্ব্বাপেক্ষা মন্দ বা শ্লথ দেখায়, সেই বিন্দুকে মন্দোচ্চ কহা যায়। চন্দ্র স্থর্য্যের সম্বন্ধে উহাদের কক্ষায় যে বিন্দু পুর্ত্ববী হইতে সর্ব্ধাপেক্ষা দূরে তাহাকেই মন্দোচ্চ ৰলিয়া জানিবে, আর অন্ত গ্রহাদির সম্বন্ধে যে বিন্দু স্বর্য্য হইতে সর্ব্বাপেক্ষা বেশী দূরে,তাহাকেই মন্দোচ্চ বলিয়া জানিবে। পৃথিবীর যে দিকে স্থর্য্য, সেই দিকে ও সমস্থত্রপাতে যদি গ্রহ থাকে তবে সেই বিন্দুকে ঐ গ্রাহের শীঘ্রোচ্চ ( Conjunction ) কছে। এই হুই দেবতার কার্য্য এই যে, গ্রহদিগকে তাহাদের মধ্য স্থান হইতে স্বীয় দিকে আকর্ষণ করেন। এই আকর্ষণ বলে গ্রহদিগের গতি কখন মন্দ কখন বা শীঘ্র হইয়া থাকে।</p>
+<p>যথা—প্রথম মন্দোচ্চ দেবতার কার্য্য আলোচনা করা যাউক। গ্রহ যখন এই মন্দোচ্চ বিন্দু সংক্রমণ করিয়া পুর্ব্বাভিমুথে অগ্রসর হয়, তথন উহা গ্রহের মধ্য স্থান হইতে পিছনে (অর্থাৎ পশ্চিম দিকে) দেখা যায়; কিন্তু ইহার গতি সঙ্গে সঙ্গে বুদ্ধিপ্রাপ্ত হইয়া থাকে; এমন কি ৯০অংশ দুরে ( অর্থাৎ এক বৃত্ত পদে ) গিয়া গ্রহের স্পষ্ট স্থান, মধ্যস্থান হইতে সর্ব্বাপেক্ষা বেশী পিছনে পড়িয়া যায়, কিন্তু ইহার গতি তথন মধ্য গতির সমান হইয়া যায়।</p>
+<p>দিতীয় বুত্তপদে ইহ্হার পৃতি উত্তরোত্তর বুদ্ধি হয় এবং স্পষ্ট স্থানও ক্রমশঃ মধ্যস্থানের নিকটবর্ত্তী হয় যে পর্য্যন্ত না নীচ বিন্দুতে ( Perihelion ) গিয়া গ্রহের গতি অতি ক্রত হয় এবং স্পষ্ঠ ও মধ্যস্থান মিলিয়া • যায়। এই নীচ বিন্দু সংক্রমণ করার পর তৃতীয় বৃত্তপদে প্রষ্ঠ স্থান মধ্যস্থানের সন্মুখবর্ত্তী হইয়া যায় এবং চতুর্থ বুরুপদে স্পষ্ঠ স্থান মধ্যস্থানের দিকে জমশঃ সরিয়া আসে যে পর্য্যস্ত না মন্দোচ্চে পুনরায় স্পষ্ট স্থান ও মধ্যস্থান আসিয়া মিলিত হয়। অতএব দেখা যাইতেছে উচ্চ নীচ স্থানেতে গতিফল (equation of motion)* সর্ধাপেক্ষা বেশী এবং রুত্তপদেতে শৃত্ত; আবার স্থানফল (equation of place) বৃত্ত- পদেতে সর্ব্বাপেক্ষা বেশী এবং উচ্চ নীচ বিন্দুতে শৃত্তা; স্নতরাং গ্রহ যখন উচ্চ স্থান হইতে নীচ স্থানে যাইতেছে, ইহার স্পষ্ট স্থান মধ্যস্থানের পিছনে থাকে এবং গ্রহ যথন নীচ স্থান হইতে উচ্চ স্থানে যাইতেছে তথন ইহার স্পষ্ট স্থান মধ্যস্থানের সদাই সম্মুথে থাকে ; অর্থাৎ ইহার মধ্যস্থান হইতে ইহার স্পষ্ঠ স্থান মন্দোচ্চের দিকে যেন আরুষ্ঠ হইতেছে। শীষোচ্চের আকর্ষণের সম্বন্ধে হুইটী বিষয় পৃথক্ পৃথক্ আলোচনা করিতে হইবে।</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। প্রথম লঘুগ্রহন্বয় বুধ ও শুক্রের বিষয় আলোচনা করা যাউক। ইহাদের শীঘোচ্চের পরিভ্রমণকাল এবং গতি, গ্রহের প্রক্বত ঘূর্ণন কাল ও গতির সমান। পুনশ্চ উহাদের মধ্যের ঘূর্ণন স্থর্যোর ঘূর্ণনের সহিত সমান। অতএব যথন গ্রহদ্বরের শীদ্রোচ্চ স্থান স্থর্য্য হইতে আরম্ভ করিয়া উহার পূর্ব্বদিকে ভবলয়ের অর্দ্ধেক পরিভ্রমণ করে, গ্রহের প্রতান (elongation) তথন পূর্ব্ব দিকেই হইয়া থাকে আর এই ভাব গ্রহের পুনরায় স্থ্যাের সহিত সমস্তত্রপাতে আসা পর্য্যন্ত থাকে। এই সমস্ত ক্ষণই গ্রহের স্পষ্টস্থান মধ্যস্থানের (অর্থাৎ স্থর্য্যের) সম্মুথেই থাকে। যে পর্য্যস্ত না স্থর্য্যের সহিত উহা পুনরায় সমস্থ্রপাতে আসে অর্থাৎ যথন লঘু যুতি হয় (inferior conjunction) হয়, তখন মধ্যস্থানের সহিত শীঘ্র পুনরায় আসিয়া মিলিত হয়। এই লবুযুতি স্থান অতিক্রম করিয়া অপরান্ধ ভগণ যথন শীঘোচ্চ করিতে থাকে অর্থাৎ যথন উহা পশ্চিম দিকৃ হইতেই গ্রহের অতি নিকটবর্ত্তী হয়, গ্রহের তথন পশ্চিম দিকের প্রতান হইয়া থাকে আর ক্রমশঃ ক্ষয় হইয়া থাকে। এথানে প্রহের মধ্যস্থান ( অর্থাৎ হুর্যান্থান ) হইতে গ্রহ পিছনে পড়িয়া থাকে, যে পর্যান্ত না পুনরায় প্রধান যুতিতে আসিয়া আৰার স্ব্য্য (মধ্যস্থান) এবং গ্রহ (শীষ্ণস্থান) মিলিত হয়। স্নতরাং গ্রন্থে উল্লিখিত মতামুযায়ী গ্ৰহ হটী সদাই ইহার মধ্যস্থান অর্থাৎ হুৰ্য্য স্থান হইতে অপস্থত হঠয় ভবলয়ের যে দিকে শীঘ্রোচ্চ আছে সেই দিকেই আরুষ্ট হইয়া পডে।</p>
+<p>দ্বিতীয় ৰহিঃগ্ৰহের সম্বন্ধে আলোচনা করা যাউক।—এখানে ইহাদের মধ্যের ঘুর্ণনগ স্পষ্ট ঘূর্ণন। ইহাদিগের মধ্য স্থানকে স্থ্য কেন্দ্রীয় (গড়) ভুজাংশ (mean heliocentric longitude) বলিয়া জানিবে এবং শীঘোচ্চের স্থান স্থ্যস্থান বলিয়া জানিবে। যে হেতৃ বহিঃ গ্রহাদিরা অতি আস্তে আস্তে ভ্রমণ করে, ইহাদের শাঘ্রস্থান ইহাদের দিকে ক্রমশ: অগ্রসর হইয়া মধ্যস্থানের সহিত জ্ঞাসিয়া মিলিত হয় এবং পরে উহাকে অতিক্রম করিয়া যায়; মধ্যন্থান শীদ্রকে অতিক্রম করিয়া যায় না। এই গ্রহদিগের গতি সর্ব্বাপেক্ষা মন্দ তথনই হয় যথন পৃথিবীর যে দিকে স্থ্য্য, তাহার বিপরীত দিকে গ্রহ থাকে অর্থাৎ স্থৰ্য্যের ষড় ভাস্তরে থাকে; এবং সর্ব্বাপেক্ষা শীভ্রগতি তথ্বনই হয় যথন পৃথিবীর যে দিকে হুৰ্থা, সেই দিকেই গ্ৰহ থাকে অৰ্থাৎ প্ৰধান যুতিতে থাকে। এই জন্ঠ ষড়্ভাস্তর হইতে যুতিতে গ্রহের গমন কালে অর্থাৎ স্থ্য যখন গ্রহকে পিছন দিক হইতে আদিয়া ধরে তথন গ্রহেরা ক্রমশঃ স্বীয় স্বীয় গতির বুদ্ধির সহিত মধাস্থানের পিছনে থাকে অর্থাৎ স্পষ্ঠ স্থান যেন স্থ্যস্থানের দিকে আরুষ্ঠ হইতেছে; কিন্তু যেই স্থ্যস্থান গ্রহের মধ্যকে অতিক্রম করিয়া যায়, অমনি গ্রহরা তাহাদিগের শীভ্রগতিস্থানকে অর্থাৎ মধ্য ও স্পষ্ঠ স্থানের মিলকে ত্যাগ করিয়া মধ্যের সন্মুথবন্তী হইয়া যায় এবং এই প্রকার ততক্ষণ ধাকে যতক্ষণ না আবার ষড়্ভাস্তর স্থান প্রাপ্ত হয়; অর্থাৎ এখানেও গ্রহম্পষ্ট গ্রহের মধ্যস্থান হুইতে শীম্বোচ্চের দিকে আৰুষ্ট হইতে দেখা যায়। ৬।৭।৮।- লোকের টীকা।—পাতস্থানের বিকর্ষণও উচ্চাদি দেৰতার আকর্ষণের ন্তায়</p>
+<p>দ্বিতীয় অধ্যায়। বঝিতে হইবে। পার্থক্য এই যে, পাতস্থানের বিকর্ষণে গ্রহ রবিমার্গ হইতে উন্তরে বা দক্ষিণে সরিয়া যায়। এবং উচ্চাদি দেবতার আকর্ষণে রবিমার্গেই গতির ও স্থানের তারতম্য হইয়া থাকে। গ্রহ যখন প্রথম পাত (রাহু) হটতে দ্বিতীয় পাতের (কেতুর) দিকে ভ্রমণ করে, তথন পাতস্থান পিছন ( পশ্চিম ) দিক হঁইতে গ্রহের অতি নিকটবর্ত্তী হয় এবং এই কারণে বিক্ষেপ উত্তর দিকে হইয়া থাকে। আবার দ্বিতীয় পাত হইতে প্রথম পাত ভ্রমণ কালিন গ্রহ দক্ষিণ দিকে বিক্ষিপ্ত হয়। বুধ এবং শুক্র গ্রহের স্থলে, যে হেতু শীঘের ঘূর্ণনট গ্রহের খুর্ণনের সমান, সেইজন্ত এই ছুই গ্রহের পাতস্থান উহাদের শীভ্রস্থান দিয়া বিকর্ষণ করে; এবং এই বিকর্ষণ দ্বারা বিক্ষেপ সংঘটিত হয়।</p>
+<p>•রাশিলিপ্তাফমোভাগঃ প্রথমং জ্যাদ্ধমুচ্যতে।</p>
+<p>তত্তদ্বিভক্তলকোনমিশ্রিতং তদ্বিতীয়কম্॥ ১৫॥</p>
+<p>আদ্যেনৈবং ক্রমাৎ পিণ্ডান্ ভক্ত্বালব্ধেনসংযুতাঃ।</p>
+<p>থণ্ডকাঃ স্থ্য শ্চতুর্ব্বিংশজ্যার্দ্ধপিণ্ডাঃ ক্রমাদমী॥ ১৬॥</p>
+<p>তত্ত্বাশ্বিনো২ঙ্কাব্ধিকৃতা রূপভূমিধরর্ত্তবঃ।</p>
+<p>খাস্কাফৌ পঞ্চশূন্তেশা বাণরপগুণেন্দবঃ ॥ ১৭ ॥</p>
+<p>শূন্তলোচনপঞ্চৈকাশ্ছিদ্ররপমুনীন্দবঃ।</p>
+<p>বিয়চ্চন্দ্রাতিপ্নতয়ো গুণরন্ধ শ্বরাশ্বিনঃ ॥ ১৮ ॥</p>
+<p>মুনিষড়্যমনেত্রাণি চন্দ্রাগ্রিকতদন্সকাঃ।</p>
+<p>পঞ্চাফবিষয়াক্ষীণি কুঞ্জরাশ্বিনগান্বিনঃ ॥ ১৯ ॥</p>
+<p>রন্ধ পঞ্চাফীকযমা বস্বদ্র্যঙ্কযমান্তথা।</p>
+<p>কৃতাষ্টশৃন্যজ্বলনা নগাদ্রিশশিবহুয়ঃ ॥ ২০ ॥</p>
+<p>ষট্পঞ্চলোচনগুণাশ্চন্দ্র নেত্রাগ্নিবহুয়ঃ।</p>
+<p>যমাদ্রিবহ্নিজ্বলনা রন্ত্রশূন্তার্ণবাগ্নয়ঃ ॥ ২১ ॥</p>
+<p>রূপাগ্নিসাগরগুণা বস্বগ্নিকৃতবহুয়ঃ।</p>
+<p>প্রোজ্ব্যোৎক্রমেণ ব্যাসার্দ্ধাছৎক্রমজ্যাদ্ধপিণ্ডকাঃ ॥২২॥</p>
+<p>মুনযোরন্ধ যমলা রসষট কা মুনীশ্বরাঃ।</p>
+<p>দ্ব্যকৈকারূপষড়্ দ্ব্রাঃ সাগরার্থহুতাশনাঃ ॥ ২৩ ॥</p>
+<p>খর্ত্তুবেদা নবাদ্র্যর্থা দিঙনগাস্ত্র্যর্থকুঞ্জরাঃ।</p>
+<p>নগাম্বরবিয়চ্চন্দ্রা রূপভূধরশঙ্করাঃ॥ ২৪॥</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত।</p>
+<p>শরার্ণবহুতাশৈকা ভুজঙ্গাক্ষিশরেন্দবঃ।</p>
+<p>নবরূপমহীধ্রেকা গজৈকান্ধনিশাকরাঃ ॥ ২৫ ॥</p>
+<p>গুণাশ্বিরপনেত্রাণি পাবকাগ্নিগুণাশ্বিনঃ।</p>
+<p>বস্বর্ণবার্থযমলাস্তরঙ্গর্ত্তনগাশ্বিনঃ ॥ ২৬ ॥</p>
+<p>নবান্টনবনেত্রাণি পাবকৈকযমাগ্রঃ।</p>
+<p>গজাগ্নিসাগরগুণা উৎক্রমজ্যার্দ্ধপিণ্ডকাঃ॥ ২৭॥</p>
+<p>পরমাপক্রমজ্যাতু সপ্তরস্কুগুণেন্দবঃ।</p>
+<p>তদ্গুণা জ্যা ত্রিজীবাপ্তা তচ্চাপং ক্রান্তিরুচ্যতে ॥ ২৮ ়</p>
+<p>গ্রহং সংশোধ্য মন্দোচ্চাৎ তথা শীন্তাদ্বিশোধ্য চ।</p>
+<p>শেষং কেন্দ্রপদং তম্মাৎ ভূজজ্যা কোটিরেব চ ॥ ২৯ ॥</p>
+<p>গতান্দুজজ্যা বিষমে গম্যাৎ কোটিঃ পদে ভবেৎ ।</p>
+<p>যুগ্মে তু গম্যাদ্বাহুজ্যা কোটিজ্যাতু গতান্ত্তবেৎ ॥ ৩০ ॥</p>
+<p>लिश्वास्तरत्वयरार्ड्का लक्तः ज्यांशिधकः गठः ।</p>
+<p>গতগম্যান্তরাভ্যস্তং বিভেজৎ তত্ত্বলোচনৈঃ ॥ ৩১ ॥</p>
+<p>তদবাপ্তফলং যোজ্যং জ্যাপিণ্ডে গতসংস্ক্তকে।</p>
+<p>স্থাৎক্রমজ্যা বিধিরয়মুৎক্রমজ্যাস্বপি স্মৃতঃ ॥ ৩২ ॥</p>
+<p>জ্যাং প্রোজ্ব্য শেষং তত্বাশ্বিহতং তদ্বিবরোদ্ধৃতম্।</p>
+<p>সংখ্যাতত্ত্বাশ্বিসংবর্গে সংযোজ্য ধন্মরুচ্যতে ॥ ৩০ ॥</p>
+<p>বঙ্গারুবাদ।</p>
+<p>ব্যাসাদ্ধ ৩৪৩৮ কলা গ্রহণ করিয়া তাহা হইতে ব্নন্তপদের প্রতি পৌনে চারি অংশের ( अ ) জ্যা বাহির করার নিয়ম। এক রাশিতে ১৮০০ কলা আছে; তাহার অষ্টম ভাগে ২২৫ কলা হয়; ইহাকেই ঐ রাশির প্রথম জ্যার্দ্ধ वला यात्र। ये व्यवम खार्फ २२७ (क २२० मित्रा जांग कतिल (य ) जांगकल लक इटेल, এ &gt; প্রথম জ্যাদ্ধ ২২৫ হইতে বিয়োগ করিলে ২২৪ থাকে ; এই ২২৪ কে প্রথম জ্যাদ্ধ ২২ এর সহিত যোগ করিবে, ইহাতে যোগজার ৪৪৯ হইবে; ইহাই বিতীয় জ্যার্দ্ধ।১৫। বিগত জ্যাদ্ধ পিগুগণকে ( sines ) ক্রমশ আদি (২২৫) দিয়া ন্ডাগ করিয়া ভাগলন একত্র করত ২২</p>
+<p>দ্বিতীয় অধ্যায়। হটতে বিয়োগ করিয়া তৎপূর্ব্ব খণ্ডায় (sine last found) যুক্ত করিলে খণ্ড (sine) হইবে। এইরপ নিমলিথিত ২৪টা জ্যার্দ্ধ পিণ্ড নির্দ্দিষ্ট হইবে।</p>
+<p>জ্যাপিণ্ড। কোন রুত্তের চতুর্থাংশের ব্যাসার্দ্ধ ৩৪৩৮, তাহার ৩° অংশের জ্যার্দ্ধ तिय निथित इहेटिहि। २२४, ४४२, ७१२, ४२०, ३२०४, ३०१८, ३४२०, ३१२२, ३४२०, 2020, 2269, 2802, 2646, 2424, 2462, 2244, 0048, 0249, 0249, 0042, ৩৪০৯, ৩৪৩১, ৩৪৩৮। পুর্ব্বোক্ত জ্যার্দ্বপরিমাণ সকলকে বিপরীতক্রমে ৩৪৩৮ ব্যসার্দ্ধ হটতে পৃথক পৃথক বিয়োগ করিলে যে সকল অঙ্ক বিয়োগাবশিষ্ট হইবে, তাহা- দিগকে উৎক্রমজ্ঞা বলা যায়। প্রতি ৩ঃ অংশে এইরূপ উৎক্রমজ্ঞা হইয়া থাকে 36-221</p>
+<p>উৎক্রেমজ্যা ।--- यथा १, २२, ७७, २४२, २७२, २७२, ७८८, ८७२, ८१२, १२०, ৮৫০, ১০০۹, ১১৭১, ১৩৪৫, ১৫২৮, ১৭১৯, ১৯১৮, ২১২৩, ২০০০, ২৫৪৮, ২৭৬৭, ২৯৮৯, ৩২১৩, ৩৪৩৮। এই সকলই বৃত্তের ৩% অংশের উৎক্রমজ্যা। ২৩–২৭।</p>
+<p>গ্রহের ভুঙ্গাংশ হইতে গ্রহের মধ্যক্রান্তি নির্ণয়। স্থর্য্যে পরমক্রান্তিজ্ঞা ১৩৯৭। কোন অভীপ্সিত সময়ের মধ্যক্রাস্তি আনয়ন করিতে হটলে, অভীষ্টজ্যাকে পরম- ক্রান্তিজ্যা ১০৯৭ দ্বারা গুণ করিয়া গুণফলকে ব্যাসার্দ্ধ ৩৪৩৮ দিয়া ভাগ করিলে যে ভাগফল হটবে, তাহা পুর্ব্বোক্ত যে জ্যাদ্ধান্ধের সহিত সমান, ঐ জ্যাদ্ধান্ধে যে ধন্ম হইবে সেই অভীষ্ট কালে ধন্মই গ্রহের মধ্যক্রান্তি। ২৮। গ্রহের মন্দোচ্চ হইতে সেই গ্রহের মধ্য বিয়োগ করিলে, যাহা অবশিষ্ঠ থাকে, তাহার নাম মন্দকেন্দ্র এবং মধ্যকে শীঘ্রোচ্চ হইতে বিয়োগ করিলে যাহা অবশিষ্ট থাকে, তাহাকে শীন্তবন্দ্র বলা যায়। এই শীন্তবেন্দ্র ও মন্দকেন্দ্র হইতে ভুজজ্যা ও কোটিজ্যা নির্নাপিত হইবে। দ্বাদশরাশ্রাত্মক রুত্তের কোন্ চতুর্থাংশে ঐ কেন্দ্র পতিত হইয়াছে, তাহা জানিয়া ঐ কেন্দ্রের ভুজজ্যা ও কোটিজ্যা স্থির করিবে। ২৯। ৩০। ম্বাদশ রাস্তাত্মক বৃত্তের বিষমথণ্ডে অর্থাৎ প্রথম ও তৃতীয় ভাগে ধহুর যত ভাগ গত হইয়াছে, তাহার নাম ভুজজ্ঞা এবং গম্য অর্থাৎ ঐ খণ্ড পূরণের যত ভাগ অবশিষ্ঠ আছে, তাহার নাম কোটিজ্ঞা। আর সমথণ্ডে অর্থাৎ দ্বিতীয় ও চতুর্থ ভাগে ধন্বর গম্য অর্থাৎ ঐ খণ্ড পুরণের যত ভাগ বক্রী আছে, তাহার নাম ভুজজাা এবং ঐ ধন্বুর যত ভাগ পূর্ণ হইয়াছে, তাহাকে কোটিজাা বলে। ৩০।</p>
+<p>নির্দ্দিষ্ট অংশ, কলার জ্যা নিরপণ কর।--- সভীষ্ট অংশকে কলা করিয়া ২২৫ দিয়া ভাগ করিবে। এই ভাগফল অঙ্কে পূর্ব্বকথিত যে জ্যার সহিত সমান হইবে, তাহার নাম গতজ্ঞা। ঐ গতজ্ঞার পরে যে জ্ঞা লিখিত আছে, তাহার নাম গম্যজ্ঞা। এই গত এবং গম্য জ্ঞার বিয়োগ করিলে যাহা অবশিষ্ট থাকিবে, তদ্বারা পূর্বভাগের অবশিষ্টাঙ্ককে গুণ করিয়া তাহাকে ২২¢ দিয়া ভাগ করিবে। ঐ ভাগফলকে উক্ত গতজ্যার সহিত যোগ করিলে</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। যোগফল প্রার্থিত জ্যা হইবে। এই নিয়মে অভীষ্ঠ অংশের ক্রমজ্যা বাহির করিবে এবং এই প্রক্রিয়ান্থদারে অভীষ্ট সংখ্যার ব্যুৎক্রমজ্ঞাও নির্নাপিত হইবে। ৩১--৩২।</p>
+<p>কোন নির্দ্দিষ্ট জ্যার ধন্য নির্ণয় কর।--- যে জ্যাপিণ্ডের ধন্থ নির্ণয় করিতে হইবে, সেই জ্যা হইতে পূৰ্ব্বৰতী অণ্ডদ্ধ জ্যা বিয়োগ করিয়া যাহা অবশিষ্ট থাকিবে, তাহাকে ২২৫ দিয়া গুণ করিবে। পরে ঐ গুণফলকে শুদ্ধ ও অশুদ্ধ জ্যাদ্বয়ের অস্তর দ্বারা ভাগ করিতে হইবে। অনস্তর যত সংখ্যক জ্যা অভীষ্ঠ, তত সংখ্যা ও ২২৫, এই উভরের গুণফলে পূর্ব্বোক্ত ভাগফল যোগ করিলে যে যুক্তাঙ্ক হইবে, তাহাই অভীষ্ট জ্ঞাপিণ্ডের ধন্ম। ৩০।</p>
+<p>টীকা।</p>
+<p>কচ বুত্তপদে চঘ, চগ, এবং চথ ইত্যাদি ধমুগুলি এমত ভাবে বসাও যে প্রত্যেক ধন্ম ইহার পূর্ব্ববর্ত্তী বা পর- ৰ ক্রী ধন্ম অপেক্ষা সমান অংশ পরিমাণ অধিক বা কম হয়। এখানে গঘ ধন্থ খগ ধন্থুর সহিত সমান। চম ধনুর জ্যা মছ; চগ ধনুর জ্যা গজ; এবং চখ ধমুর জ্যা থঝা হইবে। গজ জ্যা ও মছ জ্যা এর অস্তর, ধঝ এবং গজএর অস্তরের সহিত সমান নতে। এখন থগ এবং গম ধন্মগুলি ক্ষুদ্র হওয়ায়, থগড এবং গমঠ কে সরল ত্রিভ্জ ধরিতে পারা যায়। খগট কোণ ও টগঘ কোণকেও সমকোণ ধরিতে পারা যায়। তাহা হইলে খগড কোণ টগজ কোণের সঙিত সমান হইবে; স্নতরাং থগড এবং টগজ ত্রিভুজদয় সজাতীয় (similar) হইবে। এবং খগ: খড:: টগ :: টজ অর্থাৎ</p>
+<p>খড = frac{ধগ × টজটগ সেই প্রকারে গণঠ এবং টমছ সজাতীয় ত্রিভুজ হওয়ায় গঠ : গণ (খগ) :: টছ : টগ অগাৎ-- nb = frac{pi n times b}{bn}</p>
+<p>হ্ব তরাং গঠ – খড = খগ × জ্রছ... .. ..(১)</p>
+<p>খড = গঠ - খগ × জচ</p>
+<p>দ্বিতীয় অধ্যায়।</p>
+<p>পুনন্চ টগজ এবং গঘঠ ত্রিভুজন্বয় সজাতীয়;</p>
+<p>স্থতরাং ঘঠ কিম্বা জছ=খগ×গজ..... (২) এখন (১) এ জছ এর উক্ত মূল্য বসাইলে আমরা পাই</p>
+<p>&lt;math display="block"&gt;eta 5 - 4 mathbf{E} = frac{4 eta^2 times eta mathbf{E}}{mathbf{E} eta^2} = left(frac{4 eta}{mathbf{E} eta}right)^2 times eta mathbf{E} এদিকে থগকে ২২৫ এবং টগকে ৩৪৩৮ ধরা হইয়াছে ; তাহা হইলে</p>
+<p>• frac{4eta^2}{2pi i^2} = left(frac{2}{2pi i^2}right)^2 হয় কিম্বা left(frac{2}{2pi}right)^2 হয় । অর্থাৎ =frac{2}{2pi i^2} - স্নতরাং থঝ = গজ + খড</p>
+<p>= 10+15- 30 15 ইহাই দ্বিতীয় অধ্যায়ের ১৬ শ্লোকের নিয়ম। তালিকাতে এই নিয়মান্থবায়ী প্রথম পাচটী জ্যা বাহির করা হইয়াছে। পরে কিছু সংশোধন করিয়া জ্যা বাহির করা হইয়াছে। বদি এই নিয়মে সমন্ত জ্যা বাহির করা যায় তবে শেষে গিয়া ৭০ কলার পার্থক্য হয়। 🙀 কে ক সমান ধরার জন্য এই পার্থক্য ঘটিয়া থাকে।--- ইংৱাজী মতে উক্ত নিয়মের উল্লেখ ও প্রমাণ করা যাইতেছে। কোন একটী কোণকে যদি এধরা যায়, তাহার দ্বিগুণ ২এ হইবে, তিন গুণ, ৩এ হইবে, এবং ‘ন’ গুণ নএ ইইবে; জ্যাকে ইংরাজী সাইন শন্দে অভিহিত কর। তাহা হইলে<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">2</a></sup><sup id="fnref:p62-2"><a class="footnote-ref" href="#fn:p62-2">3</a></sup></p>
+<p>জীসূর্য্যসিদ্ধান্ত।</p>
+<p>এক্ষণে যেহেতৃ-</p>
+<p>ि, – ि, = २ जॉम ( मॉरेन a+ त ( रागार्क )</p>
+<p>ডি, - ডি°=২ ভাস এ সাইন ২এ÷র</p>
+<p>ডি – ডি = ২ ভাস এ সাইন ৩এ ÷ র</p>
+<p>ইত্যাদি = ইত্যাদি। overline{u}_{-} overline{u}_{+}, = २ जान u नाहेन नu + 3 উক্ত সমীকরণ গুলির যোগফল। ডি, – ডিন+, = frac{2 sin i omega}{pi} ( সাইন এ+সাইন ২ প্র+ ··+সাইন ন এ ) অর্থাৎ সাইন (ন+১) এ= সাইন নএ+সাইন এ-frac{2 sin i}{3}(সাইন এ+ সাইন ২এ+</p>
+<p>+সহিন নএ) এখন দ্বিতীয় দিকে যে frac{sqrt{3}}{pi} আছে তাহাতে ‘এ’ র পরিমাণ যদি ৩°৪৫’ ধরা যায তাহা হইলে frac{2 sin 5 circ 8 e^{prime}}{circ 8 circ 5}এব পরিমাণ ইংরাজী তালিকা ২ইতে = ০০ ৪২৮২২ = frac{5}{2 circ 2 circ 6} পাওয়া যায়। ইহাকে frac{lambda}{226} এর সহিত সমান ধরিয়া লওয়া হইয়াছে। এবংfrac{lambda}{226} )সাইন ৩°৪৫; ; তাহা হইলে শ্লোকের বিধির প্রমাণ হইল। কোন বতে উহার ব্যাসাদ্ধ সমান একটা বৃত্তাংশ যদি কাটিয়া লওয়া যায়, এই বৃত্তাংশের কৌণিক পরিমাণ ৫৭ অংশ, ১৭ কলা, ৪৪ বিকলা হইকে। অর্থাৎ ৩৪৩৭ ৭৪৬ বিকলা হইবে। ইহাকে ৩৪৩৮ ধরিয়া ব্যাসাদ্ধ করত: বৃত্ত রচনা কর। এই বুর্ত্তে কোন ধনুর যে জ্যা হয়, তাহাকেই হিন্দু মতে জ্ঞা ধরা হটয়াছে। এই মত ইংরাজী মত হইতে পৃথক। ইংরাজীমতে ব্যাসাদ্ধিকে ১ ধরা হয়। স্নতরাং ইংরাজীমতে গণনা অপেক্ষা হিন্দুমতে গণন ভগ্নাংশ না থাকায়, অতি সহজে হয়। এবং এই ভাবই স্বাভাবিক, ও হিন্দুঋষিদিগের বুদ্ধি পরিচায়ক ৷--- ভুজাবশিষ্টের জ্ঞাকে কোটিজ্ঞা কহে। ০৪৩৮ হইতে এই কোটিজ্ঞা বাদ দিলে উৎক্রম জ্যা ( versine ) পাওয়া যায় ৷ নিমলিখিত তালিকায় হিন্দুমতের জ্যাপিও, আর ইংরাজী গণনাতে ত্রিজ্যাকে ব্যাসার্দ্ধ ধরিয়া কত জ্যাপিণ্ড হয়, এবং এই হুই এর তুলনা প্রদন্ত হইল :---</p>
+<p>দ্বিতীয় অধ্যায়।</p>
+<p>সিদ্ধান্তমতে জ্যাপিও</p>
+<p>ইংরাজী গণনা</p>
+<p>ধন্য</p>
+<p>উৎক্রম জা</p>
+<p>৩৪৩৮ ত্রিজ্যা অংশ</p>
+<p>কলা</p>
+<p>৩৪৩৮ ত্রিজ্যা</p>
+<p>৩৪৩৮ ত্রিজা</p>
+<p>२२৫</p>
+<p>228.26</p>
+<p>882</p>
+<p>885.96</p>
+<p>393</p>
+<p>590 92</p>
+<p>690</p>
+<p>649.45</p>
+<p>3306</p>
+<p>362</p>
+<p>2020</p>
+<p>30:0:00</p>
+<p>2650</p>
+<p>2050.62</p>
+<p>048</p>
+<p>2922</p>
+<p>2922:00</p>
+<p>2920</p>
+<p>2920.06</p>
+<p>693</p>
+<p>2020</p>
+<p>5025.02</p>
+<p>930</p>
+<p>2269</p>
+<p>2266.09</p>
+<p>600</p>
+<p>2009</p>
+<p>২৪৩১</p>
+<p>2803.03</p>
+<p>&#36;628.02</p>
+<p>2292</p>
+<p>2926</p>
+<p>308¢</p>
+<p>2929.66</p>
+<p>2649</p>
+<p>5464.CC</p>
+<p>3635</p>
+<p>2295</p>
+<p>2219.08</p>
+<p>2922</p>
+<p>0068</p>
+<p>0000.85</p>
+<p>2924</p>
+<p>0399</p>
+<p>0395.05</p>
+<p>२३२७</p>
+<p>0265</p>
+<p>0266.96</p>
+<p>২৩৩৩</p>
+<p>0020.46</p>
+<p>2685</p>
+<p>0025</p>
+<p>26.6600</p>
+<p>0092</p>
+<p>2939</p>
+<p>0865.96</p>
+<p>0802</p>
+<p>2223</p>
+<p>0803</p>
+<p>0800.F¢</p>
+<p>0230</p>
+<p>3:05</p>
+<p>0805.00</p>
+<p>9804 হিন্দুমতারুষায়ী নিমে করেকটী ত্রিকোণমিতির সমীকরণ প্রদত হইল। কোটিজা = √ विजा2 - जा2 উৎক্রমজ্যা = ত্রিজ্যা - কোটিজ্যা &lt;math display="block"&gt;evil circ circ^circ = frac{text{derives}}{2}; evil se^circ = frac{text{derives}}{sqrt{2}};</p>
+<p>ত্রীসূর্য্যসিদ্ধান্ত।</p>
+<p>জ্যা ১৮°= sqrt{frac{c ext{Gassl}^t - ext{Gassl}}{c}}; खा। ৩७°= √ द विङा। १ - √ द विङा। • का व= र बार्ग व+ उदक्रमा व</p>
+<p>= ২ 🗸 ত্রিজ্যা উৎক্রমজ্ঞা এ ब्राleft(8alpha + frac{alpha}{2}right) = sqrt{left[alpha otimes etaright]^2 + left[alpha otimes etaright]}, otimes eta = alpha operatorname{syl}(8^{alpha} - frac{alpha}{2}) = sqrt{frac{alpha}{alpha}} - alpha operatorname{syl} alpha</p>
+<p>এখানে ত্রিজ্যাকে ১ ধরিলে ইংরাজী শান্তের অঙ্কপাত পাওয়া যাগনে।</p>
+<p>২৮ শ্লোকের টীকা।—গ্রহগণের মধ্য ক্রান্তি আনমনের জন্ত জ্যাপিণ্ডের প্রথম ব্যবহার করা হইয়াছে। পাৰ্শ্বস্থ চিত্ৰ দেখ। গথ, নিরক্ষরুত্ত; গক রবিমার্গ; ক, হুহ্যস্থান; গ মেৰ রাশির প্রাথ- মিক বিন্দু। এখানে কগথ কোণ রবি পরম- कांचि (obliquity of the ecliptic); কখ, মধ্য ক্রাস্তি; ইহাই বাহির করিতে হইবে। চাপীয় ত্রিকোণমিতির অঙ্কপাতামুযায়ী ত্রিভুজ গকথ হইতে</p>
+<p>কথ জ্ঞা _____ গুক জ্যাপরমক্রান্তিজ্যা ব্রিজ্যা ( জ্ঞ্যা ৯০ অংশ ) জ্যা কথ=পরম ক্রান্তি জ্যা×গকজ্যা। fami</p>
+<p>= ১৩৯৭ × জ্ঞা গক।ত্রিজ্যা</p>
+<p>দ্বিতীয় অধ্যায়। ৩০ শ্লোকের টীকা।-- কথগদ বুত্তের ৪টী বুত্ত পদ ( quadrant )। প্রথম পদ কথ; দিতীয় পদ খগ; তৃতীয় পদ গম ; চতুর্থ পদ ঘক। এখানে কচ, কখজ, কগঠ, কঘট বুত্তাংশের ভুজ বলিলে কচ, গজ, গঠ, কট বঝাইবে আর এই ভুজগুলির অবশিষ্ঠ বলিলে খচ, খজ, ঘঠ আর ঘট বুৰাইবে। কথ এবং গঘ বৃত্ত পদকৈ বিষম বা অযুগ্ম বা ১ম এবং তৃতীয় রত পদ কহে। অপর ছইটাকে ২য় এবং ৪র্থ; ষ্গা বা সম বুত্ত পদ কহে। ৩১ শ্লোকের টীকা।--- ৩০° ১৫´ এর জ্যা কত নিরূপণ কর। ৩০ অংশের জ্যা—১৭১৯। ইহাকে গত জ্যা কহে; ৩০ অংশ ৪৫ কলার জ্যা—১৯১০। ইহাকে গম্য জ্যা কহে।</p>
+<p>ইহাদের বিয়োগফল=১৯১। ৩°৪৫´এ গদি ১৯১ হয় তবে ৩০°১৫´ এর ভাগাবশিষ্ঠে কত হইবে ? অর্থাৎ ১৫ এতে কত তটৰে ? ১৫ তে ২৫ × ১৯১ হটবে ; ধর ক হইল। টহা ১৭১৯ এ যোগ কর।২২৫ তাহা হইলে ৩০°১৫´ এর জ্যা=১৭১১+ক হইল। ৩০ শ্লোকের টীকা। ১৬co জ্যার ধন্থ কত নির্ণয় কর। জ্যাপিও দেখিলে ১৬০০, ১৫২০ এবং ১৭১৯ এর মধ্যে অবস্থিত। 5922-5050=222 ১৯৯এ যদি ২২৫ ধন্থ হয় তৰে (১৬০০ – ১৫২০) ৮০তে কত হইৰে ? ৮০তে ৮০×২২৫ হইবে কলা ধর ক ; হইল। এই क कला, ১৫২০র ধনুতে যোগ কর অর্থাৎ ২৬°১৫ + क, ১৬০০ জার ধন্ হইবে।</p>
+<p>রবেমন্দপরিধ্যংশা মনবঃ শীতগো রদাঃ।</p>
+<p>যুগ্মান্তে বিষমান্তে চ নথলিপ্তোনিতান্তয়োঃ ॥৩৪॥</p>
+<p>যুগ্মান্তে২র্থাদ্রয়ঃ থামী স্থরাঃ সূর্য্যা নবার্ণবাঃ।</p>
+<p>ওজে দ্বগো বস্থমমা রুদা রুদ্রা গজান্ধয়ঃ ॥৩৫॥</p>
+<p>‘শ্রীসূর্য্যসিদ্ধান্ত। কুজাদীনামতঃ শৈজ্যা যুগ্মান্তে২র্থায়িদস্রকা: । গুণায়িচন্দ্রাঃ ধনগাদ্বিরসাক্ষীণি গোষ্ঠায়ঃ ॥৩৬॥ ওজান্তে দ্বিত্রিযমলা দ্বিবিশ্বে যমপর্ব্বতাঃ। খর্ত্ত্বদন্র্রা বিয়দ্বেদাঃ শীন্ত্রকর্ম্মণি কীর্ত্তিতাঃ ॥৩৭॥ ওজযুগ্মান্তরগুণা ভুজজ্যা ত্রিজ্যযোদ্ধৃতা। যুগ্মব্বত্তে ধনর্ণং স্থাদোজাদূনাধিকে স্ফুটম্ ॥৩৮॥ তদগুণে ভুজকোটিজ্যে ভগণাংশবিভাজিতে। তদ্ভজজ্যাফলধনুর্মান্দং লিপ্তাদিকং ফলম্ ॥৩৯॥ ‘ শৈষ্যেং কোর্টিফলং কেন্দ্রে মকরাদৌ ধনং স্মৃতম। সংশোধ্যস্ত ত্রিজীবায়াং কর্কাদৌ কোটিজং ফলম ॥৪•॥ তদ্বাহুফলবগৈক্যাম,লং কর্ণশ্চলাভিধঃ। ত্রিজ্যাভ্যস্তং ভুজফলং চলকর্ণবিভাজিতং ॥৪১॥ লরস্য চাপং লিপ্তাদিফলং শৈঘ্যমিদং স্মৃত্যু। এতদাদ্যে কুজাদীনাং চতুর্থে চৈব কর্ম্মণি ॥৪২॥ মান্দ্যং কর্ম্মৈকমর্কেন্দ্বোর্ভ্ডেমিাদীনামথোচাতে। শৈষ্য্যং মান্দ্যং পুনর্ম্মান্দ্যং শৈষ্রঞ্চত্বর্য্যসুক্রমাৎ ॥৪৩॥ মধ্যে শীত্রফলস্থারিং মান্দ্যমর্দ্রফলন্তথা। মধ্যগ্রহে মন্দফলং সকলং শৈদ্র্যমেব চ ॥৪৪॥ অজাদিকেন্দ্রে সর্ব্বেষাং শৈঘ্রে মান্দ্যে চ কর্ম্মণি। ধনং গ্রহাণাং লিপ্তাদি তুলাদারণমেব চ ॥৪৫॥ অর্কবাহুফলাভ্যস্তা গ্রহভুক্তির্বিভাজিতা। ভচক্রকলিকাভিস্তু লিপ্তাঃ কার্য্যা গ্রহেহর্কবৎ ॥৪৬॥ স্বমন্দভুক্তিসংশুদ্ধা মধ্যভুক্তির্নিশাপতে:। দোর্জ্যান্তরাদিকং কৃত্বা ভুক্তারণধনং ভবেৎ ॥৪৭॥ গ্রহভুক্তে: ফলং কার্য্যং গ্রহবমান্দকর্মাণি। দোর্জান্তরগুণাভুক্তিত্তত্বনেত্রোকৃতা পুন: ॥৪৮॥</p>
+<p>দ্বিতীয় অধ্যায়।</p>
+<p>স্বমন্দপরিধিক্ষুণ্ণা ভগণাংশোদ্ধৃতা কলাঃ।</p>
+<p>কর্কাদো তু ধনং তত্র মকরাদারণং স্মৃতম্ ॥৪৯॥</p>
+<p>মন্দক্ষ্বটীকৃতাং ভুক্তিং প্রোজ্ব্য শীঘ্রোচ্চভুক্তিতঃ।</p>
+<p>তচ্ছেষ: বিবরেণাথ হন্তাৎ ত্রিজ্যান্ত্যকর্ণয়োঃ ॥৫০॥</p>
+<p>চলকর্ণস্থতং ভুক্তো কর্ণে ত্রিজ্যাধিকে ধনং।</p>
+<p>ঋণমূনে২ধিকে প্রোজ্ব্য শেষং বক্রগতির্ভবেৎ ॥৫১॥</p>
+<p>দুরস্থিতঃ স্বশীঘ্রোচ্চাৎ গ্রহঃ শিথিলরশ্মিভিঃ।</p>
+<p>সব্যেতরাকন্টতনুঃ ভবেদ্বক্রগতিস্তদা ॥৫২॥</p>
+<p>কৃতর্ত্ত চন্দ্রবে দেন্দ্রৈঃ শৃত্যত্র্যেকগু ণাষ্টিভিঃ।</p>
+<p>শবরুদ্রৈশ্চতুর্থেরু কেন্দ্রাংশৈভু স্থতাদয়ঃ ॥৫৩॥</p>
+<p>ভবন্তি বক্তিগস্তৈস্ত স্থৈ স্বৈশ্চক্রাদ্বিশোধিতৈঃ।</p>
+<p>অবশিষ্টাংশতুল্যৈঃ স্বৈঃ কেন্দ্রৈরুজ্ ঋন্তি বক্রতাং ॥৫৪॥</p>
+<p>মহত্বাচ্ছীত্রপরিধেঃ সপ্তমে ভৃগুভুন্থতোঁ।</p>
+<p>অষ্টমে জীবশশিজো নবমে তু শনৈশ্চরঃ ॥৫৫॥</p>
+<p>কুজার্কিগুরুপাতানাং গ্রহবচ্ছীদ্রজং ফলং।</p>
+<p>ৰামং তৃতীয়কং মান্দ্যং বুধ-ভাৰ্গবয়োঃ ফলং ॥৫৬॥</p>
+<p>স্বপাতোনাদগ্রহাজ্জীবা শীঘ্রাদৃভুগুজসোঁম্যয়োঃ।</p>
+<p>বিক্ষেপদ্বান্ত্যকর্ণাপ্তা বিক্ষেপস্ত্রিজ্যা বিধােঃ ॥৫৭॥</p>
+<p>বিক্ষেপাপক্রমৈকত্বে ক্রান্তির্বিক্ষেপসংযুতা।</p>
+<p>দিগ ভেদে বিযুতা স্পন্টা ভাস্করস্থ যথাগতা ৷৷৫৮৷৷</p>
+<p>বঙ্গারুবাদ। কক্ষারন্তের কত অংশ রৰিচন্দ্রের মন্দনীচোচ্চর্ত্তের পরিধিতে আছে ? যুগ্মপাদের অন্তে ( অর্থাৎ উচ্চ নীচ রেখাতে ) রবির মন্দ পরিধি ( নীচোচ্চরতের পরিধি ) ১৪ অংশ, চন্দ্রের ৩২ অংশ; বিষম শাদাস্তে ২০ কলা কম (অর্থাৎ র ১৩।৪০ চ ৩১।৪০) ॥ ৩৪ ॥</p>
+<p>মঙ্গলাদি গ্রহের মন্দ পরিধি।-- যুগ্যান্তে মঙ্গলের মন্দ পরিধি १৫ অংশ, বুধের ° অংশ, রুহন্পতির ৩৩ অংশ, শুক্রের ১২ অংশ, এবং শনির ৪৯ অংশ। আর বিষম খণ্ডে মঙ্গলের মন্দাগরিধি ৭২ অংশ, বুধের ২৮ অংশ, বুহস্পতির ৩২ অংশ, শুক্রের ১১ অংশ, এবং শনির ৪৮ জংশ ।৩৫॥</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত।</p>
+<p>মঙ্গলাদি গ্রহের শান্দ্র পরিধি।—এক্ষণে মঙ্গলাদি গ্রহের শীষ্রপরিধি নিরূপণ করিতেছেন। যুগ্মান্তে মঙ্গল গ্রহের শীঘ্রপরিধি ২০৫ অংশ, বুধের ১০০ অংশ, বুহস্পতির ৭০ অংশ, শুক্রের ২৬২ অংশ এবং শনির ৩৯ অংশ। অযুগ্ম খণ্ডে মঙ্গলের শীঘ্রপরিধি ২৩২ অংশ, বুধের ১৩২ অংশ, বৃহস্পতির ৭২ অংশ, শুক্রের ২৬০ অংশ,</p>
+<p>শনির 80 34: # 11 05-09 11</p>
+<p>কেন্দ্র জানা থাকিলে, নীচোচ্চরত্তের স্ফুট পরিধি কত। – কোন গ্রহের শুদ্ধপরিধি আনয়ন করিতে হইলে সেই গ্রহের পূর্ব্বোক্ত যুগা খণ্ডের ও অযুগা খণ্ডের মন্দ পরিধি দ্বয়ের অন্তর করিয়া সেই অন্তরফলকে অভীষ্ঠ কেন্দ্রের ভুজজ্ঞা দ্বারা গুণ করিবে এবং গুণফলকে ব্যাসাদ্ধ দ্বারা ভাগ করিতে হইবে। অনন্তর এই ভাগফলকে পূর্ব্বোক্ত যুগ্মথণ্ডের মন্দ পরিধি অযুগ্রথণ্ডের পরিধি হইতে নান হইলে তাহাতে যোগ করিবে এবং অধিক হটলে বিয়োগ করিবে। এই যোগ কিম্বা বিয়োগ ফলই সেই গ্রহের শুদ্ধপরিধি হইবে ॥৩৮॥</p>
+<p>মন্দ বা শান্দ্র কেন্দ্র দেওয়া আছে; মন্দ ও শীন্দ্র ভুজফল এবং মন্দ ও শীঘ্র কোটিফল নির্ণয় কর। — মান্দ্য ও শীঘকেন্দ্রের ভুজজ্যা ও কোটিজ্যাকে স্ব স্ব ক্ষুট পরিধি দারা পৃথক পৃথক গুণ করিয়া গুণফলকে ৩৬০ দিয়া ভাগ করিলে যে হুইটা ভাগ- ফল হইবে, তাহাই ভুজপরিধিফল, ও কোটিফল হইবে। অনস্তর দেখিতে হইবে যে, যে জ্যা ঐ ভুঙ্গফলের সমতুল্য, সেই জ্যার ধহুতে যত কলা আছে, তাহাই মন্দফল ॥৩৯॥</p>
+<p>মঙ্গলাদি গ্রহের শীঘ্রফল নির্ণয় কর। –পূর্ধপ্রক্রিয়ামতে শীঘ্রকেন্দ্র হইতে শীন্দ্রকোটিফল নির্ণয় করিলে যে অঙ্ক হইবে, তাহা ঐ কেন্দ্র যদি তিন রাশির নান হয়, কিম্বা ৯ রাশির অধিক হয়, তাহা হইলে ব্যাসার্দ্ধের সহিত ঐ কোটিফল যোগ করিবে, আর যদি কেন্দ্র ও রাশির অধিক কিম্বা ৯ রাশির ন্যান হয়, তাহা হইলে ঐ কোটি ফল ব্যাসান্ধ হইতে বিয়োগ করিবে। এই যোগ বা বিয়োগ ফলের বর্গ দ্বিতীয় ভুজফলের সহিত যোগ করিবে। এই যোগফলের বর্গমূলাঙ্কই শীঘ্রকর্ণ। অনস্তর দ্বিতীয় ভুজফলের অঙ্ককে (যাহা ৩৯ শোকে বলা হইয়াছে) ব্যাসার্দ্ধ দ্বারা গুণ করিয়া উপরোক্ত শীঘ্র কর্ণাঙ্ক দ্বার ভাগ করিতে হইবে ॥ ৪০--- ৪১॥ ঐ শীঘ্রকর্ণ দ্বারা ভাগ করিয়া যে ভাগফল লব্ধ হইবে, সেই জ্ঞা অন্মশারে ধন্মু স্থির করিলে ষাহা হইবে, তাহাই গ্রহদিগের কলাদি শৈষ্য ফল। মঙ্গলাদি প্রঞ্চ গ্রহের ক্ষুটসাধনকালে প্রথম সংস্কারে ও চতুর্থ সংস্কারে এই শীঘ্রফলের আবশ্রক হয়। ৪২।</p>
+<p>त्रवि, हल, अवर अर्गाण श्रहामित स्मेरे निर्मय । स्रा अर हात्वत अरुवात<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">4</a></sup></p>
+<p>দ্বিতীয় অধ্যায়।</p>
+<p>প্রথমতঃ গ্রহের মধ্যতে শীঘ্রফলের অর্দ্ধাংশ সংস্কার করিবে, সংস্কার করিয়া যে ফল লব্ধ হইবে, ভাহার সহিত মান্দ্যফলের অদ্ধাংশ সংস্কার করিবে অর্থাৎ যে মান্দ্যফল উল্লিখিত শীঘ্রফলার্দ্ধসংস্কৃত মধ্য দ্বারা নির্ণীত হইয়াছে, তাহাই সংস্কার করিতে হইবে। তৎপরে পুনরায় গ্ৰহের মধ্যতে মান্দ্যফলের সমস্ত ভাগ ( যাহা শীঘ্রফলার্দ্ধ ও মন্দফলার্দ্ধসংস্কৃত মধ্য দারা নির্ণীত হইয়াছে) সংস্কার করিবে। ইহার নাম মন্দ স্পষ্ট। অনন্তর ঐ মন্দ স্পষ্ট দ্বারা যে শীঘ্রফল নির্নীত হইবে, সেই শীঘ্রফলের সমস্ত ভাগই মন্দম্পষ্টে সংস্কার করিতে হইবে। এইক্লপে সংস্কার করিলেই গ্রহগণের স্ফুট নির্ণীত হইবে। ৪৪।</p>
+<p>সমস্ত গ্রহেরই শীঘ্রকন্দ্র বা মন্দকেন্দ্র মেষাদি ছয় রাশির অস্তর্ব্বর্ত্তী হইলে, তাহাদের কলাদি শীঘফলাত্ত বা মনদফলাস্ক ধন অর্থাৎ যোগ করিতে হইবে আর কেন্দ্র তুলাদি ছয় রাশির অন্তব্বৰ্ত্তী হইলৈ ঐ কলাদিফল সকল ঋণ অৰ্থাৎ হীন করিতে হইবে। ৪৫।</p>
+<p>ভুজান্তর সংস্কার। গ্রহের দৈনিক ক্ষুটগতির অঙ্কসংখ্যাকে রবির মন্দফলের কলাঙ্কম্বারা গুণ করিয়া গুণফলের অঙ্ককে রাশিচক্রের ২১৬০০ কলা দ্বারা ভাগ করিলে যে ভাগফল লব্ধ হইবে, তাহার কলাদির অঙ্কসংখ্যা যেরপে ররির মন্দফল যোগ বা ৰিয়োগ করা হইয়াছে, সেই ক্লপ গ্রহের মধ্যে যোগ বা বিয়োগ করিতে, হইবে। তাহা হইলেই লঙ্কার মধ্যরাত্রের ক্ষুট নির্ণীত হইবে। গ্রহস্থানে যে যোগ বিয়োগের উল্লেখ হ'ইল, উহা লক্ষার মধ্যরাত্র অহর্গণ দ্বারা গ্রহের যে মধ্য নির্নপিত হয় তাহাকেই জানিতে হইবে। ৪৬।</p>
+<p>চন্দ্রের দৈনিক গতির অঙ্ক হইতে চন্দ্রের মন্দোচ্চের দৈনিক গতির অঙ্ক বিয়োগ করিলে যে অঙ্ক অবশিষ্ঠ থাকিবে সেই অবশিষ্ঠ অঙ্গ দ্বারাই চন্দ্রের মন্দোচ্চ হইতে গতির পরিমাণ জানা যাইবে। এই অবশিষ্ঠ অঙ্গ দ্বারা পশ্চাৎ লিখিত নিষ্নমমতে চন্দ্রের মন্দফল নিরপণ করিয়া চন্দ্রের দৈনিক গতির অঙ্কের সহিত বিয়োগ বা যোগ করিলে চন্দ্রের যথার্থ গতি নিরাপিত হইবে। ৪৭। - রবি চন্দ্রের স্পষ্ট ,দৈনিক গতি এবং অন্তান্য গ্রহের মন্দক্ষুট গতি নির্ণয় কর। মন্দফলসংস্কারে যে প্রণালীমতে গ্রহের মন্দফল নির্ণয় হয়, সেই রপ প্রণালীতে গ্রহের দৈনিক গতি হইতে গ্রহের মন্দগতি ফল সাধন করিবে। (কেন্দ্রজ্ঞা সাধন কালে ৩১ স্লোকে যাহাকে গত ও গম্য জ্যাপিণ্ডের অন্তর বলা হইয়াছে তাহাকে দোর্জ্যান্তর অর্থাৎ ভুজজ্যান্তর কহে)। শেষ মন্দ সংস্কার হুলে দোর্জ্যান্তরকে দৈনিক ভুক্তি দ্বারা গুণ করিয়া ২২৫ দিয়া ভাগ করিবে। ৪৮। ভাগফল মান্দ্যন্দুট পরিধি দ্বারা গুণ করিয়া ৩৬০ দ্বারা ভাগ করিলে কলাদি ফল ২য়। ইহাকেই মন্দগতি ফল কহে। কর্কটাদি কেন্দ্রে ভুক্তিতেধন ও মকরাদি কেন্দ্রে ৰিয়োগ করিলৈ, রবি ও চন্দ্রের দৈনিক স্পষ্ট গণ্ডি এবং মঙ্গলাদি অন্তান্য গ্রহের মন্দ স্পষ্ট গতি সাধিত হইবে। ৪৯।</p>
+<p>ত্রীসূর্য্যসিদ্ধান্ত।</p>
+<p>অন্তান্ত গ্রহের স্পর্য্য দৈনিক গতি নির্ণয় কর। মন্দম্পষ্টগতি শীঘ ভুক্তি হইতে ৰিযোগ করিয়া ত্রিজ্যা ও দ্বিতীয় শীঘ্রকর্ণের অস্তর দ্বারা গুণ করিবে। ৫০</p>
+<p>গুণফলকে দ্বিতীয় শীঘ্ৰ কৰ্ণ দিয়া ভাগ করিলে লব্ধফল মন্দম্পষ্ঠ ভুক্তিতে, দ্বিতীয় শীষ্ত্রকর্ণ ত্রিজ্যার অধিক হইলে যোগ নতুবা বিয়োগ করিলে স্পষ্ঠগতি হইবে। বিয়োগফল ঋণ হইলে বক্ৰগতি। অৰ্থাৎ যদি ভাগলৰ ফল মন্দম্পষ্টগতি অপেক্ষা অধিক হয় অৰ্থাৎ ৰিয়োগ হইতে না পারে, তাহা হইলে ঐ ভাগলব্ধ ফল হইতে মন্দম্পষ্ট গতির অঙ্ক বিযোগ করিবে ; বিয়োগ করিয়া যাহা অবশিষ্ট থাকিবে, তাহাকেই গ্রহের বক্রগতি কহে। ( রঙ্গনাথ ত্রিজ্যা স্থানে বিতীয় শীঘ্রফল কোটিজ্যা গ্রহণ করিতে বলেন )। ৫১।</p>
+<p>গ্রহাদির বক্রগতির কারণ। যখন কোন গ্রহ স্বীয় শীড়োচ্চ হইতে দুরে অর্থাং তিন রাশি অপেক্ষা অধিক দুরে অবস্থিত থাকে, তথন তাহার রশ্মি শিধিল হঁওয়াতে উচ্চ দেৰতা বাম বা দক্ষিণ ভাগে তাহাকে আকর্ষণ করেন অর্থাৎ গ্রহ তাঁহার বাম দিকে থাকিলে দক্ষিণ দিকে এবং দক্ষিণ দিকে অবস্থিত হইলে তাহাকে বাম দিকে আকর্ষণ করেন ; এহ জনাই গ্রহের বক্রগতি হইয়া থাকে। ৫২।</p>
+<p>কথন বক্রগতি আরম্ভ হয় এবং কথন বক্র ত্যাগ হয়। শেষ শীঘ্ৰকন্দ্ৰ মঙ্গল ১৬৪, বুধ ১৪৪, বৃহস্পতি ১৩০, শুক্ৰ ১৬৩, ও শনি ১১৫ অংশ হইলে ৰক্ৰগতি আরম্ভ হয়। ৫৩।</p>
+<p>শেষ শীন্ধকেন্দ্র (চক্র হইতে উপরোক্ত অঙ্ক শোধন করিলে অর্থাৎ) মঙ্গল ১৯৬, বুধ ২১৬, বুহস্পতি ২০°, শুক্র ১৯৭, শনি ২৪৫ অংশ হইলে বক্রত্যাগ করে। ৫৪।</p>
+<p>শীষ পরিধির অধিক্য বশতঃ শুক্র ও মঙ্গল, শীষ্র কেন্দ্রের সপ্তম রাশিতেই ও বৃহস্পতি ও বৃধ, অষ্টমে এবং শনি, নবম রাশিতে বক্রত্যাগ করে। ৫৫।</p>
+<p>গ্রহের বিক্ষেপ নির্ণয়। মঙ্গল, শনি, ও রহস্পতির চুতুর্থ সংস্কারগত শীঘ ফল পু: ক্ব গ্রহে বেরপ সংস্কৃত হইয়াছে, সেইরপ ঐ ফল পুনরায় স্ব স্ব পাতগণে সংস্কার করিবে। বুধ ও শুক্রের কালে তৃতীয় মান্দ্যফল যে ভাবে স্কুন্ত হইয়াছে তদ্বিপরীত ভাবে উক্ত ফল তাহাদের পাতে সংস্কার করিবে। অর্থাৎ মান্দ্যফল গ্রহে যোগ করিতে হঠলে বিয়োগ করিবে, বিয়োগ করিতে হইলে যোগ করিবে। ৫৬। মঙ্গল বৃহম্পতি, ও শনির ক্ষুট হইতে এবং বুধ ও গুক্রের শীঘোচ্চ হইতে তাহাদিগের ষীর ষীয় পূর্ব্ব শোধিত পাত বিয়োগ করিলে যাহা অবশিষ্ট থাকিবে, তাহার ভূত্র- জ্ঞ্যাকে উক্ত গ্রহদিগের পরম বিক্ষেপের অঙ্ক দ্বারা ( যাহা প্রথমাধ্যায় ৭০ শ্লোকে কথিত হইরাছে ) গুণ করিয়া গুণফলকে চড়র্থ শীঘ্রকর্ণের আন্ধ ছারা ভাগ করিবে। বে ভাগফল লক হইবে, তাহাই মঙ্গল, বৃহস্পতি, শনি, বুধ ও শুক্রের স্পষ্ট বিক্ষেপ। কিন্তু চন্দ্রের ৰিক্ষেপ সাধন কালে চতুৰ্থ শীন্দ্ৰকৰ স্থলে ব্যাসাদ্ধ ৰারা ভাগ করিতে হয়। ভাগ করিয়া বে ফল লব্ধ হইৰে তাহাই চন্দ্ৰের বিক্ষেপ। ৫৭।</p>
+<p>দ্বিতীয় অধ্যায়।</p>
+<p>গ্রহের স্পষ্টক্রান্তি নির্ণয়। গ্রহের বিক্ষেপ ও ক্রান্তি এক দিক গত হইলে মধাক্রান্তিতে বিক্ষেপ যোগ করিলে এবং ভিন্ন দিক হুইলে বিয়োগ করিলে স্পষ্ট ক্রান্তি হইবে। রবির মধ্য ক্রান্তিই স্পষ্ট ক্রান্তি। (মেষাদি ছয় রাশি উত্তর দিক ও তুলাদি চয় রাশি দক্ষিণ দিক)। ৫৮।</p>
+<p>२३-- २० (माक।</p>
+<p>টাকা। গ্রহমধ্য হইতে সম্মুখবর্ত্তী মন্দোচ্চ বা শীঘ্রোচ্চ পর্য্যস্ত দূরত্বকে মন্দকেন্দ্র বা শীন্নকেন্দ্র কহে। মন্দকেন্দ্রকে ইংরাজী ভাষায় এ্যানোমেলি (anomaly) বলে, আর শীঘ্রকন্দ্রকে ইংরাজী ভাষায় ( commutation ± 180° ) কমিউটেশন কহে। স্থ্যসিদ্ধান্তমতে মন্দকেন্দ্রের বা শীন্তকেন্দ্রের পরিমাণ সদাসর্ব্বদাই গ্রহমধ্য হইতে সন্মুথ- বর্জী যাইয়া মন্দোচ্চ বা শীঘ্রোচ্চ স্থান পর্য্যস্ত গণনা করিতে হয়। কেবল বুধ ও শুক্রের শীন্ত্রকন্দ্র, শীদ্ধোচ্চ হইতে গ্রহমধ্য পর্য্যস্ত বিপর্য্যায় ভাবে ধরিতে হয় অর্থাৎ পশ্চাৎ দিক ∍টতে ধরিতে হয় কারণ উহাদের শীঘ্রোচ্চ স্থান গ্রহস্থান বলিয়া পরিগণিত হইয়া থাকে। যেহেতু কোন ধহুর প্রথম প্রাস্ত হইতে বামাবর্ত্তে যাইয়া দ্বিতীয় প্রাস্তের দুরত্বও যা, আর দ্বিতীয় প্রাস্ত হইতে দক্ষিণাবর্ত্তে যাইয়া প্রথম প্রান্তের দুরত্বও তাই, ইহাতে শেষ ফলের কোন ব্যতিক্রম হয় না; তেমনি গ্রহমধ্য হইতে উচ্চে যাওয়াও যা, আর উচ্চ হইতে বিপর্য্যায় ভাবে গ্রহমধ্যে যাওয়াও তাহাই। ইহাতে শেষ ফলের কোন ব্যতিক্রম হয়না। যেহেতু মন্দোচ্চ আর শীঘোচ্চ দেবতাম্বয় গ্রহমধ্যকে আকর্ষণ করে, সেজন্ত গ্রহমধ্যের ব্যতিক্রম ঘটে ; এই কারণ উহাদের শোধন আবশ্রক। গ্রহমধ্যকে শোধন করিলে গ্রহন্দুট হইয়া থাকে ; ইহা নীচোচ্চ বুত্তের সাহায্যে সাধিত হয়। নীচোচ্চ বুন্তের (epicycle) কেন্দ্রকে গ্রহমধ্য বলিয়া জানিবে। ইহা গ্রহকক্ষাতে সম্মথে বা পুর্ব্বাভিগামী হইয়া রাশিচক্রের পর্য্যায়ক্রমে ঘুরিতেছে। এবং গ্রহ নীচোচ্চ বৃত্তের পরিধিতে কেন্দ্রগতি সহকারে মন্দোচ্চ হইতে রাশিচক্রের বিপর্য্যয় ক্রমে যুরিতেছে। নীচোচ্চ রন্বের পরিধি, গ্রহ যে সময়ে আন্ধিত করে, গ্রহমধ্যও গ্রহকক্ষাকে সেই সময়ে পরিভ্রমণ করে। নীচোচ্চবৃত্তে শীম্বোচ্চ হইতে গ্রহ রাশিচক্রের পর্য্যায়ক্রমে যুরিতেছে। মন্দোচ্চ সংক্ষক দেবকর্ত্তক যে গ্রহমধ্যের গত্যস্তর এবং স্থানান্তর হয়, ইংরাজীতে তাহাকে effect of the ellipticity of their orbits কহে। আর শীঘ সংক্তক দেবকর্তুক যে গ্রহমধ্যের গত্যন্তর এবং স্থানান্তর হয়, তাহাকে ইংরাজীতে effect of the annual parallax বা স্থানীয়াস্তর কোণ বা বার্ষিক লম্বন কহে। গ্রীক জ্যোতিষশান্ত্রেও এইরূপ আছে। তবে আমাদের বিশেষত্ব এই যে উচ্চ নীচ হানে নীচোচ্চরন্তের পরিধি সর্ব্বাপেক্ষা অধিক। এই হুই স্থান অতিক্রম করিলেই পরিধি অপেক্ষান্নত কম হইয়া যায় ( কেবল গুরুও শনির পক্ষে শীজের নীচোচ্চবৃত্তের পরিধি</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। 650 সঙ্কচিত না হইয়া আরও বুদ্ধি প্রাপ্ত হয় )। বিষম পদের অন্তে নীচোচ্চবন্তের পরিধি সর্ব্বাপেক্ষা কম হয়। পরিধির এইরপ হ্রাস বুদ্ধি কেন্দ্রের ভুজজা অন্নযায়ী হইয়া থাকে।</p>
+<p>৩৯ শ্লোক পর্যাস্ত টীকা। মন্দ ফল কি প্রকারে বাহির করিতে হয়, তাহা পার্শ্বস্থ চিত্র ও নিমের ব্যাখ্যা দেখিলেই বুঝা যাইবে।--</p>
+<p>চিত্রে ক্ষুদ্রতর বুত, নীচোচ্চবত্ত । ৰাত্যইহ মতদনী গ্ৰহক- ক্ষাৰ্দ্ধ দেখাইতেচে। প,পথিৰী; ইহাকে কেন্দ্র করিয়া এই কক্ষাৰ্দ্ধবুত্ত অন্ধিত করা হইয়াছে। ম গ্রহ তীর চিহ্নাভিমুথে মধ্য গতিতে কক্ষাবৃত্তে ভ্রমণ করিতেছে। মন্দোচ্চ বা শীদ্রোচ্চ দেবতাদিগের আকর্ষণ যদি না থাকিত, এই গ্রহমধ্যই গ্রহ স্পষ্ঠ হাইত। ম. মলোচ্চ এবং না. নীচ বিন্দু (perihelion) হইতেছে। গ, গ্রহ। মন্দোচ্চের আকর্ষণ প্রহমধোর উপর করু, তাহা এইক্ষণ আলোচনা করা যাইতেছে। নীচোচ্চবৃত্তে তীর চিহ্নাভিমুখে অর্থাৎ রাশি চক্রের বিপর্য্যায়ক্রমে গ্রহ যুরিতেছে। গ্রহ নীচোচ্চত্র ৪পরিধি যে সময়ে আস্কিত কণে, গ্রহের মধ্যও কক্ষারন্তকে সেই সময়েই আছিত করে। উচ্চ ও নীচ বিন্দুতে গ্রহের মধ্য ও ম্পষ্ট মিলিত থাকে। চিত্র দেখিলেই বুঝা যাইবে। ম, উচ্চ স্থান আর নী নীচন্থান। এখানে গ্রহ স্পষ্ট গ ও ড হইতেছে। ইহারা সকলে এক সমস্থত্রপাতে অবস্থিত। চিত্রে ম মন্দোচ্চের স্থান দেখাইতেছে ( স্থ্যা এবং চন্দ্রের ভুমাচ্চ এবং অক্তান্ত গ্রন্থে হুর্য্যোচ্চ) এবং নী ভূমিনীচ ( বা রবিনীচ) স্থান দেখাইতৈছে। অন্ত কোন সময়ে গ্রন্থে মধ্য ৰা নীচোচ্চত্ত্বের কেন্দ্র ত এবং দ দ্বারা দর্শিত হইতেছে। চিত্রে যে চারিটী ক্ষুদ্র আ রত আঙ্কিত হইয়াছে তাহাই নীচোচ্চ রত বলিয়া জানিবে। চন্দ্রের নীচোচ্চ রুত্তকে ছিওণ করিলে এই একটা নীচোচ্চ রন্তের পরিমাণ প্রায় হইবে। অথবা মঙ্গল গ্রহের নীচোচ্চ বুর অপেক্ষা ঈষৎ ক্ষুদ্রতর হইবে। যখন গ্রহের মধাবিন্দু 'ম'তে স্থিত গ্রহের স্পষ্ট স্থান তখন 'গ'তে জানিবে; এই মধা যখন ত কিম্বা 'দ'তে কিম্বা 'নী'তে ক্রমশঃ অগ্রগামী হয়, গ্রহের স্পষ্ট স্থানও বিপরীতগামী হইয়া ক, ট বা ডতে আদে; এবং ঘক ধতুমত ধতুর সহিত সমান হয়; ওট ধয়ুমদ ধন্থর সমান হয়। এবং চড ধন্থ মনী ধন্থর সহিত সমান হইয়া থাকে। মনে হয় বৈ ম বিশ্ 'প'র চতুর্দ্দিকে এমত ভাবে ভ্রমণ করে যে ম গ, ত ক, দ ট এবং নী ড সকলেই প ম রেথার</p>
+<p>দ্বিতীয় অধ্যায়। সমান্তর হইয়া যায়। আর গ্রহ স্পষ্ট গ, ক, ট, ড বিন্দুগুলি দ্বারা দর্শিত হইয়া থাকে। যেন গ্রহ গকটড বুত্ত পরিধিতে ঘুরিতেছে; ইহার কেন্দ্র প হইতে ম বিন্দুর দিকে ম গ পরিমাণ দুরে স্থিত। এই দ্বিতীয় বৃত্ত ফুট্কী ফুট্কী রেথার দ্বারা দর্শিত হইয়াছে। ইহাকে প্রতিবৃত্ত কহে। ইহার উৎকেন্দ্রতা ( eccentricity ) নীচোচ্চ বৃত্তের ব্যাসাদ্ধ। এথানে লক্ষ্য করা উচিত যে প্রতিবৃত্তে গ্রহ মন্দোচ্চ হইতে পূর্ব্বাভিমুথে রাশিচক্রের পর্য্যায়ক্রমে কেন্দ্র গতিতে যুরিতেছে। শীষ্ণ্রোচ্চ হইতে ধরিলে গ্রহ প্রতিবৃত্তে রাশিদিগের বিপর্য্যায়ক্রমে গুরিয়া থাকে। পরে ইগার বিষয় বর্ণিত হইবে। এখানে একটা বিষয় বিশেষ ভাবে বলা যাইতেছে যে, সিদ্ধান্ত মতে গ্রহাদির গতি নীচোচ্চ ব্বত্তে বা প্রতিবৃত্তে হুইতেছে না। মন্দ শীঘ্র দেবতার আকর্ষণের পরিমাণ নির্ণয় করিবার ভন্তই এক্লপ উপায় উদ্ভাবিত হইয়াছে মাত্র। গ্রহের প্রক্তত ভ্রমণ ম ত দ নী কক্ষাতে হইতেছে। এবং পক, পট, রেখা যদি টানা যায় ঐ রেখাগুলি কক্ষাবৃত্তকে যে চ ও জ বিন্দুতে ছেদ করে, ঐ চ ও জ বিন্দুই গ্রহের স্পষ্ঠ স্থান যথাক্রমে জানিবে এবং উহার মধ্য স্থান তথন ত ও দ বিন্দুতে জানিবে। এই চত এবং জদ ধন্থর পরিমাণ অর্থাৎ মধ্যস্থান হইতে স্পষ্ট- স্থান কত ধন্থ পরিমাণ সরিয়া গিয়াছে তাহার নির্ণয় পরবর্ত্তী শোকের উদ্দেশু। ধন্মকেই মন্দকল কহে। গ্রহের মধ্য স্থল হইতে এই মন্দ ফল যথাযথ যোগ বা বিয়োগ করিলে স্ফুট বা স্পষ্ট স্থান পাওয়া যায়। গ্রহের মধ্য স্থান মনে কর ততে আসিয়াছে; উচ্চ হইতে ইহার অস্তর ম ত; গ্রহও এই পরিমাণ ধন্ম ঘক নীচোচ্চ বৃত্তে অঙ্কিত করিয়াছে। ত হইতে তথ এবং তথ লম্ব রেখা টান এবং ক হইতে কথ লম্ব রেখা যথা চিহ্নিত টান। তাহা হইলে তথকে ভুজজ্যা এবং তথকে কোটিজ্ঞা কহে। এবং নীচোচ্চ বৃত্তে এই ভুজজ্ঞা ও কোটিজ্ঞার অন্নযায়ী কথ ও থতকে যথাক্রমে ‘ভুজ্জফল’ এবং, ‘কোটিফল’ কহে। এখানে কক্ষাব্রভের পরিধি ও নীচোচ্চ ব্রভের পরিধির অন্থপাত আমরা জানি ; এবং যেহেতু ছই বৃত্তের কোন চুই সংগত (corresponding) অংশের অনুপাত এই পরিধি দ্বয়ের অনুপাতের সহিত সমান, এই কঁথ, ও থত র পরিমাণ নিম্নলিখিত প্রক্রিয়া দ্বারা পাওয়া যায়। যথা :--- ৩৬০ জালে যদি এত ক্টপরিধি হয়, তাহা হইলে ভুজ-জ্ঞাতে কত ভুজফল হইবে ? অথবা কোটি-জ্যাতে কত কোটিফল হইবে ? এই ত্রৈরাশিক প্রক্রিয়া দ্বারা কথ ভুজফল বা খত কোটিফল নিরূপিত হুইবে। মন্দফল নিরপণ করিবার সময় কোটি ফল ব্যবহৃত হয় না। এখন যেহেতু নীচোচ্চ বুত্তের পরিমাণ অতি সামান্তই হয়, সেজন্ত যদি আমরা কথ ভূজ্জ্জ্লকে চছ অর্থাৎ চত ধরুর জ্যার সহিত সমান ধরি, তাহা হইলে পার্থক্য এতই সামান্ত ২য় (ম, তাহাকে ত্যাগ করা যাইতে পারে। অতএৰ ভুজফল কখকে, স্পষ্ট ও মধ্য স্থানের অন্তর জ্যা ধরা হইয়াছে।</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। যখন গ্রহ দ স্থানে অগ্রসর হইয়াছে, তখনও উপরোক্ত ব্যাখ্যা পুন্ধারুপুন্ধরূপে প্রযুক্ত হইতে পারে। নীচোচ্চ রত্তে ওট ধন্ম গ্রহ দ্বারা অঙ্কিত হইয়াছে; টঠ এখানে ভুজফল; ইহাদন হইতে গণনা দ্বারা পাওয়া যায়। টঠ ভুজফল জঝর সমান ধরিয়া লওয়া হয়। জবা, মধ্য ও স্পষ্ট স্থান দ্বয়ের অন্তর হইতেছে । এক্ষণে দৃষ্টান্ত দ্বারা উপরোক্ত বিষয়গুলি আরও স্পষ্ট করিয়া বুঝান যাইতেছে। অভীষ্ঠ স্থান ওয়াশিংটনে ১৮৬০ খৃঃ অন্দ ১লা জারুয়ারীতে চন্দ্রের মন্দফল নিরপণ কর। উক্তৈনীতে অর্দ্ধরাত্রিতে চন্দ্রের মধ্যস্থান ( &gt; অধ্যার, ৫৩ শোকার্ম্বযায়ী)---</p>
+<p>ৱাশি অংশ কলা বিকলা</p>
+<p>&gt;&gt;-&gt; 05-20-28</p>
+<p>0- 0-09</p>
+<p>দেশাস্তর ফল ( ১, ৬০--৬১) যোগ কর--</p>
+<p>30- 2-82-26 উজ্জিনী অর্দ্ধ রাত্রিতে চন্দ্রের মন্দোচ্চ স্থান ( ১, ৫৩) দেশান্তর ফল যোগ কর</p>
+<p>२—৫०</p>
+<p>&gt;0- 2-86-36 অভীষ্ট সময়ে চন্দ্র মন্দোচ্চেব ভুজাংশ চন্দ্রে মধ্য স্থানের ভুজাংশ বিয়োগ কর ( ২, ২৯ ) চন্দ্রের মন্দ কেন্দ্র ষেহেতু গ্রহ হইতে অগ্রে অর্থাৎ সম্মুথে এই মন্দ কেন্দ্র পরিমিত হয়, সেই কারণ মন্দোচ্চের সম্বন্ধে এই মন্দ কেন্দ্রের স্থান চিত্রে ত বিন্দু দ্বারা দেখান হইয়াছে। ৩০ শ্লোকের বিধি অন্ধুযায়ী ভুজজ্যাম ত ধন্নু হটতে নির্ণীত হইবে; কারণ কেন্দ্র চতুর্থ বুত্তপদে স্থিত; আর কোটিজ্যা ত ফ ধন্ম হইতে নির্ণীত হইবে।</p>
+<p>রাশি অংশ কলা বিকলা</p>
+<p>30-30-80- 30</p>
+<p>কেন্দ্র হইতে</p>
+<p>তিনটী বৃত্ত পদ বিয়োগ কর</p>
+<p>অবশিষ্ট তফ ধন্ম</p>
+<p>=&gt;-&gt;8-30-30 অবশিষ্ট তফ ধমু ইহাকে ১ বুত্ত পদ হইতে বিয়োগ কর</p>
+<p>=0- 0- 0- 0</p>
+<p>3-33-30-86 অবশিষ্ট মত ধন্ম</p>
+<p>= 2266 উক্ত ধন্ম জ্যা ( ২, ৩১ – ৩২ )</p>
+<p>=2000 আর কোটি জ্যা এখন 'ত' তে নীচোচ্চ বৃত্তের ক্ষুট পরিধি নির্ণয় করিতে হইবে। ৩৪ শ্লোকামুষারী পরিধির সক্ষোচ 'ফ' তে ২০' হয়; এই কারণ ৩৮ শ্লোকের বিধি অন্নুযায়ী—</p>
+<p>দ্বিতীয় অধ্যায়। জ্যা মফ : ২০' : : জ্যা মত : কত সঙ্কোচ হইবে ? অর্থাৎ 0807 : २० : : २२७७ : &gt;० এখন ‘ম’ তে নীচোচ্চ বৃত্তের পরিধি ৩২° হইতেছে; ইহা হইতে ১৩ কলা বাদ দিলে আমরা ৩১° ৪৭' পাই। ইহাই ত তে নীচোচ্চ রন্তের ক্ষুট পরিধি। ৩৯ শ্লোক অন্যুয়ায়ী ত্রৈরাশিক করিলে আমরা নিমলিথিত অঙ্কপাত পাই। কক্ষা পরিধি : নীচোচ্চ বৃত্ত পরিধি : : তধ : কথ অর্থাৎ ৩৬০° : ৩১° ৪৭' : : २२७७ : २०० এই ২০০ কলা ভুজফল হইতেছে। যেহেতু ইহাকে চছ র সহিত সমান ধরিয়া লওয়া হইয়াছে এবং যেহেতু এই ২০০ কলা ২২৫ কলার অপেক্ষা ন্যন, ইহার ধন্থরও মূল্য ঐ ২০০ কলা; স্হতরাং অভীষ্ট সময়ে এই ২০০ কলা অথবা ৩° ২০' মন্দফল জানিবে : আর চিত্র হইতে এই মন্দফল যে ঋণাত্মক হইতেছে, তাহা অনায়াসেই বুঝা যাইতেছে। আর ৪৫ শ্লোকেও, যেহেতু কেন্দ্ৰ তুলাদি রাশিতে স্থিত, এই মন্দফলকে বাদ দিবার বিধি আছে।</p>
+<p>ৱাশি অংশ কলা</p>
+<p>&gt;&gt;-20-02 চন্দ্রে মধ্যস্থান-</p>
+<p>0-20 মন্দফল বিয়োগ কর-</p>
+<p>50-19-00 চন্দ্রে স্পষ্ট স্থান----</p>
+<p>দ্বিতীয় দৃষ্টান্ত ৷—</p>
+<p>উক্ত অভীষ্ট সময়ে স্বর্য্যের স্পষ্ট স্থান নির্ণয় কর।</p>
+<p>গণনার ফল সংক্ষেপে নিম্নে প্রদন্ত হইল। যথা---</p>
+<p>ৱাশি অংশ কলা বিকলা</p>
+<p>6-29-85- 9</p>
+<p>উজ্জায়নীতে আর্দ্ধরাত্রিক স্থর্য্যের মধ্য ( &gt;, ৫৩ )---</p>
+<p>দেশান্তর ফল যোগ কর—</p>
+<p>06-06-46-2<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">5</a></sup></p>
+<p>ত্রীসূর্য্যসিদ্ধান্ত।</p>
+<p>এই গণনাতে আমরা বিকলাংশ ছাড়িয়া দিয়াছি। স্বন্ধ গণনাতে ইহার আবশ্যক হয়।</p>
+<p>স্থা চন্দ্রের স্পষ্ট স্থান নির্ণয় করিতে হইলে এই মন্দ ফলই কেবল ( ৪০ শ্লোকাম্লযায়ী ) বাহির করিতে হয়। অন্যান্য গ্রহের সম্বন্ধে মন্দফল বাহির করিলে উহা স্থর্য্য কেন্দ্রীয় হইবে; পরে উহাকে ভূকেস্ত্রীয় করিতে হয়। সেই কারণ আরও অধিক গণনার আবশাক। তাহাই এক্ষণে বিবৃত হইতেছে।</p>
+<p>৪০, ৪১, ৪২ শ্লোকের টীকা--এই তিন শ্লোকোক প্রক্রিয়া পূর্ব্বোক্ত প্রক্রিয়ার সহিত প্রধানতঃ সমান ; তবে প্রভেদ এই যে, পুর্ব্বে ভুজফলকে মন্দফলজ্যার সহিত কল্পনা করিয়া লওয়া হইয়াছে ; এখানে উহা প্রকৃত গণনার দ্বারা যাহা হয়, তাহাই গ্রহণ করা হইয়াছে। পার্শ্বন্ত চিত্রে উহা স্পষ্ট করিয়া দেখান হইয়াছে।</p>
+<p>বহুত্র</p>
+<p>বুৰু, কক্ষাবুত্ত; কুদ্রবৃত্ত- গুলী নীচোচ্চ রত্ত। কক্ষাবুত্তে গ্রহমধ্য রাশিদিগের পর্য্যায়- ক্রমে, পুর্ব্বাভিগামী (তীর চিহ্নাভিমুখী) চ হইয়া ভ্রমণ করি- তেছে। গ্রহগুলি নীচোচ্চ</p>
+<p>বুত্রে শীঘ্রোচ্চ হইতে রাশির পর্য্যায়ক্রমে তীর চিহ্নাভিমুথে কেন্দ্র গতিতে ভ্রমণ করিতেছে। কিন্তু ষেহেতু প্রত্যেক স্থলেই শীদ্রোচ্চ, গ্রহ অপেক্ষা পূর্ব্বদিকে অপেক্ষাক্বত ব্দ্রতবেগে যাইতেছে, এমন কি গ্রহকে অতিক্রম করিয়া যাইতেচে, তথন যদি আমরা শীঘ্রোচ্চকে কল্পনা দ্বারা এক স্থানে (শীর বিন্দতে) স্থির আছে মনে করি, তাহা হইলে শী র সম্বন্ধে গ্রহের বেগ বিপরীত দিকে প্রতীত হইবে অর্থাৎ ও হইতে আরম্ভ করিয়া দ, ত দিয়া ‘শী’র দিকে আসিতেছে এইরপ প্রতীত হইবে। আর গতির পরিমাণ ছইটী পদার্থের পত্রস্বর হইবে। শীঘ্রোচ্চেন দিকে এই গতির পরিমাণ পুর্ব্বের ন্যায় নীচোচ্চ বৃত্তের দ্বারা জানা যায়। উপরোক্ত চিত্র নীচোচ্চ বন্তের পরিমাণ বুধ গ্রহের গাহা হয় তাহাই দেখাইতেছে অথবা মঙ্গলের অর্দ্ধ পরিমাণ অপেক্ষা ঈষৎ বেশী দেখাইতেছে। মন্দোচ্চের নীচোচ্চরত্তে গ্রহের গতি যে দিকে ছিল, শীছোচ্চের নীচোচ্চরন্তে গ্রহের গতি বিপরীতদিকে হইরা থাকে। শীঘ্রোচ্চ বিন্দুতে কক্ষারুত্তে গ্রহের বান্তবিক গতি পূর্ব্বদিকে জানিবে। শীঘ্রোচ্চের সবন্ধে গ্রহের গতি, মন্দোচ্চের বেলায় বে প্রকার, এখানেও সেই প্রকার; অর্থাৎ শীড্রোচ্চতে গ্রহের আপেক্ষিক গতি ৰিপরীত দিকে হইরা থাকে, এই কারণে পূর্ব্ব দিকের গতি ঐ শীঘ্র বিন্দুতে আরও বুদ্ধিপ্রাপ্ত হইরা থাকে।</p>
+<p>দ্বিতীয় অধ্যায়।</p>
+<p>শীন্ন হইতে পুনরায় ঐ শীন্দ্রে আসিতে গ্রহমধ্যের যে সমন্ন লাগে, নীচোচ্চবুত্তে গ্রহের খরিতে ততই সময় লাগে; অর্থাৎ গ্রহের রবিযুতি কালের সহিত সমান। এই সিদ্ধান্তে প্রত্যেক গ্রহের রবিযুতি কাল নিম্নে লিখিত হইল; বুধ, ১১৫ দিন, ২১ ঘণ্টা ৪২ মিনিট; শুক্র, ৫.৩ দিন, ২১ ঘণ্টা ৩৭ মিনট; মঙ্গল, ৭৭৯ দিন, ২২ ঘণ্টা ১১ মিমিট; বৃহস্পতি, oar (तन, २) घण्डो, २० भिनिष्ठे ; भनि ०१४ तिन, २ घण्डो, 8 भिनिष्ठे ।</p>
+<p>কক্ষাবন্তে গ্রহের মধ্যস্থান হইতে সম্মুখবর্ত্তী শীঘ্রস্থানের অন্তর যত, নীচোচ্চ ব্রতের গ্রহের উচ্চস্থান হইতে বর্ত্তমান স্থানের অন্তরও ঠিক তত। পুর্বের চিত্র দেখ।--</p>
+<p>গ্রহের মধ্যস্থান ধর ত বিন্দুতে অবস্থিত; শীঘ্রোচ্চ শী বিন্দুতে অবস্থিত। নীচোচ্চবৃত্তে গ্রহের স্থান ক বিন্দু দ্বারা দেখান হইয়াছে। ত, শী হইতে যতদুর ক, ঘ হইতে ততদুর জানিবে। নীচোচ্চবুত্তের যে অংশ গ্রহ দ্বারা অঙ্কিত হইয়াছে তাহা ঘরক রেথা দ্বারা দেথান হইয়াছে। দ বিন্দুতে এই রেখা ওভট দ্বারা এবং ও বিন্দুতে চবন রেখা দ্বারা দেখান হইয়াছে। এখন প ক রেখা টান; ইহা কক্ষাবৃত্তকে চ বিন্দুতে কাটিবে। স্থতরাং চ গ্রহের স্পষ্ট ন্থান; এবং চত গ্রহের শীঘ্রফল অর্থাৎ শীঘ্র ‘শী’র আকর্ষণের শ্বারা গ্রহত হইতে চতে আসিয়াছে। ভুজজ্ঞা, কোটিজ্ঞা, নীচোচ্চবৃত্তের ক্ষুট পরিধি, এবং ভুজফল আর কোটিফল পুর্ববৎ বাহির করিবে। ব্যাসার্দ্ধের সহিত কোটিফল যোগ কর। তাহা হইলে পথ পাওয়া যাইবে। ইহার বর্গের সহিত ভুজফলের বর্গ যোগ কর। এই সমষ্টির বর্গমূলই পক। ইহাকে শীঘ্রকর্ণ ৰা চলকৰ্ণ বলে। কেন না ইহার পরিমাণ সদাই পরিবর্ত্তিত হইয়া থাকে। হুটী সজাতীয় (similar) ত্রিভুজ পকথ আর পচছ হইতে পক : কধ : : পচ : চছ অমুপাত ( proportion ) আমরা পাই। অর্থাৎ চছ কত তাহা জানিতে পারি। ভুজফলকে ব্যাসাদ্ধ দিয়া গুণ কলিয়া গুণফলকে চলকর্ণ দ্বারা তাগ কর। যখন গ্রহের মধ্যস্থান ফণ্ড বুত্তপদে স্থিত হয়, যেমন 'দ' তে দেখান হইয়াছে, কোটিফল তখন ব্যাসাদ্ধ হইতে ৰিয়োগ করিতে হয়। এই বিয়োগফল ছেইতেই চলকর্ণ পট নিরূপিত হয়। এখন হটী সজাতীয় ত্রিভূজ পটঠ আর পজৰ এর অনুপাত হইতে জঝ পাওয়া যায়। এইরপে চছ বা জৰ হইতে শীঘ্ৰফল চত বা জন নিরপিত হয়। চিত্রে স্পষ্টই দেখা ষাইতেছে যে, যখন কেন্দ্রন্থান এক বৃত্তপদের কম ( পুর্ব্বাভিমুখে কি পশ্চিমাভিমুথে) যথা ত, তথন পথ ব্যাসাদ্ধ অপেক্ষা অধিক ; এবং যথন কেন্দ্ৰস্থান এক র্ত্তপদের অধিক অংশে স্থিত, যথা 'দ'তে তথন পঠ, ব্যাসার্দ্ধ অপেক্ষা ন্যন ; স্থতরাং এক স্থলে ব্যাসার্দ্ধের সহিত কোটিফল যোগ আর এক ক্ষেত্রে ব্যাদার্দ্ধ হইতে কোটিফল বিয়োগ করিতে হয়। ৪০ শ্লোকের এই অর্থ। দৃষ্টান্ত:--&gt;লা জান্মুয়ারী ১৮৬০ খৃঃ অব্বে ওয়াসিংটন নগরে বুধের শীভ্রফল বাহির</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। যেহেতু সিদ্ধান্তমতে লঘুগ্রহ দ্বরের সম্বন্ধে, গ্রহের মধ্যগতি ও স্থান হুর্য্যের মধ্যগতি ও হ্থানের স্হিত যথাক্রমে সমান ধরিয়া লওয়া হয় এবং শীভোচ্চের ডগণকে গ্রহের ভগণের সহিত সমান ধরা যায়, সেইজন্স ইষ্ট সময়ে প্রহের মধ্য, স্থর্য্যের মধ্য হইতেছে ; ৩৯ শোকের টীকাতে আমার এই রবিমধ্য ৮।১৮।১৩।১৩ পাইয়াছি। এখন শীঘ্রোচ্চের মধ্য প্রথম অধ্যায় ৫০ লোকের টীকাতে দেওয়া আছে। ইহাতে দেশাস্তর ফল ( &gt;, ৬০ – ৬&gt; ) যোগ করিলে</p>
+<p>ৱাশি অংশ কলা বিকলা ইষ্ট স্থানে শীঘ্ৰোচ্চেব মধ্য হইবে, যথা।— বুধ শীঘ্র ( উজ্জয়িণী অর্দ্ধরাত্রিতে )</p>
+<p>8- 30-30- 5</p>
+<p>দেশান্তর ফল যোগ কর</p>
+<p>3-88-38 অভীষ্ট সময়ে শীঘ্ৰের ভুজাংশ</p>
+<p>8-26-69-22 বুধ মধ্যের ভুজাংশ</p>
+<p>5-16-10-10 শীঘ্র কেন্দ্র</p>
+<p>9-12-88- 2 অতএব শীদ্রের সম্বন্ধে বুধের মধ্য চিত্রে দ বিন্দুর কাছাকাছি যায়। এখানে ওদ ভুজ ৫৮°৪৪' এবং দফ কোটি ৩১° ১৬'। ভুজজ্যা ২৯৩৮' এবং কোটিজ্যা ১৭৮৪' যথাক্রমে হইবে। ‘দ’ এর ক্ষুট পরিধি এক্ষণে বাহির করিতে হইবে।</p>
+<p>0807:40::2207:4080 অন্থপাত হইতে আমরা ৫&gt;' ন্যন কলা পাই। অতএব ক্ষুট পরিধি ১৩২°৯' পরে নিম্নলিখিত চুটী অন্থপাত হইতে</p>
+<p>040°: 202°2': : 220F: 20°F</p>
+<p>040° : 202° 2' : : 2958 : 466 আমরা টঠ আর ঠদ পাই। টঠ ১০৭৮ কলার সমান আর ঠদ ৬৫৫ কলার সমান। যেহেতু শীঘ্র কর্কাদিতে স্থিত অর্থাৎ ৩ রাশির উদ্ধে এবং ৯ রাশির ন্যুনে স্থিত, সেইজন্স ঠ দকে ব্যাসার্দ্ধ ৩৪৩৮ হইতে বিয়োগ করিতে হইবে। বিযোগফল পঠ = ২ ৭৮৩'। পঠ বর্গের সহিত=</p>
+<p>9, 960, 012 টঠ বর্গ যোগ কর</p>
+<p>&gt;, &gt;७२,०৮৪</p>
+<p>(যাগফল</p>
+<p>5, 209, 390 ইহার ৰগমুল</p>
+<p>2 22 8' স্থতরাং চলকর্ণ পট</p>
+<p>2 228 পটঠ ও পঞ্চঝ সন্ধাৰ্তীয় ত্ৰিভুন্ধ হইতে</p>
+<p>পট : টঠ : : পজ : জৰ व्यथवां २२४४ : २०१४ : : ७८०४ : २२८२ অতএব শীন্ত্ৰহলজ্ঞা = ১২৪২'</p>
+<p>দ্বিতীয় অধ্যায়। উহার ধন্থ ৩০ শোকাল্পবারী ২১°১২'=শীত্রফল। চিত্র হইতে বুৰা বাইতেছে ( অর্থাৎ পশ্চান্গামী ৰলিয়া ) যে, ইহা ৰিয়োগ করিতে হইবে । পরবর্দ্ধী তালিকাতে পঞ্চ গ্রহের শীষ্ণফল দেওরা হইরাছে। যথা।--- গ্রহন্দুট বাহির করিতে হইলে এই প্রথম সংস্থার করিতে হয়। পরে আরও তিনটী সংস্থার করিতে হইবে ।</p>
+<p>8218' |+02° 5'</p>
+<p>,6 ,92+ ,4908</p>
+<p>2998' + 5°60'</p>
+<p>0328' + 0°80'</p>
+<p>भौचयन</p>
+<p>84e2</p>
+<p>5लकर्ष</p>
+<p>किंडिकन</p>
+<p>600</p>
+<p>&#36;208</p>
+<p>226</p>
+<p>664</p>
+<p>2226</p>
+<p>ALOS</p>
+<p>2202'</p>
+<p>estes</p>
+<p>2002</p>
+<p>260020</p>
+<p>502° a'</p>
+<p>202° 5'</p>
+<p>90°26'</p>
+<p>, so° eo</p>
+<p>স্ফটপরিধি</p>
+<p>ल्यंघ मरकात-लंक क्ल</p>
+<p>ADEX</p>
+<p>0400</p>
+<p>9630</p>
+<p>्यक्षा</p>
+<p>0845</p>
+<p>428</p>
+<p>210182128</p>
+<p>2124128 05 0514514 851219515</p>
+<p>210106108</p>
+<p>०८।८।५२।८</p>
+<p>218814216</p>
+<p>मेवरकत</p>
+<p>COCOCIACIA 6010018210</p>
+<p>8126129122 ociociacia</p>
+<p>LBIEBIC 210C OCIOCIACIA oclociacia</p>
+<p>012010510</p>
+<p>30mbs</p>
+<p>भवन्त</p>
+<p>প্রিসূর্য্যসিদান্ত।</p>
+<p>৪৩, 88, 8৫ টোকের টীকা। মলফল বা শীত্মফলের প্ররোগ কি প্রকারে করিতে হর তাহা ৪৫ শ্লোকে উন্নিথিত হইরাছে। মন্দ কেন্দ্র বা শীন্দ্র কেন্দ্র বখন ৬ রাশির অর্থাৎ ১৮০ অংশের ন্যন হয় তথন মন্দফল বা শীষ্রফল বোগ করিতে হয় ; এবং যখন ৬ রাশির অধিক হয়, তথন মন্দফল বা শীভ্রফল বিয়োগ করিতে হয়। গ্রহ হইতে সম্মুখবর্ত্তী অৰ্থাৎ পূৰ্ব্বাভিগামী হইয়া মন্দোচ্চ বা শিশ্ৰোচ্চ পৰ্য্যস্ত দুৰত্বকে মন্দকেন্দ্ৰ বা শীন্থকেন্দ্ৰ কহে। এই প্রয়োগের কারণ চিত্র দেখিলেই এবং দ্বিতীয় অধ্যায়ের ১৫—লোকের টীকা দেখিলেই অনায়াসে বুঝিতে পারা যাইবে। এখানে স্মরণ রাখা চাই যে, নীচোচ্চবুত্তের কেন্দ্রকে উচ্চ সম্বন্ধীয় গ্রহমধ্য বলা হইয়াছে; আরও কেন্দ্র শব্দের অর্থ হুর্য্য সিদ্ধান্তে নীচোচ্চ বৃত্তের কেন্দ্রকেই ধরা হয়। তবে টীকাকার অগু বুন্তের কেন্দ্রকেও কেন্দ্র শব্দে ব্যবহার করিয়াছেন। যেহেতু স্থর্য্য ও চন্দ্রের গতির বৈষম্য কেবল একমাত্র মন্দোচ্চ দেবতার দ্বারা সংঘটিত হয়, সেই কারণ উঁহাদিগের মন্দফল একবারের গণনাতেই বাহির হইয়া যায় ; আর গণনার প্রক্রিয়াও সহজ। কিন্তু অন্ত গ্রহের গতির বৈষম্য এক সময়েই ছই দেবতা মলোচ্চ এবং শীদ্রোচ্চ কর্ত্তুক উৎপাদিত হইয়া থাকে, সেই কারণ ইহার গণনা জটিল; শীদ্রফল এবং মন্দফল একের পর একটা প্রয়োগ করিলেই যে কার্য্যসিদ্ধি হইবে এমত নহে; শীঘ্রোচ্চ দেবতার কার্য্য শেষ হুইলে যদি মন্দোচ্চ দেবতার কার্য্য আরম্ভ হুইত এবং তখন যদি শীঘ্রোচ্চ দেবতার কার্য্য না থাকিত তাহা হইলে উক্ত প্রক্রিয়ার প্রয়োগ চলিতে পারিত। এখানে শীঘ্রাচ্চ দেবতার কার্য্যকালীন মন্দোচ্চের কার্য্য চলিতেছে এবং মন্দোচ্চ দেবতার কার্যাকালীন শীঘ্রোচ্চের কার্য্য হইতেছে। এই জন্ত গণনা জটিল হইয় পড়িতেছে। এই কারণ বশত: ৪৩ ও ৪৪ লোকের নিয়ম। অর্থাৎ :-প্রথমে গ্রহের মধ্যস্থান হইতে শীদ্ধফল বাহির কর। এই শীদ্ধফলের অর্দ্ধেক® মধ্য স্থানে প্রযোগ কর। এই নৃতন স্থান হইতে মন্দফল বাহির কর। ইহার অর্দ্ধেক ইতি পূর্ব্বের নৃতন ছানে প্রয়োগ কর। এই পুনল্চ নুতন ছান ছইতে মন্দফল বাহির কর এবং ইহার সমন্ত মলফল সর্ব প্রথমের গ্রহ মধ্যে প্ররোগ কর। এই লোখিত হান বা মলন্ট हहेर्ड भौडकन बहित कता। धवर धेरे भौडकन ममन्द्र हि बार्तांग कता। छाहा बहेरन क्रार ম্পষ্ট স্থান না গ্ৰহন্দুট পাওঁয়া যাইবে ৷ উৱিৰিত প্ৰক্ৰিয়া, অবলখন করিয়া পাৰু প্রেয়ের পাই পানা বাহিল জনা বা লিখিত তালিকার সমস্ত লবকল প্রদন্ত হইল। প্রথম প্রক্রিয়া লয়কল পুর্বে দেন উচার শীম ফলের অর্দ্ধেক গ্রহমধ্যে প্রবেগ কর; খিতীয় প্রক্রিয়ার মন্দ্রফা নিয়ে প্রাণ হটল।</p>
+<p>গ্রহন্দুট বাহির করিবার কালিন দ্বিতীয় প্রক্রিয়া লক্ষক প্রদন্ত হইল।</p>
+<p>দ্বিতীয় অধ্যায়। শীস্বাৰ্দ্ধ</p>
+<p>মন্দোচ্চের ভুজাংশ</p>
+<p>ক্ষুট</p>
+<p>সংস্কৃত</p>
+<p>ভূঞ্বজ্যা</p>
+<p>মন্দ ফল গ্ৰহ</p>
+<p>পরিধি সংস্কৃত</p>
+<p>কেন্দ্র ভূজাংশ রাশি অংশ কলা। রাশি অংশ কলা বিকলা রাশি অংশ কলা । কলা । অংশকলা -9-09 9-30-23-00</p>
+<p>&gt;&gt;-2-e&gt; &gt;eub' 22.e' - 2'9' বুধ শ্রুক 6-20-21 8-20- 2-80</p>
+<p>30-0-2 2899 92 28 -301 2 মকল</p>
+<p>-28-20 0820 বৃহস্পতি</p>
+<p>020 + 616</p>
+<p>-69 6-22-25-29 শনি<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">6</a></sup><sup id="fnref:p82-2"><a class="footnote-ref" href="#fn:p82-2">7</a></sup><sup id="fnref:p82-3"><a class="footnote-ref" href="#fn:p82-3">8</a></sup><sup id="fnref:p82-4"><a class="footnote-ref" href="#fn:p82-4">9</a></sup><sup id="fnref:p82-5"><a class="footnote-ref" href="#fn:p82-5">10</a></sup><sup id="fnref:p82-6"><a class="footnote-ref" href="#fn:p82-6">11</a></sup><sup id="fnref:p82-7"><a class="footnote-ref" href="#fn:p82-7">12</a></sup><sup id="fnref:p82-8"><a class="footnote-ref" href="#fn:p82-8">13</a></sup><sup id="fnref:p82-9"><a class="footnote-ref" href="#fn:p82-9">14</a></sup><sup id="fnref:p82-10"><a class="footnote-ref" href="#fn:p82-10">15</a></sup></p>
+<p>শ্ৰীসূৰ্য্যসিদ্ধান্ত।</p>
+<p>व्राभि खरभकला</p>
+<p>28 GE</p>
+<p>8 33</p>
+<p>9 28 C&gt;</p>
+<p>গ্রহ কট</p>
+<p>02/02- 6500</p>
+<p>6069 + 26162</p>
+<p>+00|88</p>
+<p>P618 + 6360</p>
+<p>मीचयन्त</p>
+<p>310 + 9462</p>
+<p>8400</p>
+<p>চলকৰ্ণ</p>
+<p>Calibar</p>
+<p>,୭୯୭</p>
+<p>4666</p>
+<p>222</p>
+<p>528</p>
+<p>Sex ? চতুর্থ সংস্কার-লব্ধ ফল।</p>
+<p>200 Per</p>
+<p>2002</p>
+<p>260</p>
+<p>4655</p>
+<p>2222</p>
+<p>801/</p>
+<p>क हेनडिभि</p>
+<p>200 120</p>
+<p>A 1,205 ,0000</p>
+<p>20210</p>
+<p>60 20</p>
+<p>90 129</p>
+<p>2062</p>
+<p>0805</p>
+<p>ବ୍ୟତ</p>
+<p>2382</p>
+<p>وعطا</p>
+<p>व्राणि जरमंकला व्राणि जरभकला</p>
+<p>98 O</p>
+<p>899</p>
+<p>899</p>
+<p>A2" C2 8</p>
+<p>শীত্র কেন্দ্র</p>
+<p>05 95 4</p>
+<p>मन्मक हे</p>
+<p>45 A</p>
+<p>عوساله</p>
+<p>عاطوا</p>
+<p>দিতীয় অধ্যায়। ভিম ভিম গ্রন্থকারদিগের মতে গ্রহকক্ষার এবং উহাদের</p>
+<p>উৎকেন্দ্রতার পরিমাণ।</p>
+<p>ष्यः म कला दिकला जः म कल| खः म कला दिकला</p>
+<p>আধুনিক</p>
+<p>भेद्रम कन मुमीकृत्र ।</p>
+<p>होटननि</p>
+<p>8140</p>
+<p>8126</p>
+<p>2010</p>
+<p>2142</p>
+<p>5150</p>
+<p>25/02</p>
+<p>स्थानिकां र</p>
+<p>5 20</p>
+<p>8 29</p>
+<p>40 6 টালেমির মত আধুনিক মতে</p>
+<p>5640.</p>
+<p>0026.</p>
+<p>2.6209</p>
+<p>4202.3</p>
+<p>1498.C</p>
+<p>0000'S</p>
+<p>0360.</p>
+<p>8665.3</p>
+<p>0000'</p>
+<p>8669.</p>
+<p>OFCD.C</p>
+<p>1002.0</p>
+<p>वियमवृष्ट्रभ</p>
+<p>3.0000</p>
+<p>6 ବଳ ଚ.</p>
+<p>0(22.5</p>
+<p>0000,7</p>
+<p>2226.</p>
+<p>হ্পাণিদ্ধান্তের মতে</p>
+<p>0000.e ककाव व्यामहि</p>
+<p>मन बुखशम</p>
+<p>0000.0</p>
+<p>6585.3 Shands</p>
+<p>4002.2</p>
+<p>8429</p>
+<p>4626.</p>
+<p>2052.5</p>
+<p>10 to to</p>
+<p>241</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত।</p>
+<p>সূর্য্য এবং চন্দ্রের পরম ফল সমীকরণ।</p>
+<p>(Greatest equations of the centres of the Sun &amp; the Moon)</p>
+<p>৮৪০-২০× ভূজজ্ঞাস্থর্য্যের ভূজফল=---বিজ্ঞা২১.৬০০ × ভূজজ্ঞা।</p>
+<p>ভুক্ত যখন ৯০ অংশ হইবে তখন এই ভুক্তফল সর্ব্বাপেক্ষা অধিক হইবে। কারণ যখন কোণ ( angle ) ৯০ অংশ হয় তথনি উহার জ্ঞার মুল্য সর্ব্বাপেক্ষা অধিক হয়।</p>
+<p>ভুম্বকে ৯০ অংশ ধরিলে ভুজজ্যা = ৩৪৩৮ স্থতরাং পরম ফল সমীকরণ জ্ঞ্যা= ৮২০২১,৬০০ × ৩৪৩৮</p>
+<p>= का २ वाश्म २० कना ७२ विकना অতএব পরম ফলসমীকরণ=২°১০ ৩২</p>
+<p>১৮০০ খৃ: অন্দের প্রারন্তে লাপ্লাসের মতান্তুযায়ী এই পরম ফল সমীকরণ ১ ৫৫ ২৭ ৭ "। এক এক শতান্ধিতে ইহা ১৬ ৯ প্রিয়া কম হইয়া আসিতেছে। যদি আমরা ১°৫৫ ২৭ ৭ প্ ২°১০'৩২" হইতে বাদ দিই, বিয়োগফল ১০৪'ত" হয়। ইহাকে ১৬'৯" দিয়া ভাগ দিলে, ৫০৫১ বৎসর পাওয়া যায়। অর্থাৎ ১৮০০ খৃঃ অব্দের ৫, ৩৫১ বৎসর পুর্ব্বে অর্থাৎ ৩,৫৫১ বি.সিতে স্বর্য্য সিদ্ধান্তের স্থ্যের পরম ফল সমীকরণ নিরপিত হইরাছিল।</p>
+<p>উক্ত প্রক্রিয়া চন্দ্রের পক্ষে প্রয়োগ করিলে</p>
+<p>১৯২০ – ২০ × ভূজক্যাচন্দ্ৰের ভূজফগ – বিজ্ঞা১১৬০০ × ভূজক্যা। ইহা হইতে চন্দ্রের পরমফল সমীকরণ=৫°২´৪৭´´। ১৮০০ খঃ অব্বের প্রারন্ডে লাগ্লাসের মতামুযায়ী এই পরমফল সমীকরণ ৬° ১৭'১০ ৫''; কিন্তু লাগ্লাস লিখিতেছেন যে Evection নিবন্ধন যুতিতে বা বড়, ভাস্তরে, ইহার হ্রাস হয়; আর লম্বরেখাতে উহার বৃদ্ধি হয়। এই হাস বুদ্ধির মহন্তম পরিমাণ ১° ১৮ ২৪ । যেহেতু ইন্ডেক্সনের নাম ( Evection ) আমাদের গ্রন্থে দেখিতে পাওরা বার না, আমাদের শান্তান্দ্রবারী চল্লের পরম ফল সমীকরণ লাগাসের মত হইতে বেশী অসন্ধত নহে।<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">16</a></sup></p>
+<p>দ্বিতীয় অধ্যায় ৷ হুখ্য যদি রাশি চক্র ভ্রমণ না করিয়া নিরক্ষরতে ভ্রমণ করিতেন, মাধ্যান্সিকে তাঁহার মধ্য আর স্পষ্ট স্থান সংক্রমণের যে সময়, উহা সমস্ত দিনের যে অংশ, ছই (মধ্য আর স্পষ্ট ) স্থানের অন্তরও একটা রন্তের তত অংশ জানিবে। স্থতরাং লোকোক্ত অঙ্কপাত এখন বুঝা যাইবে। এই অমুপাত নিম্নে লিখিত হইতেছে। এক বৃত্তে যত কলা আছে তাহা স্থ্যার মন্দরুলের সহিত যত হয়, গ্রহের পূর্ণ দৈনিক গতি, এ সময়ের মধ্যে উহার গতির সহিত তত হইবে। পুনন্চ ভূষ্যমধ্য যখন তাঁহার স্পষ্ট স্থানের অগ্রে থাকেন, মাধ্যাহ্লিকে স্থ্য তখন বিলন্ধে আদিবেন ; ইতি মধ্যে গ্রহ কিয়ন্দ্র অগ্রসর হইবে ( আর ইহার বিপরীত যদি হয় তবে ফলও বিপরীত হইবে)। এই কারণ হুর্যোর মান্দ্যফল যদি যোগস্থচক হয়, তবে উপরোক্ত ত্রৈরাশিক প্রাপ্তফল গ্রহন্থানে যোগ করিতে হইবে ; আর হুর্য্যের মান্দ্যফল যদি বিষোগস্থচক হয়. তবে উপরোক্ত তৈরাশিক প্রাপ্তফল গ্রহন্থানে বিযোগ করিতে হইবে। রবি মার্গে যে ধন্থ দৈনিক রবি দ্বারা অঙ্কিত হয়, উহা নিরক্ষরন্তের ধন্থ অপেক্ষা দিন দিন বুদ্ধি প্রাপ্ত হয়। এ কারণেও গ্রহাদির মধ্য এবং স্পষ্ট কালের প্রভেদ হইয়া থাকে; কিন্দু এই কারণ এ সিদ্ধান্ত গ্রন্থে ধরা হর নাই। যে সময়ে আমরা গ্রহাদির স্পষ্ট স্থান পূর্ব্বে গণনা করিয়াছি, তখন স্থ্যের স্থান নীচ বিন্দুর এত সন্নিকটে থাকে এবং মান্দ্যফল এত সামাস্ত যে গ্রহাদির স্পষ্ট স্থানের পার্থক্য অতি সামান্তই হইয়া থাকে; এমন কি মধ্য এবং স্পষ্ট মধ্যরাত্রিতে চন্দ্রেরও গতি অতি সামান্তই হইয়া থাকে। এখানে ভুক্তি শব্দের অর্থ গ্রহের বাস্তবিক দৈনিক গতি বুঝিতে হইবে ; মধ্য গতি বুঝা- ইবে না। কোন সময়ে গ্রহের স্পষ্ট গতি কেমনে জানা যায় তাহা ৪৭, ৪৮, ৪৯ শ্লোকে ব্যাখ্যাত হইবে।</p>
+<p>৪৭, ৪৮, ৪৯. শ্লোকের টীকা। – দৈনিক গতির উপর মন্দোচ্চ দেবতার কার্য্য কি প্রকার হয়, এই কয় লোকে তাহাই উল্লিখিত হইয়াছে। পরবন্তী লোকে শীজোচ্চের কাৰ্য্য উল্লিখিত হইয়াছে। ৪৭ ক্লেকে চন্দ্ৰের উপর উক্ত ফল বিশেষভাবে উল্লিখিত হইয়াছে। যেহেতু নীচোচ্চ হ্বন্তে গ্রহের দৈনিক গতি, কক্ষাবৃত্তে মন্দোচ্চ হইতে গ্রহের মধ্য দৈনিক গতির সহিত সমান, এবং বেহেতু চন্দ্রের মন্দোচ্চের গতি অধিক, সেই কারণ চান্দ্রমন্দোচ্চের দৈনিক গতির পরিমাণ চন্দ্রের দৈনিক গতি হইতে বিয়োগ করিলে, চন্দ্রের মন্দোচ্চ হইতে উহার দৈনিক অন্তর জানিতে পারিব। এই বিয়োগফল হইতে চান্দ্রগতির মান্দ্যফল বাহির কর। অক্তান্ত গ্ৰহের ম্পষ্ট স্থান নির্ণৱকাণীন উহাদের ম্পষ্ট স্থান, তৃতীয় প্রক্রিয়ালর সংখ্যা হইতে ৰাহির করা হইরাছিল। প্রতিকলণ্ড সেই সংখ্যা হইতে বাহির করিতে হইবে এবং বে প্রকারে ইহা গ্রাহের মধ্য ছালে গ্রাহাগ করা হইরাছে, সেই প্রকারে পতিকলও গ্রাহের মধ্য পতিতে প্রাগ করিতে হলবে। ৪৮, ৫৯ লোকের প্রক্রিয়া নিমে বিশলভাবে বুঝান যাইতেছে। কোন সমরে মন্দোচ্চ কর্তৃক প্রহের গতির হাস বৃদ্ধির পরিমাণ বাহা হয়, তাহাই সেই সময়ে</p>
+<p>5 4 V</p>
+<p>ত্রীসূর্য্যসিদ্ধান্ত। গ্রহের গতিফল বলিরা জানিবে। এই অধ্যারে ৩৮, ৩৯ রোকের চিয়ে হক ধছর জা কখ, গ্রহের ম হইতে ত বিন্দু বাওরা পর্যান্ত সমন্ত সমরের গতিফল হইতেছে। যদি মত ধয় এবং ৰক ধহুকে সমান সমান অংশে বিভাগ করা যায়, ( প্রত্যেক অংশ দৈনিক গতির সহিত সমান ), তাহা হইলে প্রত্যেক পর পর দিনের গতিফল নীচোচ্চ রত্তে পর পর জ্যার বৃদ্ধির সহিত সমান হইবে। আর এই জ্যার হুদ্ধি, কক্ষাবৃত্তে কেন্দ্রজ্ঞার বৃদ্ধিকে নীচোচ্চ বুত্তে পরিণত করিলেই পাওয়া যাইবে। কিন্তু রুত্ত পদের কোন বিন্দুতে জ্যার হাস রন্ধি, সেই বিন্দুর নিকটন্থ জ্যাগিণ্ডের প্রভেদ দ্বারা ( অর্থাৎ পূর্বজ্যা ও পরবর্ত্তী জ্যার প্রভেদ দ্বারা) পরিমিত হর। আরও যেহেতু গ্রহদিগের (চন্দ্র ছাড়া) মধ্য দৈনিক গতি প্রায়ই অতি সামান্সই হইয়া থাকে, এমন কি ৩°৪৫' অপেক্ষা অনেক কমই হইয়া থাকে, নিম্নলিখিত অন্থপাত আমরা অনায়াসেই করিতে পারি যথা ঃ—কক্ষাবৃত্তে গ্রহ যে বিন্দুর্তে আদিয়াছে সেই বিন্দুতে ৩°৪৫' ধন্থর পার্থক্যে যদি জ্ঞার এত হ্রাস বা বৃদ্ধি হয় তাহা হইলে গ্রহের দৈনিক গতি পরিমাণ ধহুতে কত হ্রাস বা বৃদ্ধি হইবে ? অর্থাৎ ২২৫ : জ্যা প্রভেদ : গ্রহের দৈনিক গতিতে : কত হ্রাদ বা বৃদ্ধি ? এই লব্ধ হ্রাস বা বৃদ্ধিকে নীচোচ্চ ব্রন্তের সংখ্যাতে পরিণত করিলে আমরা অভীষ্ট গতিফল পাইব। দৃষ্টান্ত স্বরূপ পূর্ব্বোক্ত অভীষ্ট সময়ে চন্দ্রের স্পষ্ট গতি নিরুপণ কর। চল্লের মধ্য দৈনিক গতি ( ১, ৩০ )---</p>
+<p>920'06 মন্দোচ্চের দৈনিক গতি বিয়োগ কর ( ১, ৩০ )--- , ৬ ৪১ মন্দোচ্চ হইতে চন্দ্রের মধ্য গতি চন্দ্রের স্পষ্ট স্থান বাহির করিবার সময় পুর্ব্বে আমরা পাইয়াছি</p>
+<p>রাশি অংশ কলা বিকলা</p>
+<ol>
+<li>চন্দ্রের কেন্দ্র</li>
+</ol>
+<p>२२७७ जुवका জ্যা গিও দেখিলে পূর্ব্বাগর ধহুজ্যারের অন্তর ১৭৪’ও অতএব নিম্নলিখিত অন্ত্রণাত পাওৱা যাইতেছে যথা</p>
+<p>228: 398':: 950': 406'30" অতএৰ আমরা জানিতে পারিলাম যে একদিনে ভুজজ্ঞার বুদ্ধি ৬০৬ ১০ হইতেছে। নীচোচ্চ ব্ৰের ক্ষুট পরিধি ০১° ৪৭'; স্থতরাং পুনশ্চ অন্থপাত ৩৬০°: ৩১° ৪৭': ৬০৬' ১০': ৫০' ১১" আমরা ৫১' ০১" গতি ফল পাইডেছি। ৪৯ লোকাম্বারী ইহা ৰিয়োগ করিতে হইবে</p>
+<p>সেইবন্ত চন্দ্রের মধ্য দৈনিক গতি</p>
+<p>হইতে গতি কল ৰিয়োগ কর</p>
+<p>অতীষ্ট সময়ে চন্দ্রের স্পষ্ট গতি</p>
+<p>দ্বিতীয় অধায়। ন্দুৰ্য্যের গতি ফল এই প্রকারে গণনা করিলে +২´১৮ ঁপাওরা যায় এবং স্থর্য্যের ষধার্থ গতি ৬১' ২৬´´ হইয়া থাকে।</p>
+<p>৫০-৫১ শ্লোকের টীকা ।... শীম্রোচ্চ দেবতার আকর্ষণ বশত: গ্রহাদির গতির পার্থক্য যাহা হয় তাহার পরিমাণ কি প্রকারে বাহির করিতে হয়, এই হুই শ্লোকে উল্লিখিত হইয়াছে। · ইহার মূল প্রমাণ নিম্নে প্রদন্ত হইল।— চিত্র দেখা. শীতথ গ্রহ কক্ষা দেখাইতেছে ; প, পৃথিবী ; ত কোন অভীষ্ট সময়ে 'শী' র সম্বন্ধে গ্রহের মধ্য- স্থান; ত র চতুর্দ্দিকে শীঘনীচোচ্চ রুত্ত অঙ্গিত করা হইয়াছে। এই রুত্ত মঙ্গলের পক্ষে খাটে। মনে কর থত মধ্যের দৈনিক গতি; অর্থাৎ শীঘ্রোচ্চ সম্বন্ধে গ্রহের দৈনিক গতি। ঐ সমন্ধে গ্রহ নীচোচ্চ বুন্তের ছক অংশ অঙ্কিত করে। গ্রহের দৈনিক গতি অতি কমই হয়; এই অঙ্কিত বুত্তাংশকে ৰাড়াইয়া দেখান হইয়াছে; এমন কি, মঙ্গল গ্ৰহের পক্ষে যথার্থ পরিমাণের 28 2991 গ্রহের মধ্য যখন থ হইতে ত তে আদিয়াছে, তথন নীচোচ্চরত্তে গ্রহ যদি একই স্থানে অর্থাৎ ছ তে অবস্থিতি করিত, তাহা হইলে গ্রহের স্পষ্ট স্থানে ‘গ’ তে হইত ; কিন্তু যেহেতু ইহা ছ হইতে ক তে নড়িয়া গিয়াচে, ইহার স্পষ্ট স্থানও গ হইতে সরিয়া ‘চ’ তে গিয়াছে। অতএব গচ ই দৈনিক গতিফল এখানে আমরা পাইতেছি ; ইহারই পরিমাণ আমাদের নির্ণন্ন করিতে হইবে। পছ কে পক র সমান করিয়া পথ পর্যাস্ত বাড়াইয়া দেও; ক খ যোগ কর। প ক রেখার উপর ত হইতে ত দ লম্ব রেখা টান। এফণে যেহেতু ছক বুদ্রাংশ অতি অল্প পরিমাণের, প ক খ আর প খ ক কোণ দ্বয়কে সমকোণ ধরিতে পারা যায়। আরও ত ক ছ এবং তদ ক কোণকেও সমকোণ ধরিতে পারা যায়। সেই কারণ তক দ কোণ ধ ক ছ কোণের সহিত সমান ; কেন না ইহারা প্রত্যেকেই প ক ছ কোণের পুরক ( Complement) হইতেছে। স্পার সেই কারণ ক ধ ছ ত্রিভূজ ত ক দ ত্রিভূজের সহিত সঙ্কাতীর (Similar) etcoce</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত।</p>
+<p>এই কারণ</p>
+<p>তক : কদ :: কছ : কথ</p>
+<p>কিন্ত</p>
+<p>পত:তক::তথ:কছ</p>
+<p>সেই জন্ম</p>
+<p>পতঃ কদ :: তথ : কথ</p>
+<p>কিস্ক</p>
+<p>চগ: পচ :: কথ : পক স্বতরাং, যেহেতু পত=পচ</p>
+<p>চগ : কদ : : তথ : পক</p>
+<p>অৰ্থাৎ চগ=কদ×তথ</p>
+<p>এখানে কদ = চলকর্ণ - 'পদ' কিন্তু ৫০ শ্লোকে লিখিতেছেন যে চলকর্ণ-ত্রিজ্যা গ্রহণ করিতে হইবে ; যেন ত্রিজ্যা পদ' র সহিত সমান। ইহা কিন্তু ভুল। এই জন্ত টীকাকার ত্রিজ্ঞ্যা শব্দের অর্থ এথানে ৪র্থ সংস্কারের শীম্রফলের কোটিজ্যা করিতেছেন। ইহাই ঠিক ; কারণ শীম্রফল চত হইতেছে আর ইহার কোটিজা। ‘প দ’; চলকর্ণ পক হইতে পদ বাদ দিলে আমরা ‘ক দ’ পাই। দৃষ্টান্ত স্বরূপ, মঙ্গল গ্রহের বর্থার্থ দৈনিক গতি নিরূপণ কর। অভীষ্ট সময়, পুর্ব্বে যাহা দেওরা আছে, তাহাই ধরিতে হইবে। মঙ্গল গ্রহের স্পষ্ট স্থান বাহির করিবার সময় তৃতীয় প্রক্রিয়া লব্ধ সংখ্যা হুইতে মন্দোচ্চ জনিত মঙ্গলের দৈনিক গতিফল ০ ৪১ ; জ্যান্তর ১৩১ ৰুলা। এক্ষণে মঙ্গলের মধ্য দৈনিক গতি হইতে ( &gt;, ৩৪)</p>
+<p>03'26"</p>
+<p>0'85" ুমন্দ গতিফল বিয়োগ কর মঙ্গলের মন্দক্ষ্ট গতি</p>
+<p>29'84" এক্ষণে শীঘ্রোচ্চের সম্বন্ধে গ্রহের দৈনিক গতি বাহির করিতে হইলে শীম্বোচ্চের ( স্থ্য্যের) দৈনিক গতি হইতে মন্দক্ষ্টগতি বিয়োগ কর</p>
+<p>29'86". শীজ্ঞাচ্চ সম্বন্ধীয় মঙ্গলের দৈনিক গতি।</p>
+<p>٥٢'२٥" চতুর্থ প্রক্রিয়ার চলকর্ণ</p>
+<p>0278' ত্রিজা হইতে ইহার আধিক্য</p>
+<p>485 এক্ষণে নিম্নলিখিত অনুপাত সাধন কর, যথা---</p>
+<p>0218:</p>
+<p>دهه:: ۵۵'۲۵":</p>
+<p>8'26" অতএৰ শীম্বোচ্চের জন্ম অভীষ্ট সময়ে গতিফল</p>
+<p>8'55" যেহেতু চলকর্ণ দ্রিঞ্বা হইতে অধিক-অর্থাৎ কক্ষাবুষ্ণের বে অর্দ্ধাংশে শীদ্ধের, গতি হৃদ্ধি করি বার ক্ষমতা থাকে, সেই অংশে ষথন গ্রহ থাকে--সেই জন্য উক্ত গতিফল বোগ কর। স্থতরাং</p>
+<p>দ্বিতীয় অধায়।</p>
+<p>29'84"</p>
+<p>মন্দক্ট গতিতে</p>
+<p>8'26"</p>
+<p>শীঘ্রফল যোগ কর</p>
+<p>মঙ্গলের যথার্থ দৈনিক গতি সেই সময়ে ৩২'৩" উক্ত গণনাতে চলকর্ণ হইতে ত্রিজ্যা, সিদ্ধান্তমতান্তুযায়ী, বিয়োগ করা হইয়াছে। চতুর্থ সংস্থারে যে শীঘ্রফল পাওয়া গিয়াছে তাহার অর্থাৎ ৩০°৪৪'র কোটিজ্যা যদি বিয়োগ করা হইত, তাহা হইলে শীভ্রগতিফল ১'১৮" না হইয়া ৮'৫১" হইত। অবশ্র এই বিশেষ দৃষ্টাস্তে যতদুর পার্থক্য হইবার হইয়াছে। যখন গতিফল ন্যুনতম, তখনই এই পার্থক্য সর্ব্বাপেক্ষা অধিক হয়। এবং ষধন গতিফল মহত্তম হয়, তখন এই পার্থক্য সর্বাপেক্ষা কম হয়। যদিও এই পার্থক্য সময়ে সময়ে অধিক হয়, তথাপি কাৰ্য্যকালে ইহাতে প্ৰক্নত কাৰ্য্যের তত ব্যতিক্রম হয় না।— নিশ্লের তালিকাতে সিদ্ধাস্তমতে পঞ্চ্তাহের স্পষ্ট দৈনিক গতি বাহির করা হইয়াছে।</p>
+<p>মন্দক্ষ্ ট</p>
+<p>শীন্ত্র</p>
+<p>শীন্তসম্বন্ধীয়</p>
+<p>মন্দ</p>
+<p>স্পষ্ট গতি</p>
+<p>জান্তর গ্ৰহ</p>
+<p>দৈনিকগতি দৈনিকগতি</p>
+<p>গতিফল</p>
+<p>গতিফল</p>
+<p>-20'180</p>
+<p>-8'12&gt;" (8'189"</p>
+<p>220'84"</p>
+<p>+22'12"</p>
+<p>206' ৰুধ</p>
+<p>04'19"</p>
+<p>+5'1:0</p>
+<p>5515</p>
+<p>+92120</p>
+<p>222' শুক্র</p>
+<p>-0'183 29'186"</p>
+<p>05/120"</p>
+<p>+81:0</p>
+<p>+ 0210</p>
+<p>305' মঙ্গল</p>
+<p>- c'18"</p>
+<p>8'144"</p>
+<p>68120</p>
+<p>- 9185 বুহস্পতি</p>
+<p>+0'10"</p>
+<p>2'15"</p>
+<p>- 010 শনি</p>
+<p>6910</p>
+<p>- (155</p>
+<p>222' কক্ষাবুত্তের মধ্যে যে নীচোচ্চবুত্তার্দ্ধ থাকে তাহাতে যথন গ্রহদিগের গতি হয়, আর সেই গতি কক্ষাবৃত্তে প্রক্ষিপ্ত করিলে উহা ঘদি মধ্যের গতি অপেক্ষা অধিক হয়, তথনই গ্রহের বক্র গতি দৃষ্ট হইবে ৷</p>
+<p>আর মধ্য গতি অপেক্ষা গ্রহগতি যত অধিক হইবে, গ্রহ সেই পরিমাণে অধিক বক্রগামী হইবেক। উপরোক্ত তালিকাতে বৃহস্পতির ও শনির বত্রুগতি দৃষ্ট হইতেছে।</p>
+<p>প্রধান গ্রহের বক্রগতির কারণ আর লঘুগ্রহের বক্রগতির কারণ এক নহে। পরস্পর স্বতন্ত্র। লঘুগ্রহম্বর যখন স্হর্য্য ও পৃথিবীর মধ্যে ভ্রমণ করে তাহাদিগের হুর্য্যকেন্দ্রীর পূর্ব্ব দিকের গতি, পৃথিবী হুইতে দৃষ্ট হুইলে, পশ্চিম ৰলিয়া ৰোধ হুইৰে ; অৰ্থাৎ বক্ৰ হুইৰে । এ অবস্থায় লঘুগ্রহ যে দিকে যাইতেছে পৃথিবীও সেই দিকে যাইতেছে। এই এক দিকে ছটীর গতি হওয়াতে বক্ৰগতির পরিমাণ এবং স্থিতি ক্ষিড়ু হ্রাস হইরা বায় কিন্তু পৃথিৰী অপেক্ষা লঘুগ্রহের গতি অপেক্ষাত্বত অধিক হয় বলিয়া এই বক্রগতি একেবারে স্থগিত হইয়া যায় না। প্রধান</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। গ্রহের পক্ষে যখন পৃথিৰী, স্থ্য আর প্রধান গ্রহের মধ্যে, থাকে তখন বত্রুগতি দৃষ্ট হয়। এখানে পৃথিৰীর গতি আর গ্রহের গতি এক দিকে হয়। কিন্তু পৃথিৰীর গতি অপেক্ষাক্তত অধিক হওয়াতে প্রধান গ্রহের বক্রগতি দৃষ্ট হয়। এই বক্র গতি গ্রহাদির গতির ম্বারা হ্রাস হয় কিন্তু একেবারে ক্ষয় হয় না। ভূগতিলম্বন বশতঃ বক্রগতি দৃষ্ট হয়। সিদ্ধান্ত মতে লবুগ্রহের পক্ষে শীন্দ্রনীচোচ্চবৃত্তে গ্রহের ঘূর্ণনকে গ্রহের যথার্থ ঘূর্ণন ধরা হইয়াছে। আর প্রধান গ্রহের পক্ষে উহা পৃথিবীর গতির বিপরীত দিকে ধরা হইয়াছে। স্নতরাং বিপরীত দিকে ঐ স্পষ্ট গতির পরিমাণ যথন নীচোচ্চবুত্তের কেন্দ্রগতি অপেক্ষা অধিক হইবে তথনই বক্রগতি হইয়া থাকে। এই নীচোচ্চবৃত্তকেন্দ্রে গতি একক্ষেত্রে পৃথিবীর গতি ( বিপরীত ভাবে ) এবং অন্ত ক্ষেত্রে গ্রহের গতি হইয়া থাকে। স্থতরাং উভয় ক্ষেত্রেই গতির বক্রফল হইয়া থাকে।</p>
+<p>৫৩-৫৫ মোকের টীকা।—এই মোকগুলিতে গ্রহাদির বক্রগতির সীমা নির্দ্দিষ্ট করিয়া দেওয়া হইয়াছে। ৪:-৪¢ শোকের টীকাতে ৪র্থ সংস্কারে বুধগ্রহের যে শীন্তকেন্দ্র দেওয়া আছে, উহা যদি ১৪৪ অংশের অধিক হয় এবং ২১৬ অংশের ন্যন হয় তবে বুধের বক্রগতি দৃষ্ট হইবে। এই প্রকারে অন্তান্ত গ্রহের বক্রসীমা উল্লিখিত হইয়াছে।</p>
+<p>৫৩--- ৫৪ লোকের স্থল মর্শ্ব ৫৫ লোকে পুনরুন্নিখিত হইয়াছে।</p>
+<p>প্রতিব্বত্তভঙ্গী।</p>
+<p>( Eccentric circle ) বাপুদেব শাস্ত্রী মহাশয়ের কথাই এথানে উল্লিখিত হইল।</p>
+<p>প্রতির্ব্ত ভঙ্গী।--স্ফুট গ্রহ গণনা কালে আমরা নীচোচ্চ বৃত্তের সাহায্য লইয়াছি। প্ৰতিবৃত্ত দ্বারা কি প্রকারে গণনা করিতে হয়, এক্ষণে তাহা ৰপা যাইতেছে। পার্শ্বন্থ চিত্র (711)</p>
+<p>ভূ, উথনুদ্ধ কক্ষাবৃত্তের কেন্দ্র ; মে মেয রাশির প্রাথমিক বিন্দু; উ, মন্দোচ্চ; ঘ, গ্রহমধ্য, ভুউ স্থতরাং উচ্চ রেখা; ভূউ ধর উৎকেন্দ্রতা ( eccentricity ); কজধঝ প্রতিবৃত্ত; ও, প্রতিবৃত্তের কেন্দ্র; ক, মে, ধ বিন্দুত্রের ষথাক্রমে প্রতিবৃত্তস্থ মন্দোচ্চের, মেষের, এবং গ্রহের স্থান হইতেছে। স্নতরাং ৰখ, কেন্দ্ৰ হইতেছে; খ চ কেন্দ্ৰজা এবং খ ছ কেন্দ্রকোটিক্যা হইতেছে।</p>
+<p>কেন্দ্র যখন ৯ রাশির অধিক এবং তিন রাশির ন্যুন অংশে অবস্থিত, তখন উহাকে</p>
+<p>দ্বিতীয় অধ্যায়। মগাদ্বিতে অবস্থিত কহা যায়। মৃগাদিতে বলিলে মৃগ, কুন্ত, মীন, মেষ, বুষ, মিথুন রাশিতে অর্থাৎ ২৭০ অংশ হইতে ৯০ অংশের মধ্যে বুঝায়। এবং যাহা তিন রাশির অধিক এবং ২৭০ অংশের ন্যন তাহাকে কর্কাদি ( কর্ক, সিংহ, কন্তা, তুলা, বুশ্চিক, ধন্থ ) কহা যায় ! চিত্রে ঝকজতে যখন কেন্দ্র থাকে, তখন তাহাকে মৃগাদি কেন্দ্র কহে; আর কেন্দ্র ষধন জ্বধৰা তে থাকে তথন তাহাকে কৰ্কাদি কেন্দ্ৰ কহে। এক্ষণে থতকে ক্ষুটকোটী কহে এবং খড়কে কর্ণ কহে; এই কর্ণ কক্ষাব্রন্তকে প বিন্দুতে কাটিতেছে। এই প বিন্দু গ্রহের স্পষ্ট স্থান জানিবে। এবং পঘকে মন্দফল (equation of the centre ) कहा बाग्र। নিম্নলিখিত প্রকারে এই মন্দফল নির্ণীত হইয়া থাকে। খ ভু রেখার উপর ঘ বিন্দু হইতে ম গ লম্ব রেখা টান। এই মগ মন্দফলজ্যা হইবে। এবং ঘুটী ত্রিভুজ খমগ এবং খভুত সজাতীয় ত্রিভুজ হইতেছে। ন্মতরাং খড়ু: ভূত :: খঘ : ঘগ</p>
+<p>অতএব ঘগ = frac{overline{forall u times overline{psi} o}}{overline{forall psi}} = overline{u psi}</p>
+<p>= ভূত্ত×ভূতখভূ ; কারণ খঘ=ছত=ভূও। এখন কক্ষাবৃত্ত এবং প্রতিবৃত্ত কেন্দ্র দ্বয়ের অন্তরকে অ বলিয়া লেখ ; তাহা হইলে ক্ষুট কোটী = কেন্দ্র কোটি জা± । কেন্দ্র মুগাদি হইলে সমষ্টির চিহ্ন এবং কর্কাদি হইলে ৰিয়োগ চিহ্ন গ্ৰহণ করিতে হইবে।</p>
+<p>धदः रूर्ग= √ (रक्सकाा *±( (रक्स (कांडिकाा ± आ); অতএৰ এই মূলা উক্ত সমীকরণে ৰসাইলে mathbf{v} times (mathbf{a} cdot mathbf{m} cdot mathbf{s}) mathbf{v} times (mathbf{a} cdot mathbf{m} cdot mathbf{s}) mathbf{v} times (mathbf{a} cdot mathbf{m} cdot mathbf{s}) mathbf{v} times (mathbf{a} cdot mathbf{m} cdot mathbf{s}) উক্ত সমীকরণ গুণি হইতে স্বস্পষ্ঠ বুঝিতে পারা যায় যে, কর্কাদি কেন্দ্রে যখন কেন্দ্রকোটিজ্যা ‘অ’ র সহিত সমান হর, কর্ণ তথন কেন্দ্রজ্ঞার সহিত সমান হয় ; অন্ত সময়ে কর্ণ সদাই কেন্দ্রজ্ঞা অপেক্ষা অধিক হইয়া থাকে; স্নতরাং মন্দফলজ্যা ঐ অন্ত সময়ের ‘অ’ অপেক্ষা नान रुष । এই अन्छ यथन क्रिक्क आंत्र नहिठ कर्न नमान रुष, मन्मकलकांत मूला उथन नर्सात्मका অধিক এবং ‘অ’ র সহিত সুমান হয় ; অর্থাৎ বখন প্রতিরুত্তের যে বিন্দুতে কক্ষার্ত্তের তির্য্যক ব্যাস (transverse axis) মিলিত হইয়াছে তথায় যখন গ্রহ আসে তখন মন্দফলজ্যা সর্কাপেক্ষা অধিক হয়। এই কারণ কক্ষাবৃত্তের কেন্দ্র হইতে উৎকেন্দ্রতার সমান দুরে প্রতিবৃত্তের কেন্দ্র রাখা হইয়াছে। গ্রহমধ্য এবং গ্রহ স্পষ্টের অন্তরকে মন্দকল কছে। বধন গ্রহমধ্য গ্রহম্পষ্ট অপেক্ষা অধিক</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। হয়, তথন মলকল বিয়োগ করিতে হইবে ; এবং গ্রহমধ্য গ্রহম্পষ্ট অপেক্ষা ন্যন হইলে মলকল বোগ করিতে হয়।</p>
+<p>এই প্রকারে গ্রহমধ্য মন্দফলের দ্বারা সংস্কৃত হইলে, মন্দস্পষ্ট গ্রহ হইয়া থাকে। এই প্রক্রিয়াকে মন্দ প্রক্রিয়া কহে। এই মন্দম্পষ্টগ্রহ শীড্রফলের দ্বারা সংস্কৃত হইলে স্পষ্টগ্রহ হইয়া থাকে। এবং এই দ্বিতীয় প্রক্রিয়াকে শীঘ্র প্রক্রিয়া বলে।</p>
+<p>গ্রহমধ্য মন্দ প্রতিবন্তে পরিভ্রমণ করে; মন্দম্পষ্টগ্রহ শীন্দ্র প্রতিব্বন্তে ভ্রমণ করিয়া থাকে। এই কারণ শীঘ্রফল বাহির করিতে হইলে, মন্দস্পষ্ট গ্রহকে মন্দ গ্রহ মনে করিয়া লওয়া হয়।</p>
+<p>( এই কারণ মন্দম্পষ্ঠগ্রহকে মধ্য ধরিয়া উহা হইতে রাশির বিপর্য্যায় ক্রমে মেষ রাশিকে স্থাপিত করিরা, এই মেষ রাশি হইতে শীঘ্রোচ্চের স্থান রাশির পর্য্যায় ক্রমে নির্ণয় কর। পরে এই শীষোচ্চ এবং মেষরাশি দিয়া শীন্দ্রপ্রতিবৃত্ত পুর্ব্বোক্তমতে আস্কৃত কর। পরে কক্ষাবৃত্তে গ্রহম্পষ্ট বাহির কর।</p>
+<p>গ্রহ নিজের প্রতিরুত্তে ভ্রমণ কালীন কক্ষার্ত্তের যেথানে দ্রন্টার দ্বারা দৃষ্ট হয়, কক্ষারতের সেই স্থানকে গ্রহের ম্পষ্টস্থান কহা হয়। গ্রহম্পষ্ট স্থান হলতে গ্রহমধ্যের অন্তর নির্ণয় করিবার জন্মই মন্দোচ্চের আবন্যক হইয়া থাকে। প্রতির্ত্তের যে বিন্দু পৃথিবী হইতে সর্ব্বাপেক্ষা অধিক দুরে থাকে, সেই বিন্দুকে মন্দোচ্চ কহে। এই মন্দোচ্চ বিন্দু অচল নহে। ইহাও পরিভ্রমণ করিরা থাকে।</p>
+<p>উচ্চ হইতে ৬ রাশি অন্তরে নীচ বিন্দু থাকে। যথন গ্রহ উচ্চ বা নীচে থাকে তথন কর্ণ গ্রহমধ্যের উপর পড়াতে গ্রহস্পষ্ট গ্রহমধ্যের সহিত এক হইয়া যায়। উচ্চে গ্রহ যখন, উহা তখন অপেক্ষাকৃত ছোট দেখায়; আর গ্রহ যখন নাঁচ বিন্দুতে থাকে, তধন গ্রহ পৃথিবীর অপেক্ষাক্বত নিকটে থাকায় বড় দেখায়। প্রথম প্রতিবৃত্তে ( অর্থাৎ মন্দ প্রতিবৃত্তে) গ্রহ মন্দোচ্চ হটুতে সন্মুথেই কেন্দ্রের যে গতি, সেই গতি অমুযায়ী গমন করিয়া থাকে অর্থাৎ রাশীর পর্য্যায়ক্রমে পুর্ব্ধগামী হইয়া থাকে। দ্বিতীয় প্রতিবৃত্তে ( শীঘ্র প্রতিবৃত্তে ) গ্রহ শীঘ্রোচ্চ হইতে পিছন দিকে কেন্দ্রগতিতে যাইয়া থাকে ; কারণ তথনই বোধ হয় গ্রহ যেন পিছাইয়া পড়িতেছে। প্ৰতিবুত্ত ভল্পী এবং নীচোচচবুত্ত ভল্পী যদি এক স্থানেই আছিত করা যায় এবং গ্রহ ম্পষ্ট যদি পূর্ব্বোক্ত নিয়মান্তবায়ী চিন্তিত করা হয়, তাহা হইলে দেখা যাইবে যে, প্রতির্ভ এবং নিচোচ্চ বৃত্তের মিলন বিন্দুতে ( সংষত বিন্দুতে ) গ্রহ দৃষ্ট হইবে।</p>
+<p>৫৬-৫৮ লোকের টীক: ।--- হের্যা রাশি চক্র ভ্রমণ করিতেছেন কিন্তু চন্দ্র মঙ্গলাদি গ্রহুরা ঠিক রাশিচক্রে ভ্রমণ করেন না; তাঁহাদিগের কক্ষার সমতল রাশিচক্রের সমতলের সহিত ঈষৎ অবনত ( অর্ধাৎ হুটী সমন্তলের মধ্যে কোণ উৎপন্ন হইয়া থাকে); স্নতরাং</p>
+<p>দ্বিতীয় অধ্যায়। রাহকক্ষা রাশিচক্রকে ছই বিন্দুতে কাটে; এই ছই বিন্দুকে পাত কছে। ইহার অস্তর ছয় রাশি। যে পাতের নিকটে গ্রহ ঘুরিতে যুরিতে রাশিচক্রের উত্তরে যায়, তাহাকে সাধারণত: পাত বা মধ্যপাত বা হাছ কহে। আর যে পাত ইহার ছয় রাশি অস্তর তাহাকে সমজ্ভ পাত কহে বা কেতু কহে। যে হেতু চন্দ্রের কন্ষার সমতল কন্ষাবৃত্তের কেন্দ্র দিয়া যায় অর্থাৎ ভকেন্দ্র দিয়া যায়, সেই জন্য কক্ষায়তেই চন্দ্রের পাত অবস্থিত জানিবে। আবার ষেহেতৃ অন্ত গ্রহাদির কক্ষা শীঘ্র প্রতিবৃত্তের কেন্দ্র দিয়া নায় অর্থাৎ রবির মধ্য দিয়া যায় দেইজন্ত অন্তান্ত গ্রহের পাত তাহাদিগের শীঘপ্রতিবৃত্তে বা শীঘ্রের কক্ষাবৃত্তে স্থিত। যখন গ্রহ ইহার পাত বিন্দুতে না থাকিয়া কক্ষার অন্ত কোন কোথাও থাকে, তখন রবিমার্গ হইতে গ্রহের দুরত্বকে বিক্ষেপ বা শর কহে। গ্রহ রবিমার্গের উত্তরে থাকিলে বিক্ষেপকে উত্তর বিক্ষেপ এবং দক্ষিণে থাকিলে দক্ষিণ বিক্ষেপ কহে। যথন গ্রহ পাত হুইতে তিন রাশি উত্তর বা দক্ষিণ, তথন উহার বিক্ষেপের পরিমাণ মহত্তম হুইয়া থাকে। এই মহন্তম পরিমাণ গুলি প্রথম অধ্যায়েয় শেষে দেওয়া আছে। গ্রহ যখন পাত ও তিন রাশির মধ্যে থাকে, তথন উহার বিক্ষেপ নিরূপণ করিতে হইলে পাত ও গ্রহের দুরত্ব নির্ণয় করা চাই। এই দুরত্ব গ্রহের ভূজাংশে পাতের ভূজাংশ যোগ করিলে পাওয়া যায়। যোগ করিবার কারণ এই যে, সকল পাতের গতি রাশির বিপর্য্যয় ক্রমে হইয়া থাকে। পাত হইতে গ্রহের এই হুরত্বকে বিক্ষেপকেন্দ্র কহে। এখন যে হেতু চন্দ্রের পাত কক্ষাব্রুত্তেই স্থিত আর চন্দ্রের স্পষ্টস্থানও এই কক্ষাবৃত্তেতে স্থিত, সেইজন্ত এই ছটীকে যোগ করিলে চন্দ্রের বিক্ষেপ কেন্দ্র পাওয়া যায়। কিন্তু অন্তান্ত গ্রহ মঙ্গলাদির পাত শীঘপ্রতিরত্তে স্থিত এবং এই গ্রহাদির মন্দম্পষ্ট স্থাপিত ( অর্থাৎ স্থর্য্য কেন্দ্রীয় স্থান শীঘরুত্তে স্থিত, এজন্ত মন্দম্পষ্ট আর পাতের ভুঙ্গাংশ যোগ করিলে বিক্ষেপকেন্দ্র পাওয়া যাইবে। আবার এই কারণ বশতং গ্রহের ম্পষ্ট স্থান আর স্পষ্ট পাতের স্থান যোগ করিলে সেই বিক্ষেপ কেন্দ্র পাওয়া যাইবে।</p>
+<p>•ম্পষ্টপাত+গ্রহের স্পষ্ট স্থান=বিক্ষেপ কেন্দ্র</p>
+<p>=মধ্যপাত+গ্রহের মন্দম্পষ্ট স্থান।</p>
+<p>= গ্রহের মনস্পৃষ্ট স্থান ± শীঘ্রফল + মধ্যপাত</p>
+<p>∓ শীন্তফল।</p>
+<p>= গ্রহের স্পষ্ট স্থান + মধ্যপাত + শীঘ্রফল। অর্থাৎ দেখা যাইতেছে যে মধ্যপাতের সহিত যদি শীঘ্রফল বিপর্যায় ক্রমে প্রয়োগ করা যায়, তাহা হইলে স্পষ্ট পাত পাওয়া যায়। এই স্পষ্ট পাত মেষাদি হুইতে বিলোম ক্রমে ৰসাইতে হইবে। যে হেতু চাক্রপাত ও চক্রম্পষ্ট হুইই কক্ষাবৃত্তেন্দ্বিত, এই চুইয়েরই সমষ্টিকেই বিক্ষেপ কেন্দ্র (argument of latitude), আর এই বিক্ষেপ কেন্দ্র হইতে বে বিক্ষেপ ৰাহির করা যাইৰে তাহাকেই স্পষ্ট বিক্ষেপ ৰলিয়া জানিবে অর্ধাৎ পৃথিবী</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। হুইতে এই ৰিক্ষেপ দৃষ্ট হুইবে। কিছু অন্তান্ত গ্রহের সম্বন্ধে উহাদের পাত আর মন্দম্পষ্ট স্থান (heliocentric place) শীম্ব প্রতিযুত্তে বা শীম্বের কক্ষাবুন্তে স্থিত, অতএব এই চুই হ্থানের যোগফলরূপ বিক্ষেপ কেন্দ্র হইতে যে বিক্ষেপ পাওয়া যায়, উহা শীঘ্র প্রতিরত্তের কেন্দ্র হইতে দৃষ্ট হইবে। ইহাকে মধ্য বিক্ষেপ বা মধ্য শর বলা হয়।</p>
+<p>এই মধ্য শর কি প্রকারে নির্ণয় হয় তাহা নিম্নলিখিত চিত্র দেখিলেই বুঝা যাইবে— কগ, রবিমার্গের চতুর্থাংশ; কখ, শীদ্র প্রতিব্রতের চতুর্থাংশ; ক, পাত; থ, গ্রহ। থগ আর ঘচ বুহৎ বুতের অংশ হইতেছে; ধ ও ঘ বিন্দুধয় হইতে রবিমার্গের উপর থগ এবং ঘচ লম্ব- ভাবে টানা হইয়াছে। খগকে মহত্তম শর করে। আর ঘচ কে গ্রহের মন্দ মধ্যশর করে। জ্যা কথ : জ্যা থগ :: জ্যা কঘ : জ্যা ঘচ ; অথাৎ ত্রিজ্যা × মধ্যশরজ্ঞা = মহন্তম শরজ্যা ×বিক্ষেপকেস্ত্রজ্যা। এথানে দেখা যাইতেছে যে, মধ্য শরজ্যা বাহির করিতে হইলে আমাদের মহন্তম শর আর বিক্ষেপকেন্দ্র জ্বানা চাই। স্পষ্ট শরজ্যা বাহির করিবার প্রক্রিয়া নিম্নে দেওয়া ষাইতেছে; নিম্নের চিত্র দেখ। পু, পৃথিবীর কেন্দ্র; শী শীঘ্র প্রতিবৃত্তের কেন্দ্র; শীঘ্র কেন্দ্র হার্টতে গ্রহের মন্দ স্পষ্ট স্থান, ঘ। তাহা হইলে পুঘই শীঘ্রকর্ণ হইতেছে ; আর ধর ইহা কক্ষাবৃত্তকে ‘ক’ বিন্দুতে কাটিতেছে। তাহা হইলে ‘ক’ই কক্ষাব্যন্ত গ্রহের স্পষ্ট স্থান হইল। পুনশ্চ রবিমার্গের সমতলের উপর লম্বভাবে ঘগ বুক্তাংশ আর কজ বুন্তাংশ টান। ঘগ বুত্তাংশের কেন্দ্র, শী; আর কজ রুত্তাংশের কেন্দ্র, পৃ। তাহা হইলে ঘগ, মন্দশর হইবে আর কজ স্পষ্টশর হইবে। ঘচ আর কথ হুই রেখা রবিমার্গের সমতলের উপর লম্বভাবে টান। তাহা হইলে এই হুই রেখা পু চ রেখার উপরেও লম্বভাবে পতিত হইবে। ঘচ, মন্দশর জ্যা হইতৈছে, আর কথ,<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">17</a></sup></p>
+<p>দ্বিতীয় অধ্যায়।</p>
+<p>ষ্বতএৰ স্পষ্টশ্যক্ষ্যা – মহন্তম শরক্ষ্যা × ৰিক্ষেপকেন্দ্রক্ষা।</p>
+<p>শীন্তকর্ণ ষেহেতু শরের পরিমাণ অরই হইয়া থাকে, ধন্থ আর উহার জ্ঞাকে সমান ধরিয়া লওয়া হয়; সেই কারণ</p>
+<p>ম্পষ্টশর = মহত্তম শর× বিক্ষেপ কেন্দ্রন্ধাশীঘ্র কর্ণ এক্ষণে স্পষ্ট মহন্তম শর কত, তাহা বাহির করা যাই- তেছে। স্থ্য হইতে যে মহততম শর দৃষ্ট হয় তাহাকে মধ্যমহন্তম শর বলা হয় আর পৃথিবী হইতে যে মহতন শর দৃষ্ট হয় তাহাকে স্পষ্ট মহততম শর বলা হয়। পার্শ্বন্থ চিত্রের পূর্ব্বে যে চিত্র দেওয়া আছে, উহা অথবা নিম্নের চিত্র দেখ। ক, স্পষ্ট পাত, কঘ, বিক্ষেপ কেন্দ্র; ঘচ, স্পষ্ট শর; খগ, স্পষ্ট মহত্তম শর। कथ छा। : थंगखा : : कुवछा। : घठका ∴খগজ্যা = কথজা × ঘচজ্যাকথজ্যা; অথবা খগ = ত্রিজা × দচজা।কঘজা কিন্তু মন্দ মহত্তম শরকে যদি প ধর. তাহা হইলে ঘচ = প × কঘজ্ঞা; অতএব খগ= ত্রিক্যা × পমীদ্রকর্ব। অর্থাৎ স্পষ্টমহত্তমশর = ক্রিজ্যা× মধ্য মহতম শর।শীঘ্রকর্ণ উদাহরণ স্বরূপ মনে কর যে ১লা জানুয়ারী ১৮৬০ সালে বৃহম্পতির পাতের স্থান ২ রাশি, ১৯ অংশ, ৪০ কলা; আর বুঙল্পতির মন্দল্পষ্ট স্থান ( স্থ্য কেন্দ্রীয় ) ও রাশি, ১ অংশ, ৬ কলা হইতেছে। স্থতরাং পাত হইতে বৃহস্পতির দুরত্ব ( স্থ্যিকে কেন্দ্র ধরিয়া ) ১১ অংশ ২৬ কলা হইতেছে। এই দুরত্ব জার এক ভাবেও পাওয়া যার যথা।—বৃহস্পতির স্পষ্ঠ স্থান ও রাশি s অংশ &gt;&gt; কলা এবং স্পষ্ট পাত ২ রাশি ২২ অংশ se কলা । অতএব উহাদিগের দুরৰ সেই ১১ জংশ ২৬ কলাই রহিল। পাতহান এখানে বিপরীত ভাবে ধরা হয় নাই। ৰিপরীত চিহ্ন রাখিলে যোগ করিতে হইত।</p>
+<p>প্রীসূর্য্যসিদ্ধান্ত।</p>
+<p>দ্বিতীয় উদাহরণ। — এ সমরে বুধনীদ্রের ভুজাংশ ৪ রাশি, ১৬ জংশ, ৫৭ কলা; তৃতীয় প্রক্রিয়ার মন্দফল ২ অংশ, ২ কলা বিয়োগ কর। স্থতরাং বুধের মন্দম্পষ্ট ৪ রাশি ১৪ অংশ ৫৫ কলা; ইহা হইতে সেই সময়কার পাতের ভুঞ্লাংশ ২০ অংশ ৪১ কলা বিয়োগ করিলে আমরা পাত হইতে গ্রহের দুরত্ব পাই ; যধা ও রাশি, ২৪ অংশ, ১৪ কলা। এই দুরত্ব ব্দার এক ভাবেও পাওয়া যায় যথা।—</p>
+<p>মধা পাতে উক্ত মন্দ ফল ২ অংশ ২ কলা যোগ কর। এবং মধ্য শীঘ্র হইতে অর্থাৎ ৪ রানি, ১৬ অংশ ৫৭ কলা হইতে উক্ত যোগ ফল ২২°১০ বিয়োগ কর। বিয়োগফল সেই ৩ রাশি, ২৪ অংশ, ১৪ কলা রহিল।</p>
+<p>জ্বতএব দেখা যাইতেছে যে, গ্ৰহের মন্দ স্পষ্ট স্থান হইতে মধ্য পাত বিয়োগ ( বা বিপরীত চিহ্ন রাখিলে যোগ) করিলে বিক্ষেপকেন্দ্র পাওরা যায়।</p>
+<p>৫৮ শ্লোকের টীকা। শ্লোক ৫৮তে শরকে ক্রাস্তাংশের সহিত যোগ বা বিয়োগ করিতে উপদেশ করিতেছেন; তাহা হইলে গ্রহের যথার্থ ক্রান্তি পাওয়া যাইবে। যদি ঘুটা একদিকের হয়, তাহা হইলে যোগ আর ভিন্ন দিকের হইলে বিয়োগ করিতে হইবে।</p>
+<p>এখানে ইহা অৰশ্য বক্তব্য যে, এই শর যেন বাম্যোত্তর ব্লেই পরিমিত এইরপ ৫৮ লোকে ধরিয়া লওয়া হইয়াছে। কিন্তু এই শরের পরিমাণ কদম্বপ্রোতরুত্তে ( poles of the ecliptic) পরিমিত জানিবে। যেহেতু এই হয়ের প্রভেদ অতি সামাজ, সেজজ হুই পরিমাণকে এক সমান জ্ঞান করা হইয়াছে। নিম্নলিখিত তালিকায় সকল গ্রহের শর, ক্রান্ধি, এবং যথার্থ ক্রান্তি কত, তাহা দেখান হইয়াছে। ইষ্ট সময় ১লা জাতুয়ারি ১৮৬০ খু: অবদ; এই সময়েই ইহাদের ভুজাংশ নিরপণ করা হইরাছে। দ্বিতীয় অধ্যায়ের ২৮ লোক অনুযায়ী ক্রান্তি গণনা করা হইরাছে। অয়নাংশ ততীয় অধ্যায়ের ৯--&gt;২ লোকামুযায়ী ২০°।২৪'।৩৯" গণনার মধ্যে মরিয়া লণ্ডয়া হইয়াছে। হুয্যের ক্রান্তি গণনা কালে ক্রান্তি পাতকেও এক পাতের ন্যায় ধরা হইয়াছে। গ্রহদিগের শর এবং ক্রান্তি এই তালিকাতে বাহির করা হইয়াছে। ইষ্ট সময় ১লা জাতুয়ারী ১৮৬০ খঃ অন্ধ।</p>
+<p>দ্বিতীয় অধ্যায়।</p>
+<p>হ্ন , ২০° ব</p>
+<p>र्वाइन कार्षि</p>
+<p>2,00,8</p>
+<p>50°29' &amp;</p>
+<p>म् '48°८२</p>
+<p>20.64</p>
+<p>20°85' F</p>
+<p>38°80' &amp; olse উच्च २,5° 82' छ</p>
+<p>8 66 5</p>
+<p>२° ६' छेखर २७°२०' म</p>
+<p>0802 3°25' मन्मिन 20°29' म</p>
+<p>२° 8' छेख्न 28° दर' म</p>
+<p>0.00 683</p>
+<p>୦୦୦୨ ଜିସ୍ତ</p>
+<p>(acase)</p>
+<p>শার বা</p>
+<p>2968</p>
+<p>0208'</p>
+<p>, २८ २२</p>
+<p>290,</p>
+<p>0029</p>
+<p>85 102 15</p>
+<p>95 (CC 10</p>
+<p>अपि खरमकला</p>
+<p>08 14</p>
+<p>281 28</p>
+<p>२७। २8</p>
+<p>80 122 14</p>
+<p>वित्के दक्स</p>
+<p>212218610</p>
+<p>019516515</p>
+<p>212018910</p>
+<p>শাতের ভূজাংশ</p>
+<p>014018610</p>
+<p>ब्राणि खरन कला विकला</p>
+<p>980</p>
+<p>201 281</p>
+<p>80 J</p>
+<p>140</p>
+<p>281 281</p>
+<p>10% 105</p>
+<p>201 80</p>
+<p>्रब्धाः</p>
+<p>পাল্ডের loc</p>
+<p>وكالعجو</p>
+<p>मुझेल</p>
+<p>241 সিদ্ধান্ত মতে গ্রহন্দুট ও গ্রহগতি ইয়ুরোপীয় মতের সহিত তুলনা করিয়া নিম্নলিখিত তালিকাতে দেওন্না হইন। সিদ্ধান্ত মতের অরনাংশ আর ইয়্রোপীয় মতের অয়নাংশে ২°২০´ মিনিটের প্রার্থক্য। এই পার্থকাও শোধন করিরা পাশ্চাত্য মত দেওরা হইরাছে। অতএৰ ১৮৬০খৃঃ অস্ব ১লা জান্ধবারীতে হিন্দু ক্রান্তি পাত আর ইয়ুযোগীয় ক্রাস্তি পাত হইতে গ্রহাদির ভ্রাংশ কত, তাহা উল্লিখিত হইয়াছে।</p>
+<p>জীস্থ্যসিদ্ধান্ত।</p>
+<p>হুধ্যসিদ্ধান্ত মতে ইয়ুরোপীয় মতে</p>
+<p>861 220</p>
+<p>9 46</p>
+<p>661 90</p>
+<p>,4&lt;1,23</p>
+<p>631 53</p>
+<p>651 Aex 1 ~ - Daily motion inright ascension टेमनिक अणि विषुवारत्म</p>
+<p>۵۴' ۲</p>
+<p>92 50</p>
+<p>491 50</p>
+<p>0 - 0 - 0 - 0 - 0 - 0 - 0 - 0 - 0 - 0 -</p>
+<p>03 049</p>
+<p>00100</p>
+<p>(21 A-</p>
+<p>প্রস্কুজ্ঞান্তি ইয়ুরোপীয় মতে হির্যাসিদ্ধান্ত মতে ইয়ুরোপীয় মতে</p>
+<p>୯ ଜେଖ</p>
+<p>३९ । २६</p>
+<p>28 124 5</p>
+<p>20 182 F</p>
+<p>H A&gt;1 c 2</p>
+<p>20°1 6' H</p>
+<p>7 05 8C</p>
+<p>काबि</p>
+<p>क्ष २०१ म</p>
+<p>2 169 3</p>
+<p>&#36; 6CI 2C</p>
+<p>२७°।8&gt;' म</p>
+<p>F 181 25</p>
+<p>22168</p>
+<p>ক্রান্তি</p>
+<p>48 65</p>
+<p>9 129</p>
+<p>269 126</p>
+<p>35 600</p>
+<p>222 100</p>
+<p>555 108</p>
+<p>284 102 any 8 21-1</p>
+<p>পাত হইতে</p>
+<p>262 166</p>
+<p>091 200</p>
+<p>961 200</p>
+<p>296°120'</p>
+<p>62 965 0.1 665</p>
+<p>9 1 605</p>
+<p>¢ 188</p>
+<p>081°415</p>
+<p>200 126</p>
+<p>0 000 ম্পষ্ট ভূজাংশ</p>
+<p>পাত হইতে</p>
+<p>208 104</p>
+<p>हिम् काखि</p>
+<p>้ย ู 4</p>
+<p>121 282</p>
+<p>श्वरी निक्तास</p>
+<p>मत्त्र।</p>
+<p>JE and E</p>
+<p>भवत्व গ্রহোদরপ্রাণহতা থথাফৈকোন্ধৃতা গতিঃ। চক্রাসবো লব্ধযুতাঃ স্বাহোরাত্রাসবং স্মৃতাঃ ॥ ৫৯ ॥</p>
+<p>দ্বিতীয় অধ্যায়।</p>
+<p>ক্রান্ডেঃ ক্রমোৎক্রমজ্যে দ্বে রুত্বা তর্ত্তোৎক্রমজ্যা।</p>
+<p>হানা ত্রিজ্যা দিনব্যাসদলং তদ্দক্ষিণোত্তরমু ॥ ৬০ ॥</p>
+<p>ক্রান্তিজ্যা বিষুবন্তাল্পী ক্ষিতিজ্যা দ্বাদশোদ্ধৃতা।</p>
+<p>तिकार्गवर्गाट्राताकार्क्तवर्गाश्चा ठत्रकामवः ॥ ७२॥</p>
+<p>তৎকাৰ্ম্মকমুদক্ক্ৰান্তো ধনহানী পৃথক্ স্থিতে।</p>
+<p>স্বাহোরাত্রচতুর্ভাগে দিনরাত্রিদলে স্মতে ॥ ৬২ ॥</p>
+<p>যামকোন্তে বিপর্য্যন্তে দ্বিগুণে তু দিনক্ষপে।</p>
+<p>• বিক্ষেপযুক্তোনিতয়া ক্রান্ত্যা ভানামপি স্বকে ॥ ৬৩ ॥</p>
+<p>ভভোগোহন্টশতীলিপ্তাঃ থাশ্বিশৈলাস্তথা তিথেঃ।</p>
+<p>গ্রহলিপ্তা ভর্তোগাপ্তা ভানি ভুক্ত্যাদিনাদিকম্ ॥ ৬৪ ॥</p>
+<p>রবীন্দুযোগলিপ্তাভ্যো যোগা ভভোগভাজিতাঃ।</p>
+<p>গতা গম্যাশ্চ ষষ্টিত্মা ভুক্তিযোগাপ্তনাড়িকাঃ ॥ ৬৫ ॥</p>
+<p>অর্ক্ষেনচন্দ্রলিপ্রাভ্য স্তিথয়োভোগভাজিতাঃ।</p>
+<p>গতা গশ্যাশ্চ যষ্টিন্না নাড্যো ভুক্ত্যন্তরোদ্ধ তাঃ ॥৬৬॥</p>
+<p>ধ্রুবানি শকুনিন গিং তৃতীয়ন্তু চতুষ্পদং।</p>
+<p>কিন্তুন্নন্ত চতুর্দন্যাঃ কৃষ্ণায়াশ্চাপরার্দ্ধতঃ ॥৬৭॥</p>
+<p>ববাদীনি ততঃ সপ্ত চরাখকেরণানি চ।</p>
+<p>মাদেহষ্ট কুত্ব একৈকং করণানাং প্রবর্ত্ততে ॥৬৮॥</p>
+<p>তিথ্যদ্ধভোগং সর্ব্বেষাং করণানাং প্রকল্পয়েৎ।</p>
+<p>এষা ফুটগতিঃ প্রোক্তা সূর্য্যাদীনাং থচারিণাং ॥৬৯॥</p>
+<p>ইতি শ্রীসূর্য্যসিদ্ধান্তে স্পর্ষাধিকারঃ। গ্রহের অহোরাত্রমান নির্ণয় কর। সায়ন গ্রহ যে রালিতে অবস্থিত হইবে সেই স্পষ্ট রাশির প্রাণ সংখ্যা নিজ স্পষ্ট গতি ছারা গুণ করিয়া, ১৮০০ দিয়া ভাগ করিলে ফল নাক্ষত্রিক দৈনিক প্রাণ সংখ্যায় অর্থাৎ ২১৬০০ যোগ করিলে গ্রহের স্পষ্টাহোরাত্রমান 2214 CD</p>
+<p>শ্রীসুর্য্যসিদ্ধান্ত।</p>
+<p>ক্রান্তি জানা আছে; চ্যুজ্যা সমানান্তরের (অহোরাত্র রন্তের) ব্যাদাদ্ধি কত। পূর্ব্ব কথিতরপে গ্রহের ক্রান্বির ক্রমজ্যা এবং উৎক্রমজ্যা সাধন পূর্ব্বক উৎক্রমজ্ঞাকে ব্যাসার্দ্ধ হইতে হীন করিয়া যাহা অবশিষ্ঠ থাকে, তাহাই মহাৰিযুবরেখার দক্ষিণ বা উত্তর ছ্যন্সা সমানান্তরের ( দৈনিক বৃত্তের ) ব্যাসার্দ্ধ হইবে। ইহাকেই ছাজ্যা কহে এবং ক্রমঞ্চাকেই ক্রান্তিজ্যা বলা যায়। ৩০।</p>
+<p>চরান্তর নির্ণয় কর। উপরোক্ত ক্রান্তিজ্যাকে বিষুবদিনের পলভা মারা গুণ করিয়া গুণকলকে ১২ দ্বারা ভাগ করিলে যে ফল লব্ধ হইবে তাহার নাম কুজ্যা। কুজ্যাকে ব্যাসাদ্ধ 🖌 দ্বারা গুণ করিয়া গুণফলকে পূর্ব্বকথিত হ্যাজ্যা দ্বারা ভাগ করিলে যে ফল হইবে, তাহাকে চরজ্যা কহে। ঐ চরজ্যার কলাদি ধয়ুই চরান্তর প্রাণ সংখা হইবে॥ ৬১॥</p>
+<p>গ্রহ এবং নক্ষত্রের দিবামান এবং রাত্রিমান নির্ণয় কর।</p>
+<p>অহোরাত্রের চতুর্ধ ভাগ হুই স্থানে রাধিয়া উক্ত চরপ্রাণ একটীতে যোগ ও অপরটীতে বিয়োগ করিবে। উত্তর ক্রান্তি হইলে যোগফল দিনার্দ্ধ ও বিয়োগফল রাত্র্যর্দ্ধমান হইবে ॥ ৬২ ॥</p>
+<p>কিন্তু দক্ষিণ ক্রান্তিতে বিপর্যায় হয় অর্থাৎ বিয়োগ ফল দিনাদ্ধ ও যোগফল রাত্র্যদ্ধ। ইহাদিগকে দ্বিগুণ করিলে দিনাদিমান হয়। এইরূপে নক্ষত্রগণের বিক্ষেপ হইতে ক্রান্তির নির্ণর করিয়া দিনাদিমান নির্ণীত হয় ॥ ৬৩ ॥</p>
+<p>নক্ষত্র ভোগ কত এবং তিথি ভোগ কত ? ভোগ অ্থাৎ নক্ষত্রের পরিমাণ ৮২০ কলা; এবং তিথি ভোগ বা চাব্রু দিনের পরিমাণ ( চন্দ্র এক তিথিতে স্থ্য হইতে কত দুর ভ্রমণ করেন ) ৭২০ কলা।</p>
+<p>কোন নির্দ্দিষ্ট সময়ে গ্রহ কোন্ নক্ষত্রে আছেন নিরূপণ কর। গ্রহক্ষুটকে কলাতে পরিণত করিয়া ভভোগ অর্থাৎ ৮০০ কলা ধারা ভাগ কর। ভাগফগই গ্রহের ভুক্ত নক্ষত্র অর্থাৎ অশ্বিনী হইতে কত নক্ষত্র ছাড়িয়া গ্রহ অংসিয়াছে জানিতে পারা যাইবে। আর যাহা ভাগাবিশিষ্ট থাকিবে তাহাই বর্ত্তমান নক্ষত্রের ভুক্তাংশ। এই ভাগ শেষকে গ্রহের দৈনিক ক্ষুট গতি দ্বার৷ ভাগ করিলে যে ভাগফল লব্ধ হাইবে তদ্বারা দিনাদি ভোগ নির্ণীত হয় অর্থাৎ তত সময় পূর্ব্বে সেই গ্রহ বর্ত্তমান নক্ষত্রে গমন করিয়াছে ॥ ৬৪ ॥</p>
+<p>কোন নির্দ্দিষ্ট সময়ে যোগ কি নির্ণয় কর। কোন সময়ের রবি ও চল্লের ক্ষুট যোগ করিয়া কলা করতঃ ৮০০ ( ভভোগ ) দিয়া ভাগ করিলে লব্ধফল সেই সময়ের গত যোগ হইবে আর অবশিষ্ট মারা বর্ত্তমান যোগের গত অংশ জানিবে। এই অবশিষ্ঠ অংশ ৮০০ ইইতে বিযোগ করিলে গম্য হয়। এই উভয়াস্ককে ৬০ দিয়া গুণ করিয়া গুণফলম্বয়কে স্থ্য চন্দ্রের ফুটগতির সমটি দারা ভাগ করিলে তাহাই যথাক্রমে বর্ত্তমান যোগের গত ও গম্য দণ্ডাদি হইবে। ( যে সময়ে রবি চন্দ্রের ক্ষুট সমষ্টি ১৬°২০' বা ৮০০' করিরা বৃদ্ধি প্রাণ্ঠ হয় তাহাকে যোগ কহে )। ৬৫।</p>
+<p>অভীষ্ট সময়ে তিথি কি ? অভীষ্ঠ সমরে চক্রন্দুট হইতে রবির ক্ষুট বিরোগ</p>
+<p>দ্বিতীয় অধ্যায়। কর। এই ৰিয়োগ ফলকে কলা করিয়া তিথি ভোগ ৭২০° দিয়া ডাগ কর। ভাগফল গত তিথি বা চান্তাদিন। ভাগশেষ বৰ্ত্তমান তিথির গত অংশ এবং ঐ অবশিষ্ঠকে ৭২০ হইতে বিয়োগ করিলে যাহা অবশিষ্ট থাকে তদ্ধারা বর্ত্তমান তিথির গম্য অংশ পাওরা যাইবে। বর্ত্মমান তিথির গত এবং গম্য অংশকে ৬০ দিয়া গুণ এবং স্থর্য্য চান্দ্র আহিক গত্যস্তর দিয়া ভাগ করিলে গত এবং গম্য দণ্ডাদি অবগত হইতে পারা যায় ॥৬৬॥</p>
+<p>ধ্রুবকরণ কি কি ? শকুনি, নাগ, চতুপ্পদ এবং কিন্তুম্ব এই চারিটী স্থির করণ। রুষ্ণা চতুর্দদশীর শেষার্দ্ধ হইতে শুরুপক্ষের প্রতিপদের পূর্ব্বান্ধ পর্য্যস্ত ক্রমশ: ভোগ করে। ( তিথির অর্দ্ধেকই ইহাদের পরিমাণ ) ॥৬৭॥</p>
+<p>চরকরণ কি কি ? ৰবাদি সপ্ত চরণ ক্রমশঃ এক চান্দ্রমাসে আটবার প্রবর্ত্তন করে। এই করণগুলি গুরুপক্ষের প্রতিপদের পরার্দ্ধ অবধি যথাক্রমে হইয়া থাকে ॥৬৮॥ করণগণ তিথ্যদ্ধ ভোগ করেন। এইরপে হুর্য্যাদি গ্রহগণের স্ফুটগতি কথিত হইল।</p>
+<p>ইতি দ্বিতীয় অধ্যায় সমাপ্ত।</p>
+<p>৫৯ ক্লোকের টীকা । একদিনে গ্রহের স্বীয় কক্ষাতে ভূজাংসের হ্রাস বা বৃদ্ধি বাহা হয়, বিষুবাংশে তদমুযায়ী কত হ্রাস বা বৃদ্ধি হইবে, তাহা বাহির করিবার প্রক্রিয়া শোকের প্রথমার্দ্ধে লেখা হইয়াছে। মাধ্যাহ্নিকে রাশিদিগের সংক্রমণকাল কিম্বা নিরক্ষদেশে ক্ষিতিজ হইতে রাশিদিগের উদরকাল তৃতীয় অধ্যায়ে ৪২—৪৪ শ্লোকে উল্লিখিত হইয়াছে। প্রথম অধ্যায়ে ১১—১২ লোকের টীকাতে পুর্ব্বেই কথিত হইয়াছে যে, এক ধন্থ কলা নক্ষত্র কালের এক প্রাণের (4 seconds) সহিত সমান। এক্ষণে নিম্নলিখিত অমুপাত করিলে স্লোকের অর্থ আমরা অবগত হইতে পারিব। ৰদি এক রাশি (অর্ধাৎ ১৮০০ধমু কলা) মাধ্যাক্তিক সংক্রমণ করিতে এত প্রাণ সময় নেয়, তাহা হইলে এক দিনে গ্ৰহ যত ধন্তু কলা গমন করিয়াছে তাহাতে কত প্রাণ সময় লাগিৰে ? এতম্বারা গ্রহের অহোরাত্র এবং নক্ষত্র দিনের প্রভেদ আমরা পাইব। গ্রহ গতি সরল হইলে, এই প্রভেদ নাক্ষত্রিক দিনে যোগ আর গ্রহগতি বক্র ২ইলে বিয়োগ করিতে হইবে।</p>
+<p>দৃষ্টান্ত। যে সময়ে রবিস্পষ্ট এবং দৈনিক গতি পূর্ব্বে নিরপিত হইয়াছে সেই সময়ে সৌর দিনের পরিমাণ নির্ণয় করা স্থর্য্যের সায়ন স্পষ্ট ৯ রাশি ৮ অংশ ৪০ কলা হইতেছে। অতএৰ স্থ্য দশম রাশিতে আছেন। নিরক্ষরত্তে এই দশম রাশির উদযাংশ ১৯৩৫ প্রাণ। স্থরের দৈনিক গতি ৬১’২৬”। অতএৰ শ্লোকাহুবারী নিম্নলিখিত অন্থূপাত কর &gt;&gt;&gt;&gt; : &gt;&gt;&gt;e প্রাণ :: '৬১ ২৬'': ৬৬ প্রাণ হইবে। অর্ধাৎ ১১ বিনাড়ী হইবে। থেছেতু স্বোর গতি সরল, ইহা ৬০ নাড়ীতে বোগ করিতে হইবে। অতরাং স্থ্যের আছে- রাজের পরিষাণ ৬০ নাড়ী ১১ বিনাড়ী অর্থাৎ ২৪ ঘণ্টা ২৭ ৫ সেকেণ্ড হইতেছে। নাবিক</p>
+<p>প্রীসূর্য্যসিদ্ধান্ত। ساسط পঞ্জিকাতে উহা ২৪ দণ্টা ২৮ ৬ সেকেণ্ড। এই প্রকারে বুচম্পতির দিন ৫৯ নাড়ী ৫৮ বিনাড়ী হর অর্ধাৎ ২৩ ঘন্টা ৫৫ মিনিট ৩০ ৮ সেকেও। নাবিক পঞ্জিকামতে ২৩ ঘন্টা ৫৫ মিনিট ৩০ সেকেণ্ড হইয়া থাকে। অধোমাধ্যাহ্নিক হইতে পুনর্মার অধো মাধ্যাহ্নিকে আসা পর্যান্ত সমরকে অহোরাত্র কহে।</p>
+<p>৬০ শ্লোকের টীকা।</p>
+<p>নিম্নলিখিত চিত্র দেখ।</p>
+<p>ধ্রু দ ড উ, কোন স্থানের মাধ্যাহিক; (क्ख, ज्रष्ठोत्र शान; म छे किछिछ; म, मकिन विम्न; উ, উত্তর বিন্দু; খ, খস্বস্তিক; ব, অধো খস্বস্তিক; ঞ, ধ্ৰুৰ অৰ্থাৎ উত্তর মেরু; ড, দক্ষিণ মেরু; বিক, মাধ্যাহ্রিক ও বিষুবরত্তের ছেদ রেখা; অভীষ্ট সমরে গ্রহের ক্রান্তি ধর ‘গচ’। তাহা হইলে ‘গপ’ই দিন ব্যাস অর্থাৎ সেই সময়ে প্রহের ছাজ্যা সমানাস্তর বৃত্তের ব্যাস। আর গঘ, দিনব্যাসাদ্ধ। এই গঘ কেই ছাজ্যা বলা হইরাছে। ভূচ র উপর গজ লম্ব রেখা টান। এখন স্পষ্ঠ দেখা বাইতেছে যে গম্ব=ভূচ- চল্ল= জিল্ঞা – উৎক্রমল্যা। কারণ ভূচ, বৃহৎ বৃত্তের ব্যাসার্দ্ধ অর্থাৎ ত্বিল্ঞা হইতেছে এবং চল, উৎক্রমজ্যা হইতেছে। ছাজ্যাকে ক্রাস্তির কোটিজ্যা কহা যাইতে পারে কারণ গণ্ণ=ডণ্ড= ক্রান্তির কোটিজা।</p>
+<p>পুর্বেষে অবভীষ্ট সময়ে রবির স্থান নিরূপিত হইয়াছে সেই সমরের চ্যজ্যা কত নিরগণ কর।</p>
+<p>পুর্ব্বে আমরা রবিক্রান্তি চছ ২৩°৪১´ স্থির করিয়াছি। ইহার উৎক্রমজ্ঞা (২, ২২-২৭) २३० कला; विखा। এবং २३० कलांत्र व्याउम = ७८७४ - २३० = ७३८४ कला; हेहारे ठाळा অর্থাৎ ছচ। এথানে ক্রান্তি দক্ষিণে হওয়ায়, হ্যাজ্যাও নিরক্ষের দক্ষিণে হইতেছে।</p>
+<p>৬১-৬৩ শ্লোকের টীকা।---এই শোকগুণির দারা ক্ষিতিত্তের উপর গ্রহ কতক্ষণ জ্ঞার ক্ষিতিজের নিয়েই বা কতক্ষণ থাকিবে তাহার নির্ণন্ন করা হইয়াছে। অর্থাৎ গ্রহের দিনমান ও রাত্রিমান নিরপণ করা হটরাছে।</p>
+<p>প্রথমে চরাস্তর কত নির্দ্ধারণ করিতে হইবে। অর্থাৎ বিবুৰাংশ ( Right Ascension ) ও ক্রান্ত্যংশের ( Oblique ascension ) প্রডেম নিরুপণ কর। অর্থাৎ উপরের চিত্রে ভূন র ধন্থ কত তাহা নিরুপণ করিতে হইবে। প্রথমে কণ কত তাহাই নিরুপণ করা হইয়াছে। ইহার সাহায্যে ভূন নিরপিত হইবে। এই ক্ষকে কুজ্যা কহে।. ‘ক ম ভূ’ জার ‘ভূ ল চ’ হুটী সন্ধাতীর ত্রিভূন। কারণ ম ভূ ক কোণ=ভূ চ ল কোণ= দেখের অক্ষাংশ ( Latitude of the place ) এবং ভূচল ত্রিভূজের চল ৰাত্ যাদশাঙ্গুল পরিমিত শঙ্গুয়ানীয়; আর ভূল</p>
+<p>দ্বিতীয় অধ্যায়। ৰান্ত পলভান্থানীয় ( অর্থাৎ হুর্য্য নিরক্ষবৃত্ত এবং মাধ্যাহ্লিকে যখন থাকেন তখন ঐ শব্দুচ্ছান্নার পরিমাণ ভূ ল স্থানীয়। স্নুতরাং নিম্নলিখিত অন্থূপাত আমরা পাইতেছি। हनः नष्टः ज्यः कथ যেহেতু ভূম=গজ= ক্ৰান্তিজ্ঞা, উক্ত অহুপাত আমরা নিমলিখিত ভাষায় লিখিতে পারি। শঙ্কু : শঙ্গুক্ষায়া : : ক্রান্তিজ্যা : কুজ্যা কিন্ত যেহেডু কম ধরু ছাজ্ঞা সমানস্তির বৃত্তের যে অংশ, চরাস্তর ভূন ধরুও নিরক্ষবৃত্তের সেই অংশ, সেজ্জ নিয়লিখিত অন্থপাত করা যাইতেছে যথা ষগ: কম :: ভূচ: ভূন ইহা হইতে আমরা চরাস্তর ভূন কত জানিতে পারিব। স্নতরাং ক্ষিতিজ এবং মাধ্যাহি- কের মধ্যে ছ্যুজ্যা বৃত্তের অংশ যে সময় নিদর্শন করিতেছে উহা এবং বৃহৎ বৃত্তের চতুর্থাংশ যে সময় নির্পণ করিতেছে, এই ছই সময়ের প্রভেদ চরাস্তর ভূন দ্বারা দর্শিত হইতেছে। অর্থাৎ গ্রহের সমন্ত অহোরাত্র মানের চতুর্থাংশ হইতে গ্রহের স্র্য্যোদর হটতে মাধ্যাহ্লিক যাওয়া পর্য্যন্ত সময়ের অন্তর দেখাইতেছে।</p>
+<p>দৃষ্টান্ত স্বরূপ। ওয়াশিংটনে পূর্ব্বোক্ত অভীষ্ঠ সময়ে হুর্য্যের দিনমান ও রাত্রিমান যথাক্রমে বাহির কর। खत्रानिः छेत्मत्र अक्षांश्म ( Colatitude ) ०৮° 48 । ষাদশাকুল শঙ্কুচ্ছারার পরিমাণ (৩, ১৭) = ১ ৬৮ অকুল। इस काखिला। २०°85 मकिन= ১०৮० নিমলিখিত অমুপাত কর :--- অতএব কুজ্যা= &gt;&gt;&gt;৩ ইহাকে বৃহৎ ব্নতের সংজ্ঞাতে পরিণত কর। 0284:0804::2220:2220 অতএৰ ভূঠ চরজ্যার মূল্য ১২১৬। ইহার ধন্থ, ২০°৪৪ অথবা ১২৪৪। বেছেতু এক ধছু কলা এক প্রাণের সহিত সমান, এই ১২৪৪´ ধছু কলা ১২৪৪ প্রাণের সহিত সমান; অর্থাৎ তিন নাড়ী, ২৭ বিনাড়ী ২ প্রাণের সহিত সমান। অহোরাত্রের পরিমাণ ৬০ নাড়ী &gt;&gt; বিনাড়ী পূর্ব্বে নিরূপণ করা হইরাছে। ইহার চতুর্থাংশে চরাস্তর যোগ কর এবং বিরোগ কর। এই বোগন্ধলের এবং বিরোগন্ধলের বিগুণ কর ’ তাহা হইলে ২৭ নাড়ী, ০ বিনাড়ী &gt; প্রাণ রাজির পরিমাণ আর ২৩ নাড়ী ১০ বিনাড়ী ৫ প্রাণ দিনের পরিমাণ আমরা পাই</p>
+<p>শ্রীসূর্য্যসিদ্ধান্ত। অর্থাৎ ইংরাজী সংজ্ঞাতে ১৪ দল্টা, ৪৫ মিনিট, ৩৮৬ সেকেও এবং ৯ ঘণ্টা ১৪ মিনিট ৪৮% সেকেও ব্যক্তিমান এবং দিনমান যথাক্রমে পাই।</p>
+<p>শঙ্ক ও শঙ্গচ্ছায়ার বিষয় তৃতীয় অধ্যায়ে বিস্তারিত রূপে বর্ণিত হইবে ।</p>
+<p>৬৪ শ্লোকের টীকা। রবিমার্গকে সমান ২৭ ভাগে ভাগ করা ইইয়াছে। এক এক ভাগ এক এক নক্ষত্রের গৃহ। অন্তএব ৩৬০ অণ্শকে ২৭ দিয়া ভাগ করিলে ১৩°২০' অর্থাৎ ৮০০ কলা হয়; ইহাই এক একটি নক্ষত্রের গৃহ। এক্ষণে প্রশ্ব এই হইতেছে যে, অভীষ্ট সময়ে গ্রহ কোন নক্ষত্রে আছে। গ্রহের নিরয়ণ ভূজাংশকে কলাতে পরিণত করিয়া ৮০০ দিয়া ভাগ কর। ভাগফলের বারা বুঝা যাইবে যে গ্রহ কত নক্ষত্র পার হইয়া আসি- য়াছে আৰু ভাগশেষের দ্বারা এই বুঝিতে হইবে যে গ্রহ যে নক্ষত্রে স্থিত তাহার এত অংশ জুক্ত হইয়াছে। এই ভুক্ত অংশ ও ভোগ্য অংশকে গ্রহের ক্ষুট দৈনিক গতি দ্বারা ভাগ দেও। ভাগকলই গ্রহের ভুক্ত এবং ভোগ্য দিন ও দিনের অংশ ইত্যাদি হইবে।</p>
+<p>চন্দ্রের ফুট ভুজাংশ, ১১ রাশি ১৭ অংশ ৩৯ কলা অর্থাৎ ২০, ৮৫৯ কলা। ইহাকে ৮০০ কলা দিয়া ভাগ করিলে জ্বানা যাইবে যে, চন্দ্র ২৭ নক্ষত্রে স্থিত এবং ইহার ৫৯ কলা ভুক্ত হইয়াছে। কাজে কাজেই ৭৪১ কলা ভোগ্য অংশ হইতেছে। চন্দ্রের দৈনিক গতি ষেহেতু ৭৩৭, ভুক্ত কাল ২৮ বিনাড়ী, ৪ প্রাণ আর ভোগ্য কাল &gt; দিন, ০ নাড়ী, &gt;&gt; বিনাড়ী ৩ প্রাণ জানিবে।</p>
+<p>৬৫ শ্লোকের টীকা। অভীষ্ঠ সময়ে যোগ কত তাহা এই সোকের দারা স্পষ্ট বুৰান নাইতেছে। যোগ বলিতে স্থ্য এবং চন্দ্রের গতির যোগ বুঝিতে হইবে; ইহা ১০°২০ হইলেই এক একটা যোগ হয়। যাত্রাকালে, পুজায়, পার্ব্বণে এই যোগের ব্যবহার করা যার। ২৭টা যোগের নাম কোন পঞ্জিকা দেখিলেই পাওয়া যাইবে। যথা :--- &gt; বিষ্ণুন্ত, ২ প্রীতি, ৩ আয়ুয়ান, ৪ সৌভাগ্য, ৫ শোভন, ৬ অতিগণ্ড, ۹ ত্রকর্মা, ৮ ধ্বতি, ৯ শূল, ১০ গণ্ড, ১১ বুদ্ধি, ১২ ধ্রুব, ১৩ ব্যাঘাত, ১৪ হর্ষণ, ১০ বজ্ঞ, ১৬ অস্ক্, ১৭ ব্যতীপাত, ১৮ বরীয়ান্, ১৯ পরিব, ২০ শিব, ২১ দিদ্ধ, ২২ সাধ্য, ২০ শুভ, ২৪ শুক্র, ২৫ ব্রহ্ম, ২৬ ইন্দ্র, ২৭ বৈধৃতি। এক্ষণে পূর্ব্বোক্ত অভীষ্ট সময়ে যোগ কত নির্ণন্ন কর। এই সময়ে চন্দ্রের ভুজাংশ ১১ রাশি, ১৭ অংশ, ৩৯ কলা; স্থ্য্যের ভুজাংশ ৮ রাশি, ১৮ অংশ ১৫ कना; ইহাদের সমষ্টি ৮ রাশি ৫ অংশ ৫৪ কলা; অর্থা ২ ১৪,898 कলা। ইহাকে ৮০০ দিয়া ভাগ করিলে আমরা জ্ঞানিতে পারি যে ১৮ যোগ গত হইয়াছে এবং ১৯ পরিষ যোগ চলিতেছে। এই পরিষ যোগের ৩৫৪ কলা গত হইয়াছে আর ৪৪৬ কলা গমা। পুনষ্চ এই বোগের আরম্ভ ও অন্ত কাল নির্ণন্ন করিতে হটলে গত ও গম্য অংশকে পৃথক পৃথক ৭৯৮২ দিয়া ভাগ দেও; ৭৯৮২ কে অভীষ্ট সময়ে চক্ত হুযোর দৈনিক গতির গমটিই জানিবে। ভাগকলকে ৬০ দিয়া গুণ করিলে আমরা নাড়ী বা দণ্ডতে সময় নিরগব</p>
+<p>দ্বিতীয় অধ্যায়। করিতে পারিব। এই প্রকার করিলে পরিঘ যোগ ২৬ নাড়ী ৩৬ বিনাড়ী অগ্রে আরম্ভ হইয়াছে আর ৩৩ নাড়ী ৩০ বিনাড়ী ৪ প্রাণ পর্য্যস্ত আরও থাকিবে।</p>
+<p>৬৬ ক্লোকের টীকা।---চান্দ্র মাসের ত্রিশ অংশের এক অংশকে তিথি বা চান্দ্র দিন কহে। এক চান্দ্রমাসে চন্দ্র স্থ্য অপেক্ষা ৩৬০ অংশ অধিক পরিভ্রমণ করে। অত- এব ইহার ত্রিশ ভাগের এক ভাগ ১২ অংশ বা ৭২০ কলা হইতেছে। এই ১২ অংশই স্থলভাবে এক তিথি মান বা এক তিথি ভোগ। কোন তিথি নির্নুপণ করিতে হইলে, স্থা্যের ভূজাংশ হইতে চন্দ্রের ভূজাংশের আধিক্যকে ৭২০ কলা দিয়া ভাগ করিতে হয়। ভাগফলের দ্বারা বর্ত্তমান তিথি কি, অনায়াসে বলিতে পারা যায়। বর্ত্তমান তিথির কত দণ্ড গত ও · কত দণ্ড গম্য জানিতে হইলে, যোগ নিরূপণ করিবার সময় যে প্রণালী অবলম্বন করা হই- য়াছে, এথানেও উহা করিলে গত ও গম্য দণ্ডাদি জানিতে পারা যাইবে। যথা ১লা জান্মরারী ১৮৬০ খৃ: অব্বে পূর্ব্ব মধ্য রাত্রিতে তিথি কত ও উহার গম্য দণ্ডাদি নিরপণ কর।</p>
+<p>চন্দ্রের ভূজ্বাংশ হইতে স্ব্য্যের ভূজ্রাংশ বিয়োগ কর; বিয়োগফল ২ রাশি, ২৯ অংশ, ২৪ কলা অর্থাৎ ৫৩৬৪ কলা; ৭২০ দিয়া এই ৫০৬৪ কে ভাগ দেও। ভাগফল ৭ আর ভাগশেষ কিছু আছে। তাহা হইলে অষ্টমী তিথি জ্বানা গেল। ভাগশেষ ৩২৪ হইতে জানা যাইতেছে যে তিথির ৩২৪ কলা গত হইয়াছে বাকী ৩৯৬ কলা গম্য। এই গত ও গম্য কলাকে ৬০ দিয়া গুণ করিরা অভীষ্ট সময়ের দৈনিক গত্যস্তর দিয়া অর্থাৎ ৬৭৫' ৩৮" দিয়া ভাগ কর ; তাহা হইলে ২৮ নাড়ী ৪৬ বিনাড়ী ২ প্রাণ গত সময় ও ৩৫ নাড়া ১০ বিনাডী ৮ প্রাণ গম্য সময়।</p>
+<p>তিথিকে আৰাৱ ছই সমান ভাগে ভাগ করা হইয়াছে ; এক এক ভাগকে করণ কছে।</p>
+<p>ইতি দিতীয় অধ্যায়ের টীকা সমাপ্ত।</p>
+<p><em>Scan pages 53–106 of the <a href="https://archive.org/details/in.ernet.dli.2015.338102">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p54-1">
+<p>বুধ ও শুক্রের পাত, শীঘ্র হইতে পূর্ব্বোক্ত প্রণালীতে স্থিত হইলে, শীঘ্রাকর্ষণ হেতু উহারা বুধ ও শুক্র ) পুর্ব্ববৎ বিক্ষিপ্ত হয়। ৮।&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>শ্লোক নিম্নলিখিত অঙ্কপাতের আকারে লেখা যাইতে পারে। যথা— সাইন (ন+১)এ=সাইন নএ+সাইনএ–( সাইন এ+সাইন ২এ+ অচিন নএ)&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-2">
+<p>সাইন এ।</p>
+<p>ইহার প্রমাণ নিয়ে প্রদন্ত হইল।</p>
+<p>সাইন এ- সাইন ০ = ডি, ধর</p>
+<p>সাইন ২এ-সাইনএ=ডি, ধর</p>
+<p>সাইন ৩এ-সাইন ২এ=ডি, ধর</p>
+<p>ইত্যাদি</p>
+<p>=ইত্যাদি</p>
+<p>সাইন নএ-সাইন ( ন-) )এ=ডিন</p>
+<p>সাইন ( + ) এ- সাইন নএ= छिन+)&#160;<a class="footnote-backref" href="#fnref:p62-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>মাত্ত কৈবল মান্দ্যফল সংস্কার করিলেই ক্ষুট হইবে; কিন্তু মঙ্গলাদি পঞ্চ প্রহেন্ন ধথাক্রমে শীষ্ডফল, পরে মান্দ্যফল, অনস্তর পুনর্ব্বার মান্দ্যফল এবং পুনর্ব্বার শীষ্ডফল সংস্কার করিলেই তাহাদের ক্ট হইবে॥ ৪৩॥&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-1">
+<p>— ७१ — ७१ — २8 হুর্য্যের মন্দোচ্চের ভুজাংশ ( ১, ৪১)-</p>
+<p>e-22- 8-33 হুর্যোর মধ্যকেন্দ্র ( ২, ২৯)— ছই বুত্ত পদ হইতে বিয়োগ কর (২, ৩০)--- ধন্ম যন্দারা ভুজ জ্ঞা নির্দ্ধারিত হইবে— ভূৰ জা--- নীচোচ্চ বৃত্তের ক্ষুট পরিধি ( ২, ১৮)-- ভূজ ফল— অতএব মন্দ ফল- হুর্য্যের স্পষ্ট ভুজাংশ ( ২, ৪৫ )---</p>
+<p>61261201-&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-1">
+<p>33&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-2">
+<p>10120</p>
+<p>9-26-09-08</p>
+<p>৩—২২—১</p>
+<p>পুনশ্চ দ্বিতীয় প্ৰক্ৰিয়ালৰ মন্দফলাৰ্দ্ধ, শীহ্ৰাদ্ধসংস্কৃতভূজাংশে প্ৰয়োগ করিয়া মন্দাৰ্দ্ধ সংস্কৃত ভূজাংশ বাহির কর; ইহা হইতে পুনশ্চ মন্দফল বাহির কর; যথা :---</p>
+<p>ক্ষুট পরিধি মন্দ ফল গ্রহ</p>
+<p>মন্দাৰ্দ্ধ সংস্কৃত ভূজাংশ</p>
+<p>ভুজৰ্যা</p>
+<p>সংস্কৃতকেন্দ্র</p>
+<p>রাশি অংশ কলা</p>
+<p>রাশি অংশ কলা</p>
+<p>কলা</p>
+<p>રર્°૧’</p>
+<p>5032' বুধ&#160;<a class="footnote-backref" href="#fnref:p82-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-3">
+<p>10 10</p>
+<p>221 01 68&#160;<a class="footnote-backref" href="#fnref:p82-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-4">
+<p>0/20 100</p>
+<p>622&#160;<a class="footnote-backref" href="#fnref:p82-4" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-5">
+<p>21 21</p>
+<p>el 361 28</p>
+<p>-2/00</p>
+<p>१२°०৩′ মকল</p>
+<p>2628</p>
+<p>201 21 0&#160;<a class="footnote-backref" href="#fnref:p82-5" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-6">
+<p>01</p>
+<p>os°s' রহম্পতি</p>
+<p>२। २३। ७०&#160;<a class="footnote-backref" href="#fnref:p82-6" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-7">
+<p>231 62</p>
+<p>0800 শনি&#160;<a class="footnote-backref" href="#fnref:p82-7" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-8">
+<p>10/00&#160;<a class="footnote-backref" href="#fnref:p82-8" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-9">
+<p>31 29</p>
+<p>5065&#160;<a class="footnote-backref" href="#fnref:p82-9" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-10">
+<p>281 33 গ্রহাদির সন্ধ এখন মধ্যন্থান একপে ভূতীর প্রক্রিয়া লব্ধ মন্দফল বারা সংস্কৃত হইবে। এই সংস্কৃত স্থানকে মন্দকুট কহে। এই মন্দকুট হইতে শীষফল বাহির করিয়া মন্দকুটে প্রাগ করিলেই গ্রহন্দুট পাওরা বাইবে। বর্ধা।--&#160;<a class="footnote-backref" href="#fnref:p82-10" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>প্লোক :-- স্থা্যর মধ্যন্থান আর স্পষ্ট স্থানের প্রভেদ জন্ত কালেরও মধ্য আর স্পষ্ট ভেদ হইরা থাকে। এই মধ্য আর স্পষ্ট কালের প্রভেদকে কাল সমীকরণ ( Equation of time ) কলে। অন্তর্গপনা হারা গ্রহের বে মধ্যস্থান আমরা পাই, লঙ্কার উন্থা মধ্য অৰ্দ্ধরাত্রির অন্ত গণনা হয় জানিবে। স্পষ্ট অৰ্দ্ধ রাত্রির অন্ত গ্রহন্থান বাহির করিতে হইলে, উক্ত গণনার কালসমীকরণ প্রয়োগ করিতে হইবে। ইহাকে ভুজান্তর স্ফুটাকরণ কহে।&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-1">
+<p>ম্পষ্টশর জ্ব্যা হইতেছে। এক্ষণে পূঘচ ও পুকথ সন্ধাতীয় ত্রিভুজ হইতে পৃষ : ঘচ : : পৃক : কথ স্থতরাং</p>
+<p>&lt;math display="block"&gt;varphi x = frac{x + y}{gamma + y};</p>
+<p>অথবা স্পষ্টশরজ্যা = ত্রিজ্ঞা × মধ্যশরজ্ঞা;শীন্ত্রকর্ণ কিন্তু পূৰ্ব্বে প্ৰতিপন্ন হইয়াছে যে</p>
+<p>মধ্যশরক্তা = মহন্তম শরক্তা × বিক্ষেপকেন্ত্রক্তা</p>
+<p>ত্রিজা&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. প্রথম অধ্যায়।">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. প্রথম অধ্যায়।
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. অথ তৃতীয়োইধ্যায়ঃ।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. অথ তৃতীয়োইধ্যায়ঃ।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
