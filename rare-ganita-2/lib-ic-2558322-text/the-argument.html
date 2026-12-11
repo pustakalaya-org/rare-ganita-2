@@ -1,0 +1,757 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2558322-text/the-argument.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="opinions-of-scholars-and-of-the-press.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. THE ARGUMENT - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-the-argument" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. THE ARGUMENT
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Risi: A Poem Explaining the Daily Life and Manners of the Risi as Described in the Rig-Veda-Sanhita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="opinions-of-scholars.html" class="md-nav__link">
+<span class="md-ellipsis">
+Opinions of Scholars
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. THE ARGUMENT
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-argument.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. THE ARGUMENT
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-argument" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE ARGUMENT
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="opinions-of-scholars-and-of-the-press.html" class="md-nav__link">
+<span class="md-ellipsis">
+Opinions of Scholars and of the Press
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-argument" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE ARGUMENT
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-the-argument">Chapter 1: THE ARGUMENT<a class="headerlink" href="#chapter-1-the-argument" title="Permanent link">&para;</a></h1>
+<h2 id="11-the-argument">1.1 THE ARGUMENT<a class="headerlink" href="#11-the-argument" title="Permanent link">&para;</a></h2>
+<p>calamity on his pupile—Their consolation—dis effect— The cows return with a wounded Gotama—His story— His feelings—The visit of the Ksatriya who relieved him —His daughter—Her marriage with the warrior-Gotama—The benediction of the Risi—The Risi as absorbed in meditation—A vision—A lecture by the Risi on the duties of man—Its effect on the audience—The last prayer of the Risi—Conclusion. Ye Aryas, learn the truths the Risi taught, Which in the inner light divine he sought. *</p>
+<p>Vide (IIT. 26, 8.) The phrase.“ Knowing the thought to ben light by the heart’’—occurs, Attention inward tarned, be saw his God,* Whose handiwork the world reveals abroad. About bis hearth, where blazed the sacred fire, Phe Aryan clans with love obeyed the aire. +. His simple feelings rose by simple rites, } True faith his wealth ; he saw delightful sights, § Whose touching power inspired his soul and raised; The emblem of eternity he praised. 10 He looked beyond the blue expanded sky, And then within himself thus reasoned high :— “Nature how complex in its varied phase! Then what ite origin ? and what its base P A power mysterious ! and how hard to scan ! * Yet ages since (believed the godly man) The fruitful womb of Dakea*-power begot<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">1</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">2</a></sup><sup id="fnref:p23-3"><a class="footnote-ref" href="#fn:p23-3">3</a></sup> JAnfinity, and in her turn she brought Forth second Dakes-power’. Mysterious birth ! In space then subtiest atoms danced in mirth. ¢ 20 Prajapati—the lord of systems large— Has fixed the functions which the gods discharge. Prajapati, primeval source of light,t power (Daksa) and of the power producing infinity. This is said to have taken place in former times. The gods came after the second power. This special power is called here Daksa-power. The word Dakea is significantly used in the Rik-Sanhité. This hymn describes the origin of the world. First there was nothing (asat)- From it, the existing (sat) sprang up. ‘From it arose trees and plants. Then came Aditi, then Daksa. Ideas of this kind are stored up by generations and carefully handed down. A poet expresses them systematically, but does not invent them. The Aryas when in the savage state, possessed really nothing: every thing about them was unsteady : they changed their abodes from day to day. Gradually, they settled on some fertile land. When in this state of pastoral life, they attached great importance to,extensive plains—plains not divided by ravines and rocky caves (Diti) which could harbour wild animals, the pest of their dear cattle. But Aditi—an extensive plain for pasturage—was created by Daksa—(intelligence) which was in its turn nourished and developed by Aditi—the land for pasturage. Aditi held in her bosom all that they valued most—their cattle-yards (pasty&amp;) and their huta. Thus the development of the notion of Aditi is historically important. Gradually, the concrete Aditi or an extensive unlimited plain expressed the expanse of heavens and lastly infinity itself.<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">4</a></sup> ‘Or sacrifice eternal in its might.* Their different works appointed gods perform, Like angels who produce the calm or storm. ¢ Above them all a power high Indra wields, ‘The mighty lord, who pious Aryas shields.” * Such stirring sentiments, and musings deep, From morn to eve the sage engaged could keep. 30 mistaken ? No. Kah or who and its forms are used in the hymn for asking rhetorical questions, and, therefore, they emphatically represent Prajfpati. From this point of view, the statement—Kah j@ Praj&amp;pati as made by the authors of Brdhmandni, by the Upaniwads, and the MahAbhasya—is correct and justifiable. _ * Vide (X. 90.) This hymn is the well-known Purusa-sikte. A sacrifice is stated to be the source of knowledge and of domestic ge well as of wild animals. In this connection, vide (K. 180.) hymn which explains the power of a sacrifice in the creation of the world. The sacrificial literature of the Bryag is not investigated. Yet the ancient Greeks and Romans and the Indian Aryas sacrificed. Dnleas the spirit of the sacrificial system of the Acyas is undere atood, and appreciated, their notions as preserved in the Vedie literature can not be realized.<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">5</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">6</a></sup> Deep wisdom and philosophy abatruve The saintly Risi tanght. Sing this,.O, Muse. Tho sky began to lower, then came a cloud, The lightning flashed, and thunders roared aloud. A battle Indra fights with Vritra drear, + And chains him, then celestial cows appear. See the celestial cows—the clouds on high— Fresh milk and warm, their teats rain from the sky. The firmament when Vritra dark surrounds, The cows—the clouds—the lord of night impounds. 40 When his misleading spells our Indra broke, Delivered cattle from their trance awoke. Beaten by rains, the Risi’s cottage shook,t And shelter all the pupils crowding took. A seat,—a common mat,"*—his figure graced, The pupils all their master humbly faced, And listened thoughtful to the lecture grave, Which pure instruction in their duties gave. greatest.”</p>
+<p>&#36; Fide (VITT, 6 18</p>
+<p>The description o ‘a house a8 given in the Gribya-Siitra of ‘Asbvalayans written many hundreds of years after the Rik-Sanhi- “Ais that of a cottage such as is now-a-days seen in the Kokan. Hence the Risi is spdken of here as dwelling in a cottage.<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">7</a></sup><sup id="fnref:p26-2"><a class="footnote-ref" href="#fn:p26-2">8</a></sup></p>
+<p>“ Our Indra great has sent us rain” he said, . “The lord with thanderbolts and winds arrayed. 50 He urgés human beings all slike, ¢ And is prepared the devils first to strike. When sought in prayer, great Indra, hero, friend, Protects our houses, and we offerings send. Affection great to Aryas Indra bears, Vritra who is Sin personified. Indra always fights with him to put him down and to benefit the Aryas. Vritra takes away their cows, that is, prevents the clouds from pouring down rain. Asa Dasyn, he takes their real cows away. Many Vritras are spoken of. These conceits occur in any long hymn in which Indra is praised.</p>
+<p>tt These lines are based on the 19th hymn of the 7th Man: dala which is highly interesting. It indicates the struggle which the Aryas carried on with the savage tribes about them. They placed their fa:th in Indra and He fought for them. Just as the Moslems often said “ Lord Allah fights for us” the ancient Aryas sang “ Lord Indra fights for us.” Vide (1.58, and 7-8-11.) The (III. 84, 6.) which mentions the corresponding tricks of the Aryas. Indra grants rain when he overcomes the devils, often called by the names of the savag3 non-Aryans, vide (II. 14). The physical and psychical are always spoken of together by the Aryas for both formed one notion with them. Vide (X. 71.) The physical excited their minds, increased their faith, and braced up their spirits. Vide (II. 14.) hymn. We have thought it proper to refer to the same hymn that our readers may find it convenient to see the verses on which these lines of the poem are based. Vide (VII. 19, 6 and 11.) Indra grants valour and food which produces it. Hence both are called by the same name Vdia. Vide (X.78.) In sum. ming up these notes, we must observe that savages whom our ances. tors considered to be devils caused a great deal of trouble. They often deprived the Aryas of the means of comfortable life and. pre. vented them from practising their religious rites ; and Indra put down the devils and savages—Indra, the first of gods. All the gods —the Supreme Being excluded—had a beginning and were immor. tal.- The devils opposed them, and were beaten. And all their foes asunder boldly tears. At us what mischief darksome devils aim, And play illusive tricke, our strength to tame ! Our powerful foes the mighty lord defeats, And blissful rain the grateful Arya greets. 60 The clouds enchained our Indra great can free, Our soul revives, and every plant and tree Revives about our cottage joy to spread, Our farms and fields afford abundant bread. How full of joy the cow with calf retreats ! How bound the calves! how they approach our seats! Then let us sing. The rain in torrents pours. Now armed with thunder-bolts great Indra roars.” The sage then prompt the Gotams all obey, And sweetly sing a hymn in chorus gay.* 70 “ Agni, Lord ! this world thou fillest,+ Shedding glory," where thou willest.t Thou our friend, our life thou blessest. ||<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">9</a></sup><sup id="fnref:p28-2"><a class="footnote-ref" href="#fn:p28-2">10</a></sup> 8 TRE RIBL Indra’s food with. Soma dressest,§ Blaze, O Agni, yes! thou blasest.* Sacrifice to heaven thou raisest.t Pious Agni joyfal bringing { Wealth in plenty§ we are singing. Here the gods are now assembling,* See how Vritra false is trembling !{J 80 Child of skies, the rain so merry !+ Let him grant the sappy berry. t Raise our fancy*; raise our spirits, Give us children graced with merits.f Agni wther-like prevails, § Moulding rocky hills and dales.” *</p>
+<p>§ Vide [I. 14, 6.) * Vide [VIII. 44. 4.]</p>
+<p>} Vide (VIII. 44, 3. { Vide [1. 74, 8.]</p>
+<p>§ Vide [1. 60, 5.] * Vide [X. 6, 4.]<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">11</a></sup><sup id="fnref:p29-2"><a class="footnote-ref" href="#fn:p29-2">12</a></sup><sup id="fnref:p29-3"><a class="footnote-ref" href="#fn:p29-3">13</a></sup> Each boy extracts the Soma and prepares. All wash the jars and squeeze allotted shares. Scanned, squeezed, diluted, wrung, and filtered clean, The soma put in jars arranged was seen By the great sire who to his pupils said :— 90. To soma good attention you have paid, Our second noon-libation now is due. Agni on earth appeased, we gods can sue, Now Agni blazes, yes! our feelings glow.* Our hearts are fully warmed,t our wills} not slow.|[ Present the soma, offer him his food Present the sacred butter fresh and good.” This sacramont* performed, the jars weref filled. bowels of the ocean, in vegetables, and in the minds of men. His Agni was an all-pervading energy perceptibly embodied in the fire of the hearth. This energy inspired him and enabled him to sing of it in high strains of posry and faith. Vide in this connection the following :—[X. 1, 2 and6.J, [X. 2, 4.], [X. 8, 5.], and, [X. 4, 2.], hymns.<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">14</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">15</a></sup> With sparkling soma strong, and fresh distilled.* Airy the lawn on which the pupils sit, 100 Chaunting a song enriched with thought and wit. His rays the sun through cloudst around did dart, And dropped f bright tints on farms with painter’s art, The clouds were chased, the sky was azure now,* In shining fields, the peasants drive the plough.f Music the sire and pupils sent up sweet, The autumn-sun’s endearing rays to greet. “ Chasing darkness, light thou sendest,* And our moral frame thou mendest,{ Source of joyful rainy season !+ 110 Gladden hearts and whet our reason,{ Hymns we sing, we sing thy praises,|| Yes! thy sight our spirits raises.§</p>
+<p>* Vide [IX. 9, 8.). t Vide (X. 87, 4.]. ‘+ [The words “ Hiranya-Pani.” and ‘‘ Hiranyaya’’ are too<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">16</a></sup><sup id="fnref:p31-2"><a class="footnote-ref" href="#fn:p31-2">17</a></sup> Dismal darkness dreads thy presence.* Life is light—thy glorious essence.t Move our minds, our souls inspiring,t Move our hearts, our feelings firing.§ Lord* of skies ! of light the centre, Come, we pray, our spirits enter. Facet of gods ! a light surprising. 120 Eye of heaven—is he not rising P Moves he not fire—the earthly power, And the gods that waters shower? Upper, middle, lower regions Fills he not with light and legions P Soul of all existing matter Fixed or moving, darkness shatter. Lord, thy glory show at length,f Grant us grace and moral strength. Dismal sin away is running,§ 130</p>
+<p>* Vide ( VI. 58, 1.). t Vide (VI. 58, 4. ), oh Vide eh hi te eed Get<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">18</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">19</a></sup><sup id="fnref:p32-3"><a class="footnote-ref" href="#fn:p32-3">20</a></sup> Suffer we from Vritra cunning, Give us godly speech and right,+ Save us, lord, from Papmé’e* might.”</p>
+<p>The mind is moved, the rising feelings leap, The soul upon itself then gazes deep.t Pure fancy one ideal picture draws§ Of greatness infinite]/—the mighty cause||— Of beauty such as angels all adore,®</p>
+<p>+ Vide(VI. 14, 6.). Satan is called PApm&amp; in the poem. Amhas or Papmé ought to be called Satan. But there is a difference between the notion of Satan as entertained by the Shemetics and the notion of the Aryas. The Shemetics consider him to be a concrete embodiment of all that is sinful. The Aryas look upon him as an abstract sinfal influence in the mind. Yet Nirriti and Vritra are often considered to be Sin. PApmA is described in the appendix (Parishista) of Ashvaldyana’s Grihya-sfitra as having a dark terrible body. The prayer and process which a Brdhmana goes through every day for washing off Sin known as Agha-marsana is highly interesting to an historian of religions.</p>
+<p>® Vide (I. 129, 11.) where “Hant&amp; pApasya rakensah”’ occurs.</p>
+<p>4 Devotion as felt intensely by the ancient Arya in India is hard to bé realized. The Arya felt his God; he talked with his God ; in one sense he sported with his God. Hence he felt those to be His attributes which filled his heart, and moved it to long for realising the Presence of God in spirit. Vide (1. 58.). The whole Sékta is an unmistakable index of the feelings of the ancient Arya in India.</p>
+<p>Vide the first note on the first page.</p>
+<p>§ Vide 87, 8.). The last verse deserves attention for ita inboteenne dent Vi Vide also the first half of (X. 90, IT.). This is iret Laorn Puruss: Sikta.</p>
+<p>(X%. 70, 1.). “Thave seen the greatness of Him—the great and immortal” is the original.</p>
+<p>{| The word niddna is used in the Rik-Sanhité in this sense. weal Ww (WH. 81,9.) ann) Boms-drops pe ane to thee, beantifal, to the heav e people bow down before thee? Wade also (HL 8, 3). Of wisdom the more searched, disclosed the more,* Of heavenly mercy grpat ;+ of justice sure,t 140 Of holiness eternal, great, and pure,|| Of Him whose Providence mysterious lends § True aid, and trials for instruction sends— A picture decked with power and loving grace, Thrilling the heart || and aiding reason’s race, f Producing love which no distinction knows Of caste, but which affectionately goes. To teeming life or high or low alike,* Against our passions} and conceits to strikey</p>
+<p>* Vide T. 85, 11.]. When read along with [X. 90, 12-18] where gods i @ the Moon and the Sun represent the powers of the iti eee © proper ide idea fees God is presented. Vide</p>
+<p>(viii. 6, where Mahfn Apfra” ocour. wl Vide (VIII. 14, 11.]. The word “Bhadrakrit is used to show the attribute of mercy. Seealso the words trdyaména, as used.</p>
+<p>T Vide (TX. 85,6.]. ‘“ Dharmanaspate” is expressive of the attribute of justice.</p>
+<p>ll, Different gods are invoked for their powers of purification. tribute et pods: Bo holiness fy a sense is described in the Rik mo” is an 0! at- Sanhité. Vide for instance [VIII. 18, 19.]. “ Holiness” i in ite theological sense includes “ justice unrelenting.” This idea is not met wit</p>
+<p>§ This is based on the Risis invoking God and seeking his aid (Avas) on all occasions of life.</p>
+<p>{J Some of tha gods are called “the sons of power” (Shavasas Putréh). Their love (sakhya) is often sung.</p>
+<p>{| (VII. 88. 9.). The verse is really important: mark the word—Hridayasya.</p>
+<p>t (VIII. 9, 7.).<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">21</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">22</a></sup> Surging continues, overflows the heart; 150 And penetrates the mind’s minutest part.|| Such was the saint: his§ soul such love possessed, His faith was love which onward, forward pressed. Pure love divine did all his feelings mould, And all his acts enclosing love* controlled. A stream of music ever flowed: he prayed His life, his soul, and spirit music made. Muzic about his Godt whose Providence Touches his heart, and tones its moral sense, And whose great power the mighty systems show—§ 160 Agni, the sun, the moon, time’s constant flow, The sky, the earth, and ocean surging high— The Gotams saw their God both far and nigh.* The sky had changed: fresh charms its face displayed—</p>
+<p>{| Vide (VIII. 58.).</p>
+<p>§ “Teach me as parenta teach their son” occurs in (X. 89, 6.).<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">23</a></sup><sup id="fnref:p35-2"><a class="footnote-ref" href="#fn:p35-2">24</a></sup><sup id="fnref:p35-3"><a class="footnote-ref" href="#fn:p35-3">25</a></sup> Tints red and green—a panoramic shade*— Variegated streaks of clouds were seen :{ Returning cows present a charming scene.§ Dust flies about, ita atoms hang in air, || They form as if a wreath of flowers there. The forest gilded as with gold appears, 170 Where loiter late the meditative seers, Where trees their pleasant odours shed around,{ And woods, that harbour vagrant deer, resound. Long lines of swans ! Now steady, now they change ;* Now fails the sight of man to grasp their range. The Gotams busy thought how nature changed; New questions serious now their minds arranged. All these the sire himself approaching finds; Problems were solved : the answers taxed their minds.<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">26</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">27</a></sup> “Does space infinity iteelf unmask P”’ 180 “Where then its base, its sides, and ends P#” They ask.<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">28</a></sup><sup id="fnref:p37-2"><a class="footnote-ref" href="#fn:p37-2">29</a></sup><sup id="fnref:p37-3"><a class="footnote-ref" href="#fn:p37-3">30</a></sup><sup id="fnref:p37-4"><a class="footnote-ref" href="#fn:p37-4">31</a></sup> Sustain the worlds and all their ends fulfil.” On this first lesson all were much perplexed, A strong desire to know it followed next. Time passed, before they could the Risi ask, Now darkness deepened : evening changed her mask. Her light, her tints, her softness—all depart, Night bringing darkness dread displays ber art. § A boy, a Gotam, breathless raised the alarm. The lesson stopped—away dissolved its charm, Confusion seizes then the cottage-ground ; 200 The Gotams quickly issue all around. Breathless his story sad the Gotam told, How robbers strong attacked the cattle-fold “The cows and calves away delightful grazed.* Within the fold, where we a mound had raised. The calves like kids about the bushes frisked, They bounding jumped. Too oft their life they risked. The cows—some chewed the cud, and some beheld, Joy quickening in the tender calves up-welled, We played, the grass beneath was soft and sweet, 210<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">32</a></sup> All our amusements wild we could repeat. It rained, it flashed; we sat behind the mound, The cows and celves together grazed around, Where many a tree afforded pleasant shade, The rain abating, we to Indra prayed :—</p>
+<p>Indra, pity on us take,</p>
+<p>Frightened and depressed we quake,</p>
+<p>Aryas ask thy mighty aid,*</p>
+<p>Now in wilds, through mire we wade. At once the rain upon us ceased to fall, 220 The cows and calves we gathered homeward all. The sun was set, the eve no longer mild. We found some robbers stones on stones had piled : ¥ The cows and calves confounded bellowed loud, Some Disas seemed az if they formed a cloud; Their face so black ; projecting teeth so dread,+ Their dreadful face so flat ; their hair so red; Their eyes up-turned: and dreadful-like their stare, Confused we stood, so horrid was their glare. With sticke,with stones,with dreaded arms and strong,230, They drove away the calves, they did us wrong. O, tender calves ! behind they cast a glance,f<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">33</a></sup> Enchained we felt as in a magic trance., The Dasas turnéd, they drove the cows away, Deprived of cows, we homeward sought our way, We felt ourselvés as if in fetters bound, We stopped : how could we léave the grazing ground P We could not walk, our heart so heavy grew, With tears our cheeks we sore and sad bedew. My friends a-searching went nor would return ; 240 Ah! what we thought and felt how can you learn P Theo loss of cows some sacrilege had caused, And the calm flow of contemplation paused.” Tho pupils sought the sire: they came around, Absorbed in meditation him they found. t Conscious of truth within—the truth—his guide*— The spring of aspirations which deridet Whatever fleshly seemed. Truth moved his soul. Tapa below and heaven above, his goal. From godly tapa faith unbounded sprang, 250 He thought, he prayed, he praised, and always sang.<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">34</a></sup><sup id="fnref:p40-2"><a class="footnote-ref" href="#fn:p40-2">35</a></sup> Faith is the source of hope that rises high, And filling Heaven invites the Holy nigh.§ True faith obtains true happiness from God:|| True faith is glorious and divinely broad.* It gives a courage that no fate can shake,f Active benevolence it doth awake. The pupils saw the sire then towering high, Who to appease their minds called Indra nigh. **O, Indra! first of gods, O, source of cheer ! 260 Yes ! those who know thee, never know a fear. Now decked with countless stars, the heavens shine,§ These thou sustainest : holy brightness thine. The firmament of thy great power a sign—</p>
+<p>§ Vide (X.90.]. The hymn states that God is more than the visible. But in a foot-note, it will be stated that Indra is characterized in the Rik-sanhité as full of prayer itself. Brahma is prayer or faith externalised.</p>
+<p>{| On occasions, when beaten and hard-pressed by their enemies, the Aryas ask aid from their God and in an unmistakable way, attribute their success to him. They always say—God defeats our enemies. These prayers and utterances are significant. On these utterances the above four lines are based. Vide for instance [X. 128, 7-8-9. ].<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">36</a></sup><sup id="fnref:p41-2"><a class="footnote-ref" href="#fn:p41-2">37</a></sup> It thou sustainest : all its colours thine. The sun revolving turns with light divine. Him thou sustainest: ceaseless motion thine. This earth of wealth, of health, of joy, a mine— It thou sustainest : all these pleasures thine. Waters refresh and cheer such souls as pine, 270 Yes, thou renewest them: their influence thine. Mountains on which up-sprouts the Soma-vine, Yes} thou sustainest them : their strength is thine. What power conceals a fire within a hill P Oh, Lord, unknown is Thy Almighty Will.” The.sire up-raised his arms to Heaven on high Closing his eyes he stood and heaved a sigh. ‘Inspired by God, His holy praise he sounds, A class of loving pupils him surrounds. Absorbed, the sire of peace a picture seemed. 280 With a peculiar grace his features gleamed. His tunes like flowers with sweetness filled the air; When warmed with zeal, he sang a fervid prayer. 0, mighty Indra! thou hast made the world. Fixed it in space thou hast. Unfixed, it whirled.*</p>
+<p># Vide {IT. 12, 2.]. To us the sacred knowledge, Lord, reveal,— The knéwledge which our mental depths conceal.* The objects seen, by their engrossing might, Withdraw our senses from their proper light. A wondrous sight the inner man beholds, 290 In mental depths, and heights, and mystic folds,— A darkness boisterous and a sunny calm, His passions hideous and his peaceful psalm. The pure and vile in minds a contest hold.§ An evil mind becomes triumphant bold. A peaceful mind in passion never stays, For thy unfailing aid when scorched it prays.”* This said, they all at once spontaneous sing How sweet the voice! how beautiful its ring ! “ In sufferings great sustain, O Lord, 800</p>
+<p>Give strength thy praise to sound.</p>
+<p>Inspiring touch the mental chord,t</p>
+<p>Sing, let the place resound.</p>
+<p>In us let peace perpetual grow ;||<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">38</a></sup><sup id="fnref:p43-2"><a class="footnote-ref" href="#fn:p43-2">39</a></sup></p>
+<p>Let all our foes defeated go</p>
+<p>Far from the cottage-ground.</p>
+<p>From heavenly fountains grant us health,</p>
+<p>Let waters purer flow</p>
+<p>Of light celestial grant us wealth,*</p>
+<p>Let the sun softly glow. t 310</p>
+<p>For passion heavenly grant us rage,t</p>
+<p>With sinful Vritra war to wage.§</p>
+<p>Let pleasant breezes blow.’’|| Restless along the cottage-plain they walk, Feel keen the painful loss, and sadly talk. The sage descried his pupils now and paused :. Depression great the late misfortune caused. Though prayers they solemn said affect their mind, Still consolation none their feelings find. Afflicted sad, they saw the calves—their mates ; 320 Soft night by turns suspense or adds or bates. The twinkling stars a mild delight infuse; Extensive plains exhibit pleasant views.</p>
+<p>* Vide [I. 86, 10.] and [I. 92, 17.].</p>
+<p>+ Vide (I. 89, 6.], t Vide [VIII. 9, 20.].</p>
+<p>§ Vide [IX. 118,2.]. Mark the words—Ritavdkena satyena shraddhay’ tapas’. The whole hymn deserves attention. Vide The flowery plants their charming tints conceal, And soft, and calm, and soothing shades reveal. Light beautifully pale the midnight sheds,* Larger and larger loom the plants in beds. A flowing stream impressive numbers sings.t The music lulls not, but it painful rings. Their sweet companions—protty calves—they missed; 330 They thought the manger like a serpent hissed. They sought the tank where slept their swans and yeese, The sage—quito like an image true of peace-— Who saw their countenance with pain impressed, These soothing words of faith to them addressed. “ Tho sun, the air, the heavens, Indra made.t See Indra ever prompt to grant us aid.|| He moves the sun to shed delightful rays.§ He grants us peaceful minds to enjoy our days. He moves the air, of life the food divine— 340 Of odours sweet an uncxhausted mine. Ho moves the Agni, mossenger of gods, Who visits heaven and high our actions lauds.<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">40</a></sup><sup id="fnref:p45-2"><a class="footnote-ref" href="#fn:p45-2">41</a></sup> a gods our happiness perpetual seek. Man fails, man suffers, man too oft is weak. The gods like angels always hover round, And visit oft for us the cottage-ground. Dependence absolute on Indra place :# Great Indra grants us light and biding grace. The self-conceited, impious, sinful,—all 350 Cannot receive his gifts.[ Their spirits gall, And burn their minds, a constant source of pain. All these torment themselves, how poor! insane ! Great Indra moves our minds by Vritra’s fall ;{{ But Vritra dread and dark decoives us all. How merciful and mighty Indra proves ! Feelings of godly sanctity he moves. t Know Indra pure in prayerful minds abides,§ The soul of prayer, the Lord the prayerful guides.”</p>
+<p>#* Vide (I. 108, 8.). + Vide (II. 11, 18.). The Gotams musing paced the cottage-gromd, 360 And thought-that sportfal calves then jumped sround, Some roll, some run,-come friek, zome dance, some leap; When lo! the coms-all bellowed long and deep. Gotams descrying them rejoined -with joy. Now swelled-the-heart of every playin! boy. As when the land.is parched ; the sky on fire; A scorching wind ;.8 burning sun in ire; The hungry tiger.in his lair-oppressed Pants:sad-and lolis his tongee with heat impressed; The mid-day xuys-a fiery eurtaim hold— 370 Such plight may try a heart though ever bold, A weary traveller :much by thirst distressed, Found dreadful hills on bills unchanging pressed, Behind a hill a shady eorner sees And finds &amp; hoat-affording homely ease. Conceive his joy with feelings in its train, With joy like this resounds the cottage-plain. Bellowing cows and calves their manger greet; The Gotams find the cottage-plain as sweet. They leap, they run, like kids they frisk away. 880 “ The calves have come” they sing in chorus gay— “ The calves have come, our friends, our joy, Give them some grass, come, hasten, boy ! Come softly, wait. ‘The wind prevails. They come : how:they uplift their tails!" A joy divine the swelling notes inspire, When lo! depression damps their mental fire. A Gotam bold who searched and lagged behind Limping returned there, sad m heart and mind. Sharp marks of blows his face distinct reveals. 390 Each Gotam now himself thus wounded feels. The boy uneasy on 8 mat was laid, When with his friends, he felt his nerve unmade; But on his ruthless foes when he advanced, He seemed as if &amp; steed unbridled pranced. Each Gotam anxious now to him attends, And all his watchful care and kindness lends. Sweet sympathetic feelings touched his mind, Which sweet attentions as in fetters bind. When drugs in water mixed with drugs then known 400 Were given, the boy conversed without a groan.</p>
+<p>“ Happiness let this water bring.”</p>
+<p>Of all enjoyments pure a spring,<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">42</a></sup> 8. THE Rial.</p>
+<p>Resplendent water! take a drink.</p>
+<p>From thee let pain distressing shrink.” ‘When drugs the sire with sweet affection gave, The boy narrated slow his action brave :— “They came, I marched, my ox a rampart made.* The leader brave to fight with horns easayed.</p>
+<p>410 Bat all the robbers pulled my ox away, Hero experienced ! then he came to bay. I felt myself determined now to fight, As if a dwarf excelled a giant’s height. Ravines before them dread and deep appeared,t Sudden my ox took fright, the end I feared. The robbers came on me with swords arrayed; I looked to heaven and then to Indra prayed :— Comfort of those who seek thy aid !{</p>
+<p>Of strength supreme a source,</p>
+<p>This dread ravine thou, Lord, hast made;</p>
+<p>420</p>
+<p>Thou art my last resource.</p>
+<p>Yes, oft dost thou the cows relieve,</p>
+<p>‘Whom the strong Dasas always grieve;</p>
+<p>Now let them feel thy force.<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">43</a></sup><sup id="fnref:p49-2"><a class="footnote-ref" href="#fn:p49-2">44</a></sup> Up-sprang a Keatriya :} his pace not slow His weapons bright, with zeal his features glow. A stag he followed fast as lightning flashed,. How quick he rode ! through space a meteor dashed. He came observing my condition dread, Fear in my foes his angry features bred. 430 He sees and bids them all'to yield their prize; Him they obey, in me new feelings rise. Whence he and why appeared, no clue I gained, His opportune assistance I obtained. Joyful the Keatrat then put on this sword _ Around my waist. ‘ The sea of life to ford Onward, triumphant, this unrivalled wield,’ Said he, ‘in war and every battle-field. Warrior ! a better gift I have not made To thee as yet more brilliant than this blade.’ 440 I sought my friends, this place, its music gay, Then the distinguished warrior went his way.</p>
+<p>Oh, glorious Dawn ! the birds now warble sweet.§ Oh, source of light, let darkness hence retreat. On trees and plants a charming freshness glows|| t A chivalrous warrior. § Vide [II. 48.].</p>
+<p>|| The description of the Gotama is based onthe hymn offered tothe Dawn. Vide (I, 118, 19.). ‘The breeze, awakening high ambition, blows. Its charming pathe the cottage-ground arrays ;# A rippling light in magic motion plays, — Reviving life, in sympathetic joy. The Dawn so beautiful, so young, and coy— 450 The blushing Dawn her bridal charms unfolds, And joyous Day her hand delightful holds. Our cottage-ground is strewed with flowers fine, And blooming roses spreading scents divine.” The Gotams heard their friend’s inspiring speech; And warriors, fresh and strong, the cottage reach. The sire his pupils called and softly said :-— * Some warriors come With shining arms arrayed ° To greet this Gotam, aye, our warrior great, Whom worldly glories greater still await. 460 Let him complete his course of studies high, And to the worldly life now let him fly. I know the Keatriya—a damsel young Secured have I from many stars among.” f<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">45</a></sup> The Gotams smiled, and felt a sentiment Which to his speech a novel sweetness lent. The youthful Dawn this sweetness soft increased; As the grand orb of light her vestments seized. The Dawn already beautiful and bright, The cottage-ground presents a charming sight. 470 By God delivered from depressing gloom, The tender features of the pupils bloom. The fair the guests delight with shining arms, Whom central brightness dazzles with her charms, A damsel bathed in glorious lustre mild As if their minds a vernal moon beguiled. Her slender form with beauty laden bends, To beauty growing charms her coyness lends. Her fascinating features brighter seemed, In which a mind improved by knowledge gleamed. 480° Attractive freshness soft her eyes revealed, Through which a heart well disciplined appealed. The warrior-Gotam now his friends surround, Sweet smiles his manly features shed around, To which new charms his moral strength imparts, On which a hopeful heart rays brighter darts. Glances of love exchanged, their features vied. A conquest of his strength her beauty tried. The Risi’s wife—a lady old and grave— Charming solemnity her presence gave. 490 The pair are wedded : joy unbounded springs. With pious hymns the sacred cottage rings. The sage, his pupils, warriors, lady old, The charming bride, the bride-groom brave and bold— All join in singing hymns, inspiring sweet; The Brahma* and the Keatra joyful groct. “ Warrior ! thy strength to God belongs,</p>
+<p>Seek the poor, quickly hie. To help the Aryas Indra longs;</p>
+<p>The D&amp;sas dark defy. 500 Indra let Aryas all revere; Keatra and Brahma ! joyful cheer:</p>
+<p>Aryas in virtue vie.” « Beauty and strength the hero seeks:t</p>
+<p>Let Ksatra manly wait.<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">46</a></sup><sup id="fnref:p53-2"><a class="footnote-ref" href="#fn:p53-2">47</a></sup> Enlightening Keatra Brahma speake:*</p>
+<p>Let warriors all be great, Let knowledge teach a doctrine right; Let knowledge true and strength unite,</p>
+<p>Let ignoranee skate. +” 510 4* May warrior-Gotam young delight</p>
+<p>“Always this charming girl— Uneeasing source of holy light,</p>
+<p>Banners of joy unfurl. Succeed in every battle-field, Warrior ! to evils never yield.</p>
+<p>Accept this priceless pearl.” “Oh Lord, Thou source of mercy great !</p>
+<p>To this pair grant true weal. ’ In prayer we all our God await, 520</p>
+<p>The fate of sorrow seal. Let now the earth and heavens grant Happiness, we for mercy pant.</p>
+<p>Oh Lord, we humble feel. Let strength and beauty joyful meet: This pair let love angelic greet.” t<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">48</a></sup> The musio filled the air: the youths sedate - To whom the sire addressed these words of weight :-~ “Qh scholars! now your minds pure arts engages Their niceties you master page by page. 530 Alas! how few succeed in their pursuit ! Some scholars deep research and learning suit, ‘The charms of warfare some ambitious seek, fSuch here as love to stroll in forests bleak, And never paas the inner threshold deep Of knowledge, as within they cannot peep, Oh sacred knowledge, fountain great of speech How few indeed the truth eternal reach ! Some higher and others lower rank attain; Glory as different the scholars gain. 540 But who can nothing learn, his fate is sealed, Despairing must he hold the plough afield. that the marriageeacooant we have given in our poem is puzzling, end that the way of courting is not distinctly marked. But it is necessary to observe that the Indian Arya always speaks of his love indixectly and metaphorically. The Western Arya is direct and rether vehement. The star, for instance, (Rohint near the moon) is described by an Hastern Arya, and the lady loved perceives the devotion of the Jover. Thisis a characteristic trait which distinguishes the Eastern from the Western Aryans, Throughout the RAmA&amp;yana, the Mah&amp;bhirata, the lyrics and the dramas of the literature of the ancient Indian Aryas, nothing eqn be discovered which is to be compared to the ungraceful epithets which an English lover layjshes on the object of his devoe</p>
+<p>‘The last verses of the (X. 85.) hymn are touching, This Cotam greet haa mixed with Ksetra brave, And learnt his art, onr sacrifice to save From Disas whose marauding plans distress, Oh warrior, onward, battling onward press,” Now ends the blessing, all their arms up-raise; And lost in meditation, standing, praine 5 ‘Galm all, no word was heard, no lip was moved 5 But all the mental powers active proved, 550 Like statues atill they stood around the fire, Among them towered aloft the pious sire. Placid his looks, and grand his placid form, He stood, his mind was moved : his feelings warm, In high access of mind he sobbed and prayed, Its hidden depths his mind absorbed surveyed.* The inner spiritual heights now glorious seem 5 Where prayerful love and hope continual stream, A glorious light about it Tapa sheds, Engrossing th’ infinite, his fancy spreads, 560 The inner fires of mental feryour blaze.f A sight divine his higher musings raise— A central light pure light in light surrounds,<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">49</a></sup><sup id="fnref:p56-2"><a class="footnote-ref" href="#fn:p56-2">50</a></sup><sup id="fnref:p56-3"><a class="footnote-ref" href="#fn:p56-3">51</a></sup> In which trae sympathetio love abounds. A holy light the godly vision raised Upon his features as he inly praised * :—~ -</p>
+<p>“T see—the winds that blow, the glowing sun,</p>
+<p>The mighty lord of clouds, all glory one.</p>
+<p>Agni by whom our sacrifice ia done,</p>
+<p>And who pervades the sky, all glory one. 570</p>
+<p>The softer light by which the night is won,</p>
+<p>Or healing power of planta, all glory one.</p>
+<p>The balmy waters which perpetual run</p>
+<p>Affording health and. wealth, all glory one.</p>
+<p>Delightfal rain, of firmament the aon,</p>
+<p>The home of health and truth, all glory one.f</p>
+<p>Lord! the Aryas dost thou raise,t</p>
+<p>Thy eternal truth they praise.||</p>
+<p>All love, goodness, § pious duty,*</p>
+<p>Mighty justice,t brightest beavty,t . 580.<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">52</a></sup><sup id="fnref:p57-2"><a class="footnote-ref" href="#fn:p57-2">53</a></sup><sup id="fnref:p57-3"><a class="footnote-ref" href="#fn:p57-3">54</a></sup><sup id="fnref:p57-4"><a class="footnote-ref" href="#fn:p57-4">55</a></sup><sup id="fnref:p57-5"><a class="footnote-ref" href="#fn:p57-5">56</a></sup></p>
+<p>In thee centre, endless brightness |*</p>
+<p>These demand our pious rightness.</p>
+<p>Time and space how small their power !.</p>
+<p>Heavenly Grace, do mercy shower.” The first libation due to powers on high— ‘Who ride the winds, and who control the sky, ° Who rule the waters, who bestow the light, Or spirits pure which whet the inner sight,— The sparkling soma simple jars adorn. How sweet and rosy now the charming morn! 590 Rich marriage-gifts the youths assembled cheer. High blazed the sacred fire majestic near. The warrior-Gotam, and his charming bride ‘ Approach the sage, and feel ennobling pride. With folded arms and humble eyes devout Whose love a soothing influence sheds about,. The saintly sage the blooming youths beseech :— “Q Lord, to us our daily duties preach.” With eyes that hold attention as a spell, With features that ungodliness dispel, 600 With majesty which conscious hope displays,</p>
+<p>© Vide (VL, 18, 2.). + Vide (VI. 18, 2.). A source of knowledge pure, the Riai says :~- “O Aryos, life the Jews easential ahows—* A composition, gustenanes, repose.f The mighty intellest that rules supreme Creates a mediate and eternal stream Of infinite expanse of time and space,{ Which objecta—all unknown and known—embrace,§ Developing a double power and atrong,* Which brings forth truth and falsehood—right and wrong. ¢ 610 The one developes all destructive Jaws, Collapsing chaos dark, replete with flaws ;f The other forms, developes and sustains Whate’er the world’s constructive growth ingrains.§ Original constructive power desires||</p>
+<p>* See the hymns where the words Yoga and Ksema occur,<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">57</a></sup><sup id="fnref:p59-2"><a class="footnote-ref" href="#fn:p59-2">58</a></sup><sup id="fnref:p59-3"><a class="footnote-ref" href="#fn:p59-3">59</a></sup> To form the universe, and pull its wires. The softer attributes like meray eope With this conatructive stronger power for scope. * Mercy exhibits its sustaining grace : ¢ Thus the three elements each other brace. 620 Always each other right and wrong oppose—f Why do they ? Every answer doubtful grows. Perpetual growth in righteousness allowed, Growth'intellectual checked however proud. §<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">60</a></sup><sup id="fnref:p60-2"><a class="footnote-ref" href="#fn:p60-2">61</a></sup> Into the mysterious dark mea tries to pry. He fails to know how works it, whence, and why. Man should depend on God for knowledge true, Man helped by God, succeeds or he must rue His self-conceited philosophic flight, And piteous, disappointed, painful plight. 430 An intellestual mystery deep surrounds Any great sage whatever be his grounds. Into the mystery dark he seeks to pry, His grasp transcends itself though ever high, His intellect embarrassed, mind aghast, Power of conception baffled at the last, Humiliated now he helpless feels, Yes ! beaten, wildered, baffled, fancy reels. Yet onward man a flight unchecked can take, And spiritual progress infinite doth make ;* 640 No mystery and no darkness him surround, f And perfect light discloses paths around. The truthful mind aspiring feels its sway; Though downward drags the evil all the way. f<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">62</a></sup></p>
+<p>tet te eta ag dle emit de The evil mind at first so deadly seemsy-e~ 9 9 That fraught with sin,-it chokes /all'epiritwal streams.® Its tricks beguile.:- its offers falsely bright.t "Temptations fascinate,—delusive light: * To falsehood.prone, deceives the-ovel mind, {fi "4" And seeks such means .as-fancy charth and blind.§ 560 The purer mind creates-a purer light,]: -' * Checks evil turns, enlightens tempting night,* Condemns the false, approves the true and guides.f All pleasant sins desired it shuns besides. Thus these two minds maintain a constant strife ;f The true, the spiritual soul attains to life|] Always affording godly knowledge pure. Temptations, transient pleasures, falsely lure.§ ' The evil one is checked in evil deeds, Its joy so transient, pain unending breeds. 660 All lusts a panoramic scene display— Brittle, delusive dolls of varnished clay. Patience to truth devoted onward goés,*</p>
+<p>* Vide (IIL. 55, 8,). The whole hymn emphatically states :— “ Mabat.devinim asuratvam ekam” on which the hymn in this poem ending in “all glory one” is based.</p>
+<p>+ Vide (III. 20, 8.).</p>
+<p>fT Vide (II. 24, 6.). Vide (VIE. 104; 12.).</p>
+<p>§ Vide (11L..56,1.). J Vide (VII. 35, 2.) and [III- 1, 21.].</p>
+<p>* Vide [IV. 17, 18.]. &#36; Vide [X. 100, 7.].</p>
+<p>Y Vide (VII. 104, 12.]. || Vide [VI 1, 10.].</p>
+<p>Vide [VIL 1, 22.]. # Vide [VIL. 6, 6.]. And e’er unchecked eternal pleasure sows. The evil passions kindle flames of ire, Oh ! mightier than a conflagration dire, Devouring forests vast, destroying all, Building a high gigantic smoky wall, And hiding all in shades the starry heights ;* (Spectators piteous eye the ruined sights) 670 Thus flames of irritation burn the mind,. And nothing but its ruins leave behind. The pious mind produces peace profound,f Surpassing Ganges spreading charms around,t And fertilizing soils along its course,— Of long and happy life a fruitful source. The evil mind produces envy dread|| And chokes of happy peace the fountain-head. The purer mind breeds sympathy for man; No matter what his caste, his tribe or clan.§ 680 Thus feelings godly and satanic jar,* As these or those succeed, peace nigh, or far. This contest not confined to human mind, - ® Vide [I. 58, 4-5.]. + Vide [T. 89, 6.].</p>
+<p>ft Vide [VII. 95 and 96.]. These hymns are devoted to<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">63</a></sup><sup id="fnref:p63-2"><a class="footnote-ref" href="#fn:p63-2">64</a></sup> Sins inward raging dread expression find. The evil mind incarnate Disas show,— Of faith devoid, not sacrificing, low.* The purer mind incarnate—Aryas pure— Whom fleshly lower passions little lure.f A magnanimity derived from God And charity the Aryas show abroad.t 690 Aryas and Dasas strikingly contrast,— A gulf between the two, a distance vast, As incompatible as night and day, Indra, our guide,* while Vritra leads astray. |{ Indra, our Godt and Dasas Vritra leads; God’s grace we seek] ; they pant for evil deeds. Its happiness our life to fapa owes; By grace divine the moral tapa grows. The essence of a sacrificial rite— To think, to feel, to say and do the right. + 700 Thoughts right and charitable facts create, And feelings right self-sacrifice dictate.<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">65</a></sup><sup id="fnref:p64-2"><a class="footnote-ref" href="#fn:p64-2">66</a></sup> Right epeech, expresses. all she,inser thaaghti;|| Right acts the inner sanctions geal uniaught. This is tapa—tha form of. sacrifice,” The fruitful souxog, of, godly actions, wise.t Tapa—primeval,sacrifice divine, Tapa the ways of duty .strict assign, Tapa, the motive power first.and great, Tapa sustains the sky and earth in state,t 710 Tapa our will with purity imbues, Onur conscience and its power Tapa renews; Guided by Indra, let us seek the juat, Depend on grace divine, and clean the rust With which our souls the evil mind encrusts. As every Arya true in Indra trusts; As every Arya seeks the righteous way, By which our ancestors have gone away To the heavenly seats where joy eternal smiles || Both of pure hearts and minds devoid of wiles.” 720</p>
+<p>|| The definition of Tapas as given hero is based on (X.190, 1. and is confirmed by the dicta in the first chapter of Shatapatha.<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">67</a></sup><sup id="fnref:p65-2"><a class="footnote-ref" href="#fn:p65-2">68</a></sup> The lecture ends, the diidianse humbly bow, _ Affected deep at heart they ihaké a vow _Of righteous life obéyitig thie dictate Of conscience thrilled by toitthhiig Words of weight. The wartiors stood up bredthing valour great. The pupils full of innocende await A future bright with aspirations fraught; Their feclinge roused ennoblirig tapa sought. Now moved by charity the guests desire Self-sacrifice, and thus obey the sire. 780 The heart of warrior-Gotam largely swelled, Resolves of tapa austere inward welled. The damsel touched no painter e’er portrayed Such light of love upon her features played. The aged lady drinks the accents sweet, Soft gravity and love her features greet. Observing what effect his lecture thade, The sire his thoughts in prayerful hymns arrayed :— “ Ob, God! our Lord ! to thee we pray :*</p>
+<p>Raise Aryas, grant them grace. t 740 We humily ask of light a ray,</p>
+<p># Vide [II. 21, 6.]. + Vide [VI. 1, 12.).</p>
+<p>That Aryas may embrace Strict vows of tapa-sacrifice; Let them to righteous valour rise,*</p>
+<p>In thee trust let them place. Our God, our Father, Mother aweet,f f¢ For friendly aid our Lord we greet.”’|| “ Grant worldly power and worldly wealth,§</p>
+<p>Give to our foes no place.* Let us enjoy our days in health.t 750</p>
+<p>Diseases all efface ;* Their ships triumphant in the world,f. And flags of glory high unfurled,§</p>
+<p>Their foes let Aryas chase. Our God, our Father, Mother sweet, For friendly aid our Lord we greet.” The Risi sat absorbed, his pupils deft Knowledge pursued, and guests rejoicing left.<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">69</a></sup><sup id="fnref:p67-2"><a class="footnote-ref" href="#fn:p67-2">70</a></sup><sup id="fnref:p67-3"><a class="footnote-ref" href="#fn:p67-3">71</a></sup><sup id="fnref:p67-4"><a class="footnote-ref" href="#fn:p67-4">72</a></sup> All accident reject, and essence take; Pure essence modes and forms can never make. 760 The essential godly truth the Risi knew— Loved, prayed, believed, enjoyed the just and true,— Above all fleshly worldly feelings soared, And sought what worldly comforts Indra poured. Nature admired, he rose to Nature’s King. To God he prayed and praising him would sing. Oh Risi great, thy glorious mantle throw On modern Aryas—those who do not know That glorious deeds from glorious tapa rise. Risi, may thy example make us wise. 770 (Opinione of Scholars and of the Press)</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0069.jpg" alt="Page 69 of the scan: a picture, a plate or a page with little text." loading="lazy" width="459" height="757">
+<figcaption><strong>Scan page 69.</strong> Page 69 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 22–69 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Risi:_A_Poem_Explaining_the_Daily_Life_and_.../nid=2558322">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p23-1">
+<p>Vide (X. 177, 1.) The verse is interesting as describing the action of the soul on itself.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>Vide (I. 47,10.) and (1. 60, 5.) The Kanvas, Gotamas, as well as others, praised their gods together.</p>
+<p>T Complicated sacrificial rites do not appear to have been per formed by the Risis, for the complicated machinery is not mentioned. “The hymns were recited by way of invoking gods at the time of their simple sacrifices.</p>
+<p>[Skt.] The following five lines are based on innumerable utterances of the Risis who seldom speak of being dejected ; but perpetually call on the name of God invoked as Indra or VAyn or Agni. Vide, however, (X. 73, 6.) “ Gods as if dancing” is a significant phrase. - The word “ immortal” is too often applied to Heavenly powers to need a reference.;&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-3">
+<p>Vide (X. 72.) The hymn speaks of infinity producing s&#160;<a class="footnote-backref" href="#fnref:p23-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>Vide (X. 72, 6.)</p>
+<p>f Vide (X: 131.) The hymn is interesting from different points of veiw. It is repeated in the Taittiriya, VAjasaneyi and Atharva Sanhités. Some scholars state that the pronoun Kah and ite forms are used by the poet for expreasing his scepticism. This ‘is a mistake, for the tenth verse distinctly affirms—“ Oh Praj&amp;pati, none other (than) thyself holds all the existences. Let that fruit be (given) to us for which we sacrifice to thee: may we be the lords of treasures.” The authors of the Brdhmand&amp;ni as well as of the Upanisads, and Patanjali, the great grammarian and exegete, interpret Kah as used in this hymn into Prajipati: Qeng is used in a Zendic GAth@ in the sense of the sun. Are they aj]&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>Vide Mathew’s Gospel ( IV. 11. ), for instance, to see what fanctions our Christian brethren assign to angels. Tio see what position the gods occupied in relation to the Supreme Being now addressed as Indra and now as Prajapati, the hymn (IV. 26.) of the Rik-Sanhité deserves to be read. It distinctly statea—“I (God) cause rain ; I move waters, and all gods do my will’ Many hymns, but specially (II. 19.) of the Rik-Sanhita, show what the power of Yndra was considered to be. He was the great God of the Aryss. The statement as to gods being like angels is supported by Agni and other gods at times being called mere messengers. Bead thé hymn (V. 8.) of the Rik-SanhifA, especially the first line of the eighth verse. Read gleo the hymn (X. 125.) of the Rik-Sanhitd which establishes the relation between gods and the Supreme&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>Vide (VII. 11, 5.) of the Hik-Sanhité. The goda are called Jndra-jyesthAsas," that is, “ godsamong whom Indra is the&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>Barhis asa seatis often mentioned—the seat offered to gods. It is a mat made of rush.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-2">
+<p>The following lines are based on utterances in the Rik-Sanpité, too many to he referred to here. Darkness is identified with&#160;<a class="footnote-backref" href="#fnref:p26-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>The idea of the chorus is based on the invitation often made to aingers—seo (1.7, 1. and 10.) and (V. €&amp;, 1.) “You sing in an absorbing strain for Mitra and Varuna.’’ Sometimes musical instraments like a drum (Dundubhi) are mentioned. Vide (VI. 47, &#36;1.) + Vide (I. 59, 5.)&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-2">
+<p>Vide (III. 8, 10.) + Vide (I. 72, 7.) - &amp; Vide {1. 75,4) [Skt.] Vide CX. 4, 1.] @] Vide [I. 80, 12.)&#160;<a class="footnote-backref" href="#fnref:p28-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>Vide [VII. 102, 1.] Notice the words “an ox just born” in [VII. 101, 1.] This is expressed by “merry” in the line, the idea which the Risi meant to convey; “ Rumbling” is expressed in the original by “ roarig.” Vide [VII. 102.] hymn known among the Vaidikas as rain-hymn.</p>
+<p>TI Barley occurs in the hymn referred to. Berry is used here to express the notion of vegetables in general as expressed in the original. Besides, the necessities of poetry crave the indulgence of a particular being mentioned in the place of a general ; but Séyana enlarges Yavasa‘ into OusadhyAdilaksanam annam.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-2">
+<p>(VI. 1,10.) + Vide [VII. 29,-8.]</p>
+<p>T Vide [1. 140, 12.] [Skt.] Vide (VII. 1, 15.]&#160;<a class="footnote-backref" href="#fnref:p29-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-3">
+<p>Tho Risi is justified in talking of Agni in this strain as if heis more than a mere messenger of gods. His notions of fire or Agni were large and deep. He saw his Agni -in- the svtn} in lightnings, inthe resplendent light of stars of ‘the: firmamest; in the&#160;<a class="footnote-backref" href="#fnref:p29-3" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>The whole of the 9th Mandala with the exception of a “tow hymns is devoted to the Pavamfna Soma. The places in which the Soma grew, the way in which it was bought, received, prepared, offered, and drunk—all this is musically described. Reference to particular hymns, therefore, is not necessary.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>(IX. 9,7.]. In the original “ prepare wa 8 for new hymns, and tux light, that is, inspire us” occurs. “Hore the indicative is [Skt.] for the imperative used in the original.</p>
+<p>t [X. 5, 1.]. In the original occurs :—* He (Agni) knows our heart or desires.” Vide [X. 67, 1.]. Vide also (VII. 101, 5.).</p>
+<p>[X. 20,1.]. The original is“ Rhadram no api vitaya manah.”*</p>
+<p>#* (X. 18. ] hymn is beautiful.</p>
+<p>} Vide (1X. 63, 8.], and [IX. 96, 18.]. often used'to need any special reference. Vide [X. 149, 5.]:—the sun is called “A pillar of gold.”&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>Vido [X.170.]. The sun is called the destroyer of Vritra or clouds in the second verse ; and in the fourth verse, “‘ he lights the earth with his flame” occurs.</p>
+<p>tT Vide [IV. 57, 4.], and [IV.57,8.]. Kesetrapati isa tutelary god of fields. Sita isa name of a furrow. And Lady Sita is believed to have sprung up from the earth..&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-2">
+<p>Vide [X. 87, 4.]. [Skt.] [X. 87, 6].</p>
+<p>[Skt.] Vide [II. 85, 8.], and [V. 88,8]. t Vide [X. 87, 10.],</p>
+<p>[Skt.] Vide {TIT. 62, 7.]..</p>
+<p>[Skt.] [VI, 56, 6.], and (VI. 58, 8-4),&#160;<a class="footnote-backref" href="#fnref:p31-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>Vide (VI. 58, 2.). vide (I. 115, 1. ). ming ased on&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>The follo ten lines are b: charming verse,&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-3">
+<p>“ Face of gods” is the translation of Devinfmantkam in (1.115, 1. ]. Ibeg humbly to dissent from our learned Sayandéch&amp;rya so far as his commentary on this phrase is concerned. Collation of different passages where the word an{kam is used, supports my translation. Vide for stance (I.118, 19.) where the Dawn is beautifully called “ mother of gods and face of the firma-</p>
+<p>f Vide ( VI. 2, 11,). [Skt.] Vide ( Y. 82, 6).&#160;<a class="footnote-backref" href="#fnref:p32-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>Vide (VII. 85, 12.). It is quite common with the Risis to include their cattle in their prayers for comfort and peace.&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>“Savo us from misconduct (Durita)” isa common prayer.</p>
+<p>T Vide (X. 2, 5.).&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>Vide (X. 89, 2-8.).&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-2">
+<p>“Sing of him (Pragfyata) in different ways with songs (gith&amp;), with hymns (sikta), with songs of worship (arka).” Such expressions are to be met with in the Rik-Sanhita.</p>
+<p>[Skt.] Vide (IV, 22, 4.).&#160;<a class="footnote-backref" href="#fnref:p35-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-3">
+<p>Read the hymn (X.121,). There are more than ten hymns like this which have the power of overpowering the heart. They enforce large views which lift up the mind above iteelf. Read for&#160;<a class="footnote-backref" href="#fnref:p35-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>Vide (I. 64, 4.). Ihave developed for rhyme’s sake the idea expressed by the word “‘ chitra” used in the verse quoted.</p>
+<p>T Vide (I. 114, 5.). “We invoke the refulgent clotted [Skt.] Kapardinam Vardham” are the original words. Rudra occurs as @ noun both in the singular and plural numbers. He represents the stormy firmament—the father of winds. Rudra-Vartani also occurs which means “the path of storms.” ‘Riding storms” occurs in English poetry.</p>
+<p>[Skt.] Vide (X. 149, 4.) where cows are spoken of.</p>
+<p>[Skt.] Vide (X. 168, 1.). + Vide (IV. 38, 6.].</p>
+<p>[Skt.] Vide [X. [Skt.] whole hymn beautifully describes forest-scenery.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>Vide [III. 8, 9.] where the word “shrenishas” is used.&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>Prajépati all this,” the sire replies,&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-2">
+<p>His greatness to the worlds his work implies, Above his greatness, mercy God reveals, [Skt.] All space is seen in deep enveloped [Skt.] Great power about us all abundant seent His glory tells, or nothing does it mean P Eternal truth His form—eternal light,* Infinite all through space declares Hist might. Our sacrifices—forms of godly willt— 190&#160;<a class="footnote-backref" href="#fnref:p37-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-3">
+<p>These questions occur in (X. 111, 8.) where apam is used. Apas in the pulural means firmament perhaps from its resembling the expanse of the occan. “ Aditi” expresses “infinity.” Ap&amp;m must refer to “infinity of space ;”’ but the two notions appear, s0 far as the Risis are concerned, to be interchangeable. The whole hymn deserves perusal.</p>
+<p>Vide (X. 121, 10.).</p>
+<p>T Some gods like Indra, and Agni, are called the suns of ‘power (shavas).</p>
+<p>[Skt.] Because they are the sons of power, their protection (avas) is so often sought, and it is as readily given. This is summed up by the word—mercy.</p>
+<p>[Skt.] “Nabbas kim dsid gabanam gabhiram’’ occurs in (X. 129,</p>
+<p>ft Vide (X. 129.5). Mark the worde—rashmi and mahimdna and read the same along with (X. 90, 2 and 18.).&#160;<a class="footnote-backref" href="#fnref:p37-3" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-4">
+<p>The wonderful expanded starry light (Dyous) which causes great obeisance and picty is an index ofeternal truth. Vide (I. 164, 11.) and [ VIII. 59, 4.].</p>
+<p>[Skt.] Vide (VIM. 6, 26.] where the words—mahin, apdra, ojast ocour. The idea is beautifully expressed in the verse.</p>
+<p>t Vide [X, 88, 7-8-9]. [Skt.] Vide (X. 127.). This hymn describes a night.&#160;<a class="footnote-backref" href="#fnref:p37-4" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>The story is based on many references in the Rik-sanhité to cows, calves and Dadsas stealing them. But there is one hymn devoted to cows exclusively. Vide (VI. 28.). It sums up all the main points about cows, calves and thieves touched upon in this poem.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>The Rik-sanhité is fall of such sentiments. &#36; Vide (I. 180, 8), (II. 20, 7.), and others. t Vide (X. 149, 4.).&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>Vide (X. 71, 6.). The original is—He does not know the “way of virtue.”” The contrary is true of good men. Vide [X. 66, 13.].&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-2">
+<p>Vide (VII. 20, 9.]. Mark the words—RAéyaskimo jaritéram ta gan.. tT Vide [X.190,1.]. Formal truth and law are produced from tapas.&#160;<a class="footnote-backref" href="#fnref:p40-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>The whole of this prayer of the Risi is based on the beautiful hymn [II. 12.]. It is easy and deserves attention.&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-2">
+<p>Vide [X.191.]. The hymn is interesting from a devotional point of view.</p>
+<p>t Vide [X. 81,6.]. “May Indra grant us Heaven: may other people about us be confounded.”</p>
+<p>[Skt.] Vide [IX. 67, 21.]. Vide again [VI. 47, 8]. “Thou takest us to a place where there is no fear, but light and peace.”’&#160;<a class="footnote-backref" href="#fnref:p41-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>Vide (I. 24, 7.]. Mark the words—Antah nihitah ketavah. t Vide [TII. 89, 7-8.]. [Skt.] Vide [VII. 104, 19-18.].&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-2">
+<p>Vide [VIL 10, 8.]. + Vide [VIL 18, 1.] and [X. 67, 8-4}. [Skt.] See all the hymns where “Ydyam pita svastibhis sad&amp; h” ocours. It isthe burden of many hymns.. also [VII. 82, 15.]. [Skt.] Vide [VITI. 35, 4.]..&#160;<a class="footnote-backref" href="#fnref:p43-2" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>Vido [X. 127.]. This hymn describes the progress of night from the evening-twilight to the next morning.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-2">
+<p>Vide (X. 54, 6.). t Vide (VI. 24, 3.).</p>
+<p>[Skt.] Vide [VIII. 12, 30.]. Vide also [X. 89,4.] and (VII. 27, 3.).</p>
+<p>[Skt.] Vide [X. 11, 2.]. t Vide (I. 181, 4.), (IL. 12.), and (VIII. 14, 16.). [Skt.] Vide (X. 42.). [Skt.] Vide (VIII. 16, 7.). Indra is called “ [Skt.] or prayerful. This verse is important, no matter what sense of the word Brahm&amp; is taken. We have taken it in the sense of prayerful. That “Indra ia prayerful.” isa sentiment which a Risi alone could feel. Those who are accustomed to sing a psalm when they pray, and watch the state of their own minds, can easily realise the statement of the Risi. God is realized “in truth and spirit’? when the mind, concentrated upon itself, and moved by the harmony of a psalm, rises superior to every thing fleshly and feels the power of the spiritual.&#160;<a class="footnote-backref" href="#fnref:p45-2" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>#* Vide (X. 9.). The hymn is devoted to the commendation of the virtues of water.&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>This is based on many references to a bold ox in the Riks.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-2">
+<p>Vide [V. 16, 5.}. .t Vide [TY. 21, 7.}.&#160;<a class="footnote-backref" href="#fnref:p49-2" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>The hymn of VAstos-pati is interesting historically and poetically. Vide [Skt.] 64.)</p>
+<p>T Mark the word Vareyam in (X. 85, 28.). The commentary of Séyana gives grounds to believe that the father of the bride-groom made the first proposal to the father of the bride, now-adays the father of the girl goes about seeking for boys.&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p># A learned Arya,—a priest by profession.&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-2">
+<p>Vide (VIII. 35, 5.). # Vide the well-known Purtsa-Shkta already referred to,&#160;<a class="footnote-backref" href="#fnref:p53-2" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>Vide (X. 71.).</p>
+<p>ft Vide (X. 85.}. The whole sikta is interesting, for it pro« pounds a theory of marriage and beautifully blends the subjective with the ebjective, An English writer obecrves in a letter to us&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>Vide (X. 67, 4).&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-2">
+<p>Vide the well-known Purfsa-Sikta already referred to,&#160;<a class="footnote-backref" href="#fnref:p56-2" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-3">
+<p>The following three lines are based on (VI. 9, 6.). -&#160;<a class="footnote-backref" href="#fnref:p56-3" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>Vide (VIII, 6, 8-9.).&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-2">
+<p>Vide (X. 98.), [Skt.] 98.), and others. On these hymns, all the lines ending in “all glory one” are founded..</p>
+<p>LT Vide (V. 15, 2-8.) and (V. 28, 4.).</p>
+<p>[Skt.] Vide (VT. 47, 18.). . [Skt.] Vide (V. 26, 6.); (V. 22, 1.). The word Pren&amp; deserves attention, vide (X. 71, 1.).&#160;<a class="footnote-backref" href="#fnref:p57-2" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-3">
+<p>Vide (X. 183.). The hymn is important as showing the ecling of piety and its bearings.&#160;<a class="footnote-backref" href="#fnref:p57-3" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-4">
+<p>‘Vide (VI. 9, 45.).:&#160;<a class="footnote-backref" href="#fnref:p57-4" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-5">
+<p>Mark the phrase “ Ato dharméni dhfrayan.”&#160;<a class="footnote-backref" href="#fnref:p57-5" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>In the Rigveda, heaven ig described. But hell or transmigration of souls is never alluded to. ‘ Repose” is expressed by the ideas as developed in the (I. 164.) hymn of the Big-veda-Sanhita.&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-2">
+<p>Tho first portion of the lecture is based on (X. 129.) to the particular words and phrases of which reference is made.</p>
+<p>T This and the other lines are based on the expression: :—Antd avitam svadhayd as in (X. 129.).</p>
+<p>[Skt.] Vide (I. 89, 10.). # Vide (I. 164, 20.).&#160;<a class="footnote-backref" href="#fnref:p59-2" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-3">
+<p>Vide (X. 5, 7.). «. Fayre the words “ salilam”’ and “ temas” and “sat” in</p>
+<p>[Skt.] Notice the power of “sat” in (X. 129,).</p>
+<p>Notice the word in (XE, 198, 4.). The power of Kama in tol) often referred to in the Vaudika I literature to call for a special note, “T taptva ta” is the phrase which art C= ours when the creation of tha world or ita part is described,&#160;<a class="footnote-backref" href="#fnref:p59-3" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>Vide (VIII. 28, 8.), and (IX. 64, 28.). The word Krip&amp; originally means power soft and beneficial. Now it means mercy.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-2">
+<p>This is sacrifice—the essential part of it is an appeal to the mercy of God. It is the cause of Divine mercy; the cause is inseparable from the effect, T Vide (VII. 104, 12.).</p>
+<p>[Skt.] Vide (X. 129, 6-7.). Tho last line of this hymn is “who the president of this (the seen) in highest Heaven alas! knows it or not knows,’ This is the literal translation of the original. When this utterance of the Risis is collated, with “Sukritasya Pantham” in (X. 71, 6.)}—the way of righteousmess—or with the description of Heaven as given in the last hymn of the 9th Manda. la, it becomes necessary to restrict the utterance in question to mere intellectual difficulties, as distinguished from spiritual aspirations, The questions proposed in the 129th hymn are all based on intellectual difficulties. In the Rik-Sanhit4, not a single phrase is met with which betrays difficulties in the way of spiritual aspirations. In the passage we have literally translated, the poet doubtleas consciously introduces the phrase “highest Heaven” and speaks in charming words of the “ President of this.” Every utterance of the Risi has significance as belonging to an age of homogeneous thought and feeling and onght to be interpreted along with the utterances of other Risis.</p>
+<p>The Risi means by it that none can know the mystery which surropnds him. Intellectually, man is helpless, for the President Himself finds the intellectual mystery tao deep to be fathomed. This language among the devout and pious is common. It involves the use of what is called Katmutskanydya, The intellectual feebleness and inability cannot be better described. “He who is the President of the seen and who dwells in the highest Heaven even knows it or knows it not.’ The direct statement—that he knows it not—is not made. But the subjective doubt is expressed end the question is suggested—in view of this fact, what is man P&#160;<a class="footnote-backref" href="#fnref:p60-2" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>Vide (VI. 9, 5.). + Vide (I. 164, 4.).</p>
+<p>T Vide (III. 14, 7.); (III. 15, 6.); and (X. 71, 6. ).&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>Sarasvati. [Skt.] Vide [TII. 14, 6.].</p>
+<p>[Skt.] The five tribes are mentioned as constituting the Aryas among whom no caste existed during the Risi-period.&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-2">
+<p>Vide (XIX. 9, 14.] of the Atharva-Veda-Sanhita which presents the same idea in its developed form. # Vide [VII. 6, 8.] and [I. 117, 21.].&#160;<a class="footnote-backref" href="#fnref:p63-2" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>Vide [I. 182, 3.] and [II. 11, 18.]. t Vide [I. 55, 5.]; [I. 59, 2.]; and [VII. 99, 4.].&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-2">
+<p>Vide [X. 160, 8.]. [Skt.] 11, 18-19.]. t Vide [X. 45, 10.] ; and [II. 11, 18.]. J Vide [VI. 24, 8.]. Notice the word “ Dasyujitaya.” t Vide [X. 39, 3.].&#160;<a class="footnote-backref" href="#fnref:p64-2" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>Vide [IX. 118, 2.]. “‘RitavAkene, Satyena, Shraddhays, Tapasi.” Those words are very important.&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-2">
+<p>Vide [X. 167, 1.]. Indra conquered Heaven by tapas.</p>
+<p>T Vide [X. 85, 1.]. Interesting facts as to the notions of tapas entertained by the Risis can be collected from the Rik-Sanhita. we have culled, we believe, the most salient ones.</p>
+<p>Il Vide [X. 14, 6-7.] and the last but one hymn of the ninth Mandala throws sufficient ight on the Aryan views of Heaven.&#160;<a class="footnote-backref" href="#fnref:p65-2" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>Vide [I. 55, 6-7.].&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-2">
+<p>Vide (IT. 12, 5.Jand [1.108,5.]. t Vide [VI. 1, 5.]. t Vide [V. 18, 4.]. [Skt.] Indra is often called Sakha. [Skt.] Vide [VI. 49, 15.]. # Vide [X. 155, 4.].&#160;<a class="footnote-backref" href="#fnref:p67-2" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-3">
+<p>Vide (VII. 11, 2).&#160;<a class="footnote-backref" href="#fnref:p67-3" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-4">
+<p>Vide (X. 163.). &#36; Vide (X. 185, 4.) ; (V. 4, 9.) and (I. 25, 7.). [Skt.] Vide (VII. 85, 2.) and (X. 108, 11.).&#160;<a class="footnote-backref" href="#fnref:p67-4" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="opinions-of-scholars-and-of-the-press.html" class="md-footer__link md-footer__link--next" aria-label="Next: Opinions of Scholars and of the Press">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Opinions of Scholars and of the Press
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

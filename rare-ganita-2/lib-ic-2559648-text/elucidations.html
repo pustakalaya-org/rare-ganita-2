@@ -1,0 +1,684 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2559648-text/elucidations.html">
+<link rel="prev" href="dramatis-personae.html">
+<link rel="next" href="birds-flowers-and-trees.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>ELUCIDATIONS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#elucidations_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+ELUCIDATIONS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vidyapati: Bangiya Padabali (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vidyapati-bangiya-padabali.html" class="md-nav__link">
+<span class="md-ellipsis">
+VIDYAPATI: BANGIYA PADABALI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="krishna-purbbaraga.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. KRISHNA PURBBARAGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="radha-bayahsandi.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. RADHA BAYAHSANDI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="radha-purbbaraga.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. RADHA PURBBARAGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sakhi-shiksha-bacanadi.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SAKHI-SHIKSHA-BACANADI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prathama-milna.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PRATHAMA MILNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abhisara.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ABHISARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vasanta-lila.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VASANTA LILA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mana.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. MANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manante-milna.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. MANANTE MILNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="akshepa-anuyoga-o-viraha.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. AKSHEPA ANUYOGA O VIRAHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="punarmilna-o-rasodgara.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. PUNARMILNA O RASODGARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dramatis-personae.html" class="md-nav__link">
+<span class="md-ellipsis">
+DRAMATIS PERSONAE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+ELUCIDATIONS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="elucidations.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+ELUCIDATIONS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#elucidations_1" class="md-nav__link">
+<span class="md-ellipsis">
+ELUCIDATIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="birds-flowers-and-trees.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIRDS, FLOWERS AND TREES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+ILLUSTRATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="corrigenda.html" class="md-nav__link">
+<span class="md-ellipsis">
+CORRIGENDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#elucidations_1" class="md-nav__link">
+<span class="md-ellipsis">
+ELUCIDATIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="elucidations">ELUCIDATIONS<a class="headerlink" href="#elucidations" title="Permanent link">&para;</a></h1>
+<h2 id="elucidations_1">ELUCIDATIONS<a class="headerlink" href="#elucidations_1" title="Permanent link">&para;</a></h2>
+<p>The First Passion of Krishna Radha first seen</p>
+<p>‘She was a phantom of delight</p>
+<p>When first she gleamed upon my sight.’</p>
+<p>Wordsworth. 2. ‘Unstained,’ literally ‘without antelope.’ Indian fancy sees in the moon’s markings, not a ‘man in the moon,’ but an antelope (or a hare). Radha is flawless, and so lovelier than the moon itself.</p>
+<p>‘Sarm, viz. a#jana, otherwise rendered as kohl or collyrium, with which the lower eyelid is blackened. 10,11. A woman’s throat is commonly compared toaconch. The Shambhu</p>
+<p>(Shiva-lingam) is the nipple (cf. Nos. XVI, LXVI). The poet suggests that Radha’s pearl necklace seems to be an ambrosial offering to Shiva, made by Kamadeva, using the sacrificial vessel of Radha’s conch-like throat (cf. No. LI, 12). 12, 13. ‘Hevene y tolde al his</p>
+<p>That o nyght were hire gest.’ Radha excels the sources of her charms in every quality, so that each is put to shame. Cf. Prema Sagara, Ch. LXIII, and</p>
+<p>‘Straighter than cedar, brighter than glass;</p>
+<p>More fine in trip than foot of running roe. ..</p>
+<p>Fresher than poplar, smaller than my span.</p>
+<p>Shep. Tony (in ‘England’s Helicon’).</p>
+<p>‘Olifant,’—the elephant is commonly regarded by those least familiar with him, as a clumsy animal, probably on account of his size and weight. For the eastern poet he symbolises strength, grace and symmetry. The old form</p>
+<p>‘olifant’ is therefore used here as if to restore him to his true position by a slight suggestion of mystery.</p>
+<p>“The soft and graceful gait of an Indian woman is likened to that of an elephant ; and in the East, where a woman’s garments permit freedom of movement and sympathetic co-operation of the muscular system this is an apt</p>
+<p>166 comparison. In the West the natural swing of the hips, only possible in conjunction with the free, lithe play of the muscles of the foot and torso, is re-stricted and becomes jerky... The elephant has an exquisite sense of balance and most supple joints, and can even make obeisance with profound dignity.” F. H. Andrews, ‘fournal of Indian Art, X, 52. See also Max Miller, 5.B.E., Vol. XI, p. 46, note 2. To save the Worlds, Shiva drank up the poison that appeared at the churning of the Ocean, whence his throat is stained blue. The poet suggests that despair at the sight of Radha’s beauty was the real cause that Shiva drank.</p>
+<p>Ill “The Khanjana (wagtail) eyes are characterised by their playful gaiety.” (A. N. Tagore, Some notes on Indian Artistic Anatomy, Calcutta, 1914). The ‘snakes’ are the lines of collyrium drawn on each lower-lid. Loma-lata-balt, lit. ‘down-vine-wreath,’ here compared to a half suffocated snake, to suggest the depth of Radha’s navel. Garuda is the enemy of all snakes. The /omd-/ata-balt is often indicated in Orissan sculpture (e.g. Vifvakarma LV) by a slight furrow extending upwards from the navel. See also LI, 17. The Indian Eros is armed with five arrows, from which he sometimes takes the name Five Arrows (cf. No. CXX). Here it is suggested that Love with Three Arrows slew the Three Worlds, and gave the two others to Radha’s eyes, that the slain might be slain again. The Three Worlds, constantly alluded to are Suarga, Mata and Patal,— Heaven, Earth and Underworld. The well of love: by ‘maidens about the village well,’ we can hardly doubt that the poet intends to signify the souls of men, attracted to the source of Eternal Life. 19. Thenames of the poet’s patron and his queen are constantly introduced in the refrains.</p>
+<p>‘Oh woe is me, that ever I did see</p>
+<p>The beauty that did me bewitch,—</p>
+<p>John Forbes, 1661. ‘Cowdust-time,’ viz. evening, when the cows are driven home: a favourite subject of Pahari painters.</p>
+<p>167</p>
+<p>Her skin shines through and makes tt bright’? —</p>
+<p>Anon. (1671). ‘Lord of the Five Gaurs'—the Panjab, Kanoja, Bengal, Darbhanga, Orissa. The sway of the Princes of Gaur was of course far less extended than this in Vidyapati’s day. The term is complimentary: see Dinesh Chandra Sen, Bengali Language and Literature, p. 290.</p>
+<p>VII ‘Milk-white,’ a free rendering of ‘nanunga-badant’: nanunga, modern nani, is a preparation of milk, not exactly curd.</p>
+<p>‘Whiter far than Moorish milk,</p>
+<p>Richard Braithwait. ‘Cakravakas,’ birds (Anas casarca), of which the pairs are said to separate at night, for example, to sleep on opposite sides of a river. Thisis one of Vidyapati’s most renowned poems, anda favourite subject of Rajput painters. The bank of the Jamun, or the steps of a bathing ghat. Jamuna bank in Vaishnava literature stands for this world regarded as the constant meeting place of Radha and Krishna where amidst the affairs of daily life the soul is arrested and beguiled to her (worldly) undoing. It is a popular tradition that the partridge (cakora) is in love with the moon and lives on the moon’s rays. (Cf. XXV, 5).</p>
+<p>XII A favourite motif of Indian poets. When the day lotus closes at dusk, the thoughtless bee intent on honey is made a prisoner.</p>
+<p>XIV Radha’s feet do not touch the ground, but are upborne by lotus flowers that spring up beneath them. Thus Radha is very tenderly represented as divine. Every footfall finds a lotus-footstool—which is a constant convention of Buddhist and Hindi art. The lightness of her step is also suggested. Called ‘water-lily’ eyes “for the calm repose of their drooping lids.” agers, loc. cit.).</p>
+<p>The Growing-up of Radha</p>
+<p>XVI. 3. Her eyes are elongated just when she grows up: or possibly the poet means that she then first artificially extends their length with a line of collyrium. 14. ‘Mahesha,’ i.e. a Shiva-lingam, Cf. I, 11, and LXVI, 10.</p>
+<p>XVII 1,2. Sometimes she flashes sidelong glances, sometimes she veils her face.</p>
+<p>XIX 8. ‘And vital feelings of delight</p>
+<p>Shall rear her form to stately height,</p>
+<p>Her virgin bosom swell.’</p>
+<p>Wordsworth. 9,10. The attraction of music for deer is a favourite motif of Rajput paintings, particularly in the representation of certain raginis (Tori, etc),—see</p>
+<p>Coomaraswamy, ‘Arts and Crafts of India and Ceylon,’ fig. 78.</p>
+<p>In another poem Vidyapati has</p>
+<p>For when she hears love’s language spoken,</p>
+<p>She turns away her eyes,—and lends her ears.</p>
+<p>RADHA PURBBARAGA</p>
+<p>The First Passion of Radha</p>
+<p>XxI 4. Lit. ‘That he wears a yellow garment is the lightning’s streak.’ 6. The peacock plume, Krishna’s constant headdress, beside his moon-face.</p>
+<p>XXIII 3.7- ‘Strings of moons,’ i.e. toe-nails and finger-nails. 5. The yellow dhoti round his legs, the ‘tamal-shafts.’ 8-12. Krishna’s lips, nose, eyes and hair. The flute of Krishna is the call of the Infinite, ‘the sound of the camel-bell,’ the ‘sword’ of ‘I come to bring not peace, but a sword.’ 3. Lit. ‘Suddenly (or forcibly) it takes its seat in my ears,’ cf,</p>
+<p>‘Every moment the voice of Love ts coming from right and left.’</p>
+<p>Shamsi Tabriz (Nicholson, IX). II, ‘When the strings of thy robe are loosed by the intoxication of love.’</p>
+<p>Shamsi Tabriz (Nicholson, I).</p>
+<p>SAK HI-SHIKSHA-BACANADI</p>
+<p>The Counsel of Girl-friends (Sakhis)</p>
+<p>XXX</p>
+<p>‘Artless,’—mugadhini. Svaktya heroines are classified according to their experience, as mugdha, inexperienced, madhya, more experienced, and pragalbha, fully mistress of love’s art (e.g. Rudrata, Kavya/ankara, XII, 17 : Sahityadarpana, 97,98, Daserapa II,25). Mugadhini has alsothe signification of ‘fond,’</p>
+<p>‘lovesick,’ as in XXII, 2 (mugadha nari).</p>
+<p>PRATHAMA MILNA</p>
+<p>First Meetings</p>
+<p>XXXIII 5. “A honey-comb and a honey-flower</p>
+<p>And the bee shall have his hour,</p>
+<p>Rossetti.</p>
+<p>XXXV 4. The day-lotus closes and fades at night and in the moon’s rays; Radha is the lotus, Krishna the moon, as also in XLII, 8.</p>
+<p>XXXVI 7-10, “Sweet reward for sharpest pain.</p>
+<p>Sir Philip Sydney. 12, ‘Artless’ or ‘innocent, —mugadhini, as in XXX, 1 and again inXXXVII, 10.</p>
+<p>170 Lit, Happy is she that can look on him unmoved.</p>
+<p>XXXIX Radha knows and fears that she will yield to Krishna’s wooing. Rahu, demon that swallows the moon at each eclipse. Cf. CXX, 10 and CXXIII, 3. Mark the contrast between Krishna’s memories of the night, and Radha’s.</p>
+<p>XLII The Indian woman’s purse is a knot tied in her sar?. The suggestion is that of the uselessness of tying up the treasure which the thief has already seen.</p>
+<p>XLV Canira, a wrestler in the service of Kans, slain by Krishna (Cf. Prema Sagara, Chs. XLIV, XLV).</p>
+<p>XLVI Cf. The following doha, the text of a Pahari drawing dis</p>
+<p>Fyon jyon parasai Lala tana tyon tyon rakhata go,e</p>
+<p>Navala bala dara Lala-kat indabadhu-st ho,g ‘The more that Lala touches her body, the more she curls up her body, The tender girl, afraid of Lala, becomes, as it were, a woodlouse !’</p>
+<p>XLVII The Pairs of Opposites, as also in No. LXII.</p>
+<p>XLVIII ‘A wife, —the original signifies ‘woman’ or ‘wife.’ In any case, the reader will observe (Nos. LXXX, LXXXVI and CXVII) that Vidyapati writes of Radha as a suakiya heroine, whereas a majority of Vaishnava writers further emphasize the conflict between Love and Duty by making her paraétya, the wife of another. But as Radha’s was at best a Gandharva marriage (according to Vidyapati’s indications), ratified at first only by mutual consent (as in the case of Shakuntala), and willingly accepted by the family, we should</p>
+<p>171 perhaps call her ana¢ha (unmarried) rather than suakiya (Vagbhatalankara,</p>
+<p>V,12,13). Itis the yielding before or without marriage which Radha often speaks of as her shame and sin, and for which she is blamed by her family.</p>
+<p>None the less, much of what is here related is quite true to everyday Indian life, where courtship normally follows marriage, and public flirtation is always considered disgraceful.</p>
+<p>ABHISARA</p>
+<p>(Radha’s) Going-forth (to visit Krishna) The Abhisarika heroine is one who goes from her home to visit her beloved, careless of danger or shame. The’ Abhisarika is a favourite subject of Pahari painters (see Coomaraswamy, Yournal of Indian Art, October,1914). An English example in John Davidson’s ‘A Ballad of a Nun.’</p>
+<p>LIV 5-8. ‘Teeth of pearl, the double guard</p>
+<p>To speech, whence music still is heard.</p>
+<p>Carew. 11,12. Seenote to I, 2.</p>
+<p>VASANTA LILA</p>
+<p>Dalliance in Spring</p>
+<p>LVI Cf. the extract from Kalf Krishna Dasa’s Kamini Kumara, translated in Dinesh Chandra Sen’s Bengali Language and Literature, p. 688. 8. Paficam—the dominant. AlsoinCV,2. Thepitch of each of the seven notes</p>
+<p>“was originally determined by the rishis of the forest from the sounds of various Birds and Animals uttered at particular seasons and times. . . Pais the note sounded by the Kokila, the Indian nightingale, at springtime, when after a silence of six months it hails the brightest period of the year and tastes the first sprouts of the new season with an ebullition of joy” —Chinnaswami</p>
+<p>Mudaliyar, Oriental Music.</p>
+<p>172 10, ‘Twice-born,’ epithet equally of Brahmans and birds. The sense is that in this Nature-festival the birds performed the ‘the most solempne servise’</p>
+<p>of the officiating priests.</p>
+<p>LVII 14. ‘For ever and for ever’—since the Krishna Lila is eternal.</p>
+<p>LIX 2. Rdsa, the circular dance of Krishna with the gopis (herd-girls), wherein his form was multiplied and became many ; thus described in the Prema Sagara, and often represented in Rajput drawings, and constantly acted in the Rastila— ‘ Two and two the gopis held hands and between each pair was Hart their friend... Gopi and Nanda-kumara alternate, a round ring of lightnings and heavy clouds, The fair Braj girls and the dusky Krishnas, like to a gold and sapphire necklace. The Ras Mandala thus described is the exact equivalent of the ‘General Dance’ to which (in a well-known medieval carol, ‘To-morrow will be my Dancing Day’) Christ invites the souls of men,—for the words of the carol see G. R. S. Mead, in ‘The Quest,’ October, 1g10. 8. Vasanta Rag. g. Cf. Indian Drawings, II, Pl. 2.</p>
+<p>MANA</p>
+<p>Wilfulness This affection of a heroine is something compound of pride, disdain, offense and coldness: a hardening of heart (cf. Ardaya-granthth). The soul’s contraction though the voice of God is heard,—she will not open her doors.</p>
+<p>LXII 3. The Pairs of Opposites, cf. No. XLVII, 4.</p>
+<p>LXIII This is most typical Vaishnava poetry, in one breath blaming Krishna’s wiles and proclaiming Him One without second. The note of blame is specially characteristic. In the Prema Sagara:<sup id="fnref:p234-1"><a class="footnote-ref" href="#fn:p234-1">1</a></sup></p>
+<p>‘Well, I tell you, your King’s behaviour ts—mean, brutal, shameful |” In the Krishna of ‘A.E.’</p>
+<p>‘I saw the King pass lightly from the beauty that he had betrayed.</p>
+<p>I saw him pass from love to love ; and yet the pure, allowed His claim</p>
+<p>To be the purest of the pure, thrice holy, stainless, without blame. 6. The golden jar is Krishna’s body. 12,13. All love is one, though you may reject it,—sacred or profane</p>
+<p>‘Cowl of the monk and bowl of wine, how shall the twain by man be wed?</p>
+<p>Yet for the love I bear to thee, these to unite I dare for thee.’</p>
+<p>Hafiz (translated by Walter Leaf). Vidyapati might have written (since Vaishnavas never used the Suff symbol of wine), ‘ Lust of the flesh and love of Thee . . . these to unite I dare for Thee.’</p>
+<p>LXV 7-9. Radha ignores a message from Krishna, sent through the priestess of a</p>
+<p>Sun-shrine, to meet him at the temple.</p>
+<p>_ LXVI 10,11. The nipple with its areola, compared to a Shiva-lingam with the digit of the moon that Shiva wears in his hair. Cf. XVI, 10, 11.</p>
+<p>LXVII 6. Lakshmi, consort of Vishnu and goddess of beauty and fortune.</p>
+<p>LXIX 8,9. This message implies, by the lock of hair that he would leave the world as a shaven monk if Radha would not yield. Flowers and pan (betel) are an ‘olive-branch.’ A blade of grass is sometimes held in the mouth to swear by, and here means sincerity.</p>
+<p>LXX 6. The sandal is the best of trees, the shalmal the worst.</p>
+<p>LXXI 10, Evidently a popular proverb—cf. ‘The leopard cannot change its spots.’</p>
+<p>LXXII 3. Here the night-lily closing at dawn.</p>
+<p>174 3. fap-tap: prayers, personal office, daily ritual,—/jape or offerings of water, tapas or ‘rule’). 8. The moon is brother to the poison, since both were produced at the Churning of the Ocean: a thief because he stole Tara, the wife of Brihaspati:</p>
+<p>vomited (unclean) because he escapes from Rahu’s jaws at each eclipse;</p>
+<p>cruel because his rays are scorching fires to divided lovers; slayer of lilies, because the day-lotus wilts at night; yet in spite of these enormities, some merit makes him bright. 13. Saba guga mula amula: A thought akin to that of LXIII.</p>
+<p>LXXIV Radha is here the typical Khandita Nayika who reproaches her lover when he returns in the morning and has spent the night with some other flame. 6. ‘He takes another girl on his knee</p>
+<p>And tells her what he dosen't tell me.’</p>
+<p>LXXV 8. Fickle, like the ‘rootless’ of LXXIII, 13. Lv. ‘His heart is the essence of lightning.’ g-12. Here the thought approaches the prevailing motif of the Gita Govinda, where Radha is the higher self of man, and Krishna the self entangled in the world of sensation. 18. Rasa bujha’t rasamanta: a pregnant epigram, valid equally in love and art.</p>
+<p>MANANTE MILNA</p>
+<p>Reunion after Wilfulness</p>
+<p>LXXVI 4. ‘Might not bend,’ iz. ‘was like a stambha,’ a monumental pillar.</p>
+<p>LXXIX The lovers are mixed like milk and water.</p>
+<p>LXXX 2. ‘Spell,’—sddhana. 8. Inasmuch as being a religious mendicant, he could not be refused.</p>
+<p>175 4. Gaitja-seeds (Abrus precatorius), used by jewellers as weights, 8,10. Radha complains that she has cast her pearls before a monkey ; but the poet retorts by the insinuation that Radha has given Krishna betel from her own mouth (as lovers do) and says that for betel to issue from a monkey’s mouth is at least as strange as to see a necklace of pearls on a monkey’s neck.</p>
+<p>LXXXII 6. ‘Phillis’ closed eyes attracts you her to kiss,</p>
+<p>Francis Pilkington, 1605.</p>
+<p>‘She lay still and would not wake,’</p>
+<p>- Campion and Rosseter’s Book of Airs, 1601. g, 10. Such exchange of gear, when it amounts to a complete disguise of lover as beloved, beloved as lover, is known as Li/a-hava. A familiar English parallel is the London coster lovers’ habit of exchanging hats, when out for dalliance on Hampstead Heath; here also the original or sub-conscious motif is a sense of indentity.</p>
+<p>Radha Hari Hari Radha-ke bani-de sanketa—</p>
+<p>The station of Radha becoming Hari and Hari Radha: is a not infrequent subject of Pahari paintings.</p>
+<p>LXXXIII 10. Ratipati, the Lord of Rati, Madan, Love. 15. For this gesture, see ‘Journal of Indian Art,’ No. 128, fig. 3.</p>
+<p>LXXXIV 6. i.e. ‘I could have sunk into the earth with shame.’ 8. The poet overlooks that no snow settles on the southern hills.</p>
+<p>LXXXV 2. The stain: see note to XLVIII, 2. 6. Yaduvira, Hero of the Yadus, Krishna. 14. The poet insinuates that Radha could have escaped from Krishna’s gaze had she wished ; just as the Kashmiri panditanfs bathing naked, slip from the river-bank into the water while the traveller’s boat is passing.</p>
+<p>176 Mother-in-law: see note to XLVIII. Even as a wife, such dalliance before a mother-in-law would be contrary to all decorum ; thus the mother-in-law represents, as it were, the cares of this world, whereby the soul is prevented from yielding herself,—and hence Vidyapati’s disappointment.</p>
+<p>LXXXVII Skirt, ghagari, not now a separate garment, but that part of the sar? which forms a skirt. But in Vidyapati’s day the costume of Bengali women seems to have been that of Western Hindustan (skirt, bodice and veil), familiar in Rajput paintings. In this case the mibibandha (see Introduction p. 11), is actually the skirt-string, and the translation as ‘zone’ or ‘girdle’ is not inappropriate, nor that of afica/a as ‘wimple’ or ‘veil.’</p>
+<p>LXXXVIII Like the ‘neither within or without’ of Brhadaranyaka Upanishad, IV, 3, 33: ‘beyond the striving winds of love and hate’-— Wilfrid Wilson Gibson.</p>
+<p>LXXXIX</p>
+<p>With such a tempest, as when Fove of old</p>
+<p>Fell down on Danie in a storm of gold—</p>
+<p>Carew. Tika, the vermilion brow-spot. Hari-Hara, God as equally Vishnu and Shiva: see Prema Sagara, Ch. LXXXIX, also Havell, Indian Sculpture and Painting, Pl. XXVI. Vidyapati’s Master: Krishna.</p>
+<p>XCIl Radha presumptuously claims for herself alone thelove that isgiven toall that seek it. This song would be more appropriately included under the heading ‘ Mana.’ Kadamba, (Anthocepalus cadamba, Mig.) the tree most associated with Krishna, beneath which he stands and plays his flute and dallies with the milk-maids.</p>
+<p>177 Radha is here the typical Abhisandhita Nayika “who repulses her lover just when he secks to soften her pride, and suffers double grief when he is no longer beside her” (KeSava Dasa),</p>
+<p>AKSHEPA ANUYOGA O VIRAHA</p>
+<p>Reproaches, Lack and Longing The departure of Krishna to Mathura is God forsaking the soul, or seeming to do so; the complaint of Radha is “ Why hast thou forsaken me?”</p>
+<p>XCV 6. Moving her heart to love, though love be hopeless. 7. Beauty-spots, kuca-kutkuma, patterns drawn on her breasts with sandal-paste : cf. Gita Govinda XII, 18, ‘Draw leafy patterns on my breasts.’</p>
+<p>XCVII This conceit is the subject of beautiful songs by many poets, including Jayadeva and Rambasu. The Bodiless (Anafiga) is Kamadeva, Love: on behalf of Uma he endeavoured to rouse Shiva from his rapt meditation, and Shiva in wrath destroyed his body with a glance from his third eye. Radha feigns to think that Love has mistaken her for Shiva, and explains in detail that she is but a human maiden. Amongst the attributes of Shiva are the Ganges in his matted locks, and crescent moon, a third eye, the stain of poison in his throat (see No. II, 11), and a serpent coiling about it, a tiger-skin, a skull, and ashes smeared on his body ; in place of these Radha has flowing tresses, a pearl ornament, a brow-spot, a touch of musk, a pearl necklace, a dark silk sari, a lotus, and her body is dusted with sandal paste. The lotus of dalliance (heltha kamala) isa real or artificial lotus flower held in the hand as a plaything : for an illustration see Indian Drawings II, Pl. IX, 1.</p>
+<p>XCVIII This is one of the most obviously mystical of Vidyapati’s songs</p>
+<p>“I am he whom I love, and he whom I love is I.’</p>
+<p>Mansar Hallaj.</p>
+<p>178 Cf. the exclamation Stuoham, ‘Shiva is myself” (sohambhava, He being I) ; and the injunction Devo bhatva, devam yajet, ‘By becoming God, worship Him!’ also the half-doha quoted in the note to LXXXII, 9, 10. 3. O nija bhava svabhava hi bichurala, Forgetting her own bhava and svabhava, feelings and character, will and self-consciousness.</p>
+<p>‘ At last I have found myself</p>
+<p>Jalalu’d Din Rami.</p>
+<p>‘Whoso has not escaped from will, no will has he.’</p>
+<p>Shamsi Tabriz.</p>
+<p>CIII 10, Pi, piu: that is to say, ‘Beloved, Belovéd.’</p>
+<p>CIV 3. Even from acrow’s mouth—the crow is the chief omen and messenger, of a lover’s return. Cf. No, CXXIII, and also ‘fournal of Indian Art, No. 128, p. 103 and figure 12.</p>
+<p>CV-CVI These are clearly related to reverdies of the folk, such as the Kashmir! songs re-corded in Ratan Devi’s Thirty Indian Songs. It is probable that the more one could learn of contemporary folk-song, the more apparent would be Vidyapati’s dependence on the folk-tradition. These popular motifs are interwoven throughout with the familiar similes of the classic literature. Perhaps we ought to think of Vidyapati as a sort of mystic Burns.</p>
+<p>CVII 3. ‘House’: the house,in Vidyapati’s songs refers sometimes to the actual home of Radha’s parents, or her own home, and sometimes as here, to the ‘house of love, —the ‘ palace’ of Shamsi Tabriz (Nicholson XXXVIII).</p>
+<p>CVIII 2. ‘Cross the sea’: see note to CXXXI. Radha is here the typical Proshita-preyasi ‘whose husband has gone abroad, appointing a time of return’ (KeSava Dasa).</p>
+<p>179 The poet says that Radha should have thought defore she drank. To take water from a man of low caste is to ‘lose caste’—but it is too late to think of this after the water is already drunk.</p>
+<p>CXII The idea of reproach is essential to the drama of the soul, and a leading motif of the greater part of Radha-Krishna literature ‘ Folk, family, house and husband are abandoned, the reproach of the world rejected,’</p>
+<p>Prema Sagara. Compare:</p>
+<p>‘ Blessed are ye when men shall revile and persecute you for My sake,’ and likewise</p>
+<p>‘ Let every reproach that honour disdains and avoids be mine.’</p>
+<p>Nau'l.</p>
+<p>‘—cast shame and pride away,</p>
+<p>Let honour gild the world’s eventless day,</p>
+<p>Shrink not from change and shudder not at crime,</p>
+<p>Leave lies to rattle in the sieve of Time !</p>
+<p>Then whatsoe’er your workday gear shall stain,</p>
+<p>Of me a wedding garment shall ye gain!’</p>
+<p>Love is Enough. This point is to be emphasized : for to understand the necessity and signifiance of reproach, is to comprehend how it was not merely possible but inevitable that in a society where the strictest possible conception of woman’s honour prevails, the self-surrender of Radha should be regarded as the natural symbol of the soul’s self-gift to God.</p>
+<p>CXIV 16. Kali age: the fourth or evil age in which we now live, when the prevailing motive is self-interest ; it is what Blake calls Tax or Empire.</p>
+<p>CXV</p>
+<p>This song is still to be heard in Bengal, to the Ragin! Bhairavi. 4. Itis a custom of many bhaktas to print the name or symbol of Vishnu on forehead, breast and arms. The custom of tattooing the name of the Beloved upon the body is world-wide.</p>
+<p>180 5. Lalita: Radha’s dearest sakhi. It is customary amongst Vaishnavas to recite the name of Krishna in the ears of the dying.</p>
+<p>The two customary means of disposing of the dead. oon</p>
+<p>Tamdla,a tree with dark glaucous leaves, constantly compared to Krishna for its colour.</p>
+<p>. CXVII 13. The scarlet line, drawn along the parting of the hair by married women whose husbands are still living; if Krishna will not return, Radha will adopt the rule of a widow.</p>
+<p>CXVIII</p>
+<p>Referring to the circumstances of XCIV.</p>
+<p>CXIX</p>
+<p>Contains verses from two songs printed separately in the original.</p>
+<p>CXXI 8. Marks of complete indifference to propriety and elegance. 12, And is thus in truth ‘broken and contrite, acceptable to God.</p>
+<p>CXXII 4-7. All objects normally cool, are scorching hot to Radha, racked as she is by the fire of love. For the lotus-leaves, see the picture facing p. 115.</p>
+<p>CXXIII 1. For the sight of the moon, so pleasant to united lovers, increases her pain, 3. Asort of black magic; Radha invokes Rahu to eclipse the moon. 11, Lit. ‘with ten nails’: more black magic, the snakes are to swallow up the vexing southern breeze. 14,15. The koil, whose calling accentuates the suffering of divided lovers:</p>
+<p>crows, their messengers, and omens of reunion. Cf. No. CIV, 3.</p>
+<p>CXXIV 11, Using the necklace as a rosary.</p>
+<p>Contains verses from two songs printed separately in the original.</p>
+<p>CXXV 1. Babe—da/a, a girl under 16.;</p>
+<p>181 3. Garland-offering—hung on the idol’s neck when it is new, and cast away the next day.</p>
+<p>CXXVI 10,11, We ought perhaps to understand by this the loneliness of God in heaven, lacking the love of men.</p>
+<p>PUNARMILNA O RASODGARA.</p>
+<p>Reunion and the Flow of Nectar.</p>
+<p>CXXVII 6. Radha has learnt at last that service is self-realisation and self-expression.</p>
+<p>CXXXI The ‘boat on the river’ goes back to the old Buddhist idea of a raft or boat wherein to cross the samsara, the sea of this world, to reach the further shore ; just as in the carol ‘Come over the burn, Besse,’</p>
+<p>‘The burne is this world blind.</p>
+<p>CXXXV Radha feels that Krishna, whom she had thought her equal, is indeed beyond her ken ; but the poet answers, ‘That art thou,’ proclaiming their Unity. 7. ‘I know the beings of the past, the present and the future, O Arjuna: but no one knoweth Me. —Bhagavad Gita VII, 26.</p>
+<p>CXXXVI Like the last, this throws a light upon the whole wreath of songs; for the soul perceives that she has had ears to hear and eyes to see ever since she came to birth, yet she has neither heard nor seen ; and now she cannot have enough of hearing and seeing. 13. Lit. ‘I have known—and seen not one.’</p>
+<p>CXXXVIII</p>
+<p>The poet leaves the lovers in each other’s arms.</p>
+<p>182 The following birds, flowers and trees are mentioned in the text in the connection indicated</p>
+<p><em>Scan pages 227–243 of the <a href="https://www.indianculture.gov.in/rare-books/title=Vidyapati:_Bangiya_Padabali_-_Songs_of_the_Love.../nid=2559648">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p234-1">
+<p>He forsakes goodness ; He accepts badness : deceit ts pleasing to Hm!”</p>
+<p>173&#160;<a class="footnote-backref" href="#fnref:p234-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="dramatis-personae.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: DRAMATIS PERSONAE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+DRAMATIS PERSONAE
+</div>
+</div>
+</a>
+<a href="birds-flowers-and-trees.html" class="md-footer__link md-footer__link--next" aria-label="Next: BIRDS, FLOWERS AND TREES">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+BIRDS, FLOWERS AND TREES
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

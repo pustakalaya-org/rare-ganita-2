@@ -1,0 +1,1013 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2565937-text/on-japanese-chronology-and-calendars.html">
+<link rel="prev" href="preface.html">
+<link rel="next" href="chronological-tables.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. ON JAPANESE CHRONOLOGY AND CALENDARS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-on-japanese-chronology-and-calendars" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. ON JAPANESE CHRONOLOGY AND CALENDARS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Japanese Chronological Tables (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="japanese-chronological-tables.html" class="md-nav__link">
+<span class="md-ellipsis">
+JAPANESE CHRONOLOGICAL TABLES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. ON JAPANESE CHRONOLOGY AND CALENDARS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="on-japanese-chronology-and-calendars.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. ON JAPANESE CHRONOLOGY AND CALENDARS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-on-japanese-chronology-and-calendars" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 ON JAPANESE CHRONOLOGY AND CALENDARS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chronological-tables.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHRONOLOGICAL TABLES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="comparative-chronological-tables.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. COMPARATIVE CHRONOLOGICAL TABLES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-shogun.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LIST OF SHOGUN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="japanese-chronology.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. JAPANESE CHRONOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-japanese-nengo.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF JAPANESE NENGO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-chinese-kings-emperors-etc.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF CHINESE KINGS, EMPERORS, ETC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-chinese-nengo.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF CHINESE NENGO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indexes.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEXES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-japanese-emperors.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF JAPANESE EMPERORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-japanese-nengo-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF JAPANESE NENGO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-chinese-kings-emperors-etc-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF CHINESE KINGS, EMPERORS, ETC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-chinese-nengo-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index of Chinese Nengo
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-chinese-nengo-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF CHINESE NENGO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-chinese-dynasties.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF CHINESE DYNASTIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-korean-kings.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF KOREAN KINGS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-on-japanese-chronology-and-calendars" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 ON JAPANESE CHRONOLOGY AND CALENDARS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-on-japanese-chronology-and-calendars">Chapter 1: ON JAPANESE CHRONOLOGY AND CALENDARS<a class="headerlink" href="#chapter-1-on-japanese-chronology-and-calendars" title="Permanent link">&para;</a></h1>
+<h2 id="11-on-japanese-chronology-and-calendars">1.1 ON JAPANESE CHRONOLOGY AND CALENDARS<a class="headerlink" href="#11-on-japanese-chronology-and-calendars" title="Permanent link">&para;</a></h2>
+<p>had to include what is perhaps known to many, I trust the paper will at the same time be found to contain matters that have not yet been explained, or insufficiently so.</p>
+<p>IL—SYSTEMS OF COUNTING YEARS.</p>
+<p>We find in Japan four different ways of counting the years,</p>
+<p>By the reigns of the Emperors.</p>
+<p>By year-periods (Ven-g3).</p>
+<p>By the Sexagenary Cycle.</p>
+<p>By a continuous era commencing with the first year of the reign of Jinn, Tennd.</p>
+<p>1. COUNTING BY THE REIGNS OF THE Emperors,</p>
+<p>By this system the different years of each reign were designated by numbers, the series, commencing with 1, being continued until a new emperor ascended the throne. It was a rule, that, when a change of emperor took place, the reign of the new monarch was counted as commencing with the new-year's = ON JAPAKESE CARONOLOGY AND CALENDARS. day following his succession, while the whole of the year in which an emperor diced or abdicated was considered as belonging to his reign.</p>
+<p>In the earliest Japanese historical works, the years are counted in accordance with this system, and i! we calculate backwards by the reigns. assigned to the monarchs of Japan, we find, that the first emperor, Jirnmn Tenn, should have founded the empire in the year 660 BC. It will, however, later on be shown, that these records cannot be relied upon.</p>
+<p>2, Coustixe av.“ NEs-co.</p>
+<p>In the 4th year of the reign of Awé-gioku Tennd (645 A.D.) the system of counting the years by the reigns of the monarchs was replaced by the mode which had been in use in China since about 163 B.C., viz. of counting by periods of no fixed length, each bearing a distinctive name. The first period in Japan was called 7Jii-Atwa, commencing as aforesaid with the year corresponding to 645 A.D.* The names of these periods are called 4 Gt, Ven-ca.</p>
+<p>This system seems not to have become firmly established at once, for we find, that under Sai-mef (655-651 A.D.), Tenji (662-671 A.D.), Jt (687-696 A.D.) and during part of the reign of Momeni (697-707 A.D.), no Nen-gd were used, the years being as in former days counted by the reigns of the emperors. In the absence of regular Neg for these intervals, Japanese chronological works sometimes give as such the names of the said four monarchs,</p>
+<p>The years contained in each period are numbered 1, 2, 3 and so on, in the same way as when counting the years of the reigns of the monarchs. The en-gi is generally composed of two, in exceptional cases of four, Chinese Characters, usually possessing some felicitous meaning. Thus Zend means Hea.<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">1</a></sup></p>
+<p>ON JAPANESE CHRONOLOGY AND CALENDARS, 3 venly Protection; Azwan-se’, Benevolent Government ; iMet-fi, Enlightened Peace. At times a JVen-g was chosen, the characters of which bore a relation to certain jmportant events ; thus on the first coinage of copper in Japan, in A.D. 708, a new Nen-gé was formed from the two characters Al Se, MWa-do, meaning Japanese Copper.</p>
+<p>The following table shows all the characters used in forming Wen-g6, arranged according to the number of strokes contained ineach. Among them the three characters 42, &#36;3) HE are not used in Ven-g@ proper, being in reality component parts of the names of these emperors, who, as before stated, omitted _ to choose any Mew-gi.</p>
+<p>oh Saar ah 4 *</p>
+<p>@") ses) 202] ee) and] acbae pl ae</p>
+<p>Ai to yo Lan Ol sett) cia, i he sft, chire Att jin of Sti zed] 2] az] a] E*) BR Ae] ects H ret Vher,) ju |snanteoku) so anu pooa) an,| ct, dai,</p>
+<p>"hia we fwan) yo fat</p>
+<p>PLIERS) ils) OCS) aa") AT] Aaa) Ted S2R) Fe? devon eke FUkil worn Ft tae ben nad do |"Aet,| ten rick ry bia</p>
+<p>SRS) WAS) Fe FE") ete] RES HskeEdse?</p>
+<p>"a, Ao sat| At ben Piet cn Mats ifs pom</p>
+<p>J ve Jo porn a2] Si&gt;| Se] Joes) es) te] acs] anh</p>
+<p>Ais peal, che sha ba Ae rea jt Wit, eS) ai) ae] sa) eel a] sel ed clone io teh |roku ta ju fi re Weaker! busy, cho</p>
+<p>* [anon</p>
+<p>4] e:] 9) ge] dl wel on) ed ae ee go |fotu) ka hee) chi set met) £3 shi User 4 ON JAPANESE CHRONOLOGY AND CALENDARS.</p>
+<p>A Nen-gi may often be pronounced in two or more ways, of which the one that was in use during the period it gives its name to, is properly the correct one, the others having their origin in the various pronunciations given to the same characters at different times. The correct pronunciation is, however, not always the one in general use, the modern sound being naturally preferred to the ancient, perhaps obsolete, one.</p>
+<p>The periods into which time is divided by the Men-go system are of no fixed length, the Men-g0 being changed whenever some important or memorable event took place. Many Nen-go have lasted only one year, while several comprise over twenty years. The period O-ei reaches the greatest length, covering 34 years (A.D. 1394-1427).</p>
+<p>Changes in the style of the Wega do not take place on New-year's days in preference to any other day of the year. We have already seen that, when the time was counted by the reiens of the emperors, it was customary to let the new reign date from the first day of the year following that in which the change of monarch took place. In the case of changes of Nen-gi, the rule is just the opposite, the new period, as soon as chosen, being counted back as commencing with the first day of the year in which the change is effected. Thus, when in the 1ith month of the oth year of A/izva it was decided to change the Nen-gé into An-ei, the former designation was at once dropped, and the term An-ei ist year adopted.as applying to the whole year from its beginning. ‘This system is somewhat inconvenient, because while books, documents, etc., written during the earlier part of the year, would, in the above instance, be dated Mei-wva oth year, everything written after the adoption of the new /Ven-ga, even if referring to events falling before the change, would mention the year as ef ist. The inconvenience is at times increased through the delay that in those days would necessarily occur before the change of a evga could be notifed throughout the country. Thus when the Vengo was altered late in the year, the news of the change might not reach</p>
+<p>ON JAPANESE CHRONOLOGY AND CALENDARS. 5 some provinces in time to prevent the old name being carried into another year, so that, what in the above instance should properly be An-ef 2nd year, might in distant parts of the country be designated Jefe 10th year.</p>
+<p>In 1867 the Nen-gi was altered to Afetji, and it was at the same time decreed, that henceforth the style of the Men-g6 should only be changed at the commencement of the reign of a new emperor. In China this rule has been in force since the time of the first emperor of the Ming dynasty, about 1366</p>
+<p>The two systems here mentioned, viz., of counting by the years of the monarchs and by Nen-gd are both extremely inconvenient. Without the aid of a hand-book, the indications convey no idea of the relative position, in time, of historical events, and this fact constitutes a considerable impediment to the acquirement of a historical knowledge of the country.</p>
+<p>3. THe Sexacenary Cycre,</p>
+<p>The mode of counting the years by the above named cycleis borrowed from China, where it has been in use since the 61st year of the reign of the Emperor Huang-ti (2637 B.C). Itis not known when it was first introduced into Japan, but it may be surmised, that it was brought there at the same time as the first Chinese books, viz., A.D. 284.</p>
+<p>The cycle is formed by combining two separate series of characters as follows :—</p>
+<p>One series is derived from the five elements A, di, dsucia, ane, mis (wood, fire, earth, metal and water), each of which is divided into ¢ and ¢o, elder and younger brother. A separate character being given to each division, we obtain :—</p>
+<p>I yl ki no e</p>
+<p>2 ra ki no to</p>
+<p>3 w hi no ¢</p>
+<p>4 T hi no to 6 ON JAPANESE CHRONOLOGY AND CALENDARS.</p>
+<p>5 ia tsuchi no ¢</p>
+<p>6 B tsuchi no to</p>
+<p>7 Ik ka* no e</p>
+<p>5 a ka no to</p>
+<p>9 =E mizu no ¢</p>
+<p>10 bd mizu no to</p>
+<p>This series of ten is called 7en-tan, FE WE ; or_Jit-han 4- He, (also written 4- =), the ten celestial stems."</p>
+<p>The other series consists of twelve characters, named after the signs of the Zodiac :—</p>
+<p>1 f ne the rat z HL ushi the bull</p>
+<p>3 ‘it tora the tiger</p>
+<p>4 bt) u the hare</p>
+<p>5 ke tatsu the dragon</p>
+<p>6 al mi the serpent</p>
+<p>7 “pf uma the horse</p>
+<p>8 x hitsuji ‘the goat</p>
+<p>9 FA saru the ape</p>
+<p>10 fal tori the cock</p>
+<p>It BE inu the dog</p>
+<p>12 x i the boar</p>
+<p>These are called Chi-s/u Ji) 3k, or ,/fu-ni-shi q- — 3, the “twelve terrestrial branches.”</p>
+<p>The Ten Celestial Stems are now combined with the Twelve Terrestrial Branches, so as to form groups of two characters.</p>
+<p>The simplest way to effect this would seem to be to have first prefixed A-wo-¢ to each of the twelve branches; theréafter pre-fixing 4i-n0-fe to each branch; then using Av-mo-e in the same manner, and so on through the ten stems. In this way we would have obtained one grand cycle of 120 (10 x 12) combinations. This, however, is not the way the two cycles are<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">2</a></sup></p>
+<p>ON JAPANESE CHRONOLOGY AND CALENDARS. 7 used. They are both supposed to be constantly progressing, as will now be described. Let us imagine a clock with two hands, one long and one short, each having its own graduated scale; the scale of the long hand being divided into ten, and that of the short hand into twelve, equal parts, the marks of division being so arranged, that in the place generally marked 1 in an ordinary clock, one of the marks of the outer scale falls in the same radius as one of those of the inner scale. The divisions of the outer circle are named after the ten celestial stems, while those of the inner one are called after the twelve terrestrial branches, both series commencing at the aforesaid coinciding points. (See Fig. 1.) 8 ON JAPANESE CHRONOLOGY AND CALENDARS.</p>
+<p>Fig. 2.</p>
+<p>— ser]</p>
+<p>bed {32 ale |Z 8 Se Sexacenary J] ISIS ib lA SIS TE IAIE Sl.</p>
+<p>Cece Lp ae ito Be |B. 4 a a |v Ait no ¢ |] ot 51 4 31 21 ir Ki no ta |Z, a |g2l gal 32 22. 12 Aine ¢ |i 13 Paley 53 43 33 23 Hi no to T sal. [al [sal 144] |34| [24 Tsnchi ne e| PE 25 Plast fst. 55 4s] |35|_| Tsnchi no ta CB, a6! lash «| 6 56 46 36 Ka no e¢ |fe|37 27 lag! a 57} 47| Ka no to 3 ss Vaal” Vee &#36; s8| [48 Ray wie B] |s0! 40/30 20 10 |60</p>
+<p>Let us further suppose that the clockwork is so arranged that the long hand goes round the dial in ten, and the short hand in twelve, years. When the hands are set at the aforesaid coinciding points, they will indicate as follows, the long hand being tread first :— ip ki-no-c</p>
+<p>If the clock is now set going, the hands will at the end of one year point at:</p>
+<p>Z, ki-note</p>
+<p>HE ushi</p>
+<p>ON JAPANESE CHRONOLOGY AND CALENDARS, 9</p>
+<p>In this way the hands advance one division every year, and after ten years the long hand will be back at Ff, while the short one will only have reached R. The hands will thus move on for sixty years, giving us many different combinations, before meeting at the point whence they first started. The sexagenary cycle then commences again with Ai =f.</p>
+<p>The accompanying table (Fig. 2) shows the order in which the sixty combinations contained in any one cycle follow each other, one of the Chinese characters in the vertical column being read first followed by one of those in the horizontal line. Thus the 38th combination is £a-2o0-o ws/i: the soth, mwisn-no-e ini, and so on.</p>
+<p>The sexagenary cycle resulting from these combinations is called Kwa-Ai-sii JE One cycle of sixty is called /A-Ai shi —- ¥f = or Jeht-gen — Ft. The name given to a year according to this system is called its /-r, (from the words ¢ and fo, used in forming the ten celestial stems).</p>
+<p>The twelve “terrestrial branches" are sometimes used alone, to indicate the years, without being preceded by one of the “ veriesial stems.” Thus 7vs:-pd 2nd year (1831) may be called ‘nu no fosht,” the year of the hare, and so might 7rm-pd 14th year (1843). But it will easily be seen that such indications cannot as a rule be used without leaving a doubt as to the re-moteness of the time spoken of. Thus, if in mma no toshi one speaks of # #e fesié, this may mean 3 years ago, or 15 (12+), or 27 (2X 1243), years ago, and soon. There are, however, cases in which the indication is sufficient. Thus, if in sarw no toshi a person of about twenty years of age states that he was born in i me fesii, he must refer to the preceding cycle éut one, which makes his age 21 years ; because, if he meant the immediately preceding cycle, he could not be older than 9 years.</p>
+<p>When the two series are used together, a little more precision is obtained, through the cycle used being one of sixty years instead of one of twelve. But even here the indication is often ambiguous, If in a year called ¢snchi-no-e, uma no toshi (the 10 ON JAPANESE CHRONOLOGY AND CALENDARS. ssth of the table), one speaks of an event that took place in misu-no-to, Aitsufi no foshi, (the 20th of the table), he may mean 35 years back; or 95, (60 + 35); or 155, (2% 60+ 35), etc. In exceptional cases only is the indication sufficient to convey anidea of the exact time spoken of. Thus, if in the year called ka-no-to, uno toshi (the 28th of the diagram) an old man gives tsuchi-no-to, mi no toshi (the 6th of the diagram), as the year of his birth, he must speak of the sexagenary cycle preceding the existing one, which makes his age 82 years, as it is out of question that he can be either 22 or 142 years old.</p>
+<p>In China, this want of precision is by some writers said to be obviated by numbering the sexagenary cycles in a continuous series, the one commencing 2637 B.C. being the first, which gives us the one now in use as the 76th, covering the years 1864 to 1923. I have not been able to verify this statement; but such a course is at least mot followed in Japan, if for no other reason, because when the system of counting by the cycle was introduced into Japan, it had already been in use over 2000 years in China, the consequence being that the Japanese could not well start with the number of the contemporary Chinese cycle, a5 all the previous cycles would be missing in their historical records; nor could they commence a new series, by numbering their own first cycle 1, because the discrepancy thus arising between the numbers of the Chinese cycles and those employed in Japan would likewise at once display the much later origin of Japanese history, a fact which the Japanese dislike to allude to.</p>
+<p>The Eto is often used in addition to the year of the reign of the emperor, or the JVew-g5, thus:</p>
+<p>Sai-mei Ten-nd roku nen, ka-no-e, saru no toshi.</p>
+<p>An-sei ni nen, ki-no-to, u no‘toshi.</p>
+<p>The sexagenary cycle affords a great assistance in the study of the history of Japan and China, especially in that of the latter country. Extending back as it does to over 2000 years before Christ, it would have been impossible to fix the true time of the</p>
+<p>ON JAPANESE CHRONOLOGY AND CALENDARS. if évents recorded by Chinese historians, had they but given us the name of the emperor or the incessantly changing Mer-gd. When the #-fe of the year is added, as it generally is, it becomes an easy task to calculate all events fo a year, For instance, as the year 1879 is the 16th year of the 76th cycle, we have but to count back 75 x 60+ 16 years, to find that the first cycle was instituted in the year 2637 B.C.; and with equal precision the time of any other event may be ascertained. If méreover the to of the month and day is given, as will be explained hereafter; we are enabled to calculate any event to a day. 4. COUNTING THE YEARS BY ONE CONTINUOUS ERA COMMENCING</p>
+<p>WITH THE IST YEAR OF Jimatu’s Re1Gn.</p>
+<p>This mode of counting the years is quite a modern innovation, adopted in imitation of the Christian era. It has never been in general use, nor is it likely ever to become so.</p>
+<p>When placing the commencement of Jimmu’s reign in 660 B.C,, the year 1880 A.D. is the 25 4oth after Jimmu Tenn.</p>
+<p>Il. SUB-DIVISION OF THE YEAR.</p>
+<p>1. CALENDARS.</p>
+<p>In Japanese Calendars, as introduced from China, the year is divided into lunar months, a new moon marking the beginning of a month. As a lunation is between 29 and 30 days, it becomes necessary to make some months 29 and others 30 days. Had a lunation been exactly 29} days, months of 29 and 30 days might have followed each other alternately, without interruption ; but as the interval bebween one new moon and the next is somewhat over 29} days, the long months, of 30 days, must necessarily occur more frequently than those of 29 days.</p>
+<p>The rule, according to which the length of the months is regulated in the earliest Chinese and Japanese calendars, is as follows :—</p>
+<p>If the interval between the midnight hour that marks the commencement of the day on which a new moon occurs, and 12 ON JAPANESE CHRONOLOGY AND CALENDARS, _ the hour of the next new moon is /¢ss than 30 days, the month gets only 29 days. Such a month is called jy 545 (short).</p>
+<p>If, on the other hand, the said interval amounts to 30 days or over, the month gets 30 days, and is calied 7e Dae (long).</p>
+<p>A lunation is variously estimated in the Chinese Calendars, that have been in use at different periods. In the one which I have chosen as an illustration, it is 29.5 305921 days.</p>
+<p>In the instances I am about to give below, I have found it convenient to count by decimal fractions of a day, instead of by hours, minutes and so forth. A day being always counted from midnight, I have called the midnight hour 0; 6 a.m, will thus be 0.25; noon 0.5; 6p.m. 0.75; and soon. The midnight with which the 16th day ends and the 17th commences, I consequently call 16,0; noon of the 17th day is 16.5, that is, sixteen days and a half from o.</p>
+<p>Let us now suppose that it is a new moon, on the first day of a series, at 3 a.m. or in decimals at 0.125, and let us call that moon “the rst." We then have: Ist. Moon commences at .......c.4.. 0.125 and lasts, in days...... 29.§305921</p>
+<p>2nd moon will therefore commence on the day and hour expressed by.......... 29.6555921</p>
+<p>By counting from the midnight preceding the 1st moon, i.e. So nsoreoree fete</p>
+<p>We get ..,...... 296555921</p>
+<p>Which being wader 30, we make the rst month 29 days 2nd. Moon commenced at .....+.-+.+. 29.6555021 all and Lasts ..c.cissssssseesee 205305921</p>
+<p>3rd moon will thus commence ............ §9.1861842</p>
+<p>By counting from the midnight preceding</p>
+<p>SEP aed ROI TE LET edo esangeer ae</p>
+<p>We gets .co-. 30.1861842</p>
+<p>Which being over 30, we make the 2nd month 30 days</p>
+<p>ON JAPANESE CHRONOLOGY AND CALENDARS, 13 3rd. Moon commenced at...cise. &#36;91861842 and lasts.......s.:e0++. 29.5305Q21</p>
+<p>4th moon will thus commence .........,.. 88.7167763</p>
+<p>By counting from the midnight preceding the grd' month “..0n ncn. 50</p>
+<p>We get ......... 29.7167763</p>
+<p>Which being wader 30, we make the 3rd month 29 days</p>
+<p>By continuing in the above marineér, we can easily calculate the calendar for any number of months; but the same result may be obtained in a much simpler way.</p>
+<p>It will easily be seen that a new moon commencing. at,, ora short time after, midnight will come to an end some time in the afternoon of the 30th day, consequently before the expiry of 30 days from the midnight on or after which it commenced. - It is not until a mew moon commences at such an hour as will entail the next new moon falling on or after the midnight separating the 3oth and the 3tst day, that by counting from the midnight preceding the former we obtain 30 days or more, thereby getting a month of 30 days.</p>
+<p>From this it may be gathered that it depends entirely on the hour on which a new moon commences, whether the ensuing month shall be long or short; or, in other words, if it commences éeforea certain hour, the ensuing month will have 29 days, while, ifit commences on or after that hour, the month will have 30 days.</p>
+<p>It is obvious that the moment, that thus decides whether a month is to be short or long, must be the hour expressed by the decimals which, if added to those of a tunation, will give r.0, that is 0.4694079. For if a moon commences at o. 4094070, the next moon will commence 29,5305921 days later, that is, at 30.0, thus exactly 30 days after the midnight preceding the previous new micon, 0,</p>
+<p>We thus get the simple rule: If a new moon commences earlier in the day than the hour expressed by the decimal fract4 ON JAPANESE CHRONOLOGY AXD CALENDARS, tion .4694079, the ensuing month will have 29 days; if it commencés on or after that hour, the month will have 30 days.</p>
+<p>In compiling the calendar for a certain number of months, we therefore only have to calculate the decima/s indicating the hours on which the moons, during that time, will commence. These decimals are, of course, obtained by always adding the fraction of the lunation .5 305921 to that indicating the hour of the commencement of the preceding new moon.</p>
+<p>Let us now, commencing with a new moon that falls exactly at midnight—consequently containing no decimal fraction,— calculate the decimals marking the hour on which each of a series of about sixty moons commences, afd let us further, according to the rule laid down, give 29 days to the month, wherever the decimal fraction is under .4694079, and 30 days, where the fraction is oe We then get as follows :— Number time ee ae ber tinting te sea " rteaiesting the days</p>
+<p>Declmala Declnala. Drelmats — me. Smet jming| move| Srl emi] mo. rut, lease _ = eee os eS = — I Goo0000 29°] 22 .14%4348-| a9 43 2848682 ag z “539597! Eo 23 .6730262 30 44 Sisatos jo 3 miSgz 29 24 .2036183) 29 4 3460524 39 4 -5oT7763 30 25 ‘742104 30 bao 3 teen St Shea eee</p>
+<p>7 795380) 30 oafeaee se ea he 35528 aj 28 gt? 39 49 29 iat ae) 29. -BeOnzee 90 So -agonkas ao 9 247368) 29 30 -S87I7O9 29 58 page a fo 7753289 30 31 9177630 30 52 .c6or 29 eb Ree] 22-| 32 eas 39 &#36;3 sper 3 = 513e 32 33 -o789a7a 3 54 T0588 29 Ha -ge7t052/| 79 34 -&#36;095303/ 30 § ot shs5 30 4 as 3° 35 ogni3i4 29 5 29 + i 29 9707235 30 57 ‘731570 3 \: va a zt SS 2437497 29</p>
+<p>\: 30 9 -7743415 30 15 200057 29 39 "1024998 29 eo Pe 29 1g .§g06578 go go z 19 30 61 pies zo 20 12499 a aI .22 29 Ga agi) 29 ax 6ui8420| yo 42 7542791 39</p>
+<p>The foreyttag gives us, in 62 months, 34 of 30 days and 28 of 29 days; and it will be observed that in this calendar two</p>
+<p>ON JAPANESE CHRONOLOGY AND CALENDARS. TS short months never follow each other, nor will more than two long ones be found together.</p>
+<p>Having thus seen the mode in which the length of the months was regulated, we require to know, how they were grouped together into years. The chief object was naturally to adapt the lunar months to the solar year, so as to make the seasons, equinoxes and solstices recur with some degree of regularity in the same months. It is therefore necessary that we should first make ourselves acquainted with the solar year and its divisions.</p>
+<p>The estimated length of the solar year is about 365} days, varying slightly in the calendars that have been in use at different periods, As however these remarks are merely intended to give an idea of the main principles on which the calendar was compiled, it does not matter much whichever length we give to the solar year, and for the sake of convenience I have in the following calculations taken it as equal to 365 days,</p>
+<p>The yearly circuit of the sun is divided into twelve parts, the names of which have already been given on page 6. Each of these divisions consequently represents 1/12 of the solar year, and covers f or 30.41667 days. If thus the sun is supposed to start from the division of the rat, at the midnight hour expressed by 0, it will enter the next division, that of the bull, at the day and hour expressed by 30.41667; that of the tiger at 60.8 3333; and so on.</p>
+<p>The radii by which the circuit is divided into the said twelve parts are termed A fi, Wit-sefsu, or simply Sefsw, the one preceding the division of the rat being the first. The names of the twelve Sefsw, and the numbers indicating the day and hour when the sun enters each,—and therefore also representing the position of each Seésw in the circuit,—are as follows :-— ist Setsu Dai-setsu 0.</p>
+<p>ond’ ,, Sho-kan 30.41657</p>
+<p>3rd, Ris-shun 60.8 3333 16 ON JAPANESE CHRONOLOGY AND CALENDARS.</p>
+<p>4th Setsu Kei-chitsu 1.25 sth: 5 Sei-mei 121.66667 sui? Gh ,, Rik-ka 152.08333 i att a Bo-shu 182.5</p>
+<p>Sth —., Shosho 212.91667 gh Ris-shu 243.33333 roth =, Haku-ro 273.75 ith &lt;n Kan-ro 304.16667</p>
+<p>12th » Rit-to 334:55333</p>
+<p>Each of the sectors confined between two Sefsw is again divided into halves, the dividing radii being in this case called Ha @ Cii-setsu. Commencing with the one that falls in the sector of the rat, halfway between the tst and 2nd Seésw, and adding the day and hour of the circuit corresponding to each, we get -— ist Chi-sctsu = TGji 15-2083 ane “=, Dai-kan 45-625 ards U-sui 76.0417 ath § =; Shunrbun 106.4583 sth = Kokuw-u 136.875</p>
+<p>Gh w Sho-man 167-2917 ah is Geshi 197.7083</p>
+<p>SH) 35 Dai-sho 228.125 oth » Sho-sho 258.5417 roth * Shi-bun 238.9583 ae ith — is 5a-ko 319-375 rth Sho-setsu 34g. 7017<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">3</a></sup></p>
+<p>ON. JAPAXESE CHRONOLOGY AND CALENDARS, 7</p>
+<p>It? will be seen that: the Sefsw and Chii-setsu indicate the. seasons with much more precision that the lunar calendar, hold-— ing, as they do, a fixed position in the solar year. Hence it was common,—especially among farmers and sailors, to calculate according to'the Sefsw ; and the yearly calendars always stated on what particular days the Sefsw and Cii#-setsw occurred for the current year,</p>
+<p>The accompanying Fig. 3 shows the twelve signs of the zodiac, the Sefsw and Chie-setsn, and the day of the Gregorian calendar corresponding to each, As will be shown hereafter, the length given to the intervals between the different Sefsw and Chii-setsu underwent certain changes in later calendars, in con- Sequence of which the day of the solar year corresponding: to 18 ON JAPANESE CHRONOLOGY AND CALENDARS. each was not the same in the various calendars that have been in use, Inthe figure here given, the dates of the Gregorian calendar appended to the Sefsw and Ciizi-sefsw are those they held in the last calendar used in Japan. In leap-years one day must be deducted from the dates given.</p>
+<p>The ¢ivif year does not commence at the same time as the solar one, the New-year's day of a normal civil year falling.on the day when the sun is ig the 3rd Sv¢sw, Risshum (4th February).</p>
+<p>In trying to adapt a civil year, composed of lunar months, to the solar year, we meet with the difficulty that the latter, which consists of about 365 days, is not a multiple of the number of days contained in a lunation, as twelve moons will cover only about 354 days, while thirteen moons will aggregate about 384 days. In giving the ordinary civil year only twelve lunar months, as the Chinese and Japanese do, the said year will consequently be about 11 days shorter than the solar year; or in other words, the New-year's day of a civil year will fall about 11 days earlier than the New-year's day of the preceding year. After the lapse of another civil year of 12 months, the error will amount to about 22 days, and thus the discrepancy will steadily increase, throwing the seasons entirely out of their</p>
+<p>To remedy this, an intercalary month is inserted occasionally, and the discrepancy between the civil and solar years thereby always kept within certain limits. Such a month, as will be shown hereafter, has to be intercalated once in about 33 months, When a year in this way comes to contain 13 months, the intercalary one is always called by the name of the preceding month, with the word (779 added: thus an intercalary month inserted after the Sth month, is called Urd hachi gwatsu.</p>
+<p>"The way in which the proper places of intercalation are calculated is best explained as follows</p>
+<p>* Let us imagine the moon travelling round the same circuit dnd: with the same speed as the sun, meanwhile increasing ¢nd</p>
+<p>ON JAPANESE CHRONOLOGY AND CALENDARS. 19 decreasing in its usual course. If starting on the New-year's day of the civil year,—consequently being then a new moon,— from the 3rd Setsu, that is, on the day of the solar year corresponding to 60.83333, the next new moon will occur one lunation, ie., 29.5305921 days later, consequently at the hour and place expressed by 90.3639221, and thus after the moon has passed the 3rd Citw-setsu, but somewhat before it has entered the 4th Sefsw 91.25. The next new moon after that will occur on the expiry of another 39.5305921 days, that is, at the hour and place expressed by 119.8945142, thus after the moon has passed the 4th Céi-setsw, but still more in advance of the 5th Sefsv, 121.66667, than in the case of the preceding moon. The new moons will thus gradually fall more and more in advance of the Sefsv, and if the moon continues in the circuit for a certain time, we shall at last get a new moon so close alter the moon's passing a Citi-setsn, that the following new moon will take place before it reaches the next Chi-setsu. We thus obtain a moon, that does not pass through any Ghi-setsn at all,</p>
+<p>The rule followed in compiling the calendar is, that these moons that do not contain any Chii-setsu become intercalary months.</p>
+<p>It will easily be understood that the above procedure is‘but a practical way of illustrating the difference between the length of the lunar month and the twelfth part of the solar year. Had a lunation been exactly 1/12 of the solar year, we should always have new moon at Seésw, and full moon at C/w-setsy. But as the lunation is in reality shorter than 1/12 of the year, the full moons will occur before Ciw-setsn, and the new moons before Setsu, and gradually more in advance of the same ; and when at last a new moon falls so much ahead of the Sefsw, that the ensuing lunation will be completed before the moon reaches Chii-sefsu—which ought to have fallen in the middle of the month—then this merely signifies, that the discrepancy between the civil and solar years now exceeds half a month, and that therefore a correction is necessary. Hence the rule, that, when a month contains no Cii-setsy, it is initercalary. Zo ON JAPANESE CHRONOLOGY AND CALENDARS.</p>
+<p>Let us now apply this rule to the series of 62 months, of which above we calculated the length, taking them one by one, and making intercalary months of those that contain no Ciusetsu, at the same time grouping them into years ; and let us, in this calculation, give the months 29 or 30 days, as they may have been allotted in the list already given, thereby avoiding the decimal fraction of the lunation. Ronning| Number Number number’ oof Point of Circuit at of of days it which it ends, ‘Chifisetsu Remarks. month, (contains, dt covers.</p>
+<p>t ‘a9 89.53333 gr gst civil year, commencing</p>
+<p>2 pp gst th at 60.83333 of the cir-</p>
+<p>S| 9 145.8 5354 th cuit.</p>
+<p>40) x] 17885333 h</p>
+<p>3 ay 207-53335 h</p>
+<p>\: 35743333 h</p>
+<p>7 2) Se oth</p>
+<p>- 296.83333 wih</p>
+<p>9 29 375-53333 uth</p>
+<p>10 7? 55-03333 12th tL 29 { 19.53333 of the ists</p>
+<p>ASa3e tf</p>
+<p>1 next circuit.</p>
+<p>12 go 49.53333 ) and</p>
+<p>13 29 78.93333 qrd and civil year, commencing m 3 105.83333 ath at 49-83333 of the cir-</p>
+<p>1 29 137-53333 th cuit, a Fd 16733333 h</p>
+<p>17 a 197-535333 qth a 29 None. Intercalary month.</p>
+<p>= 29 285.83333 gh</p>
+<p>Ig Ed 3333 Sth at ci 4i5-33333 toth</p>
+<p>22 29 3353 ith</p>
+<p>374-83333. 5</p>
+<p>23 en of the 2th</p>
+<p>‘ next circuit.</p>
+<p>a4 5 3333 ast</p>
+<p>35 zo 33330 anid m% 25 7.83333 3rd. ged civil year, commencing</p>
+<p>2 3° 12753333 20 «ath «| at 68.85333 0 iras 29 156.53333 h cuit, SSSS Ete oe</p>
+<p>29 3 15683333 h</p>
+<p>Ee 29 2315-33333 rs</p>
+<p>3! » 24533333</p>
+<p>ON JAPANESE CHRONOLOGY AND CALENDARS, Running) Number Number somber; ‘of Point of Cirevit at of of duys it which itends. Chisetsu Remarks. month. contains. it covers, 3 29 27485333 + oth 33 a go48, os toth Er 7 arth 35 24 383333 33 rzih 36 qo agi next ist</p>
+<p>S3aa0 bes cIrcuit. 37 29 57-5333 and 38 30 Be 84333 grds ath civil year, commencing 39 79 4333 ath at 57-83333-0f the cirqo yp 146.8 3333 h cuit.<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">4</a></sup><sup id="fnref:p40-2"><a class="footnote-ref" href="#fn:p40-2">5</a></sup><sup id="fnref:p40-3"><a class="footnote-ref" href="#fn:p40-3">6</a></sup><sup id="fnref:p40-4"><a class="footnote-ref" href="#fn:p40-4">7</a></sup><sup id="fnref:p40-5"><a class="footnote-ref" href="#fn:p40-5">8</a></sup><sup id="fnref:p40-6"><a class="footnote-ref" href="#fn:p40-6">9</a></sup><sup id="fnref:p40-7"><a class="footnote-ref" href="#fn:p40-7">10</a></sup><sup id="fnref:p40-8"><a class="footnote-ref" href="#fn:p40-8">11</a></sup><sup id="fnref:p40-9"><a class="footnote-ref" href="#fn:p40-9">12</a></sup><sup id="fnref:p40-10"><a class="footnote-ref" href="#fn:p40-10">13</a></sup><sup id="fnref:p40-11"><a class="footnote-ref" href="#fn:p40-11">14</a></sup><sup id="fnref:p40-12"><a class="footnote-ref" href="#fn:p40-12">15</a></sup><sup id="fnref:p40-13"><a class="footnote-ref" href="#fn:p40-13">16</a></sup><sup id="fnref:p40-14"><a class="footnote-ref" href="#fn:p40-14">17</a></sup><sup id="fnref:p40-15"><a class="footnote-ref" href="#fn:p40-15">18</a></sup><sup id="fnref:p40-16"><a class="footnote-ref" href="#fn:p40-16">19</a></sup><sup id="fnref:p40-17"><a class="footnote-ref" href="#fn:p40-17">20</a></sup><sup id="fnref:p40-18"><a class="footnote-ref" href="#fn:p40-18">21</a></sup><sup id="fnref:p40-19"><a class="footnote-ref" href="#fn:p40-19">22</a></sup> 22 ON JAPANESE CHRONOLOGY AND CALENDARS.</p>
+<p>ist seni. Van year. 3rd year. qth year, sth year. rst month 29 29 29 #=| 430 30 2nd » 30 30) 30 2 fein 3rd iy 29 29 29 30 30 qth 3 30, 3 2 29 sh » 29 die :do| 79 Pf ee Gh » 30 30) 30 29 29jh » 29 29; 29 30 30 Sth 30 40| 30 29 29 gh » 20 29 jo 30. 30 1oth 30 30 29 29 29 11th 29 C| 29 30 30 30 rth » 30 30 29 29 29</p>
+<p>In the foregoing I have described the main principles followed in compiling the first Chinese Calendars. Other minor items were taken into calculation, to explain which would be beyond the scope of this paper, as it would necessitate a familarity not only with European, but also with the intricacies of Chinese, Astronomy.</p>
+<p>The differences between the numerous calendars that have been in use in China and Japan consist chiefly of some slight variation in the length of the solar year and the lunation, as well as a different estimate of the precession of the equinoxes, which was known to the Chinese in very remote days, though they were unacquainted with the real cause of it.</p>
+<p>I must, however, make a few remarks on one new feature in the later calendars. At first, no account was taken of the fact, that the time from the vernal to the autumnal equinox is about 186 days, while that from the autumnal to the vernal</p>
+<p>ON JAPANESE CHRONOLOGY AND CALENDARS. 23 equinox is only about 179 days, and the early astronomers found it convenient to give all of the twelve portions, into which the circuit of the sun was divided by the Sefsw, the length of about 30.41667 days, this being in reality the mean length of the said divisions, The equinoxes were thus placed diametrically opposite to each other, at Slown-dun and Shii-6un, and did not therefore occupy their true places in the solar year. One consequence of this arrangement was, that the distance between any two Se/sw or any two Ciiw-setsu being always 30.41667 days, ¢ ¢., more than a lunation, it was quite impossible that two Setsu or two Chit-sctsu could fall within the same month.</p>
+<p>In later calendars the Sefsu and Chit-sefse were arranged with a view of making the Shwm-dwn and Sii-tun really correspond to the equinoxes. Thus in the calendar known to the Japanese as the Gi/id-redi, the distances between Sefsw and C/iisetsu were as follows ist Sefsa to st Chu-setsn 14 Sy days.</p>
+<p>ist Ciw-seésy ,, 2nd Setsu 45 » and Sefsn » 2nd Chitsetsee 14 SS and Cii-sefsu ,, 3rd Sefsu 4 Sw ard Setsw » 3rd Cihi-setsu 14 FS oy ard Clu-setsu ,, 4th Setsn 14 Wo</p>
+<p>4th Setsu » 4th Chiteseten 1453 ,,</p>
+<p>4th Chisetsu ,, sth Setsu is sth Setsn » Sth Chi-setsn 15 oS ,, sth Chie-setsu ,, 6th Setsu i,</p>
+<p>6th Sersu » Oth Chwsetsn 15 SC,</p>
+<p>7th Setsu » gth Claeseiem 15 SS yp gth Chi-seisu ,, 8th Setsu 5 as</p>
+<p>8th Seten » Sth Chit-setsa 15 4 nf</p>
+<p>Sth Cha-setsu ,, oth Setsu Toe Ss oth Seta =, oth Cha-setsn 15 Fon 24 ON JAPANESE CHRONOLOGY AND CALENDARS.</p>
+<p>oth Chii-setsu to voth Setsu 15 wo days.</p>
+<p>roth Sefsu » oth Chi-setsu 15 Sow</p>
+<p>1oth Citi-setsu ,, vith Setsu “ee itth Sefsw » tith Giessen 14 Be.</p>
+<p>vith Ghi-sefsv ,, 12th Setsu 14 SS rath Sets » t2th Ohi-setsu 14 ~ os izth Chw-setsi ,, Ist Selsu 14 3S on</p>
+<p>Total, 336 &amp; is ie a</p>
+<p>As in this same calendar the lunation is estimated at 29 Sy; days, we find that, out of the 24 divisions of the sun's circuit, eightare shorter than half of a funation ;-and that, as these short divisions occur in groups, a lunation may at times happen to cover two Sefsu and one Cita-sefsu, or two Chi-setsu and one Setse. To prevent this, the months had to be made short in some places where they really ought to have been long ; hence we shall in the Gitd-reAi often find ‘vo or Herre short months following each other, to make up for which, in other places, three, and occasionally even fevr, long months will be found together. Such was never the case in the old calendars, in which, as already shown, two short months could not follow one another.</p>
+<p>The following is a list of the various Calendars used in Japan</p>
+<p>Gen-ka Rext 3 #4 JB. from_/é-vo 4th till Jd 10th year (690-695 A.D.) ‘This is the Calendar first used in China in the 22nd year of Gen-ka (445 A-D.)*</p>
+<p>Grad Rex &#36;§ Bf . from Mower ist tll Tem-d1a Ho-ji ath year (697-763 A.D.) This calender is the Chinese Aintohu Reki, used there from 664 A.D. I have not been able to ascertain why the Japanese call this calendar after the Chinese<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">23</a></sup></p>
+<p>OX JAPANESE CHRONOLOGY AND CALENDARS, 25 period Gis, which commenced thirteen years after the Rin-toku Rehi was adopted in China.</p>
+<p>Daren Ress 4 fff JB, from Tew-tid Hoi 8th year till Ten-an ist year (764-857 A.D.) This is the Chinese calendar of the same name, first used in the 17th year of Kat-gan (729).</p>
+<p>GO-KI-REKI 3. &#36;2 Jf, from Ten-an 2nd year till Jo.gwan 3rd year (8§8-861 A.D.), being the Chinese Calendar of the same name, used there since 3-3 1st year (762).</p>
+<p>Sem-mer Rexr ‘¢ Wj ff, from /o-gwan 4th year till fa- #is 1st year (862-1684.) This calendar was used in China from Ciié-kei 2nd year (822).</p>
+<p>Jo-KiG Rexr yi 3E JR, from _/i-4i) 2nd year (1685). This is the Chinese #3 &#36;} JER, /ujsi Reki, of the year 1335.</p>
+<p>The /i-kii Redi was afterwards improved upon by the Japanese, when they had acquired some knowledge of Western Astronomy,</p>
+<p>In the 5th year of Meiji (1872), the Japanese Government decided to discontinue the system of lunar months, and to adopt in its stead the Gregorian Calendar. As in that year the 2nd day of the 12th month fell on the 31st December, 1872, the change was effected by leaving out the remainder of the month. Thus the day following the 2nd day of the 12th month of the 5th year of Afei-yi, was called the rst day of the 1st month of the 6th year of JMei-ji, corresponding to the 1st of January, 1873.</p>
+<p>The system of counting the years by Men-g3 remains unchanged with the modification already mentioned, viz: that the style is only changed on the ascension to the throne of a new emperor.</p>
+<p>2, SEXAGENARY CrcLE APpPrren</p>
+<p>To Monrus anp Days.</p>
+<p>Months and days are, like years, counted by sexagenary cycles, independently of each other. If we thus take Meiji ath 26 ~ ON JAPANESE CHRONOLOGY AND CALENDARS, year 3rd month 6th day, the year is the Sth of a cycle of Go years, its #-fo being Ka-no-to, hitsuji &gt; the month is the 29th of a cycle of 6o months, its Ze being M!isw-no-e, fatsu ; and the day is the 33rd of a cycle of 60 days, having for its /-fe Hiner, Sarit.</p>
+<p>The intercalary months of the Japanese year have no separate /-fo, but bear the same name as the preceding month, so that, though a year may contain thirteen months, yet never more than twelve fe are used to designate its months. As will be shown below, some regularity is, in consequence, obtained in the application of the cycle to the months, the same /-fo after a fixed interval recurring in the same months of the year.</p>
+<p>Owing to the way in which the sexagenary cycle is produced, it is obvious that the ist, 13th, 2§th, 37th and goth combinations must all ena’ in the same character, and so must any two /¢fa of which the corresponding numbers show a difference of 12, or of a multiple of 12. Consequently, as only twelve /-ve are used to designate the months of a year, the /-fo of a month will always end in the same character as the Je of the same month in any other year, while the first character may differ. We shall thus always find that rst month is Tora</p>
+<p>Sn ai pe ard Sy, =S Tatu</p>
+<p>4th » Mi</p>
+<p>5th ” » Uma</p>
+<p>6th ,, » Hitsuji ath 4 - oar</p>
+<p>Sth .4) 1 Lori oh 3 ys inu</p>
+<p>TOkh- &lt;4 &gt; ond.</p>
+<p>1ith) = yy Ne</p>
+<p>12th ., ». Ushi</p>
+<p>ON JAPANESE CHRONOLOGY AND CALENDARS,</p>
+<p>PERPETUAL Ir THE YEAR FROM Jnmiu TENNO OR</p>
+<p>TABLE, THE CORRESPONDING -UROPEAN</p>
+<p>SHOWING THE YEAR ENDS IN:</p>
+<p>E-TO I Sal 4 5</p>
+<p>OF ANY JAPANESE or or or or or</p>
+<p>MONTH. 6 7 3 9 o</p>
+<p>Ist month ,.,.., 27 30 51 3. 35 ae eR 28 40 52 4 16</p>
+<p>3rd 2900—~CC«I 53 5 17</p>
+<p>Ae ee 30° 42 654 6 18 sth 3t 43] 86 pt ag ee ee ee 32 44 56 8 20 wh » 33} 45)_1..57 9 21</p>
+<p>Sth ,, 34 46 58 10 22 gth 35 472) VS9 a roth ,, 36 48 Go 12 24</p>
+<p>Gt a a a eel 37 49 I 13 25 rth: 4, 38 50 2 14 26</p>
+<p>But more than this, after the lapse of Go months, ie., 5 years, the sexagenary cycle will be completed, and both characters composing the £15 of a month will become the same as those of the same month five years previous. Thus, as the 11th month of fen-po ath year was Atwe-e, ne, the rth month of Tem-p5 oth year will also be Ai-no-e, ne, whereupon the cycle will go on for another five years in the same rotation,</p>
+<p>By aid of the accompanying table the fo of any month may be ascertained, if the year from Jimmu Tenno, in which the month falls, or the corresponding year of the Christian era, is known. The numbers given in the table may be interpreted by referring to Fig, 2 on page 8.</p>
+<p>Example: What is the Z¢o of the Sth month of Wado 28 ON JAPANESE CHRONOLOGY AND CALENDARS. grd year? = Wade 3rd year is the 1370th after Jimmu Tenno, or 710 A.D., both ending in o. Consequently the 5th month of that year is No. 22 of a cycle, which according to Fig. 2 is Ki-no-to, tori.</p>
+<p>It will be noticed that the commencement of a new cycle does not fall in the 1st month of the civil year, but in the 11th, the latter corresponding to the rst month of the sofar year.</p>
+<p>In the application of the sexagenary cycle to the days of the Japanese calendar, no such regularity exists in the recurrence of the same /£¥o on certain days, owing to the years and months not always containing the same number of days. II.—DIVISION OF TIME PRIOR TO THE INTRO-</p>
+<p>DUCTION OF CHINESE CALENDARS.</p>
+<p>L have deferred to the last the question: In what way did the Japanese count the time prior to the introduction of Chinese Calendars? My reason for doing so is, that nothing certain is known in this respect, and that any speculations on this subject must necessarily embrace other matters, such as the true period to be assigned to the commencement of the history of Japan, and the authenticity of its ancient historical records.</p>
+<p>The only facts at our disposal, bearing on the subject are</p>
+<p>That in the 15th and 16th years of the reign of Ojin Tenni, corresponding, according to the calculations generally followed, to 284 and 285 A.D., Atogi and Hani brought the first knowledge of the Chinese written character and specimens of Chinese literature to Japan.</p>
+<p>That Iai was appointed tutor to the Imperial prince, and that during the reign of Ojin's successor, Nin-tohu Tenna, the study of Chinese literature was embraced by a number of Japanese of the higher classes.</p>
+<p>That in the roth year of Suite Tenno (G02 A.D.) chronological and astronomical works, and also a movable disk for calculating calendars, were brought to Japan from Corea.</p>
+<p>ON JAPANESE CHRONOLOGY AND CALENDARS. 29</p>
+<p>That in the 4th year of HakwAhd (675 A.D.). the first astronomical observatory was erected. That in the 4th year of 7-73 (690 A.D.) the first official calendar was promulgated,</p>
+<p>It is not conceivable that the sexagenary cycle—the introduction of which into Japan is not recorded,—can have been known and applied to years, months and days, at a time when the Japanese had no written characters, and when the Chinese calendars were totally unknown in the country. We may take it for granted, that, when Chinese literature was brought to Japan, those who occupied themselves therewith would for the first time become acquainted with the sexagenary cycle, and also, though still left ignorant of the exact way in which the Chinese compiled their calendars, form some idea of. the fact, that the length of the Chinese year was regulated by the solar year. Almost any Chinese work would contain passages alluding, in some way, to the divisions of the year, intercalations etc.,* and we may reasonably surmise, that when during the reign of Nin-toku, O-jin's successor, the study of Chinese literature had reached some degree of advancement, the length of the Chinese year would be sufficiently well known to direct attention to any difference that might exist between it and the /apanese year. We here meet with a circumstance of the greatest importance that with Vin-foén Tenn the emperors suddenly cease to reach their former fabulously great ages, amd from that time, without exception, only live to such ages as ordinary mortals would attain, That anybody may convince himself of the striking difference in this respect, I subjoin the ages of the seventeen rulers from _/imtinu to Nin-toku, compared with those of the seventeen subsequent monarchs *<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">24</a></sup> 30 ON JAPANESE CHEHONOLOGY AND CALENDAHS, NAME. AGE. NAME, AGE, Tho Bere ore 2° FJ Richa ci sc teen OFF Surat Gia velar Og Han-sho,;, i.) 0... +=6o Aneel acc fen, coves SF In-giG le wey ne BO Mok: a, ocimnas! 77 Anko je we a 1 '§6 KGshd ...0 se ow. E14 Yurviaku... i. os 62 Kgaed iii) cue. Sac 8 Tsunu-zashi .4 0.6.45 Kerkwalan! aves 21S-~ Ninken ac Se 82 Sijin ... ot) E20). Bureleaaca Gek SF Subnin ..,. «. ss %4t KRechal 0) tat oe Jingo&gt; se aay ee OO Bi-datsuice as. see 8 Ninmtoku.... . ... 122 Sujun fee ee ee OFS</p>
+<p>Total :...irersss 1883 Total ,.....+. ro4q6 Average age 109 years. Average age 61) years.</p>
+<p>A sudden falling off like that above mentioned in the lives of men, who were moreover of the same family, is entirely out of the question, the only reasonable solution being, that the standard by which the years were counted must have been changed. The question then suggests itself: what was the original length of the year in Japan, and how was it computed? To this I would offer the following reply</p>
+<p>Since the remotest ages, in almost all countries, the Sun has naturally decided the length of the year, and it cannot be dowbted that this was the case in Japan too, especially as the sun was the particular deity of the country. In the sun’s movements four distinct periods must appear even to the most primitive of</p>
+<p>ON JAPANESE CHRONOLOGY AND CALENDARS. iL! men, namely the terms, when day and night are of equal length, and those on which the day reaches its maximum and minimum length, Z2., the equinoxes and the solstices. While in most countries the period occupied by the sun in passing through all of these four divisions is called a year, it would be quite natural to count by the shorter periods that form regular portions of the whole circuit, say from Solstice to Solstice, or still better from Equinox to Equinox, owing to their similarity, thereby making two years of what we now call one,</p>
+<p>Reverting to the age of the emperors up to Vin-foku, as compared with that of the subsequent ones, we see that the latter averages a fittle more than half of that of their predecessors, and I shall be able to show, that, if the suggestion I am going to make, is correct, this slight excess on the half has no actual existence. My opinion is, that in remote days the Japanese counted their year from equinox to equinox ; that during the reign of WVin-tofu the Chinese year, of double the length, became generally known; and that with his death it was officially</p>
+<p>If this theory is right, we must remember that the three Emperors Richa, Flan-shi and /w-gid, who succeeded iVintoku, all lived during his reign; and that, as it is most unlikely the reform in counting the years was made retrospective, the first part of their lives have been counted by the old (short) year, and the latter by the new (long) one.</p>
+<p>Thus Ai-chw, who reigned 7 years, was “77 years" old, when he died. He therefore lived “7o years” under Aine foku's reign, and was, consequently, in reality 42+ 7—42 years old, when he died. _ The following emperor Han-shd reigned 6 years, and died "6o years" old; but as he lived 60—(6+47)=" 47 years” under the old system, he was actually 47 + 1336} years old.</p>
+<p>The emperor succeeding him, /w-gid, reigned 43 years, and died “80 years” old, but of these only 43+6+7—56 were long years; the 24 years which he lived under Ain-todu's 32 ON JAPANESE CHRONOLOGY AND CALENDARS, reign should actually count 12, making his true age 68 years.</p>
+<p>If now, in the list of the seventeen emperors after Win-totu, which is given above, we substitute 42, 36} and 68 for 77, Go and 80, we get a total of 9754 years, or an average of 57 years against the 109 years of their predecessors. If it be remembered, that the frve averag: age of a race cannot be computed from the lives of only seventeen men, as even one case of premature death or unusual long life would materially affect the average in so small a number, it will be admitted, that the figures 109 and §7 are to a surprising degree in favor of my theory, that the length of the old Japanese year was but half of that introduced from China; for we shall then get the result that the true average age of the 17 first emperors is 79954} years, against 57 in the case of their 17 immediate successors, making the average of them all together 55} years.* ~</p>
+<p>The consequence of this, if correct, will be that Jinn Yenns's place in history is far less remote than is at present thought. ie-fekw died in 4oo A.D., or “ 1060 years” after Jini Tenn ; but if the length of these years was but half of our present year, Jim Tennd's reign commenced 130 B.C., instead of 660 B.C., as generally surmised.</p>
+<p>I think the above should at least be accepted as a highly probable suggestion, worthy of further investigation. Should it be found that about 130 B.C. an emigration took place in the South-sea Islands, or in ‘any country from which_/trnen is likely to have come, I should: look upon it as a decisive proof of the correctness of my theory, and asa solution of the question of the origin of the invaders.</p>
+<p>It would also be important to compare the dates of certain events recorded in Japanese history, such as arrivals of embas-<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">25</a></sup></p>
+<p>ON JAPASESE CHRONOLOGY AND CALENDARS, 33 sies, invasions, etc., with the dates assigned to them in the records of Corea and China.</p>
+<p>It will not be out of place here to make a few remarks regarding certain Japanese works purporting to give us full details of the yearly calendars, as used in Japan, from the very remotest days, and therefore apparently opposed to the theory raised by me. There are several works of the kind, but, as they are all reproductions of the same original, I shall by examining one have disposed of all. The Avwd-wa-tsi-rehi, 3 Fl 36 JH, isa work in three volumes, of which one gives us a description of the various calendars that have been in use in Japan, while the remaining two contain the yearly calendars commencing with eight years defore Jimmu Tennd's reign begun, showing in a separate column for each year the long and short months as well as the /-#2 of the New-year's days. On examining these calendars we find as follows</p>
+<p>The first volume mentions that the Chinese calendar called the Gen-ta Redi was introduced into Japan in the year 690 A.D., and remained in use until 697; that thereafter the Gita Aeéi was used until the year 764, when the Daten Reds was’ adopted. When, however, we turn to the other volumes, which give the yearly calendars from 690 till 764, we find that these do not all agree with the rules and formulae that characterize the Gen-Aa and Gi-é Reki. The Gen-éa Red can never have two short months following each other, and yet we find, in the calendars given for the few years during which this system was used, one instance of two consecutive short months. The Gi/a edt, on the other hand, must, owing to the principles on which - it is formed, show ¢irre short months about once in every six” years; and yet the calendars given by the Ated-we-tsi-reki as those in use between 697 and 764, do not show one single such group of short months.</p>
+<p>From the above we may draw the conclusion that, though the first Chinese calendar was introduced in 690 A.D., the calendars for the years from that time up to the compilation of the earliest historical works have not been preserved, probably owing to the use of calendars not yet having become general in the country. Anxious to make the history of his country complete, the author of the Atwe-&lt;wa-ssi-rrdi or its prototype has then compiled calendars for the missing years, but unfortunately neglected to reconcile his compilation with the historical data quoted by himself; and, entirely ignoring the Gen-éa and Gé-Ad Reki, he gives, for the years between Goo and 764 A.D., fictitious calendars calculated according to the Daren Aedi, which was the system in use when the book was written, and which does not show three short months together, except perhaps once in a hundred years.</p>
+<p>Not satisfied with thus supplying the calendars back to the time the first Chinese calendar was introduced, the author is bold enough to undertake to give us the yearly calendars for éhirteen cénturués prior to that time, thus taking us back to some years before the reign of /immn Trnnd/ To give these calendars the gloss of authenticity, the author says, that during those centuries there were three different systems of calendar, Japanese by origin, in use; but he can give us no better name for them than _&amp; . 4 4 and @® Ff. “the first old,” “the middle old” and “the last old,"—names that of course were never given to any calendars when in use, It is superfluous to say that these calendars are as fictitious as those before mentioned; the author may have obtained them by ce/cu/ating backwards according to one of the numerous Chinese systems, a process which would present no difficulties ; but it is much more likely that he has simply copied a series of Chinese calendars. In doing so, it was not even necessary that he should copy the calendars of the corresfonding Chinese years; he might choose at random aay starting point in the records of Chinese calendars and then, after counting backwards as many months as required, join the part chosen to the first genuine _/apanese calendar at his disposal ; in this manner he would in reality have done nothing but count backwards by lunations, and the result of the</p>
+<p>ON JAPANESE CHRONOLOGY AND CALENDARS. 35 operation would therefore, as far correctness goes, be such a system of Calendars as migit perfectly well have been used by the Japanese, had they had any calendars at all in those days.</p>
+<p>This whole system of fictitious dates has thereafter been applied in the first histories of Japan; in fact there can hardly be any doubt, that the object in compiling them was to this very use, and that the compilation was simultancous and connected with that of the Wien-gt, which latter work gives the month and date of the very carliest events, accompanied by the Zo of the day, alway's in strict conformity with the calendars given in the Awo-&lt;wa-tsit-rchi. Yet the same work announces many centuries later the introduction of the written character, the importation of the instruments required for calculating calendars, the erection of the first astronomical observatory, and the formal introduction of Calendars! It is hardly too severe to style this one of the greatest literary frauds ever perpetrated, from which we may infer how little trust can be placed in the early Japanese historical works.</p>
+<p>As the calendars given in the Atwd-twa-tsi-redi, and com sequently also the data of the Vzhen-gi, prior to the year 764 A.D., are not in conformity with the systems actually used, we must infer that both of these books were written after the said year; how long after, we cannot say, for although from that year the calendars given by the Atedwo-ssw-redz are in conformity with the system really in use at the time, it is quite possible that the yearly calendars given for some time after that year are not those actually used.</p>
+<p>We have now no difficulty in explaining a circumstance which seems to have caused no little surprise to eminent authors as’ Ph. Fr. von’ Siebold, and Dr. J. J. Hoffmann, namely the fact, that the New-year's day on which, according to the ifiongt, Jiminn Tennd ascended the throne, and which is said to have been the 17th of a cycle of 60 days, can be proved to be a day on which it was really new-moon. Siebold, in mentioning this, at first sight, striking fact says: that, while it is uncertain when 36 ON JAPANESE CHRONOLOGY AND CALENDARS the sexagenary cycle first came into use in Japan, it is evident from the WVihon-gi that the system must have been in use in the tarliest'days of the Mikado dynasty, because, though it might be easy in the case of years to carry the scxagenary cycle back till’ Jimmu’s'time, it would hardly be possible, after the lapse of thirteen Centuries to calculate the days in the same way, with sich correctness as is evinced in the Nié/on-gi, where we find that the 1st day of the rst year of Jimmu Tenno’s reign actually falls on what can be proved to have been the day of a new-moon, Dr. Hoffmann expresses himself as follows: “ After the calculation of Professor Kaiser, at eight o'clock in the morning of the said day, roth February of the year 660 B.C., there was anew moon at Miako, Therefore the correctness of the Japanese chronology may not be called in question.” It is quite true that, by counting back by Julian years, we find that the day assigned as the one on which Jimmu Tenno's reign commenced, fs the 1gth February, 660 BC., and Prof. Kaiser's calculations to the effect, that a new moon commenced on’ that particular day, are undoubtedly correct. But it must be remembered, that the length of a lunation being known, it would not-be more difficult to the Japanese “ compiler" to make the said and other New year's days coincide with new-moons, than it was to Prof. Kaiser to test the correctness of the calendars; and if, moreover, the compiler did not make any calculations at all, but merely copied his calendars from the Chinese, it could not possibly be otherwise than that the day in question must coincide with the commencement of a new moon, because thousands of-years before Christ, as now, the first day of any Chinese month was synchronous with the day of new-moon,</p>
+<p>I would here desire to draw attention to a certain Chinese tradition, which by some authors has been associated with Jimmu Tennd,—a connection which is opposed to the views advanced by me. Thus Professor Griffis in his work, “The Mikado's Empire,” gives us the following detailed account:</p>
+<p>“Chinese tradition ascribes the peopling of Japan to the</p>
+<p>ON JAPANESE CHRONOLOGY AND CALENDARS, 37 “following causes: The Grand-father (Taiko) of the first em- “‘peror (Buwo) of the Shu dynasty (thirty-seven emperors, eight “hundred and seventy-two years, B.C. 1120-249) in China, “having three sons, wished to bequeath his titles and estates to “his youngest son, notwithstanding that law and custom re “quired him to endow the eldest. ‘The younger son refused to “ receive the inheritance ; but the elder, knowing that his father “Taiko would persist in his determination, and unwilling- to “ cause trouble, secretly left his father’s house and dominions, “and sailed away to the South of China. Thence he is sup- “posed to have gone to Japan and founded a colony in Hiuga. “His name was Taihaku Ki. This event took place about “forty-six years before the usually accepted date of Jimmu's " departure from Hiuga upon his career of conquest.”</p>
+<p>‘And it is added in a footnote, that Atstt 4oéu, one of the names of Japan, is also translated “country of the Ki family” (shi, family ; £o4n, country) and that the Chinese still apply this name to Japan.</p>
+<p>There is undoubtedly some error in this calculation. Without taking into consideration that the said question of inheritance between the sons of Taito, Arwo's grandfather, must have taken place several years before Bute ascended the throne, we need but to compare the year given by Professor Griffis as the one in which /nqwo's reign commenced, viz: 1120 B.C., with the “usually accepted" year for /isne's entering’ Kashiwabara, 660 B.C., to see that the former event took place - 460, not 46 years before the latter, and that consequently this tradition, which by first sight might appear to be one of signifi-: cance, as tending to throw some light on the exact time of ° Jtnimn's invasion, cannot possibly have any connection with the latter.*<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">26</a></sup> 38 ON JAPAKESE CHRONOLOGY AND CALENDARS,</p>
+<p>DIRECTIONS FOR THE USE OF THE «. The Index contains all Vengo arranged alphabetically, according to the pronunciation. - A Newgi may often be pronounced in two or three diferent ways. These various pronunciations are all given in the Index.</p>
+<p>Two differently written Newgd are sometimes pronounced alike. Some precaution must therefore be taken to distinguish between the two. For this purpose the Chinese characters of each Ven-gd have been added in the Index; and as a further check each page of the tables contains, in the lower margin, the characters of the different JVen-gd found on the page.</p>
+<p>When, owing to civil wars, two different Ven-g6 were used simultaneously, both have been given in the tables.</p>
+<p>In a separate Index the Ara-gid have been arranged according to the Chinese characters wherewith they are written. In using this index, commence by finding the frsé character of the Ven-gé, among the foot-notes in heavy type. Then find under this foot-note the remuining character; and the number found in the same square will indicate the page of the tables, on which the /Vev-gd sought is given. To facilitate the use of the Index, the said foot-notes, as well.as the characters given under each foot-note, are arranged according to the number of strokes they contain.</p>
+<p>The Japanese intercalary months are all given in the last column of the tables, irrespective of their true position. The real place of each is, however, marked by an asterisk after the month it follows ; besides which a glance at the dates given will at once show where the intercalary month must come in.</p>
+<p>Remember that February, in these tables, has 29 days in all years that may be divided by 4, excep? 1700 and 1800, in which two years it has but 28.</p>
+<p>On a separate page, at the end of this section, will be found</p>
+<p>ON JAPANESE CHRONOLOGY AND CALENDARS. 59 the date of the Julian or Gregorian calendar corresponding to each day of the Japanese month during which the change of calendar was effected by Pope Gregory XIII (7ea-s43 roth year oth month, or Sept. 17th to October 26th, 1582).</p>
+<p>The Gregorian Calendar was introduced into Italy, Spain and Portugal in 1582, by calling what should have been the 5th October, the 15th. The present tables have been calculated on — these data, and will therefore prove correct right through, as far as the three countries named are concerned.</p>
+<p>The Gregorian Calendar was, however, but gradually adopted by other countries</p>
+<p>1582, by France, by making what should have been the roth December, the 20th.</p>
+<p>1700, by the Protestant states of Gerevany, by making the 16th February=the 1st March.</p>
+<p>17§2, by Augfand by making the 3rd September=the 14th.</p>
+<p>In Russia, the Gregorian Calendar has not yet been adopted.</p>
+<p>It consequently becomes necessary, when comparing Japanese dates with those of the countries here mentioned, to deduct a certain number of days from the dates given in these tables When compar- From the deted. given in the Tabhes “chien Between Ant FRANCE ....,) sth Get.1g82 19th Dec 1582 ]to st GERMANY * a 4 aes (Protestant eth Oct, 1582 28th Feb. 1700 [to days countries) )] aa =e aes ENGLAND ...) reth Oct. 1582 toth Mar. 1700 [io chy abs — s</p>
+<p>Finglsh enlebeasr”™ izth Mor.1joo t3th Sept. 1752 0 days]!</p>
+<p>] tith March, oft RUSSIA ....... 1@th Oct. 1s82 roth Mar. 1 To da the Tables == st 5 yoo V7] Reb im, ot (the</p>
+<p>2th Mar. t7oo rth Mar. i800 [rt aap{ tig Tablea =</p>
+<p>‘ith’ March, 1600, of</p>
+<p>[the Tables, union calendar,</p>
+<p>13th Mar. S00 the last day of Jz days) qo ON JAPANESE CHRONOLOGY AND CALENDARS.</p>
+<p>It must be borne in mind, that the month of February in England, in 1700, and in Russia, in 1700 and 1800, has 29 days, while in the Gregorian Calendar, and consequently also in these tables, it has but 28 days. That this may not lead to any error in deducting the necessary number of days, as above , directed, the dates of the Gregorian Calendar, corresponding to * the 29th Feb. (Julian Calendar). of the years aforementioned, have been given in the Remarks’ Column.</p>
+<p>EXAMPLES. What day, in any European country, corresponds to</p>
+<p>Bun-ci 5th year, 4th month, 13th day? The tables give</p>
+<p>Bun-ei 5th year, 4th month, 1st day...... =14th May 1268.</p>
+<p>As we want the equivalent of the 13th</p>
+<p>ORY WON ites ccs siclaaie sup vevesveni ss 1K which gives us 26th May 1268. What day of the /talian Calendar corresponds to</p>
+<p>Gen-roku 4th year, Intercalary 8th month, 15th day ? The tables give</p>
+<p>Gen-roku 4th year, Intercalary 8th month, 1st day... fates +s... ==22nd Sept. 1691.</p>
+<p>As we want the senivalent of the 1sth</p>
+<p>September having 30 days</p>
+<p>We get 6th Oct. 1691.</p>
+<p>ON JAPANESE CITRONOLOGY AND CALENDARS. 4L If, instead,-we want to compare the same Japanese day with Jgitsh dates, we have by the tables</p>
+<p>Gen-rofx ath year, Intercalary 8th month, Ist day .....,s00seessesseeesees s+ == 22nd Sept, 1691.</p>
+<p>As we want the equivalent of the 15th o</p>
+<p>MMe OC. Gees sisisisisnirtorticieesuanssee) lk As, however, the Gregorian Calendar was not then in use in England, deduct ./......0 10</p>
+<p>Which gives us 26th Sept. 1691. What day, in any ceuntry in Europe and America, (Russia excepted), corresponds to</p>
+<p>Meiji 1st year, 2nd month, roth day ? The tables give</p>
+<p>Meiji 1st year, 2nd month, tst day......=23rd Feb. 1869,</p>
+<p>As we desire the equivalent of the roth</p>
+<p>1868 being a leap-year, February has... 29 days</p>
+<p>Which gives us 3rd March 1868, lf we compare the same Japanese day with the Aassian Calendar, we must deduct 12 i from 32, which gives US ...c.cc0-sssceeee 20th Feb. 1868, 42 ON JAPANESE CHRONOLOGY AND CALENDARS.</p>
+<p>DIRECTIONS</p>
+<p>How to Catcurate tHe “E-ro" of</p>
+<p>Any Year; Moxre or Day.</p>
+<p>E-to of the year. In the Chronological Tables a number » is given for each year, under the heading Year by cycle, This number may be interpreted, by aid of the accompanying Table I,* by reading off the Chinese character, to the left of the number, followed by the character in a line above, Thus 38 means 2£ 3., Ka-no-fo wshi, It will facilitate the use of this table to remember, that all numbers ending in 1 are found in the first horizontal line ; those in 2 in the second ; and so on.</p>
+<p>E-to of the month, This may always be ascertained by Table II,* if the year from /immn Tennd, or the year of the Christian era corresponding thereto, is known, Thus, if we desire to find the £-fo of the 4th month of the 5th year of Biism-mei, we first ascertain by the Chronological Tables, that, the said year is the 2133rd_ after Jimnm Tennd, or 1473 A.D., consequently the Z-¢o of the 4th month is §4, which interpreted by Table I means J EL, Hi-no-fo mii,</p>
+<p>Note—When speaking’ of the -year by the Christian era corresponding to a Japanese year, this must always be taken to mean the Christian year corresponding to the frst part of the Japanese year, notwithstanding the last month- of the latter may extend into another Christian year. Thus if we want to ascertain the #-to of the 12th month of the 8th year of EAs, we must consider 1436 A,D, the corresponding year, although the month in question, being the last of the year, only commences in January 1437.</p>
+<p>E-to of the day. The accompanying Tables III and IV, used in connection with the Chronological Tables and Table I,<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">27</a></sup><sup id="fnref:p61-2"><a class="footnote-ref" href="#fn:p61-2">28</a></sup> Taz chet 3 _ls &gt; = ogee de zen teak tee }ieies T Oem Oe (1/2/3/4/5 6 7 8 9/10 m 12 13/14/15) 16 17) 18|19. of a a a ep le nd Cee m 3 ale - = = 2 AOR IS ts SHOWING THE "YEAR EX0S IN: ei 4 |] 29 4 9 6 7 4 may 33 1 4 14) 15, 16 19 18) 19) 20) 21 “ail 2] 24) 2 5 2 2 mal al 3 iar SEXAGENA = =| 3 TABLE, RESPONDING EUROPEAN ST =e eI) BFE bh |e E-TO Eee ae i) 5 brnary ....:. 1) 32) a3) 34) 36) 37] a8) 30) a) 41) 42 49) 44) 45) 40) 47 ag 5 5i| §2) 53 oH 55) 5a 55) 5 Kino © ip a 1 ee i 3 - or or March ... ii o2 a 64) 65 7) 68) 6a) 7} 71 73 73) 74) 7a) 76) 77) =a fy 80) 81} ae 33 a4 : Sf a SH Bt)</p>
+<p>3 4t| at) fae ae "onl a 2 April oot a 92 93} 4 95, 96 97 98 99,100,101 1025103}104}1051061107)106, Loo110}111| oigitatiatteni7 Hstis Ki no to |Z, 2 [52 a2 3a Spire a ricatls os May 20) 121122)125 124125;1 12 271281291 30131 13213319413) IBS e]485 1301 40/141 142 LAL 145.146 (47 148.140 150)</p>
+<p>\: afte #00 fat ln eid find es sees 37, 39! St A ee Fame eso -161}152159 154155150157 158159100161, 162,163,164 165,166,167 basitpo)t70}171)173 Aval7any: SATONTTUTSA79180 fine ec 3 3 s3|. tas 33| (23, BOD Ce) versees| 28 40 52 4 16 Faly -------6 (es hee bc ie a i 187 188189)190.191 192199194 1951963107 ga; 1042 200201; 202 204: 20972061207 208 200) 210: 1 Hi wo tw IT ia - = Ta ot ey eae &gt; 29 41 &#36;3 5 17 Angust 045 “ee peat 216/217;218/216 zajon 200520425224 dicascnietienie 38.284.235) 990997298 290240041249</p>
+<p>[34 44 34 Weal ath a) ckies| 0 42 34 6 18 Saad a 4d 244: 24 nal ‘2asi240)250;251 252 2h 254 DMN pe Bayt) 280°261)28228 S084) nesione 267265 260) 270: 271272 Truchi noe Rj2s| 15} 5) |55| |4s} (35. sth t 5 » Saas. argara gto are 27: 278279 280)281 282-283 284 285:286)267 296|980 290149 1292 2051204 26 29}207 208 200)300:901: 302909 ye rene 3 43 455 7 ‘to November -..)-. 304): [ Faltieadel 36 - Seas ee ‘ean ps - : ee '305,306/307)308.00; sto,sti a12331 sSLBI5 816 igh san ilies i sagia24 920,526: S27 328120190881, 332393 a j36) 6| |s6) j45| 36 i eat E 44) 5 20 —_ December ...... 834830 830;5871338: &#36;30) 340 341/342 343314545 846547 348 349 a5 08511852059. 854)9505:356 357 158 359260361, logo gag: 304 Aa no ¢ ik 37 a7 7 , 57 47 ‘Sth rae 34. . a 2 i = Nore :—In leap-years, add 1 to the numbers given for 1st March and stibeequent dale.</p>
+<p>J ~ i een eee to |] |38| |28 (13) |e] |ss| la gh ut 35 47 || So re 33 Ka ne a inh 37 49 a3 || vz Mizu no to 50| 40| 30 30 10 = 35</p>
+<p>TABLE Il.</p>
+<p>wp aaa - 8 2021 papa f Sherr 5 tli a i sdesaa sane i i i i i TP TSTATO TOT 78]19)80,81)82)638485, (B56 87/88 899091 9208.94.95 9697 ae 1) 2) 3 4 5 @ 7 5 il IMIS 14 16 LEITLELg: 23a4lo5iaglaT vals laataeiar, sos suheniedset thas eT sien fs MTL balbebealestsalag hrapoens;39 4616 a Fiamma obi a jsaioasi eel sigapn 2 S18 tad aos4anh50 1 i ia seals sown im soleil of at #495459 B10 1n2 2081 41 475 257] 2 513,18 2520 34.9) 505500 511/121 20 92974247 6958 a 4.84 Sa yo tf k 15,20) papdanemsapr 2) Sayns)23;20)34 0044 we alt 1it62i 26) 3237 «2475358 3 si sugeseoas 40s; S000 1| 611/17 2227 0298 69 ment 51015202881 41 i n nears lees A S48) 24295 40 sops0po0} 1} 1117 3227 3288 43.18.5359 oftsin2s 259035414601 56) 2 7121739288:</p>
+<p>5055 60 ey ee a Tha ay soda suche epee 2 2! Bap pesmi fret 3641475967) 9) BIS tsi 3540 ‘t mt) ps pep a SC stow am 511 1621208207 4247 5358 . 4 9 sina sos nanan 818 ; pea 39 030 itt en sti st ih 45,6058) 1) HNN 1174 naire ie wrt 5)10,15)20 331/96 : zh Pe eh 19)24120/3el40/46)50,56) 1| OL AT2I2T 9VGSUDaRORTN) 4 Lau eaadsha1}t5150, 2) 71217 23283:</p>
+<p>y sei HP : slhalinthitentan f : is ‘ 35th 4] sup 1H6)51)5 1 4 712 trlslea a9 49,5450 pigia20: 1964147 52557) 2 rr BLT1s 5a, aia 2530 cclact a stnal ighcleetacboale’ lentes lag “clcataatsal ea i 39844 40545 so13e 5 ise 2 mA 18 20934720 0455055, 1 wiioz2e7so: 374848159)</p>
+<p>Ween g14t9 i see ils pe pe soo a ha ijl i : 3 aso sla i tea ota i 0051/58 1| T LAAT IAS IaI88</p>
+<p>1 ater Feateal al. ates { . en G11 16)21]27 saa 99 ipiseniah 156 1 u12t7 bs, va Fea ROa5% 4 014202 41 17 283: par Bast A7 525 ine spelsaisoltd's 56,64 i S287. 354 3 B14 ie</p>
+<p>58 de sta-al oleate sisolestaclcclee cols Acslankssl thes 2 7a bee , ae ‘a oy : ni 15.25, ai aass9.556 c i 2a 2 3 ‘anpio}2dan 344055 is sol he HO15 202531 57) 2 TLS 1826 510)t6i21 2631 74 783 3] RISIN2I2034404.50555 1) 278957 AB SIGS 4 £14102 283034</p>
+<p>ON JAPANESE CHRONOLOGY AND CALENDARS. 43</p>
+<p>Ist.—For ascertaining the fo corresponding to any European, or modern Japanese, date. The latter may at times be required, as, though the Gregorian calendar is now used in Japan, the days are still sometimes counted by Eo.</p>
+<p>2nd.—For ascertaining the £-/o of any Japanese date, prior to the introduction of the Gregorian calendar in Japan.</p>
+<p>3rd.—For ascertaining the date of the Japanese month; when the day by the cycle is known. This will be useful in such cases where Japanese books give the year and month only, accompanied by the Z-¢o of the day.</p>
+<p>The rules for using Tables III and IV are as follows 1.—When desirous of finding the E-to corresponding to a known European date:</p>
+<p>Take in Table II] the number corresponding to the given year.</p>
+<p>Take in Table IV the number corresponding to the given date, *</p>
+<p>Add the two.</p>
+<p>The sum, if not exceeding 60, will be the number corres ponding to the Z-fe, and may be interpreted by Table L</p>
+<p>If the sum exceeds 60, divide by 60, and the remainderinterpreted by Table I, is the Z/o sought.</p>
+<p>Should there be no remainder, the Z-fe is the 6oth of thé cycle, B ¥.</p>
+<p>Example 1. What is the Z-/o of the roth January 1159?</p>
+<p>Table IIT gives for 1159 sssccsseceeeesvees 33</p>
+<p>Table IV gives for roth January......... 18<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">29</a></sup> a4 ON JAPANESE CHRONOLOGY AND CALENDARS.</p>
+<p>Table ILI gives for 1896 ... venedaey SO</p>
+<p>Table IV gives for 11th ania 222</p>
+<p>As it is leap-year, add I 223</p>
+<p>POMBE: Gceivacesitesbisn curs 273</p>
+<p>Divided by 60, this gives a remainder of 33, which by Table I means Py tf, A-no-e sarw. _IL—When the E-to corresponding to any known</p>
+<p>Japanese date is wanted</p>
+<p>Ascertain the corresponding European date by the aid of the Chronological Tables, and then proceed as above.</p>
+<p>Example. What is the Ee of the 1gth day, 5th month, ard-year of Wadd ?</p>
+<p>Wa aé 3rd year, 5th month, 1st day—2nd June 710.</p>
+<p>Consequently the 1gth day is 20th June 710.</p>
+<p>Table III gives for 710 ......sscceseeeeee 16</p>
+<p>Table IV gives for 20th June ............ 170</p>
+<p>LOC reise civsentavape sists IOS</p>
+<p>Divided by 60, this gives a remainder of 6, consequently the fo sought is @, EL, Tsveht-we-te ne, I11.— When the date of the Japanese month is wanted in cases where the Japanese year and month and the day by the cycle are given:</p>
+<p>Ascertain by the Chronological Tables the European year and date corresponding to the 1st day of the given month.</p>
+<p>Find the number in Table TI corresponding to the year.</p>
+<p>Find the number in Table IV corresponding to the date.</p>
+<p>Add the two.</p>
+<p>Deduct t from the total.</p>
+<p>Deduct the number thus obtained, from the number corresponding to the given /-/o, after having added to the latter, if</p>
+<p>ON JAPANESE CHRONOLOGY AND CALENDARS, 45 necessary, as many times 60, as will make it larger than the number that is to be deducted from it.</p>
+<p>The result will be the date sought.</p>
+<p>Fxample 1, What date of the Japanese month corresponds to Awan-éun toth year 12th month, the day of Misu-no-e tats = fe?</p>
+<p>Kwambun, 1oth year, 12th month, 1st day—11th January, 1671.</p>
+<p>Table IIT gives for 1671 ...cscssccssseeere TE</p>
+<p>Table IV gives for 11 January ......... 10</p>
+<p>Deduct PPC POPPE Tee I</p>
+<p>The number ne to Misn-nw-0 lole</p>
+<p>Difference</p>
+<p>The date sought is the oth of the month.</p>
+<p>Fzample 2. What date of the Japanese month corresponds to Ai-nin 3rd year, 4th month, the day of Be 4¢, Ka-no- ¢ uma?</p>
+<p>Ei-nin 3rd year, 4th month, 1st day=16th May 1295.</p>
+<p>Table TIT gives for 1295 .....:ssssssss0ene 27</p>
+<p>Table IV gives for 16th May .,.......00</p>
+<p>135</p>
+<p>162</p>
+<p>Deduct from this......s. I</p>
+<p>161</p>
+<p>The number ee to Aznee,</p>
+<p>HT AS escevens vesnewin, oot</p>
+<p>To this must be added 3 ‘ Goes wenelSO 197</p>
+<p>Difference ssssseees D aret ace tune 26, Saas re ieatsan: aaa Vere the au =. cet eeammaae ‘i chee jive Ed eae Hetty = Abeer: a a a AL ri o- yd aiiowy i. a ro ty — pl iat eel i er et =ty us aye ei: 5a ~ &amp; . ve = seaktbey fa ae , nd +p aomger C. @. oh ace , i wl es “ i i MH = ie “qa ai in = a a a j % tye Pia if *, ee es re fri nae i F seeaedare a ae 7. at</p>
+<p>- we vET LS Let hi ee ek af ane la al per el Fd a be - Ps F =I ri c* fwrtrisiet) . bee lina ies</p>
+<p>= L * Kei premade dah boa ea! Bid ids Depo es or A Pies seaman B+ UNS S a aids,</p>
+<p>Zee 5!</p>
+<p>Ml WORN Stg ed Geared ew per mee ees Lieto oie Al -* ial roe OCS veh. ine 1 la ips ‘</p>
+<p>Gat lad (abv addtiesdees ities fire 9%</p>
+<p>ON JAPANESE CHRONOLOGY AND CALENDARS.</p>
+<p>Below are given the dates of the Julian or Gregorian Calendar corresponding to each day of the Japanese month during which the latter calendar was inaugurated in Europe by Pope Gregorius.</p>
+<p>TEN-SHO 10th YEAR 9th MONTH.</p>
+<p>Day oF CORRESPONDING DAY OF EUROPEAN</p>
+<p>MONTH. CALENDAR.</p>
+<p>I 17 September 1582 Julian Calendar.</p>
+<p>2 18 -F iF Lr oF</p>
+<p>3 1g He i] iT] an</p>
+<p>4 20 Pe fT rT] *</p>
+<p>5 2I ” ” Ty ”</p>
+<p>6 22 ” ” PT] ”</p>
+<p>§ 24 ry LT] rT] cry</p>
+<p>9 25 i F -F Pe</p>
+<p>10 26 ” » " i</p>
+<p>Il 2) FP PF -E rT</p>
+<p>Iz 28 ‘F RS PT</p>
+<p>13 29 " ” " "</p>
+<p>4 1 30 i] 1 rT) ry)</p>
+<p>15 1 October ” ” ”</p>
+<p>16 2 PT ” Ty ”</p>
+<p>I i 3 EP PF rT</p>
+<p>18 4 ” " i”</p>
+<p>19 18 Mi », Gregorian Cal,</p>
+<p>20 16 i ” ” ”</p>
+<p>21 17 ve Fe oF Td az 18 ” ” i" ci]</p>
+<p>23 19 BP rT] FP it a4 20 ” 7 " ”</p>
+<p>25 21 " ” ”</p>
+<p>26 22 ” ” " ”</p>
+<p>27 23 bid Er] " “”</p>
+<p>28 24 ” " PD ”</p>
+<p>29 25 ” i” ” ”</p>
+<p>30 26</p>
+<p>=, iat a0 oe oe</p>
+<p>Sanat tie wat a Seka ae ee Ce ae iar Tdi pur kin, = TH i tak id ok esis Sapte sl peas ai Peal st</p>
+<p>AO at MASS si - i= ai? fie i =e Be = rey ge</p>
+<p>"i ae al at</p>
+<p>=) dt ee</p>
+<p>“4 oe</p>
+<p>Ciel aor Or aye ey;</p>
+<p>fee ey bs”</p>
+<p>hil ih eS rk</p>
+<p>5 co</p>
+<p>Hm oe et 4) ees ute</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0063.jpg" alt="Page 63 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1755" height="935">
+<figcaption><strong>Scan page 63.</strong> Page 63 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0069.jpg" alt="Page 69 of the scan: a picture, a plate or a page with little text." loading="lazy" width="636" height="957">
+<figcaption><strong>Scan page 69.</strong> Page 69 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 20–69 of the <a href="https://www.indianculture.gov.in/rare-books/title=Japanese_Chronological_Tables_Showing_the_Date,.../nid=2565937">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p21-1">
+<p>Tp wos in reality Av-folw Yrend who, on succeeding to the throne in the zth month, adopted the Mew-go systém. ‘The year in which the change took place ts therefore, if counted by the old system, Ategrete's qth year, while according to the new method it must be called Jiy-deos 13st year.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>Aa tb an abbreviation of Ann,&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>"The sun is considered to be in the first Chit-setsu, 7o-7i, at winter solstice (22nd December), and the solar year begins with the preceding Setsw, Dai-setsu, (consequently the Sth December).&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>Zp 175.3333 h&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-2">
+<p>2? 205-53333 th&#160;<a class="footnote-backref" href="#fnref:p40-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-3">
+<p>29 234-53533 h&#160;<a class="footnote-backref" href="#fnref:p40-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-4">
+<p>3e 264.33 333 oth&#160;<a class="footnote-backref" href="#fnref:p40-4" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-5">
+<p>29 2393-83333 joth&#160;<a class="footnote-backref" href="#fnref:p40-5" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-6">
+<p>30 3273-33333 rith&#160;<a class="footnote-backref" href="#fnref:p40-6" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-7">
+<p>29 PA en 4333 12th&#160;<a class="footnote-backref" href="#fnref:p40-7" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-8">
+<p>30 [Skt.] 17-8333 of next Ist</p>
+<p>yp hey&#160;<a class="footnote-backref" href="#fnref:p40-8" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-9">
+<p>2 46.8333 and&#160;<a class="footnote-backref" href="#fnref:p40-9" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-10">
+<p>3 76.83333 ged th bong year, commen&#160;<a class="footnote-backref" href="#fnref:p40-10" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-11">
+<p>x 106,83333 4th : at 46.53333 of Miri&#160;<a class="footnote-backref" href="#fnref:p40-11" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-12">
+<p>2g 135-53333 None. Intercalary month. [cuit.&#160;<a class="footnote-backref" href="#fnref:p40-12" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-13">
+<p>ae 165-85333 h&#160;<a class="footnote-backref" href="#fnref:p40-13" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-14">
+<p>2g 194-83333 h&#160;<a class="footnote-backref" href="#fnref:p40-14" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-15">
+<p>a siees h</p>
+<p>zy ieee hi&#160;<a class="footnote-backref" href="#fnref:p40-15" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-16">
+<p>2 83333 oth&#160;<a class="footnote-backref" href="#fnref:p40-16" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-17">
+<p>a9 31 £3373 loth a) 30 3943 th to ise i { "8333 ofnext tath</p>
+<p>[Skt.] R Shy fet.&#160;<a class="footnote-backref" href="#fnref:p40-17" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-18">
+<p>zo CO 6.83333 ost&#160;<a class="footnote-backref" href="#fnref:p40-18" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-19">
+<p>29, ate rh and We have now actually compiled the calendar for five consecutive years, the result being as follows&#160;<a class="footnote-backref" href="#fnref:p40-19" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>This and subsequent Chinese WVen-g6 are given with their Japanese pronunciation.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>Asan instance of how such allusions would occur, it may be mentioned, that the Sew-ji-son, which is said to be one of the first books brought to Japan, contains the following passage: “The superfluities, made into interealary mouths, complete the years."&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>The first court annalists were appointed in 403, four years after Min-fodw's death, a measure which appears to be a most natural one in connection with an official re-organization of the years,&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>Bu-wo actually ascended the throne in 1122 B,C,&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>will serve a three-fold purpose&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-2">
+<p>; a fr ak 3 here. ih ah optentecoarg saa Lape care Lining ee tion, together.&#160;<a class="footnote-backref" href="#fnref:p61-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>ROME rs'sreareisueeniaataetrisavver ee This number, interpreted by Table I, gives us Fl ff, Ki-no-e tora, as the F-to sought. Example 2. What £ to will correspond to the 11th August 1896?&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PREFACE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PREFACE
+</div>
+</div>
+</a>
+<a href="chronological-tables.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. CHRONOLOGICAL TABLES">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. CHRONOLOGICAL TABLES
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
