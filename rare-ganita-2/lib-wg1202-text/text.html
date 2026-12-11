@@ -1,0 +1,908 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-wg1202-text/text.html">
+<link rel="prev" href="chapter-47.html">
+<link rel="next" href="../lib-wg469-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Text - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Text
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1473 -Lilavati Of Bhaskaracharya (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="no-99.html" class="md-nav__link">
+<span class="md-ellipsis">
+No. 99
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+यंबरूपंत्रकाशन सतरणंतर विंधतेयसंगमालालि संसीमाव तितास्त्रीपहेला
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+दित्तयनतेषां। यवादरेयं वमध्रे इष्टमत्वे इष्वमाएगरंछतं नवति वड गुणितेः वहि गहते
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+महस्रायुतन्द्रम् मुत्र द्यः क्रमशः ) मब्दम् द्व रवन्ति व वना तप प्रश्न क्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+विशिष्टनगुणवेन्। उसारितेनादिती यांका परिखापितेन। गुणनं ने तरं या वदेक
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+पंच-येकमिताः। दिवाक्ररे अरगदिवाकरः स्य सोनोपला हेता हादशते गी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+तफलत्रेवगणितजापवाधमिरे अन्नप्रवेदाहरणे छणिताका नास्वछण्छ दाता सामः "आ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+नातेतरेवा १२० अपवा १९२ छलिके रुषते १ अनेनछले छलि छलिते भू जाते २०२०५ १
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+या बहैका नांसमाही:स्पात् एमें वर्गः सिधाति। प्रकारोतरमाहा। खंडा नां घ्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+र्स्वानयोतितेवर्गाः त्अप्चउर्द्शानाः खउेतर् अन्योहतिः भदिनिद्री स्ट्रा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+त्वाकोरिः भूविष्रमस्मद्रतादिनास्त्वाने कतेविषमपद स्पएक करूरमध्यात्वटमानां क
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+वें कामिलिता पनः साधनोजवतिः । किकत्वा तत्रवेड्युगंत्रक त्यातेषां अवानार्व
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+मनेयताजातोखनः १२६८३पं नविशत्यधिकमेशतयपा १२५राशिः न्द्रंत्यम् धनः १ततीं
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+स्तानंगहेऽघनसंदेऽतितावत् कुर्वतियावत् अत्यं छनस्तानं नवति॥ अत्यात्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+मात्रः।त्रिनागे रूपस्य रतीयांत्राः हिमित्रएत ठुल्पहारान् सत्र छेदान्यी
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+नछेदेनपंचकेनएकेनुत्रिकेचहते।तथाएककेनछेदत्पंचकेराककेहते
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+उम्मपलानवति॥१९/नागेइतेपरग छाने म्हन्यूं०पणचतस्तःकाकिएमः नर्ह्यातः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+हिमित्राइहारासंवर्ण्ने लोग्प्रेरानुवंधापवाही-संराग्नुवंधश्व स्रप्वाहेश
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+निन्तरंक्रतिवयवकतियाः स्र संसरत्रकर्णेग्योगंतरं तुत्यहर्गराकानांक
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+नाहतिः। छेदयोर्वधः छेदयस्तेन छेदवधेना नक्ताइतासती राख्ने आहंफ तंत्रिन्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+त्रभुषिद्धः अदात्राविषयभि के खो शाहति दित्पादिना जध्याकाटिः ३ वि ती यो
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+कारां वर्भसमां तरं वानवति। आदिशस्त बद्धवन् नं ता उएस्प सूर वका जवति।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+तं मंनेनएवं नरेन इसे न दत्रान के इतरा शिनवित्य अ झा तोरा शिवायतर
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+तः सेकतमाई: कमतो ग्रंभ व्याध्य त्रदषं नवेतुः पं उले सकी उले विकुत इच्नह थ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+भपंक जमगादिति के खाः होषेथा-जस्मात्ष दूपरोधात् तत्वनामः भ्ययं षर् परे छाः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+फ्रेंग्टसिंहदेवज्ञानां स्त्रांगमुखीनितानियगतिहिनिध्री चया धतारूपयुतासग
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+आनेकका आने या द्तां इतरत स्ति जमति खेर गोलि में खा वद शहे
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+क कार्या प्रवाहतः केत किमा ज़ूखाः प्रतिमजावेव त्राही यमा गती एक कातं
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+वर्गवर्गाधनश्चतावर में उरिण्लामनः सीकी रात्रि स्पाताने व सकेतवावर की। रष्टसार्थ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+ਗ਼ਗ਼ੑਸ਼ੑਗ਼ਫ਼ੵੑਫ਼ਸ਼ਲ਼ਗ਼ਗ਼ੑਗ਼ੑਫ਼ੑਗ਼ਗ਼ੑਗ਼ੑਫ਼ਗ਼ਸ਼ੑਗ਼ਲ਼ਗ਼ੑਸ਼ਗ਼ਫ਼ੑਗ਼ੑੑਫ਼ਗ਼ੑਗ਼ੑਗ਼ੑਗ਼ੑਗ਼ੑਗ਼ੑਗ਼ੑਗ਼ੑਗ਼ੑਗ਼ੑਗ਼ੑਗ਼ੑਗ਼ੑਗ਼ੑ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+द्रम्बनग्रम्भावगन्त्रवगावगव्यसातस्यवात्ताः इत्यूनगः तराष्ठस्य गाउभावगव
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+भागस्यम् ते गुलाई भुन्द्रतेन् छेट्साद रण छते भुचनुनिरमैवनिति जवानिति भ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+राशिरती संस्तित में निव में अग्र में तहाद राके जाते एते न हाद रा नाता ही
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+वेरिहितीचेहाहरण्यसम्प्रकार्ररपंतत्रिष्ट्राचेतुम्पतेनिकचतुक्रयुकां वातंत्र
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-34.html" class="md-nav__link">
+<span class="md-ellipsis">
+मांकेस्वालित्रिय्टन- जमारे छेहा-त्यामयवहिलो १९५१ छाहते जमाणंस्य छेटांत
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-35.html" class="md-nav__link">
+<span class="md-ellipsis">
+न्यरकर्ष्य्रमाणगाक्षेम् नानावर्णविनदेविचित्रान्त्राश्चिर्यकारिणप्रायरपटीएको
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-36.html" class="md-nav__link">
+<span class="md-ellipsis">
+क्रजातर पेचसपेचमां मासे सिनि पंच जवाधिके संसार्ध हिषष्टेः स्फरमु सता क
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-37.html" class="md-nav__link">
+<span class="md-ellipsis">
+गेन्द्रतिमात्रेगता सेवामान्यनाय चे अदिनां रमार्थकेनाटका अन्यवेत्रदन्तत
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-38.html" class="md-nav__link">
+<span class="md-ellipsis">
+एविमिश्रकालेनहतम्लंच।खयागनकेचश्रक्छितेतेमिश्राहरतेम्लकतातरसः।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-39.html" class="md-nav__link">
+<span class="md-ellipsis">
+निहतानि भार गुम्प्रयवत्रकाते परि ३ में २१२१५ छिट्साहरणपर तो जाते २१
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-40.html" class="md-nav__link">
+<span class="md-ellipsis">
+त्रहिएका: . ७१. ७६०) २९२५ छेट्र रे रे के की तथ्वानिफ लातिअभाग्ग रे दमा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-41.html" class="md-nav__link">
+<span class="md-ellipsis">
+ता रातेना भे मेरे मेरे के कि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-42.html" class="md-nav__link">
+<span class="md-ellipsis">
+॥एकैकस्परतस्प ऋष्य नवंतीर्थः॥ अथवात्रोषां माणिकादी नां तो वाः गतेषां वथः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-43.html" class="md-nav__link">
+<span class="md-ellipsis">
+अनेनमाणिकाष्टकेंडनितं रोषं जाते की कितरातम्तितं रोषं नाते। ७५ब्रजपंच क
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-44.html" class="md-nav__link">
+<span class="md-ellipsis">
+म्म्रोधित्हेम्नेनन्नक्रेजोधितहेम्नक्रेवणीनवेत्रापकहेमोवणीनवतात्पद्धि ख
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-45.html" class="md-nav__link">
+<span class="md-ellipsis">
+मिनेत्रं सी सी खार्च होतवरण मिन से खार से मुननाख धानित्पर्या उ दाहर एं
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-46.html" class="md-nav__link">
+<span class="md-ellipsis">
+सीकव् रोनि अनितीर दितः कार्यः। चसमुच्ये स्त्र प्यान न्ययीर्वधिको। रष्ट
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-47.html" class="md-nav__link">
+<span class="md-ellipsis">
+मस्मतं।कथितं।छट्छित्युत्तरकिविजदाहरणं॥ ॥प्रसारेमित्रहैंसवि॥णोयत्राःसुः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Text
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="text.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_1" class="md-nav__link">
+<span class="md-ellipsis">
+स्वानांचन्यासागर् १ ६ ५ ६ ३ २ अष्ठानां स्वीकान्ताचात् एकनक्तेत्देवा इष
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_1" class="md-nav__link">
+<span class="md-ellipsis">
+स्वानांचन्यासागर् १ ६ ५ ६ ३ २ अष्ठानां स्वीकान्ताचात् एकनक्तेत्देवा इष
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-text">Chapter 1: Text<a class="headerlink" href="#chapter-1-text" title="Permanent link">&para;</a></h1>
+<h2 id="_1">स्वानांचन्यासागर् १ ६ ५ ६ ३ २ अष्ठानां स्वीकान्ताचात् एकनक्तेत्देवा इष<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<p><em>Scan pages 51–51 of the <a href="https://archive.org/details/wg1202">original scan</a>.</em></p>
+<h2 id="11-text">1.1 Text<a class="headerlink" href="#11-text" title="Permanent link">&para;</a></h2>
+<p>, दाःसुःकियंतीरसस्वाद्विज्ञेषानवंतिःम्त्र्याष्ट्रकृतादतीष्टानांएकाधेकीत्ररीकानांय्स्तानांक्रम स्वानांचन्यासागर् १ ६ ५ ६ ३ २ अष्ठानां स्वीकान्ताचात् एकनक्तेत्देवा इष्रष्टनिः समग्रेणिताः जात् ५१ जम्मागतेना धस्त्रेन दिकेन न की जात् २८ ज्य षाविद्यात्या घड्य शिताजात् १९८ ज्यथस्तिन भ विकेन्नके जात्ं ५६ षट् यंच्याता पंच यु िताजाते २०० ज्य धर्के खेत्र जिनकी जातं ७० सप्तत्पाच बिरिग्रतितानात्रे२ण्ण्ञ्रथःस्वैःपंचनिर्नक्रेजातं ५१षट्पंचाद्रातात्रयोगुलितानातं ११ण्च्रथःस्वैःधद्भिर्न्त्वेजाता १८न्त्रष्टाविंचात्याद्वोगुलितोनातं ५१सप्तनिर्नक्तेनातं स्वष्टनिरकोगुलितः जात ट्झेष्टनिजकीजच्धरेएकवदर्जानां दारेगु पुर ३० पर २८ ८ ए ए तवमष्टम् खेराज १ रेम् खावहननिदाः। २५१७ ग्रहाणा मुपपक्तिर्दवर्पते खिन्य स्पष्टी युरोनाद्या कुरी रधील घुन्दिति। दीषा न्द्या ग्वज्जुक्तनंतेयावच्युर्नधवी खिल्भाच्यायपंक्रीएकश्चेकी लघुश्चेकी यथक्रमें गच्चानी के वध्य</p>
+<p>11821 च्यतः परंतु दिगुणाः मतिपं किर्नवंत्पमा। मुखानेदाश्च तुः वालिषट् पं वावा छत हयं। ज्यानेयक ज्युलक्ता लिप्रकारेतानितत्विदेश कययंतेत्वे कन लिगा लिकमा झेरवं विजागतेः चिलिद्शा लयोर्मधोयस्थान्म् खेतिसास्मृताः इंलिंदा श्तिकेष्णा कुर्ज्ञ प्रत्य परे बिऊः। मरबा श्तिजगुः केचि दन्येपरिसरारति।एकदित्रिचतुः पंचषट्सप्ताष्टक्रमेएाया।म्ररक्षस्नाः भवहरणाः मंज्ञाःसुर्वेत्राम्। नामिदाज्ज्याद्यमष्टगुरुत्त्वनमम् सिकंज्जिष्ठोत्त्रेष्ठेस्पादेकनादाणिसप्तनदाणिवक्रमात् घट्नदार णिदिन्ईणिविंदातिश्चाष्टनि्द्यांता।षट्पं वादात्रिन्न प्राणिपंचनदाणिचक्रमात।सप्तनिखुच . जे तुर्जा दा एप के जाता हो जाता है के लिख के लिख के लिख के लिख के लिख के लिख के लिख के लिख के लिख के लिख के ल देम् विदिवाप्रति। ईवान्माश्रितार् वकिविशमंतिमापरा। नामलच्याणि सम्राणी आन्यानि दर्धाहेःच्यानिर ष्टानिर्म्रेस्वानिरेकंयेकयाम् स्य प्र प्रण ष्टोवेवमानिनवंतिच्छंदेकयाम् स्वया• प्राण्णयतंनामवेस्मनवेतिश्वितीययेकयात्रासिलमंनामं २ ततीययेकयाज्ञयंनामं ३ च छेर्थक यायूंयमनधियंनाम्।४पंच मेकयाधनीचना मं ५वछीकयाधा सविन्या संनाम इसप्रम्येकया यु मिन्द्रेनाम् अष्टम्पेकयाकल्हांतरंनाम्। ध्वरत्याष्टावेकना दाणि। ज्यथसम् जा दाणि। जीवीनः आर्थे. दत्ति एपेनसप्तम्र षाप रिमाएं मंग्रीगे शुम्त्राद्य मुषास समें योगात् सेवते दितीयस् र गएव मेव संयोगंयाति।तद्यथाएकदित्रिश्वतुःपंचयट्समाजिम्सानिर्जाउारंनाम्वित्रमाएवदित्रिचतुःपंग चषउष्टभनिर्म्रयानिर्विहंसनामन्धेरिकदिविचतुःपंचसप्ताष्टानिर्म्र्यानिः प्रस्तंनामं ३०१कदिविचग तुः घष्टसप्ता शानिः प्रतानं नाम ४ एकहित्रि ये वसप्ता शानि म्रिकानिर्नन्त्री वासंनाम थएकहिच तुः वेचबट्सहाष्टानिः कटंनाम् ५ एकत्रिचतुः पंचबट्सा घानिः खुलच्मीवासंनाम9 १ र गाद्या स्र वासंयो गममदित्रिः चतुः यंचयट्मप्राष्ट्रनिः संगंघातनाम्। इत्यष्टोमप्तन्त्राणि न्द्र्यययट्न प्राणि। घएमर्श ्यरिमारणमंयोगेछाच्याद्यस्थाएकविंदातिसंयोगान्सेवते दितीयम्स्याघट्संयोगान्याती॥ न्नतीयमरेषिकाएकमेव्सयोगंयाति।तद्यथा।एकदिविचढः पंचषजिम्हेषानिः किनरंनामश्रक वित्रिचतुः यंचमप्तनिर्म् षानिः को खुनेनाम २ एक दित्रिचतुः यंचय इसप्तनिः हर्म्यनामं अएक दि विपंचषट्सप्तजिः र्जनानिः धार्मिकंनाम॰ एकदिविच्छपंचषट् से हलिः विषदंनाम् थएक। त्रिचतुःघट्षत्रीर्रनामंधात्कदिएंन्बट्समनिर्वसुनामार्एकदित्रिम्बतुःपंचाष्टनिर्गनं नाम१एवदित्रिचतुः घट्छतिगेरिनामं टाएकदित्रियंचषड एतिःस्टिरंनामा एएकादिक्रमेण त्ततीया सुद्रमान्यां वृज्जितानिः क्रिमिएानामश्वितीयाससमीन्यां हीना जिल्व पंनामश्रयंचमी गर्थर संहमीनां अनानिबलिरांनामश्र्येवुषयिष्टिन्गं हीना जिएवछे नेमिनाम् १२ त्वतायाय ष्टिन्गं भहानाजि सिड्छ छनाम् १४ विताष ष्टान्गहानाजि मेंदरंनाम १५ चतुष्यी पंचमीत्व्यांहानाजि। सी रकंनाम१९ ऌतीयायंच्मी ज्यां ही ना जिर्जास्वरंनाम ७ दितीयायंच्मी ज्यंही नाजि श्ची खे नाम् १८वे ततीयाचतु चीन्गां होनानिः सुखननाम् १९ दितियाच तुर्धीन्यां हीनानिर्मु खनाम २% दितीयांत्वतीयां स्वाहीना जिनेत्रिंना मन्श्रद्त या घरषा संयोग एक दिंदा तिः न्यु यु दि तियम् स् षांकयोगाःश्वाद्याष्टमोन्यांहीनानिःसटीकनामःश्व्याद्यसप्तमीन्यांहीनानिर्विवर्गनाम् ञाद्यष्टमान्यांहीनाजिर्जवनंनामः आद्याद्यंचमान्यांहानानिः जतिव्यंनाम्ध्र आद्यचतुर्थी चांहीनात्रियांत्रिनंनामंथञ्चाघततीयन्गंहीनात्रिक्रमंनाम् ५ इतिवितियाय् घट्। ज्या घविती के यानगोंहीनानिधेविनामरततीयायान्ययमेकीयोगःमर्वेष्टाविंदातिःन्य्य - क्रियाण्यसन क्रमनंगः यतः प्रस्थं संयोगसाटीकनामससमृ गृहं। च्य्रेकदिन्यादिसंयोगवशात् । घाविंश तिमेर्छानेदवितिंगच्धतीयदार्डुं इंयाजि।यजिम् िमिमिकिक्यनं।तासांतामां मूघाणांचसारेज घ्रहरेः सहसंवादं विधायनाम्ना मनुक्र मेरा गृहा लितात व्यानि । यथा प्रसारे घरणा संयोगे आध ष्टमे देन्छ्र दर्रे विज्तिसिता महा मेस्डाने सर्वेल घवः ग्रिवं म्रूषा मंगादः ग्रंथ दितीयने घाणि दिम् • षापहिरणम्संयोगेषु स्वसिषासप्त संयोगन्सेवते। वितीयाम् षा षट् संयोगान्याति। तृतीयाये र्धायान्टीक च संयोगन्यातिवयचिछः मयागन्यति। पंचमीम्हा जीन्मंयी गत्याति विष्रम्या वेसियोगोयात्।सदामीम् घाएकमेवस्ं यागंयात्।तद्यथा। एवन्यिं काऱ्यां मिरंनाम् १ न्या धाततीयान्गोसुनीयंनाम्रेज्ञाद्याचुव्यीन्गांदीपंनाम् रज्जाद्यपंचमीन्गं अर्दचं रंनाम्र ञाद्यषष्टीन्गंहयर्जनाम् श्वाद्यसंसमान्यांकातनाम् इत्राद्याष्ट्रमान्यां छर्णनाम् ११ इतिर्वस्रिषायाः सक्षान्वयद्ति तायायाः दितीयात्त्तीयान्याम् अयंनाम् १ दितियाच् द्रेष्टी न्यांचीन्य नामं २ दितीयापंचमीन्यां मिन्नानामं दितीयाय ष्टिन्यां विदंनाम ४ दिती ससमी ज्यां शील नाम ५ितियाष श्रीन्गंनीमंनामं५इति दितीयायाः। इश्वयत्तीयायाः। ततीयाचतुष्ठीन्त्री सुकी बांना मरततीयायंचमीत्गांगाकीवांनामश्त्ततीयाघष्टिगांकयंनामइत्तीयसम्मनीत्रांविपश्च गेनाम४ तृतीयाय ष्टीर्ग्यामयोगमंनाम५५ तितृतीयायाः पंच। ज्ययचुर्य्याः ॥ चतुर्यी पंचूमी - सांनिर्गतनाम रचुर्थी पंचमी सांबिप यासेनाम २ चतुर्थी सप्तमि सांगेवयंनाम २ चतुर्थि भी संवित्तनाम४ पंत्रमीनिमंउलं नाम१५ दिल्लेष्टमनिर्नाइंजानाम१३ दिवद्या घमी निर्वायामेना ॥५०॥ मूर्राध्वसप्ताष्टामी जिःक्तत्रिमंनाम १५ १तिदिती य सुषासंयीगः पंचदत्ता त्रिचतुः पंचमी जिनेई नामनाम्रत्रिचतुःषष्टीनिःकातनाम्रत्रिपंच्रषष्टकिःसदत्तिरंगनाम्श्त्रिचतुःसप्तमानिःस् नगंनाम द्विपंच सप्तमित्रि ज्ञीनंनाम् आविषष्टि सप्तमी निः कर्सनाम ५विच टुप्पष्टिमानि रागतेनाम् अत्रियं चाष्टमी निः सुगारंनाम प्रिषद्याष्टमी निरायुधंनामं स्त्रिस साष्टमी निः त्तीन एंनाम् २० इतित्तीयायाद बाख्य युवर्ड सम्पायीगाः। वतुः एवँ प्रशीनिः जयंनामर वतुः पंचस ममीतिर्धनेनाम्रस्वतुः षट्मसमातिः कप्टनाम् २ चतुः पंचाप्टमीतिरागंनाम् ४ चतुः घष्ट्रात्तिवा इतंनाम् ५च छः सप्ताष्टमलिव्यक्ति स्व नाम् ५ इति च छ र्यम् घायोगाः षट् पंच ष धेट्स् सिमी तिः कांतंनाम् र्यंचप्रष्टमनिः ईग्रमनाम् र्यंचसस्राष्टमनिर्घनंनाम् ३ इतियंचम्षायीगास्त्र , / यः। घट्सप्राष्टमीतिः पार्थनाम् १ घष्टीम् षायीगोयमेकः। सर्वेमितितास्त्रिना घाणां घट्पं नात्रात्र ेवदाः। जियपंचनडाणि। पंचम्रषापरिमाण् संयोगे खर्स्वाम्रषा गंचत्रिंवात् संयोगान् सेवते॥ तितायाम्रषापंचदवासंयोगान् वायाति। तृतीयाम्रषायंच संयोगान्याति। चतुर्थी म्रषाएकमेव्र संयोगंयाति। तद्यथा। आध्यित्रिचनुः पंचमीतिः कामजनाम् ? आद्य कित्रिचनुः षष्टितिः लेखुयं नामरएकिविप्रियंचध्रेषष्टीतिःजित्यंनामरुचाधदित्रिचुःपंचपष्टीतिःजागानंनामरुत्राधवि खीलाण्टी झ च उः यंचषष्टी जिः ज्ञाली नं नामं ५ च्या द्य दित्रिच कुः सप्त जिन्ति; सु ज यंनाम ५ च्या द्य दित्रियं चस समीतिर्विजयंनाम्श्र शाद्य विचलुः यंच संसमीति र्त्तगंनामे द्याघचतुः यंच संसभी निर्जयं नाम् रेजा दिविषट् सहामार्जिनयं नाम् श्वाद्य दिच तुः सम्मा निः स्तर्यनाम् श्वा • यत्रिपंच षद्मप्तमित्तिर्विन्यंनामध्व्याद्य चुः पंच षट्मदामान्निः सुघनंनामथ्य्या। यदिविचतुर्ष्टमानिः समिएगनामं श्त्रायदिवियंचाष्टमानिर्युक्तंनाम् ७ आधे दिच तुःपंचाष्टम् निः ज्ञातनाम १८ ऱ्याघचतुः पंचाष्टमनियुस्त्रि एंनामे स्याद्य दिविषस्त्र भ छमीनिः महेदहनाम२० ऱ्याद्यविचतुः षश्च ष्ट्रमानिविधादोइनामरु द्याद्यविचतुः षश्च ष्टमाजिर्विहतंनां मश्रद्याद्यदिपं च बच्च ष्टमिजिः सुतंनामं श्रद्याद्य वि पंच घण्छ मी बिबस्तिजंनांमश्व्यायचतुःपंत्त्वषद्यष्टमीत्रिराजीनेनामश्य्ञायदित्रिमप्ताष्टमीतिःस्तरं नाम् भूष्याय विचलः सदाष्ट्रमातिः शिखरंनाम् भुज्यायविचलः सप्ताष्टमानिर्ववरंनाम्</p>
+<p>11491 २८ स्वीरिपंचासंसाष्टमिनिर्वासंज्ञेनाम २९ आधविपंचसप्ताष्टमी निः संपदनाम्३० आग यचतुःपंचसप्ताष्टमीनिश्चिरवंनाम्श्रःज्यायविषट्सप्ताष्टमनिःमुस्हिनंनाम्र्रःज्याद्यवि षष्टमसाष्टमीतिर्डस्तिनंनाम३३च्याघचतुः बट्ससाष्टमीतिर्वक्रंनाम३४च्याघ्पेचषट्सा माष्टमीनियानंनामव्यरतिष्ट्रवस्त्वासंयोगःपेचवित्रात् स्त्रप्यदितियाया दिनिचछेयं र चष्रश्रजितिनामरं वित्रिचतुः येचम सामिजिजातनाम् २ विविचतुः षष्ठम समिनीः पर्। नाम् ३ दित्रियंच घट् ससमानिर्विरोधंनाम् ४ दिचतुः पंचसप्तमानिः प्रजनंनाम् दिचतुः भ षंचाष्टमिनिविनीदंनाम् ६विचतुः षच्छामीनिः सप्तेनाम् १६वियं वयउ ष्टमीनिनी तंनामरदिचतुः घष्टाष्टमीनिर्वित्तिनामं ९ दिवित्त तुः मताष्टमीनिश्चितंनाम १० दिवि पंचस सालमानिविंदेनाम ११ विपंच षट्म सालमानि श्व हरंनाम १२ दिविषट्स साल- मीतिः सिनंनाम् १ दिचतुः धट्स तेष्टमा निर्नकंनाम् १४ दिपंच घट्स साष्टमा जिः संपर्क • नाम् स्र किदितीय मुषायाः पंच दवा खयत्तीयायाः विचतुः घट्खप्टमा जिः घती रांना मरविचतुः पंच षद्य ष्टमीनिर्वे बं नामरविच छः पंच मसम्पष्टमक्तिः पातंनामः विचतुः भ येचय छष्टमीजिलेंबेनामेर्विच कुः पंच महम्प्ष्टमीजिः षट् सप्ताष्टमाजिलेंबे पंनामक विपंचषट्ससाष्टमानिर्मूलंनाम् ५१तित्तायंम्रषायाः पंचे।चतुः पंचषट्ससाष्टमिनि सीता॰रीका रवायंनामरच्छार्थामयमेकः।संबेभिलिताःपंचत्रिंतात्संचीगान्सेवेते।घितीयामूषावि श्तिसंयोगान्याति। तृतीयाम्साद्वाः संयोगान् सवते। चतुर्थी म्याचतुरः संयोगान्तनते पंचमीम्साएकमेवानयाणांग्राघाधित्रिच व्योतिः कतनाम्र आयहित्रियंचमातिरज्ञ यतननामर=अद्यविचतः पंचमीपी संनामश्त्राधविचतः पंचमीनीक कृतनाम श्र्याद्य •• दित्रिपक्षीनिः कचुकं नाम थचार्या दिचतुः षष्टी निर्वि मनाम रचा दि जिचतुः षष्टि निर्वि पत्तेनामुश्ज्याद्यविपंचषष्ठीत्रित्तवकंनाम् द्व्याद्यविपंचषष्टीनिर्धनंनाम् स्त्राद्यच उःषष्टीनिःकलहेनाम् १० द्याद्यदिविसत्तमीनिस्त्रिनानंनाम् ११ द्याद्यदिपंचसत्तमि निर्दियणंनामार्न्याद्यविपंचसंसमीत्रिर्नाद्यंनामार्थः + आद्यदिचतुःसंसमीतिस्त स्रीकेनामश्रद्याद्यविचतुःसप्तमानिः स्टिरंनामश्र चायचतु पंचसप्तमानिनातेना मरर्श्वाद्य दिषट्स समानिस्त्र रोनाम शत्वाद्य दिषट्स समानिर्जनं नाम र द्याद्य चुर 11471 षट्ससमाजिर्विजनेनामरे आधचतुषट्ससमानिर्विशोष्णं नानाम२० आधपंचषट् सहमाजिः खेरंन्यम् श्रद्याधित्र एमजियांनाम् श्रद्या। ध् बिच्तुः रष्टमी जिराच्नी उनाम २३ ऱ्याद्य त्रि च तुर हमी निर्वार्थना म २४ ऱ्या घ दि यं चा हमी निसु रवंना मु२५ ऱ्या घ त्रि यं चा हमी निवय्यंनाम् २९च्याघच छः यं नाष्ट्रमी लिसि यं नाम १९ चाघ विषर् ष्टमी निर्वि गतेनानामं २ खा धत्रिघड हमीति लिहं नाम २९ व्याध बुः घड हमीति बि लोमंनाम ३९ व्याघ पंच घड हमीति मति गंनामश्रत्याघदिसमाष्टमीनिरुद्यंतंनाम३२त्याद्यदिससाष्टमीनिर्वर्धमानंनामअत्र्याघच्ठ मंत्राष्ट्रमीनिः वसमंनाम ३४ न्द्रायपंच् सताष्ट्रमी निरोपनं नाम ३५ न्द्र त्र ज्याद्य बट्स प्राष्टमी (त्रसहंनामेतिकेचित् १५ इत्यादि ष्ट्रषा संयोगाः पंच्छिं वात् विच छः पंच मानि मिश्रं 1 दिवि . चतः घष्टानिराहतेनाम् अत्रपंच्य शनिः ष्ट्युनं ३ दिच्छः पंच्यधनिर्बलं ३ दित्रिच्छः स दामितिमरलं ५ दिविपंच सप्तमी लिश्चित्र नामद्धिवढः यंच सप्तमी लिविंदार एंगम दि ७ंदिविषट्मसमीजिःरोमंनामण्दिचढःषट्ससमीजिघतीचेनाम् ६६चठःपंचेषट्स समाजिः वतीकंनाम् १० विविचतुर् ष्टमिनिरी शानं नाम् १ दिविपे चाष्ट्रमी जिमी गधं नामे १९ दिच तपंचा एमीजि पैगस्पंनान् १६ दित्रियद्व एमीनिंग् कुर्छना दिच तुः घउ एमिनिक इं उंना मर्यः दियं च यड ष्टमीत्रिराडश्वलं नाम् १९ दिनिस साष्ट्रमा जिविवी धंनाम ७ दिचलुः संसष्टमी लीला।रीम्रा जिस्त नं नामश्ट विपंच स साष्टमिनि बनिनाम १८ विषट् स साष्टमी निश्वयं नाम २० एवं वितिर् यम्रषासंयागः विंगतिनेदाः ।त्रिचतः पंचाष्टमीनिरायास्प्रेनामः (त्रिचतुः पंचस प्रमी निसा धार्णेनामश्त्रिच अर्मसाष्टमीतिसिदीमैनामद्त्रिपंचमसाष्ट्रमानिर्नुलंनामश् (विच तुःपंचाष्टम)(त्रेरेकी नंनामं ५ त्रिच तु पउ ष्टम) निर्मु उनाम ५ विपंच घ ष्ट श्रि सिः सर्वे ऀनाम् अत्रित्त सप्ताष्टति स्व कंनाम् । त्रियं च सप्ताष्टमी निर्वर्धनाम् (% विष ट्रस्साष्टमितिः मेधंनाम् १० रतितृतीयस्यासयीगाः द्वाः वताः पंचषट्सप्रमानिः स्यंताम् १ वतुः पंच षडण्मीजिःपिनाकनामेरचतुःपंचसताष्टमालिर्धावनंनामः चतुः पंच मघाष्टमित्रिः, · कलनाम्र४रतिचत्रधीम् षायोग्रश्वतारः।पंच्छट्समाष्टमानिस्तर्णनाम्रथंचम्पाएकएवाय्।सर्वमिजिताश्वतर्जना्रराःसमसतिः।१०॥ज्वष्टाजिर्म्वातिर्वसर्वतीनूष १ (ग्वंसर्वाणिषट् पंचात्रा छत हये गृहो (ग्रिश्यर्च्छपर से) दाहरणान्या सामिधुरादयीर् 11430 संषिट्दन्छत् षेउंतानामेकार्धकोत्ररारेणामंकानांबुसानांकू मस्दानांचन्पमः भूभु २ ३३ परः हर्षे गमंछ (मरत्यादिकर शेन ज छाएका दिर संयोगिवांज नवा कि संख्यादिको मं ६२४ ३० भ ६६ एकादियोगेनरकनेदाहद्यंते।षट्पंचका॥षट्षथयसासुः।चढःहि कीपंचदत्राप्रकारी। जिकी विंदा तिः धकारः एक मेच इवंष अस्ताद मिति विष शिः गरमाः स्वाहाः म्त्रज्वणतिक्तीषणकषायाः षर्पंचका ६ति ध्वंचा गोरसा नां संयोगात् घर्नेदा नवंति न्यसं यतामधुरादयः घट्नेदाः मत्येवचित कश्च दिकश्व दत् हिंको पंच पचद राज कारी जवतः॥। केची चतुर्ण रसानां संयोगत् पंचदरानेताः नवंति हियोर् स्याः संयोगत्पचर्य भकारान् वति।विकाः रसत्र यूमयोज्जातास्त्रिकाः त्रयाणां रसानांसयीग दिवाती नेदानवंति। घर्ष रमानांसंयोगात् ज्ञंते। चुम्लोर्मराकमेवसंयोगंसेवते। तद्य था। मधुराखवणातिककर्ट्। क्रषायश्मधुराज्ज्ञाम्त (कटु)तिक्र (कषाय र मधु। ज्यम्त) लव गा कढु। कषाय अमधुर (ज्यम्त) लवे. ए। तिक्रोकेषाय ३ मधुराञ्चमाम् लवए तिक्रा कषाय ४ मधुराञ्चमा लवए। तिक्र करू राक षाय५ रतिम्धुरस्यपंच नेदाः अस्ति जवएा। तिक्ता कषायर अस्त्रस्पायमेकः। एवं षट् नेदाः यं चकाः त्र यक्त्रताः । मधुरादयोरमाः षर्। मधुर रचम्बन्वण इक्टू भतिक्त थकषाय शार्वं स् वैक्तिः षद्भिः सह घाददा १९ च्ठके छच्छः। परिमा एर साधार सद् वर्मयोगे छ सन्छ साईदेवा भ जीवा॰ राष्ट्रा धासयोगगन्याति।इक्तोरसश्चतःसंयोगान्याति।तद्यणाःसाटुाईकित्तरसाटुाई म्ना। के म्ना करुक र साडा छात्रा करुक याय असर ा छात्र म्ला करु र सि कु र सर द र खुम्ला करु र ति कर साडान्छम्नामँ दुकेषाय शङ्तिमद्राइतिषदाच्चमाति ज्ञस्प सादी परपष्टधे धस्पत्र यः मंगे गः।यथा।साडन्यम्।अवेणतिक्रकुरुरसादुलेवणतिकक्षायश्साउलवणकटुकषायश्र तिज्ञय्भाजवरणत्पक्त एकश्साड्तिक कटुकेषायश् एवंस्वादीदबा झम्बस्ययङ्गास्य ष्टस्यत्रयः मयोगाःयणुष्युम्बजवेणकंदुतिकरू ऋम्बलवणकंदेकषाय् श्त्रम्बजवणतिककषायः इतिवयः। वैरीकिकस्पएकएव्।१न्द्रेम्ल्रविककदुकषाय्१इत्यम्नस्पूच्लारः।जवएातिकक , टुक्वायश्यव्सर्वमिलिताः दि्केषु दिक्य रिमाणारसाधार प्रवयोगेषु संजन्धरः पंचर्य संयोगान्यात्रिच्छान्ध्रित्वरः संयोगान्याति। षटु स्त्रिनसंयोगान्याति। तिक्तीविर्मयोगान् याति। कटुरेकम्वातत्व्यया। मधुरत्धेन्तामधुलवण २मधुरतिक ३ मधुर कटुं थमधुरकधव ४ एवमधुरस्ययंच गान्यान्तकटुरन्धम्लतिक रुआत्मयटुश्च्यन्तक्रयय ४ न्य्रम्त्रस्य च ता रः।अवएतिकरेलवे एकदुकश्लव एकघाय ३ एतेलव एस्पन यः धतिक कटु १ तिक क घ यश्इमीतिऋस्प्रकुट्कषायःश्च्यूयमेमेकएंकासर्वदिकाःपंचुद्दोतिन्त्रिके छत्रिपरिमा एरिसाधार् संयोगखुसन्भुमाखदवसियोगान् याति।च्चुरूषट् संयोगान् याति।जवएगस्त्रीन् तिक्तएकमेवाएवविंदातिः।तद्य श्राभुसा छत्र कालव ऐरस्वाडुंच्छन्ते तिक २ स्वाड्च्छन्त क षायश्रमाडपटुतिक्ररसाडपटुर्कटुंश्साडपटुक्र्षाय३एतेन्त्रम्जत्यक्तस्पत्रयः।स्वारइतिक्तकटुरस्वाडतिक्तक्षाय२पडत्यक्तस्य द्याधाश्रीश्रीयटुकषाय१तिकत्यक्रर सैंकीयंएवँदराष्ट्रान्छम्लपुटुतिऋ्रश्चम्रपटुकटुश्च्रक्तपटुकषाय्र्पूट्र्यधस्यूक्तस् एतेवयः "पुटुत्पक्तस्प दीा च्युत्ततिक्त कटु १ च्यू सतिक कषाय २ इति दी गेच्यसतिकक · टुक घायतिकत्यागाद्यमेकः ।एवं घट्रायटो सिकी पस्य घस्य धो। यथा " यद्तिक कट् • यॅटुतिक कषाय २ इति धो पटुक टुक षोय १ एवं तेन्न युः गतिक कटुक मापर खेंयमेक एवँ भ विद्यातीग्वेंघास्वादइतिग्च्यांस्वायतं इतिचासंदीसौविधतयत्रत्येनम्बरास्वदमि' त्यर्थाग्वट्यतिमाणरसाधारचब्यसंयोगम्धुरादिर्सानां घुस्ममप्यक्रकसंयोगः। मधु राम्त्सवरणतिककेट्क्रघायणसंयुतासंयुतभिजितेःमर्वेस्त्रिविषिष्टिणदश्रधाइतिइतिँग श्रीश्रीमालज्ञातीय सुब्र एकि रश्री जी मदेवात्म ज मोख देव बिर चिता यां लीखावता ती खि वत्रीमिश्रयवदार्रसमाधेतः॥म्अपश्रेदीव्यवहारेकरेणस्त्रं ग्यत्रयदछयात्र्यादुत्त शाहारयस्परचेनो विधायां या संजी क जिनकि या साम्रिटी शुम्ने टीवा धुः खुत्पना की एगदिक् तात् ।तन्मत्त्रं करूण् स्टंगमिकयन्नाध् किरायान्द्रिते मरेष्टिक ्रंगान्य ंनाय् स्त्रें। सैकप्रदेघपेदाईमधेका धंकयुतिः किल्मकलितार्या। सा वियुतेन्पदि न्दिनिधीम्पाछिर्ताखुं संकलितैकं ॥ ॥ ऋष्य श्र हो जानतेये। सह एकेनव त्रतियत्रन से कं से कंचतत्पदंच से कपदं । से कपदेननि घनि हततत्प पद्चत से कपद घ्र पदतस्पार्ध से कपद् घ्र पदा दें। एका द्यं कु युति । एका द्यं कु नां युति । र्या। मुंक लित मित्या र्या न्यं जिधानंय स्यासा मुंक लिता र्या। साच्छक यु तिः। पदेना छेन् दियुतेन् घाऱ्यांस् दितन् बिनिसं वित्रो घेएा उि गिता विद्वतात्रि जिन्ता सती एवजुनिश्वयार्थ् संकलितेक्रं। जवति। एका दिनानवातानां प्रयक् मेम्म संकलितानिमे ते "44"।पासंकलिनेकानिप्रचद्द्वगएा कउुते हि गएा कएका दिनानवातान त्रयारणां यधायदं असे क्रे ४ च मुर्जि कायी हता जाते १२ जारणां ई १३ र जारणां में ए क किते थ ममसंक जित्रानि ब्रह्मि ध्यासक जितानों ते षां रोकं उत्त्री मंचू स्थाएकः आदियेषां तिएकादयाः तिषा एकादीनां। नवच्छतेयेषांतेनवाताः तिषासेक जितानां मे क्स लेकाज तेबे कृष्यय्त्यर्थः स्वासः ११२१३ भाषा ५७। ८१२ एक स्वर्मक जिते एक एवस हयायथा।पद्रस्त के इस् कृपदेन विकेन दिल्सू रोपदेयु (सेते जातं ५न्द्रस्य च्यदे १९द वयाः सम कलिते (एवं मेपिश्तेषात्र पाएंग्वितेदंदनिंश रष्टकास खा ५ एवच्तु रादानामपि। ययाक्रमिल द्यधानिसंक जितानि १०१२ १२०१६ 9 4 मंके जिती कानयने। नवा नोसंकृतितं ४७पदं ९ियुतं श्च्युनेनदते संकृतिनातं ४९५१ त्रिनिर्त्र के भुणेल थे। १९५ इदमेकादिनवांतानांसेक लित्तेकां ज्याएगं चितोसंक लितेक्यद र्राने ायणा इ एकासं रवाः ॥१९१वंग्रेंक्य घेनेकानयने कर एगस्त्रं । विघ्रयदेकुयुतंत्रिविनर्क्तं मंकलितेनहतंक्र तियोगः। संकलितस्यक्रतेः सममेकायंक् युत्तेव्य मुद्दितमायेः। घान्ग्रंहतं विधेः विधेवत त्यद् च ि घ्र पदं ! कु युन्ने कु ग्र हे न थरा से के व ! न यो पा ज सिन एक सिन महितं विविन्न विनिमध्नतमंकलितेनहतेनस्पेवपदस्पसंकलितेनछि गिनंकतियागोवगैकांनवतिमं कलितस्प्कतेर्वमत्त्रासमंतुखं हाददास्त्रादिएकाद्यं कध्नैकां।एकाद्यं कानां धनाएका धंकद्यनासिषां रोवां एकायंकद्यं नेका आधेः हर्वाचार्येः उदारितंकचितान त्यर्थः उदाहर रां।तेषामेवचवर्भेकायनेकांचवददुतं रतिसंकलनामार्यनाकुलायदितेमतिः हेगरां कानेषांमिव एकादिनवातानामेवडु तंत्रा प्रं (वर्ग्नेकां वस्मु चये धनेकां धनानां ऐकाय नैकां विदन्नदि । रति संकृ लिने ॥ रतिच्यमना ध्वेकि जका रेण य दिसकृ लनामा में कुमी जनेतेतवमतिब्धमकिलास्किराःसिंग्न्यासः १२१३४२१५१६७१८१९ दिघ्रयदे१८ युत्रेश् अस्पपदस्पसंकलितंध्यः अनेनहतं विविनक्तं शुभुगणहारोविनिरपवर्त्तितो स्ट्रहतेन केनातंबर्गेक्रं २८५वगत्मिकायाश्चितद्वानंद्र हुन्कारः घनकानयनं।नवानांसंकर लितंग्४५वगेरे॰२५२दनवानां धनेकांसमचतुरस्वतोधनात्मका याद्वनि। यथास्तर रष्टका अञ्चष्टरष्टका संरमा ३५ एवं ३५ चार्धन गर्छ रेता धने मध्य भ्व सर्व धनानयनाय भयहेग कर्णस्त्रं बेक्यूद्मच्येख खडुक्स्पारंत्यधनै मुरबंड ग्द लितंतृत्। मध्यूध्नेप दसंग्रे िनंत सर्वधने गलिने चतडके (एतस्पंबारबा बिकपदेन झो छ लिन्ध्य यो चेक पदघ्रचयः।मुखयुक्,मुखमादिस्रेनयुक्रोमुरुयुकच्चृंत्यधर्नैत्रॅत्पद्दीनस्र्यंइत्यघमाएगेनवति तत्चेत्य्थनंखुर्रयुक् खुर्गकसहितंद् जित्व्यर्धीकतं मध्यधनंमधार्दनस्यदवाप्रमा एगे।जबति।पर्मंग्रेलिते।पदेनगछेनेहते।पर्मंग्रेलितंसर्वधनंजवति।तसर्वधनंगणितं उक्तेकथितं।ज्ञार्थात्स्र्वाचार्थेगणितमितिसंत्तानगर्देइत्पर्थः॥उदाहर्णः॥ ग्राहोदिनेइ माचतुष्टयंयीदलादिनोन्गोनुदिनंप्रवर्ताः दातंसरयेपचचयेनपद्देषमावद्याक्रतिते। नरताःहिमखेदमित्रायोधनीच्यायेदिनेघणमदिनेइम्मचतुष्टयंइम्प्राणांचतुष्टयंइम्प्र चतुष्टयंदिजोन्गोविधेन्गेदलावितीर्यन्धनुदिनंधत्यहंपंचचयेन्ध्मष्ट्याधवृत्तः।उप चयक्तमे।तेनधनिनायसेदिनपंचददाकेकतिइम्मादन्नाः।विवेविरोशक्त्रीधंवदब्रुद्धि नामः ज्ञिदिश्वय्थे उत्तरग्रह् एवेकपदंरश्चनेन घः चयः क्षु जातेश्वे स्युकजाते ७४ इदमंत्यधने। इदंमुखयुग्तातं १८दलितं ३९ इदंमध्यधने पद श्वन्त्रनेनुगु लिनं भू जातं ५८५ इंस्विधनंगलिनमितिसंतं । उदाहर लीग आदिः सप्तचयः पंचगछे होयवतेवमे। मध्गत्यधनं संरक्षेवदसर्वधनं चक्रिंगराज्यादिः धर्वदिनादानं सप्तसंस इम्माः। चयः ज लीत्ना-रोबा तरःपंच भगाः।यत्राष्ट्रीष्ठ परिमितोगछः।न्यु जिमतदिन से खापरिमा एगि गढाः।तत्र म भात्यधन संरचे।मधांच च्यत्यंच मधात्येतयीर्धने प्रधांत्यधने। तयो। संरवा मधांत्यधनसं रवातिमध्यात्यधनसंरोगेमममवदकथयासर्वधने चकिंत्रवति।न्यासः।च्यादि १ उत्ररेथ · गछCवेकपद प्रंचयः ३५मुर्खे १ च्छनेन यु राजाता ४२ इद मेत्यधने मुखयु राजात ४९ दि लितं क्ष इदमध्यधनं। ज्यचसमदिनंछे मध्य दिना जावत्यापर दिनयोर्यागर्ड मध्यधनं जनतुम्ह्तीतिम्हतातित्रतीतिकत्पाद्या।तद्यधा प्रथमदिने १६तिये स्वितीये अचतु र्थेश्यचमैश्व ख्योश्चतुर्थयंचमदिन धनयोयोगिक्ष्वस्माद्य ध्र्मार्धचतुर्विज्ञतिकंतिमपंरद्मध्यथने।पदंट्यनेनयः (एतं दू नक्तेजातंसर्वधनं १९व्याद्यनयन् इर्एस् वंग्राहत्ते।ग्राह्तेवद्नंस्याधेकपद्रप्रचयार्धति।ग्राह्तिसर्वधनग्रद् गधनपदेनहतंत्रक्तंगबहततसिनागछ्मरते।वदनस्पात्। अदिनवति।किंविधिष्टेगति।चेकदपद्भूच्याईविहानोचोकचतृत्पदंचयेफपदेखिकपदेभ्न झोछणि</p>
+<p>114911 तीययाश्वयः ष्टविवेकिपद्रेप्रचयः तस्पद्धर्वचेकपद्रमचया घेतेनवि ( दिनं ) ऊनेवे दयदप्रचयार्डविहानं।तस्मिन्चेकपदाप्रचयाईविद्रानेभउदाहर्णं गणां प्ंचाधकं ईतिं श्रेश फलू म सप्दकिलब्यंचयं विग्रीवदनंवदनंदनं किलमते। हैनंदन हेवझा श्रे हा कर्न सर्वधने त्राते दुम्म इति पंचाधिके। पंचालिर धिकं। परंगछः। स हास स दिन व मा एं। चय इ दिः त्र यं अम्मत्रयंविधोजानीमःतत्रवदनंवदक्षयगन्यासः।च्यादि०उत्तरंशग्रद्ध्याद्ध्याद्ध्याद्ध्याद्ध्याद्ध्याद्ध्याद्ध्याद्ध्याद्ध्याद्ध्याद्ध्याद्ध्याद्ध्याद्ध्याद्ध्याद्ध्याद्ध्याद्ध्याद्ध्याद्ध्याद्ध्याद्ध्याद्ध्याद्ध्याद्ध्याद्ध् गणिति ख्रुप्लचं एयेकपदं रग्रचय इहतेनातं रु अर्धे च्यूनेन्पंच्रदाके विहानकते रही थे यंल्धान्त्रदिः जन्तरानयनेकरणस्त्रहत्राईागछहतं धनमादिविहीनं येकपदाईहतं चचयः स्पात्र च्चन्धनं मर्वधने ॥ गछहते । गछेनपदेम लक्तं गछहतं । च्छादिविहिनं च्छादिना मुर्रे गकेनविहीनं ऊनं आदिविहिनं। चेकपदार्धहर्ता चेकचतत्परं चचिकपदंगतस्पार्धचेकपदार्धतेन्हतं। चयानृ दिःसा त्राजनती जदाहर गां। अधुममगुमदहायोजनेयोजनेत्रास्तरनुननुकयासी ब्रहियाती ध्रद्धाः ज्यरि करिंदर एगार्थ योननानाम शियारि छन्गरमवासं सदारात्रे एगि भीमान् जने शोन्यतिः प्रयमं हर्वच्छत्रो रकिन दिनेनयोजनेयोजनंचयोजने देन्द्रगम् वा योजनहयंयया बित्यर्थः मनु रतिवित्तके तदनुपश्चात्। इसीराजाकयात्र द्रिद्यामार्ग्व्यायानः ख्वत्रज्ञ ज् द्रिकथया खेरिसाधामान्यरि तीता न्हा जा करिह्रुगार्थन्त्ररिणांबात्रणां करिणोहस्तिनस्तेषांहरुणे। यहणंन्यरिकरिहरणंतदर्थन्यरिकरिहर रणांधरिष्ठकं जरानयना येत्रार्थः(संसरावेगासमनिदिनेः रिखनगरं बाब्रे परंच्यवासः प्राप्तेः) कयां। योजनानांच्यवाीतागाःच्यवाीतियोजने रित्य चीन्यासः चाहिश्उतर गछ १ सर्वधनं ० गछाते ु चाहि ह २ञ्चनेन्छेदमाहर्याङ्गुङ्गुद्दानेजाताङ्गुबेकपदं ५३्वर्द्धनुन्वनेन्नक्रे(५५मुक्तेजब्देमजरं(३।गछानयनेकरणन्त्वाश्रेद्यफाजाङत्ररजावनमाव्हव्कातसग्युकात्।म्लंमुसोनंच्य् १३उपुकं चयोध्तंगछ्मुदाइरति।स्रीठीफलाझर्वधनात्। उत्तर लोच्न्झात्। उत्तरे णाट्या लोचने देतेनदा मांच्छे लितोत्। च्याईवक्रांतरवर्गयुक्तात् रचयस्य ऋईच्याई विक्रांस्थादि। चयाईचरकेचच्येयाईवक्रे तियोरतरं विवरंतस्पवर्श्वियाईवक्षीतरवर्गः तिन्युक्तंसदितंच्याईवक्रांतरवर्गयु कं।तसात्चयाईवकांतर्वायुकात्।मूलंवामूलंतामुर्लामुखोनं।मुर्गंकेनहीनं।चय मिउयुक्तं।चय स्पर्वं उच्च रवं ग्रोने युक्ते चयरबं उयुक्ते छत्तरा में सहीतं चयो धूते छत्तर नक्ते गचे पदं उदाहरते ञ्चलिद्धते। ध्वसिवायरित्यध्याहरः। उदाहर्णां॥ इम्मत्रयंयः प्रथमेद्भिदत्वादा उंघरृते चिचयेनेतेमा ज्ञातत्र यं षद्ध धिक दिनेन्योदत्ते किय द्विद्विसर्वदाष्ठ। योधनवान्द्र। ष्रथमे। क्रिह्र दिसिन्द्दिसे इम्मत्रयं।इम्मुएगंत्रयंइम्मत्रयंद्रलान्त्रयंथिलाहिचयेन।इम्मइयष्टर्घादातुंप्रहतंः।वितरीतुष्ठम्ब कमेतिन िने कि जे से बाह्य रो जिया कि ये कि दिव में जात त्र ये। वी लिवाता निष च धिकं घ च्या सहित दे के रहे दे।आश्ववाभ्रंवदब्रहि।गामः॥खदि३जन्द२गछ०गणितं३१०जन्दरंरञ्न्नेनगुणितेजातं।१२० तीचनेश्च्यान्यांगु(लोने) ३५) भण्मातं रिया ईश्वकं रेज्यन योरंतरं श्चस्पर्वगे श्रयुक्ते जातं १४४४ च्यस् मलं ३८ छ खोनं ३३५चया देख्यनेनयुक्तं ३९चये धूतं भुज खोगछ १८ यवा घुत्ररे घे खणिनता य ने।तचगहहतगणितानमध्यधनमानीय।दिग्रणमानष्टेस्ठापयेत्।ततोनाष्टमतरं चकल्पतेनचेगछमाहत्या। नष्टादिजोधयत्। शेषार्द्दमादित्तवतिजत्तरम्पइष्टः कल्पितःस्यवस्यात्। १रवधिाहरणीन्या सः इदि॰ उत्रर॰ग्रहभगतिन्थ्यग्रहहते५९५ जध्द २ दिय एं १८ इदमनष्टं प्र धक्र हित्र तिन सन्दर्भे कपदंश्ठ छन्नराहतं श्चनशतपातिते ९६ जातं १० च्चर्घ २५ इदमादि। प्रत्ययः च्चदिश्भुउ नरशाछा ५छ एगे ५६५ ज्ये यो नरं कलियते ध व्यकप्दा ४ ज्यनेन क्ष इतं यर ज्यन ष्टात कुट्रा पाति ते केषं २२=३दि · न्द्रियमंदिः ज्या · जिम्रा गे एफलं पत्प घायत् यत्राष्ट्रं रग्छास्त्र यो विनज्ञायंते ते वेष्टगढ् घ कत्यनाग्वदाघुन्न रेड्यानेतव्ये। तदाहाच्चा०७० ग०फलं थ्रत्थर्ष्टींगछः कलितः १३ छनेननक्रे फले पुष् ধীনাণ্টাল্য लध्रध्यहियुणंशुकल्पितमुत्ररंश्हदंमनर्षः योकपद्रंश्यज्ञराह्तंश्र्वजनष्ठातूपातिते हुशु जाते 48च्च देशुंच्चेयमादिः। चर्भि उत्तरे ग्रे ग्रे भ्येकपदं 1२उत्तराहते ३१च्चेने हासादि ५३.१९मत्य धने। खनः सादि २०६विन कं ४५गछ गुणं ३३ जातं ५०५ न्त्रयन्त्रा ०७०ग० फर्स ५०५ कल्पिती ग्रहः २ च्चनेननकोलधं (भविछएां १३० च्चन एं कल्पितमुत्तरं ४ येकपर्रा उत्र (गहते ३२ च्युनष्टात्याति ते (र झर्दे ४ र ऋममादि भन्द्रादि ४ र उत्तर ४ ग छ् र बेकपदे प्च याहत ३२ सा दिए झादियत्तं १३० झ र्दस्पछ् ए स् जात् पत्प एवमने कथा न्त्रयायतं से ज क ज्यते ग ग छ मिता को दिः मध्यधने छ जा रहते. दाहर गाँ॥च्यादि४उ५गाभकोरि भूम्धाधनः स्चयंतुजः उजकोरिधातकतेफलं प्वाच्यय्समच्छरस्त्रकृल्य।च्य्तयधनं ३४ वयधरा च्यादिधनं ४इद्मुखं गुछः रथ्च्ययंतवः। जबन निघ्रा कु सुरेवेकार्वेडमित्पादिस् चिणाधरामु रुयीगः ७ ट्रलं ३९ लंबहतं ५ टप यदा घुतरग्छमध्यसर्वध ननिर्यंचैतानिवर्गत्मिकानियांन्यानीयंतेतरावर्गरात्रिंगछंकउँयेयेत्। संधाउत्राहतीगछछत्ररंभे भ्यरग नवति। हाऱ्यामूनगृछस्पूनगञ्चादिर्नवति। यथा। च्यादि १९६ छन् र २९६ गृछ १९म् ध्येधन २९९५ सर्वे धनः उप्दिद्योदिग्र गोत्ररमं खायाः फजानयनेकर गास्त्रमार्धविषमिगछेवेके छ एकः गछस्यपदस्यस्तयः ममाकिमाएबन्द्रं तीयस्यसगखस्यां नस्त्रंतचा कीन्द्र वीयदाविषमी अर् स्डापः समीईिनेवर्गः गछ्द्तयातम्ताघ्रक्तं छएवर्ग्जं फुर्लयत्र त्रोबेक् येक् छुणी धृतमादिछए साइणीतरेगणितंगगछेऽत्रिमनसंख्यापरिमाणेविषमेएकत्रिपंचादिके।चेकेएकरदितेगुण कःस्त्राप्यः गुएमत्तान्यसितव्या)गछन्दायात्रीग्रधः एकत्रिपंचादिकः ।तदाध्एकम् पास्त्रयुए।संज्ञा स्याया।यावदेकर्वाषोगछोजवति।यरासमागंछी।दिचतुरादिकस्तदा ही कत्यवर्गमत्तास्या प्रार्थावदेकदी घोगछोनव्ति।ये ् तावत्युनः छनः गुर्ग्वगैस्त्रिष्णापावित्यर्थः। येकेद्रोषातः खि त्याह्यस्तिव्यू स्तिं ग्रण्व गर्ने ग्रुण् श्वव्यन्य ग्रिय ग्रामानातं ग्रणवर्ग्नं यत् का तेम कएकरहितंबीकछणोध्रतं।वैकश्वासोयुणश्वविकछणःतेन्उधतंनकंवीकछणेधृतं।ज्यादिगुणंज्यादिनाष्ट्रमदिनद्वष्यमाणुनियुणितंग्युणेत्ररेण्युगटघारोगणितसा त्र(मूर्वधनेष्रमार्णनवति)छद्दरेण्॥ह्र्वेवराटकेयुग्येनेषियुर्णेत्ररेषतितात्रंष्व्रेत्यह मधिननायसमासेनिकान्ददांढेकतिथ्येन्धनवताद्वं घ्रथमदिनेवराटकयुगंकपर्दिकदि नयंच्छर्थिजानाययाचकायेष्रग्रदंच्छनुदिनंदि उणीन्नरं दि उणिदि उणेषति तातं निश्चितं'सधनीमासेत्रिचाद हो रात्रल सणकतिनिकान्द दातु ध्कियं तोनिकान् वितर छ। न्यासः भचादि ংশীধ্যান্হাস্কা २्हियुणितरग्र्ः अन्यत्रः गरः समः समेदितेथ्यतातंत्र ज्वगस्ता स्याय (ख्रेताग्रहे)। रिय उर्णतर्गवर्गवर्गवर्गन्मा सम्प्राप्तापत्वपगत्वपगत्वपगत्वपगत्वपगत्वपगत्वप्राग्धाःविषमीजातः व्यकेकत्रे१४ छएएकः खापः खन् समेश्रुद्धदितेश्वर्गः खाप्यः एवमवज्ञीयाःगछाजातः । अमारणर्थवर्गछ एद्दनिः १२४वर्गः स्छाप्यनाग्ध्वद्य राकानांद्राक हर्ययत्राका किणीता वगी म्यूपण श्वतस्त्रइत्यादिय रिनाया प्रमाणेन ए रकसिन् निकेञ्चर्यात्यधिकचलारित्रतिनिर्वित्रातिमहस्राकयद्यरिजाकाञ्चति।ञ्चतीर्वे(त्रजीग्रहतेनिकाजवंताति २१ ७४ ४८१९ ४९)जसानिकाः १७४८५७३विं १२२८९ एकस्निन्डमेच्य्र्यात्यधिकदादरात्रातानि २१ ७४ ४८२५ ४९) जसहकाजवंतिः १२ ९७ ए</p>
+<p>いもの ष्येका किएणेश्रो यंवराटका ६ गढा दितीयोदाद र एंगेच्यादि दिकंसरवेव दिः प्रत्यहंत्रि छ एंगेत्र रा गछःसप्तदिनंयचग्रितिनंतनं किंवदाहेस् र्वेते हेमित्राचादिधिकं। वश्वमेदिवसे रुम्मघयं घ्य श्वत्र स्ट्रं घतिदिनंत्रि गुणेत्र रात्रि गुणेज्त रोयस्पामात्रि गुणेल राग्यः पदंस स्टिनंस स्टि नूषमाणगतत्रगणितंसर्वधनं किंकि्यर्घद्कप्रयगन्गासगान्त्रदिश्छशण्डात्रगछोविषमःग धेवीकेकते ५ छएगकः स्डाप्यः इयदिते ३व गे छ एर इनि ५ छए। त्रेष रगु अखनेन गु शिते ३व गे थेगुएनि १९ वर्ग १९ २७ एग २७ एग वे के छ एग के २ खनेन नाग ३ वर्ग २९ ९५ जवां १९ २ आ ति २ छ हा• जाजात २१ ८५ जब्द मिदं। न्यादिना दिकन छ एग रात्रिः मएवश्टद्शवृत्रस्रवानयनार्यक्र एगस्त्रे आयोणिदद्तरमित्गछे छे एव गफलंच ये दिछ ए।) सम्दूत्रानां संरवा महगीव गव्ग स्व स्व यदीनो स्पानाम ईसमानां च दियमा एग पदस्य च न यां बास्य न्य घूरा शिपा दा च रा शिते मितः परि मिता ग छ न सिता ग छ ल सित न्यादाद्वर्मितेगछे।चयेदिग्रणेगगुण्वर्ग्फलंगगुणश्चव्रगश्चिगुण्वग्रेतान्यांफलंगुणवर्गफ जंसमन्त्रानां संरवा घमा एां जवति। तह र्गसा स्य गणवर्गफ जस्य वर्गफ तस्य व र्गसा ह र्गसा ह र्ग सीलाग्तक टबक्ट्यद्र्तानांवर्मे भरेखामनुष्ट्रप्षेरस्ति ते ममानांहताने अधित्यानं अर्थतानां विवमाणांचर् भ व्ग्रीबर्गाः र्व्यायग्रीवर्गवर्गाः तोवर्गवर्गी। स्तर्यप्रीनीनिजनिज्यदीनी च्य्र्डमम्रानां विषमा एगंचरतानांस् रयेनवतः कार्थाः उएवर्ग् फल्स्पवर्गरूता। उएावर्ग्फललस्ति न मल्ने न अ रास्यसमानांविधमाणांचस विज्ञवतः कीर्थछ एवर्गफा स्यवर्गलाता हुरु जिद्द ऐनम्लेनक नी क्रियते विषम् न्त्रानां संरयानवतीत्य ये छदाहरणे ॥ समामारंत्रानां व्यर्धित त्यानां माण्णे वि षमालांच् अनु छ प् द द सिन्ध घर रे पादी कु तं वा घा मेममस रबाध मा रीव इस हि गन्या सा छा दिश्वर्गछः स्थिति ४वर्गस्तायः । यनः स्वादतिवर्गस्तायः। यनः स्वर्धिते। वर्गास्तायो एक शेषे २६२७वर्षाव (१८२७ ७० मा २९१२ ग्रिसि १७२० वर्गते जातंश्वर्ग्ध खनवार्गर्भ्छनगछेतति ग्रणाव र्युघमाणा धैनासः ४ वर्ग छार्गाः भग्र छारी देश एत्र जातंश्य भ्यार्भ्य वर्गाः द्यार्ग्ध वर्गाः द्यावर्गर्भ्य स्वयदेन् घट्यं बाह्य द्या संख्यानयनेवेगे५१५१९व्यस्यवग्रें१२९४९९१९९१व्यस्पपदं ६१५१३६१व्यनेन्जनाकतेजानाविषमवत्रसंख्या४२९४५०४९०६तिम्रेटीव्यवहारः॥व्ययसेव्ययवहारणवत्राणांभ्यवम्रखनेदाः।तत्रति "ह्१॥ जनानिगगात्री लिसमंविचनंगविषमत्रिचनंश्जात्यंचेतिभचढरस्रा लिपंचासमचढरस्र ११गत्राय तचतरसंश्विममचतरसंश्विममचतरसंश्विषमचतुरसंवेति॥नवमंवृते।कर्णार्थसत्रे।इष्टाह्वाहीर्यस्पान्नत्पर्दिन्यांदित्रात्नरोनाऊः॥त्रनेत्वतरस्रेवासाकीरिःकनितातातत्रः।तकृत्योथी गपदंकरणीदीः कर्णवगयी विवरात्। मूलंकोटिंग्कोटिष्ठ्रिणे रंतगायदंब् डाः शावपोरं तरवर्गेण दि भिघातेयुतेतये uavavava देवं तयायेगिंगू तराहति वर्गतरं जवेदेवं सेयं सर्वत्र धामता इष्टात्वा होर्जिष्टात्तुजात्।यरत्ररोदितीयोबाङार्जुजः।तस्यर्धिन्यातस्पान्तीष्टबाहेःस्यर्धिनीतस्पदिनीत् - स्गंतस्पर्धिन्गंतियं इत्ति गयां दिशिककु नित्र स्रेतिजुने देवेवात्रय वाच हर सेच हु जे हे त्रे।तः ज्ञेः सत्र ज्ञेसाकीटिः कार्त्तिताः कथिता। कीट्वा शेवसे चेकदेवास्टबाहोः संज्ञावाँची। क र ए। स्त्रेए। अन्यादिनामान्य नं। तक्कायो जुजको घोर्वगयीयेगिपदे । योजनैयोगीमालनी। योगस्यपदं येगायदे बिग्म्स्जयद्व ग्रीजिवनितन्स्लॅन्ग्रित्य थी विच्छ जद्वे चे जुज की टिस्कानाप्र स्पत्तीय देत्रास्यकर्णाइतिसंतो।कीयग्राहाइंतंगवत्सत्वनिपानः कर्णाः चरस्रे देवेका एग्यो रेकां तर्यामें ध्येयः सत्त्रनिपानः सकएसिताः दोः के एविगयोः ।दोश्चा क एश्विदोः करोगिन योवीगेदीक एविगेशिन योः देः कर्णवर्गयोः संतीवर्गे विवरात् । ऋंतरान्म्रलं को टिर्नवति। को टिश्व सुत्रित्योः । को टिश्वश्वति श्वकोटिम्हतितियोः ऋतीवेगेकिटिम्हति कतीतयोः कोटिर्म्हति कत्वारं तरादिवरात् पदम् जबा अनुमीनवतीगत्यारात्र्यायतिहनने दिने वर्त्याद्ति । च्येतवर्गे एर्रा द्यारं तर्वर्गे ए। युतेसमुन्दिते स्तिएववर्ग्योगेन्वत् ॥ जायते । त्येन्त्राव्योयगितर्हते व गतिर्मवत् रक्षार्थ्यारा रेगोर्थी गः मरावयंतरे एरहती छ लितः सन्दर्गतरे जवती त्यर्थां भधीमता छ दियुक्तेन एवं सूर्व इतियं।वर्गतरंज्ञातवामित्यर्था)कोटिश्वतृष्टयंयत्रदीस्त्रयंतत्रकाष्ठतिः।)कीटिहीःकर्ण्र • तःको टिश्रुतिन्यांचनुजेवईं ॥ यत्रसेत्रेको दि सेत्रैकदेशश्वतृष्टयंचतुर्हस्त अमार्शच तारी इसाइत्यर्था दीः जुनस्वयं । विहम्न प्रमार्णमित्यर्थाः तवतस्मिन् देवेको तिः कियत्प्रमार्णः कर्णानवतिगद्याः कर्णतः कीटिवद्कधर्यां दिष्ठ्वकर्णम्बदीकरोति ज्यादीकर्णताः कीटिश्व तिसां कि टी श्च श्वतिश्व को दि श्वति तान्यां की दि श्वतिस्या छ जंब द क यया त्या सा दि की हिन्वग्रिः कुर्जे वग्रियोगे १५ मूर्ले भन्त्रयं कर्णाान्य्रय राजेपारं तवगे लेत्यादिनारा विपर्धति १९६मे</p>
+<p>いをえい<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">1</a></sup><sup id="fnref:p65-2"><a class="footnote-ref" href="#fn:p65-2">2</a></sup> र्जी सा-टीका ग़ॻड़॔ऀॖॖॖऺ॓नॹॖॖॖॖॖॖॖॖऺॖग़ढ़ऩऻॶग़ॻदॹग़ॎॻऻॎऀढ़ॣ।ॶग़पदॹॖग़बित्।तयानक़ॕॶग़ॻदॹग़ख़ॎऀज़क़ॕॵॎॺ॓॥क़ख़ॎऺऺऺज़ॴऀॾॿग़॔स्पॡज़ॆनड़ऩख़ॆड़ज़ॹज़ऀॵय़ड़ॡॺऀफ़ॹग़॔क़ग़ॎॴऀ॒ॷ॒ॾख़ॕय़ऀॱख़ऀड़ॏॣॻॻॎॖॖॖॗॖॖॖॖॖॣग़ॶॖॖॷॶॾॶॷॶ॰०००ॿॎॺॣॖॖॖॖऄॖॡग़ॼग़ॖऀक़ॣज़ॻग़ॖज़॒॔ॶॶड़ख़ॖॖढ़ॻॎॖॖग़ॖॖॖॖॖॖग़ॖॖॖक़ॣॶ॰ द्तेणेन्यनेनभागः ३५१५ जुके पद्धाः कर्णाः १५ त्रीयेच दुर्लिर यवर्तिते १९ स्वत्रीयि हर्ववदाय नेचतरस्त्रेसाध्येएवंस वित्मनमजे।हो 👾 सातेकेटिकेएयिरसतियोकरए।स्त्रं।हो जुजोस्माधिग्रणेष्टनिमात्रिष्टस्पलत्पेकवियुक्तयामंकीटिः प्रयक् मेष्टगुलानुजोनाक रोनिवेत्यस्रमिद्वु जात्य। र छोनुजन्त्रनी शेवाकः तस्त्रात् इष्टनजातं दि ग्रेगेष्ट निघात् दि गुणी यो मौर एक लिंगोंकः तेन निघात् छणितात्। रहस्पत स्ववस्त्रत्यावर्गणे एक वियुक्तेया। एकर हि देताया आतंजननाव्त्र धका टिन्द ति । साको टिः ष्टयगन्पत्र स्या पितासता॥ इ ष्टरणा। र शकहता। जजीनाजजीन जनाजा लाटिक ए दित्या हो गकी टिक ए किया जुजीत्यति । द्र्य लकात्ममितिसंसाइष्टिजनसहनिरिष्टनकाविस्व पितेष्ठेन्छनार्ष्ततावा। तेकाटिक एवितिकोटितोवाऊखतिचाकर (गिगतेस्तः इष्टोजु जी भी हो बाकः भतुक्क तिम्तरम् जी छजुज्जेजाक्रमेने वेस्क्रयेत्स् ने प्रदेश देवात्ते असंस्थान्त्र स्थान्त्र के स्वर्ण चजम्पकतिस्तकतिःततवर्गः इष्टनका इष्टेनकेनचिदंकेननका इताकवितानीष्टेनेस् र्थःहिस्कापिताहिधानिवे शिता ॥ इ छन्युक्ता इ हेनऊनाहीना ॥ युतासंहिता । एकत्र इ छेरे नजना।एकत्रइष्टेनसहितेसर्थाात्रर्षिता। स्नानइ युप्पर्छे कतेत्प्र्याः।तेउना राडार्वतेटिकेणेनिवतः।चमयुख्येयुक्तिटितःबाङ्क्ष्युतीजनकर्णाात्र्यकर्णा गत्रानव्तः॥उदाहरणाख जेघाद बाह ला भागे बाहों यो यो की टिक गोगियने कधा बाऊ के तक रणीग तो जवता घा न्यां य कारान्यांकरणमत्त्रीसम्हयेनप्रकारेणतोतोत्तिप्रंबाधंवदकप्रयन्यासः।इष्ठेन्द्रनः भ्कलि · तंइछं२हिछ्एां४च्यनेनहते ४ जानंधा इष्ट२क्रतिधएकहीनाः च्यनयानकेचुजः १२कस्पितंइ , श्रालच्धेरेर्इयंकीटिःग्राचकस्यापिततिरिर्इ.एग्र.गता ३२.च जीना १२ चनेनजनाजाता १० उँखयंकर्णः दितीय वकारे एगनयने छ जरू उम्म सति एक इप्टेननके रहू ल धं १२ दिस्या पिता ७२७२१एकत्रइष्टनकनाअव्ययरत्रयुक्तअभ्जातेग्रह्यदिता३१७५्जातीकीटिक्णींगरीत्रद्य ने अन्ध्र मत्रापायतचढरस्त्रवामना।य्यानुन १९कीटि २५ विकर्णाः ५११०० त्रिकोणे हेनकीटिस् নৌদ্যাল্বাল্কা कर्णा ख्यंचकेने छेनको दिः एकर्णा स्र इत्यनेक आदितिय प्रकारेणा च तु ह्यू ने हीना जु ज रख्ये थि रष्टत्रनेननको भ्रालसंबद्दिधा३६१३६१इष्टनयुतिनोनजातं४०१३२।त्रहित्जातं२०१६षद्भन इष्टिम। ५१ ५ एवंने कथा। इष्टजजकल्पनया इष्टांककल्पनयां चाकर गीग्तोको टिकर्णा दुत्पाद्य ते।कर्णतानेकीटिजनात्तानेकरणस्त्रै। इष्टेननिम्नाद्धिगुणाचकर्णात्। इष्टम्यकत्पेकमुजायदाप्तं।कीटिनवेचा ष्टथगिष्टनिम्नात्कर्णयारंतरमत्रवाङ्यः। कर्णाद्धिगुणात् । धान्मांस्तात्। इष्टेननिम्नात्कल्पितनीष्टांकन्युणिनात्, । इष्टम सहितयायतच्याम्नजनालर्थ्य फर्नकीटि जर्वत्रा जायेतास्वाकीटि अपकृत्या पिता इछनि 🖛 न्नीश्चेनिष्टकिनयुणितातलएयिःतस्पाः क्रीटिः कएस्पितं तर्ववरं त्यत्रत्र सिन्हेत्रेवाह र्नजीजवतिग्उराहरणं।पंचा बातिमितेकऐथिोयावकरणागतीस्पातांकी टिजुजीतीतीवर्कवि दसत्वरं हिकीविदाहेविद्याकर्री छतोपंचाद्याता मितियंचा धिकाबितिः येचादातिः ।तया मितः मर्ह्४॥ परिमितः पैचात्राति मित्रः। तसिन् पैचार्यातिमिते। यो योन्यकरे शिगतीकी दिछ जीस्पाती जबते॥<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">3</a></sup> छीला-रात्रा धान्गा छ (णिता की हिनं वति धोयो स्त्र स्त्रं ज्ववेन्नात्यं की दिवे स्त्रं गोः सरवे। ज्ञानप्य विदितां स्त्रांतां सिर्घ झा दिवि् ज रूएएंग्रेस खेडेम त्र येथे कोटिये श्ववताः कोटिष्य दीष्य श्वराष्ठ्र कोटियाः श्रुवएग को किटिये भव्गोः।कोटिचेजकगोःजातांवगत्मिकंत्र्यस्त्रत्रिखर्जनवेत्।नायते(हेविचस्रएगहेविवस्एगहेविधन् तान्छनंकोटिकणन्त्ित्रान्द्यपिद्यविदितान्।च्यन्गतान्दिवंगाधंब्रहिकथयान्गसः।कल्पितेष्टिर ।२ च्यनयोर्हतेजाते १६ झा ४ इयं कीटिं। इछयावू गीप्रकस्पवगे हियोर्व गें ४ च्यनयोरं तरं २ च्ययं जिमा न्य्रनयोः क्रति १४ योगे पञ्चयं कर्णाः । न्य्रया बाइष्टे १७ ज्ञ्यनयो होत जातं ९ विद्यी १२ इयं कोटिः। न्यूनयोवे भेष्रास्थ्यंतर्वस्ययंत्रुमः।वगयोगेर्धान्त्रयंक्राः।न्त्र्ययेवेष्टीश्रेश्व्यान्यांकीरिः१९तुमः १२कर्णश्ण्य मिछवत्रादनेकभाद्तेत्राणानवतिः।कर्णकोटियुतोन्त्रज्ञेः क्रांतेष्टय् करणार्थस्त्र्वं र्वत्रायस्र स्ला तरन्द्भिवंगीविंगीधतस्तनप्रथयुतीनी।वंगीतदर्धनवतकर्मिशवंगस्परवंउमुतिकेटिक्यवंवास्पन्ध्र यंवेवायावंत्रायंचम्दलववंगायम्ति।तयोरंतरंवंत्रायम्द्रणांतरं।तत्रन्द्भिवंशाः ॥६१॥यम्द्रणांतर्म्द्भिास्तस्याव्याः वंग्रायम् लोतरः न्य्मि मेण्वंवास्परवंउ।विदाकलेक्रम्णेक्णकीटीजवतःउदाहरणं।यदिममजुविवेण्डुदित्रियारिणिष्रमाणेगणक्षवन्वेगादेकद्रोस्पनम्॥जुबिन्पमि्न्हस्रेक्षंगज्म्तदम्कथयक ति छन्दलादेष नय करे छ। देग एका ग्यद्मिम जुबिस मान् न्रमोवे एवर्त्र गृ दिविया (ए व्या गाः हात्रिबाधनायरिमितः पवनवेगाधातां दोजानादेकदेवी एकस्मिन् स्ळानके मवंत्रोल से दिधानू तः।स्विन्द्रमोतदयंबेगायंन्यमितदस्त्रेष्ट्रयोगग्रापरिमितपाणिष्ठजन्नंच्युलगत्।एषःवंत्राभ्र जात्मीजमाम्स्लादतरं स्रस्मरे स्वस्पेवग्रेन्५ वंत्रोन्धविंगजद्देणेन स्रक्ते ३५५ लेखादवंत्रीत्रेदिधा३१७३ एकव्फज्युतीनजातं ४०व्यपरवळ्ना रुत्तेजातं २४व्यनयोर् दर्शिः भाषामण् क एकिटि जाने।सेचेदर्बनियथा।१२५२०/वाज्जकपयिगेरे हे को घांच्यतातायुंचस्त्रचं।संजूस्पन्ग्रे (हेबिनांतरे राज्तक) फलंबाल जिभे छे एबिनांतरानात्। शोधांतर ई प्रमितें। करें स्यात् बिनायते बोलकलापियोगः मनस्य मनुषमा एस्पि गः ऋतिः न्यू दिबिलांतरे ए। न्यू दिश्व बिलंचन्यु दिबि ले।नयारंतरं।व्याज्विलानरं।तेन्ऋदिविलांतरेणज्क्राहतःफजेन्जनां छध्यांज्विलांतराजाद्।व्याजविजयारंतराजं।व्याजविजातराजं।तस्मात्)व्याजविजातराजात्।सप्यविवरमध् खीलान्टीका र्ध्रदेशात्रीगध्येणतूनीय्। तदर्घत्रमितेः करें। तस्य ऋर्धतदं ईन् त्रमितास्त्रदर्घ प्रमितास्त्रेस्तद देवमितैः)नस्पार्धपरिमितेः करैः इस्तर्बिजां प्रतेविवर खरसात्। या लकजा वियोगःस्पात्॥यालम्बकजापीच्याजकजापिनातया गोगावाजकजा पियोगः। सर्यन यूरम्ज को जवति। उदाहरणे॥ऋसिसंज्तलेबिलंतडावरिक्रां जनिस्ते अस्तित्व स्त्रेनवी छिते त्रि यणि तलं चे घे गाणां नरे। दृष्टा दिं बिल्मा ब्रांत मयतत् तिर्यक्रमत स्पोप रिसि मं ब्रह्ति यो बि लात्कतिगंनोसाने।तेषुपरि।तस्पबिजस्पोपरिसंहै&lt;नेहस्नन्वोछितेकरन्वकोस्धिआग तिसं अज्जा डार्थति सं डिज्जा उाबी रवं अकला पि स्टिंतः। संसुप विष्टः। सः कला पि ज्ज दिस् यं वि गु लिनलंन्यमाणंतरे।त्रिग्रलितंयत्संजत्रमाणं।यत्च्यंतरंतत्विग्रलिनलंजत्रमाणंत् रंतसिन्त्रियणिसंत्रघमाणांतरे।तिबिलंबिवरं।च्यात्रजंतंगछंतदृष्ट्वाच्यालोकतिर्यकतिर श्वीन्ः तुस्यासर्यस्पञय्रिच्यपतंत्तनियपात्। हेगणकः तयोः सर्यमयूरयोः बिजान् विवसते</p>
+<p>旧宅宅川 कतिगरोकियत्रमार्णातरेसामेनगतिसम्तायांगत्यायुनिर्मेजायकःस्पात्। दिर्ध्वा मुंब्रहि</p>
+<p>1से जीद यंहल ( ) वाज बिजांत रहल ? ? सेन स्पर्व र्य प्रे वाज वाजांत रे एन कथयान्यासः के धुल्यां इदफलंव्या ज बिलांत राजात् बीधां इतिकते नातं २४ च स्पार्ध २ ज्ययं चनः तेषंकर्णः १५७नयोगति साम्पं। एतदेतपंचहस्त प्रमा णुं। ्कीटिकर्णति रे जुनैच दृष्टिम् त्रं जुजा इगितात् कारिकू र्णातरा मंदिधाको टिकर्णातरे णोनयुक्ता तद देक्रमा ला टि कर्णानवेतामिदंधीमतावेत्यमर्वत्रयोज्यंश्वजात् छज्भमार्ण्यावर्गितोत् । वर्णितार् तात् ।कीटिक रगैतरा मं की टिश्च क एश्चिक टिक रगेनियी रंतरे की टिक रगेतरें ।तेनच्या मंत्र चांकीटिक एंग्ति रा में को दी को टिक स्तिरे ऐ जा जितानु जव गीव खेत्रा मिल् र्धातत्विधारथक्त्लायंकीटिकरणतिरेवर्णेनियुक्तं।एकत्रकोटिकर्णातरे एफन् दानमन्यत्र युक्तं समनितंकार्यमित्य चीरकी रिकर्णति रेणेनियुक्ते तिदर्भ र वी की योर्द्वदिलेज्जमात्। कीरिक ऐोनिवेतांस्यातां १ दरेश्वकिंधामता बुधामता अवित्यति श्वित्यं मर्वत्र मर्वस्त्रिन् स्ड लेजु जा लो टिकरणनियने यो प्यकर णाय मित्य थी से जक र्युम्तूच् कंस्त्रं।सुर्येपद्मतन्मजनस्वानमध्यं चुनःकीटिक स्पतिरंपग्रहर्यं।नरनःकी टिरेत स्मितंस्पाधनों जोवदेवे समानीयपानीयमानें।हेसखे।हेमिन्रे।प्रयतम्मजनस्वा नमध्येतस्यययस्यतन्मकनस्वानंश्यसंचतन्मकनस्यानंचंयस्रतन्मकनंस्वानंतयोस्त न्यस्तन्म् मन्स्यान् यारंतरम्ध्यनुजीबाङन्विति ग्यसद्यां ग्यमस्यद्यपम्हद्यपं की दि कर्णनिरं को टिक र्णयोरे तर की टिक रणतरं भ्यक्षित कि प्राणिय में देवये। तकी टिक रणतिरं रीय्मित्य यीगन्जायमनाजंकीहिःकोटिमानंतेयंमित्य थीगतयेविस्मात्कार्गात्एतनि ते कोटिषमा राष्ट्रिं न्य गानीय गानीय स्पाद । एवंयानीय माने से मानीय वद् झ्हिक्यर या,जदाहर्ण्य वक्रकी चाछतम् लिलेका पिट्ट हेत्जगे। तीयाइई कम्लक लिको यं वित (लेषमाएग)दिसार्धपरिमित्। दरन्रे र छवान् किविशिष्टत् जागे। च्या कींचा कलितस्ति ले।चकाश्वकोंचाश्वचककोचालेराकुलितम् स्टियंघायितंसलिलंयव।तत्रचककोचा छलितसलिलं।तसिन्च्चकोंचार्रजितस्लिले।च्चनिलेनवायुगाचाह्तता डितं।तत् मंदेमदेच् लितंक यिते (तसिन्गानी येहला युगेकर घ्य घमारो) ममेचु डितांहे ग्राका ग्लि तकलाकोविद्सिम्द्रीग्रंचना प्रमारोजनगांनीयतस्प्रमानंकथयवहागणयेतिपाढिरे "ई७" गएायमंख्यानं कत्त्वेकथयेत्वर्थां गएरे संख्यानेनस्व स्त्यं (न्यासः 14) नडो मं कम् जकलिका अहस्त ३ उदका डय रिएतव र इपंत घाताहतं इस्त घयेम्स्रे। एतदेवहस्त घ्यंनुजमाने। जु जहलभ्वगेश्रकीटिकर्णतिरं इच्छनेननागः छेदांवावेयरित्ये १२ इतेजाते हे एतत्द्धिध इ इ कोटिकर्णी तरे भूच्येण २ जनं युतंचा तदर्थन्या सः इ २ ६२ छेदवेग हव्यं १९२ १९२ खेतच परचऊनेकतेजातं भू भू ऋधीकते भूभू नकेहलांपादीच्तारीयंकीटिः ॥ एत्देव्नलगांती र्यन्त्रपन्सपाद्राश्च लोरोलाणपतत् कजिकायमानुयुतं कर्एप्रमाणां को दिखे र तो तुजु जेस कजेतातेकएशिवंकोरिदोषखउत्तानार्थस्त्रं ।हिनिमताजीछितिसंयुतंयत्मरोंतरंतेन विज्ञातितायाः)तालीछित्रेसालसरांतरघ्यां उडीयमानरबजुलजतेत्।नत्सरांनरं।सर सोतरंमध्यप्रदत्राः।सरीतरंतत्वितिमतालीखितिसंयुतंग्धान्यांनिमाधिनिमाधि निमाचासी ताजी द्वितिश्व दिनि घ्रताजी द्विति गतमासंयुती सहितं दिनि घ्रताजी छितिसंयुतं । तेन । की थी दि निम्नानोब्रितिसंयुतंसरीतरेणातालेखितेगतानीरदाविदोषस्तस्पत्र छितिक्झेथागानीछि तिंगतस्यास्त्राली छितेगविना जिताया। विनसायगितालसरोतरम्यागतालांश्वसरश्चतालसरस् नयोर्तरंताजसरोतरंतेन। झागुितागताजसरोतर् झा।तस्पास्तालसरोतर् झा।। र्युज्वाष्ट्रीनिश्चयोधे लीता टीन्ना अडीयमान्ं ज़न्यते ज़त्यत् न माण्यते ॥ ज्दाहर एं ॥ हद्दार्दस्तवा ती छूः बिदत ख गेवा धीक विः कीष्य गात्ग्रजनीय्षियप्रोडुतम्युतिम् चात्रेडीय्किंचित्रङमात्गजतिवसमतानयीयदिगताज्दुरीय मानंकियदिघन्वेसिपरिश्रमेकिग शितेसिवतराचसमेे । वसातमहा कहात् हु सवातीश्व यात्।ह्लानां वर्तहलवातं हलवातं उद्ययोयस्य सहलवातो छ्यस्त स्नोच्लावातो छ्यात्॥ ज्तीयन्त्रव्स् स्। ज्ञात्यगेहे स्तत घरेक यिः काश्चिषारवा मृगीवायी ज्ञगात्। य्यीगेन्द्रया श्चीन्यानंतर्थे। परो दितायां के प्रिंदुमात् वद्यात श्रुतिप प्रात्क एमि। गति हुतं वी इं किं चिं वीडीयज्त्यत्यय्यो। तयो्र्डयोरेव ऋछेनां वकारे ए। गती, गमने मुमता तुल्यता जाता। हे विभ वन्युदिगणितेपारीक्तयेपरिश्रमीस्तिकताच्यासेविद्यते। तत्मम्मज्ञाधं करितिञ्डाय् मानकियत्। आचच्चक्र हि। न्यामः।</p>
+<p>हिनिघताजी छितिः २०० सर्रोतरं २०० सुते</p>
+<p>वैकिननके ! ११ भरोंतरेण गुलतना जात ४०० ष्टयक्ताले छितिः २०० ह नेश्भुन्केलच्छेज्हीय्मानंथव्य</p>
+<p>यद्वेत्रसाधनेतालोछितिः १००उडीयमा गद्दि॥ नंप्ण्योगेर्प्ण्इयकोरिंगतालमसे</p>
+<p>तरहस्र २०० जिमः। वान घमा गात्राला अत्रत्तिमिहसार्थ॰वापीहसा २००योगेजातं ३०० इयमेकस्पगतिः सिमाः चरस्यहसातात्तालायात्। उर्धहस्त ४०च्धंतरं हस्त २००योगे२४० एवमयक् एाः सजावते रक एाः १२००उध। मान ४०योगे ३०० रावं तुल्यूगनी जाताः साम्य गतिसाधनेक एाः २२० सिमः रच्छ र्री सतिस्त्रं (कर्णस्यवगति दि गुरण दि जो ध्योदे। की टियोगाः स्व गुरणस्य मूलं ॥ योगे दि धामूल बिह्येन्युग्रस्यात् स्यांतां तदर्दे छ जका टिमाने । दिग्र एग्न क एस्पिन गतिरहाः की। हिः योगवगेणविह्रीनइतिविज्ञीध्यः तस्प्रम्त्तं। दोकोटियोगो हिधा स्थाप्य मुलेनविह्रीन् युक्तार्यः। नृदर्वन्चुजकोटि्नवेतं॥उदाहेरणं॥दरासमाधिकः कर्णस्त्रधिकावित्रातिः संरोत्उनकीटियुतिर्यचतव्रतेमेष्टचग्द्रायवसदादवाक एशिज्जनकीटियोगस्याधिक दि इति ग्रेज्य के एसिय के श्रेष् हि गु लितः ५१० न्य्रस्मात् ज म के टियोगः स्व गु लितः पात्यानु ज़क़ऺऺऺऺटियाग़ॖॖवग़ऺऀॱॺॡॼस्मात्पातितेवेषं ४९्ॼॖम्रल७पश्चत्तुनकोर्टियाग्ः विधालाण्यः २३।२३।एकसिन् न्रूजेने युक्तः म्रेलेन् ३०्दितिये विह्रीनः मूलेन ६ धेध योर र्दन जनकोटी स्पातां ! जुन दकी दि श्वंत्रायाम्लांतरे होत्यादि नासिध्यति॥ च्य्रन्योन्यम् लाग्रंगसत्त्र योग त्रवर्णवेधयेगह्ते चुल्वा वंशोस्वयोगेनहाताबू श्रष्ट्र सीचलंबीनयतः कुरवेडे : च्युन्योगं परस्यर्म, लाय्यींगतिन्द्रत्रे। झन्यान्यमू लाय्गस्त्रे तयो्येगिन्धनो न्यम् लाय्गस्त्र भागन सादन्यान्यमूलायगस्त्रयोगत्राः अवलं वीमधालंबीनवति रकीषी ग्रे खाग्र • गस्त्योयत्रमधर्कानेस्त्योयोगमत्रस्ठानाखवश्चधर्नवतात्पर्यावेदीविरदन्ध्रन शन्त्र मोच्चनी हाइखयाक त्यितायान्त्व्चनी छन्द्रत्ताया झौगु (गिती) खनी छन्द्र मे।। स्वयो गेनहतीन्त्रात्मयुत्पानन्त्री।लंबोनयतीलंबस्यपन्त घपात्शकु र्रवेडेन्द्र र्र्वउेन्वतः»ञ्वा दर्णोंग्यंचदत्रा करोक्ट्रायंवेर्यवर्त्रातन्त्रमिकयोःगइतरेतरम्त्लामगस्त्रगृतेर्ल्बमाच्र च्चणपंचचदवाचपंचदवापंचदवाचदचन्छनयोणसमाहारणपंचदवादवाकोषणिकः। येचदत्राहरू मुमाराः गुन्द्रपरोदवाहरू माराभीइता घींगतावन्मात्र इछी योय् यो सौपै चद्राद्रोकरोछायवेएवे। त्योः पंचद्वाद्राकरोछा यवे एवाः गच्छमातमध्यन्त् मिकयोः</p>
+<p>गर्द्राणी न्त्र) ज्ञातामधान्द्रमिकाय्योक्तीन्द्रज्ञातमध्येन्द्रमिके। तयोर्ज्ञातमध्यन्द्रमिकयोः १ इत रेतरम् लायगस्त्वयुतेः॥इतरेतरंयस्पर्म् त्वायमार्गतेये स्त्रे।इतरेतरस्त्वायस्त्रे।तयोर्थुतिर्यागः इतरेत्र स्त्वयस्त्वयुतिसस्या इतरेत्र स्त्वाप्रगम् त्रयुतेः।तंबमध्य वंबेन्द्राच द्वद्रथ यान्यासः भा वित्र १५१० विधः १५० अन्योयोगः २५ अनेननको १९१ त् धर् इ अयंतवः सत्रयोगादधः अ मियाधः वज्ञाप्भाष्ठ योगे २५ अज्ञीष्टात्र व्यतान्त्र कमा २५ भवंद्रीं द्वती ५ भा जातो १५१५० रागेन्ह्रण्यद्भ्रमो। भाषा नहीत्र विडे अर्थ अखाद रिम्तासः १०१व डे भाषा राषा ध्यान्सः १० रवेउ १३ १९ रवे रिये १० कमेरन्यथान्वपदाबः सत्तवा यरिन्द्राभितुत्ये चु जेवं सांग्रेषि सदान्स विडेन दिभिति। त्रेग जिने केन मर्वत्र प्रतय कार्यः। तद्यया भाषा १०३१ र छा ट्रे जातं १३० अमारग नयं च के न भ तको स होरे रोबा दा दिनयन्त रवेडेन भाष्या भाष इछार ते ३० प्रमारणज्ञ के पत हाः म राब १ न्त्रीरन्प्यात्वेणेत्रेरान्त्राकंत्र् वंशाभावंश्व छारुनेव्रमाणनन्तेः त्रापितंब सणवुः अपदेने २तत्तास्त्रे। शृष्टोद्दि सम्द्रम् त्रे यत्रे बुबाऊत स्वाय्यात् दिनरनुजयात्रेय्यात् स्वाय्यात् स्वाय्यात् स्वाय्यतत्ता स्त्रे। शृष्टोद्दि सम्द्रम् त्रे यत्रे बुबाऊत स्वाय्यात् दिनरनुजयात् र्यात् स्वाय्यात् स्वाय्याः तर्ह अराभार्त्ता २ व्याहर २००७ हो विक्रांश विक्रिया राज्या प्रतान व वातृत्या वया। तर्तेत्रइत्रमुतं प्रराववा उत्तेत्रेष्ट भू हो हिलं। ध्रष्टेन था ष्ट्रीयुक्तेनउदि श्विभ्यतेत धृष्टी हिलं। यत्रत्तेत्र त हकइत्रमुतं प्रराववा उत् रु गुरुग भाष्त्रमा अहानस स् टाग्ह्टग्रह व्याप्य प्रियम् १७१६ वक्ष स्वत एष्टार्ट्झा यत्रह्नेत्राते देवइत् एकनुज्जातर्त्त रजुजपुतिः इतरेव्यत्येतुजाइतरेत्रुजा सेषायुतियोगः इतरतुज युतिः खत्यात्तोबाजवति॥अप्रवातुत्या एकतुज्जम ट्धनः प्रनाक्यताय्यः स्त्रीवन्त्रवस्त्रित्रिषट्घ्रद्गाः उद्दिशं द्वति याय्यः स्त्रत्र ज्यावर्षःत्रिष्ठट्घर्बाः। त्रयस्त्रवद्ध्वे सेवन्त्रवस्त्रित्रिष्ठद्यद्गाः यहिष्वायः धिनाः यत्रक्ते विद्यत्वे स्त्रत्व सुजाः ांत्रघट्घ्यकागत्रयः व्याप्त्रयाः व्याप्त्रते द्वियाताः उद्दिष्टा वाधिताः तत्अत्तेत्रोति विदियोत्। मावियाक्षप्रट् सन वचात्रियालवायत्रतिरेष्ट्रियेवियाताः उद्दिष्टावाधिताः तत्अत्तेत्रोति विदियोत्। मा त्रियह्रेष्ठट् चनयचात्रयत्वव्यत्रत्रप्रदेश्वाण्ययुतिः त्रिष्ट्रयोः १९९१वान्य स्वाप्याःत्रियह्रप्रदेयदेश्वर्यः त्रिवेद्युत्तितुः मात्तदव्यस्त्रये एतते द्वेद्यत्यः १९९१वद्वयेः १९९१व्ये होना प्रतने उत्तेसः १२२४ १८२ त्रिवव् सीखा राम्रा ये रेज प्रमालं रेज्यूरामाको सु जस्त्राने कु जु वि विन्यस्पा नु पपनि हेर्नु नी या । सत्र ए सत्र प्रायोहिये ॥त्रिमुनेमु तयोयोग सदनरण लोयुवाहतीयह्या॥दिस्तारुक्त्त्रयुनादासि नाबाधेनयोध्माना॥ साताधानु जलत्योर न रम् तेप्र जायते तेवा तेव गुलेन् म्पई त्य छन्नि ज जे प्रयंत्र वाते। अपमपि पहित्यवति। स्वाबाधाहतीरीनामुजब्गाग्रान्परेनदिरलेबः भविषु जेत्रिबाफु निह्नेत्रेषु उयोयेगिः भुज इयोड्रप्रायने सर्दतरगुराः । तथोर्चु जथोरं नरेतरेनरं । तडुराः नर्देतरगुराः जुवाहतः रूमानसः अन्त्रन्ः नेत्रेद्धसिनाधरा।द्विस्ताः द्रावेडेस्पातां जवनः प्राद्धाः क्रांन्स् लेखाः कनयुनादास्तितां सनानयान्द्रविंड योगाबाधेस्पानाजबतः।अत्रस्वाबाधायुजलत्योः रंतरंतस्परुलराँबः प्रजायनेजबति। पाहातरबा रवा। स्वामाधेत्याद्नाजु जबग्रिा क्र केते । स्वानाधा कतिरी नात्। स्वान्ध्रात्वा या आवाधा स्वावधा तस्याः त्रतियगाः स्वानाधात्ततिः तयारातात् स्वाबाधात्तमिरीनात् स्तामासाबाधात्वेभिर्द्रीनात् द्वतस्याः त्रतियगाः स्वानाधात्ततिः तयारातात् स्वाबाधात्तमिरीनति स्तम्यासाबाधात्वेभिर्द्रीनात् द्वनत्यद्वग्रीस् वहहहीत्रेत्वे बोप गत्भद्दनगक्ष् पर्दर्भःत्यसिद्देत्रेस्पष्टमा प्राद्धप्रतंत्रजति॥३दाहरणं॥ द्वेत्रे मर्रोमनुमिनात्रिजुरुतुजीयुयत्रत्रचंददातिर्वुरुत्यसिद्देत्रेस्पष्टमा प्राद्धप्रतंत्रजति॥३दाहरणं॥ द्वेत्रे मर्रोमनुमिनात्रिजरुतजीयुयत्रत्रचं न्धस्वरण्डनाः दुन्द्रवितित्वययावधेसन्तिर्भणत् समहोष्ट्रवित्वराख्यत्वर्यदत्रातिवीप्रतितेवयस्य। तत्रावृत्वे बतितित्ववयावधेसन्तिर्भणत् समहोष्ट्रवित्वरग्रस्यादेवयस्य।प्रतितेवयस्य। तत्रावृत्वे वतितित्ववयावधेसन्तिर्भणत् प्रत् प्राप्ताबयस्य प्राप्ता विविद्यान् रममा लात् पुतः जुनोवानर हिल्पद् किनेवारत्त्र वयर्था है।रत्र स्वप्र राष्ट्र प्राप्तु मिताबलु देशन् रममा लात् पुतः जुनोवानर हिल्पद किनेवारत्त्र वयर्शति थि रत्र स्वत्यादशायं बदता ब्राइमाली। नृत्रतिवेद्धविद्धिमितिमध्य से बप्रानं मध्ययं द्र प्रमुखये हि भेगा।किमितो। त्रयोदशायं बदता ब्राइमाली। नृत्रतिवेद्धविद्धविद्धिमितिमध्यसे बप्रानं मध्ययं द्र भेगा। अस्थे योत्रतेवेदव्ययानयानेनप्रवारेणनेष्ट्रप्रितिनेष्ठत्र छत्र मारणेष्ठत्वाख्याकृतातित्वात्रप्रयान्पति भ घेत्र खडव यथान्यान न न अर्थर गणा का हा भाग के दिन से भाग का का का का का का का का का का का का का</p>
+<p>110011 र्थानुजः ७ वर्गः १९९ आत्रायापुवर्गर्भ् सर्वत्रित्वात्रे जाते १४४ अस्पम्त्ले १२ अयं लेखा अपरोज्जा १५ क्षा वर्गर्भ आवाधार् कोन्भिस्वविाव्यतनेत् १२५ ) पातिते भर म्रत्ने भ्रायमेवलवे क्रिश्ठ आधिर्ववरा हेत्रप्रते हो वगार शालाजा पंग सम्मान्धार्था संवादिने निर्माति रहा स्वर्ग र अवमबलबार रिशेष्ठ श्रेष्ठ र्यवग्र संत्रमतं केसार्थ्यात्र तर इट्रंमवत्तित्रेयद्या संवादिने निर्मात् के स्वर्ग र १९४१ (वित्रिपाति कर्ते इस्वेत्र जते यथा द्वार रप कि मुवियोज्यमितिहनेजाते ि रिनीयमव्यवे जुक्रहोटियाने कते ३०२५४ यगितरेबर्दाख सबन्दितीयादादराणादरामस् प्रायामनोचु जोन्त्रि उपननवयमस्मरी। अवधेवदलेखन्न सबत्रः वृण्णः र्।तथा गालितंगाणितद्राधानत्रप्रे।यनात्रेन् जेन्यलेत्ते त्रेजु जीवाक्तर्शामार्यप्रमे। द्रासप्रदेशप्रमातथा गालितंगाणितद्राधानत्रप्रे।यनात्रेन् जेन्यलेत्ते त्रेजु जीवाक्तर्शमार्यप्रमे। द्रासप्रदेशप्रमा तथागाः त्राण्य त्र विभागाः स्वार्डमार् मिताः इमा तिति विमालिन वया हो विदतञत्तत्र आखेताषु मेमप्रआवतो। मर्गन्तेवभग्राणनव हरयारे मिताः इमा तिवेचेनेत्र गणिनवया हो विदतञत्तत्र आखेताषु मेमप्रआव रागामदामर गवनना गान् कर सार्वा गितत्ते प्रमंबवर आवत्वा प्राप्त आख्याष्ठ मेमप्रस्रवधेन्द्र खंडमानेतहार बंग्रेमध्यते गुणितत्ते प्रमंबद आवत्त्वा मास कि भी युज्य योगिः भू भनया रेतर्ग हे हतेजाने १९८ छवहने १९८ ति छार्न्स्य एत भवराणाः स्वित्राणगत्त्रत्वान्द्रमिरस्तर्भद्धात्यतात्वार्धतद्यया। मुज्र भुवग्रेतट् स्वावाधाः भवन्नधोर्महादशाह्रेतराणगत्त्रत्वान्द्रमिरस्तर्भद्धात्यतात्वेवार्धतद्यया। मुज्र भुवग्रेतट् स्वावाधाः भवन् थाः स्तर्भः स्तर्भग्रात् । तातं इर्ध्यास्तरं द अप्रयत्वं अपरोज्ज १०वर्गे १०० आवाधे ५२२५ असिम्यातिते जातं ।२८८ ) जातं इर्ध्यास्तरं द अप्रयत्वं अपरोज्ज १०वर्गे १०० आवाधे ५बर्गे ५ आसिम्या १०० । २२५ । तितेजातं इर्ध्यास्त्रम व" २) भाषा भाषा ११/मेत्रक्रता ह १९१अर्थ (१९) लंबगुरगे ई (गुग्ते ताने ) भून जले यहा प्रयत्थ इद्देनमान्त्रात्यत्यात् याद्वम्पान्तराणोर्त्तेत्वात् पान्त्रा ेपं फवानयने प्रदेश १२ अमिदि ५ र्भाषा राष्ट्रा दांबगुण्ट्रो जातं ४ सर्जेस क्रम्ब क्रम्बम्ध्यान् ग्रोधनीयें (४)पानिते जातं ३५ इ.रे.स्.वी राइते हे त्रस्पम् प्रमानं।वह्यप्राणम् सर्वहोयतिरित्याद्रियप्रस्थ वटाग्र्यस्य न्त्रास्त्रफ्रतानयनायदा वंबापरिताने सेजी बरण स्त्री मवदी यू निदले च तु छिते ब ऊत्रि वि रहिने बते हु धे म्हल भम्मु टप्रतंबठर्जु जेम्पष्ट भेवमुरिने जिला करेंग मबे किरो दा हां बारतनां युति के बेरे भीतिक मार्ग , सर्वर सितिरात्रे। तसये आ ऊयेगा धें चतु हि ते चतु पृष्ठि के पुरे आ आ का कविरस्ति। प्रत युच्छते विस्तित्रोगतहारे नसाराग्राचनुरूधी रोषस्वयधे आ ते प्रतितासमा लेका किरने चतुर्नु जे चतुरल्हिनेन गृहरं मात्रे फ्रांगवति। त्रिवाद्व येत्रि जे जि उ जे दे जे स्पष्ट सरसंघत व निाएव माने किष्यरण्छे ॥ सर्वाचार्थतदिने कृषिने। त्रिक्वार्ग जात्मकित्पर्यः अरारागाः मुनियतुद्दी जितान्तु विभिन्न मेरव्यवाक्त्रयो दशादिवा करया मित्रो चार्वको पियत्ररावि सं व्यवराव तत्र हो नेप्रतेवरायतत्व्वसितं थितयराद्येः गर्दनेश्धोत्रागछितस्पन् जस्पन्तामे (तेनम्रा। उपार्थकित गणाम् प्रायमितिसंग्राधामर् हिलाकितो रतो जुआबेटे। रुत महन्ना बिमार्थः गयनरे के सिधा रन् अन्यति विचतुर्रम् राजराप्रा । मुखेबर्गे अक्षमे रखन्य मे रखानवद्गरनिने वाह्तपाम्बरिवाद्र र्थं वाह्तवीचतुर्रत्नाति विचतुर्रम् राजराज्या मन् मदिये सबन्दिरि जिपितं प्रदिष्टतन् प्रयान क बद्दा साम मिन्द्र मबरि युकि पर्दन<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">4</a></sup> रगीता॰रीहा बतुर्चुजेस्पात्।मन्नेश्रन्त्रौहत्यबतुर्जुऊचतथायतेरद्भ्यद्वे।टिघातः "बतुर्चुऊतजसप्रात्रचंत्रदे देत्रतिघ्रे कुमुरदेकावेउँ 'तृत्यबतुर्जुल ज स्पतुत्यासप्रां नाव त्वारे चुजायजनत्तुव्यच उर्जुक्रे तरूप तत्प्रचतुन्त्र स्प्रमानचतुवरि रोनरमारं हा रामिति: हाप्या।यावार् क्रितेत्रे वर्गाः। वकुर्गुणाचतुर्ज्रितक्ष्रगविव क्रितान् माइष्टायाः क्रुतेचेत्रे सद्भग्रस्त विव क्रिंगे। ितातरायम् रोत् स्पाएं देविधाया बाइततेवी मिलं दिताय का वरणप्रमा ले आ न्य कर्षातं गवतिगभ्रादुत्मः क्राणिवित्यार्दिन् व्याच नुर्जु उसमान् बतरात्रे देत्रे अदुत्मक्राणि क्रिरति अद्वते असमाते करवद्धि दि रेगे अनुत्य अत्येतियो राजे रतिः परस्परे छातः । तकिन्नाका माहनामा असम्। ११ ११ १९ २२ २२ २२ २२ २२ २२ २२ २२ २२ २२ २२ २२ २२ ७४, १९९१, भूमामध्यावरोवनेक्रमु विकारवर्डेक्र राग्मतवयर्त्रात्त्रेयर् स्थर् अर्थे राग्मतवयर्त्रात्त्र्यर् स्थर्जेम्मानसं बेतृत्यमध्यावरोवनेक्रमु विकारवर्डेक्र राग्मतवयर्त्रात्त्र्यर्त्त्र स्थर्य्वे क्रम्स् जम्मू भाषा भाषा भाषा भाषा भाषा भाषा भाषा भाष अन् क्योतिन रहागास्ति गएा इप्रच स्वातुत्ये स्त्र तेष्व रब जुतजत्र राययह स्त्रतीर सामि तर्भाष्ठ्र मार्ट्र स्वित्र स्पपंचलतितुत्यच्छर्छ स्पर्वे स्वतितृत्यच कुर्तुत् स्पहली तारः विवित्तन्त्रात्त्वर्गत्त्रित्वद्वित्रप्रतेप्रबद्धव्यधीतयायनत्म् आयुत्वतुरस्तम् तुरम्पतुरम्भ ने कुल्यमाने कातीकरे यस्पतायकाति साम्पतायकाते फुलं तेन फुलंकप्रयासा दिस हिर्यमा ॥१२॥ विस्तनिविस्तरियां हेन्द्र स.तिः रसमिता घट्रामप्रम् गागरे ध्ये आया भः अष्ठा मे तेन्द्रराष्ट्रय प्रमाला वसमुद्धये। प्रधमक्तेत्र स्प्रमस्वतु स्रस्पन्यासः भिन्तु भिनु उजहारियाते जानं १५१९२५३दिहेन्न छत्रा अप्रक स्वनिव्यने "क्रेटिः १२५ रहति ९२५ मु ज ५२५ म्योगाः १२५७ इ सीरिरणीमताक्क तिरव मासनमहरो 34 राज्य भारत भारत के मिल के कि के कि के मार के के के के के के के के के के के के के यति। अरथे () विंत्रा निर्वामिन मिन्न क्र विद्वायां क्रति मानयति। इत्या क्रति भानयति। इत्या क्र ति १३ व्या देश रतिः ११५वर्तुः गु गार्भका इछकार्गः रे ३ कतिः २०० भूनया क्रमी स्टब्स् भातर १०० अस्वस्त ४० अयम्पर रहेगाः एवर्त्र स्परहेत्र स्परहेत्र नयते "इसेडिकाठका टक्षेन्या हूँनी जा । तर्रे आयाजसे से प्रत दि० सेत्र फ्रेमीदर्राता</p>
+<p>-সন্দ্রৰাস্গদ্যসলাজ हेनेचतुर्दत्राप्रेतारहाकुतिम्बले ४ हतायन् ए</p>
+<p>Jary</p>
+<p>৩° নিমনসাগ্রেরাজন</p>
+<p>124/2400 31723083 तिश्चतुगुरिगा २५०० द सांस्ट ति १९१ - अन आउनी हते ११ मम्तर अयं क्रीय हला क्रान्यनं क्रात्रा ज्यत्।</p>
+<p>1.51/यार्गि 25 तातुः १२ हाज्यां प्रक्रेत्न धरेनप्रतं ३३ हिनदर्गत् भूभू २८ अपायतचतु रस्त्रयामःतत्वाटिधाते ६) जातं ४८१ दर्देत्रेत्र प्रते। हत्पतियागोनको हि भूजति २४ जाते १४ वोगे २०० प्रत्य प्रस्तित्व</p>
+<p>110 #</p>
+<p>ने तकने येगपरंगत / 1</p>
+<p>- इप्रस्पम्सारिक मान्येव रेगेनको हि ( काते ) हि काते हि थोगे १०० - अस्माहायतन्त्र तरस्नात् किसम्बतुरस्नमाध्ये। आयतस्पद्र सिदिसम्बतुर्जे नुजीव्यात्राथे तमेवीवायतसम्बद्धराने के नाप्य समादीना बिजन्मन मनने ने बेरेनरीन देज के सत्र दि धामंछाप्यायतवोद्याऊनंयुतेवार्थं कुनंमन्बरतंत्रवतियुनंमत्त्र् र्वेगे स्वेतिायतंत्र तुरस्य स्थामः। मुजः तको हिः भ्रत्र शिक्ष भ्रम्यतुरस्य रमोद्र गिद्र गिन्त गो मुजो। अपन्स Conditioner, रनेसाध्योभगवनस्पनुकः त्वर्गाः १४ क्रुद्धद्र व्ययते मेष्टं रहा ग्यां मन्ते १४ /३९ महारहोग्ने २०१ द्वावन हिं १५१ कि आ म्हाय १५११ आ यत् बीटि ५ अन या कुने एउं चे दाति हो कुने दे २२५ वम् रये। एक वि कुर्ला भु। अधालंबा नियने नियने । रम ग्वयुनी ३० अधे भवी रिभ सुनेन अने सूर्व योगे। २८२ नाबंद४न्त्रस्पमूसंदीक्र च्ला वा भाषां वा तर्रा मितिन्मात्। अवधे द्र रेणे रिवमानीय प्र न्ययः क्रायः।।त्रेरामचतुर्चु जानयन् स्वेक्तिमाया नमदीलनेजाते।30 । कर्षा भरुतिः भर्मत्रिम्प चत्र्त्रजेत्रयोतिडाज्वति चतुर्धानुकं नयने म्य यते स्प युज हिंभ ४वर्ग् १त्रियाल सते स्रोजाता ब्रोटिअवगेषस्र गेहागातिते ( जातेश्र अयं यतु थे जिन से जहराने ... भ בדו ניע דשי שדמא עבודו בישי שוחור זיי יישועוריאיי יאזומויוט אשא איין איי वग १९२९२ ७ ७ ५ ५ भार मा २१ १२ २२ १२ १२ २२ १२ २२ २२ २२ २२ २२ २२</p>
+<p>तितमा अवदनेषु रवे महनारिवु ल्र्मे रून इदेर्था संस्थाभ १ में ट्रेस्ट कर से गतुल्य उपय हिते सन ए आद रेश से ल्या कासत्य एकाद्याइम्धी॥ विश्वेनराज्स्सेन द्रियालिनेनद्वा मारुगतिनमु दिनतुल्यासमान्य विद्य</p>
+<p>ત૭૩૫ भाषाप्राणा। बाह्य जोन्योदना न खप्रतितियोद्राचन खाख्य योर्रान खासी: प्रमितो प्रति तेनेयोद्रानरवं प्रप्रितेत्रियोद्रा विरातिरंस्तप्रमाणोद्रत्यर्थः॥ रावी मध्य झेवा स्थिति हाद्रा रस्तप्रमाणः गतमाद्वे त्रस्पग् लितेत्तेत्र प्रसंग्रेस्पात् ॥क्रियज्यतित हृद्भाक् चत्त्वा सामग सर्वराष्ट्रितिरित्मादेनास्त्र तंषु ये२५० ते खेन निद्याप्रित्मा द्नाधरा २२ छ रवेले (मक्से 33 जाम्य धनि धरते जिन्न चाहतेवः २२ अतो लंबाध त्वाम्पाई ६॥ अतेन रते मार् १ जाते १२ टाइर बामव र २२फ्रतान्न स्पत्ते ज्ञ स्परवेडन मेरुत्वातृ त्यु वातिष्ट्रयागतीयेव्री तत्वा अस्पन्न स्वा मन्द्रि र्यती वाही त्र र्वे उन्नयार्थत्यासः (दर्गि) रागे हानिसेत्र न्यं भिद्दा न्याये त्र व्याये स्वासः र मर्बरो में तिस्त्रेराग्डलं ३७१ की</p>
+<p>नीयमेपन्यासः 4</p>
+<p>) जुज्र बोटिवधेजातं २२१ रेगत्रिल फलर रुद्देन्त्रयक्र गना</p>
+<p>न्मवरोग्रिकेसरि देत्तेनप्रतमि येरतीयम्पन्यामि मेत्र्य ३० जाने १८८ । इदमव र</p>
+<p>सेत्र प्रसंगरा</p>
+<p>वियेत्रवेम निमर्वत्रायनचतु रस्ता ७२ । ति प्रवत्य प्रतामान ____ विवीरात्य सर्वेन प्रतं साध्ये १३ दा र राते ॥ पे देरा देवस रिता दिनेयदीय स्तिप्र वस्त शतिमिता समिता रुप राजा दि दे दि राग प्रस्त दिस सामितान्यसामिन्द्रतं ग्रवणातं बामतिमं क्यावरीयंवरनयस्पद्वेत्रस्ययद्नेपुरवं लिसार् ताएका शित्रापंचात्रात् एक्षपंचात्रा निर्मे स्वान्धरापंच स्प्तति किता। पंचा शिक्रा समति प वम्धात्रेम्। विमापदि वितापवस् हतिपिता। स्र भोजु नो वाप्रो वा फुर छा आदितिः ह्याप्रितिः अस्य वा प्राप्ता में अन्यादिनीयोद्दिरान्तुज्ञः दिगुराविज्ञाने त्रिनेश्व लारोन् प्रजालमतास्विद् होत्रे प्रवितंश्ववर्णते वामिति॥ इतंबु आवर्णे च लेब आहा तम्प्रवरणतं वा सेवा मिनयो माना निक रात्र अवशावयाः १००० मां अन्य संग्रितिः प्रच स्वयु ययान्यासः ॥ अत्र ज ज वानानाः १९ अतन्नव (गर्यु व मितय सांफलन्ज वर्णु मितिः प्रच स्वयु ययान्यासः ॥ अत्र ज ज ज वानानाः १९ अ ७७९ ("भवः" भाषा भाषा मातेवलंबभव एग्स्क्रतोतुरांबफ्रलंस्मा त्रियतं चतत्र। चतुन्द्र उद्देत्रे तंबानयनं कार्यतंबेज्ञानेश्ववण्णनय्नं कार्यश्रतो झातायां सं बानयनं वातजरे चफ्र लंगि यतंभ्यात्र कररिसानियतत्वेऽपितंबोय्य्नियत्ः दिवज्ञानार्थंत्र रणस्त्र गेष्रयूमं क्रत्मनान्त्र यतेचनुईजोता स्निमु जेवराबः शाग्यदमुजो इछिनु जो मं शन्र चतुर्नु जातश्च ते मु जम्ममन्द्र स्त्रित्रजयक्षं वर्धप्रिति ग्वामी उजागाद्दी एतजनम् लेयावत् इष्टकरे प्रतुत्न क्रिन्त • त्रेसससतिनिनः इर्णः प्रबल्पतः । एनेन्ट्रु कुर्जानस्त्रिमुजं जानंदर्पते ग त्रिजु ज स्व ज ज हत्यना क्रियते। सप्त स्व तिमिन इर्णा शूद्र वितः स्रोत्रते वेद ।हिरामुजोजानः।स्वीामुजाम्तादाष्ट्रम् शिभिनः) क्रमेबायवस्त्रतिभिन्ताहत्रपते ( २१ जिनुजेनुजयोयेताद्रसादिनायुजयोत्ता १९१२ विगिष्ट्रभज्यनयेत् र्अनि 34 नम्भित्रअभन्न यात्रक्र भुभावन्यो पंचान्नर प्यत्रति तात् २११। अग्त अप "अप माहरपात् उनायुना जाता छेभार्ट ६४ १३८ ५ दतितात् ९४दिस्ता कर अपाअप छिदसाहरपात् उनायुना जाता छेभार्ट ६४ १३८ ५ दतितात् ९४ १३८६ (उप्रोध) द्रियवर्ति ती जाते आवाधी भूष २३१ जियले ने नयने।।</p>
+<p>स्वाबग<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">5</a></sup> जीता-टीका</p>
+<p>भभूभः रिवेन्द्राग्रिलितेन्त्रस्त्र् ह्यंनालंगत्वोस्त्रास्वयोत्तरस्ततिमितं कर्रार्थंभूभ्येन्द्राग्रयंबात्राञ्चत्वात्रिं हाद्देन्द्राणे युक्ते दिनायम्युतुः अष्टलक्षे छिपंच सेत्रद्रीतंग रसमंघरूना 4 +CURP 1</p>
+<p>34 3</p>
+<p>तिभु जो।दितीयम् लानायम्यस्त्रा आबाधयोरे कु कु मुख्य के वा र्धत्मार्तर्तत्तत्तत्तम्युनम्गलेक्वेक्वार्म्सपरंदितीयकुलाजवसदेयसुर्भतेषुगआजाधीयोधरायाः एतत्वपुग्ल्योरे द्वदिस् मेल्व्येण्यत् ज्यतरं विवरं मात्र। ठतिमास्य यत्तत्रमयुतम्भलंबयाः कार्ववेकातम्मवा तिबेकावर्गसम्मलंबेकावर्गमिरम्दमलम वचतुर्नुज् सामप्रमाबगुर्गुजःस्पचतुर्गुजदोनेषु क्राणिगवेत् सप्रसाचतुरमेषुद्दिमेषु द्व त्य क्रियोत्॥ नायेत्॥ सेत्रव्यासः १००१ तिनुतेनुक्रयो वीगद्त्या दिनासुझे ५६७ छ दतय क्रियोत् गार्ड्स् त्र केन्द्रते ११ जाते 59 १००१ त्वा ११ क्रान्या नके १००१ त्य १४७ योगार्ड जुझाता १९ अतेन्द्रते ११ जाते 59 १००१ त्वा ११ क् सम्पार्वोजयतो झातेआब हो। अपस्पि नलंबानयत "उता ८० जार्थ २२१४ भारा - 29 घुहेनेमप्रदसम्पार्ववोजयतो झातेआब हो। अपस्पि नलंबानयत "आवाधा ३२१ जुल ४० जा तयो छति ॥१०१४११७ भ्योतरे ५५ ज्य सम्हत्ये १४ ायरनेब ॥ दोजदर्शने १००१ मा (दिन</p>
+<p>१८ २५ दिस्त्र २७११९१ उना १४ युना २० र से अप्रे अप्रित अत्या स्थाता</p>
+<p>कतिः १०२४ मुझ स्पत्त तिः ४१२४ न्यतर ३१०० अस्यम् रत्रे १० रहे । आप १ इतराधाः भाषास्त्रेम्मजन्त्रज्जन्त्रज्जस्यमुग्वान् न्भेषरित्र यस्त्भिं। हजो जुजोश्रस्वदेद</p>
+<p>1341</p>
+<p>माध्येश नस्पाबधरंत्र व त्रितिसंख्य आनाधयोगाच तुरम्बर्भे सहजेव वर्गेक्य पदंष्ठ्रतिः स्गत्र समान तंबेराष्ट्रयोः क्रयोगान्मु रवान्य दोर् संयुतिर् निकास्यातः समान वंबस्पचतुन्जनमामानोतंबोय।सिन्तत्रमानतंबस्मानलंब चत्छतुनुत्रस्वय्रान जबच्छ जेत्यमामान्संबर्द् किंग्यहें विषयितन् भिषु खेन्त्वनात्रां हू. भूमान्स्भिन्न .म् भुजोस्बेझिन्नाववजुजे प्रइप्पेन्स्त्रेत्रम् अवधेम् स्वर्मे थे॥तिनुजेनुजयोया बत्यनेन स्रेश्यमाध्ये। ननः अवधे सदात्राह्नेव मिनि साध्यात्वाबोधी छुङ हे तो दित्यादना । आ बाधयोगाचतुरस्रभूमिति। चतुरस्रं बन्दभिश्चवतुरस्र्रूमी। श्राबाधयोगालंबलघुखेड नदानातह्नवगेकपूर्वानस्याजुवोतंबस्यच्योगित्वव्योतियोरेकांतस्यपदम् लंभूतिःसा त्रलोजियति॥ दर्वतदूनन्द्रवर्गसमान्वतस्पतिय उक्ततदेवाविष्ट्र तम्रतराई नानेनासमा नविक्रमगंवयोलतिणमार्गस्यनसंबद्गाद्गितुत्यरावत्त्रेन्यपुरो अयोग्गत्वपुच तधरायोगात्मुखान्यदोः संयुत्तिामुखंबज्जन्मरोष्ठ्रमुखान्यद्वाकान्याः संयुतियोगिम् वान्यदोः मंयुकि शायु कि सायुकि सर्वयु तेर सिक्रामात् द्वा नाजवति। विवमलं देसा युति विभारिसेन्जूवतीन्यप्रि उदाहरणे हिपंचारान्त्रित्र के त्या रिरामिती के जेग म्रावेनुपंचवित्रात्मानुत्मम् शामराक्रिभाश्रातुत्मत्वक्रदेन मिदं स्वैति एइतं गट्येद रात्रिय। इस्य नियते क स्पी मिति । हे रोगितनापरे दिसंमलेब चते छति । किलमंगोवना यांग्तत्रनु जोबा हरियंवान्रा जितवेधा च त्वारित्रा जिते। द्वियं चार्रा जितम्बत्ये के स्व च बारि नामितश्वहिपंचारामितव्येजनत्वारिताः त्रितो। तुपुतः मुखयंचविरातातुत्या पंचलार</p>
+<p>तिर्क्तप्रमार्गाप्रशाधराग्वष्ट्राप्रितॉब्रहिप्रमाणाग्रे १९ दोत्रेस्वराचार्थरत स्पत्वरुप्रममानलेवक्रुराह्नतं रुथिने। कल्शिफ्रिति शावलरोग्जनि नियते शाश्वते घट्पं वा नाः निग्धानिका गिकट्रम् बात्रा जित्रेष्ठेः । अन्य स्त्रिवाधानितः । तत्रकी के स्विधि अस्य क लेकि इंडिइ स्टा यत एवंविधेन्त्रेनसमयं बहेतुरम्यं बर्मस्टतं न्यूस्टाविंग ने धार्यसन्य वहेतु ःहग नेपासः।</p>
+<p>न्छ्रसित्रचनुरम्त्रेचेन्द्रहोत्रतेगदिताः उलन्यनेगतहा &amp; 21112501: 33 212</p>
+<p>इधं विद्यानस्पात्। तादेतरेन्द्रमेशद्वरिनम्शाः त्रप्रिंगास्वमूत्र</p>
+<p>वानकमण्येत् दिमाता रूपते अस्पेव चतुन्तु जस्प्रहवानय्तेम् द्रधामित ग्रंग स्रसेतुकले पूर्वन किनेयेतयों के वैवांफलमत्रन्त के कियतः कर्लास्य न्वयोईयोः ग्रेद्वि इग्रेन्ज्रमादिते। तयो स्त्रासयो करतेव्य कात्रचतुर्वु जेन्द्र ने निश्चितं कृत्रुत्वनी तपर्यः ॥</p>
+<p>अप विजयरगं न्द्रम्प क्ष मिला दि किमि 29 देवार ातानराने स्वत्यासः)</p>
+<p>2001</p>
+<p>रकेलाई दर४ इष्ट दे सुद्वित्र प्रदे ाहिनी य अप्रतेन मारे शिरे जाते रेट्र</p>
+<p>150 यस्मनः १९ १९ अध्य दिवः ६० मे १९ तेनछा लिन्छा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा तेनछा ते अवम्पच्छन्जेनस्प मुखानम्द्रमिपरिङ्ग्यम् मिगन्जोन्जेने स्त्रवदेवसाध्येनस्पाव्धेत ॥१६॥ बाइतिश्वतहाः। आबाध यो नान्तुरात्रा रूपित्त हा बयो का तरकातिः स्पतिः। समानवं बतघुरा करोगान्तु वित्यिदाः संयुति त्वरा स्पायः नतुर्कुः स्पत्वेत्रस्य बतुर् सम्पत्तान् स्व</p>
+<p>स्थासभाने तुत्रातं को यस्पतत् सप्ना न लंबतस्पसमान लबस्य ऋमिंधरां मुखिनक्मिंमु विनऊनार् नारू मिः मुखोनक् मित्तांमु खोनक् मिं।एवंमु खोनक् भिधरां झब्र्यग्रुजेग्नुजाबेयचतुरस्व स्वस्पवात तोऽनंतर्यत्रसत्त् जिनुजेनु जयाचा गहुत्या दिनान्त्रवध्माध्यात्तरनेनमितिष्ठ्यतं नुप्रमाएंसाध नायमित्यां वर्त्रस्त्र अर्याह्रमध्योत्यह म्सादं विशोध्यरोषीं करामात्र से कर्मिय कर्त्या कुनौतावे वचतुर्क्तम्याण्वं त्रिष्ठ उप्रहत्य त्र दित्य यी। आवाधयोने त्यादे !! रष्टके सेत्रिष्ठ छाम्रिक सितेन्यस्त्र हये जात रूमो कर्ता भिताभू याद्ताःम्रमिंप्रदेख्यदीत्रयीर्मास्त्रंभू १२अन्य आहिम्रजेलाम्जरेश 53</p>
+<p>(क) क्रमेलाबाधा संबान्यने अने ज के ये</p>
+<p>दितीयनु नः ५२ अनयोयगिः ७३ अंतर्रे ३१। येगिइत्या दिसत्त्रेणानुजरेभ</p>
+<p>१३ ज्यनया २०१८ हतत में रेरे कि स्ठान्ते अनेन (2) गुगी तेजात २०१८ नुवा 13153 3 5ना उ. युता र अन्योर दे भार र मे आह वा 1 2 - धी अयसे बान यने आ बाधाभूकति १२५१ मुज २५ कति जाना १२५ अतर ४०० अस्यम्हरं २० अयदेव वन्।दितीयस्था पिक्रायमेवात्रधानाधातंबमिनयः। तेत्रवादेइनिं। १९११ ३५ १० वतुरसित्रितंबेचाधपरिश्रेनि ३५ २२ हिनायदर्शनयमं आवाध ५५ में (भी) योरव्रक्र प्रकयोनिर्यादिना ३५ २२ हिनायदर्शनयमं आवाध ५५ में (भी) योरव्रक्र प्रकयोनिर्यादिना ३५ २२ ह जित्या दिना</p>
+<p>गिक्तवीरे १३५ योग यहवरी ३९३१ मत वे गे व्ययितदेव ३२३१ अस्परि</p>
+<p>याहतायकल्ते जस्प्नतृत्रेजस्प तेत्र ए चयत्र्यमेत्र देय मुत्या द atea तात्रया हते। तंबयुरगेन्द्रमई प्रित्यादिनाल के कि रिक्र जोते के जाते १४४ इस्तेन प्रत</p>
+<p>अस्मिनेनसेत्रप्रतेषट्वं गरा देखाने दात्रिं शक्तित कर्षप्रकृत्य दितीयक लीतान्टीक र्णानयनार्थत्तेत्र मांसगा कूरणे अलेल्याः अहम् ईमुखयु यु जु जया वैयरात्मलते माम रानिसम्बद्धज्ञाते। इगोमितां रुमिप्रकृत्यहे अधीर्यामः ॥ ३८/१४/६० मिम्रुजीइनिसम्बद्धज्ञाते। इगोमितां रुमिप्रकृत्यहे अधीर्यामः ॥ ३८/१४/६० मिम्रुजी</p>
+<p>214 वीयोगदति स्त्रीणजुडी २५१३ दायागः १४ अवन में १६ अ मे रिकर</p>
+<p>24 50</p>
+<p>न.गु/गिने नातत्यान्त्रवाह्नेत्द्रात्म्यात्ताह्नेत्द्रात्म्या द्राह्या भाष्या भाष्या भाष्या भाष्या भाष्या भाष्या भाष्या भाष्या भाष्या भाष्या भाष्या भाष्या भाष्या भाष्या भाष्या भाष्या भाष्या भाष्या भाष्या भाष्या भाष्या भाष्या भाष्या भ nggn रमे आबाधे अर्थते 32 बानयने आ बाधार को र मुजर्भवर्गे १२५ अतर्र १९ अज करणामतीलेखाहितीयतेत्रेणिलेखानयनान्त्रीक्रधार्य्वे हनुज्यमम्भूभर्वतरे १०४ व्य तरं२१०० अग्रमपिकरणीगतीलंब । क्रितियुद्धरणेन्यनं वर्गरणपट्ते होनेत्यादे ना १२९१७ अतयाम् लेजाते १४ ५१ इमोलं बोसवाणि ती जाती १२३ १२८८ छिर साह रपाय तो जाते।१८२२ वर्गे ३१२४ २५ २५ २५ २५ ४१ २५ ४१ छ क्रांचा २५ २५ ४२ ४२७ अत्तर्तरा वर्गे ७४४ रेभ स्वा रिभ केनमर छरमार रेगेको आते १९००० राष्ट्र युगोज नेहर १४०० रही אייישיאות אייוז אייוז אייוז איין איין איין איין איין איין איין איי गुणं क्रम्पर्ध प्रित्याहिना रिप्छा सन्या कत् ६५९८१ भाषा रिप्र मित्याहिना रिण्ठातिका कि सन्या प्रति स्ट्राय दिप्निकटरे २३० इरमे वक्तेत्र जमगावने नस्ता य रिप्ति प्रदेश हिल्ल हिग्मतका किन्द्र २०१४निकटरे उठा दरमे वक्तेत्र ज गुगान्ह्य के प्रित्या दिना रियाकी सन्त्यो प्रते इद्दर दाराव्य ३०९४ र न</p>
+<p>૨૧-૪ાસિયર</p>
+<p>11991 तंबः ३९ दर्शनं भाषि ३४ २० आबाधयोरतरं ३३ दोभि० दर संबीर १३९ योगे ५९ घरे ५२ २सर्वे अयोगो भाषे की अग्रे नातं ७३२५ अस्पमत् १५ अयमप्रो द्वारी विवार लेक् म्यू भाषे</p>
+<p>तात् ४२२५ अरम्पम्ति ५५ अयम्प्रावलीः विद्युराणेन् मधेप साहिता सेत्रफत छे इत्त का का तत्र द बत्तने प्रेले सप्रले के किपते चेत्रा तत्र मुखान कर मिया तिइत्य क् मिद्र त्य दितालं बाबाधा ये त्य तत्र का त्यत् अभू रू जिन्द्र उत्यो यगिइत्यादिना त हो आबाधी ३ १२१ आवाधा भाषा हि उत्तर व की मिर्भर छेटमा हरपेजात र १२ ५) पातिते जाते उदु १९ । आमन्त्र मरता ध्विञेशिम इति छेनेत्या दिना पंच वित्रात्या रू थित्रि कर्णर्भार् मत्रे ५०४०० असुनइः २५०४० ०००० रुसि १४४८८/छेरे छालितेनवी र्भ नम्र्तेन मक्की र्थ्या २१४८८/ सही अत्वी क्रिक्ट ग्वे र्या जित्र पवत्तिते तनब भग भूतकभ कुन्ति भारि भारत कि जिस कि जिस कि जिस कि जिस कि जिस कि जिस कि जिस कि जिस कि जिस कि जिस कि जिस कि जउट एवन आवराज के लोन यते॥ रिश्लि आवाधा रे विद्यवर्ग उरस्त्र नू मि ६० छेर साह१२१ मेये ३०० हा बंजि पातिते २२१ अ १३७३६ साहत्यादूना१२८ वगे०१३८४) तंबवगे ३८०१६ युनो ५४४७ पंचविंगत्यापूर्वनेइतेजातं१७१३मये क्रिये देश कर्णवर्गाः से भानयारास जन्मतं करणेवस्प तरा त्या विहावगीरिय०११४००। क्रामिते। जनयायवनिभ्यां जातीव तिर्भाश राष्ठस्यजितीमरांता विहावगीरिय०११४००। क्रामिते। जनयायवनिभ्यां जातीव तिर्भाश (प्रभाषतिव्यायातवतरस्रतत्वा अपरंत्र्यसं विधायउत्रयो प्रतेवतत्त्व अपयात्वाया एक् नेहतजातर १४अग्य व्यानियानववित्रातिप्रत्रागांचु जंप्रद्वव्ये ३२१३५ क्रो हिनुजेमारेकते जाते ३७५ ६ रचतुर कामात्रिज ज त्रात्मिता।एकोनजुलारित्रान्नितः एको नुजेशद्विषं जन्ता ग्रितोऽपरोषु जः।युंचनिंत्रान्त्रिताधरा।एवंत्रित्तु जंमस्त्याभवदीयुतिरित्यादिस्त्रेण्डता १८२ भवचतुरस्त्रष्ठतेया कितनाता ५५७। इट्मानन्यफ्रयं ज्याधवलविननिद्रत्व पुरवेक्यत्व ५० डिर्त्या दनाष्ठ्रतंतदेवा ५५७। इट्मानहेघुवा इ.कु अन्यावन्योकाल्वियाद्ये ते एवमनियतत्वेषि ब्रह्म स् तो।तदानयनेद्वरणस्त्रंगतुः (गिधेतजुजधानेद्वासुरुपयामोगजाजितगुणयेत्)।यागयताकुणोवानीतो।तदानयनेद्वरणस्त्रंगतुः (गीधेतजुजधानेद्वासुरुपयामोगजाजितगुणयेत्)।योगेनजुजपतिजुजवध्याः इलोभदेजिपदे प्रूर्णसाधितनुज्जोक्षरण व्वितजुज्जेः य ॥७ भू भाष्य भू भाषा भू भाषा भू भू भू भू भू भू भू भू भू भू भू भू भू त्र स्थाय का अग्र विश्व के कि कि कि कि कि कि कि कि कि कि कि कि कि गनतन् भूभाषत् के साम कि सिंह के सिंह के सिंह के सिंह के सिंह के सिंह के सिंह के सिंह के सिंह के सिंह के सिंह के सिंह के सिंह के सिंह के सिंह के सिंह के सिंह के सिंह के सिंह के सिंह के सिंह के सिंह के सिंह के सिंह के सिंह सेजाते ३२२० योगे ३९२० मान सम्मान प्राणितो जातो ५२००१२५४०१ योगे २३४० जात ३१४०।भिर्त्रो कु जीनप्राय १९०५ २२ १९०१ झाते २५ १९०२ प्रति तो छे०। २५४०१ योगे २३४० जात ३१४०।भिर्त्रो कु जीनप्राय गार्थ न्या कार्या १४० ४५ २२ ४३ ४४० इत्रक्रेअ्डर्याअ्युनयीम्ल्रिश्वाप्राइमोद्रलेचित्रस्या अस्पद्रलान्यनस्पद्वत्रियामे ॥१६॥</p>
+<p>रंतघुप्रक्रियादारेणन्द्रानास्तुरं नायेऽनयोरिबबरणचिरानयनप्रार्॥व्र रणस्त्रंगन्त्रजीष्टजात्यद्वय बाजकोट्यः यरम्परं बुर्लाहताजुजार ति। चृत्रज्जे अंग्रेय दिवमंप्रद्र भितंक्षत् नितत्रित्र नांधयानतः । बाकेर्विधः बेर्टिबर्धन युर्यस्पादे बाक्षतिः क्रांटिवधान्त के क्रांग्अन्यात्यधानत्य विभाधने अस्त्र नर्स्व कत्य इत्र तम् विद्युः । अनी संबद्धान्त कात्य व मनीस्जात्यहयं।तयोबजिहीट्यः॥मुजरावाः परम्परं झानांग्यं हलाः।क्रतिय लिताः। संत यहिममंबनुईजंह लिनेस्विमं गतत्रु जाबार् वैजबंति। नस्तिन स्तम्मा त्रिनुजह यात्।नत्रचतुन्द्रिक् कृतीक् लेजिवतानु षुमरचे। का द्वार्वधः जुज्यीय्ति क्रोट्विधन युद्ध मुक्त सन् एकाम्फ्रतिर्भवतिद्वो टिजु ताब थे का द्वो टिम्द्रत् त्राप्रस्ते। टिनु तो तयार्चध को टिजु तयथ स्तर्भकां "अन्या दितीया क्रती र्भवति / द्वे ताय क्रो लेनिवती त्यर्था। अस्मिन् दन यो साथनस्युद्ध यो स्तर्भविद्या माने भार भाषितन्त्रसिद्धं वयतन्त्र जानामः जात्यद्व ग्रमाय गयनगरसाय गठतप्राह्रयागार वहतंत्रधायितन्त्रसिद्धं वयतन्त्र जानामः जात्यद्वयस्यत्ताः ३ ९३ १२ १३ जन्नेटिकणहातः बाऊ रे बोटिः धाते १० अयमे होजुऊः होटि उद्यर्ण १३ ब्यु रि इ धातः बाऊः भ्यातः प्रधानं भूभाक्ताः दुत्तीव्यष्टिरूपामरी राष्ट्र पत्रित्रमाणमुखं भन्नत्वारश्वतुर्वजाः इत्यते । त्रेवामधाः मर्द्तती अधिका प्रति भूमाणमुखं भन्नत्वाराष्ट्रदत्तु त्यास्त्रणतो जुङ्गा द्वर्त्तो । भूभ द्वराणने य तु अस्त्र स्ट अस्त्र अस्त्र मिर्गालिक अःकर्ण्यार नियतिहोत्र स्थायमित्वात् इत्यम् मियतम्तोनार् दित्ति इत्वार्थास्त्रिम् हि। अष</p>
+<p>ट्रेमेचर्त्रा ॥१न्त्रतो क्रिलिति गतियेः प्रमारगमनु सत्यहर्यर सीमा॰टीका त्वानयनं मुज क्षेत्रको भिष र माने मुज के भूर सी २००४ दे हो भूर स्र सं ९५ अर्थ हिरा इये इट्रयर कि प्रमारणे अखोत के द्व वर्गे १०० प्रतिनुज २५वर्ग दूर्भ यो ग्रे २५ महत हु भी अस्मि दिभाग तरेवअपरो स्ररणा सेनेयनरातनयंदितिमितितत्वेद्रतुल्प्षु खंभवा इरवेन्द्रति भी र्त्रात तिधतिलिसुत्योंचतज्ञ प्रतेश एकाखा क्षयं में समाति थिंगु तोर न्या यत् संबद्धो करमा जाध ति जिस्तयां जिन यू मे येगिल् दी संबये आतत्त रबंडे रूपयां धरेम्प्रवरगयो ये गिद्धतं नान था सत्तर्वीनिजमार्गे हर् जुजयोयेजिनय् स्पान्नतः।साबाधनत्वयं बढ्रच जुझयोः स्त्यां भप्राताच के स्वीगाणिन ज्य चत्त्वनि रात्तेत्रे । इरनोः सिचेत्। यत्रयत्राह्य तिप्रितिन्त्र मान रातच्येत्रीणित्रातानिषु रव्वद्ने तते उतुत्मत लो किपंबवित्राति इंड रेके पंचवित्रात्याध करातम्मात्ये। बाह्तनुजोष्ठ्रवेग् क्रतिक्रं नारातिध्रतिन्तिस्तुत्मे। (वेष्ट्रत्यानु क्रतिः हार्द्वे रातिः एबोचु नः घ द्याधि अरात दय ममारगे। रार पंचा अति धृतिरे कोन वित्राते अप्रोत् जः यंचन् वत्यधि हर्त्रात त्र माण्मनत्र हेत्र एबाक्फ्रति रवा छयप्रेः ममा। रव बग्र छो चय प्रोच रवा ष्ट्रयमाः॥ तैः स्वाष्ट्रयमेस्तुत्मासमा। त्रात्रात्पधिव्रद्यात दयद्य माला ॥ त्रान्मात्र्रपराक्ष तिस्ति छि गुगो मामाग+ तिष्य पंचदत्रा। गुलास्त्रयगते तुज्यापंचदशाधिष्ठतातनयप्रमाणातहत्वको तरम्पर्वेत्रम्पर्वचेग्गे धृतिजिः हो धानवधातर भादमाजनय में जिनाम्बतुर्वित्रातिः यात्रीदेशेला १९७५॥ धति।प्रिजिनयमेसुत्यो॥एकीर्त्वः नवात्रासिधिव्वरानेव्रप्रमाराः भन्मपर्ष्वत्विंशत्यधिद्वरातह्य व्याराग् इत्य धी।म्त्रवायं वयोग्रीगत् म्ल्रतियं वनंयोग्रात् ॥अध्य अधोजाग्रहते नेत्वउंकथयाश्रावलतंवयोयांगात् अध्यक्षितरवंडेव्राइवयया श्रवलयोगात् कर्लय</p>
+<p>100 तितंबाब्धा संवेच अवधे व तंबावधाः म् धया चस् स् इये । त्रिमार्ग हडुनु जये ! स्वमार्ग लहरोनुजोनिजमार्गहर् उजेनमोनिजमार्गहरुमुज्यो यो गाद्धतेः यास्चीस्पादनां रुषयांग तोऽ तेतरस्वाः साबाधंत्र्यावाधारहित लंबढंमध्यलंबढंडरायां जुजयाः हेप्रमा रोजवतः हि गातित्व गोतित्व लामुद्र रात्। र्ट्रमर्वध्य द्व कथ्या अत्र होत्रे नितरां आतिरायेनचे घरि इत्रोगमि। कतम्या मेजवमि। ज्मानं ३० ०१ मुखं १२५ बा 5, १ 50 १ ९५१ वर्त् बो २२४१ १ ८२१ ते</p>
+<p>अत्र कर राम् जम्। तंबत दा श्रित बाह्तो मध्य मध्या रेवम त्रस्पनगसः</p>
+<p>मध्य ध्यनान्दः योहं माध्यं यस्याध्य रखेडुं॥ तत्सं शियर रमें ब म्पलंबस्पा जु१९९</p>
+<p>न्तुजः</p>
+<p>290</p>
+<p>हितः वरे स्पयोरित जक्ती संबक्षतत्मीयोगा स्पातामधर</p>
+<p>নেমধ भ्रवला भि</p>
+<p>भूः॥३००॥ क्षेभ स्ट्रितदाझ्य्रसं बतदाश्चितबाद्धान्यस्य संद्रतभूः॥३००॥ क्षेभ हित्यभयन्य प्रतिबाद्धान्यत्वात् संद्रत रवंडेग्लंब</p>
+<p>क्रीम्ध्येन्ग्रनर प्रदेवीाः स्पतंबस्प संध्याः विदेशं धनामा हा स्रितवा व करे</p>
+<p>ध्यनासाधनाऊनामध्यनापीढेपाठमिषिसंज्ञारीषधराइ रूरधनासे1 त्य द्या य स्प ते व स्प झ ले स्प वा । अध्य ते व कर्ण को यो गो द्ध र स्तिते रवंडे साध्य साधवीये जबति मिर्यमानत् मधिसास्य विवस्य मधिः पर्वं बो हितायप्त्तां बाः । तथा स्तब तानकरता नक्षनिदितोगु यितः मन् परपठिनद्भतानकं मन् गेबक्रत्योयोगा इधः खंडेज बतः । बोsu:। यहासंधियरलंबन्हलापर्पाठनज्ञत्पते।तहालबाधः रबंडे यम्पते। यहासंधिः श्रब्रोन इत्यायरपीठेनच उपतेनदा बूर्ग्या रखेर स्वर् स्वयाय हरेब से बाह्य न स्त्रे के प्रति के कि के कि के कि के कि के कि तराक्रितवाऊः १९५१ अनयोवगी। स्वयगी। ३५३२ वाऊवगी २००२१ अतररे ३०४ अस्प्रस्त ४८ सं ली ला रा बां भिधिसेज्ञाबाऊः २९०२मेबः २२४ भ्वेबवर्गः ४०९७ ६वा इवर्गः १९७ ६० जन्मे विस्तिकः १७२,४ ज्यस्यम्रतं १३२ ज्यसं १६१ ज्यमेनानाः २१९ ८ त्ज्रस्यपति मिनिसंज्ञा अवसंबाधः भाव इसाधा। लेखा रूज्यस्यसंधः ४८ परच्छे ब्रुताः प्रयोवजन्ने से १२४१२७.अ.म्राहारीमरात्रि महानाम मार्ग्रान्यत् विद्रात्य येकूरात्र यस्पम सुमार्ग्रावे १२१९ भवाता राइतेर्धाइदेवाधः रवडें। त्रेरात्रिये। विस्तरं यय हाव छा धिवरातिनन्त्र रवेडेनचतु विज्ञात्याध त्रज्ञतहयात्वसहाचन्यारितान्यासंधिन्तत्यां व्यय्यात्रियान्त्तवहृतिग्यात्याया ७२ः तय नाग् मान्याप्य स्पर्धाः स्ति प्रान्त्र को मुन्ते जाज्य नाज्य के स्टर्भ स्टर्भ स्वर्भि स्टर्भ स्टर्भ स्टर्भ स्टर्भ स्टर्भ स्टर्भ स्टर्भ स्टर्भ स्टर्भ स्टर्भ स्टर्भ स्टर्भ स्टर्भ स्टर्भ स्टर्भ स्टर्भ स्टर्भ स्टर्भ स् तोतानोष्। ३२१९ द्तेप्रक्रेलंबाश्चः खंड ९४१ वरणीधः खंड प्राध्यतः भाषिः ४८१ वर्गाः २८० वाहा १९८ जा ताजाता हो सत् वित्रामा पवनिय णहारी सामानिस मनि रपब नितीर १४०१ । युणिते जन्द्र समझ अन्य अभ्य अन्य अभ्य भाषा में दिने के कि कि कि कि कि कि कि कि कि कि कि कि कि भाषा महान्य त्यारि त्रामितिनम् धिन्ततनाव धारब्उनवियान्य त्यार्गा यवत्रात्रयप्रितिः इत्ती नदाष्ट्रग् वत्यारि त्रामितिनम् धिन्ततनाव धारब्उनवियान्य त्यारि॥स्यान्॥ १९०२०प्रितः इत्ती न्याय्याय्याः स्वित्ति न्याय्याय्याय्याय् ाडू नार्यन्तर्भन्तः व्याप्तवार्थः विरम्हिर्भरुष्ठाण्डारोत्रिय शायत् विर्वाशीयं विवयानस्य निष -डान्यने ग्रेमी थिः १७३१ सिवः १८८२ प्रयाहर्भित्रिय शायवन्ति ?नवाशीयं धिवत्रानस्य निष - अन्यन्तान् अन्यत्वात् दिव्रज्ञातद्वयत्रिष्ठशितमेत्रागिध्चतुद्वात्रित्राद्धिद्वत्रातस्पचतुर्थत्रि ३३३ छितमजागा अव्याप्यात्राप्या में में स्वित्र में स्वित्र स्वित्र स्वित्र स्वित्र स्वित्र स्वित्र स्वित्र स्वित्र स्वित्र स्वित्र स्वित्र स्वित्र स्वित्र स्वित्र स्वित्र स्वित्र स्वित्र स्वित्र स्वित्र स्वित्र स्वित्र स्वित्</p>
+<p>11501 रान ३ इगलहालव्यःनवा ३३ नीयाधिकत्रातमितोर्येव्यानदाद्वात्रित्राद्वाधिम्रत्रातमितेनसंधिनाम्नावधारवेउनि दियाः न्या वर्ति।। स्यास्नारभ्या १८८१९८८ १७२१ जाउग जाको जिलह्या पवसेहते ४१३९३२ विदु सांच दुर्था रेग्४वात्रेत्राद्धित्रद्रातस्यच् दुर्धात्रो ३२इति् रुते जानंश ३ २२३छाट्ते प्रमालक्केजाने २२४ इरेंस्रणीधावेडे अनुमातेनप्रत्ययं कार्य्य पदिहायं बादाद धिन्नरात् हय पितृतन्त् खेडेन चाठनाम्नापंचद्शाधिव्रज्ञातयह त्रयपरिमित द्रणसिदा हात्रिवादधिवृज्ञातनितनसंछि यादनावभारवेउनवियान्छरणेट्रतित्यासः।२५२१,२५२१,२५२१,२५२२,२५२,३२२,३२२,३२२,३२२,३२२,३२२,३२२,३२ वंत्रीसः। नाज्यात्रण्यवृश्रुत्यायीगाः ह्रांब् अरबंडेब गर्धक्वे उज्ञोन्द्रद्वीं जु बागुणिते। निज क्रिजयाठ विज्ञत्नीस्वस्वाभधात्री कोष्ट्रते हांत्रीाजनतः तुत्तां वंग्रान्तां प्रायताः अस्यान्य मार्ग्यात्वत्वाहविज्ञत्नीस्वस्वाभधात्री कोष्ट्रते हांत्रीाजनतः तुत्तां वंग्रान्यां प्रायताः अस्यान्यमस्य स्वप्रगत्त्व्याणाद्वेतन्द्र ल २५२ नात्स्य ता मा या ना वा वा गान्ध कि रातस्य कि शिल्म भा य वा गत्थ कर ३०० नि जपीठं२५२ नात्स्य ता न मा या ना वा वा गान्ध कि रातम्य कि शिल्म मा मे कि रात का दे थे छ रातइ य स्पनिष कि मि जगा ४ चतुर्ल बि प्रथति रातम यस्पच त द्वन्तिलंबपठिन्द्वानिरपदत्तिः इतिजातं २५ इतेन्ह्री बराध्वी द्वितीयवंशः २०पदन्तिलंबपठिन्द्वानिरपदत्तिः इतिजातं २५ इतेन्ह्री बराध्वी द्वितीयवंशः २००अस्रोत्यम् सायगाइत्यादिवंद्यो २२५१४००। अनयो ्िविद्वित्यादिवाद्मावे बगु एप अन्यत्य व्याप्ता व गुर्भाव गुर्भाव गुर्भाव गुर्भाव गुर्भाव गुर्भाव गुर्भाव गुर्भाव गुर्भाव गुर्भाव गुर्भाव गुर्भाव गुर्भाव गुर्भाव गुर्भाव गुर्भाव गुर्भाव गुर्भाव गुर्भाव गुर्भाव गुर्भाव गुर्भाव गुर्भाव गुर्भाव गुर्भाव गु बविद्रात्यधिक्रज्ञान षट्रूम्य पंडविंज्ञानित मेरी २५। ज्ञास्पत्वेत्रो १ यं बविंज्ञान्य। धिक्रज्ञान द्रयस्य पैचाचित्रातिन मेंत्री १इतिहते झाते १, इतेन्द्रेस धोलेक १४७ फत्र वंडान यने रू. २०० वंसी २१५१४०० वंत्रायागः ६२५ वंत्री क्यों क्यों पि वंदायागज्ञ को २०० ३०० अज्य जा उसे वंदा स्वापबर्स्य क्रोगु (गर्गो पंच विंत्रान्या पंच क् बत्त्येप्रतीगुरार्गविववित्रात्पापविक्तिती हिं० १०० जाते १२ १२ इतेनकेचलधीम्रावंडे१०८१९२१ आत्मान्द्रावंडाग्याहांब स्पत्रेराष्ट्र प्राये भूत्राकेन्द्र द्वीप्रत्य या प्रदिश मंत्र यमितयाम्रमायंचवित्रान्यधिवन्नात ह्यमिते बनास्तराधिनवन्धधिकन्नाते केनकि यात्रतवः ३००। २२५। १५२९ अमाणिष्ठा हादूरा जिरपवरुपित अमाणफते पेचा वंत्रात्या प्रव तिनि ११ दा र छाट्तेप्रमारणमक्रे जाती येव १४६१ दिती येता वराधा रवेडेतानुपातः ३००१ ४००१९०८। श्ववित्रतेलेबः मृण्यू। अपस्र चरिवावाधाम जुङ्जजानार्धे स्त्रां संबद्धा विजन्ते थिः वरलंबयुराः समाझयो होयः। समपरमे अरिवर्रहार सेनी धृत्रौतीच । समपर संधान् स्रोत्त्वावाधेष्ट्रयु स्पातां शारहतः परतयं स्चीलंबोचवे रुष्ट्रा ॥स्चीलंब घूंनुजोनिजतिजनंबीधतीनुजीस्त्याः एवंद्रित्रेचे दः प्राहेत्रे राज्जात्र देयः अनिजमंधिः सकीयमंथिः परलेबगुलः प्रलेबरनः स्वितंबजकः ममारुयः समसंहोरे येः विदिनवः। ममपरमधीः मत्रः परमधिष्ठ्यममप्रमध्तियो ममपरसधीः रिवायोगः । हारः शर</p>
+<p>いちんい संजः निनरारिण समपरमाधिष्टभग्र धतीन् क्रोन्त्रद्यो जवारनी सत्या बाधे सत्तान्तरवेडेमा तांभवतः भयरसंबीअन्यलंबः हारहनः हारजक्रीम् द्वी जुवागु णितः संसीयंबीजवेत् । स्रची तेबघूनुजैगस्चीतंबेनघूरेगुगिनेजुजेस्वातंबघूनुजेगनज्जत्रतंबेधनोस्वतं बन्नोस्चीव्यका ५ मुज़ोसाः संयोधा कुन्रवतः ॥ प्राहीविध दिरिवं अमुनाप्रकारणा देत्र द्वेत्र निष्ठ्य स्त्रात्रिकात रेगे व दितन्य "त्रेगन्ति प्रत्यात्र स्य कर लाय इत्यर्था।तेव्ययर अस्यम् क्रि १३२ परतेवः १८९१ छणज्जते १८९ । उणहारीमद्यानिर पवन्तितो २१ । जाज्यराती चतु जिरपब किती ११ गुणितंजा रिरेशता द्या अयंतम संज्ञान्त्र भिर्मसंज्म्पयरसंधिनासर् ३३ योणध्या संहसंज्ञान्त्र ३२ छरात्र्याछरसादत्र्ये स्थान संहसंहस्यत्व ३२ छरात्र्याछरसादत्र्ये स्थान्य भागे १२७५ अवंशाम् स्महस्यपर्स धिन्न हो छर्ग्वाबिप धा द्यसिन्न धा ना द्या द्या स् समरा चिराद्योव जिप्यवत्ते हो गना सर्वे आहि जिप्यवत्ते ते दुर् र समरा वराव्यावज्ञाप वल्ल हुग्छानाः सवक्षा ग्राज्य प्रवत्तरा नाः अप्रियां प्र प्र (१२९५)१८९११ - अष्टिविद्यासायवन्ति अर्थ वर्षे क्रिया प्र जित्ता तो का छुछ्छ्य ज्या उद्देग्रेप भूष्य विद्यासायवन्ति अर्थ तो १२ १२ दनेता तो जा नित्तिजाते । १९८५। ३२ मर तीत्रान्ध्रद्रात्रेगशि के।यदिचतुर्वित्रात्यधिव त्रातह्यप्रितेनसंबेनय द्यूधिकत्रातह्रयम्माणिनु जं। तदौतुवा सर्वितिब छुन्याद्विञ्च ऊफानभिति। सासः १२४ ११० १००८) प्रभारोष्ठिर चतुर्वित्रात्य धेकत्रात कयनापवति ते १२१० २९ १४ छार्तप्रमालनयने हु उः॥ १९७२० प्रतिचुजः १२४१ अन्यो व्यो २४ २०००० २५५१२ महत्वे ३२५१ अ धि ३३५ अप्रयमामु ज १९ दर्भा मतिलु ज २९० अपनयी होती। ३८० २४१ ९७ ९०० मोग १०५१२५मतं २२५ ता आध्य १९२) एवमचेनेलागरा शिष्रमालोगु एपछ राहीक् यथायाण्ड तेछे प्रकर्यसाधिकानेग त्रिब्सु हिंगेसे त्रदर्ग</p>
+<p>सत्चीनु जे होत्रे ॥वासेजन्दू॥म्रहनेविजसेरववाणस्य परिधिसुम्हम</p>
+<p>ملي الأ</p>
+<p>\~ 23 1 399</p>
+<p>F:240</p>
+<p>संबंधन्ये "द्वाविंश'तिद्वेविहतेष्र्येले</p>
+<p>र्ने २२४ स्त्तोषवाम्गधवरारयोगः गटेपामेक्तेत्र स्पर्वकारिजनेदा भिट्नेजा।निच मंदाश्व-अग</p>
+<p>⁄ కాం</p>
+<p>11020 यन्द्रननंदाप्तयसेहेतेत्रनं</p>
+<p>छर्ताः</p>
+<p>HQ3)1 दाश्चिरतेज्ञानिनन्त्रज्ञाणिस</p>
+<p>मार्ट्स्सर भरत् ३०० माठ १९ माहि ९३२</p>
+<p>200 सवित्रातिः नरान्वः अग्नय म्त्रयोदन्तिणा भ्रेगर्द्य त्यात्र हनीश्चेति कोर्थां महावित्रात्यधि के क्रोन च त्या रित्रा छते ग्री गितंष त्यर्थ॥विजन्ते हेने।इतत्रे विवारणस्त्ये विचवारणाष्ट्र्व स्त्याप्रेय व वाणस्त्या ते रववाणस्त्ये विवार्यस्त्ये विविक्रमवारणायेचा स्त्या हादना येचराद १ धक्र हादवा ज्ञातेच्डिगदु त्यर्थण्ये स्त्स्त्मे अत्रम्य छाण रिश्चि परिणारे जवतीसपरी तिग अपवाव्यसिद्ध वित्रात्या हते नहीं सप्तजि विह्ने चे जक्ते ख लो वाव हारयोग्ण अवस्त्रीज्ञ वति। अदादररगें विष्ठुं जमान कि स्यत्रम सयत्रतत्र प्रजाणे पनि के प्र चर्चो दावित्रातियत्यरिधियमार्गतद्यासम्रखेव्स्रविविवित्या छरारतिमंत्रावनाया यत्र हे त्रेविष्ठं नमानं वाम्यमाणम् मा। सप्तमं व्योमत्र हेत्रेयरिशे यरिणा रम्पप्र माणे दिविंग आह त्या अययेगति गमामः १९१ जनदाग्नि ३ २ २११ अनिन इते जाते २७४०५ रव बारास् यविनक्रे २७४०५ राष्ट्रं परिमाः २१ ) अध्यवान्यासः १ बाबिंद्रातिइते२२ जाते १४राज्ञायेः १ जक्तिस् २२द्र देख् १२५७ त्यरिश्रेमान् २० ॥धामानयन् ॥परिधः २२ ह धविहारे एग स्वबालम् वर्ग्त शितं २५० जातं२९४०० हार्वप्र२९४०० हार्वप्रहत्राना रुद्रितग्रह्णसत्या प्रस्त्री हत्तु ३९४० सित्रपरिधियु (३९२७) शितियाम् पादं प्रस्तृतत्॥हत्राना रुद्रितग्<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">6</a></sup> खीतारीक हत्तवाधारणस्यउपरिष् रितः उपरि्षात्यरेतः सर्वतः प्रस्ते गोरगस्पोपरिपरितः प्रलेजवतीताः र्व्रायथाक्रेउन्न स्प्जार्वे उपद्रियरित्ते ज्ञ वतिंगत द्रपि एष्ट्रज्य केव्यासनि इत्रे विस्तार गुगिनेघ दिनेकेषाईदिहिलेगालगत्रगोलम्ध्रेप्रदेने। येघनारवेघनारमान्त्रकेष्ठवंजवति। उदार रणांग्यू घ्रामसुरगेमितिः क्रिबयुवेदेत्रिसमितत्र्तिंगवास् संस्मितम्बयस्पसुमतेगावस्य तस्यपितिं ॥ म्हेले हु छ जालस बिज छ लेनस्पेवगोलस्प किं ॥ मध्ये ब्रू हि यने फ तंच विभयो चेहि। सिलितिवर्ता । क्रियमं त्राबनायां । यह्यासः यस्पत्तेत्रस्प् विस्तरिः वुरगे मिति सहाइ साप्रमागूः भाग्यसमेत्तेत्रे समानन् भिप्रदेत्रे किंछयं क्रियस्वतित्र प्रुमेतेम् बुद्धेयस्पणे तूस्पन्यारी। विद्यंतः प्रश्मितः महारस्तप्रमाणः । हारे रोहार्जणेव उब्रजायसंनिन फ्रवंब्रे उब्रजातेनसंग्विस्ट्रोफलेकेंड्रब्रजालसंगिर्फुलेगत्स्प्रच्योतस्प्रध्वेगजीतं घनफलघनरसात्मक फ्रले दिस्याद्वरिंग आचस्य । यदिविम लोनिमेलोली लावती पा हिस्र पांतेन्तिजानासि॥न्यासः @सास अस्पपारः ७ परिधिः २९ भटन अनेनगुणिते जाते स्२४२३ मपांतेन्त्रिजाना सि॥न्यासः @स्वास अस्पपारः ७ परिधिः २९ भटन अनेनगुणिते जाते स्२४२३ मजनेत्व स्र ३८ । इरदेत्वत्र छ ले। गीतम् हानयने। इदं प्रत्य (१ विश्व जामे (२०२३ विरेट्ने गुलाकजा जन्न माया त्र अभी जोचतु जिर पवतिती १२२०२३ (४०००) तध्गील हा हा ज से भेग जोत ग जे दिन प्रताद यने "अस्मिन्द्रले मवाला १२५० ते जा ते १२४२२(१९१३) वासनिद्ध प्रजित्त है।१९२२२२) जाउप जा ज को जिन्द्य वसि १२५०(१२५०) वासनिद्ध प्रजित्त है।१९२२२२) जाउप जा ज को जिन्द्य वसि १२५०</p>
+<p>11531 नीराम। दत्तिते। ऽधीरतः स्वत्र्त्रारः स्पात् ग्रेजारणमाने जबति ॥ व्यासात् विश्वंजात् दारो नात्रारमभारगद्दीनात् रार्मगुण्गत्वारगद्तात्मत्वग्रम्तिहनिद्यं हान्गर्तने द् र्यासेडीवाजवाते"ग्रेजीविनास्पात्र जीवाईवर्गेजीवाया अधंत्रीवाधंतस्पवगे जीवाधीवगीगतासिन् जीवाधवगीत्रारजसु के। रारे एज कः रारजसः रारजस म्युयुक्तम्ब्रार्जक्रुयुक्तः ॥तासिन्त्रारजक्रयुक्ते॥कीर्थः॥त्यावर्गदारे एगवित्रज्यरारत्रक्र कार्यद्रत्यध्गिष्टत्तेवर्द्धेसंस्त्रेत्वाममानेविक्रेंत्रप्रमाणेवदतिव्रथयंतिग्त्रत्रोद्वेत्राहः॥ दत्राविस्रतिहत्तोतः तत्र उपाय एमतासरवे॥तत्रे भुवदया एग उपाँ उपाया रगाआंच विस्तति यत्र हेत्रे हत्तोतः हसमध्यमदे सः दत्ताविस्तृतिदत्राष्ट्रमा एगविस्तृतिविस्तारोयस्य तदृत्राविस्ततिः ज्यासेजिनीखाणिताबद्यमारणार्देसर्वेत्रेष्ठेवद्रावारावस्य स्थातन्त्रात्र मोजीबांबद्। आवारणत्र्या विस्तृतिं विष्ठे प्रवद् मात्रा झार छय।वारणातन्त्रात्र मोजीबांबद्। आवारणत्र्या विस्तृतिं विष्ठे प्रवद्मातः।ज्या न्या नात्रेस्थ्भोगे १ व्यतरे ४ अनेन ट्रिट् । जाते १४ म्ह से ८ व्या स जात रे र र र र र र र र र र र र र र र र र र</p>
+<p>แฮ์ ยน रण्डन् नण्डअधंभ्वगे एकंननकोतदेवदत्रारम्युक्तेकतेश्र रदेविष्ठेत्रप्रानं। एवंज्रन्यत्रापिविष्ठेनेजी जीवात्राणा नांसाध नेक त्वाविश्वं जानयनेकार्ये गयानिक रीको टियुत्मादि नि हीत्राणि चित्री सर्रो महाइतातिनानिष्टतत्तेत्रसि जनीवासी नाद्यपते हत् आस्प्रमा एंडि आवामाने के आवाम गे भरहे गिर्मादिनास ध्रेत्रायमाने श्रेदस दे आख्रुद्राये व्यामा छरीनादि तिजीबा यम्पयः । उदाहरणे। , यदिसमनुबिबेलुद्विन्निर्साम्प्राणार् सादि॥अन्नसं जिनीक्र इदेवेरामाने वारो ब्यासरा यादरान उज्य राज राज र साम की कि का कि का कि कि कि कि कि कि कि कि कि कि कि कि कि तेजाते४० इदेवासप्राने अर्धे १० अर्थेकरा । अत्रबेरान जुर्ज 3 स्तूज्याई रोषे १ र्यं के। हिः। त्तेत्र स्वति। भिः वितीयोदा दर एंग आ सिसंजन तेत्यादि स्वेदिा हुने। दत्रा वि भूतंत्रिगुणितंवास् २०११ स्वी जावाश्तवार्थः अत्रज्यार्थसं जोष्ठ्रयहत्ता द्योत्रे खामुत्रंत्रिगुणितंवास् २०११ स्वी जावाश्तवार्य्यं अत्रज्यार्थसं जोष्ठ्रयहत्ता द्योत्रे खाम३• ज्ञात्र अन्ने नोनावासः २०११ द्वार्य्यात्र विसं म३•३। • राजन्माति तजाते ७ ६ देवासमाने॥ अर्घे भाइ देवालकलामि िनेः ममगतोमत रायानयार्थ्या अन्त्रतीयं भरदेनु जमाने। हतीयो दाररणां सह को बकु दितरत्यादि। कार्या नामा जाना का सामा का सामा का करूकान् कर्मनादनित्रिारजीबेद्वति ॥ द्वारजीवाओं व्यासानयने। प्यतन्त्राह्यअनव्यासप्रमाणनादनित्रिारजीबेद्वति ॥ द्वारजीवाओं व्यासानयने। प्यतन्त्रजनस्वा अनव्यासप्रमाणनादगर्दार् अनेनछेदांत्राविषयसिनमके राजातेल रदेवारोनवानमध्येजीवाई रसीर्थ्वार्ड प्रदारतीजातं देशिवासमाने अर्ध शिक्ष यद्राराग्वा राजातेल रदेवारोनवा समानमरमंयुतं छेट्मादरपाँधनोजातं दे भुवासमाने आर्ध भुआ ये द्वारानवासमानमरमंयुतं छेट्मादरपाँधनोजातं दे भुवासमाने आर्ध भुआ ये वर्षा भराते त्वासमान द्र्री छेदसादरण द्वे रुते जाते भू आर्ध भर्य छोटि रिदमेवजव्र गोची ये। आ थे तिनिश्विय्यासः ७० जीवा ४० द्वार ६ हिवेकि अधुरेथेआत्रा गत् हर्छरान्यनं १ त्युजीवा ४६ तर्ग राश्यमाभ्य को कि तहाचारः ३, अनेन जस्ते जाने द रदे हर छर्मानंग अन्न लघो चरिड्ने नियागवत्यो टिकर्षेसिति छेरदहर्ते जिन्दू अपरोदा हरणे हत्ता धेस्तत्रा तो छेया दित्या दे। अत्र मानं॥ ५०० जीचा ४०० ज्वा २०० ह (मिन् तो छायः त्रादा तारांतर जी बा धेरे०० वेगे ७०००० ज्ञारो खासः ४०० याइण्डराय २२ (सन् दा स्प्रया राय वा रातर जा वा धरे २० वग ७०००० त्रारा वा सः ७००अने नज के ७००० संधरि०० अर्थतारः । त्रारा न वा मेधूर संदुक्ते १०० अर्ध २५० अयं दिए।॥न्य अंत्रता रातव्या मिन्नति हो २०० अर्ध १५० इयं क्रेडि ता हिन्माट वो १४ वास २० वो २०० अतुर ३ फ स्पम् ले वो हि रिये र येय दिवा साहिते था तेनद्रीजयते।अपित्रारतुत्मद्रे रवंउ आदिशिष्यते। हत्ते द्वीने॥ यद्येक एक त्र दारजानेतुजिष्यते॥ तदास्माद्धे यद्यते। (तत्स् वेत्रदर्त्रा ये दिनि । हत्तान िक्समादिन्वास्त्रातानानु जान्यतायस्त्रं॥त्रिह्यं कोग्रितजस्त्रेः १०३९ २३ त्रिवारणहायुगा होनि ८४८ यत्र वेदार्ग्ययचनवा राष्ट्रिम्ब १०५३६ खरबान्त्राद्धारमे ६०००० बाराष्ट्रान खवारोक्त ५२०५५ हि हिनदे झुमागरे, १८५॥ र्भेट्रे अगदराबेदैन्द्र ४९०३१ हराव्यासेसमाइते भवरवा राजाती १२००० मे ज की ल , यंतेऋमत्रो। जुजाः ॥ हत्त्रांतस्त्र स्त्रस्वरिणेन वास्त्रात्ते ए चब्रु छ चब्रु छत्त्र व्यासे हत्तत्तेत्र । चिक्रेजे । त्रे ठोक्र जिनजन्न्र अयत्व हो चन्द्र बान्द्र न्य्र यन्त्र चे रहत के हो बाग्र नजन्द्र में निर्हा का ग्रिन त्रस्तरे । । त्रहा में हा झा लिम इसा गिनवज्ञाता निज्यो थित्रा ति खुता नि आपा जि द्वी वा दे गुरा तेर्वरवायात्राईमंत्रके्विंगतिमंट्स्नाथिद्वतं हात्रकेट्तकेन्यप्राप्ततिनुजम्पत्रं जापवाते ।।त्रिमाणाहायुगाहात्रिः चतुरदातिमहस्राणि अष्टेणेवातात्रिपंचाताद्वधिज्ञानि एत्रि क्ष वादेवमिहतेवं बातिसर्माधिद्र सहजके एत्तरे म्यूप्रथेचतुरसम्प्रचतुर्जु स्यूजु जापवंति॥वेदाग्त्रियंच रवाष्ट्रीष्ठ्र महामहम्मा गिपंच्या ताध्यत क्रियाध्यता (भि क्रुवाहे वाहि वाहि हते बिदातिम् इस्राधिक्व जक्तरे हत्तप्रधेसमपंचा स्त्रस्य जाजवेति । स्व १८ मान धरिमर्स्रेयसिगुगोतेविंगतिमर्स्ताधिकतत्तजरुष्टनानः ममयर् जजस्पनुजाप वतिगवालेषुनगव्यारेः पंचपंचाराद्धिकदिपंचाद्वातसड्सेर्छ रिगते विद्वातिसड्सा धिव्रतस्ज से हमातः मप्रमासनुजाम्यनुजानवेतिः। दाविवात्यः धिव्रनवत्रातपंच केति भार में सिंगु गितेविंदात्पर्धेन्न सत्तु रहे हत्तमध्ये हत्तातः ममाष्टा सुम्पजु जात्र बत्यात् ।त्रात्मर्से वसिगु गितेविंदात्पर्धिन्न सत्तु रहे हत्तमध्ये हत्तातः ममाष्टा सुम्पजु जात्र बत्यात् अगम्वेदेः तज्रनिवादअधिछएछचत्वारित्रात्स इस्त्रेवासिद्ने विवातिस्डमाधिकय हात्रको इनोतर्न् वास्त्र्जुजात्रवति । उदा इरणे । महस्र दिन ये वास्य हत्वे स्प्रमध्य तः॥मप्रत्यसा/देब्रानांमेनुजान्वदृष्टयद्र्ण ॥यद्वत्तंवनुरेस्तेत्रमरस्रहित यव्यासंग्मइस्रदिनयो।व्यासी विस्तारीयस्पत्र सड्स्त्र दितयव्यासे।तस्प वृत्तस्पम ध्यतः समत्रमहाद्वानां द्वेत्राणां नयास्रोतानां स्पद्धः स्युक् जान्यदक्षयः ॥॥</p>
+<p>ज को सहस्रहयना पवत्य गुरा हो ने जिने पवनिति १०३८२३।नाउपना</p>
+<p>138589</p>
+<p>रदेनम्मजुजमाने चतुरस्रस्पयथा ८४७५५२ 2000</p>
+<p>हिश्रजाज्य</p>
+<p>1934 فكردهه</p>
+<p>रे। ग्रवहपवन्तिताट करपंध</p>
+<p>2000</p>
+<p>लध्चनुतु</p>
+<p>0000 র্মনুরসান॥</p>
+<p>उपंचास्त्रस्पयणाः ११</p>
+<p>150,904</p>
+<p>সারস্কাসা ग्रबदपवस्पय</p>
+<p>2 एग्हारोद्वान्यामप व</p>
+<p>20000 ध्वेपंचास्त्रेनुजगानंगु १९३५) खउम्त्रेम्पयथा॥</p>
+<p>সাব্র</p>
+<p>সাত্ররা</p>
+<p>000</p>
+<p>रारोबद्याध्वापवनिनोएक</p>
+<p>10000 77 प्राय्वदपवत्त्रयुग</p>
+<p>कत्तहाय उस्रेनुजमान्१००० महास्त्रस्पय थाग्यरूपम् १ जाज</p>
+<p>'जाजब्रामागुवदप वर्त्तगुणसारीपचत्रिरपवर्त्तितोजा</p>
+<p>२००० निष्र्रु भूभूमलेखसंसिम् जमान/ट्र)अष्टगत्मस्ययथा</p>
+<p>જ્પર</p>
+<p>नाज्यत्रा जन्ममाग्वदपवृत्त्येगुण गर्दधे</p>
+<p>4000</p>
+<p>जाता, २२ ९ १</p>
+<p>नमेंगध्रम्रामनजमा हार्गफा</p>
+<p>१०३१। त्राजप्राजकोप्राय्वदपवत्ये हे १०३९) इतेन्रक्तेत ने१९५)नयाम्नम्पय</p>
+<p>धंतवास्रेव</p>
+<p>जना</p>
+<p>१८ असेत्रारणप्रज्ञ</p>
+<p>(c) 71722111111</p>
+<p>तुरस्त्रे</p>
+<p>දිංු</p>
+<p>ల్టా</p>
+<p>දිට</p>
+<p>දිට දිට දිටි עינונונאן</p>
+<p>य चा स्र</p>
+<p>समाम गेंग्र हणस्रे हेत्रे। नवास्त्रमिदं</p>
+<p>एवमिष्ट यासि जन्य सिन्द विस्तार ए</p>
+<p>ల్చం</p>
+<p>साम् वावेभी अन्या अपुजीवा स्थीत्।</p>
+<p>निष्यंद्यते वासुगातवात्पताव ह्या सिंघातेन्त्</p>
+<p>यतोंजीवासाधनेन यायेव्याप्रे अप्यस्तूव</p>
+<p>जावासीधनेतानंतपुप्रक्रिययाभ्वापोननिद्यपरिधिः प्र</p>
+<p>यमाह्यः स्पात्येबाइनः परिश्विवगी खीता टी हो त्रतुषेत्रा गःगश्राय्तितिन (वयुत्तेन त्र जेह्नतु घ्रंव्यामाहतेप्रथम् माधूमिद्याज्यवास्यात् " वायोव निघूम त् शिः नायेन् ऊनोर् निम्त्रा पोनः न्यायान्त्रद्धत्रिय्नद्धम्बस् बासोप्रि शिम्द्र चायान्यरि शिः प्रथमा हुयःस्पात्॥प्रथमसंतास्पात्॥वरिधिवर्गचतुर्धन्नाः वरिधेवर्त्तः तस्पचतुर्धनागः पंचार्गः प अ गुलितः । रवतुनिष्ठयरिं॥ तेनतयान्त्रतेनय रिधिवर्गचतुष्टंत्रागेन आद्योगितेन आ द्येनज धमाद्वयेन्अतिनप्रथमेप्रथमाह्वये॥बतुर्लिहनेचतुर्झ्वास्ट्तंबिक्षेत्रग्रत्वेत्वन्जे न्॥ आ सत्य क्वा प्रत्य प्रज्य वति आ वा स्पात "उदाहरणे अ हणद जा रोन वृत्ते समान मे द्वा दिन द्वान्य व्यत्रवाये "ह्य स्ट्य तत्रवदास्त्रत्रवि स्वाद्वि स्वाद स्वयत्र "हत्त्र स्वयत्र" हत्त्व स्वयत्र "हत्त्वद्वेतन्द्वयत्रवाये "ह्य स्ट्य स्ट्य तत्रवदास्त्रत्रां वा स्वाद्वे प्रिति व्या सदसं वयत्र "हत्तेयत्र द्वे भ्राःर छार्त्तात्रीनन्त्र छाट्ताजोगेनसपानंतुरमेद्यापैयत्रजबतिदिति सिधेनाहगदतात्रोन एकाद्विद्यताए क्वदिनबाते ध्यक्र हाधद्र्य लितिन। प्रथमने क्रेनहतंव्यासताद्वाज्योततस्त्रि जि र्भाष्ट्रिंग तनवायिष्ट्र स्वर् जाबोद्रत्यं चांवद्ग आचह्वा यत्र स्त्रे व्यामद्र विष्ठ्रं नार्धरित्यादिंग तनवायिष्ट्र स्वर् जाबोद्र त्यांवद्ग आचह्वा यत्र स्त्रे व्यामद्र विष्ठ्र नार्ध रवाद्वेमितंवित्रात्यध्यस्त्रातममारेगेशतत्रहिगुरगेव्यासमानेमप्रित्पर्थे वासः २४० अत्रप भगाभाभाभाषि वरिश्रे द ष्टाद्वां दो रू एक्रेन गुणिनेत देव क्लानेनपरि धिक्र नीछने</p>
+<p>11291 जातः ३१२११-अरयंचायेन्त्रनिद्रः १८२ । छतिजातं १२९८० ४॥ अरये प्रधमाङ्ग्यः ॥योराधिः७५२१ व्योधिइत्य१९१ च सुर्धति ११ ग्वाहतः १९९० ५०५आ होनळनति १९०९४प पातिते जाते। ५००९४१ घमः १२९९७ च उधीवास घश्वाव्यास एवच उ जि उ छि ता रू व जाते (५६० ञ्चनेनहतं ५६। जातं।२७०७८४०न्छा घोनितेन दवकिननागः १२७७० दूधनक्ते शेषं विन</p>
+<p>ज्यामानाम्यम्धन्रवः।दितीय्धनः।४२घान्गां हित्वर्णते द्धपरिधिःअप जखंभ्भृद् ४।धतुषाजनः ५३०।धतुषा, एतेजाता ५५२० न्ययप्रयमाहयः परिधिवर्गचतु धांची पचझे ११ ५४४।इम्राघीनितः ११०५४५५ तितेनाते ५१४३ ६५ घ्रयमः ५६२०० वा सेचतुनिहते १ ९७ खनेतं</p>
+<p>१९२ जाते ५४०२८८०० हर्वेणा हो नितेननागः ५४०२८८०० नकेलयं दितीयधनुमोता हतेष्टि</p>
+<p>चोषत्याग्रेचटर्त्तीयधनः टर्विनियः दिराजे प्याणितेजातं १९९परिधि १४४६न षाजनः ५२०धनुषाहतेजातं ७९१० न्छयं प्रयम्यू शिधिवर्गच उद्यां ही पंच घे १०९४५ न्छा होने ७१०९४५ पातितेजाते २३१५७ भ्याघ १९१२ प्चउ मिव्यास घ्र इतिजाते १५९२ प्वण्ययो नितेन क्रे १५९२०प रोघविनाल बीत तियधनुष्रोज्यामाने १२० एवं सर्वे षांद्री घा एगे धनुषी ज्याः साध्यः चतुर्पधनुषन्त्रारन्य्न्यादर्तन्ं १९५४९८४१२९१२९१२४१२४०१६११इदंस्कूलजीवाघ्रमाणीत्र्य्युस् षार्धयरिधरष्टाद्दावीनपरिधिधन्दंधिचापनृत्रीनाःसाध्यते।तथापिताएवनवति।परिधि &lt;নান্য বাঙ্গা रष्टद्वांच्रोनधिव्लारिवातायरिधिरयवर्तितःधतुम्बइति छतिजातय रिधिः १९६ए छः १४६ए २ षाञनेकते।१०निमेतदेवश्वच्चयं घराज्यः परिः१४वर्ग३२४ चतु यं बिट्ने पं चुमे४० ५ प्रयमनिते ४०५५पातितेजात ३०८। घर्णमाः१७ चतु येवािस् घः ६५ ग्रुणितेजात १९३२० द्विणिण्यानितेननके ५३२० द्रोषत्यागेजब्धजामाने ४२एवम यवर्त्तद्रोषाणाम क्री नकेनीवाहिपंचछ गितपरिधेसतुवगी गुजुछो नितोत्यरिधिवर्गचढ धनागा व मेपरे हत्र दलात्यतिवेधनुस्पात्। तुन्चवधार्णे। परिधेः परिणाहस्पव्गः जावां हिपंच छु ितिः॥जी वायान्ध्र हिम्ब्ल् यंत्रिजे जावाहिः ॥ जोवांहि एगं पच् निश्व उ ित्ते जीवांहि पंच यु ितावासा धियात्युनमोर्विकयाविन्नकः)) वासम्बन्ध सिघातश्वव्हिर्गुणनेवासास्यिघातस्त्रन्यु तामहितामी विकाव्या सा शिघात युत मोर्विका जीवात याव्या सा खिघात मी विकया बिना भ जिताभेष शिथिवर्ग् वतुर्थनागात् परिएग् द्वर्ग वडणी शात्। हर्वयुत्रालधुं फुल्तेन अँक गर्टना निताइहितात्चारिपदेषारिचासत्तवर्गम्लेवतेदजात्परिध्येवतिपतितेरोषधनुःस्प</p>
+<p>ألييه स्मात्॥धनुषमाणंनवतिञ्दाहरणं।विहितार्ह्वेछएगम्ततोवदतेषामधुनाधनुभित्रीः॥यादितीमि धनुगेणकियागणितेधनुषीष्ठणजीवाधुनुगीणातत्रक्रियाकरणातम्प लितंधनुर्गणक्रियाग्रागतातस्मिन्धनुर्गणक्रियागणिते।तिनेसुएंच्यतिकादापम्सिविद्यते।ततीयगुण्याजीवा इदेविदिताः यरिज्ञाताः तेषा गुएग नांधनु मितीः ।। न्यास्य ॥ २४० न्य बिघातः क्षेत्र हने रूमी विका ४२ , व्यते १००२ च्ययं जाजकः ज्ञियय रिधेः ७५६ युनुः प्रेमाएगतिमा प्रतंवद्व हिंग्याम ४२ १२०१५४ २०८१२२२१२४०धनुरानयनंभवगीयर्द्धाओवायाः ४२ छादिएगच उधंशिन ध्रे गुलिने १२३८१९२३ तथायंचनिर्छलितः १९३००३२३ च्यरंतान्यः । हवीक्तेनजाजकनइतः लब्धं २९७७ छं देर्घरू २४ स्व त्यांतरतात्त्यान्यायरिधिवगीग्यरापार इस्मच उर्धावाग्रहरात्रा जबीन जनावीषं भराष्ट्रस्मा दाहोयदं ३३५वेषित्यान्यं। दृत्तिद् जात् ३९९ मातितं। वीषं लब्धं धनुः। ४२ एर्वकर्मरणमाधितानिजाता निज्यार क्रमिएाधनुषिध्र्थायद्गर्दा १९८८ । १९१२ २१ २१ २१ २३ २१३९ । उप्रयामारावा प्रवतिता परिधिः १० तस्मादानय नंश्वास्२४०१न्द्रसिधातेन ७२० यतमीर्विकया १० ९९ जान केनपरिधिः १८ तस्माव ग्रे३२४१ जावांद्रिणा र्घायवर्त्रितेन शु गुणितः -----</p>
+<p>छेदनक्त ३४०२। तथा पंच छतितः १९०१० च्यवं घा गानीत नाज ोताराया केनह तोजब्धं अपक्तिं जानंश्री मंश्यनः रिधेः। १८वर्गस्य। चुनुष्री जागुः। दर्श लूब्धेन जुनः ९४। तस्मा वा मंपदंण्टति्रादलात् स्थतितं जातं र दोषं रधनुः । एवं कम्रिगाजातनि स्वरिणिधन्द्रषि १२१३। ४१ था भा अग्र शातानिमाक् रतेन पावर्तिता केनयरिधेर ष्टाद रात्रीन ४२७ छ लितानिजातो निरध्य १३२६ १९ए।२१०।२५२१२९४।३३९।३९९१वस्वत्रधनं विसाध्यानि।त्यत्रश्रीजास्त राचार्यिएा वीढिमलेन १२ तंद्वितनवित्वाद फल्ं प्र यक्नी दीरितं। नहस्त संख्यास्यात्य इतिद्वित्व व दारान्ड्य यरवात्व वहारे कर्रग्रस्त्र्ं।सार्द्र)ग्रायिता विसारं बङ्ख खाने खुत्छति नज्या स्वा क मित्या सम्मि तिरे वेदेधें च वेधेच गुरंग क्षेत्रफ ज वेष्ठु एरंगते घटि घतित्यादि जिथियो क कर रोग फूजे विद्या यविधंगण्मत्युन्हें समेस्पात्नवति। जेदाहरणं !! चुन्द्रक्रतयादेर्धद्वोत्रेग्रं करेन् तं।विष्ठर्त्वानेष्ठघट्पंचमप्तहस्ताविस्तृतिः।यस्यरंगृतस्यवैधोपिहिचउस्त्रिमितःम्रविःत्वरंगते कियत्र स्पुधन् ह स्तान्य चन्त्र मेयस्य खातस्यदे ध्रे ऱ्याया मः एउ जवन्न तयाबाङ् को टिल्पेना १ · 'त्रोत्रार्ककरेमित्। द्वाएकादवाहादवाहसायमाएं विस्तृतिविस्तारः विच्छरूजनेषु घट्पंचस हार हस्ताः सुः। स्यात्। वेधोपिवतुस्तिमितः। विख्खानेखविचुद्धसिष्ठमाणः। हेम् खेतवर्गते किंयंती। धनदस्तास्युगमेमममञ्चद्त्वकण्यान्यासः।सममितिकर्णाः देधस्विनानिरः १११०योगः अस्वानकमितिअन्त्रन्यात्तके। अल्ब्धंदैध्र्यसमितित्वाः १२ विस्तार स्वानानि ७१२थ। योगे १८ स्वान्कअन्त्रनेनज्ञको भुन्दि विस्तारमानंतं ६वेधस्वानानि १४७</p>
+<p>14 2 एस्वानकश्चनेनज्के डु जब्दविधमानंश्एकवर्गतमानंद्रान्द्रान् जुजकोटिघात ६ जात् ५११व्धेच्छन्नहत् ध्रात्रार्ण्ट एतेघ् नहस्ताः (कर आण्मत्वं)म खनतजनयुतिनदेत्रफजेकाहत्वद्भिद्देत्रफलंसमम्मेवंवेधयणंतत्रधन फलंस्य है।समरवातफलंच्यं शास्त्र विर्वात् फलंन्वति॥ सेत्र फले एववंच्य मनापकरिए समं मुंखेनवति॥कथामुखज्ञतम्जतम्तिन्द्त्वफूलेकांभुखजंचतजन्वतम् तिन्वहोत्रफ लंच सरवजतल जत छतिल् देत्र फला दिति शमेका सरवजत ल जत छति ज देत्र मणे की थर फिहततथान्त् त् सेत्रफलं वे ध छ एं स् त् स्फुटंधनह सात्मकं फ लेलव ति। समरवात फ लेत्रां A वागसमस्वातचेत्रस्पतृतीयोजागः सूचिखातेवृत्तवढरसानदेवकरनाकारं स्वातसूची खात तत्र स्वी रवते फलंजवति " उदाहर राग " मुरवेद बा घादवाह स्त छल्प विस्तार दे धाँउ तले तद धे र्सी सा.टी झा यस्पाः मुखेससकरस्पविधारतातस्पसं रबांवदत्ववाष्वी॥यस्पाः वाष्माः संविक्तार् देर्घुढन्जेत देधे।वैसिगरश्चरेर्धीचविसारदेर्धे।दवाघादवाहमातुर्पे।दवाचद्वादवाचदवाघादवात्वे वृतेह साश्चदराधादत्रीवाहसाःतैसुल्येसमार्नदत्राहादवाह सहत्ये॥तुष्ठनस्तते।ध्रसनप्रदेवीतद् र्दरबा घादवार्धियंच्यूष्ट्र मंत्रविधः महाकरः। स्हाकर घुमाणः। हम वितत्रवा प्यारगतस्य घुमाण संख्यांवदाव्हि ि भेदे छ मुख्न: १९ जुजको टिघाते। इते १२० तलजः ४ जुजको टिघाते हते जातं श्रेत्विति हो भित्राय एंगयो गेरेंटे देवापे बानायो गे थयाने २७० मर्वे पांयु तो ४२० वृद्धि नके 439 लब्धं 90 वे धः 9 चने नहते 18 ७० एते घनदसाः ) उदहर्एां १। रवाते घा ति ग्मेकर्डेल्पच उर्नुजेवकिंस्पात् फलंनवमितःकिल्यववेधः इत्रेतथेवद्राविस्त्रिंपंचवेधस्त्वीफलव्दतयोश्च प्रथक्ष्प्यक्रमेगयवरवतिगत्नीतिग्नकरउल्पच उर्जुजतिग्मकरडल्पाः स्रयसमीनाश्चतारोत्तुजायस्याततिग्नकरउल्पच दुर्जुजंगात स्मिन्त करडल्पचढर्जीकादबादस्यंप्रमाणोचढरस्रे।किलसंजावनायांवैधोगांजीर्यन्वमितः॥ ॥९०॥ नवहस्तप्रमाणः) तत्रदेत्रे किं रवातफलं स्पात्ः) नेथेवः।वत्तेवत्वर्लस्वति।द्वाविस्तृतिः।विस्तृ तिविस्तारीद्दार्द्राहसाप्रमार्णीयत्रातवदत्रेर्गतेकिंफांस्पात्रातयीश्चतुन्तितत्रात योः धय्क् ष्टं च्रक्स चीफलंमेममवदकययान्यासः । जिने चुनकेटिघाते १९४४ इदं देत्रफलंवधे श्व्यनेन् इते अन्तातं १२९६॥ इदंघूनहस्नातम के खातफलं (सूमरबाता फल चांदाद्रत्यस्पत्ततीयांदाः ४३२ ददस्त्वीफलें। चत्रस्यन्यासः छिन्यासस्यवर्गेत्रन्वान्नि घ्रत्यादिन्यासः।१०वगैरिकजनवामिनिघ्रे १९३१ जातं ३९२९०० पंचसहम्नक १९२३००बातायवत्रकृतेवेधयुणे ५ २१ पंचीनां पंचमी बार्यचात्रातः पंचमां त्री २०२तिरुते उद्भु नकेलच्यं फलंमत्संग्रिश्यं सत्वीफलार्थंसवशिने छेदेविनिगु (तिनातं १९३१) नकेव्यंसचाफलं १३० च्य्र यस्त्रज फलानयनं खासः १०वगे १०० म चाहते ११ जातं १०० व्यक्तहते १००१ विभग्रेणे के ए॰ जातं १९५०० ऋषीयवत्री ७९४७२दंख्याफलंग ॥ शतिश्रीजीनावनीवत्तीरवातव्याहारः ममासंगण्ण ऋषेचयनव्यवहारः ॥ ात्विताकर एक्त्त्रं 1.७ छूर्य एछ एितं दिते। किलन्देत्र मंजवफुलं घनं जवेत् ॥ १ ष्टकाधनहते घने चिते रिष्टिका पा रिमिति प्रवलप्य ते ॥ २ ष्ट केछ्रियइडछ्तिश्चितेःसुस्तराश्चरषरांतितेरविणद्वेत्रमंजवफलंगरेत्रजफलंबितेश्च - सी सा.रीत्रा यन्म्यञ छूर्ये एाउन्त्रतिन्यु (एतंस्तद्यनंयूनात्मुकंजूवेन्)।जायेत् ।चितेचयनस्य घनेघनार् त्मकेफले।इष्टकाधनहते।इष्टकाविस्तारपिउदेधांगुलीका नक्ते॥ ।इग्रिकापरित्रिति॥इ धकासंख्यालन्ग्ते घाष्यते। दघदं चितेम्बपाषा एग्चयनस्याप्येवमेव॥ ॥ जूदाहर एगं॥ ॥ इष्ट दरांग्उलेदे ध्रेविस्तारोहादरांग्उलंग्र अधितिस्त्रंगुलायास्यार् ष्ट्रकास्ताश्चित्रोकिल्।यावि स्तिः पंचकरा ष्टदस्ते दे धंचयस्यं विकरो दितिम्धा तस्पं चितो किफूल मि हि कानां संख्याव ब्रिकतिसराःसुः।यासाइष्टकानांदेर्धन्त्रायामः।न्त्र ष्टादशां उल्ं। पादीनहस्तप्रमाणेः॥ वि स्तां रो विस्तृति घाद्यां छलाः हस्तार्भ्व माएः यास्यां उ छितिस्त्रे छना पि जेहस्ताष्टमावा भेमा एः विस्ता किल्मं नायेत। एवं रूपाइ एका श्वितोच्यने नवंति।यस्याचितोदैर्धान्य एहरलं।न्य हो करागयाविस् वितिविस्तारः पंचकरागपंचहस्तवमारागा उद्घितिं अउदयंकराः करत्रयवमा एगःगतस्पांचितो्किंफ्ज्जवति। इष्ठकानां कास्र खां। काय्रिमितिः। स्तर्मर खांब्र् दिः। स्तरमान्</p>
+<p>11991 कययः।हलादोः क्रोने इष्टकायाःन्यासः (३) जनको दिघातेक तेनातं (३) उछितिः हे जनयाहते ३ २ जात ३ रदमिष्टकाद्याधनात्मकम रिट्रिनेगचितन्यासम् र जजकोटियातेयतिजातं ४० ॼख़ॖॖॖऄख़ॹॎ॔ग़॔ऀॡॎॏज़क़॑१२०न्यॖय़॑ॡॎॊक़॔ॾॎक़ॾॎक़ॾॸऀॸख़॓ड़ऻॹख़ॻऀऀऀक़ॱॸक़ऀऀऀ॑ न्। रेशे ९६ गुएाकजान्कन्पात्। त्रया एगंतती यांची न्र विचात्य धिकचातस्पतनी यांची हु । १४ गु लिनेजोत् २५९० इयं मिष्टका मुरवा प्रते स्वरसंख्यानयने चितेस सदयः ३ र ष्टकी छुयः 2 स्त्रे नननागः। धेदांत्राविपर्यासेकते १९हतेजातं १४एकेन महंतदेव १९देसर्वमा एतं। पाषाण चयेऽऽऽध्येवमेव।इतिचितिव्यवहारः। ॥न्त्रयक्तकचव्यवहारेकरणस्त्रं।पिंडयोगदलम्याम्र्लयोःदेधसियुणितम्युणात्म्काद्राक्तदारणम्येःममाहतंष्ट्रस्वरेषुविहृतंक रात्मकम्।म्रलंचच्चमंचम्लायेतयीर्म्रलाययोः।धिंउयोगद्लं।धिंउयोयेणिः धिंउयोगःतस्पद लेच्य ई खेड योगदलें भिर्लाययोः पिंड योगदलं विंड योगाई दे धें छ लित दे धेरित सत च्ये गुर र्लात्मके नवति ॥ किविशिष्ट मंगुलात्म के दासदार एग ये समाह ते (दारोद्रिए ए) छे दननस्प पण नादासदारएएपंथानसेद्रिदारएएपथेः ममाहतं ग्रेणितं। षट्खेरेषुविहतं । षट्चस्वास्वराश्च इषवश्वधर् स्वेरेषवस्ते विहर्त षट्सरे घुविहूतं घट्मसपेचनि विंहूतेनलं कुरातेम कन वति॥ , उदाहरणं। म्लेनवां गुलमितोरसन्हमिते। येपिं उः वातां गुलमितः किलयस्पदे धीं। तदा सदारण • जीरता रीखा प्रेष्टेचन सिक्साफ सातन् केवदस् रेवेग शितंडुतं मे।युस्पदारोः का छस्य पिंउः स्छे।लिम लेम ज् स्डानेन रवा उल मितः। वि्दाल्प उल प्रमा शाः च्युयः यनागेर मन्त्र मितः। रसा - श्वरसज्ववीताच्यांमितोर्सन्तमितः बोउचां छल् इमाणः। द द्यं बातां गुजमतां हेम खिचतु भूतिहार णिपये भुश्काष्टवेदमार्रभिक्त लाक किंग (गतिसात् ।मेम्मेरुंतं ज्ञी मंवद कध्यान्यासः १२० किं स् विंड म् तं २० च्य्र य रेगे ३९१द सं १० दे घर् एाज तेन छ (गितं ) २००० मार्ग४ इतं ३२०० षट् भ्ये स्विट् मुतं २० च्य्र य रे रवं छम् ज्यं कर्मकार जनसं अतिपूत्रातनर छ लक् दिन् लव कोना तु छन् र्य दि ति र्यु य थि छे. ते। मार्ट्य भ्याहारः। यिंउ विस्तृतिहते। यिंउ श्च विस्तृतिश्वयिंउ विस्तृति। तथाहतिह नन् पिंउविस्तति हतिस्तस्पाः पिंउ विस्तता इतेः। उक्तव सर्ववन्त्रा तदा तत्र फलं जवति र कर्म्रकारजनसं घति प्रसार खल निश्वया र्थम् छल्क दिनलव बीना माह्यका दिन्य वचोना इएका चिति दय खिति खानक्रा कचव्यव हूता ॥ इष्टका चितिश्व हय खि</p>
+<p>ເກໂຊມ य्वद्वतोम् त्यंज्ञवतीति। उदाहरएंग यहिस्ततिईत नितांगु जानि पिंउ तथा बीउ दा दा यत्र काहे छिदेति्र्ययूवसुत्रच्चित्पार्क्तनत्र करात्मकं मे। युद्दिस्तृ तिर्य्स्ययस्य काष्टस्प विस्तृ ति्वि सरः।दंतभितांगुजांनि चात्रिदादंगुज प्रमाणागयत्रकाष्टेषिउः स्होत्यं बोउत्रा बोउत्रांगुजानिगन् र्यगन्व्युछेदेखतिरश्चनिखनवछछेदमार्गे छ।्तन्फलं। तेषाछ दानांफलं गतत्र करात्म कहर्स सकेकिस्पात्। मेमम प्रचक्त अथरान्या स्थाः क्रिक्ता १६ विस्तृतिः ३२ द्याने ५१ मार्थे हते स्र जातं ४ ५० धट्स रेख ४ ५७ ट मके लखेका रात्मकं फले टहसात्मकं घपाटितं । इ तिलालावतीवन्नोकाकचयवहारः । राशियवहारकर रास्त्रचे म्बज्य उ धुद्रामां दो एउ घ पेकादत्राः परिधिनवमनागः श्रकथान्ये खुवेधः। जवतिपाई धिष छेवर्गितं वेधनि प्रेयन ग(गतकराःसुमार्गधसाश्वरनार्यः। चानु एउ छ त्रूलधानेसु छ। तुवरी बछ्य प्रति छद्रत्रामात्राः थरि धिदत्रामी जागीवेधः स्पात्। च्छा एछ तिलस र्थपादि छ तः त्तमधान्ये छएका द गांत्राःयरिधे रेकाद शाजा गोवेधः स्पात्। शूकधान्ये छ्यरिध धिषष्टेपरिणाह्रवष्टमां रोवगितेवगी रुतेवेधनि प्रेराइपदययु(लतेघनगलिन कराःधन रगराग राजा दस्ताःसुनेवतित्तामाग्धरवार्यायत्रईत्पयात्रावश्चित्याएकसित्हस्तेएकामाग्धरमाग्ध देराधमाणाञ्चनार्वारात्तेया। उदहरलाः समञ्चविकिलराशिर्यस्ठितः स्ठेलधान्यः परिधिप्रिमि तिनेहिस्त्रष्टियदिया॥ घवदगएं। कर वार्यः किंमितामंतित्सित्। च्ययष्ट युद्ध ए धान्येः भू कथान्येश्वत्रा प्रयोगद्विधान्यस हहः समजुविसमानन् मोस्ट्रितः स्टूलधान्यः स्टूलधान्यः यम्पसस्तूल्धान्यः॥ नाइ इतिम्याम् त्र हो। यदायायत्संबधिनी परिधिप हिमितिहर्ल्व हिः ह स्तानाष हिर्माष हिः ।। येदाय त्र परिधिमितेः प्रिशिध मार्गास्य नवति । देगरा कृत सिन् रारे रोो किमिताः कियंत्यः स्वार्याः मंति। ऋषानं तर्ये ऋषा धान्येः श्वरसाधान्येः श्वरकधाने श्व घृष्टिका दिधानेरे सिनविष्टरिधेः वमारो किंस्पातः द्रीघ्रिंडुत्वदस्फुटंक् थयः गन्पासः ) परिधि २७ रचांचो ५न्अयं वेधः परिधिषष्टेनागे १०व - ते १०० वेधगुर्शीते जातं ५०० एतावत्यीमाग धाः खार्थाः च्यण एउधान्य राजिः । १९ परिधि १० एकाद झीना गी देधः ९० परि फर्जा रो १०व गे १०० वेधरा ए१ १९२ जलेतिधाना गधाः खार्धयल्थि भू ज्ययमर केधाना राजिः परिक्षि।१० नवमृन्नाग्रे हिु उन्ने विनिर पवर्तिती ३ च्यां वेधः परिक् नं ८०९९भ तब्धमागधरवाजः ५५५कर एक् त्रं दिवेट्सत्रित्तांगेकनियात् तुपरिधेः फर्तातित्यतरबद्यिकी एम्बराबी स्वर्णे स्त्रित्रांगेकाः तेतिप्रादिवेर्स जिनागेकनियू स्त्रसमात् द्वि द्मविनागैकनिघात्।जित्यतन्द्रिकोएनछरात्रीगञ्चतर्ष्यवाद्यंच झ्तरवाद्दीकोएछि सिती यो मोरा ज्ञिम जिन्मत न दि का एग स्ड रा शिःतस्प जित्यंतू न दि की एग स्ड रो जो आफ जे धान्यराबिध्रमाणं।स्वगुरानाजितं।निजगुराकरेन्त्रकं।कोर्थः।नित्राश्रितस्यात्रात्रीःवरि धिन्यागुएायिलाहान्यामेवजकांसत्फलंस्वतिन्द्रंतको एाम्ब्र्यराद्रोः परिधिश्चादनि दूतस्पचड्रेनिर्वनकःसन्फलनवतिः।बाह्यकोणारूस्पराद्रोः परिधिमविनागेकर्रपणहरू तीनिज्युणीनानेनेबज्ञः फलजुन्ततीतिन्द्रयः न्द्रयसग्रणजक्तपरिधीनांवास्ना यदा क्रि (त्रिताश्रितन्त्रदापरिधेर् ईत्ववति॥ वान्गंद्रतेपरिधोममयपरिधेः फलंम्पातः १५२िधिषष्टेचच व्गेविधनिघ्रेऽतिसत्त्रार्थत्वात्।समस्तूपरिधेःफूलमानीयस्वगुऐगिहूत्यादृष्टपरिधेःफलंसाूर्<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">7</a></sup> हरएंगेणि रि जितिलयस्प रावोस्रिंतातकराः किलः खंतः को एकिनस्पापिति छि तुल्पकराम खेगाव दिकोणास्वतस्यापिपंचघनवसंमितः।तेषामानुस्त्मेसिपंघन्दस्यान् प्रथक् प्रयक्रानितिलयस्य रावीःपरिधिस्त्रिवालरः।विवाधसम्घमाराः।ऋतःकोएम्खरारोःपरिधिति सितुत्पकरः।पंचदवा हस्तूत्रमारगः।बाह्यकोणस्कृतस्यराबीः परिक्षिणंच घ्रनवसंमितः। पंच छितिनवतुत्यः। पंचच लारिवाच स्न प्रमोगुः देम्रे तेयां रा जिनां दिनंवा ही एयक एयक मेममघनहस्नानव प्रचल्ल कथयःगन्यासः॥ पुरिध परि प्रथ यथाकमं विच्तुः सत्र्यवाह ते विवा धार्गाहता जातं । स्ण्येच्दवाच्तु जिहितेजा त्रा त्र त्र येच्चतारिवासूत्र्यवाति घानी रूप ड्रुव्यया एगंत्वतायां । बार्पंचच लारिवात् सहतीयां बोर्प्डति कते मानं ५ इ हते मानं ५० इति वो रियरिधयः समयाः ब ष्टिरूपाः जाताः सर्वस्त्तवक्रियाः गपरिधेः १५० षउँची १०० वेधहते ५०००स्वये गेनवान्यान के ५००० लब्धं ३०० विधितीयस्पप्रिधिः ५० घंउं हो १० वर्ग १०० वेधगु एर ५०० स्व ग्र एन च उर्त्तू मकि ६० लब्धं २० त्रतीयसायरिशिः १० घडं बोर०वर्गे १० वेथउ एो २० स्व उ एोन जक्ति हि दांबा विषयमि। क्रते गर्भा २१ ९१० ३ च गर्णच व थांवे रघटवातानांच व थांवी १५० इतिक तेजाते भू० ३ ४५० इतिरा विव वहारः छायाव्यव हारे कर एग्स् त्रंग वांकु प्रहीय तलवां कुत् लांतर प्रः छाया जवे दिनर दीय शिर्वाचज कः। · अदिपस्पतलंधोन्नागः अदीपतलं । दांकोस्तलं वांकुतलं ! अदीपतलं च वांकुतलं । चत ये। रंतरं मधंय दीपतलबांकुतजीतरं।तेन् प्रोगुणितः ज्वदीपतलबांकुतलांतर् घः।विनर्दीय बिखिच्यु जक्तः नर्व हेन्द्रांकुर्जिधीयते।विगतोनरः दांकुर्यत्रसविनरः।दीपस्पशिर्यादीपदिरियातस्पान्ध्रीचंउच्चस्पना वेच्चाच्यं द्रीप झिर्वायाच्चीचां दीप झिर्वे युंच दिन रंच तत्दाय झिर्वे चिनरदीय झिर्वे चिन्नरदीय झिर्वे चिन्न स्य नावन्ध्रीतेननकोहनःविनरदीयविखेचानकः॥मन्छायानवेवः छाया अमारणजायेतः ॥ जदाह रणाशंकुप्रदीपांतरनःस्त्रिह्सादीयेधितिःमाईकरत्रयाचेत्रांकीस्तर्वाकांग्रजसंमितस्यत स्पत्रनासांकियतीवदाश्रावोक्छत्रदीगांतरत्तः बांकुम्बपदीगश्वर्वाकुप्रदीगो।नयोरंतरत्तः मध्यर्सः ।बांकुपदागांतरत्तः।त्रिह्माहसाव्यप्रमाएगा।व्यदिदीगोछ्तिः सार्धकरूवया। सहच्यद्र नवन्तियत् करतयंगमाईकरत्रयंगमाईकरत्रयंषुमाणयस्याः सामाईकर्त्रयात्रांकाः” च्चकां छलसंमितस्य घाद्वर्गे छलझमाएास्य नदा तस्य दांकीः वेनां खाया कियति स्था किंझमाएगन वतिगच्छामुद्रीघ्रंवदके प्रयोग्गामः रेप्रुंग्भ्र शंक भ्दायतल्वांकुतलां नरंहस्तर् दांकोह सीता राषा तेजा्तं २६दी प बिरेवो चं सव लिनि ५ू शंकुहस्लाई शुछेद साहरपात् पातिते जातं शुज्र के जातं।हर्ञ्जनेनन्त्रे ३५ जुब्धानिधोयां एजानिभन्छ एव। एजात्मकेरु ताछा याँसाधा चांकुद्धंछल् १२न्थेत्रं चुवीहस्त वयस्यां छुलानि २ छछितेः सार्दक्र रवयस्य नातान्यं छ लानिएध खंतरे एवांकी र्ते १२ जातं ५४ ७ छिति एध बांका भूभ जुना कतेनातं भ्यूनिन ५४ नक्रेलच्धं १२ छाया गुलानि। यदि दी पशिरवी छाय। बांकुछाययोः विश्लेष मिनायाः कीटेः इस्रवे य्चमाशीन्छे जातदाघाद इग्रेयुज मितया की या किमाप्य तरती न्या सः की दिः रज जा अलघु कोहिः १९ इद्यया घार्द्या जिन्त्री जी जी जे र दिनिः अमूर ए र र यो जी की ल खा छायां गु जातम का भखाया योगन यने करण सत्र "अद्य योः कर र्णयोरं नूरे येन योः वर्गविश्वेष नक्तार सादी धवःग्रिकलच्धेः। पदं मृंतुकर्णतिरं जांतू रे रोगन् युक्तेद् जे सः इने। र सा झा ध्वः) र साश्च च्रथ इय्स्ट्र्य्य्य्य्य्य्य्य्य्य्य्य्य्य्य्य्य्य वग्विष्ट्रोधनकाः॥वर्ग्योबिश्चेषांतरंवग्विश्चेष्यःतेनभूकावगविश्वेष्ठनकाः॥सक्तर्खः ॥ गिभः मैंकाचासील खिश्वसैकल खिस्रस्पोः मैंकलचे गावर्गविश्वेष नक्ते स्पेरसादी खुन्योयार खधिःसाम्वेकेत्यर्थः गृतस्याज् चेः यदंमलंतेन घुंगुः शित्ं कर्ण्यातरं कर्ण्यी विश्लिमाधने छा। येसागनातरेणोनयुक्ते। नेजयेतयो रतरंतातरतेन कनेरहितेयुक्ते सहितेद्से। दलाहतेदि तेखायेनवतः इत्यर्थे अद्राहरणं गनंदचं है भितंछाय्यीरंतर् के स्थिरंत्र द्रिष्युत ल्या नया - ते उनेवकियोयुक्तिमान्वेस्मोव्यक्तमब्दत्त युक्तंदिमने खिलेशबाययी ईयोर्तरं नंदचंदे मिंगंगदाश्वचं युश्वनंदर्चवाक्तेमितनंदर्च् देभितंगनंदानवचं प्रतका सुल्प एकोन् वि्राति प्रमाएगमिन्प्रयोगन्धातेनप्रकारे शक्त श्वीरंतरं विश्वतुत्प्ंत्र यादवा प्रमाण मिन्य यो तेउने छारेयोयुक्तिमान्वकिजल्पति।हिसुरुटंग्ञ्य्हमितिमन्येन्द्रसोवक्रान्ध्रित्समसंन्यवक्र। युक्तंबीज महितेवाक्तंपारीगणितं वेंद् वे क्रिंजानातीत्य धीग्यासः भाषाय यो इंतरं १९कर्णतिं ५ रं १३वगीं ३९११९९ छन्योदिश्लिष् १९२१ छनेनरसा द्रषिवी दिन्का १७९१ लब्ध ३सेके४० छन्य स्व मार्थ द्र लब्ध ३सेके४० छ नीकतंअजन योद्ति ५ भूभ इमेधाये। का यांतर्क र्णातर्यो स् जिदस्ति ५ भूभे छेद्सार रणसत्तकयातितेनानं भूनक्तेलसंखायांतरं १९१क एनियनेत्तेत्रकत्पनीर्यत्र क्र र्त्री ता रोष्ट्रा नुजःलघुख्याकोटिस्तत्र किंकएप्रिमाएगमितिमासः भुू ) तक्त्रेयीगेयदमितिस् त्रेण ज्यातिती धुरु भू छेदसाह से कते हिभाष कर मात्र के सामा कर मात्र के सामा कर मात्र के सामा के समाप्त के समयविष्ठ गिंग दितियत्ते में के त्यना रिक्ता कि प्रतिकृती सींग पर मित्या दिना लखा करा रिभूइतरानयनं क रोग २५ भू छे रयुतेरवछदीपकोच्यायां को छायाध्तेय नामकेन्रहापूतलांतर् द्री। नरयुतेयांक सदि ते रिवजनिश्वयार्थी दीपकी चॅंजायेत् अवदाहर एँ॥ वदिपदां केतर क्रसिह साखायाँ।गुलेग बोउवालिः समाजवेत् दिगिछितिः स्पालिज्य तिनदास्य घदां पत्रा कतर मुचतो मे ॥य यि घदि पत्रो कंतरन्तः इदियश्वत्रां कुश्व द्वा पत्रां कः गत योरंतरन्तः इदी पत्रा छंतरन्तः तिहस्ता।हस्तत्रय प्रयमाणः। छायाधोउ निरंगुलेः समातुल्पा।तिनागों नहस्त माण इत्यद्यीगतदा अस्पदीयस्पे छितिः कियतीस्पात् भिममंडचातां कथ्यनां गन्या सः ग्रे युर्ग गरिप्रायह कानमके कते गर्वा छ ह साद्य छायां गुजानि दु आ्यंत रहस्त अवननवां को हते रू छायां बो) बे दांत्र विषय शिवते (१११) हतेनातं ड्यांकं खती झारे हे दसार रपंड्र थुती हु) ज केल्ब्यंदीयोच्य हु दीपत्राकंतइयत्र ष्टंत वर्त्तमाणकर एम्स्त्र सोदाइर्एणानॅलॅर क्र्त्रण्)विवाकुदीयोच् यस्युरणानात्रांकुधतादीपनरांतरंस्णत्॥नाछाया।विज्कुदीयोछ्यस् गुरणग्विगतः त्रंकुर्ययस्मामवित्रेकुः। त्रंकुनाज्ध्तात्रांकुध्तानंकादीनरातरंस्पात्। दी पत्राक्तिरंतव्ति॥ जवाहरणः ध्वेकिएवदीपीछयः ३ सवणितिनातं ३ त्रंक्र खेदसांदय ३ ३ पातिते इछाया ३ गुणितजात ६ त्रंक् ३) छेदावाविषयसिकते ६ २ जरु लब्धे बाँके तरह सा ३ इष्ट वरे बास्ता बांकु घ्योतर परितानाय का ययीः परिसानाय दी पतल त्रंकुतज्योः परिसानायकर्णस्त्वं छायात्रयोरंतर्सं गुणनाछाया घमाणांतरहझ्वे,इः ज्द्रां छुघातः वृत्त्यावित्तकः इंजायते दापत्रि खोच्य मुर्वे। त्रे रात्रि नेवय् इक्तमेन ध ष्ट्रंसमसंहरिणिवविश्वं भाषाया॥ खेतरमें गुणा खितरे एविवरे संगुणा खेतर में गुणा के याः खायाययाः प्रजापर्यतयाः छाया अमा एगतरहत् । खाययाः अमारी खाया अमारी। तयीर नरंखायाधमाणांतरंतेनहत्व खायाधमाणांतरं जेका क्र क्रमिजवेद जायेतः ।। क्रदांख घातः (3)ता रोब्र) भनयाविजकः । जायया विहतः सन्दी यत्री खोचांदी पत्रि खोकायः प्रजायते। यत् एतले वीमपंगणितंउक्तंनिगदितंतत्वेराशिकेनेववाम्।उदाहरणंग्रांकी जॉर्कमितायुलस्पस् मनेदृष्टा कि जा छा या या जिस खेकर हय मिनेन्य स्तर्यदेवी छन् ग्र तस्येवा क मिताय • जायदित्रात्रांकु घरीपांत रेरीपोचांच किय घदव्य वह्तिंछाया निधावे सिचेत्य हेछम तेहेखबुचेत्रकमितां छजस्प घट्रगां छज भगा राख्यांकीः जाखायाः किल्त्वष्टे छला -अष्टार्ग्या भाषणद षा-अद्र शितस्पे वर्त्राकी कर घयमितेद स्त घ्य परिमिते देशे घदेवी छायात्रानिमुर्खेछायात्रसंख्रित्मुस्तस्पारीयितस्पय्दिन्त्रं कमितां छुलाहाद्वांछलम् माणाग्यानवति।तदादीयोचेकियत्किप्रमाणां देखिरापानरंचकियत्।तघदाञा चन्तायदिछायानिधांयहतिछायायवद्रारं चे दे सिजानासिन्यासः</p>
+<p>ীস্থন वाछन्यू छल भन्द्रे तरेह स्तवयंतस्यां छजानि जातानि धः ब्रायार दिताय</p>
+<p>खाया nati</p>
+<p>लानि- 1२न्य्र शेचला रिवार्य्य जा। नामधात्प्रथम का यो छला नित् की घमंतरं च्येगु ४० दितीय्छायाच्छे छलानि १२ एवंछायायांत रेष्ट्रि छलचत कह चापर्छा यच दा भन्छालां। इतेन घं उमेच्छ जिन्कि दु ुर उए कनानकन्यात्। चुछ र्णाचढ षांत्रि। च ष्ठातां चुठ यांत्री २ दीतीयचढरणचि उर्धा दीरे मादवानां च उर्धा दी अहतिकते जातं दू दे हते जातं भेषा भर इ मेदीपतलदांस्कृतलयारतरेलध्यन्तमानि।दापीचानयनं।नवो १०४११५१ वाकुं भूछायेए। भूवां छ्यातेघनयाविनके भूभ भूभ अपवर्धि दार्गान्द्वर्था शिश्वाकुं भूछायेए। भूवां छ्यातेघनयाविनके भूभ भूभ अपवर्धि दार्गान्द्वर्था शिश्वाकुं भूछायेए। भूव (चंद्रस्तरज्ञातार्धे 44हि</p>
+<p>ियरात्री हदित्राकी गती। जात इतिकते कि रा (तिनजात् ५९६यिव्यंममानं उलयच्च गुलोत्मकं मू शिताचतु विंजात्या</p>
+<p>- विन काल धोव्यं रत्रोघं घादत्रा, निर्मव हितं ः इदंदीय शिखोचं। एवं ऋमुना प्रकार राखाया व वहारे त्रेरा विकेकेल्पनयायतंतेयलंकुव्तित येथां भेषु धमछायाते दितीय छायायावतात्र्य धिका लावता छायाव सवे चयदि।छायां प्रात्र प्थर तुल्यान्हर्लन्यते॥तदाप्रधमछाययाट किमिति।न्यास॥४१५२१० जमाणि हे चढ तिरयवर्त्र गितेल क्यूं स्तमान १७४ हितीयस्य न्यास ४। पश् भ घन्द्र मान १९९९<sup id="fnref:p100-1"><a class="footnote-ref" href="#fn:p100-1">8</a></sup> .भारा राष्ट्रा लप्धंदीपोचमंग्रजात्मकंराष्ट्रिणभ्राष्ट्रभाषां वृत्वेष्धंतृतदेवराष्ट्रद्य्यानके रुष्ट्रत्यंदीपशिर्गेचं इ एवं पंचराशिकादिकमसितं दि्चादित्रेराशिककत्यनयेवसिद्धं ययानगव्य तानकजनकेशापहारिणाति खिलन्गजननेक् बोनेन्सकल्खवनन्त् नवन्ति रिसरि दसुरसरनगगरादिनिस्वजेदेरिरविश्वंव्या मंत्रेषेद्रमखिलंगलितजातंत्रेरा बिकेनेवव्या - संयिवेन कञ्जनिर्बञ्च किम्डरुमित्वात्रां कादु भ्य लिंचित्र गुएा नागहा रविधिनाबी जेनगएपने तत्रक्रेराविकमेवनिर्मलधियामेवाव्यम्यंविद्यां।एत्यम् कुधस्मदादिनंडधीधीष्टम्बिम्बाबूभ धेस्ने देवानसुगमान् विधाय॥ र चिंतं प्राक्नेः पुकार्णदिकां यक्तिं चिमामस्येनपाटिक्त पंचा नादाकं नेसं खायते।तन्ममुलंनिर्मन्धियांनिर्मनुबुद्धान्ंविद्दैविड्षां॥ज्यून् ततांयास्त्रानेघृष्टिज्युव् गं तबातेवसतिरितिचेत्र विद्विदि निर्मजे दुद्दि जिस्त्रेर विकम्वराशित्र यनिष्यनगणित वि्रोष "ग्रिआ स्त्र्प्तेवावगम्यू मृवबीधांकात्रावः॥एतस्त्वमैकेनैव्त्रेराज्ञिकेनउस्त्र्यदेष्टविधिनातिष्यद्यतेश्य् ॻिवंतर्हि किमर्थमे तावान् ग्रंथे छ प्रयंची वार चि) स्वीचा ये रित्या हा गएत प्रबु कु धेत्य दियदे तघ दिंदे बङाधाबङाजिः चकारे म्ये छे छप्पे चेन जेदान् संकलितंव्यव कुलि तादीन् सुगमान् सुबोधान् वि धायविरचयाप्रकार्शकादिकंगलिनेयुत्पादकं करणम्त्वादिकंरचित्वेवव्हंतकुधेगीलिने। कुत्रातिरस्मदीदी जडधाधी हुद्दि बुधा गवयमादिये घाते ! स्मदादयसोचते जडधिय श्वमद . मेधसन्त्रोहत्यपरिहारायाकविर्तुडधिषुत्रातानंसुखंनिहिष्ट्वान् । नेषांधीबुधिक्रास्यार्धिक् साम्॥तम्पु डु दिः परितानं। तयादिउन्दतया किंतु नामामंद सामेधसां घतिनो सामाम् भात्। संघप चर्यधेर्खुत्याधमानाक्ति।किनेगाद्रीटमतयोूचवतीतिनावःगूच्यन्य्धाएकेन्त्रेराबिकेसकलग एगतनिष्यतिः।स्यादित्यर्थः॥ ॥इतिश्राज्ञामदेवातम्त्रसुवर्णकाएमोघट्व विर्चितायांजीलाव साविवनोछायाव्यवहवाः समाप्तः ॥न्त्रयकुद्वे करणस्त्वं ॥जान्योहारः सेपकश्चापर्वयः केना шाँदोसंसू विकुटका येंथिन छित्रो ना ज्यहारोन तेन दो पश्चित ड ष्ट्रमु हिष्टमेव भ्य रस्य रंजाजितयोय्यीः बोष्क्रयोः स्पादप्वत्रनिंसः । स्वनायव्त्रेनिविजातितीयो तोजाजा गरा शेर्ट संज्ञकोक्तः (मिथोजजेत्रीहटनान्य हारीबाव दिनान्येनव तिहरू यं। फजान्य धोध्सन दधोतिने त्रयः होपस्ततः श्वन्यमुगतिमेनः स्वोर्धहतेत्येनयुतेतदसंत्यजेन्मुङः म्यादितितिरा शियुण रताराका अर्धविनामेन्द्रदेन्तष्टः फूल छणेवित्रोध्येस्वतन्त्राण छेषमितीछ तोसः। संन् वेमू तिन्छ्र पवते सूध टनायांस्तर्यां झाधोप्रयम्नाज्यान् जनीयांकः केनाय केनापवत्त्वद्विधा सर छेद्यिते नेवापवत्रां से प्कश्वदिपांकश्वाप्पपटतिमधी। कुद्कार्थ। कुद्क विध्येयेनां केननाज्यहारोद्धे घदेदकी छि • नौराद्य पवत्रीतीत्तवतः तेनां केनचे घदिपः सेपांकोन दे घतितत् इ ष्टंडा साध्ये । उद्दि छंउ क्रं । एवक्रि निश्वयार्थीययी जन्मिहा रयोः परस्य रंखनीन्यं जाजित यो दिन्तू का योर्यः रोषः उवरितां का सक्त योजा जानाजकयीरपवर्तनंस्यात् छेदीनवति।योनाज्यहारोस्वनापवर्त्रनिष्ठातमीयेनद्रीयांकेनविन्नाजितोविक्रो सतीतीनाम्य्हारीट्टमंद्रीनवत्।तोटटमंसीनान्यह्रीमिथापरस्प्रंगवदनजेत्वागंहरेत्।यावदि मान्यन् जनीयेक् संजवतिक्त पदीष स्यात् । फजा नि संजनाखा स्थानिया निता निड्र धी ध्काद धकात् स्काप्पालि।तद्धसिषां फ्रजांच्च ध्सात् द्वेपा देपां की तिवेद्धा स्वयाः। तत स्तरमा द्वेपादधः श्रत्यं र्वतिवेदा येतः एवमधोधोंक पंक्ते विस्तीति संता। उषांतिमेन । उपसमीपेन्द्रं तिमीयस्य उपातिमक्तेन उपातिमेनसी र्देस्वतच्यात्मनः जर्धेउधकिञते यणिते छंत्येनचंत्योकेनयुतेनमहितेसतिनतचंत्यं त्यज्येत्र गण्ये गण्टिग त्रामु इनिरिंगारं एवंतावत् कु गयाव हात्री स्कितानार्मका नांग जियुग्मेरा जिह ये स्यात् ) कई आ कर्षक उपरितनोरा किः। हट्सं तेन विन्नाज्ये नत छोन् कः। फलंस । छच्चिनवति गद्य जुक हक विधोए वन्ध्र मुनाववरिएाफलकपे छए लब्धीतदेवस्था ता। यदातालब्धयः ममाः स्युद्धिव अ अहा यानूवे ति॥ चे घदिताल्ब्येगेविधमास्त्रियंचसंत्र झन्तयः।संस्तदी नीत सिन्धस्ता वेयया गतीय थी क्रक रणोत्यनीलाध्विग्रणेस्वतद्राणनिज्ददमंत्तनाज्यात्नाजकाविद्रीध्यो। दीषसमौ उद्दरितां<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">9</a></sup> महिरहिमाः ष्टयक् घ्रथक् भञ्जमवत्तिताः जाताः १९३१ ९९ तथं कमिराभू देप् ५६मी नाज्यहा रोटटसंरोह्नामानीयरम्परं जातितीयं चूट्वातिः सम् द्यानस्य २१ तेच्छे श्रीबर् वान्गायं चत्रानसः रगदमामानायरस्यरमायतायपद्यातालव
+भूषद्याः श्रे स्वर्त्याः श्रे क्वत्रलिधिर्द्वति अञ्चनयोर्थः क्वेपानद्धः म्रत्य मितिक्ततेः जातावस्री यु उपांग
+तिकेनपंचकेनसीर्द्धः के द्तेजात ३५ व्यकेपंचके ऊर्चकियो जितेयममकहते ये पंचवित्रात इतेजाते।१९०५सपं ६५ युति १९० हरे एज के २२१ जबा र अपए नयी।स्वतस एदियः ५ भ योजितेजातोज् खिछ एगे २३१२० जामि वित्रात्माछ (एति २१ जातं ४४२० द्वीयः ६५व्य सिन्यीजितेजातं ४४८५ हरण नके ४३६९ इतिलतिलसिः ३६विदाति छ एगः म्द्राधवास्वतन्त् एगंनाज्य हारा दिर्कन्ते पः इ छ छ एगे। कलिता अम्मिर्ध श्राज्यूहा रोहटा हान्यां हुनोजातो ३४।२०।तष्ट वीः ष्ट् कपंचक यो वीजिती ४० ३५१ नाज्यपंचवित्राताहते ३५ नातं १९३५ तेवे ६५ सिते ७०० वरेणन के २००० तकां ४० विचढः पंभचत्यादिनात्त्वत सणग्रण येताल खिग्रणतेयो ५७१७० १ एववरणद्वेव नने के धाल कि गुणि करणस् निन्वतिकृट्विधिद्धतिज्ञाज्ययेःसमप्वर्तितयोर्थिवागुणः। त्रव्तियोयुतिज्ञाजकयोःखनःसच नवेदयवर्त्तनमं अर्गः भवाञ्चयवाकु द्विधिः भक्तद्वकविधानंस्पाद्युतिनाज्याः ह्रायकनान्यना योक योःसमपवर्त्तितयोः केनामं केनछिन्नयोर् पिछणोछणकारांकोनवति। वुखनईयी छणिनवति उदारएं॥ वार्तहतं येन्युतं नवत्या विवर्जिते भविविह्तं विषद्या। निर श्र केंस्या ६ द मे गु एंतंस्प छ परीयान् यदिकदके सिंग्या गंह नं येन्यु तंनवत्यायु तंनव तिसहितंग ऱ्य यंवा विवर्तिता मध्यिन छ ए नः भीतंत्रियधाहतंत्रियधिकितिरेयं निरववीषस्यातः मेममत्रं उग्रणंकवदब्द्रियदिलंकु हके भाकुटकविधास्य छेस्फुटं प्रीयान् पटुतरी ज्याससंयुतीसि। जवसिइतिन्यासः र्धु इपर॰ प्रस्यर् जातितयीरितिः १९३ जक्तेलखंश्वीषं अञ्चनेनहारस्पनागः ५३ जक्तेलंख्रंश्वीषं २७ नरनेनजकेअ्लख्रश्वोषं भुवनर॰ जक्ते २५ नखंश्वीषं ४ पुनर॰ जक्ते २० लखंश्वीषं धुन्ज्कि दु ल्च्रांशीषं १७वर थोद्दर्पते र् झ्थाः सिपस्तदधन्न्य मितिकतेजातावछ्ये र्युपात्यनस्वोर्धहते झुत्रीयोजिते घुनः छन वितिकृतेजा ईतीराशि रू ३० नाज्य दाराज्यां त्र युक्ट हयकत छेरे ही २४३० भु३० जके ही घं ३०१९ रमामेवला ष्थिउएं च रेष्टादवानिहेनेन्द्रप्रवानाम्प्रेपोहवानिरयव्हेन्त्रतिहूँ। टेपेरस्परंनानितीज्ख्यस्तरक्ष श्रमितिकत्रेजातावादी ६ उपांत्यनस्वो ईहतें येयोजितेष्ठ्न खन्रितिकतेजातीराद्या ५६ व्यवनस्थयो विधमाजाताः तेन्त् @ र्न्या ट्रेस्मन्यतों ध्युलनों कस्पतस् एरे (हरेएन के रूर् जब्ध श्वीष ध्युवमेव छएः) झ यागतील बियु (गेवित्री) भी स्वत च गादितिवचनात् ) वी थिते क्ष पातिते जाते त्री घं ए वागव हु ए। मजा जे के पयुतिहर नक्रेलसिछ होगेअभा चा खावतना ज की नव निर्ध्य व हिती ७६° सेष् १० पर स्वरंज जना जति छएग्लिधीअ दीयक श्रत्येधीन्य क्रिजातवह्वी भु छमातिमेन्स्वी ईहते रतिकृतेजाती राज्रि ७३० व्यव छ न्याह्या। अध्यस्तनां कस्पत्त्वतस्त् २ नकेः वोषे २हरसेपापवर्त्तनं स्ञतेनछ शितीजातः सएवछ शः १दर्ववावधीः ३० छ एण्धीः स्वत् स्एसिप र्तिछ एगजधीजाता ११७३ भ्यष्यवाधासां हते र ष्टु र शोजान्यहा से रू जाती १२९१०० ग छा ये जितोजातील दिग्छ यो २३० १ ४० इत्यादि स्थ य ग हार हीयीन्व जिन्द्र नः की ज्यसियोदवानिर्यवत्नितो ४ सेय भारम्यर्नजनात् र्वव म्झा ३ जपाति मेन सी ई ह तेत्व पानिते नाभ तीराबिर् पश्चिन्यायाधिक एव्छ एः स्ररे सेपावन ने ७० गिते जाता मएव १० छएने न् जना- यां जाय म्रः दिविचतुः पंचादिनिरिष्टां के स्वर्गे छए। यिता छएाज ब्ग्रीः वद्तिष्य गुराज बीसाधि। कर् रा सत्रं॥ ॥१०० सेपनेतत्तरणायुर्ध अरणासी सो विष्ठदिने। येयेत्ते पने अरणासी ते एवस्व तत्तरणान्यां छई वियोगने नवन इतिंश्कीर्थभूमाम्छल्धिग्रण् हाहिप्जेजवतः विषमाम्छगुण् हाश्दविजेज्वतः । तत्रीयेत्तेपजेते एवन्वत् इत एण्डु दिनेवियोगने मार्थियोगनेते एव स्वतस्एण्डु दे सेपने ज्वतः । तती येसेपने ते एव स्वतस्र एण्डु दिजेवियीगर्नेस् ईत्तेप्ने नवतर्त्यर्थाच्छत्र हर्वी राहर् शेनवति दीपे योल शिए शोती स्तक्ष रागमा न्याँ १००१५३ शीक्षिती।येत्रोधकेतनितीलस्थिगुणोनवतिश्रीधनेमातबो।तद्यथा। स्वनितीलस्थिगुणी ३०१८ वतीतदारणन्यांचीाधिती रुःशद्ध इतिकत्रीय के उग्रध्य रमोल धियुरोगेन नवतिवीधन्य था १५ गुणि तेजातं ४५००च्छतीनजवतियोध्या ४५७० इतिरुतेत्रीषं ४४१० हारेसाज के ४६९० तथ् ७० इमीविश्वदिजो।एतयोर् पिस्वतत्तरण्यूत्तेयः ९३ इतिक ते००१० - हिर्रे रोत्रिये २७०७९ रण्मानत्यं ।उदाहररणं) युदुण्णग एकघहिर्न्वितावर्जितावर्द्वातिः घडुत्ररे।स्यात्रयोद्वाद्रेगनिरग्रकात्ं अएंक्ययमे प्रेयेक्य्यूक् ⋧৾गणकगणितकताकुद्राजयष्टिः सूर्ययाष्टिः युदुणा येनांकेनउएण्लह्त् ऐनिछे ितासती। घहुत्र रोर्द्रीर्भ जिर्बिता। बोउब्ह्तिप्युताचसमुख्ये। बाउब्राजिरेवैव किता जनाकता। त्रयोद वा कता। त्रयोदवा जिनका सतीनिर्त्रकानिर्वगेषानवतीतिं।तंगुएंगेममप्रथक्ष्थक्ष्वद्कथय्ाञ्चाचच्चान्यासः नान्युः भूदिय १९ परस्परेनजनाव धयः जा इन्द्रधद्वीप रवेच। इतिहते जातावस्त्री र उपतिमेनस्वोर्धहते इ</p>
+<p>तिजाती। ना-टोक्रा राणि ३६ सनद्वाणं ३६८ १९१ म केबीषके ८१९ इतीमोल बिछलो। च्यत्र पिलस्थ्योविष माः स्त्रतरमोसबिछ लोस्तत्त्वला ज्यां बाँध्यो १९१३ इतिकतेवोष के ५२१९ बाद ये इमोल सि ३५५८ छलो यथा२२ गुलिते ९९ बाउवा देये १९ हारे लजके १९५ लब्धं ५२ इ याद्यं भामतातस रो फलं। दरत्षे धनसे पे या एगल ध धी छ रविवतः स्वयतं संर जा दो ल धिः श्रु की उवर्जिताः। श्रीमताचिड्यातच् ऐत्निक् र् रो फ्रेल्ं श्रोह्यनंत्रे मं। समतुर्व्यं एक् मेच। क्रयोः उर्एल्स्सी। भ अतोधोरा वोरेव फजा जुरा ज़ खो सत्यति समान देव आहा मित्यू थी। उदा हर गो थेन संछ लिति भ पंचत्रयीविंत्रातिसंयुताःवार्क्ततावान्त्रित्तिक्तानिरत्रासुःहामकीग्रणः। पंचपंचसंखाका ६माबनुरुणनग्रुणिनाः व्यादित्रातियुनाः।वयदि्वातिस्हिनाः।न्यामः। स्राः यद्ययस्यरुमरुगजग जातं चितः दीपे(वंच विन्यसंजातावेखी के उपातिमेन्सो केंद्रते इत्यादिजाती राजा ईई एती नाज्यदारा ॥१०१॥ज्याते ही धुरुषु उद्धराजी पंच निलाष्टमा "एनवलजंतेतच तेन आह्या उएाज ध्योः स्तम्याद्या खस्मत् सप्तलस्लात्फलात्नान्धेपंचकेपातितेवोधं२व्यं यंगुलाव्यनेनपंचलस्लानाज्येगुलाद्युलीते मतं १०इप२७युते ३३हरेगुजके २३१नद्यं १एकत्र उएा सीभू भरिपजेनतत्त रण् मुधोधेरति शर् ाञ्चन्यंच अप्एकाद्वानपतंति। ऋतः एकाद्वान्यः पंचरी धिताः शिर्वरद्त एगगतंजाते वया एणम् आद्वीशी धि<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">10</a></sup> ้/เกษะโล र्धरि गुरा स्वहा रो १०९ सि होनाते छ रा सी 9 १४ कर एग सत्रं हिवा नावेत्यायत्र हे पश्च धे हे द रोध् तः तियः श्वन्य छ राम्त्रे से पी हार इतः फल्। हेपस्य छ नावः , झमेता ही पानाव स्न स्निन् हो पा नावेहार नाज्यावेव छ हा स्तः । तथा तन झकार राहे पर । हरेग धुनो हार नक्तः मन् अध्य त्र (तरव हो षो नवतिगतत्र श्रुम्य गणे सयेगहार हती हार चक्कः होयः कलस्या दिति को धान्हियनज्ञनाद्य धफल्मालस्थिरित्यथः।उद्देर्एंगेथेनपंच छलिताः खयुताः पंच घटिसदिनाश्चतेथवाः। सुम्बयोद राहतानिर शकास्तुं छे एंग छ राक की र्नूर या शुमे हिछ एग नी कप चयेन छ ए न छ () ताः खसंयुताः श्वन्यसदितास्वयो ददाह्तास्वद्दानिर्जन्नानिरय्काः स्फुनिः दीषाजव्तिः ज्ञण्यवा यंचयष्टिमहिताः यंचयष्टियुताः तंछरगेचाष्ठद्रा मंमुमकण्यकार्त्तयान्यासः । ज्यू भुद्देय॰पर्स २नजनाकातावद्या शुज्यां तिमनेत्यादिनाजातोरा शिशुस्वतद्तारा राष्ट्रा स्वयं पर्यं१नजनाकातावद्या शुज्यां तिमनेत्यादिनाजातोरा शिशुस्वतद्ता राष्ट्रा शुज्य वयुरण हा।।१३१५दिछ ला२११७विर्त्तायछदादरलास्यन्यासः नार्युं निघः १५दिषः टके गए ज ब्यो रानंत्या र्थ स्त्रम् । इर्टरने स्व स्वर रे एायुक्ते तेवान बेतांबु डक्षा ग्रेणा सी स्त्रस्य आ सिःमवेदिाहर रोखुद दिनिा सिहद मैवाच्य थ सिरकटकः सेपेख सेपेय दिवा विश्व क्षेम्यांतांक्र मा धेगुराकार्जथी छन्नी सितत्तेप विषक्ति मेस्रार्न केनवत सयोली। रूपेए कल्त्तरी सेपे सतियदिवा पत्तांतर योतने (विश्व धोस्तर्गाफरप विशेधनेकते सतिक मादउक मेए ये गुणका रत्सीस्यातांज्वतः कणंज्तते। उप्रनामितत्रेप्विष्टुविनिधे। द्वेपश्चविश्वदिश्वदियत् विश्वसी इत्रि भितम्प रष्टांकस्पत्तिपविश्वद्याः व्यनाभितत्तेपविश्वधीतां न्यांनिध्ने सिषश्वविहते। व्यनी पितस्य पदि अधिनिमे खनः किं स्वरिग्ति हो। निजनिज के द्विन के। तयोः हर्वोक्त यो दिना खनहारयोक्ते गुएा कार लखीस्पातां। अधमोदा दर एो दृढना ज्य दर यो। क्र पद्देप योग्यां सः नाम्र भ्राद्यहारयोक्ते गुएा कार लखीस्पातां। अधमोदा बोधंधार् इमेयुरण हीय था भे हते त्य रेपे पेचके सितेजाते। २० हार तरे दुर्भ नके तेवा रच धवार छे अला साहते ३५ जाते ४ राष रास्त हा रत छे स्टाप्त पुरा दी घ राषे ५ इमे छ लाज की विषेमानत्यं इत्रयस्त्य घुर्वीन्या सः अधियश्त्राय जाति छणाती अटस्वन स्रणा स्यां सो धिते ध्रा भाषति आतेशाइमोलिधिगुरगेय्षाट्।हतेनात् १३ ५ मधेबोधिते जानं १३५ हररोज्के १३५ लधुं १ गरे गणमाइ हरियनिमेरहारखनेननिमे १९ छ छिलितेमाते प्राधास्वहारत हे ५५ १३ दीव भाष्य इमेछणामायवा अइते माते ५७ सेपसम् के दी धिते १००१ हरे एनके ५५ ज खां ४ एवं मर्वजोनं त्या खस्य यह मणिनविषय उपयोगः। खयतदर्थकिं चिंडचाते। कात्याय मुद्धि विकृताव रेषि घष्टिश्वतायः कुद्नि निरारः।तज्ञेफ स्युर्विकलाग्र एस्तुलिसायमस्मञ्जकूलाल वाये। एवंदे तेईंच्तया धिमासावमायकान्यां दिवसार् वीदीः ञह्स्प् विक्रताव रोषात् ग्यद्राद् र्गएग्यो रानयने । तथा च विक्रि जिन्न कु दिनानि हारः । विकला चे घेन्त्र अहिरिति। इकत्यमा धि गुरेग सी। तत्र लखिप्रमिता विकला सुर्युणमितंकला को ये। एवं कला वे षा त्। लशिः कलाः ग्रेगोनाग त्री वे श्वदिः । कुदिनानिहारः त्रिंत्रा झान्यल शिक्तामाः । ग्रेगोरा शिर रोषे ॥ हा दराजाग्रः। कुदिनानिहारः॥ राजिदीवं श्रुदिः फलंरादायः । छे रणी। इगरितः दी वं कल्यान गरणी जान्यः। छदिनानिहारः।जगरात्रीषंष्ठकिः।कलंगनजगर्णाः। उरीाःइगरिाःस्पादितिन्द्रसोदाहररणानि ॥१०२॥ वश्राध्याये। एकज्याधिमासा नान्यः॥ र्विदिना निहारः ॥ द्यधिमां सत्री घेष्ठदिः। जिद्धी गताधिमा साः। उल्प गतरविदिवसाध्याचार्यणाधिसिद्यातेप्रसाधायेःस्पोदाहरएएनिदनानिष्यसानिरम्यत्रातुपयो गिलायं थप्पच्नीसानीदाहतानि। करणस्रवं । एकीदरश्वकी कुएकी वुनिन्त्रीत दा छ एकि परिकृत्य नाग्धेः अभेकतज्क्रवेधः मंश्विष्टमंतः सुरकुटके मोचिरदिहर छेद्र कानवतिग्रणकी ॻॖऺऺॖऺऺज़क़ग़ग़ऺक़ॊढ़ॖॾॖक़ज़ॎऀक़ॊय़ॺक़ॡक़ॊज़ॿतः।तरानाॻॻ॔ज़ॶॸऻय़॔क़ॶग़ॏक़ॏॶॖॖॖॵऄॵग़ॺग़॒<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">11</a></sup> .না-হার্রা युतिनान्ग्योरितियुतिकान्गेवितिरपवर्त्तितोजातो जाथु सेयअमिषोत्ननानातावाभीः उपांग्तिमेन्सोर्घदतेदत्यादिनानातो।राग्री २४ च्यूवच्छद्दे ्र्यानयाग्राग्ठद्धिहरन्ष्टेदाषंऽ ४२ ख यंत्तेप्रजीछिएं। स्विननामिछि एितेद्देधे सितिर वजीषो नवतिन्ध्रज्य सावजीषः प्रश्नात्य र्यंबिछदिनः। हेपनेतच एगखुद्धितिवचनात्। ऋसिन्तिषष्टेः ग्रोधि ६३ वेष १४ छायंविष्ठदिजोछए। खिनेननाज्योग्र एप: ५४ग्र (ऐतिजात ७० हरन् के पूर्व वीष १ छाथदवारते २२ जात् १७० हरनके रधु दोषरथा ॥ रतिम्नोहेमकरर्जनिद्वात्मजमी घदेवविर्वितायांजी जावती विवनीकदका ध्योयःस्मास्भ ॥च्च्यगतित्पादोनिदिष्टांकेःसंखाःक्र्रणस्वं स्वानांत्रमेकादिवयांकयातः संख्या विनेदानियतौः म्फुरंकेे अनकोक मित्गंक समामनि प्रः स्छाने खुयुक्रो मिति मं युतिम्पात्। एका दिच याक धातः १एकन्डा दीन्वन् ये्नएका दिचयः १एका दिचयेन्ये काएका दिच यांका सिर्षाधा ती हने ने एक दिचये कधातः।नितैरं केनिरिष्ट्रांकेःसंखाबिनेदाःसुः।मितिष्रनेदानवंतिःस्छानांतंयावत्राएकादिधित्रादि स्तानपर्यतेरकोथीः इष्ट्रयवित्यं कस्तानानितावंतों काएकादिचयेनस्ताप थिलापरस्परं छ एगनीया रत्यथकिंदिः एकादिचयां कधातः ! खंकसमासनिमः भ्वंकानों निर्दे शंकानां ममा सीमाजनंखकसमासमिन</p>
+<p>1190811 निप्रीहतेंकसमासनिघःच्यंकमित्पानसाध्यवंत्पंकस्तानानिताव् क्रिर्ननाःस्त्रानेष्ठयुकाएकादिद्या दिस्छाने छ युक्तोमी जितः सन्मिति संयुतिःस्पात् । भितीनां संख्याने दानां संयुतिः। सम्पर्योगे जवंतित संरयकेकानिपृष्ट्ययदाष्ठ।दिका एका जाँ होच् उष्टकश्वदिका एकी तान्यां हि का एका न्यां आ गां निहि ष्टांका स्यांकतिसंर्य्याविनेदाः स्फुः) कियं तो मिन्योन्तवं ति। वा मुख्य ये। त्रिनवाष्टकेः।। यथश्वनवचन्त्रं - सश्चविनवाष्टकार्से स्विनवाष्टकेंगएतिसितिमदिर्टाकेः कतिसंख्याविनेहाःसुः।निरंतर चंतरंविनाधाः। दिनवावसानेवरिदीचादिरेषांतेषादयःनव्छवसानेच्चतेयेषांतेनवावसीनाः। घादयश्चनवावसाम नाम्यघादिनवावसानाः तेष्यादिनवावसाने एतिरष्ट्रिनिय्तेरं केः कृतिसंख्याविने दाः सुः। किय्त्यो मितयः मंत्रवंतिरहेगएकतत्सं खोका।निरतेषां संख्यानेदानां ऐकानियागः ष्टयक ष्टयक द्याश्वद्यान्त्र वदकष्यथल्पासः। २८च्छत्रखाने२च्छत्रखानांतमेकादिवयांकाः १९२१ घानः। एकेनगु (एतंतदेवेति न्यायात् श्रे एवं जाती संख्याने दो।। संख्येकानयने। श्रेंकस्पंसमासनिम्। र्डाकसमासिश्वा जनेन निमः १० हेते जातं २० खंक खान मितिः २ चा न्यां नकः ३० तथा १० स्वान् हये एका दिह आदि स्वान् । ६येयुक्तेमीजितः भूभुजातं १०= इंयं स्वान घयस्य अस्ता रोत्पन्न जेद ये ईवर्तनं १२ एक व्रे यो जिते १२० दितौयोदाहर ग्रेन्यासः अस्टान्युत्र स्वानानिवी गिस्ळू नांतमे कादिवयां काः १११३। घृतः ५्र गावं तसे ५ रबानिदाः । संरबेक्यानयूनं । छदिष्टांकसमासः । २० च्छनेन्घाती निहतः २० जातं १२० च्छंकमित्यात्रिनिर्म क़ॱॖॖॎॖ॰ॖॱख़ग़न् - येयुक्तोजात्। ४०८ गमत्र४४४० घणंनेदानां प्रसारदे रनिः १९८ व्यकयोजनाजा तं ४४४० त्वती योदाहरणेन्यासी माभ्य भाश्य प्राहा १९ त्य का विचयांकाः॥१ २१३१४१५१६१७८ एषांघातेः ४०३२० एतावतः संखानिदाः १ संख्येकानयनं ७ दिष्टंक से ६ दे मासः ४४ च्यनेनघा तिगु ितिः ४४) जाते ७३४००० स्व नांक मिरा हे जिन्ना १९४४००० ल सं २१८ दे रा निद्र</p>
+<p>20 320 निसम्खातानि २२७ ९० म्यंक् योसंख्याविंजनाजात् १४ ६३ ९९ ९९ ७३ १० म्यंक् बार्ग चाटान्यन्ग फुल्पात् यं घ्यूप्पंच जीत्या घरना रोन २२: ७ २०० द मिनिः २२७१० प्राग्वत् भिनवा एक बत्तत्र भितिज्ञास् तवाालदाहर्णायाचांकुद्दाहिउम्२२५ ५००० महन २२५ ६०० पालस्तिः रवदास्ता किवार्गात्मायतैर्न्वतिरञ्चन्योन्यह्रस्त कलितैः कनि२२५ ५०००० महनि २२५ ६००० नेदाः चांनीहरे हिव्रादारिस्तीज्वांयेत्रे विराज्यन्योन्यह्रस्त कलितैः कनि२१५ ६०</p>
+<p>१२७ ६००००० त्रिनिदाः भवति केः लता पार्चा भा१०४॥ रवेः। चांनीः श्रीमहादेवस्य कतिम्द २२७ ५०००००</p>
+<p>२२७ ६०००००० आंछराश्व अदिधायमतकेच शाहिउमस्ककपाजम्हतैः।पाराष्ठ्र२९ ५००</p>
+<p>223 690000000 कपालंबश्वलंचपात्रांकुद्रगरिंडमसककयालश्वलानितिः।याद्रांकुद्रगरिंडमसककयालम्रतिः।(कृविश्वि ष्टे। खड्राह्तवाकिचारचा पयुंतेः खुद्रश्च खद्रश्च वास्त्रिश्व वारश्च पाचापंच खड्राह्तवा किवारचा पानिते र्यु तिः। एवकास्त्रज्ञात्रिज्ञार्याययुत्ते। स्त्रन्गेन्यहस्तक् लिते। स्त्रन्यश्च स्यन्यश्च स्यान्येस्य न्योन्येयतीह स्तीच च्च गोन्यहस्तास्त्रेष्ठकजितानिस्छितानित्तेः च्यन्गोन्यहस्तक् जितें। क्स्यवः हरेरिवाय णहरेः श्रीवासुदिव स्गरारिसरीज्ञारवैःकोमोदकाचक्रकमलकंबुनियेथाचतुर्वित्रतिनेदानंवंतिनपात्रांनोःनेरा ॷॖध्धयिँग्ध जेदाः कति ज्वचंतित घद्क ष्ययापाचा मंन्यायुधानिद्वा १०म्छनांत मे कादिचयां काः १२३४५५ ७०९१०। घातः ३९२०० •० एतावंत एवनातान्द्र निनेदाः। संरथेकान यनं। एषामेवद्वाानां खंकानां स मासे ५५च्छनेनयातोनिय्नः ५५५ जातं। १९२५ ५८४०० भळानददाक लाहदात्रिक्तिजातं</p>
+<p>'এথেরতের ফ্রা मेकरूजनकेमालितांकस् अस्टर्प्याः स्त्रन्यातिद्वाादीतिनवर्स्तानातित्राक्वाऊत्यात्रस्तार्द र्वायतन्त्राकाते।स्यानानिलिखिलामं ख्याद वर्षने ५८२५० भ्वक योजनाजातं २१७५५१२२२७००</p>
+<p>144468000 च्य्रणहरेश्वच्य्रवायुधानिश्वत्तानांतमेकादिच यांकाः १९१५ १०००० १९३४) एषां यातः १२४१एतेम् क्रिलेदाः संख्येक्शनयनं खंकसमासः १७ अनेनघाने हते १९ १४९५ १००००० जातं २४० स्ळनचतु ष्टयलाचतु जि निक्रे२४० जुझं ५० दशादिस्यातानि विलिख्यत ६० म्वंकयोजना जातं ५९६ ६०१ एत संख्येकां। दि हा युथ् नेदोन्। अंकरूपे एाचढ विंदातिने दाः गदारिद् ....स रोजवां रवेः हव्यं तेः गाचायावां रिच्या वां वां दे २गपचरांअपचाचर्रां४चयग्रांधपंचग्रां ६गचरां प्अचग्रांथागंदांचयर दांगच्यरूचयरांगभ्दां४ चगय भगपतांच १३ पग्रांच ७ गत्रांच प भरोवायुच १९ पत्रांगच ७ जीपगच १८ चपतांग १९ पंच त्रांग २९ वित्रायग्र्रदानुपग्र्रपदांचग्र्रदाप्चग्र्थरतिचढ्विदातिनेदाः।म्दियः)च्यककूविएायुया रेश्र 1213213243145733167321673216748212823128231274312673162319324131621163216732187321364212 २३४७१३२४११२४३९१३४२१४४३६१६तिचलुविंदातिनेदान्त्रकतः।विद्येषेकरणस्त्रत्रं।यावस्त्राने भुलुज्यांका सी दे लु एयक कते । धार्य ने दाविहता जादा स्त्र के खेवा दु ह विवत् । तु ज्याकाः सह राका या व खुरू नेषुनवतिदेदेसेषां महत्रांका नां नेदेभितिनिः ष्टयक् कते विनिनेः कते आयुनेदा एका दिच् यांक् घातीत्पन्नाने दाविहताजन्ना मंती तेदाः संख्याने दानवंति। तसंखेकांच स्ववित् । च्यंकसमा सनिभित्यादिनाच्यनेतवा उदाहर गो।हि चिकन्द्य रिमितेःकति संखकाः सुस्तासां युटिंच गणका "१०६" खममप्रच स्वान्धंत्योधिकति गर स्ता गेरे-साथांकेश्वेदक पा गकवियुक्तिवि ग्रार दी सि ॥ हो च हो च एक श्चन्द्रस्वते विधेकन्द्रवः दिद्येकन्द्मिः परिमिते ख लेपे रं केः कति मं रव्यकाः सुः कि यं त्योमितयो नवे ति।देगएकतामांमितीनांयोगंममाछत्री प्रंयचच्चकथयातयातेनप्रकारे एन्छेनोधिकुं जिवारन् ततारैः च छर ष्टपंच पंचे जिरं केः क तिसंखाजे दाजवं तिछ दाहर एं। घट् स्वान स्कितेरं केर न्यानी खे नविर्कितेः । कतिसंख्याविनेदास्युं - यदिवेझिनिगछतां । षट्स्तानककितेः स्तान षट्कगतेः रके। छन्यात्येगच्छन्यचन्छन्यचन्छन्यान्यते रन्यान्येगज्ञसट्द्रोरित्यधी खन्वक्रितेगक्षत्येन बिर्हितेग कतिसरवाविनेदाःस्पुरितिकियंत्योमितयाज्ञति हेगएकस्पदिवेसिजाता सिंगतयीर्निगधता केष्यतां॥तरिच्छत्रांतिमाकेनेदाम्प्राच्चयंस्वानकेस्वानघट्ट्यावत्गर्यकायवित्रानसाः १९५८१९ होया शरियां या वेजाता । संरक्षेत्र वे कु अपर अतियत त्य सि हत्य लिन्धिय नंवानां मंकानां प्रत कता अस्ति नामद्रा लिगे अस्त का प्रति कता या गुका के का कर रहा हो न स्त्रि रामवा का संझारक के यह गुना दिले पुने के जान्य नाम नाम सामग्री योग मही या प्ररा अधि के कि आ मेर के आ आ आलाज भरता हा जनस्वार ही जनस्व का का का का का का का का का का का का का שעקרונוווא שעקרוות שעקרשואות איז איז איז איז איז איז איז איז איז איז विंशतिनेदानं व त्रिपायों नी तराय धेधीय श्विनदाः कतिनवंति त इदक घया पात्रा सेन्यायुधा र निदतारः स्ठानां तमेकादिचयांकाः १२३४५ ९९ ८९ १० घातः ३५२८ ८० एतावंत एव जाता स्तिनिवाः ॥ संरयेक्यानयनं। एया मेवदत्रानां श्रंकानां समासे १५१२ नियातां निघः १५५१ जातं १९९१ ८४०० ० १२का मद्राकलाइ निर्मक्रेजात १९ १८४०० इयमेकस्ळानकेमालितांक सेखा३९२०००० च्यन्मानिहर बाहीनिनवस्त्रानानिन्धंकबाङाल्पात्र्यसाप्रदबयितनवस्त्र) इदमधिक नवंचनापे।</p>
+<p>1120311 ઙાપાપાસ્ટ્રક્રાપ્યાસ્ટ્રક્રાટ્ય પ્રયાક્રક્રાટ્રકાર્ટ્રક્રાટ્રકાર્ટ્ર્ય પ્રયાક્રમ્યર્ટ્ર આર્ટ્સ્ટ્રટ્ટ્ર પ્રયાર્ટ્સ્ય પ્રય ૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢૢ દ્ર લા ર રા પ્ર &amp; બ બ બ બ જ જ જ જ જ જ જ જ જ જ જ જ જ જ જ . બેલોશેબારેકે કે બેહુકે મુદ્દે નાથકો બેહુકે માર્ટ મુદ્દે નાથકો મુખ્ય છે. છે. છે. છે. છે. છે. છે. છે. છે. છે. BEI38449 લા કરા 1938 દરાય ગા 1934 દરાય 1 1984 દરાય 1384 દરાય 1319384 દરાય 1935 દરાય 1919 કરે દરાય र्थाह्ण सिधातियवा १९११ ९ ६ २ ९ १ ४ ३ २ ९ परः धर्वे एमंगु एपततार स्नतारे एचे तिस्ततजातागग9क्रयाचाः भवा ३६१२२०१४ ७७२२१५२४७ ९२१४९५११२१९ न्य्रजलान कर च श्रषायांन् नातितासं रबा। स्त्रच नवामां जीगाः ४५। ज्यथत्र स्तारदर्दनि। नावत् एक स्पत्र स्तरे एक एवाह्योधेनवायषा श्विकस्प नेदनेदच्उ घयं हु चतु एकस्प नेदा एकंयथा।४</p>
+<p>एतएवषीउत्राजेदाएकांकादिस्तार्श्तेर्दत्रयंतेयथामेरो।एवं १९ यंचकस्म/य</p>
+<p>एकंएककां कथ्य का निरेश भेष्र्ये भेष रेशहतिचला रिष्झे का नि वक्तिः</p>
+<p>रा ३१९।२१११२१२२ वर्काते ।।२११२२११२११२१११२११ 1313 चतारि/र्ध्यंकमेकमेव १९९९२त्वमन्येपिसातव्यान्त्रन्यच।ययास्वानकत्रयेम सक रत्नेनि दाः।तया हि। रहस्ठानकत्रये नेदाः षट्यया १४ १९ खन्न नेदत्रयं १९५१२३ अत्र पित्रयं १३३ मर्वनिलिताः जा</p>
+<p>त्रीसंस्थानिदाः १२ ५५ ३४३। खन्मे दाः १२३ ६०११२३५२। अत्रप ताः जेदा भाषानयं चकेत्र योद शप्त ॥ दगर३१४छत्रपि १०एषुसर्वे</p>
+<p>मुजदाहररेषुया</p>
+<p>वत्स्वाने तुल्गांकी इत्यतेन स्रवे एंनिरा नानीय्वत्ययःकार्याययाभ्य ४३ाच्यत्र त्वान्धएकादिचयांकाः १२३४५घातः १२१०च्यत्र देस्ठानेत्रिक ह लिस्रोगुद्धिः त्यीयतिग्निद्दीश्वामांजक्र। ३१ लब्धं १९१वंपंचकदा एवमन्येप्र्याः।नयुक्तेनर्रो नस्तिर्धनः ष्ट्रह्लयापिड्रष्टानां गृदिनयणकबटूनांस्पानोः वय्पमंकपादीस्मिन्। युक्तीयां का</p>
+<p>एवमन्वेप्यू घागनयुक्ते कोन प्रष्टार वात्य दे हुए स्याय उहाता गय ते उहा के बहुना साराय स्वाय प्राय स्वय रे उहा है।कोन प्रष्टा हरे जागहोन प्रष्टा के कि कि कि कि कि कि कि कि कि कि कि कि कि नयवसहेतुकानिविषणानि।सगातिनिश्चतम्दनियौँछणवगौतचछणगछणकारः।रहाकस्परहाकने हि ॥१००गुणनंवगश्चिसम्विघातः ताज्याविन्द्धितानिसंस् रातयाबाबोजितानिच्छगानिपरिकमाणियस्यांसा मि वहाति॥अवग्रिद्धेषाञ्चरिवलाःसंपूरणं ववहतयो ववहारा मिश्रव्रा दये। क्षेयस्या सा तथासर सकि।सरसाम्र जिल्लातित्यप्रितित्वनमात्दरणेहदयेगमायउकिग्रेयत्रितित्ताउराहरती॥स्वजयती॥स्वजुनिकत्वत्वर् सका स्वना सात्र या के डवतिनी कता।तेषा पुरुष् प्र मुख्संपत्रागणितसंखपरिकाननसमाधनरूपेयतस्र खेतस्पर्मपत उत्कवा व दिने क्षेम्येतिगबतिगम्पचकामिनीप्रेलीलावती।वाग्वेषचेषिते प्रियस्पानुरंजनका तिलीवेतिवचनात् ॥ता ला स्त्री ले स्वासी जाविको लेका रुविशेषः साविद्य तेयसाः साली ती खेवती ।। उत्तामनायिका सजाति अणवर्शविन्हि तो गी।। सहजा त्या रुक्रि यादिक याया उलवग्रीहया किएम ज जामय दि हि गुएक समृह सेनवि क्राधन मतंकतमगंवपुयस्पाःसातपा।अद्दाखनव्यवहातेः॥ अयु व्यानम्पागते एह को त्रवरेन मतातत्पादार्धि तर शिसमनविधिक्तस्पोपचा मा स्वर्ध। सुरी तत्रत्र विततसभामतो जासा खराया स्वयंमा केः युत्रविवेदिताः कु जव रू सिंहात धर्मा इत्रे। इत्यंवं य्वद्रार्णव्यवहार क्रमंयास्याः सातथा। सरकीक्रिष्ठदाढ्रेती। सर्सा संज्ञारा यो जकिवचनंतामुद्रहरंतिलजेतिसतीकंडं सक्रानित्र रा तैहा जिंगतवरोन कंढजमातियां सदा सर्वसिन् काजेसु खंये पत्काम जरेगा खाति राया वहिंश अत्रम्येति॥२॥इतिश्रासिद्धां चिरोम् लोग्नास्तरे चितायती इत्पनि भावा तस्परि
+फास्ट्रवार्थका र्ना मदेवस्तृ मो पदेव का ता जी जावती पारी मलितपरा टी ब्
+राष्ट्रवार्थका र्ना मदेवस्तृ मो पदेव का ता जी जावती पारी मलितपरा टी ब
+राष</p>
+<p>116061</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0113.jpg" alt="Page 113 of the scan: a picture, a plate or a page with little text." loading="lazy" width="844" height="697">
+<figcaption><strong>Scan page 113.</strong> Page 113 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 51–113 of the <a href="https://archive.org/details/wg1202">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p65-1">
+<p>राज्योरेतरे वगेरियते श्यमतं ५च्छयं कणी को हो नयुनायन्या सा भु वगेश्यि ल्वेतरे १९म्&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-2">
+<p>जे ४ इयं की टिग गच्छ प्वायोगांत राह तिरित्या दिनारा रशे योग् उन्झें हुं २ है ते जाते १९ ख्य स स्लंध इय्र कोटिः । जुजानयन् । न्यासः 🖓 कोटिवर्गः १९छति ५ वर्गः २५ वर्गतर् च्यस्यम् जे ३ च्ययं जुजा १५ भुवा यतंचनरस्रमाधनेचजाई छिलागइदं त्रिको एामधासानं खंडे मुपरियोजनीये भा रतिजान् । मायतच्तरस्रं।अपुनिभेषज्ञ अन्तजने दिघते ५ इदंफ्लंग मर्वतिज्जजीपे। उदाहर एंगमा दिस्रयमितीवा जयत्रकी टिश्च तादवागतवक् एविमा एंग्रेग एक ब्रहिनेडु तं। यत्रय सिन्हे विव ङर्चुजः सांहिस्वयमितः। सहचंहिएगवत्रतियत्रयंत्र शाहिवयतेन् मितः प्रिमितः साहिव यमितःयएवकाराधीकीटिस्ताहद्यतित्रमाणाएवंदिगणकतत्रद्विकएर्डिणेडमाणं श्रे तिपरिमितिमेममड्तेत्रा घेब्रह्तकप्यान्यांन्यासः ३० सवएनिजातं १३० राग्या घति १९७दिप्ने छेदेधितगृहिद्युर्णानवतीतिन्यात् छेदेधितः भुरे ५६८ ज्यस्पम्पान् वात् १७२ णीगतएवायेक् एशिच्यम् लेखद इत्पर्थाच्यस्यांसन्त्र मूल ज्ञॉनॉर्थमुपायः।वृग्रिगम् इतेष्टन्वधा्वे े. दांसमाद्धेगत्। पदंगुरापदच्छे एछिद्नुक्तं निकूट्नवेत्॥ छिदम्बच्च्रवाश्व छेदां जोते यो छेदां वाये। बाधात् परस्पयरं उणनात् भहतान्छ जिधेनवर्गे एएणना यरत्य द्वान वान्हतस्य घदे मत्ने निकटंपरेनेनच्यासत्रंजवेत्त्रायते किवित्रिष्ठंम्रले छ एपयरु छ ए किद्न के छ ए स्पपदं मुलंगु&#160;<a class="footnote-backref" href="#fnref:p65-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>तोत्रोमलरं शीधंवुदब्र्ह्रान्त्रपविष्टवद्याद्ने कधात्विन्यासः।कुर्णप्रदिगुणः१९०९ १२२न्त्र्व नेनहतेऊ जातं३४०।इएछति४एकयुता५ञ्चनयानक्रे३४० लब्धं इण्ड्र्प्टेन दिकेनद्र।तार३९क एपिरच्चनयोकेरिकृ एयिरतर भरच्छयंबाङः च उक्ते ऐ टेनवाकीटिचुकी४०७५ इष्टब सातेवमने कध्याकीटिरचुजायूकर रणगती जूबतः। पश्चात्पस्योव् वितियं स्टल मिद्र मिति मॅक्लेथिवाइतः।फलीनान्त्रवृ एः कोटिफल मिष्टगुर्ण जुज्ञः कर्णा दिघा वा त्या दतः। इष्ट्रवर्गेण इष्टम्पवर्गः इष्टवर्गस्रोनइष्टवर्गे एमिकेनएकमहितेनहतोनन्नः कार्यः श्रव्णः कर्णः फजीनः मि के खवरी सिम्नः कृ एनिजुना जिथे फू लेन इनी ही नः सेन् को हिर्नू व् तिगरेव फूर्व र छ एक लिता नाष्ट्रगुणितंचुजीनवतिगत्त्रत्रकिलम् एवकर्णाः त्यइष्टश्वगेर्धं मेकएकर्णाप्यविघ्रः ७०१ स्वंकिन मक्ते भू जब्द ३४म्बनेन इनः कर्णाप्सनि कतेजातं ५१ इयं की टिः फज ३४ इष्ट २ न्य्रनेन इतेजातुं १७ भ्यं जुनेः। चलुके शे हेनकी हिनुजी अया १० भ्रतादीः की घे निमिनेद एव में कबलेनस्वरूप निदंग जनः चित्र के एी की टिक एगिनाम ताने सानायक र एसिल् । इष्ट यो राति हिं झी की रिवर्गतरं जुज । क तियोगस्त्र वोरेवकएश्विाकरणीगतः रहयोः कल्पितानी हये। रंकयोः म्याइतिः। परस्य पर्यु एनिदिधी&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>चतु छिने २४ वर झाज्रा जिन्मु ५ तिहे आते १५ मिपरास्पर वधे रहे / ६९००। अस्मा मालेअस्पवर्गणम (१६ व्हे होने स्पार्थ ) नारास्मर ११ तिरुष्ठ अप्रज्ञ होने इरेनवास्तवेन स्पुदे इतं हिंतुरीबन जिन्हों हो स्पु मि वे का रवं उद्द (</p>
+<p>119211 नवतितेव १५ अर्थे ५ अतेन ( ) स्ते जाते ५४ १२ फ संस्मूहे । अय्यु विशि इत स्प निसु उ स्पत्या मः सु जयुति ४९ २ रते १९ ब तु किंग् तो ११ बा इ जिन ९५ रिक्रित जाते १६ विधे ७०५ १ विधवे जिसारिनाम ते ८६ ररम्पु ट फ लं आप ११ सि तब २ क्रते क्या मात्। अधामिबच अरोगवाति । कुप्र नरा हो सव िा ये रतिस्मव लोक स्पेत्र मा आत्रोतिस्मा रितेषिक्षेत्रित्र क्रिन्तेती क्राज्यतमते ययास्ती स्वर्भ्य हामिताती। &gt; रतरत्र अन्य स्त्रित् चे जेती वस्त त्रवक्तेज्ञानतः। इष्ट्राया क्रुप्रते शेवज उड्डा द्वले अपरीजवतः अतरावस्वु वितान स्त तत्र वर्ग्गाःस्वर् त्रक्र कर्मन्द्रभा बतुर्जु दिक्र एका तरी वर्षे क्राक्र भियां तेः प्रविवर्षमा नी नत् रूच क्रे क्र गरिंद्रिवयन्ः धनरी जुतुबदिरपमरती खद्व र्यवर्ध्य क्र गरित नेष्टेकृते क्षेत्र क्र परा क्र रिति क्र वया द् र्षयोबेहेमत्मप्र निद्विप अमब्रटाहत्ववरण्डीयव्यमन्त्रिहित्य्य गुर्चे उस्परनस्य अनियतत्वेष प्रयाद्धन लगा प्रतिमय होत्र स्पर्फ्ति बडार्षे बतया जिति क्रियं होतप्रवारे एग्द्रछ ति। यूः ----------------------------------- भाषाः अतः वाजापाः कृतामः १९१९९४ विशाच् इतिईयः वात्र्यप्रवाततो पिनस्माद्यितिरां स्रतिशयेगवन्नाः इत्यद्यपिशां न१९९४ विशाच् इतिईयः वात्र्यप्रवाततो पिनस्माद्येवितरां स्रतिशयेगवन्नाः इत्यद्यपिशां न अष्टत्र प्रशासर गण्डव्या गासि तिग्रवित्रकोन वे निनजाना ति। य एछन्न रकाच पिशा वर्ष भर भूभ कर्डना रे रे गाव भाषा स्व सार्व सार्व के के के के के कि के कि के कि के कि के कि के कि के कि के कि के कि कि कबुधि मुनियाबित्य की अब रागसले सार्व के कि के कि कि कि कि कि कि कि कि कि कि कि कि कि बतुर्या व्यक्तिता विस्तरी ये स्लेहितीय स्वबाग प्रप्राणं अस्त य करण निर्द्त कि का कुले स्कुटे क्य&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>धारजस्त्रीरंतरइत्यादिनात्तावाधाः गवा २०१५नुकः १८ वर्गः ४९२४ छिद मार्टउपन्यस्तव्यस्त छेरा-आंजान २०१५ विषप्रघण स्तंत २५१५ इस्त्य मत्तं ३०८ मा</p>
+<p>11981 र्भान्धताः युर्हे राष्ट्रा राष्ट्र राष्ट्र राष्ट्र राष्ट्र राष्ट्र राष्ट्र राष्ट्र राष्ट्र राष्ट्र राष्ट्र राष्ट्र राष्ट्र राष्ट्र राष्ट्र राष्ट्र राष्ट्र राष्ट्र राष्ट्र राष्ट्र राष्ट्र राष्ट्र राष्ट्र राष्ट्र राष्ट्र राष</p>
+<p>]बाश्रितवाऊवगैविश्वे षम्तंद्वचितावधासाम्तर्नम्वर्गसम्बितस्पयस्तववर्गस्पपर्यस्तर्णः॥यस्वतंवाश्चित बा इन्द्रगी विश्वेषमुत्ते।। संबश्च संबन्धितवा इश्व तेबलंबाश्चितबा हा। तेयो की सिंबसेबाश्चित वाद्वरोगियो विश्विया जतरंत म्पम्लो लंब सत्वा श्वित बाद्धवर्ग विश्वेयम्ल आ म्यवधा युषि ताजगद्दे दि लानियनं ।। यहत्रव वर्गम्पय देम्हले सं करेणे जति। किविशिष्टम्भतद्भन क्रवासियान् - तस्यानयात्र्याबाधया कुनारीनान्हर मद्दनन्हर याचतुर मिछायेना कुस्तदून हर्गित्पर्था तस्पाव र्गसद्गन्स्वगमिनसमन्दितेथुक्र सद्नेन्द्रवर्गसम्।वतरत्नस्पूर्णवेववर्गस्पम्दलप्रयुप्तवर्णनि वनीत्येर्था (गंबां ३ • ८ / वार्ग २४ ८१४) लेबा श्रिनबा ऊः ५ प्वर्ग भा १२४ न्यस्तव्यस्त छेरा आछेर माहरपं भर्दार्थ प्रिय्यक्त द्रिय क्रम्प्रती भरा रेयमवधारितः मरिव ३०टी बार्डः भयहत्र तरे रेय हन्द्रत्न नयनसंद्रन्त्वगर् सार्ग्तनस्त्रत्या भाषात्र्य्यक लयहात्रात्वा भाषात्र्य्यक लयहात्रात्वा भाषात्र्यक स्तर्भ्यात्रात्वा भाषात्र्यक स्तर्भ्यात्रात्वा भाषात्र्यक स्तर्भ्यात्रात्वा भाषात्र्यक स्तर्भ्यात्रात्वा भाषात्र्य होबते 124 स्वर्मछदान्मं छेट्साहत्रपं ५५/३९५ तम्भ्या द्वनुश्व नारिवा दश्विक्र से सम्ह अस्यस्वर्म्मछदान्मं छेट्साहत्रपं ५५/३९५ तम्भ्या द्वनुश्व नारिवा दश्विक्र से सम्ह अस्यअस्य वर्ग ५३ १९ सेन ३० ए बर्गे १२ न्दर्भ छेट्साहत्रपाद्व त् मंप्रहत्मः मस्तेतुवलेनियुतः । छित्रेये। द्रलीतियोः ह्यां प्रितरे सनाह प्रहच्य भलंगाववधा १७७२ भाषां ताबद्धनुस्त्रे नुजेत्र अहयस्पकृत्यनातत्वातत्रचतुर्स्ते कृते र हण्डुले अध्यमे मुझस्य ्याः भत्तवान् जाप्रात् दृहिरगनुतम् वयाबल्यितं कर्रामानं भातकर्णा रेखाव छन् स्पहीत्र स्पम</p>
+<p>ज जोतदित रोक रणीइ मप हो प्र करमरने बाचधान्न माध्यासध्य त्राया&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>11 व्यामानयनं "परिधेः २२ हर छिदिररे राखना लस्ट के ग्रीति २२४७ जान सुर्णवेद्र हप्रिचेरितः के उक स्पवजाले गोलस्पूर्णनदत् च फलं रेष्ट जेवाम्नि द्ये कर्ज़ जेत्ते न वातिनिष्यनगोध्नगत्रियनारव्ये॥ प्रतत्तेत्रेवर्त्तु वत्त्रेत्रेवासपादः विस्तार्चनुर्धत्रणाः मरिधिगु लितः य रिणाह्ट्तः मन्द्र अयदीत्र प्रभितंत्रवति। तन्छलं वेदेः सुर् वसुत्रिष्टि गितं गेलम्प तौ १९४४१९१ गुगिते जाते भूट ५८९ - त्रक्ते तर्धा गोत्र मध्य घन फर्ते १९८ - प्रवारां तर्रगा५ १९५० - द्वरणसत्र २५०० ॥ व्यास स्पंबगेजनवान्त्र निद्ये स् १९८ - स्विं फ्रेंस्य येच सर्छत्रके गहराइते राज्य हुतेथवास्पात्स राज्य त् त्वादिताछतगुरोते।पंच मर्क्रज केम्र केप्रेचयबि इतेस्त्यो म्हे छेप्रतेज वति। अप्रवीव्यातम्प वोकिराइत एबादवात्रिरी गिनेवान्न हतेच नुद्वात्रिक्रे वा बरारयाण्यं प्रवृत्ति यो ग्पंस्कृते कि विसांत रंग्रतंम्पात् जनति । घन् ठितेवासदत् । घनो छतो पोवास घुनी छतम समय द्वेघने छत्र वासदेखे निजेयाकविंग्रोत्रायुद्धनिज्ञात्मीयोयः एकविंग्रात्राः एकविंग्रतितमानागक्तेनमहितनित्धर्थे॥ - गेलफ्र मधनात्मक्र स्पर्धवतिंग स्वनिम्वास स्वनासः १७१वर्ग ४९५ जनेहा जिहते ३९७ । जाने गालफलयना ति करने प्रयोग दिया क्या ति संदर्भ करते तरे था उत् क्या मासव र में किं क्या क्या से क्या के क्या के क्या के क्या के क्या के क्या के क्या के क्या के क्या के क्या के क्या के क्या के क्या के क्या के क्या के क्या के पिस्ततो। दरएगस् रे अम्रो ज्यांच्यास् रे यो गो रे तर घातम् रोवा हिस्त हुनेद्वितिः द्वारः स्पात्रे वासाछराना छरम्छरणाद्यम् छ दिनिद्यं चता दुनी बाग जा वाधवे त्रा रन के दुर के बांस्यमाण प्रवद्तिवर्ते॥ आवासयों गतर मिति हो देशा ज्या व्यास्योग इ तरेण आ वासयोग हैलाम लेवा दिलेगाहा जित्म यें गया से विसार । न रूनसेन म्होरेनऊ&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>धयेदित्यनि्प्रायः। स्थंनः को एगम्छ रात्रांगचत यात्रीन्छ सिन्छित्। श्वतुनिर्दतः।। बाग्र को ए। स्छ राजा जागवेये न (ग्लिमिव्यंदा जागेनहतः)) एवं कतेममयाजाताः परिधयः षडंदो प्रदा जवंती य र्थः । उदा&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-1">
+<p>दी वी चान्यन्। यद्य ष्टां युल्खाया घमितेच्छ ने घाद्वांग्युलघांक प्रमा एगकी टिस्तदाच उसनरवात न्ततुत्पेन्त ने किमितिान्यासः १८११२१११४ प्रमाणे केन्द्रष्टनिर् यवनिति १९१९ र छाहते घमाए नक्ते&#160;<a class="footnote-backref" href="#fnref:p100-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-1">
+<p>नुत्योतीस्तालबिएणोनवतः।उदाहणा गएकविंवातियुतंवातियुतंवात हयंय कुणंगण के पंचष थि युक्र पंचव क्रित वात घ यो धेते छ दि मेति गुएा के बदा श्वतं हि गए कहि ग एग तसवात घ यहे बतिएक वि बातियुनं एक विवात्या सहितं थ्यु दुएं। मां की यस्य छए स्य न्यू सी य छ एं स्व य कु रणं किविशिष्टांपंचषष्टियुक् पंचष्या युत्तं। पंचवर्कितरात यह्यी धनं। पंच निर्वक्तितं जना कतेरातध्यं पंचवर्कितरात् हयंते नजध्ते नलंपंचव क्रितरात घया धृतं। श्रुषिणतिनि रवरी भेजवति तगु एकं आश्वती मैवदेखा बच्चा न्यायः । जा२२९ दियक १९ पर स्परं जा जितयो शितिहा रे ए जाने जे केजात २९ जाना ते के ए पदिवात्या हारेजजे उप रे प्रे के ९९५ के ९९५ के ९९५ के ९९५ के प्रे के प्रे के प्रे के प्रे के प्रे के प्रे के&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-1">
+<p>तीवोधं एकत्राद्दा श्र खर्त रे गु युक्ते रति क ल्पित मिष्ट्रं रता अहारो गु लिती जाती १०१ रा गु ए जि ध्योयजिती सुस् वर्त्रणगताद्वान्य कीताः । दीषं ४ एक के योजिताजात एक व अध्वस्याधन ज कि रिति संता। एवं सर्व्या ख्याहरत ष्टेधनद्दिये छएज अधीत प्रवित्। हे पेदी पां केहरत ष्टे हा रन के स्ववित्या य्वृत्श्वदिजे्छ्एाजब्धीत्तवतः)जुदाहरणस्य प्रायुक्तस्य प्रायुक्तस्यन्यासः न्रुधुः होय्२३हरत ष्टेसिये ३) बोधेन्त्र्य् दीयः जाज्यदार् इये २परस्य जजनामातावस्त ् उपांतिम्न स्वोधें इते गातीरा बाई सदारान्यां शोधिते थ्र श्रीषं भभरमेश्र दिनेसेयतत्तरणलाना केत्याल खिः श्रि घोतुव र्जिताल खिः देयतं द्र्एाजाना घ्र। हेयेंस्यतृ द्र्रां से यतत्तरं त्व्र जनेन स्वेकितं द्राण फलिन च्यू यापुका कोये त्पर्धा छ होतुवक्रिताहीनेत्य दी जाभू दीव२३ तहा गीलचे अञ्चत्र उएग हो २४। तखिलांना दा ३ रतिकते ११ रमेद्दी प्रजेश १० मधोत स्व के देश का खिलि स्व ३ इतिक एग गतालाखिः। जाता उएग ता १६ धनलच्य&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-1">
+<p>कल्प पति शाण्या। अर्थे का शिर्यत्ते पस्ताने युदि मंत्रापरिक ल्पा यः मंश्रिष्ट मंत्रः सुहक उक्ता स्वर्व दिकतः विहिर्तः। ञ्झ्सीस्फुटकटकाः ञ्रश्रेत्तेप्रस्ताने छुदिर्मतायरिकल्पः। यः संक्षिष्ट संतः कुटकउक्तः र्वबिक्ततःविहिनगन्छसोस्फुटकुष्ट्रे-स्पादिति । उदाहर गांगकः यंचनि घ्रीविहतस्त्रिषष्याससाव रियीथमरावरात्रिः दिशाहतः स्पाहिद्वतस्ति घष्याचउर्द्या योबदरा शिमेवनं किरा शिः पंचनिधः एं च निर्धे (ग्रीतः) त्रिष चा बिहू तो जक्तः सन् साववी धः स्थान्स साथको जन ति। मण्वरा जिर्द्र जाह तो द्वा जि उतिनित्तिष शाबिह तो जक्ता मन्द्र उर्द शायकी जबति। वर्वर शाब शिषा सात्र हा गाका ग्वरा विंवदब्दिखन गरीको।एकीयुणाः पंचभन्नपरी अदनार० एकां १५न्त्रयं नामाः विष्ठ हिहादिः । चार्चे कांक रिषिःस सण्ड्यपरमा हरीा' १४ एका २१ न्य्रयंत्ते पः विश्व विसंतः रति। न्यासः । नात्रा १५ हेप २१ नवतिक दविधि&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-47.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: मस्मतं।कथितं।छट्छित्युत्तरकिविजदाहरणं॥ ॥प्रसारेमित्रहैंसवि॥णोयत्राःसुः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+मस्मतं।कथितं।छट्छित्युत्तरकिविजदाहरणं॥ ॥प्रसारेमित्रहैंसवि॥णोयत्राःसुः
+</div>
+</div>
+</a>
+<a href="../lib-wg469-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
