@@ -1,0 +1,582 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2672107-text/the-pariah.html">
+<link rel="prev" href="the-siege-of-gualior.html">
+<link rel="next" href="the-defence-of-chittore.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. THE PARIAH - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-the-pariah" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. THE PARIAH
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Romance of History (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-romance-of-history.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ROMANCE OF HISTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="historical-summary.html" class="md-nav__link">
+<span class="md-ellipsis">
+HISTORICAL SUMMARY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-traveller-s-dream.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE TRAVELLER'S DREAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-idol-of-somnat.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE IDOL OF SOMNAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-royal-merchant.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE ROYAL MERCHANT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-abyssinian-slave.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE ABYSSINIAN SLAVE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rajpoot-marriage.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE RAJPOOT MARRIAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahomedan-nimrod.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE MAHOMEDAN NIMROD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rival-brothers.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE RIVAL BROTHERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-siege-of-gualior.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE SIEGE OF GUALIOR
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. THE PARIAH
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-pariah.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. THE PARIAH
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-the-pariah" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 THE PARIAH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-defence-of-chittore.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE DEFENCE OF CHITTORE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-light-of-the-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE LIGHT OF THE WORLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-prince-and-the-fakeer.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE PRINCE AND THE FAKEER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-omrah-s-daughter.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE OMRAH'S DAUGHTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-revolt-of-the-fakeers.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE REVOLT OF THE FAKEERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahratta-chief.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE MAHRATTA CHIEF
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-the-pariah" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 THE PARIAH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-the-pariah">Chapter 9: THE PARIAH<a class="headerlink" href="#chapter-9-the-pariah" title="Permanent link">&para;</a></h1>
+<h2 id="91-the-pariah">9.1 THE PARIAH<a class="headerlink" href="#91-the-pariah" title="Permanent link">&para;</a></h2>
+<p>hut, unable to rise from exhaustion. Food indeed was to be purchased at the neighbouring town, but he had no money, and no one in the bazaar would sell food to a Pariah. He made up his mind to die. For days he tasted nothing but the roots of a few shrubs which grew sparingly upon the river’s bank. ‘The whole of that morning he had followed a drove of oxen, and collected their dung in order to obtain the few grains of gram* which it might chance to contain. Having washed the ordure, after a hard morning’s labour he obtained about a handful of grain, which he boiled and gave to his wife. He had himself fasted since the previous day. His wife was a young creature, not yet fifteen, though the mother of three children. He loved her with a fondness as ardent as it was merited, and this fondness was now greatly enhanced by the sad circumstances to which they and their children were likely to become victims. The unhappy husband gazed upon the waters of the river as they flowed solemnly onward, his mind absorbed in his own intense<sup id="fnref:p275-1"><a class="footnote-ref" href="#fn:p275-1">1</a></sup></p>
+<p>THE PARIAH, 267 irable? Is it not one continued scene of privation to the pised Pariah? %s he not an outcast from every human comnity but that degraded race of which he is a member? May not be struck dead if he but cross the path of a Brahmin? If hand of tyranny is raised to strike, dare he lift up his to -d off the stroke? If his shadow pass over the ground upon ich the feet of holy men are treading, is it not pronounced uursed, and he doomed to expiate the fearful penalty of having pollution upon the very earth which now denies him susteice? And yet death is a terrible event. What becomes of \: Pariah when the vultures have secured his body, and lis nes are reduced to dust? He has no prospect beyond the we, which shuts him out from all future hope. He has theree no motive for preserving life, and yet he has a natural dread losing it. The certainty, however sad, is preferable to the rible uncertainty that may issue in something worse. The ‘ments of happiness may be found in this world with all its series. If I could provide for those around me I should still comparatively a happy man; I have a wife whom I love, ildren dear to my heart ; could I but give them food, with all is bereavement, I would no longer deplore the condition of a vor Pariah.” These and similar thoughts passed through the mind of the urving Hindoo as he sat before the door of his hovel, gazing with vacant expression upon the river. It was here of great breadth id considerable depth. He was at length aroused from his ental absorption by seeing on the other side a horseman riding full speed towards the bank. He observed the man’s impetuous reer, every moment expecting to see him halt; but no—the ranger urged his steed madly onward and plunged into the river. he current, though not turbulent, was rapid, and he was borne own the stream. His horse encumbered with its load—for esides the rider, it had a large pack upon its back—soon began ) sink under its burthen. The rider perceiving his peril quitted 1e saddle and began to swim tow.urds the shore; but he was eavily clad, and the current proved too strong for him,</p>
+<p>The horse, released from its encumbrance, rose gallantly above the waters, and succeeded in reaching the bank. The man was soon in extreme danger; he could scarcely keep his head above the surface; his struggles were desperate, but it was evident they could not last mach longer. His stomach was already filled with water—his eyes were becoming dim—his senses fading fast; he gasped, turned upon his back, and drifted with the stream. The Pariah, seeing the stranger’s peril, started from the ground, and, weak as he was, ran to the bank opposite to the spot where the swimmer was struggling, and, plunging into the river, with much difficulty succeeded in bringing him to land. The stranger lay for some time insensible ; but by rubbing and rolling him upon the ground, the Pariah finally restored him to consciousness. He looked at his benefactor and pronounced a blessing upon him. “ How is it,” he cried, “that a Mahomedan beholds in his preserver one of a race who consider personal contact with any one not of their own caste a carnal defilement ?” “Pariahs do not think thus. You have been preserved by one whose touch would be pollution to a Hindoo, but which I rejoice to find has been the salvation of a Mahomedan. It is at least some consolation to know that there do exist human creatures who can look upon the outcast without shuddering.” “T see in you the saviour of my life, and that is to me paramount over all the poor considerations of rank. Civil distinctions, when they destroy social obligations, are a bane; J am willing, i€ he will permit me, to share the hut of the Pariah.” “Stranger, you can only have a starving man’s welcome. I am fast going to a better or a worse destiny—a worse I am taught to believe, for death secures no favourable change to the contemned outcast. In yonder hut is my wife with three children dying. Would I could offer you a better asylum.” “Perhaps my salvation may involve yours, I hope to bring you relief. My horse has reached the shore in safety, and it bears a supply of provisions. Come, let us to your home.” The eyes of his preserver glistened, he touched the ground with his fingers, placed them against his emaciated forehead, and,</p>
+<p>THE PARIAH. 269 murmuring a blessing upon the stranger, led the way to his miserable hovel.; Upon entering, the first thing that struck the stranger was the wife of his deliverer stretched upon the ground apparently in the agonies of death ; by her side lay two children of the several ages of two and three years, and at her breast was a third attempting to draw that nutriment which the bosom no longer supplied. A tear started into the eye of the husband and father as he saw his guest’s cheek wet with the ready tribute of sympathy. The horse having reached the bank, had with the common instinct of its nature gone to the Pariah’s hut, where it was standing when its master entered. Having taken off the pack, the provisions were produced, which consisted of cold meats, rice, and a few condiments, with some bottles of Persian wine. The rice was spread out in the sun and carefully dried; meanwhile a small quantity of wine was poured down the throats of the youthful mother and her children, after which they were sparingly fed by the anxious husband, who likewise assuaged the pangs of his own hunger. He and his family rapidly revived after this seasonable administration of relief. Some hours after the stranger’s rescue from the river, several horsemen appeared on the other side; but seeing that the stream was not fordable and too wide to cross with safety they retired. That very night the Pariah’s guest complained of restlessness. His sleep was disturbed, his throat parched, his pulse unequal. and his skin dry. He lay upon some withered grass in the corner of his preserver’s hovel, covered with a shawl which he usually wore round his waist. By the morning he was in a high fever; it augmented rapidly. For several days it increased until he was in a state of delirium ; in proportion as he grew worse the starving family got better. Among the things in the pack, belonging to the stranger, was a small bag containing six thousand rupees in gold. When the provisions were exhausted the Pariah took from this store what was necessary to obtain the requisite nourishment for his family and his guest; this he procured from the neighbouring town, but did not appropriate a rupee beyond what their domestic exigencies demanded. He attended his guest with a tenderness and attention inspired by his natural kindness of heart and the obligations which he felt under to him for the salvation of his family from starvation. His wife united her attention to his: they feared for their benefactor's life. They watched by him night and day. His constitution at length overcame the fever, and he rapidly recovered. When his senses returned, he blessed his preservers for their attention. The Pariah placed his bag of money before him and accounted for every pice that had been bestowed. ‘The invalid was several weeks under the humble roof of his preserver before he could proceed on his way.</p>
+<p>During his recovery, he had a full opportunity of witnessing the character of his hosts. Both had recovered their natural health. The wife was a small delicate creature, gentle, pretty, with a light graceful figure, and an extremely placid countenance. The man was young and vigorous, short but well knit, and exhibiting a frame capable of great endurance. Their eldest child was a girl scarcely three years old, and beautiful as a cherub. Nothing could exceed the perfect symmetry of its little limbs, and both parents seemed to look with pride upon the budding beauty of their offspring. “My worthy host,” said the stranger one day to the Pariah, who was seated beside him smoking a small portion of tobacco - rolled up in a plantain leaf, “I must shortly leave you. This humble dwelling has been my security, as ao one would think of seeking the fugitive in the hovel of a Pariah. You have ministered to me during sickness with a kindness which I never can either forget or repay.” “ Nay, our attentions have been more than repaid by preservation from a terrible death, and had not that been the case they would have been sufficiently requited in your high appreciation of them.” - “You know not whom you have harboured.” “Nor do I seek to know: it is enovgh for me that I have saved the life of a fellow-creature. To me it is quite a matter of</p>
+<p>THE PARIAA. 271 indifference who or what you may be; you have proved my benefactor and I shall never forget that I am indebted to you, not only for my own life, but for those lives which are far dearer to me than my own.” “To-morrow I must quit you. It may perhaps be some conylation to you to know that you saved the life of the Emperor [umayoon. I have been driven from my throne by a rebel, and must cast myself under the protection of some foreign power ntil I can regain it.” The Pariah and his wife prostrated themselves before the Mogul the moment he had proclaimed his regality. “Rise,” said the Emperor, “(and receive my benediction: take this ring and this gold, and may it in future keep you from the privations to which you have hitherto been exposed.” Saying this, he took from his finger a ring bearing a large ruby of considerable value, and put it into the hand of his host, together with a bag containing two thousand rupees in gold. This was a fortune to a needy family, a provision for life, which they acknowledged with tears of grateful joy. Being now sufficiently recovered to proceed on his journey, the following morning the Humayoon mounted his horse, and quitted the Pariah’s dwelling with prophetic sadness.</p>
+<p>ROM this moment the Pariah’s tamily prospered. With the</p>
+<p>Emperor's benefaction, he purchased a large quantity of cattle, which he fed with grass from the jungles. By selling these he soon increased his two thousand rupees, and ina few years, by a course of active industry, becamea wealthy man. His daughter Vhahil realised, as she grew up, the promise of her babyhood. Her beauty was the theme of every tongue, yet no one sought alliance with the Pariah, and sue remained unwedded, which to every Hindoo woman is the sum of human misery. All the members of her own tribe were poor destitute objects, from a union with whom her soul sickened, and she in vain directed her thoughts to becoming the bride of a man of caste. She considered her case deplorable, and began to pine in secret at her unhappy lot.</p>
+<p>Her father was grieved to observe her sadness, but could not alleviate it. He perceived that the web of life was a tangled tissue, which never could be perfectly unravelled. The very fortune which had elevated him above his compeers, had already put forth the buds of misery that seemed but too likely to blossom and ripen into fruit. It began to be clear to him that a man may be as wretched under the bright sun of prosperity, which may scorch and wither his peace, as under the cloud of bereavement, where oft amid the darkness a faint light glimmers that imparts a momentary joy, the more exquisite in proportion to the briefness ofits duration. He had become wealthy, but his riches, elevating him above the society of his fellow outcasts, rendered him comparatively a solitary man. They had placed a bar betwixt his child and that blessed boon which is the inheritance of all God’s creatures,—the union of hearts in a bond of reciprocal affection. She was excluded from the greatest of immunities to the Hindoo, the privilege of perpetuating her race, unless by an alliance which her proud but sensitive heart could not stoop to embrace. Many a Pariah had sighed in vain to win the affections of the beautiful Yhahil, but she could not yield to solicitations coming from beings who were but too commonly little above the brute in understanding and familiar with habits which outraged humanity. Hers was no unnatural pride, but she saw in the members of her own tribe much to pity, and nothing to love. Fortune had raised her above them, and she could not stoop to an alliance with those who often fed upon the garbage cast to beasts of prey, and had no yetter home than the perilous retirement of the jungle, where, in common with creatures of rapine and of blood, they shared a precarious abode. Though the Pariah could bestow upon his daughter a dowry that would have rendered her an eligible object of alliance had she been blessed with the proud distinction of caste, no one out of</p>
+<p>THE PARIAH. 973 her own tribe proposed for one of the loveliest specimens of nature’s craft that could be exhibited to the admiration of man :—the -gentle girl was doomed to pine in utter hopelessness. A young Pariah had sighed in vain for the love of the beautiful Yhahil. He had sought her notice by every attention, but her averted eye and compressed lip showed that he had no place in the affections he sought to win. He was a well-looking youth, with an elevation of mind and a natural refinement of character much above the generality of his race; still he was not beloved. He, nevertheless, laboured with unwearying assiduity to thaw the frost that seemed to have incrusted the heart of her for whom he would have gladly died, had such a sacrifice been demanded of him. Whenever she quitted her home he was sure to be in the way with some humble offering ofattachment, which she invariably refused with gentleness, though in a manner that showed her sincerity. “ Yhahil,” he one day said, “ why am I despised ?” “You are not despised, Goutama ; not to love a man is not to despise him, and you know that our affections are not in our own keeping.” “But why can you not love me? ‘You cannot desire to live unmarried ; and where will you find a husband, if you do not wed a Pariah &gt;” “It is true, indeed, that I would be married; but I must find a husband whom I can love, otherwise I shall submit to the curse of maidenhood,—for I never could attach myself to a man who had not obtained an entire ascendancy over my heart.” “But where do you think of seeking for such a man, if you reject the whole race to which you and your family belong ?” “If I find not a man of caste, I tell you honestly I shall never marry.” “Alas 1 Yhahil, you would spurn from you one who venerates the earth you tread upon, for ~ phantom which you can never possess. Would you marry a Brahmin only because he ig a Brahmin ?” “Not without he had won my affections; but, in truth, the INDIA, T a74 sHE PARIAH. degradation attached to the Pariah excludes him from those affections.”</p>
+<p>“Would you refuse to wed a Pariah if you loved him ?”</p>
+<p>“ Certainly not, if I loved him, but I never could love kim. You, Goutama, would have secured my affection, if it had been possible that it should fix upon one of your tribe, but it is not; I feel my blood curdle at the very name. My repugnance is invincible. We are outcasts, and I would live united by that social bond which would make me a member of a respected community.”</p>
+<p>“ Alas! you are preparing a load of misery for yourself, as well as for one who would gladly endure it, provided he could bear it in conjunction with you. I see nothing but a gloomy prospect before us both. Will you afford me no hope ?”</p>
+<p>“It were hypocrisy in me to encourage hope, as I never can become your bride ; fate has placed an impassable bar betwixt</p>
+<p>“ Nay, not fate, Vhahil, but woman's pride.”</p>
+<p>“ As you will. The bar is nevertheless fixed, and there is no removing it. Seek, Goutama, some worthier object, and leave me to my destiny.” Yhahil’s parents were unhappy at not seeing their daughter married. She was in her fourteenth year, and still a maiden. She was their only girl, and tenderly beloved by both. The father would have gladly seen her united to a man who could have borne her into society which she could not be considered to contaminate ; but, rather than she should not be married at all, he would willingly have consented to her becoming the wife of a Pariah. Among Hindoo women celibacy is the greatest stigma they can undergo; nevertheless the beautiful Yhahil was determined to bear the stigma, since she was precluded from becoming the wife of a husband who could lift up his head among his fellows without exhibiting the brand of pollution upon it. Goutama, who had aspired to her affections, was an amiable youth, but poor in circumstances, and necessitated to labour in the most degrading vocations, in order to satisfy the demands of</p>
+<p>THE PARIAH. 275 nature. His general employment was that of scavenger in a neighbouring village, to collect cow-dung to plaster the floors of the poorer and lower caste of Hindoos, to prepare bodies for the funeral pile, and similar degrading avocations, The lovely girl whose heart he sought to win was repelled from him by the very necessities of his condition, and though she acknowledged him’ amiable, and occasionally admitted him to her presence, she could not look upon him without a sickening revulsion of heart. She felt ashamed of her feelings, but was unable to control them, and her coldness frequently wrung tears of deep distress from the rejected suitor. Her mother pitied him, and would gladly have consented to her daughter’s union with him, had she not perceived.the girl’s untractable repugnance. Observing this, she could not forbear offering some gentle expostulations. “Vhahil,” said she, one day, “why, my child, do you look so coldly upon poor Goutama? He loves you: is not that enough to endear a man to a woman’s heart?” “No, my mother. We cannot prepare the channel for the current of our own feelings ; they will take what course they list. We may control them, nay, we may master, but cannot change them ; they are independent of our will. I cannot love Goutama, and will never wed a Pariah. In this world if there be little happiness, there is, at least, a choice of miseries, and mine shall be those arising from unwedded life, rather than from a union which could never render me happy.” “ But why should you seek to elevate yourself above the condition to which you were born?” “ Because it is one of acknowledged disgrace. No mortal was ever born degraded, and the stigmas imposed by conventional prejudices I am unwilling to sanction by perpetuating them. I would emerge from the atmosphere of social degradation by which Ihave been for years surrounded. I feel within me the elements of that nobility which is indig.nous in every living soul, the nobility of mind, and have a strong presentiment that I shall 276 THE PARIA. elevate myself above the present abasement to which destiny seems to have consigned me.”</p>
+<p>“ Daughter, these are dangerous sentiments to encourage ; they will plant thorns in your bosom which you will find it difficult to pluck out.”</p>
+<p>“Tf the thorns are there, the roses will grow upon them, and I am content.”</p>
+<p>“ But is it not better to have the humblest flower blossom within your heart, than to find nothing but the bitter root growing there, which puts forth neither flower nor fruit ?”</p>
+<p>“ Those joys, my mother, are the sweetest which have sparkled from a cup impregnated with the bitters of affliction. Enjoyment is enhanced by suffering, and I trust I am only passing through the ordeal of the one, to bring me into the enviable inheritance of the other.</p>
+<p>The mother forbore to urge a measure to which she saw her child so decidedly opposed, but her disappointment was severe. She feared that her daughter would never perpetuate her race, and that she was destined to be the parent of a degraded offspringdegraded even among the outcasts of the Hindoo population. The father was no less unhappy, but he did not interfere with the prejudices of a beloved child. In truth, he felt the force of these prejudices, and forbore to divert them. He was a wealthy man, and there was no moral reason why she should not pursue the bent of her own conscience, when it did not Jead her into practical dereliction. Yhahil was thus left uncontrolled to follow the impulses of her own feelings. One morning she was bathing in the river with a female attendant. While standing in the water, draining it from her long flowing hair, a scream from the woman beside her directed her attention to an object which paralysed her with horror. A large alligator was rushing towards her with the velocity of a sunbeam. She shrieked and closed her eyes; in a moment a plunge near her caused her to look up, and she beheld the unhappy Goutama in the creature’s jaws. ‘I have saved thee, Yhahil,” he cried faintly, and the monster immediately plunged with its victim beneath the</p>
+<p>THE PARIAH. 877 deep dull waters. The surface was slightly tinged with blood; a few bubbles rose, which were the only indications of what was passing below.</p>
+<p>The lovely Pariah made the best of her way to the bank, upon which she fainted. Her woman had witnessed the magnanimity of Goutama. Happening to pass at the moment of the alligator’s approach towards its intended victim, he had marked her pen, and, plunging into the stream, preserved her life at the expense of his own.</p>
+<p>Yhahil returned to her home in tears. She thought that such a man should have been reserved for better things. She felt she could have loved him had he not been a Pariah, and his melancholy death cast over her spirit a gloom which did not readily subside. The intensity of his passion, proved by the sacrifice of his life, awoke in her bosom the tenderest sympathies. Still there was no disguising from her heart that she could not have married him, even had he escaped destruction, while that moral blight was upon him which rendered him an object of public scorn, and ot silent, though undeserved, reproach. Time sped on, but there was no change. ‘The desolation of sorrow had passed over the outcast’s dwelling. His wealth was no blessing. He bowed to his idols in vain ; they heard not his supplications, and his prayer returned to his own bosom. He still pursued his occupation, and money was daily added to his stores, but this did not render him happy. His daughter, the child of his tenderest attachment, was alone in the world, and with all his gold he could not purchase for her the boon she sought. The death of poor Goutama, whom he respected for his worth, had cast a cloud over his peace. But for his noble sacrifice, the father would have been doomed to mourn the loss of a daughter, of whose virtues he was proud, and of her beauty vain. He presented the family of Goutama with a compensation sufficient to secure them from want for many a year, but this did not restore the son to the bosom of an anxicus parent. One night as Yhahil flung herself upon her couch, she Jaid her’ head upon a large snake which was curled upon her pillow, Feeling the cold lubricous surface she suddenly raised herself, when the reptile rose, and, extending its hideous crest, wound itself gently round her neck. She was riveted to the spot ; every muscle in her body became rigid, all vital action appeared suspended as she felt the venomous reptile spanning her neck within its horrible coil. She did not move; her breath was arrested, and her eyes fixed in mute horror, when the snake, gliding down her shoulder, passed round her arm, slid upon the palampore, and made its escape. She was uninjured. It was some time before she recovered her self-possession. Her women were summoned, and the apartment examined, but there was no snake seen. She lay and mused upon the circunistance. Not being free from the superstition prevalent among her race, the circumstance affected her deeply. Her escape was one of those incidental chances of good fortvne which occur once in an age. She had lately twice escaped death in its most terrible form. The gods of her country had surely heard her and her father’s prayers, and reserved the degraded Pariah for some future destiny. Her pulse vose with the excitement of her feelings. She could not sleep, but visions, almost palpable to the senses, passed before her. Although awake, she seemed to behold objects with all the accuracy and definite precision of sensible perception. Towards morning she slept. Her dreams embodied the objects of her waking thoughts. She fancied herself surrounded by the pageantries of a court, and that thousands of her fellow-creatures bowed the knee before her. She was no longer an outcast—no longer a disgraced mortal, but a distinguished and adored woman. She awoke from the excitement caused by her dream, rose from her unquiet couch, and went forth to hail the rising sun, which marched up to heaven in its splendour as if in mockery of human woe. She looked upon the glorious orb, her heart dilated, and she became a silent worshipper of its glory.</p>
+<p>979</p>
+<p>BOUT a coss from the Pariah’s dwelling lived a jiggerkhar or liver-eater, who was looked upon as a pythoness throughout the neighbourhood, having the power of foretelling future events,</p>
+<p>“ One of this class,” says Abul Fazil,* “can steal away the liver of another by looks and incantations. Other accounts say, that by looking at a person he deprives him of his senses, and then steals from him something resembling the seed of 4 pomegranate, which he hides in the calf of his leg. The jiggerkhar throws on the fire the grain, which thereupon spreads to the size of a dish, and he distributes it amongst his fellows to be eaten, which ceremony concludes the life of the fascinated person, A jiggerkhar is able to communicate his art to another, which he does by teaching him the incantations, and making him eat a bit of the liver-cake. If any one cut open the calf cf the magician’s leg, extract the grain, and give it to the afflicted person to eat, he immediately recovers, These jiggerkhars are mostly women. It is said, moreover, that they can bring intelligence from a great distance in a short space of time, and, if they are thrown into a river with a stone tied to them, they neverless will not sink. In order to deprive any one of this wicked power, they brand his temples and every joint in his body, cram his eyes with salt, suspend him for forty days in a subterraneous cavern, and repeat over him certain incantations. In this state he is called Datchereh. Although, after having undergone this discipline, he is not able to destroy the liver of any one, yet he retains the power of being able to discover another jiggerkhar, and is used for detecting those disturbers cf mankind. They can also cure many diseases, by administering a potion, or by repeating an<sup id="fnref:p288-1"><a class="footnote-ref" href="#fn:p288-1">2</a></sup> incantation. Many other marvellous stories are told of these people.”</p>
+<p>Yhahil had heard many things related of the extraordinary woman already mentioned, though she had never seen her. Impelled by an unconquerable impulse, she determined to visit her. The woman was reputed to possess a singular faculty in tracing human destinies, and was said to have foretold events which had taken place after a considerable interval of time. It was likewise reported, that some of her practices were of a less innocent character. The death of more than one person had been attributed to her, and yet she was held in such awe that no one dared to molest her. When a violent hurricane ravaged the land, it was declared tc be of her producing. When famine spread devastation over the country, it was attributed to the jiggerkhar, and not a serious casualty happened, but the blame was attached to her. She was, therefore, shunned and dreaded by the whole country around.</p>
+<p>One day about noon Yhahil sought the abode of this prophetess. It was a deep cavern, near the base of a hill. No human habitation was near. Situated on the north side, the beams of the sun were excluded from it. At the entrance were scattered several large fragments of rock, as if casually flung there by some violent convulsion of nature. Not a shrub or particle of verdure was visible within at least fifty yards of the cavern. Lizards crawled about the stones, and snakes were occasionally seen to glide for a moment from their rocky retreats, and retire at the sound of human footsteps. The whole place had an aspect of desolation, perfectly concurring with the life and character of the unnatural being who inhabited the cave. For years the place had been trodden by no foot save her own. Yhahil, with a trembling step, approached the den of the prophetic hag. The old woman was seated on a fragment of rock which lay just in front of her dreary dwelling. On her lap was a Pariah dog, blind with age and disfigured with mange. As the lovely girl approached, the squalid brute raised its head, and commenced a shrill continuous howl, and, when it had finished, began licking its mistress’s face with</p>
+<p>THE PARIAH. o8r disgusting familiarity. Having finished this canine caress, it resumed its howl in a still louder key. Yhahil undauntedly approached, but, on a nearer scrutiny, was for an instant repelled at the sight of the object whom she had come to consult upon the events of the future. Never was anything akin to humanity so perfectly hideous. She might have been taken for any age above a hundred years. She seemed almost to have lived from eternity. Her whole aspect was so essentially old, that every mark which in age so frequently conveys an association with youth was entirely obliterated. She appeared the withered consort of old Time, with whom one might have imagined she had travelled through all the cycles of duration. Every feature of her face was frightful. Her hair, matted and grizzled, fell upon her shrivelled shoulders in long thin wisps, like the dull wiry grass which occasionally hangs from the crest of the sun-scorched rock. Her forehead appeared as if it had been crimped. The wrinkles were so near together, that a needle’s point could scarcely have been inserted between them. The skin clung so close to her cheek-bones as to develop the grim anatomy of her visage with a minuteness almost appalling. Nose she had none, but the slight indication of it which remained showed that such a member had once a “local habitation” upon her now revolting countenance. Her eyes were so deeply sunk into her head, and the lids approximated so closely, that the dim lurid orbs were scarcely discernible. When Yhahil reached the spot where the jiggerkhar was sitting, she flung a gold mohur* into her lap, saying, “I seek a boon, mother.” “Thou shalt have it, maiden,” said the hag; “thou knowest how to solicit a boon. Silence Parvati,” she said to the dog, which was again beginning to howl, “canst thou not distinguish the voice of a friend—peace, churl! What wouldst thou ?” “J would know of the future, -uother, into which thy dim eye<sup id="fnref:p290-1"><a class="footnote-ref" href="#fn:p290-1">3</a></sup> can pierce with the clearness of a star. I stand upon this world as upon a pinnacle in the midst of a blasted wilderness, whence I can behold nothing but sterility beneath, and vague unfathomable distance above.”</p>
+<p>“Those who would know of the future, child, must buy the knowledge at a heavier cost than a meal of rice.”</p>
+<p>Yhahil threw another gold mohur in the sybil’s lap.</p>
+<p>“Vou are a liberal probationer, and deserve a good reckoning in this life, and a happy change in the better. Follow me, and you shall know more.” Saying this she entered the cavern, and the dog limped after her. The entrance was so narrow as to admit only one person at atime. Yhahil followed the old woman undauntedly, but when she stood within the cave her heart sickened. It was so dark that, three yards beyond the entrance, all was involved in impenetrable gloom. The pythoness was no longer visible, but her hoarse cracked voice was audible through the intense darkness of the cell, the rugged sides of which reverberated it with so terrible an echo, that the terrified girl started, sickened, and would have fallen; but drawing a deep sigh she brushed the gathering dews from her forehead, and in another moment had braced her mind to the necessary pitch of high resolve that defied all future suggestions of terror. “‘ Now tell me,” cried the crone, ‘‘ what you especially seek to know.” “Tam a Pariah, mother.” “That I need not be told, nor how the Pariah became rich. The eye that looks beyond the confines of this world can be no stranger to what passes within them.” “Can you read my thoughts ?” “ Ay ;—thou wouldst marry a man of caste, but that may not be ; yet shalt thou wed.” “ Never, I would sooner perish than wed a Pariah,” “That thou wilt not do, and yet marry. Brahma never brought so comely a creature into this world to discredit his creation. Thou wilt be a propagator of beautiful sons and daughters ; but I must look more closely to the lines of thy face through the dark-</p>
+<p>THE PARIAH. 283 ness that now surrounds thee, before I can obtain a true sign of thy destiny. I must read the stars too, and that can only be done at night. Come to-morrow by this time, and thou shalt hear more ; but let thy sleep be gentle: there is already a fair augury for thee. Parvati, conduct the Pariah to the light.” The dog immediately trotted from the dark extremity of the cavern, and, placing itself just without the entrance, gave a single short bark.</p>
+<p>“You are summoned ; to morrow you will hear a more copious record. The volume of futurity is not read in a moment; its page is filled with characters which require the sage’s expounding. Come to-morrow, and do not forget your gold. If you would learn the secrets hid in the bosom of time, you must pay the price,”; Yhahil was disgusted at the impatient covetousness of the jiggerkhar, but her anxiety had become so predominant that she determined to purchase the promised prediction at whatever cost. She hastened to her home under a new but agreeable excitement. Like all her race, though naturally of a strong mind, she was superstitious. Superstition, in fact, was inseparable from the dogmas of that idolatrous creed in the belief of which she had been reared. Her two singular escapes from death had impressed her mind with a solemn assurance that she was fore-doomed to something uncommon. The impression haunted her, and she was impatient for the morrow, to hear her anxious long. ings confirmed by the oracle of the pythoness. Her father remarked the unusual vivacity of her manner, and was pleased, as it encouraged a hope that the root of her prejudice was losing its hold in her heart. The mother was no less overjoyed, and the outcast’s home was for that evening a scene of joy. By noon the following day Yhahil was again at the jiggerkhar’s dwelling. The crone was seated as before with the mangy dog upon her lap, and, as the anxious girl approached, extended her hand, exposing her withered palm. Yhahil placed a mohur upon it, but the long fingers did not close over the gold. The coin remained unclutched, yet the hand continued extended. The hag’s countenance darkened, and her eye emitted a fierce lurid glare, 284 THE PARIAH. Another mohur was placed upon the former. The fingers immediately compressed the two pieces of pure mintage, the old woman’s countenance relaxed into a subdued expression of gratified avarice, the dog again licked her face, as if it participated in her satisfaction, and, rising, she said, “ Follow me.”</p>
+<p>Yhahil entered the cave as she had done the preceding day, and remained some minutes without hearing a sound. At length the old woman’s voice was heard through the gloom as before.</p>
+<p>“The volume of futurity is still clasped. In the broad skies it is written that I shall read further, and that you shall know further, but not now; come to-morrow at this time, and you will ascertain what you seek to be informed.” ‘The disappointed girl retired from the cavern, deeply mortified; but there was something too terrible in the aspect of the jiggerkhar to render expostulation prudent. She therefore departed without uttering a word.</p>
+<p>For several days the same mummery was repeated and the same pretences urged ; the same fee was received at every visit. At length the crone, perceiving that the patience of her victim was gradually waning, promised her with an asseveration of blasphemous solemnity, that on the morrow her doom should be read upon paying a double fee.</p>
+<p>Yhahil had now proceeded too far to retreat, and on the following day she appeared once more at the jiggerkhar’s den. The prophetess was seated as usual before the entrance, and received ner visitor with a smile, as the latter dropped ten gold mohurs into her filthy hand. She now took from her pocket a snake, and shaking it by the throat with her finger and thumb, made it hiss violently ; then muttering a few words she entered the cave, and and desired the anxious Pariah to follow. This the latter did without emotion, having so frequently obeyed the injunction, without witnessing any terrifying result. In fact, her anxiety had now reached to such a painful climax, that she felt reckless of all consequences, and stood with unshrinking firmness in the presence of one possessing, as she imagined, the awful power of divination. She had not remained long within the cavern when she heard</p>
+<p>THE PARIAI, 285, the snake hiss; the dog uttered a heavy moan, a sudden flash was seen to break through the gloom, and a stream of blue light rose from the floor: the whole space was illuminated. The old woman stood behind the flame, which shone full upon her unearthly form, throwing over it a pale grey, quivering radiance, which added tenfold to the natural hideousness of her aspect. The snake was coiled round her neck; a guana* crawled at her feet, where the dog lay with its head erect, looking into her face. Yhahil blanched not, though every drop of her blood appeared to recede with a sudden gush upon her heart. “The word of divination comes,” said the sybil. ‘Your destiny has been perused, and it will be as fruitful as you have been liberal. You will not live a maiden, dnd you will die ennebled. Go to the Mogul capital, and look for the consummation of a blessed lot, or remain where you are, and perish an outcast. Go,—your doom has been read.” The light now gradually faded, and the place was involved in intense darkness. Yhahil quitted the cavern. Absurd and evident as the juggle had been, she was fully impressed with a notion that she had heard the voice of an oracle. Her bosom swelled with joyous anticipations. She seemed to tread on the clouds as she sought her home. For days her spirits were so buoyant that her parents became uneasy: the excitement, however, at length subsided, and she appeared to have become rationally happy. This was an event of real gladness to the delighted father, a feeling also in which the mother fully participated.</p>
+<p>Y father,” said Yhahil, one day, “I have a great desire to visit the Mogul capital.” “Why, my child?”<sup id="fnref:p294-1"><a class="footnote-ref" href="#fn:p294-1">4</a></sup> 286 THE PARIAH.</p>
+<p>“Because the Mahomedans have no more antipathy towards Pariahs than they have towards the castes; and among them our wealth would gain us respect, though our social degradation did not.”</p>
+<p>“Well, I see no objection to the change. As you know, I once saved the Emperor’s life, and his liberality upon that occasion was the source of all my present wealth. For a while he was a wanderer in foreign countries ; but he has since resumed his throne, and governs his subjects with equity. He might chance to remember and acknowledge the outcast, though princes have not the credit of awakening unwelcome recognitions. We will go: any change will be for the better, and at Delhi the facilities of traffic are great.-—We will go.”</p>
+<p>‘The wife, who was obedient to her husband in all things, made no objection, and the Pariah family were soon settled in the Mogul capital. Ina populous city, where beauty is sought after and admiration easily won, the personal attractions of Yhahil could not long remain a secret. The beautiful Pariah was continually spoken of, and at length the reputation of her attractions reached beyond the immediate neighbourhood in which her parent had taken up his abode. She seldom quitted the house that there was not a buzz of admiration ; and as it was not the custom of her tribe, as of women of caste, to appear seldom abroad, and then always with the face covered, she was seen every day, and the fame of her beauty spread rapidly over the city. Passing one morning through the bazaar, which was greatly crowded, she was struck down by the pole of a palenkeen. The person within having been immediately made acquainted with the accident from the cries of the crowd, ordered his bearers to stop, and proceeded to the sufferer’s assistance. Commanding her to be put into his palenkeen, and having ascertained where she lived, she was carried home, he walking by her side. The father, surprised at witnessing so unusual a cavalcade approaching his door, rushed out with instinctive apprehension of mischief. Upon seeing his daughter, he began to make heavy lamentations, until he heard her assurances that she had only</p>
+<p>THE PARIAH. 287 been stunned ; and quitting the palankeen she speedily removed his alarm. The stranger was invited to partake of some refreshment, which invitation he did not decline. He was evidently a Mahomedan of rank; and the Pariah was flattered at secing a man, to whom the multitude bowed in homage, seated at his board, from which all but outcasts had been hitherto excluded. The guest at length retired, after having signified that he should occasionally repeat his visit, which was anxiously pressed by the parents, and seconded by their daughter, not without that silent eloquence of the eyes, which speaks with a sweeter emphasis than the tongue can impart to words. It was soon ascertained that the gallant Mahomedan was the son of Beiram Chan, prime minister of Humayoon. This adventure naturally led to an intimacy; and young Beiram could not behold the beauty of the Pariah’s daughter without feeling his heart moved. We was young and handsome, full of generous impulses, though too apt to be driven by those impulses beyond the strict line of prudence. He was an. object of admiration among the chief ladies of the Emperor’s court, yet he had not fixed his affections, though they had several times wavered between two or three Mahomedan beauties. The lovely Yhahil at once decided him. Tie had seen nothing among his own countrywomen to approach her transcendant loveliness ; his resolution therefore was soon fixed to give them all up, and cleave to the charming stranger. This, however, occurred to his sober reflections as likely to involve hin in considerable perplexity. It would never do for the son of a Mogul noble to ally himself with the daughter of an outcast, except by those temporary ties which may be ruptured at will; and, even upon any terms, it would not, he knew, receive the approbation of his family. He did not for a moment imagine that Yhahil would refuse the sort of alliance which he meant to propose to her, feeling conscious that he was not indifferent to her, and knowing, as she must do, the impassable barrier to 2 conjugal union between them. Their eyes had exchanged those glances which are the precursors of a declaration on the one hand, and of acceptance on the other: still he hesitated to avow himself, being unwilling hastily to rouse the indignation of his parent.</p>
+<p>Yhahil’s father and mother had observed the reciprocations o} attachment which had been mutually manifested by their daughter and the Mogul minister's son, and knowing the stern severity of virtue which governed all the actions of their beloved child, they looked forward to her ratifying the conquest, which she had evidently made, by becoming the wife of a Mahomedan noble.</p>
+<p>“ My girl,” said her father, as he one day embraced her with anxious tenderness, “I still hope to see my home blessed through you. You have, I trust, won a good man’s love.”</p>
+<p>“Of whom do you speak?” asked the daughter, with a fluttering heart. “ The minister’s son.” “He has never avowed his passion.” “But it needs not the tongue’s avowal to confirm the evidence of a silent yet more credible expression that he loves thee. You will hear him declare himself before the horns of the next young moon meet. Tell me, Yhahil, do you love him ?” “I do, father.” “Would you wed him ?” “T never could love the man I would not wed, nor wed whom I could not love.” “Tam satisfied.” The parents from this time looked anxiously for the Mahomedan’s declaration, but it came not, and they began to be impatient, though it was more than ever evident that he loved their child. The minister’s son paid his visits daily at the Pariah’s heuse, and his attachment to the daughter increased with their acquaintance. He found that she possessed an understanding, though not highly cultivated, yet of a rare order. The degradation in which she had been held in being of no caste, had deprived her of the means of raising her mind to the elevation of which it was capable; she had nevertheless not neglected it. All the means</p>
+<p>THE PARIAH., 289 within her reach she had employed, and her natural quickness of perception had given her advantages possessed by few. She had not been allowed to attend the village school in consequence of the disgrace attached to her social station ; but she had availed herself of the assistance of a learned Mussulman who dwelt at some short distance from her father’s abode, and he had given her an insight into the history and literature of her country, and what he could not teach, her own readiness of apprehension supplied. At this period education was cultivated by the Hindoos in every village, by a national edict; knowledge was universally inculcated, and it was then as rare to find a poor villager who could not read as it is now to find one who can. In fact, the whole social system seems to have undergone a complete revolution. During those ages when Europe was enveloped in intellectual darkness that exposed her to the contempt of the very countries which are now drawing from the stores of her wisdom and science a harvest which bids fair to ripen into universal civilisation, Hindostan was distinguished by a race of philosophers, who, but for the conquest to which that country has been subjected, and the degrading dominion under which its vast population has so long groaned, would probably have raised it to an elevation in intellectual and social dignity, not inferior to ancient Greece at the brightest period of her glory. ‘‘ Education has always, from the earliest period of their history, been an object of public care and public interest to the Hindoo government on the peninsula of India. Every well-regulated village under those governments had a public school and public schoolmaster. The system of instruction in them was that which, in consequence of its efficiency, simplicity, and cheapness, was a few years ago introduced from Madras into England, and from England into the rest of Europe. Every Hindoo parent looked upon the education of his child as a solemn duty which he owed to his god and to h’*. country, and placed him under the schoolmaster cf his village as soon as he had attained his fifth year. The ceremony of introducing him for the first time to the schoolmaster and his scholars was publicly recorded, and was attended</p>
+<p>INDIA, U with all the solemnity of a religious observance; a prayer being publicly offered up on the occasion to the figure of Genesa, the Hindoo God of Wisdom, which was at the head of every Hindoo school, imploring him to aid the child in his endeavours to learn and become wise.”* Yhahil had imbibed, as deeply as the son of Beiram, the impressions of love. “Yhahil,” said the Mahomedan one day, when they were seated in a veranda that overlooked a garden at the back of the house, “do you think you could be happy to quit your parents ?” “No; Isee no circumstance that should render it necessary for me to quit them.” “Surely you ace not serious ?” “Jn truth Tam. Why should I leave them under any temporal change that you can imagine 2” “ Suppose you should be married ?” “They could still be with me.” “But your husband might not like them.” “Then he could not like me. They who love truly feel kindly towards those who are dear to the objects of their love. If not,<sup id="fnref:p299-1"><a class="footnote-ref" href="#fn:p299-1">5</a></sup><sup id="fnref:p299-2"><a class="footnote-ref" href="#fn:p299-2">6</a></sup><sup id="fnref:p299-3"><a class="footnote-ref" href="#fn:p299-3">7</a></sup></p>
+<p>THE PARIAH, 291 the good, are lightest in the balance, and I would rather be a Pariah’s wife than an Omrah’s harlot.” “T thought you had determined never to wed a Pariah—your father has told me as much.” “ And he told you truly—it will therefore follow that I am determined never to become the harlot of an Omrah.” “ Yhahil,” said the minister’s son, “I need scarcely say that I love you ; but you will hardly imagine with what fervour, and let me ask you to state candidly if that love is reciprocated ?” “Omrah, Iam a girl unhackneyed in the ways of the world, and know little of the artifices of life. I am not aware, therefore, that any motive can exist why I should not readily confess to you that my heart has received a strong impression from your delicate attentions to me; but let me assure you at once, for I have a disquieting suspicion, that, the moment they cease to be delicate, my respect for you will likewise cease, and a woman’s love without her respect is a jewel in so bad a setting as only to disgrace the wearer.” “Vhahil, you cannot imagine that I can fail to respect one who has so entirely engrossed my affections. I love you with an earnestness which death only can subdue; but you know there are certain social impediments ” he hesitated. The blood mantled to the beautiful Pariah’s brow. “ Proceed,” she said, ‘why do you hesitate? Let me hear what you propose: there should be no disguise after the mutual confessions which have passed between us.” “T am sure, Yhahil, you cannot be unreasonable. Where there is a sincere interchange of attachment there should be no suspicion. I need not point out to one of your superior mind that the mere circumstance of your being a Pariah precludes the possibility of my making you my wife. If I did so I should be despised by my countrymen, and you would be an object of scorn among their wives and daughters. I would not for an empire expose you to the chance of such indignity. Nevertheless, there is no social bar to a union of hearts apart from those civil ties by which it is recognised by the world, We may still be united, we 292 THE PARIAH. may still be dear to each other, and reciprocate affections which no time shall subdue, no contingencies stifle. My proposal is, that you be mine in spite of the civil impediments which interpose between us and a conjugal alliance ”</p>
+<p>Yhahil had listened in silence ; every drop of blood had receded from her face, and left her lips as pale as ashes. They quivered with indignant emotion, but she answered with deliberate and solemn calmness,</p>
+<p>“ Omrah, you may be privileged by your rank to insult a Pariah, but your dignity as a man ought to have withheld you from insultingz woman. What has there been in my conduct, since our acquaintance, to Iead you to imagine that I could violate the purity of my womanhood in favour of a man who evidently does not know how to appreciate a woman’s virtue? Though considered an outcast by my countrymen, I am, nevertheless, not destitute. I have a home in which there is no deficiency of comfort, and the means of this world’s enjoyments are abundantly within my reach. Why then should you imagine that I am prepared to sacrifice my honour to the base passions of a Mahomedan noble? I despise your love—I reject your alliance; from this moment we are strangers to each other.” She waited not her lover’s reply, but retired from the veranda. Her parents were surprised at observing the change which had passed over the beautiful countenance of their daughter. She appeared dejected : the bright smile had ceased to play upon her sunny face, and her cheek was pale. ‘The minister’s son paid his usual visit, but Yhahil refused to see him. She disclosed to her father the cause of her coldness ; he approved of her resolution, and the handsome Mahomedan was forbidden the house. He frequently attempted to obtain admission, but was always refused. He sent billets,—they were returned unopened. The force of his passion tose in proportion as it met with resistance, and he resolved to see the object who had excited within his bosom such intense emotion. He appealed to the father, but found him inexorable ; the mothet was a cipher, and refused to interfere. He became impetuous; this only provoked a more determined opposition, Yhahil would</p>
+<p>THE PARIAH. 293 not see him, and interdicted his messengers from being admitted to her presence.</p>
+<p>The disappointed lover ceased not to encourage his passion, though it was no longer requited. He became more than ever anxious to possess the object of his attachment upon any terms) even at the hazard of incurring the general odiwn of his countrymen.</p>
+<p>Yhahil used frequently to walk in the suburbs of the town, accompanied by a single female attendant. The restraints imposed generally upon Hindoo women had no influence upon her. She appeared abroad daily without reluctance. She had not seen the minister’s son since her rejection of him, though her wanderings were never restricted. The mortification occasioned by his proposal had bowed her proud spirit, and she was determined to treat him with repelling scorn, should he ever cross her path. For the present she was spared this exercise of her indignation.</p>
+<p>One morning she went out as usual, but did not return at her accustomed hour. After a while her parents became uneasy. Evening drew on and neither their daughter nor her attendant appeared. Night advanced, and her place at the family meal was unoccupied. ‘Their distress was excessive. The next day passed, and she did not return. A dark suspicion crossed the parents’ mind that she had fallen into the Mahomedan’s hands, and that he had forcibly removed her from her home. “There is but cne way of frustrating the evil designs of that man,” said the father to his sorrowing consort. “I will throw myself upon the Emperor’s justice, and beseech him to enforce the restoration of my child. He is a mild and merciful prince, whose clemency is only excelled by his justice. He will remember that I once saved his life, and force the son of his minister to restore my daughter.” “ Alas !” said the mother, “ princes are apt to think too lightly of the moral delinquencies of their nobles to imagine there is much enormity in taking away the daughter of an outcast.”, “Thave better hopes of the raan who has been taught in the school of adversity the difficult lesson of virtue. Cast from his throne to wander for several years among strangers, he has per- 294 THE PARIAH. sonalty known what it is to suffer privation. Since his restoration to sovereignty he has exercised the best virtues of a king. Why then should I distrust the equity of a man whom I have known by experience to be generous, and whom all acknowledge to be just.”</p>
+<p>“ But how will you obtain an audience ?”</p>
+<p>“T will cast myself at his feet at the next durbar, and implor« the royal interference to obtain the restoration of my child. It i: not much to ask from one who, though he has cancelled one bond of obligation, may still do a supernumerary kindness to the man who risked a valueless life to save that which has been a blessing to his people.”</p>
+<p>The unhappy father determined to throw himself upon the kindness of the Mogul monarch on the very next day of audience, and, having come to this resolution, his hopes, of again beholding his daughter immediately began to revive.</p>
+<p>N the next day of public audience the bereaved parent repaired to the Dewan Aum, or Hall of Public Audience. When he entered he was dazzled by the extraordinary splendour of the scene. The musnud upon which the Emperor sat was so costly a work as to be one of the marvels of the age. It was in the form of a peacock with the tail outspread, entirely composed of diamonds and other precious stones. It was valued at seven crore of rupees.* The apartment was built entirely of white marble, and richly ornamented with representations of various flowers. Over the arches which supported the roof was the following inscription in Persian characters, beautifully inlaid with silver on a ground of dark, but brilliantly polished marble—“ If there be a heaven upon earth, it is here, it is here, it is here.” The letters were admirably formed, and distinctly legible from the floor,<sup id="fnref:p303-1"><a class="footnote-ref" href="#fn:p303-1">8</a></sup></p>
+<p>THE PARIAH., 205 In this hall, beside the throne, was an immense block of crystal, upon which the Empcror used to sit when he held private audience with his ministers. It was sufficiently broad to have formed a table. The apartment was lighted by a dome, the largest in the palace, richly inlaid with gold. When the Pariah entered, the hall was nearly filled. As he attempted to approach the royal presence, he was stopped by one of the guards. “Whom do you seek here?” asked the soldier. “Your sovereign.” “He does not hold conference with strangers, especially upon days of state ceremony.” “ Your king is reported wise, and not only wise, but just. I come to offer an appeal to his royal justice; and you do both him and me wrong by defrauding him of the opportunity of exercising his justice, and me of receiving that benefit from it which, if report do not belie him, he would be delighted to confer.” “ Are you not a Pariah ?” “What then? Are the natural rights of man less my nature’s privilege than another’s? Mahomedans do not despise Pariahs, and your sovereign least of any.” “You cannot have audience here.” “Why P” “Because this place is appropriated to the ceremonies and business of state. You must send a petition.” “Nay, soldier, I must see your king; sithhold me at your pen !” “ Advance but a single step further, and I shall cut you down,” “ My blood, then, be upon your head.” The Pariah stepped forward; the soldier did his best to put his threat into execution, but his intended victim had sprung beyond the reach of the stroke. “ Justice !” he cried, in a loud shrill voice, that rang through the hall; “justice from the Emperor of the Moguls.” “Who is it that demands justice?” asked Humayoon, with mild dignity ; “let him approach.” The stranger immediately advanced, and prostrated himself before the King.</p>
+<p>“Rise !” said the Emperor, “and state your cause of grievance, if you have any.” The petitioner rose, and was instantly recognised by the sovereign. “Vuluvir !” he cried—‘do I behold him to whom I am indebted above all men in my dominions ?” The Emperor descended from the musnud, raised the Pariah and embraced him, to the surprise of his court. “Nobles,” said he, ‘‘to this outcast from his own community I owe my life. When pursued by the emisseries of him who had usurped my throre, I cast myself into a river and was nearly drowned. ‘This generous benefactor, although then grievously prostrated by famine, plunged into the stream, and, as I was sinking, dragged me to the bank. In his dwelling I found an asylum. He watched by my lawly couch while the paroxysms of fever were upon me, moistened my parched lips, wiped from my forehead the dews of agony, and restored me to life. My debt to him is such as my empire could not repay.” “Nay, mighty King,” cried Vuluvir, while the big tear rolled slowly down his cheek, “that deed of common charity was abundantly requited. The two thousand rupees with which your gracious liberality honoured me, were the foundation of my present affluence. Upon them I have erected a fortune which might place me in that respect upon a level with nobility ; but I am still a miserable man.” “ State your cause of grievance,” said the Emperor, leading him to the block of crystal, upon which he desired him to be seated. Humayoon having taken his place upon the musnud, Vuluvir said, touching the floor with his fingers and putting them to his forehead— “Sovereign of the Moguls, I have a daughter, the child whom you once fondled in your royal arms, and who has since often expressed her pride in having received those caresses. That daughter I may say, without a parent’s vanity, is a creature endowed with the highest perfections of woman. She is the joy</p>
+<p>THE PARIAH, 297 of my heart, and her loss would be a bane which I rcel 1 could not survive. She has been stolen from me.” “T remember thy daughter well, Vuluvir; she promised to be all thou sayest. But who has robbed thee of her ?—say, and to the farthest limits of my dominions he shall be sought and visited with the chastisement he deserves.” “T attribute her abduction to the son of your minister.” “Son of Beiram, stand forth,” said the Emperor, solemnly; “what have you to answer to this charge ?” The young Omrah was silent. “What construction am I to put upon your silence?” asked Humayoon, sternly. “T plead guilty to the charge: I am at the Empcror’s mercy.” “Vuluvir,” said Humayoon, turning to his former host, ‘ your wrong shall be redressed, and your daughter restored.” The offender was immediately committed to the custody of an officer; and that very night Yhahil was delivered to the arms of her anxious parents. The next day, Vuluvir was summoned to the imperial presence. “My friend,” said the sovereign, “I know that the religion you profess is one from which you derive little consolation, and to which none of your tribe are bound by very strong attachments. It is my intention to ennoble you, provided you consent to become one of the faithful ; and in your conversion I shall look for that of your family.” After a conference of some length, the Pariah embraced the Emperor’s proposal; and the next day was raised to the rank of Omrah, with a sum from the treasury sufficient to support that dignity. His wife and Yhahil became, likewise, converts to the new faith. The idea of being now naturalised among a people who welcomed her and her parents as their common kindred, poured a flood of joy upon Yhahil’s heart. She felt no longer degraded, and began to soften in her indignation towards the man who forced he from her home. He had, however, committed no violence. She had been carried to a house engaged for the purpose of securing her; but, when there, the noble only pressed his sit without offering the slightest offence to her purity. She repelled his advances with unqualified indignation ; he treated her, nevertheless, with uniform respect. The recollection of this disarmed her anger, and she besought her father to solicit his release.</p>
+<p>“My daughter,” said he, embracing her, “you have always found me ready to meet every wish of your heart, but in the present instance I have secret misgivings which deter me from compliance. To come at once to the point, I fear the violence of that young noble.” Yhahil smiled.—“ His violence, my father, was not shown when I was in his power, and I can forgive his rashness in his forbearance.” “ But, surely, the man who would forcibly tear a daughter from her parent’s roof is to be feared.” “TI do believe—nay I am sure, that he loves me; and though he sought to win me to a dishonourable intercourse while I was a Pariah, I think he might no longer hesitate to wed me as an Omrah’s daughter. I love him, father. He must be liberated for my sake. If we should ever meet in future, it will be as honourable lovers, or as strangers, but I must no longer be the cause of his captivity.” “T will seek the Emperor and make known your wishes, but——” ‘* My father, listen to me: my mortal destiny has been traced. Before I quitted our dwelling in the land of my birth, I sought the abode of the jiggerkhar. Her revelations have been marvellously fulfilled—the consummation only remains, She promised me wedded happiness, and I feel I shall enjoy it.” “Enough, my child, your desire shal be instantly accomplished ;” and the converted outcast was admitted without delay to the presence of Humayoon. “Well, Mahomed Chan,”—the name which had been bestowed upon the newly-made Omrah,—asked the Monarch, “what seek you ?” _ “The release of your minister’s son. It is at my child’s solicitation that I venture to ask this favour.”</p>
+<p>THE PARIAH. 20,</p>
+<p>“ He shall never have his liberty until he makes your daughter full reparation for the insult he has offered her. It is necessary that the noble should suffer punishment for his violations of the law, else with what justice can we punish the humbler delinquent ?”</p>
+<p>“ My daughter has forgiven him: he offered her no personal disrespect, save in forcing her from her home.”</p>
+<p>“One of the greatest infractions of public decorum,” cried the sovereign, hastily; “and a most reprehensible trespass upon the sanctity of private life. His liberty shall be conditional. He has violated the obligations of honour as well as the laws of his country; he must therefore pay the penalty.”</p>
+<p>Humayoon ordered the offender to be brought before him, and. after upbraiding him with having committed a scandalous offence, asked him if he was ready to repair the wrong he had done to the lovely Yhahil. “Tf marrying her will be considered a sufficient reparation of the injury I have unadvisedly inflicted, Iam prepared to offer that reparation on the instant.” “T know not,” said Mahomed Chan, “that my child may be willing to accept the man who has offered her so serious an insult; but if you will accompany me to my home you can urge your suit.” “Upon condition that he becomes the husband of her whom he has so grossly offended I grant him his liberty,” said the Emperior; “ otherwise his captivity will be for life.” The father returned to his home with the minister’s son, whom he presented to Yhahil. She received him with withering coldness. He flung himself at her feet. “T acknowledge mv fault,” he cried, passionately. “I have wronged you—-grievously wronged the object of my soul’s adoration, and come to repair the wrong I have done by making her the partner of my life. I feel she - ould ennoble a diadem. Will you become mine ?” “Can you think I have reason to trust you?” ““ Yes—you know that passion impelled me to act as I did ; love 300 THE PARIAH, was at the bottom of it, and if you have a woman’s heart you will forgive me.” Yhahil smiled; the young Omrah rose and clasped her to his bosom.—“ You are mine for ever ; this day shall consummate our union. I shall receive my freedom from the sovereign only to cast over my heart the golden fetters of bliss.” Yhahil yielded to his embrace ; there was joy in the late house of mourning. On that very day the lovers were married. The Mogul Emperor honoured their union with his presence, and ratified it with his blessing. The jiggerkhar’s prophecy was accom. plished, and never was there a happier union than that formed between the Pariah’s daughter and the Minister’s son.<sup id="fnref:p310-1"><a class="footnote-ref" href="#fn:p310-1">9</a></sup> with a herd of wild elephants. He ordered his cavalry to surround and drive them into a kedda, or fold, which was effected with some difficulty. One of the male elephants, finding itself confined, broke through the palisades. Three trained elephants were despatched to secure it, and, before it was overpowered, it afforded the King much sport. Heg. y92 (1584).—Mirza Khan was defeated by Akbar’s troops in a sanguinary battle. Heg. 993 (1585).—Prince Selim, who afterwards ascended the throne unde? the title of Jehangire, married the daughter of Rajah Bhugwandas, Heg. 995 (1586-7).—This year the daughter of Ray Singh was likewis: HE Governor of Chittore was upon the 1:amparts observing the progress of the enemy, who were making their ap-</p>
+<p><em>Scan pages 275–312 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Romance_of_History:_India/nid=2672107">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p275-1">
+<p>distress, ‘ Whatis there,” he thought, “‘in this world to render life</p>
+<p>Gram is a sort of small bean, eaten by cattle in India.&#160;<a class="footnote-backref" href="#fnref:p275-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-1">
+<p>See Ayeen Ackberry.&#160;<a class="footnote-backref" href="#fnref:p288-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-1">
+<p>The gold mohur is worth about five and thirty shillings. It passes in Tndia for twenty rupees.&#160;<a class="footnote-backref" href="#fnref:p290-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-1">
+<p>A huge lizard, frequently upwards of three feet long,&#160;<a class="footnote-backref" href="#fnref:p294-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-1">
+<p>their hearts are hollow.”&#160;<a class="footnote-backref" href="#fnref:p299-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-2">
+<p>But there are other unions which would render it impossible for your parents to live with you.”</p>
+<p>“What may those unions be? I know of none.”&#160;<a class="footnote-backref" href="#fnref:p299-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-3">
+<p>Suppose you were living with the objection of your affection in an alliance of fervent attachment without being bound by the compulsory obligations of marriage.”</p>
+<p>“T could never be in such a position, therefore your argument is of no weight.”</p>
+<p>“Ts there no man, Yhahil, with whom you would consent to pass your life, free from those civil restraints which so frequently chill the warm glow of hearts, and render wedlock a condition of dull monotonous dissatisfaction ?” “That may be, but with all its evils, these, when weighed against .* Extract of a letter of Sir Alexander Johnston to Mr. C. Grant, upon the Hindvo national education,&#160;<a class="footnote-backref" href="#fnref:p299-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p303-1">
+<p>About seven millions sterling.&#160;<a class="footnote-backref" href="#fnref:p303-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p310-1">
+<p>HISTORICAL SUMMARY. Heg. 964 (A.D. 1556).—The young King Akbar fought a desperate battle at Paniput against Hamoo, vizier of Mahomed Shah Adily, who now claimed the throne. During the action, fifteen hundred elephants fell into the hands ef Akbar, who, marching from Paniput, reached Delhi without opposition. Mankote was delivered up to the King after a siege of six months. Heg. 965 (1558).—A reconciliation took place between Akbar and Beiram Chan, which was cemented by the latter marrying Sulima Sultana Begum, niece of the late Humayoon, which took place with consent of the King, who was present at the nuptials. Shortly afterwards the breach was renewed between the King and the Regent. Heg. 966 (1558).—Beiram Chan assembled troops, in order to establish himself in the Punjab. Upon Akbar despatching a messenger to him, Beiram sent the ensigns of state, his elephants, banners and drums to the King, and declared his inteuticn of proceeding to Mecca. Heg. 967 (1559). —Beiram Chan having proceeded as far as Bhickanere, repented of his resolution to relinquish public life, returned to Nagoor, and began to levy troops. The King sent against him Moolla Peer Mahomed, who had lately returned from exile, to which he had been sent by the regent. Heg. 968 (1560).—The ex-minister being reduced to the greatest distress, tesolved to throw himself upon the King’s mercy. Akbar accepted his submission. On entering the court, Beiram hung his turban round his neck, and advancing rapidly, threw himself at the foot of the throne. Akbar, stretching out his hand, desired him to rise, and placed him in his former station at the head of his nobles. Heg. 969 (1561).—One day, while hunting in the vicinity of Nurwar, a royal tiger crossed the road. The King urged his horse forward, and with a single sabre-stroke stretched it dead upon the plain. The nobles present, in the excess of their joy, ran to kiss the royal stirrup, and offered thanks to God for his preservation. Heg. 970 (1562).—Sulim Shah having taken a number of Ghoorkas prisoners in war, ordered a prison at Gualior, wierein they were confined, to be blown ap with gunpowder. Upon this occasion Kumal Ghoorka had the good fortune to escape, being only thrown to some distance, without receiving any consider. able injury. ;, Teg. 971 (1563).—Akbar returning from Nurwar towards his capital, fell ir Heg. 972 (1564).—-Akbar quelled a formidable conspiracy of Usbeck chiefs. Heg. 973 (1566).—Juanpoor was captured by Akbar’s armies. Heg. 974 (1566).—The Usbeck chiefs again rebelled, and were subdued. leg. 975 (1567).—This year was distinguished by the siege of Chittore, in which were eight thousand Rajpoots, with an ample supply of provisions. The King having invested the fort, employed five thousand workmen of different descriptions to conduct the siege. The approaches were made by savat, a description of defence peculiar to India, The besiegers are protected by stuffed gabions, covered with leather, behind which they continue their approaches until they arrive near the walls of the place to be attacked. The governor appearing on the walls was shot with a matchlock by the King. The Kajpoots immediately performed the Johur, putting their wives and children to death. The fort was stormed by the Moguls, who obtained possession of it without further resistance. Heg. 976 (1568).—Akbar obtained possession of Runtunbhore. Heg. 977 (1569).—The favourite sultana gave birth to Prince Selim, who afterwards reigned under the name of Jehangire. Heg. 978 (1570).—-Prince Morad was born. Heg. 980 (1572).—Akbar defeated Ibrahim Hoossein Mirza, and laid siege to Surat, which surrendered, and the King returned to Agra. leg. 983 (1575).—-The Afghans were defeated by the King’s troops, and their general was taken prisoner. He was put to death by the Mogul leader, and his son, who had been severely wounded in the action, died a few days after. The Mogul general took possession of all Bengal, and sent the elephants and other spoils to the King. Heg. 984 (1576).—Akbar went this year to Ajmere, and employed Shahbaz Chan Kumbo against Koombulmere, a strong fortress, in possession of the Rana of Oodipore, which was eventually taken. Heg. 986 (1578).—-Died Hoossecin Koolly Chan Toorkoman, governor of Bengal. Heg. 987 (1579).—A great fire happened in the Furash Khana, at Futtepore, which consumed many tents, lined with velvet and brocade of great value. Heg. 989 (1581),—The King’s brother, Mahomed Hukeen Mirza, invested Lahore. Heg. 991 [Skt.] King was taken dangerously ill, and the people became apprehensive of his death ; but he recovered, and bestowed large sums in charity. married to Prince Selim. Heg. 997 (1589).—Died the learned Azd-ood-Dowla Shirazz, who had latels come from Guzerat. Heg, 998 (1589).—Mirza Azeez Koka was appointed governor of Guzerat. Heg. 1004 (1596).—The Prince Morad Mirza and Mirza Chan laid siege to Ahmednugger, but finally entered into negotiations with the besieged, by which it was stipulated that they should still retain possession, but that Akbar should have the province of Berar, Heg. torr (1602).—The celebrated Abul Fazel was attacked by bandittion his way from the Deccan to the capital, and murdered, IIeg. 1014 (1605).—Akbar died after a prosperous and glorious reign of fifty-one years and some months, IIe was certainly the greatest of the Mogul monarchs,&#160;<a class="footnote-backref" href="#fnref:p310-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-siege-of-gualior.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. THE SIEGE OF GUALIOR">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. THE SIEGE OF GUALIOR
+</div>
+</div>
+</a>
+<a href="the-defence-of-chittore.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. THE DEFENCE OF CHITTORE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. THE DEFENCE OF CHITTORE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

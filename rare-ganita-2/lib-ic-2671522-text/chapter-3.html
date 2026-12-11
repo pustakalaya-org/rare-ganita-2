@@ -1,0 +1,782 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-2671522-text/chapter-3.html">
+<link rel="prev" href="chapter-2.html">
+<link rel="next" href="chapter-4.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>देवज्ञविनोदस्थविषयानुक्रमः - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#_2" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+देवज्ञविनोदस्थविषयानुक्रमः
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">दैवज्ञ विनोद (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+देवस विनोद ( सिद्धांत भाषा)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+देवज्ञविनोदकी-भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+देवज्ञविनोदस्थविषयानुक्रमः
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-3.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+देवज्ञविनोदस्थविषयानुक्रमः
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+देवज्ञविनोदस्थविषयानुक्रमः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. दैवज्ञविनोदः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. द्वितीयविनोदः २
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. तृतीयविनोदः ३
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. चतुर्थविनोदः ४
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पञ्चमविनोदः ५
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. षष्ठविनोदः ६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. सप्तमविनोदः ७
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अष्टमविनोदः ८
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. नवमविनोदः ९
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. दज्ञामविनोदः १०
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. एकादुराविनोदः ११
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. द्राद्राविनोदः १२
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. त्रयोदशविनोदः १३
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. चतुर्दशविनोदः १४
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. पञ्चदुराविनोदः १५
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. षोडझंविनोदः १६
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. सप्तदर्शविनोदः १७
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. अष्टाददाविनोदः १८
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#_2" class="md-nav__link">
+<span class="md-ellipsis">
+देवज्ञविनोदस्थविषयानुक्रमः
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="_1">देवज्ञविनोदस्थविषयानुक्रमः<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">देवज्ञविनोदस्थविषयानुक्रमः<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>देवज्ञविनोदस्थविषयानुक्रमः।</p>
+<p>विनोदसंख्या</p>
+<p>पृष्ठाङ्कः</p>
+<p>पृष्ठाङ्कः विनोदसंख्या</p>
+<p>भौमविक्षेप लानेकी विधि (१) मङ्गळाचरणम्</p>
+<p>सर्यादिकोंके कान्ति साधन विधि महर्तनिर्णयः</p>
+<p>अयनांश लानेकी विधि (२) अमूर्तकालकी मीमांसा</p>
+<p>विषुवत्प्रभा लानेकी विधि मूर्तकालकी मीमांसा</p>
+<p>छायार्क साधन विधि कालांगवर्णनम</p>
+<p>मध्यमार्क लोनकी विधि (३) भगोलवर्णनम्</p>
+<p>मध्याह छायाओर कर्णके लानेकी विधि देशव्यवस्था</p>
+<p>इष्ट दिनमें अकांग्रके लानेकी विधि .... दिग्ब्यवस्था</p>
+<p>सममण्डलकर्णके लानेकी विधि (४)खगोलवर्णनम्</p>
+<p>प्रकारान्तरसे सममण्डलकर्णक लानेकी ( ५ ) सृष्ट्यादि अहर्गण</p>
+<p>विधि मासपातिवर्षपत्योरानयनम्</p>
+<p>अग्रज्यासे कोणशंकुछाया कर्णसाधन ontro ( ६ ) मध्यमग्रहानयनविधिः</p>
+<p>विधि:</p>
+<p>इष्टवटीकी छाया और कर्णसाधनकी विधि चन्द्रोचानयनम्</p>
+<p>तात्कालिकनतके लानेकी विधि</p>
+<p>219 चन्द्रपातः</p>
+<p>इष्ट्रजायासे घटीलानेकी विधि भोम:</p>
+<p>इष्ट्रयासे खायार्कसाधनविधिः जीवीचन्धः</p>
+<p>प्रत्येकराजी तिनके स्वाहीरात्राई लानेकी गहः<sup id="fnref:p8-1"><a class="footnote-ref" href="#fn:p8-1">1</a></sup></p>
+<p>विनोदसंख्या</p>
+<p>দুন্তাই: विनोद संख्या</p>
+<p>रवि और गुरु शुक्रके दिनमान लानेकी स्पार्शिकमदीई स्थिर करनेकी विधि</p>
+<p>विधि मोक्ष स्थित्यई स्थिर करनेकी विधि ....</p>
+<p>गह दिनमान छानेकी विधि .... इष्टस्पर्भ यास लानेकी विधि ....</p>
+<p>गुरुकी हक्म साधनकी विधि-गुरुयाम्य मोक्षेष्ट्रयास लानेकी विधि ....</p>
+<p>विक्षेप इष्टयाससे इष्टघटीके लोनकी विधि ....</p>
+<p>हकर्म राकके साधन विधि .... मोक्षग्राससे मोक्षइष्ट काल साधन विधि</p>
+<p>तत्कालीन गुरुविक्षेप लोनकी विधि.... स्पर्शकालीनवलन लानेकी विधि.</p>
+<p>दाकाविक्षेप लानेकी विधि मध्यवलन लानेकी विधि ....</p>
+<p>गुरु और ज़कके स्पष्टविष्कम्भ लानेकी विक्षेपादिमान लिप्ताओंके अंगुल करनेकी</p>
+<p>विधि 1वीधि</p>
+<p>(१४) यहके और नक्षत्रके योग (१२) सूर्यग्रहणके साधनकी</p>
+<p>विधि</p>
+<p>होनेकी गणितविधि .... रविमण्डल लानेकी विधिः</p>
+<p>राक और रोहिणीके समलिप्ता करनेकी चन्द्रमण्डल साधन विधि</p>
+<p>विधि पर्वांत लंबन लानेकी विधि</p>
+<p>रवि और कुक रोहिणीके दिनमान लानेकी मध्यलग्न लानेकी विधि</p>
+<p>पृष्ठाङ्कः ' विनोदसंख्या</p>
+<p>नक्षत्रसाधनविधिः श्रेङ्गात्रोतव्याख्यानम् ....</p>
+<p>योगसाधनविधिः चतुर्थकेन्द्रके वकारम्भागाः ....</p>
+<p>तिथिवृद्धि और क्षय जाननेकी विधि .... चतुर्थकेन्द्रके मार्गारम्भभागाः</p>
+<p>नक्षत्र और योगके स्पष्टगणना विधि यहोंके आर्यसिद्धांतके मतसे विंबव्यासाः</p>
+<p>अधिकमास और क्षयमास स्पष्ट जानने- नक्षत्रकलादिध्वाः नक्षत्रोंके यहविक्षेप्रारभागाः</p>
+<p>(१८) प्रतिवर्ष उपकरणसारिणी रोहिणीके वेध जाननेकी विधि</p>
+<p>200 ग्रहनक्षत्रके बराबर आजावे सो जाननेकी</p>
+<p>ब्रह्मपक्षे उपकरणसाधनार्थं धनऋणचाळ्- diana. विधि</p>
+<p>कक्षेपकाः.... ग्रह और नक्षत्रोंके कलांश जाननेकी विधि ९०</p>
+<p>आर्यपक्षे उपकरणसाधनार्थं धनऋणचा- (१६) कालज्ञानम्</p>
+<p>लक क्षेपका: .... .... चन्द्रदर्शनम्</p>
+<p>सौरपक्षे उपकरणसाधनार्थं ऋणचालक त्रेराशिकगणितकी व्याख्या ....</p>
+<p>क्षेपकाः .... परिकर्माष्टक समझनेकी विधि</p>
+<p>आधिक और अयमाससारिणी</p>
+<p>208 भगणादिमानम् ....</p>
+<p>202</p>
+<p>तिथ्यादिकोंकी सारिणी मन्दोचभगणाः ....</p>
+<p>कृत्तिकार्क: रोदिण्यकः</p>
+<p>203 पातभगणाः ....</p>
+<p>208</p>
+<p>गगर्कः मि० संका ॰ .... ज्याईखण्डाः ....</p>
+<p>204</p>
+<p>आर्द्रार्कः पुनर्वस्वर्कः उत्कमज्याद्वखण्डाः</p>
+<p>205</p>
+<p>कर्कसं० पृष्येकेः .... परमापक्रमज्याः ....</p>
+<p>200</p>
+<p>आइलेषार्कः .... महाँके परिध्यंशाः ....</p>
+<p>200</p>
+<p>पर्वार्कः .... न्यनाधिकमासकी व्याख्या ....</p>
+<p>908</p>
+<p>उत्तरार्कः कन्यासंकान्तिः भूकम्पलक्षणम्</p>
+<p>220</p>
+<p>चित्रार्कः तुलासंकाग्तिः</p>
+<p>प्रष्ठाङः</p>
+<p>प्रष्ठाडुः</p>
+<p>विनोटसंख्या विनोदसंख्या सारिणीमें मध्यमग्रह करनेकी विधि ....</p>
+<p>चन्द्रलब्धिकोष्ठकम् ....</p>
+<p>मध्यमग्रह करनेकी विधि</p>
+<p>चन्द्रज्ञेषकोष्ठकम्</p>
+<p>233 तात्कालिक</p>
+<p>उच्चलव्यिकोष्ठकम मूर्यस्पष्ट करनेकी विधि</p>
+<p>उच्चशेषकोष्ठकम्</p>
+<p>128 चरसंस्कार देनेकी विधि</p>
+<p>222</p>
+<p>राहलन्धिकोष्ठकम्</p>
+<p>234 सर्यकी गति लानेकी विधि ....</p>
+<p>राहुईाषकोष्ठकम् स्थल अयनांशा पलभा चरखण्डा और</p>
+<p>2.10</p>
+<p>राहजोषकोष्ठकम्</p>
+<p>235 चरपळ करनेकी विधि</p>
+<p>भौमलन्धिकोष्ठकम् चन्द्रमाके त्रिफलसंस्कार देनेकी विधि</p>
+<p>223</p>
+<p>1.00</p>
+<p>भौमंशपकोष्ठकम्</p>
+<p>239 चन्द्रस्पष्ट करनेकी विधि</p>
+<p>बधलब्धिकोष्ठकम् चन्द्रमाकी गाति लानेकी विधि</p>
+<p>बधकोषकोष्टकम्</p>
+<p>236 उक्तदोनॉसे मूक्ष्मपश्चाङ बनानकी विधि</p>
+<p>128</p>
+<p>गुरुलब्धिकोष्ठकम्</p>
+<p>133 भौमादिपांचोंके स्पष्ट करनेकी विधि ....</p>
+<p>गुरुहोषकोष्ठकम्</p>
+<p>224 मंदस्पष्टग्रह करनेकी विधि ....</p>
+<p>राकलब्धिकोष्ठकम्</p>
+<p>280 स्पष्टग्रह करनेकी विधि</p>
+<p>राक्रोषकोष्ठकम्</p>
+<p>989 भौमादिकॉकी गति स्वष्टकरनेकी विधि</p>
+<p>रानिलव्विकोष्ठकम् .... इन पांचोंके उदयास्तवकमार्ग जाननेकी</p>
+<p>शौनिशेषकोष्ठकम्</p>
+<p>285</p>
+<p>विनोदसंख्या</p>
+<p>দুয়ারু:</p>
+<p>पृष्ठाङुः विनोदसंख्या</p>
+<p>स्पष्टकाळांश लानेकी विधि ....</p>
+<p>225</p>
+<p>243 तत्काल भीम घटीपलयुक्त करना</p>
+<p>उदयास्तके गतगम्यदिन जाननेकी विधि तत्कालवधवटीपलयुक्त करना</p>
+<p>अभीष्ट दिनादि लानेकी विधि</p>
+<p>848 तत्काल गुरुपटांपलयुक्त करना</p>
+<p>अगस्त्यमुनिके उदयास्तके साधनकी विधि</p>
+<p>344 तरकाल ज्ञकघटापलयुक्त करना</p>
+<p>सगमरीतिसे प्रभवादिसंवरसरप्रवेश करनेकी तःकाल जानिवटीपलयुक्त करना</p>
+<p>299</p>
+<p>विधि</p>
+<p>248 स्पष्टस्यंसारिणी</p>
+<p>रोहिणी ऊपर यहवेध करे वा नाहीं जिसके</p>
+<p>280 चन्द्रस्पष्टसारिणी</p>
+<p>283</p>
+<p>जाननेकी विधि भौम जीवफलसारिणी</p>
+<p>286</p>
+<p>सप्तर्षियमेंके स्पष्ट जाननेकी विधि अन्त्यांकफलसारिणी</p>
+<p>1200</p>
+<p>सारिणीसे लग्नस्पप्रष्ट करनेकी विधि .... अन्त्यांकगतिफलसारिणी</p>
+<p>(२१) व्यगुभुजभागाच्छरसारिणी</p>
+<p>289 भौममंदफलसारिणी</p>
+<p>296</p>
+<p>अङ्गलादि....</p>
+<p>202 ब्धजीव्रफलसारिणी</p>
+<p>तिथिसारिणीगतैष्ययोगे चन्द्रभूभाविम्ब</p>
+<p>206 अंत्याङ्रगतिफलसास्णि</p>
+<p>चन्द्रग्रहणे यासोपरि वर्टासारिणास्थिति ब्धमन्द्फलसारिणी</p>
+<p>रविराइयंशोपरि रविविम्बसारिणी</p>
+<p>285</p>
+<p>262 गुहुजीवकलसारिणी</p>
+<p>नतसंस्कृतसायनसूर्योपरिनतिसारिणी गुरुमन्दफलसारिणी</p>
+<p>260</p>
+<p>रवियहणे यासोपरि स्थितिघटापलानि</p>
+<p>280 रात्रजीव-अन्त्याङ्कलसीरणी</p>
+<p>यासोपरि सूर्ययहणे प्रथमदिगंवयः '....</p>
+<p>230 अन्त्याङ्कगतिफलसारिणी</p>
+<p>यासोपरि सूर्ययहणे द्वितीयदिगंवयः .... शुक्रमन्द्फलसारिणी ....</p>
+<p>लयसारिणी अयनांशा अक्षप्रभा चरखण्डा०</p>
+<p>200 जनिजीव्रफलसारिणी</p>
+<p>220</p>
+<p>अक्षांशाः ....</p>
+<p>208</p>
+<p>228 शनिमन्दफलसारिणी</p>
+<p>दशमचत्र्थसारिण्ययनांशाः ....</p>
+<p>222 रामदुर्गेचन्द्रस्यत्रिफलं द्विपञ्चाशद्वधो</p>
+<p>कान्तिसारिणी</p>
+<p>चटिकादि</p>
+<p>203</p>
+<p>कलाविकलाफलम् रामविनोदेअवधीष्टसंस्कारसारिणी</p>
+<p>कान्तिसाधनसारिणी....</p>
+<p>220 रामगढकी सायनमेषादिदिनमानसारिणी</p>
+<p>कलाधिकलाफलम्</p>
+<p>पृष्ठाङ्कः</p>
+<p>चिनोद संख्या</p>
+<p>पृष्ठाङ्कः विनोदसंख्या</p>
+<p>विजय:</p>
+<p>224 कान्तिसारिणी</p>
+<p>233 मलाविकलाफलम् कान्तिसारिणी</p>
+<p>मन्मथः</p>
+<p>दर्मखः कलाविकलाफलम</p>
+<p>हेमलम्बः कान्तिसारिणी</p>
+<p>२२६</p>
+<p>वित्रम्बः</p>
+<p>238 कलाविकलाफलम्</p>
+<p>यागीय ह</p>
+<p>विकारी वक्रियहपादकरणपवेकासारिणी</p>
+<p>शर्वरी पादभवेजसारिणी</p>
+<p>220 संवत्सर लावेकी विथि-</p>
+<p>प्रवः</p>
+<p>226</p>
+<p>राभकृत् विभव:</p>
+<p>जोभनः</p>
+<p>234 बिनोदसंख्या विनोदसंख्या</p>
+<p>पृष्ठाङ्कः प्रष्ठाङः स्पष्टरावे: ( यहलाचवे ) (२२) संवत्सरफलानि 280</p>
+<p>2 22 (२४) पंचागळेखनकमः राजफलम् 282 मतिकल वाहनानि ....</p>
+<p>2100 वर्षप्रवेशकण्डली बनानेकी विधि सस्येशफल .... 288</p>
+<p>200<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">2</a></sup><sup id="fnref:p14-2"><a class="footnote-ref" href="#fn:p14-2">3</a></sup></p>
+<p>पृष्ठाङ्कः</p>
+<p>विनोदसंख्या</p>
+<p>पृष्ठाङ्कः. विनोदसंख्या</p>
+<p>268</p>
+<p>श्रावणमासः</p>
+<p>21919 उपग्रहयन्त्रम्</p>
+<p>264</p>
+<p>भाद्रपदमासः कान्तिसाम्ययन्त्रम् ....</p>
+<p>266</p>
+<p>आश्विनमासः दग्धतिथियन्त्रम्</p>
+<p>260</p>
+<p>कात्तिकमासः विश्वापदा महाः</p>
+<p>266</p>
+<p>मार्गजीर्षमासः लमाद्रजितयहाः</p>
+<p>पोषमासः</p>
+<p>2.02 लमत्राद्धिः ....</p>
+<p>मावमासः सगमरीतिस सूक्ष्मकान्तिसाम्यदेखनेकी</p>
+<p>फाल्गनमासः ावीधि ....</p>
+<p>269</p>
+<p>प्रदोषनिर्णयः -( २५ ) वतादिनिर्णयः सप्तकल्पादितिथि</p>
+<p>2009</p>
+<p>संकष्टचत्थीनिर्णयः चतर्दज्ञमन्वादयः</p>
+<p>एकादशीनिर्णयः</p>
+<p>260 दजावतारजयन्त्य</p>
+<p>एकादञीनामानि चतर्यगादि ....</p>
+<p>यहणपर्वकाल:निर्णय:</p>
+<p>290</p>
+<p>202 चैत्रमासनिर्णयः</p>
+<p>ग्रहणे धर्मजास्त्रविचार.... वेशाखमासः</p>
+<p>कपिलाष्टमी</p>
+<p>292 ज्येत्रमास:</p>
+<p>चारुणीयोगः</p>
+<p>262</p>
+<p>व्यतीपातयोगः आषाढमासः .... ऋग्वेदीय श्रावणीनिर्णयः</p>
+<p>गजच्छायायोगः</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0013.jpg" alt="Page 13 of the scan: a picture, a plate or a page with little text." loading="lazy" width="621" height="920">
+<figcaption><strong>Scan page 13.</strong> Page 13 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 8–15 of the <a href="https://www.indianculture.gov.in/rare-books/title=दैवज्ञ_विनोद:_सिद्धानभाषा/nid=2671522">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p8-1">
+<p>विधि र्गाघोचराकः</p>
+<p>स्वदेशी लग्न करनेकी विधि....</p>
+<p>لولع ज्ञानिः (७) ग्रहाणां मन्दोचतानयनम्</p>
+<p>मध्यलग्न लानेकी विधि (८) भौमादीनां पातानयनम्</p>
+<p>(११)चन्द्रयहण लानेकी विधि देशान्तरानयनम्</p>
+<p>चन्द्रविंव लानेकी विधि (१) यहाणां क्रमेण स्फुटाकरणम् ....</p>
+<p>तमोमानलानेकी विधि स्पष्टपरिधि लानेकी विधि</p>
+<p>समलिति करनेकी विधि गत्यानयनम्</p>
+<p>स्थित्यई लानेकी विधि (१०) भोमादिकोंके पात स्पष्ट</p>
+<p>मर्दाध लानेकी विधि नकी विधि</p>
+<p>स्थित्यर्द्ध स्थिर करनेकी विधि चन्द्रादिकोंके विक्षेपानयनाविधि विधि अवनति लानेकी विधि राकको दिनमान लानेकी विधि मन्द्र विक्षेप लानेकी विधि .... रोहिणांके दिनमान लानेकी विधि स्थित्यद्धं लानेकी विधि नतोन्नतसाधन विधि .... 10-1 स्पार्जिक छंबन लानेकी विधि टकर्म साधनकी विधि मध्यलम लानेकी विथि तत्कालाविक्षेप लानेकी विधि .... मोक्ष लंबनलानेकी विधि (१५) महोदयास्तावीधि स्थित्यद्वेके लंबनांतर संस्कार देनेकी विधि राक्रेक टकर्भ साधनविधि इष्ट्रयासलानेकी विधि .... रवि और शुक्रके अन्तर प्राणसाधनकी इष्ठकालीन विश्रेप लानेकी विधि विधि 1.1.1 मोक्षष्टग्रास लोनकी विधि .... 193 रवि और शुककी कालगति लानेकी विधि स्पर्जनकालीन वलन लानेकी विधि नअत्रोदयास्तसाधनावीधि मध्यकालीन वलन लानेकी विधि 184 इन दोनोंके अंतर प्राणसाधनविधि मोक्षकालीन बलन लानेकी विधि हक्रमसाधनविधि स्पाईिक शर लानेकी विधि चन्द्रोन्नतिसाधनविधि मोक्षाविभेषजार लोनकी विधि चन्द्रदिनमानलानेकी विधि विक्षेपादिकोंके अंगुलीमान करनेकी विधि चन्द्रदेकर्मसाधनविधि (१३) यहयुद्धोदाहरणम् स्पष्टकालांजासाधनाविधि मध्याह्वचन्द्रकी प्रभा और करण लानेको विधि” गुरु और जुककेसमलितिका करनेकी विधि महामारीलक्षणम् .... 222 स्वात्यर्कः विज्ञाखार्कः (१७) पञ्चाङ्ग बनानेकी विधि वृश्चि॰ सं॰ अनुरावार्कः 222 तिंथिशुद्धि लानेकी विधि .... 219 ज्येष्ठार्कः मूलेधनेर्कः .... ध्रुव लोनकी विधि पूर्वाषाढर्कः .... 228 तिथिमध्यकेन्द्र लानेकी विधि उत्तराषा० मकरसं० श्रवणेक: 184 नक्षत्र और योग मध्यकेन्द्र लानेकी विधि धनिष्ठार्कः कुंभसं० शत०कः .... 225 भोगसाधनविधिः 299 पूर्वाभाद्रपदार्कः .... भोगसाधनावधिः मीनसंकान्तिः उत्तराभाद् वर्कः रेवत्यकः 226 कोष्ठक बनानेकी विधि 128 अहर्गण करनेकी विधि .... पराख्यसाधनविधि बार लानेकी विथि .... तिथिसाधनविधि .... 228 বিধি अयनांशाः--रविचकनिध्नध्रवानक्षेपकाश्च 183 उदयास्तवकमार्गके दिन और इष्ट लानेकी द्विपश्चाइादवधिस्थमध्यमरविः 188 विधि मन्द्फलं सूर्यस्य दिपआ बादवधौ मुख्यनगरोंके अक्षांशपळभारेखांतर पळानि 220 चन्द्रचक्रनिप्रंध्रुवोनक्षेशकाः 284 प्रसिद्ध देश वा नगरोंके छनमान 226 उच्चचकनिन्नं धुवोनझेपकः देशांतरमानलत्रसारिणी 129 राहुचकनिंग्नंधुवोनक्षेपकः मसिद्ध नगरोंके चरखण्डा .... 185 सूक्ष्मगति चक्रम् .... भौमचक्रानिन्नं ध्रुवानक्षेपकः 280 दिपआशदवधौ रामदुर्गे चरफलम् अय० बुधचक्रनिन्नं धुवोनक्षेपकः 230 गुरुचकानेझं धुवोनक्षेपकः त्रयोदशदिनात्मकं चाल० 286 पश्चदरादिनात्मकं चालनम् .... राकचक्रानिधं ध्वोनक्षेपकः 285 रानिचक्रनिम्नंध्रुवोनक्षेपकः सप्तदिनात्मकं चालनम् चतुर्दशदिनात्मकं चालनम् स्यतत्काल्रमध्यमघटीपलसारिणी षोडषदिनात्मकं चालनम् तत्कालचन्द्रमध्यमकरण घरी९ल 242 वकमार्गीदयास्तभागाः तत्कालोचकरणमें घटीपल युक्त करना सर्यलच्धिकोष्ठकम् .... तत्कालोचमें घटीपल यक्त करना .... सर्यज्ञेवांत्रकोष्ठकम् .... तत्काल राहुवटीपलहीन करना 223 कान्तिसारिणी (१९) ग्रहके नक्षत्र और राशिचार- कलाविकलाफलम् 222 करनेकी विधि कान्तिसारिणी.... 292 यहणके परिलेख कलाविफलम् .... 228 स्पंग्रहण स्पष्ट करनेकी विधि कान्तिसारिणी बिश ओर मानेक्य खण्डके लानेकी विधि२१३ कलाविकलाफलम् कान्तिसारिणी (२०) शकोदयास्तसाधनकी विधि कलाविकलाफलम् टकमंसाधन विभि राजः कोधी प्रमोदः विश्वावसः प्रजापतिः पराभवः अङ्गिराः प्रवङ्गः समुखः कोलकः 235 223 •सोम्यः साधारणः विरोधकृत् धाता ईधर: परिधावी 230 बहुधान्यः प्रमाथी प्रमाथी 230 आनंदः विक्रम: राक्षस: वृषः नलः चित्रमानः षिङ्गलः 236 सभानः कालः 238 तारण: - सिद्धार्थः पार्थितः रौद्र: व्ययः दुर्मतिः सर्वजित दुन्दुभिः 239 सर्वधारी 232 रुधिरोद्वारी विरोधी विकसः रक्ताक्षः क्रोधनः सयः नन्दनः धान्येशफल .... गर्भेळक्षणम् .... चन्द्रोदय जाननेकी विधि मेचेजाफल 286 रसेशफल इंग्रेजी महीनेके. नाम नीरसेशफल .... मसलमानी महीनेके नाम 285 201 मॉगर्टाइ नेव्हार फलेशफल&#160;<a class="footnote-backref" href="#fnref:p8-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>20 धनेशफल</p>
+<p>पारसी महीनेके नाम टुर्गेजाफल</p>
+<p>इंग्रेजी सन् बनानेकी विधि ....</p>
+<p>280 चतर्मेवफल ....</p>
+<p>मसलमानी हिजरी सन् बनानेकी विधि</p>
+<p>णरसी सन् बनानिकी विधि .... आयव्ययसारिणी अष्टीत्तरीमतन</p>
+<p>286</p>
+<p>याहदी सन् बनानेकी विधि .... क्योगसारिणी</p>
+<p>चन्द्रलेखनविधिः आनन्दादियोगसारिणी</p>
+<p>285</p>
+<p>202</p>
+<p>सायनसंकान्तिरचनाविधिः गुरूदयवशेन वर्षनामफलम्</p>
+<p>240</p>
+<p>27Indira Ga अधिकमासफलम्</p>
+<p>विवाह छम बनानेकी विधि गरुज्ञानेचारफलम्</p>
+<p>248</p>
+<p>पंचांगशादिः विशेषशानिचारफलम्</p>
+<p>248</p>
+<p>द्रादोषसारिणीप्रवेशः</p>
+<p>2193 (२३) सस्य जन्मपत्री</p>
+<p>245</p>
+<p>यति दृष्ट्रचवरोधकयोगविचारः</p>
+<p>280</p>
+<p>याभित्रदोषः ....</p>
+<p>208 समर्घ्ययोगाः</p>
+<p>259</p>
+<p>वाणपञ्चकदेषः</p>
+<p>एकार्गलदोषः वनस्पातिके विशेष फल फलॉसे वस्तुओंकी</p>
+<p>उपग्रहदोष:</p>
+<p>उत्पत्ति जाननेकी विधि</p>
+<p>252</p>
+<p>कान्तिसाम्यदोषः</p>
+<p>283 वत्सवासचकम्</p>
+<p>दग्धातिथिदोषः राह्वासचकम्</p>
+<p>विवाहे दझदापसारिणी मुलवासचक्रम् ....&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-2">
+<p>94 संकान्तिनामफलचकम</p>
+<p>288</p>
+<p>ळातसारिणी संकान्तिसमयफलचकम्</p>
+<p>पातसारिणी संजान्तिकरणोपरि वाहनादिसारिणी</p>
+<p>यतिश्वंद्रयतः करः दादशसंकान्ति पर्वकालाः</p>
+<p>284</p>
+<p>वेधयन्त्र: संज्ञान्तिफलम्</p>
+<p>यामित्रदेषसारिणी</p>
+<p>305 बस्तूनां राशिसारिणी ....</p>
+<p>मत्यपञ्चकयन्त्रम् स्पष्टरविः ( रामविनोदे )</p>
+<p>२६७ एकार्गलयन्त्रम यज्वेदीयआवणीनिर्णयः अर्धोदययोगः सामवदेयिश्रावणीमख्यकालः ग्रन्थ बनानेका प्रयोजन 263 293 मङ्गलादिकम् अथर्ववेदीयआ० इति देवज्ञविनोदविषयानुक्रमः समाप्तः ।&#160;<a class="footnote-backref" href="#fnref:p14-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: देवज्ञविनोदकी-भूमिका">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+देवज्ञविनोदकी-भूमिका
+</div>
+</div>
+</a>
+<a href="chapter-4.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. दैवज्ञविनोदः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. दैवज्ञविनोदः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
