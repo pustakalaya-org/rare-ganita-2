@@ -1,0 +1,706 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-dli-bengal-10689-2266-text/chapter-10.html">
+<link rel="prev" href="chapter-9.html">
+<link rel="next" href="chapter-11.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>সাহিত্য-পরিষদৃ-গ্রন্থাবলী - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#-_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+সাহিত্য-পরিষদৃ-গ্রন্থাবলী
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Sahitya-Parishat-Panjika - Year 15 সাহিত্য-পরিষৎ-পঞ্জিকা - বর্ষ ১৫ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+চতুর্দ্দশ সাংবৎসরিক কার্য্য-বিবরণী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+সাহিত্য-পরিষৎ-পঞ্জিকা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+এতিহাসিক ঘটনাপঞ্জী।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+পরিষৎ-রেজেফ্টারীর নিদর্শন-পত্র
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+বঙ্গীয়-সাহিত্য-পরিষদের নিয়মাবলী।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+ছাত্র-সভ্য সংক্রান্ত নিয়মাবলী।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+কাৰ্য্যালয় সংক্রান্ত নিয়মাবলী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+পরিষদের কর্ম্মচারিগণের আদ্তন্ত তালিকা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+পুস্তকালয়
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+সাহিত্য-পরিষদৃ-গ্রন্থাবলী
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-10.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+সাহিত্য-পরিষদৃ-গ্রন্থাবলী
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#-_1" class="md-nav__link">
+<span class="md-ellipsis">
+সাহিত্য-পরিষদৃ-গ্রন্থাবলী
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+পুস্তক ও পুঁথির বিবরণ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+পরিষদের অধিবেশনে পঠিত এবন্ধের তালিকা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+পরিষদের শাখাসমিতি
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+বঙ্গীয়-সাহিত্য-পরিষদের সন্ড্যগণ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+চতুর্দ্দশ সাংবৎসরিক কার্য্যবিবরণী
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+বিনিময়ে প্রাপ্ত সাময়িক পত্রের তালিকা।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+উপহার প্রাপ্ত পুস্তক ও উপহারদাতৃগণ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+১৩১৫ সালের আরুমানিক আয়-ব্যয়।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+পরিষদের দেনা পাওনার বিবরণ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+গৃহনির্মাণ তহবিলের আয়-ব্যয় বিবরণ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+রজনীকান্ত গুপ্ত স্মৃতি-রক্ষণ তহবিল।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+ছাত্র-সভার কার্য্য-বিবরণ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+১। রঙ্গপুর শাখা পরিষদের কার্য্য-বিবরণ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+২। ভাগলপুর শাখা সভার
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+৩। রাজশাহী শাখার
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="text.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#-_1" class="md-nav__link">
+<span class="md-ellipsis">
+সাহিত্য-পরিষদৃ-গ্রন্থাবলী
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="-">সাহিত্য-পরিষদৃ-গ্রন্থাবলী<a class="headerlink" href="#-" title="Permanent link">&para;</a></h1>
+<h2 id="-_1">সাহিত্য-পরিষদৃ-গ্রন্থাবলী<a class="headerlink" href="#-_1" title="Permanent link">&para;</a></h2>
+<p>ত্বলহাটীর কুমারগণ, রাজসাহী</p>
+<p>কুমার শরদিন্দু রার, বলিহার</p>
+<p>রার কেদার প্রসন্ন লাহিড়ী বাহাছর, কালিমপুর</p>
+<p>মন্মথনাথ রাম চৌধুরী, সন্তোষ</p>
+<p>0000</p>
+<p>, ললিতমোহন মৈত্ৰ, রাজসাগী *</p>
+<p>🖌 কুমার রাধাপ্রদাদ রায়, কলিকাতা</p>
+<p>دو•ر</p>
+<p>শ্ৰীষুক্ত রাজা প্রভাতচন্দ্র বড়ুরা বাহাগ্র, গৌরীপুর 🜸</p>
+<p>2005</p>
+<p>দক্ষিণেশ্বর মালিয়া, সিয়ারশোল</p>
+<p>( প্রথম দান)</p>
+<p>2001</p>
+<p>কুমার রমণীকাস্ত রায়, বি এ, চৌগা</p>
+<p>200</p>
+<p>রাজা নরেন্দ্রলাল খাঁ, নাড়াজোল *</p>
+<p>( প্রথম দান )</p>
+<p>200</p>
+<p>কুঞ্জমোহন মৈত্ৰ, তালনা *</p>
+<p>&gt;0.05</p>
+<p>মহারাজাধিরাজ শ্রীযুক্ত বিজয়চাঁদ মহাতাপ বাহাহুর *</p>
+<p>2000</p>
+<p>🖌 রাজা আশুতোষ নাথ রায়, কাশীমবাজার *</p>
+<p>1005</p>
+<p>লক্ষীনারায়ণ দত্ত, কলিকাতা *</p>
+<p>2000</p>
+<p>নগেন্দ্রনারায়ণ আচার্য্য চৌধুরী, মন্নমনসিংহ</p>
+<p>প্রমথনাথ মল্লিক, কলিকাতা *</p>
+<p>„মাণিকলাল শীল, কলিকাতা *</p>
+<p>ভূপেত্রনাথ দত্ত, মজিলপুর</p>
+<p>602</p>
+<p>প্রন্থপ্রকাশ তহবিল মধ্যে * চিহ্নিত দানের টাকা ১৩১৪ সালের শেষ পর্যান্ত আদার হইরাছে। এই দানের তালিকার পরিষদের বিবিধ কার্যোর জন্ত গঠিত ক্ষুদ্র তহবিলগুলিতে প্রাপ্ত দান ধরা হয় নাই</p>
+<p>সাহিত্য-পরিষদৃ-গ্রন্থাবলী</p>
+<p>কৃত্তিবাঁসী রামায়ণ--- শ্রীযুক্ত হীরেন্দ্রনাথ দন্ত এম এ বি এল সম্পাদক। বঙ্গীর-সাহিত্য-পরিষৎ রুদ্তিবাসী রামায়ণের পাঠ উদ্ধার করিয়া অভিনব সংস্থার প্রকাশে সঙ্গ করিয়াছেন। বছদিনের প্রাচীন হস্তলিধিত পুথিৰাতীত মূল কৃত্তিবাসী রামান্নণের পাঠোদ্বারের সন্তাবন। নাই। সেরপ পুথি এপর্যান্ত সংগ্রহ করিতে না পারায়. অযোধ্যাকাণ্ড ও উত্তরকাণ্ড ব্যতীত অস্তাস কাণ্ডের প্রকাশ এপর্যান্ত ঘটিরা উঠে নাই।<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">1</a></sup></p>
+<p>(ক) আযোধ্যাকাণ্ড-ভূমিকা ও চরহ শব্দের অর্থসংবলিত ৫০ পৃষ্ঠায় সম্পূর্ণ। ম্ব্য • চারি আনা।</p>
+<p>( ধ ) উত্তরকাণ্ড--ভূমিঁকা ও তুরহ শব্দের অর্ধসংবলিত ১৯৮ পৃষ্ঠায় সম্পূর্ণ। মূল্য ১. এক টাকা। পরিষদের সন্তাগণের পক্ষে উভর থণ্ড একতা ১. এক টাকা। 🗉</p>
+<p>পীতাম্বর দাদের রসমঞ্জরী—শীযুক্ত নগেন্দ্রনাথ বস্থ সম্পাদক। এই রসমঞ্জরীতে নায়ক-নায়িকার বর্ণনচ্চলে রাগামুগা ভক্তি উপদেশ দেওয়া হইয়াছে এবং প্রাচীন গ্রন্থ হটতে প্রাচীন পদকর্ত্তাদের পদ উদ্ধৃত করিয়া বিবিধ রসের উদাহরণ দেওয়া হইরাছে । পীতাম্বর দাস অতি প্রাচীন গ্রন্থকার। মূল্য। 🗸 • আনা ; পরিষদের সভ্যগণের পক্ষে।• চারি আনা মাত্র।</p>
+<p>বিজয় পণ্ডিতের মহাভারত -- গ্রিক নগেন্দ্রনাথ বহু সম্পাদিত। অৱদিন পূর্ব্বে কাশীদাসী মহাভারতই বাঙ্গালায় পরিচিত ছিল। প্রধানত: সাহিত্য-পরিষদের যত্নে এ পর্যাস্ত বাইশ জন বাঙ্গালী মহাভারতকারের অন্তিত্ব আবিষ্কত হইয়াছে। তন্মধ্যে অনেকেই কাশীদাস অপেক্ষা প্রাচীন। বিষয় পণ্ডিতের রচিত মহাভারত গ্রন্থ তন্মধ্যে আবার সর্বাপেক্ষা প্রাচীন গাচীন বাঙ্গালা সাহিত্যে অন্ধুরাগী সকলেরই এই অতি প্রাচীন গ্রন্থ পাঠ করা উচিত। এই বৃহৎ গ্রন্থ ছুই থণ্ডে ৬৪০ পৃষ্ঠান্ন সম্পূর্ণ। সম্পাদক বিশেষ পরিশ্রম করিয়া প্রাচীন মহাভারতগুলির পরিচয়সহ মতি মূল বান্ দীর্ঘ ভূমিকা লিখিয়াছেন। ঐ ভূমিকা পাঠ করিলে বঙ্গদেশে মহাভারতের কিরপ আদর ছিল বুঝা যাইবে। মুল্য ১॥• দেড় টাকা; সভ্যগণের পক্ষে ১।• পাঁচ সিকা।</p>
+<p>শঙ্কর ও শাক্যমুনি---বিখ্যাত বেদাস্তবিৎ পণ্ডিত শ্রীযুক্ত কালীবর বেদান্তবাগীশ মহাশরের লিখিত প্রথন্ধ। মূলা 🗸 • চুই আনা।</p>
+<p>৫। বৌদ্ধধর্ম-পরিষদের সভাপতি শ্রীযুক্ত সত্যেন্দ্রনাথ ঠাকুর রচিত গবেষণাপূর্ণ প্রবন্ধ। মূলা৵৽ ছই আনা।</p>
+<p>রামায়ণ তত্ত্ব---এই গ্রন্থের অপ্রকাশিতনামা সঙ্কলনব্দস্তা প্রচুর পরিশ্রমদারা ৰাম্মীকি-রচিত মূল রাশারণের মধ্যে যাহা কিছু জ্ঞাতব্য আছে, তাহার সম্পূর্ণ নির্ঘণ্ট (complete descriptive index ) প্রস্তৃত করিয়াছেন। রামায়ণের নায়ক-নায়িকা, দেবদেবী, নর-বানর, যক্ষ-রাক্ষস, নদনদী, গ্রাম, পর্বত প্রভৃতি যাবতীয়-নামের রামায়ণ- বর্ণিত পরিচয় সহ স্টাপত্র ইহাতে লিখিত আছে। কোন নাম বাদ পড়ে নাই। তত্তিয় রামারণে বর্ণিত রীতি নীতি, আচার ব্যবহার, অস্ত্র শস্ত্র, বাগ-বজ্ঞ, শাস্ত্র-রংস্ত, প্রভৃতি ৰিষয়ের বিবরণ এই পুন্তকে সঙ্গলিত হইয়াছে। বন্তত: এই পুন্তক নিৰুটে থাকিলে, ় পৌরাশিক ভন্থাবেষীর সমগ্র মূল রামায়ণ, পাঠের কল হুইবে এবং রামায়ণের মধ্যে কোথায় কি কৰা আছে, এই নির্নন্ট দেখিলেই পাওরা যাইবে। এইরপ গ্রন্থ বাঙ্গালা-সাহিত্যে আর নাই। ইউরোপে প্রকাশিত হইলে গ্রন্থকর্তা থথোচিত খ্যাতিলাত করিতেন। প্রাচীন এতিহাসিক ও পৌরাণিক তত্তাবেষীর পক্ষে এই গ্রন্থ মহামূল্য :-- মূল্য প্রথম ভাগ ৮০ আনা, 🕠 দ্বিতীয় ভাগ ৮০ আনা, সভাগণের পক্ষে হুই ভাগ একত্রে ১০ পাঁচ সিকা।</p>
+<p>वनमाली मारमत कराराग्व हतिछ---वाकाना शत्छ वत्राप्तरत कोवनहतिछ. প্রাচীন গ্রন্থ —পণ্ডিত অতুলরুষ্ণ গোস্বামী কর্ত্তুক সম্পাদিত ও মহামগোপাধ্যায় হরপ্রসাদ শান্ত্রীকর্ত্তক লিখিত ভূমিকা সমেত। পত্রাঙ্ক ৩৪। মৃল্যাত চারি আনা ।</p>
+<p>ছুটিখানের মহাভারত --- এই বিখ্যাত মহাভারত চটগ্রামের প্রাচীন মুসলমান শাসনকর্ত্তা পরাগল থানের পুত্র ছুটিথানের আদেশে জীকরনন্দী কর্তৃক বিরচিত হইরাছিল। সাহিত্য-পরিষৎ এই মহাভারত উদ্ধার করিয়া যশস্বী হইরাছেন। সম্পাদক পণ্ডিত বিনোদৰিহারী কাব্যতীর্থ এবং গ্রীযুক্ত দীনেশচন্দ্র সেন, বি এ। বৃহৎ গ্রন্থ; পতাহ .৩৮; মূল্য ১ এক টাকা।</p>
+<p>৯। জয়াননের চৈতত্যমঙ্গল--চৈতন্তদেবের এই জীবনচরিতে খনেক নৃতন ঐতিহালিক তথ্য পাওয়া যায়। চৈতস্তদেবের তিরোভাবের বিবরণ মন্ত কোথাও পাওয়া যায় না ; এই গ্রন্থে উহার বিস্তৃত বিবরণ আছে। শ্রীযুক্ত নগেন্দ্রনাথ বস্থ পরিষৎ পত্রিকার এই গ্রন্থের বিবরণ প্রথমে প্রকাশ করেন। তৎপরে এই গ্রন্থের বহু আলোচনা হইষাছে। সম্পাদক গ্রীযুক্ত নগেন্সনাথ বহু ও ৮কালিদাস নাপ। পত্রসংখ্যা ১৫২; মূল্য ৮০ বার আনা।</p>
+<p>. ১০। মাণিক গাঙ্গুলির ধর্মমঙ্গল---ধন্মপূজা সম্বন্ধে যে করেকথানি গ্রন্থ আৰিষ্কৃত হইয়াছে, তন্মধ্যে ইহা অত্যস্ত প্ৰাচীন। মহামহোপাধ্যায় হর প্ৰসাদ শংস্ত্রী বঙ্গদেশে ধর্মপুর্বার ইতিহাস সঙ্কলন করিয়া ও তাহার সহিত বৌদ্ধধর্মের সম্পর্ক আবিষ্কার করিয়া ষশস্বী হইবাছেন ; তিনি স্বয়ং এই গ্রন্থের সম্পাদকতার ভার গ্রহণ করিয়াছিলেন। শ্রীযুক্ত দীনেশচন্ত্র সেন “ভারতী” পত্রিকায় পরিষৎ-প্রকাশিত এই গ্রন্থের পরিচয় প্রদান করিয়া- ছেন। পৰাৰ ২২৮, রয়াৰ ফৰ্মা; মূল্য ১॥• দেড় টাকা মাৰ</p>
+<p>নরোত্তমের রাধিকার মানভঙ্গ---- বৈষ্ণবসাহিত্যে স্থবিধ্যাত নরোত্তম</p>
+<p>221 ঠাকুরের এই নৰাবিষ্কৃত মধুর কবিতাবলীর আবিষ্কারক চটগ্রামনিবাসী মুন্সী আবহুল করিম। ভিনিই ইহার সম্পাদন করিয়াছেন ও মধামহোপাধ্যায় হরপ্রসাদ শান্ত্রী ইহার ভূমিকা লিখিরাছেন। পতাক ২৬; ম্লা ১০ তিন আনা।</p>
+<p>কুষ্ণরাম দত্তের রাধিকামঙ্গল -- রাধারুষ্ণের লীণাবিষরক কাব্য--</p>
+<p>221 गलांगक ठाउँवामरामी सीयुक्त बांकठत प्रखः अवाद ०० ; म्या १० जाना ।</p>
+<p>১৩। গৌর-পদ-তরঙ্গিণী----গীযুক বগৰছ ভত্ত সম্পাদিত--এই প্রকাশ প্রছে গ্রীচৈতব্রসবন্ধে প্রায় দেড় ছার্লার আচীন পদ সঙ্গলিত হইবাছে। এ সফল পদ বন্ধের বিখ্যাত পদকর্ত্তাদের রচিত। অনেক পদ নৃতন প্রকাশিত। পুস্তকের ১৯০ পৃষ্ঠাব্যাপী বৃহৎ ভূমিকায় এ সকল পদকর্ত্তাদের পরিচয় প্রদন্ত হইয়াছে। •ঐ ভূমিকায় বৈষ্ণব সাহিত্যের ধারাবাহিক ইতিহাস পাওয়া যাইবে 🛛 পরিশিষ্টে রপ্রচালত শব্দের অর্থসহ নির্ঘণ্ট আছে। পত্রাঙ্ক সাড়ে আট শতের মধিক। মূল্য ২১ হই টাকা মাত্র।</p>
+<p>&gt;&gt;৪। কাশী-পরিক্রমা—সচিত্র। ভুকৈলাসের বিখ্যাত মহারাজ জয়নারায়ণ খোষাল প্রণীত। এই গ্রন্থে কাশীর অন্তর্গত সমুদয় তার্ধের ও দেবস্থানের পরিচয় আছে। তদ্ব্যতীত অষ্টাদশ শতাব্দীতে কাশীধামের ভৌগোলিক ও সামাজিক মবস্থার অতি উৎকৃষ্ট চিত্র এই গ্রন্থে পাওয়া যাইবে। বাঙ্গালা ভাষায় এই গ্রন্থের দ্বিতায় নাই। সম্পাদক শ্রীযুক্ত নগেন্দ্রনাথ বহু যেরূপ পরিশ্রম ও অধ্যবসায় সহকারে এই গ্রন্থের টাকা প্রস্তুত করিয়াছেন, তাহা বিশ্বয়ঙ্গনক 👘 এত পৌরাণিক ও ঐতিহাসিক তথ্যের একাধারে সংগ্রহ অক্সজ ছল 😇 । লালগোলার বিজ্ঞাৎসাহী রাজা 🏝 যুক্ত যোগেন্দ্রনায়ণ রায় বাহাচুর এই পুস্তকের সম্পূর্ণ ব্যয়ভার গ্রহণ কয়িয়া পরিষৎকে ঋণী করিয়াছেন। ৩১২ পত্রাঙ্ক ; মৃল্য he ata আনা।</p>
+<p>১৫। ভাগবতাচার্য্যের ক্লফপ্রেমতরক্সিণী—ভাগবত অবলম্বনে ক্লফলীলা- ৰিষয়ক বৃহৎ কাৰ্ব্য – সম্পাদক শ্ৰীযুক্ত নগেন্দ্ৰনাথ ৰস্থ। পত্ৰসংখ্যা ৪১৯ ; মৃল্য ছই টাকা।</p>
+<p>১৬। বাস্তদেব ঘোষের পদাবলী শ্রীমৃণালকান্তি ঘোষ সম্পাদিত-প্রান্ধ সম্পূর্ণ। মূল্য Jo আনা।</p>
+<p>১৭। নরহরি চক্রবন্ত্রী-প্রণীত ব্রজপরিক্রম। চিত্র ও মানচিত্র সহিত। ইহাতে মথুরা-মণ্ডলের ভৌগোলিক সম্পূর্ণ বিবরণ-সহ বৈষ্ণবশ্বিয় বুন্দাবন-রহস্ত লিপিবদ্ধ হইয়াছে। সম্পাদক শ্রীযুক্ত নগেন্দ্রনাথ বস্থ বছ পরিশ্রমে বহুমূল্য ভূমিকা, নির্ঘণ্ট ও টাক্ষাসংযোগ করিয়াছেন। লালগোলার রাজা যোগেন্দ্রনারায়ণ রায় বাহাছরের অর্থ- সাহায্যে প্রকাশিত। পর্বাঙ্ক ৩৪৬, মূল্য ১, এক টাকা।</p>
+<p>গীতায় ঈশ্বরবাদ সমুদন্ন দর্শনের সারসংগ্রহ সমেত গীতার ঈশ্বরতত্ব—</p>
+<p>26-1 গ্রীযুক্ত হীরেক্তনাথ দন্ত এম এ, বি এল প্রণীত। পত্রাঙ্ক ৪০০ ; মূল্য ১. এক টাকা।</p>
+<p>নব্য-রসায়নী • বিদ্যা ও তহার উৎপত্তি---সচিত্ত---জগদিখ্যাত</p>
+<p>186 বৈজ্ঞানিক শ্রীযুক্ত অধ্যাপক প্রফুল্লচন্দ্র রায় ডি, এস্সি প্রণীত। পত্রাঙ্ক ৮ ; মৃল্য 🗤 ০ ।</p>
+<p>রামুরামবস্থর প্রতাপাদিত্যচরিত টীকা ও ভূমিকা সহিত এতি-</p>
+<p>201 হাসিক শ্রীযুক্ত নিধিলনাথ রায় বি, এল্ কর্তৃক সম্পাদিত। মূল্য ২॥• টাকা।</p>
+<p>২১। শূন্সপুরাণ---রামাই পঞ্চিত প্রণাত ও শ্রীযুক্ত নগেন্দ্রনাথ বন্থ প্রত্নতত্বনিধি সম্পাদক। এই গ্রন্থখনি বাঙ্গাল'র প্রচ্নর বৌদ্ধধর্ম্মের অবশেষ “ধর্মপূজার” আদি গ্রন্থ এবং বাঙ্গালা সাহিত্যের প্রাচীনতম প্রন্থ। ালেধক রামাই পণ্ডিত ধর্মপালের সময়ে জীবিত ছিলেন এইরপ কিংবদন্তী আছে। খনরাম, মাণিক গাছুলি, সহদেব চক্রবর্ত্তী প্রভৃত্তি সকল ধর্ণমঙ্গন প্রদেতার গ্রন্থ হইতে ইহা বিভিন্ন 🖉 ইইাতে লাউদেনের পাণাই নাই 🕴 ইহাতে হাজার বৎসর পূর্বাকার বাঙ্গালা পগু ও গভেরও নমুনা আছে ি বৃহৎ ভূমিকা সহিত পুত্তকথানি প্রায় আড়াইশত পৃষ্ঠা; মূল্য ৮০ আনা 🗉</p>
+<p>২২। অন্ধকবি ভবানীপ্রসাদ বিরচিত তুর্গামঙ্গল। সম্পাদক 💐 ক ব্যোমকেশ মুন্তকী। আগামী বৎসর সম্পূর্ণ হুইবে।</p>
+<p>উল্লিখিত পুত্তক ব্যত্যুঁত নিমলিখিত পুস্তকগুলি প্রকাশের জন্ত প্রস্তুত হইতেছে। কোন কোন পুস্তকের মুদ্রাঙ্কন ইতিমধ্যেই আরম হইয়াছে।</p>
+<p>২০। নরহরি চক্রবর্ত্তী প্রণীত নবদ্বীপrপরিক্রমা--- জ্রাচৈতন্তের পমভূমি ও লীলাস্থানের বিশেষ বিবরণ। এই গ্রন্থে তৎসময়ের বাঙ্গালার অনেক ঐতিহাসিক কণা জানা যাইবে। — সম্পাদক শ্রীনগেন্দ্রনাথ বস্থ প্রতুত্তত্বনিথি।</p>
+<p>২৪। বিদ্যাপতির পদাবলা। সম্পাদক 🕮 যুজ নগেন্দনাণ গুপ্তা। মাননীয় বিচারপতি শ্রীযুক্ত সারদাচরণ মিত্র এম্ এ, বি এল্, বিন্থাপতির পদাবলী ত্রিশবৎসর পুর্ব্বে প্রধনে প্রচার করেন। গত বৎসর দ্বারবঙ্গাধিপ বছসংখ্যক নৃতন পদ সারদা বাবুর নিকট পঠিই হা দেন। তৎপরে সম্পাদক নগেন্দ্র থাবু বিস্থাপতি সগন্ধে আরও জ্ঞীতব্য সংগ্রহের ৰভ মিথিলায় গিয়া বিস্তর নুতন পদ ও কবিতা সংগ্রহ করিয়া আনিয়াছেন ও কবির জীৰনচরিত সহন্ধে নানা তথ্য জানিগ্রা আর্দিয়াছেন। নগেন্দ্র বাবু সন্তুত পরিশ্রম করিয়া বিষ্ণাপতির পুরাতন পদগুলির পাঠ সংশোধনে রুতকাধ্য হইয়াছেন। এই গ্রন্থ মাননীয় ৰিচারগতি মহোদরের ব্যয়ে ও নগেন্দ্র বাবর সম্পাদকতায় পরিষৎ কর্ত্তক প্রকাশিত হইবে। বিভাপতির এই নুতন সংস্করণের জন্ত বঙ্গনাগার উৎস্থক্য থাক। উচিত।</p>
+<p>২৫। কাশীদাসী মহাভারত ---সম্পাদক মাননীয় বিচারপতি শ্রীযুক্ত আন্ত- ভোষ মুখোপাধ্যাৰ সরখতা এম এ, ডি এল্; ডি, এস্সি; এফ্, আর, এ, এস্; এফ্ আর, এস, ই। তিনি শ্বয়ং ইহার প্রকালের ব্যয়ভার গ্রহণ করিয়াছেন। বলা বাছল্য, তাঁহাৰ ব্যৱে ও তাঁহার সম্পাদনে প্রকালিত এই গ্রন্থ বাঙ্গালা-সাহিত্যের গৌরবন্বরূপ হইবে। বিচারপতি আগুতোষ মুখোপাধ্যায় সাহিত্যের আলোচনায়- প্রবৃত্ত হইয়া পরিষদের জল্প, কাশ্বদানী মহাভারতের সম্পাদনভার আকাগ করিয়াছেন, বাঙ্গালীর নিকট এই সংব্যক ৰহন করিয়া পরিষৎ গবিত হাতে পারেন।</p>
+<p>২৬1 কবিকঙ্কণ-কৃত্যী -- এই স্থ প্ৰসিদ্ধ গ্ৰন্থের বিশুদ্ধ পাঠ ও অপ্রচলিতি পালের অর্থ সহ সম্পূর্ণ নির্ঘন্ট সহিত নুতন সংস্করণ প্রকাশার্ধ দীয়াপতিয়ার রাজবংশারণ কুমার গ্রীযুক্ত পরৎকুমার রার সম্পূর্ণ ব্যরভার গ্রহণ করিয়াছেন এবং বলসাহিয়ের ইতিহাসলেশক তীযুক্ত দীনেশচন্দ্র সেম ইহার সম্পাদকভাতার গ্রহণ করিয়াছেল। সম্রুষ্টি ক্রিক্টপের- বংশধরের নিকট দাযুদ্রা গ্রামে রক্ষিত ও পুজিত কবির বহুত লিখিত মূলপুঁথি পাওরা গিয়াচে, ভাহার পত্রের ফটোগ্রাফ সহ উৎকণ্ঠ সংকরণ প্রকাশিত করিরা পরিবৎ অতৃত্ব কীন্তি অজন করিবেন</p>
+<p>২৭। ঋথেদান্তর্গত ঐতরেয় ত্রাক্ষণ-এই বেদ-গ্রন্থ রহৎ ভূমিকা ও প্রচুর- টীকাদি সহিত বাঙ্গালার অনুদিত হইতেছে। প্রায় সহল্র পৃষ্ঠায় গ্রন্থ সমাপ্ত হইবে। কুমার শ্রীযুক্ত শরংকুমার রয় এম্ এ, এই গ্রন্থ প্রাকাশেরও ব্যয়ভার গ্রহণ করিয়াছেন। অন্তু- বাদাংশের মুদ্রাঙ্কণ সম্পন্ন হইয়াছে। ভূমিকা শেষ হইলেই আগামী বৎসর উহা বাহির হটবে। অরুবাদক ভীযুক্ত রামেরস্থন্দর নিবেদী, এম্ এ।</p>
+<p>২৮। অশ্বঘোষ প্রণীত বুদ্ধচরিতের বঙ্গামুবাদ -- শ্রীযুক্ত রবীজনাথ ঠাকুরের পুত্ত শ্রীমান রথীন্দ্রনাথ ঠাকুর এই প্রসিদ্ধ পুত্তকের অন্থবাদ করিয়াছেন। " আগামী বংসরে প্রকাশ্ত।</p>
+<p>ফরিদপুরের ইতিহাস- এযুক্ত আনন্দনাথ রায় প্রণীত। ইহাতে</p>
+<p>221 ৰাদশ ভৌমিকের ইভিহাস এবং রাজালার ইতিহাসের অনেক নৃতন তথা থাকিবে। আগামী বৎসর প্রকাশিত হইবে।</p>
+<p>৩০। শতপথ ব্ৰাহ্মণ-এই বেদ-গ্ৰন্থ বাঙ্গালায় অনুদিত হইতেছে। অনু- বাদক---পণ্ডিত শ্রীষুক্ত বিধুশেথ : শান্ত্রী। দীষ্ণপৃতিয়ার বিভোৎসাহী কুমার শ্রীযুক্ত শরৎ- কুমার রায় এম্ এ, এই গ্রন্থ প্রকাশের বায়ভার গ্রহণ করিয়াছেন। ইহার অনুবাদ আয়ত হইয়াছে। . ৩১। রামান্মুজাচার্য্যের জ্রীভাষ্য- ব্রন্ধহত্রের এই বিধ্যাত ভাষ্যধানি প্রতি বিপুন গ্রন্থ। 'লালগোলার বিজ্ঞাৎগ্রহী রাখা শ্রীযুক্ত যোগেজনারায়ণ রায় বাহাতুরের ৰ্যায়ে ইহারও বঙ্গান্থবাদ প্রচার হইবে। অন্থবদেক --পণ্ডিত শ্রীযুক্ত ত্র্গাচরণ সাংখ্য- বেদান্ততীৰ্থ ৷</p>
+<p>পত্রিকায় প্রকাশিত প্রবন্ধ</p>
+<p>আধুনিক সাহিত্য। বহিমচন্দ্র আধুনিক বঙ্গীয় সাহিত্য ১ম বর্ষ।</p>
+<p>তীরমেশচন্ত্র প্রুদের মুখোপাধ্যায় ১ম।</p>
+<p>রলনীকান্ত গুরু বালালা গর্জনাহিতা ২য়।</p>
+<p>্র রজনীকান্ত গুপ্ত আধুনিক বৰসাহিত্য ও বঙ্গীর-সাহিত্য পবিষৎ ২র।</p>
+<p>শ্রীনীরেশর পাঁড়ে</p>
+<p>🗸 রজনীকান্ত গুপ্ত গহিত্য সমালোচনা 🖉 অক্ষরকুমার দত্ত হয়।</p>
+<p>, রঙ্গনীকান্ত গুপ্ত সংক্ষিপ্ত সমালোচনা ২য়।</p>
+<p>.. রজনীকান্ত গুপ্ত মাইকেল মধুহুদন দত্ত ৩য়।</p>
+<p>„ রঞ্জনীকান্ত শুপ্ত মাতৃভক্তি (সমালোচনা) ৩য়।</p>
+<p>গ্রীগোবিন্দলাল দত্ত' মহারাণী ভিক্টোরিয়ার রাজত্বে বাঙ্গালা সাহিত্য ৪র্থ</p>
+<p>🗸 রঙ্গনীকান্ত গ্রন্থ বাঙ্গালার আদি রসায়ন গ্রন্থ ৫ম</p>
+<p>শ্রীরামেন্দ্রস্বন্দর ত্রিবেদী বঙ্গীন্ন সমাচার পত্রিকা----কালান্দুসারী ইতিবৃত্ত ৫ম।</p>
+<p>.. মহেন্দ্রনাথ বিষ্ঠানিধি 🗸 বজনীকান্ত গুপ্ত १ম।</p>
+<p>„ রামেন্দ্রস্বন্দর ত্রিবেদী</p>
+<p>.. রামেন্দ্রস্থন্দর ত্রিবেদী ₩ হেমচন্দ্র বন্দ্যোপাধ্যায় ১০ম।</p>
+<p>প্রাচীন সাহিত্য।</p>
+<p>ত্রীহীরেন্দ্রনাথ দন্ত প্রাচীন সাহিত্যালোচনা ১ম।</p>
+<p>„ হীরেন্দ্রনাথ দত্ত কত্বিবাস ১ম। মুকুন্দরাম ও ভারতচন্দ্র ১ম 🕴</p>
+<p>রমেশচন্দ্র দত্ত বামমোহনের রামারণ ২র।</p>
+<p>ু নীলরতন মুথোপাধ্যায়</p>
+<p>„ মহেন্দ্রনাথ বিষ্ণানিধি মুকুন্দরামের কবিকরণ ২য়।</p>
+<p>পাঁচকড়ি ঘোষ জগৎরাম রায়ের রামায়ণ ২য়।</p>
+<p>দীননাথ গঙ্গেপোধ্যায় কবিরঞ্জন রামপ্রসাদ সেন ২য়। প্রাচীন কবিগঙ্গীত ২য় বর্ণ।</p>
+<p>🖉 রঙ্গনীকান্ত প্রপ্ত ঈশান নাগরের অদ্বৈত প্রকাশ ৩য়</p>
+<p>শ্রীঅচ্যুত্তচরণ চৌধুরী</p>
+<p>় মহেন্দ্রনাথ বিষ্ণানিধি কবি উদ্ধবানন ৩য়।</p>
+<p>,, ব্যোমকেশ মুস্তফী রষ্ণবামের রায়মঙ্গল ওয়। গৌৱীমঙ্গল ওয় ৷</p>
+<p>্র রামেন্দ্র ব্লের ত্রিবেদী</p>
+<p>„ বলীন্দ্রসিংহ দেব তর্গাপঞ্চরাত্র ৩র।</p>
+<p>রসিকচন্দ্র বস্থ অন্ধকবি ভবানী প্রসাদ ৩য়।</p>
+<p>নগেন্দ্রনাথ বস্থ বিষয় পণ্ডিতের মহাভারত ৩য়।</p>
+<p>নিবারণচন্দ্র ভট্টাচার্য্য বিক্লয় গুপ্লের মনসার পাঁচালি ৩র। হরিচরণ দাসের অবৈতমঙ্গল ৩র।</p>
+<p>, রসিকচন্দ্র বস্থ উদ্ধৰানন্দের রাধিকামঙ্গল ও তাহার সমালোচনা ৪র্থ।</p>
+<p>„ মৃণালকাস্তি ঘোষ</p>
+<p>„ প্রফুলচন্দ্র বন্দ্যোপাধ্যায় কন্ত্রিবাস পণ্ডিত ৪র্থ। কন্তিবাস সম্বন্ধে মন্তব্য ৪র্থ।</p>
+<p>নগেন্দ্রনাথ বন্থ জন্নানন ও চৈতন্সমঙ্গল ৪র্থ।</p>
+<p>নগেন্দ্রনাথ বস্থ তুর্গামঙ্গণ ও কৰি রপনারারণ ৪র্থ।</p>
+<p>শ্রীরসিকচন্দ্র বন্ধ নরোত্রমের দেহ-কডচ ৪4</p>
+<p>„ নগেন্দ্রনাথ বস্থ নরোত্তম ঠাকুর ৪র্থ।</p>
+<p>„ অচ্যুতচরণ চৌধুরী ভারতচন্দ্রের আদি বিশ্বাস্থন্দর ৪র্থ।</p>
+<p>. রসিকচন্দ্র বন্থ রমাই পণ্ডিতের ধর্মমঙ্গল ৪র্থ।</p>
+<p>.. হর প্রসাদ শান্ধী</p>
+<p>, বিনোদবিহারী কাব্যতীর্ধ</p>
+<p>ধর্মাসকলের পরিশিষ্ট ৪র্থ। লোকনাথ দাসের সীতাচয়িত্ত ৪র্থ।</p>
+<p>, অচ্যুন্তচরণ চৌধুরী</p>
+<p>„ অম্বিকাচরণ গুপ্তা সহদেব চক্রবতীর ধর্মসকল ৪ ধ</p>
+<p>„ নীলরতন মুখোপাধ্যার চণ্টীদাসের অপ্রকাশিত পদাবলী ৫ম। छीमारगत उड़र्फम भगवनी ( इहे मका ) eu । eu</p>
+<p>, নগেন্দ্রনাণ বস্থ জয়ানন্দের আর একটু পরিচয় ৫ম।</p>
+<p>নগেন্দ্রনাগ বগু দ্বিদ্ধ রামচন্দ্রের হুর্গামঙ্গল কাব্য ৫ম</p>
+<p>শরচ্চন্দ্র শাস্ত্রী ছিজ রাখচন্দ্রে প্রকৃত কালনির্ণয় ৫ম।</p>
+<p>ু রমেশচন্দ্র বস্থ পাঁচালীকার ঠাকুরদায ৫ম।</p>
+<p>বোামকেশ মুস্তফী</p>
+<p>কালিদাস নাগ বৈষাৰ কবি জগদানন ৫ম।</p>
+<p>রজনীকান্ত চক্রবজী রঘুনাথের অশ্বমেধ-পঞ্চালিকা ৫ম। শীতলামঙ্গল ( দৈবকীনন্দন ও নিত্যানন্দক হ ) ১ম।</p>
+<p>, বোগকেশ মুস্তফী</p>
+<p>অচ্যতচরণ চৌধুরী স্ত্রীকবি মাধবী ৫ম। কাশীরাম দাসের বংশপরিচর ও কালনির্ণম ৬ট বর্ষ।</p>
+<p>রামেন্দ্রস্থন্দর ত্রিবেদী কবিরঞ্জন রামপ্রাগদ দেন ৬ ।</p>
+<p>আনন্দনাথ রায় ঠাকুর নরহরি সরকার ও রখুনলন ঠাকুর ৬৪।</p>
+<p>বানন্দনাথ রায় পীতাম্বর মাসের রসমঞ্জরী ৬ষ্ঠ</p>
+<p>„ নগেন্দ্রনাথ বস্থ</p>
+<p>রজনীকান্ত চক্রবর্ত্তী ভবানী দাস বিরচিত রামরত্রগীতা ৬ট।</p>
+<p>রসিকচন্দ্র বস্থ শুদ্র পণ্ডিত ও কাশীখণ্ড ৬ষ্ঠ।</p>
+<p>, ব্যোমকেশ মুগুকী রাজকবি জন্ননারায়ণ ৭ম। বিষ্ণাপতি ও তৎসামন্নিক বুত্তাস্ত १ম।</p>
+<p>বিনে:দবিহারী কাব্যতীর্ধ</p>
+<p>রামেন্দ্রস্বলর ত্রিবেদী চম্পককলিকা ৭ম। চম্পকক লিকা সংক্ষে মস্তব্য ৭ম। কবি লাল অৱনারায়ণ ৭ম</p>
+<p>আনন্দনাৰ ব্যয় জগরাথবিজয় ও কবি মুকুন १ম।</p>
+<p>, রগিকচন্দ্র বস্থ ঐ সন্ধন্ধে মতামত ৭ম।</p>
+<p>নগেন্দ্রনাথ বস্থ কাশীদাসাগ্রজ কুঞ্চদাস ৭ম।</p>
+<p>, রাথানদাস কাব্যতীর্ধ</p>
+<p>শ্রীরামেন্সস্থলর ত্রিবেদী কাশীরাম দাস ৮ম।</p>
+<p>় রঙ্গনী গান্ত চক্রবর্ত্তী অর্জুন সংবাদ পুকুন্দানন্দ রুত) ৮ম।</p>
+<p>ন্তারকেশ্বর ভট্টাচার্য্য কবিবরভের রসকদর হ।</p>
+<p>.. যোগেশচন্দ্রায় থনা ২০ম ৷ বৈষ্ণবদাস ও উদ্ধবদান ১১শ।</p>
+<p>ংগতগোপাল সেনগুপ্ত</p>
+<p>্রামেন্দ্রন্মনর তিথেদী রামায়ণ ( ক্নন্তিবাস ) ১১শ। মাণিক গাঙ্গুলি ও ধর্মমঙ্গল ১২শ।</p>
+<p>ব্রজস্থন্দর স'হাস</p>
+<p>কেত্রগোপাল সেনগুপ্ত বৈষ্ণবদাস ও উদ্ধন্দাস ১২শ।</p>
+<p>রজনীকান্ত চক্রবর্ত্তী অন্ততাচার্যোর রামায়ণ ১০শ। কবিকমণ ও তাঁহার চণ্ডীকাব্য ১৩শ।</p>
+<p>অম্বিকাচরণ গুপ্ত কবি গঙ্গারাম ও মহারাষ্ট্র পুরাণ ১৩শ।</p>
+<p>, ব্যোমকেশ মুস্তফী</p>
+<p>ু মহামতোপাধ্যান্ন শ্রীযুক্ত কাম্বস্থ চাকাদাস, টঙ্গদাস</p>
+<p>50×11</p>
+<p>সতীশচন্দ্র বিষ্ঠাভূষণ ও ভূবনাকর শর্মা</p>
+<p>„ দীনেশচক্র সেন ধৰ্মমঙ্গল</p>
+<p>50m রমাই পণ্ডিত ও ময়নাপুরের যাত্রাসিন্ধি ১৩শ।</p>
+<p>, বিনোগবিহারী কাবাতীর্থ স্থকৰি বল্লভাদি রচিত পদ্মপুরাণ ১৩শ।</p>
+<p>„ দক্ষিণারঞ্জন মিত্র মজুমদার</p>
+<p>. জীবেন্দ্রকুমার দত্ত স্থ্যের পাঁচালী</p>
+<p>50011 কবি জয়কৃষ্ণ দাস ১৪শ।</p>
+<p>ু অন্বিকাচরণ গুপ্ত</p>
+<p>গ্রাম্য সাহিত্য।</p>
+<p>গ্রীরবীক্তনাথ ঠাকুর ছেলে ভুলান ছড়া ১ম। ছড়া ( সংগ্ৰহ ) ২য়। ২য়। এ---বাঁকুড়া ও মেদিনীপুর</p>
+<p>শ্রীবসম্বঙ্গন রায় ঐ----সাঁওতাল পরগণা</p>
+<p>জীরবীন্দ্রনাথ ঠাকুর ঐ-কলিকাতা ছড়া ৩য়।</p>
+<p>_ কুঞ্জলাল রায়</p>
+<p>, অম্বিকাচরণ গুপ্ত ছডা ওর। রাধিকামঙ্গল ( উদ্ধবানন্দকৃত ) ৩য় 🗉</p>
+<p>ত্রীশিবচন্দ্র শীল গোবিন্দচন্দ্রের গীত ৬ষ্ঠ।</p>
+<p>.. ব্যোমকেশ মুগুফী অষোধ্যারামের সত্যনারারণ ৮ম।</p>
+<p>„ ব্যোমকেশ মুন্তকী রামভন্তের সতাদেবসংহিতা</p>
+<p>„ ব্ৰুস্ন্দৰ সান্থাল বিশ্বেশ্বরের সন্তানারায়ণ পাঁচালি ৮ম। বুন্দাবনদাসের গোলকসংহিতা ৮ম।</p>
+<p>় তারকেশ্বর ভট্টাচার্য</p>
+<p><em>Scan pages 37–45 of the <a href="https://archive.org/details/dli.bengal.10689.2266">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p37-1">
+<p>ক্তৃত্বিবাসের কীর্ত্তিরকাই বাঙ্কালীর গৌরব। আশা করা যায়, মন্ধংখলবাসীরা প্রাচীন প্রান্তর অন্থসন্ধান পাইলে, অন্ধগ্রহপূর্বক পরিবৎ-কার্য্যালরে ভাহা প্রেরণ করিবেন।&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-9.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: পুস্তকালয়">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+পুস্তকালয়
+</div>
+</div>
+</a>
+<a href="chapter-11.html" class="md-footer__link md-footer__link--next" aria-label="Next: পুস্তক ও পুঁথির বিবরণ।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+পুস্তক ও পুঁথির বিবরণ।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
