@@ -1,0 +1,596 @@
+
+<!doctype html>
+<html lang="gu" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-305046-text/chapter-9.html">
+<link rel="prev" href="chapter-8.html">
+<link rel="next" href="chapter-10.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. ભાગ ર - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. ભાગ ર
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Lilavati Jivankala (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+લીલાવતી જીવનકલા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+પ્રસ્તાવના
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+અનુક્રમણિકા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. લીલાવતીની છવનકથા
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="3.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. પ્રકરણ 3
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. પ્રકરણ ૪ શું
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. પ્રકેરણ પ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. પ્રકરણ દ્ર.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+જીવનકથાનું પરિશિષ્ટ
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. ભાગ ર
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-9.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. ભાગ ર
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 ભાગ ર
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ભાગ ૩
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 ભાગ ર
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6">Chapter 6: ભાગ ર<a class="headerlink" href="#chapter-6" title="Permanent link">&para;</a></h1>
+<h2 id="61">6.1 ભાગ ર<a class="headerlink" href="#61" title="Permanent link">&para;</a></h2>
+<p>સંસ્કારકલા–ંષાડપી.</p>
+<p>( पधात्मन ) જીવનકથામા વિબ્લારેલા પ્રસગાનું અને વિષયોનું ધ્વનિત છે. એ સંબંધ इशीयवाने अपितानी नीचे पहटि पछा " ली० छ० ३० " એ संसेपासर “ લીનાવતીની છવનકથા”ને મટે લખેલા છે અને તેની જોડે એ કથાના ખડની સખ્યા આપેની છે. તે ખડ વાચ્યાથી ઉક્ત પ્રકારના ધ્વનિતનું સ્પષ્ટીકરણ થરી</p>
+<p>સંસ્કારકલા–ષાેડપી.</p>
+<p>ધીમા ધીમા ચાર્યો હ અહીંથી કરતી કર્ત-ય કામ,</p>
+<p>દુ ખોં મશેરનું દેખોં કેટુમ્મ તહે માળા ત્હારી જાત !</p>
+<p>મુજ મસ્તિકમાં કડિયત જન્મી ગુહ્યુસુન્દરી અભિભત,</p>
+<p>मुल शरीरथी तेथाँ अधिकतर जन्मी तु ज मुलत !</p>
+<p>410</p>
+<p>તપ તપીં સુજ ગુણીયલનું ન પામીં તુ એને કલસયામ !</p>
+<p>લેખ લખ્યો મહે, સદ્દલ કર્યાતક, દઈ દ્રષ્ટાન્તે ભાગ !</p>
+<p>મુજ ગૃઢમાથી કઈ નવ પામી, પામી તુ માત્ર પ્રથાધ !</p>
+<p>છવાચાર્ચથી ' પાર્મો તું છનન તાર્કિક-આત્મિક-બાધ</p>
+<p>410</p>
+<p>ભગોંગ્યપદવાને ભાગીરથી અનુસરી જેવી રીત,</p>
+<p>અનુસરીં ગુર્ણોયયની પદવીને તુ એ જ ગણી નવનીત</p>
+<p>410</p>
+<p>નારીજન્મનં નવનીત એ ગણી ધાર્મી તરે ઐદિક લાેબ.</p>
+<p>વીંગે વળ્યું તેને સૈન્ય ઉપાધિનું, પણ નન ધાયા સાબ-</p>
+<p>વિકટ ઉપાધિ ને આધિ વિયમ ભરી ધાર અધારી રાત,</p>
+<p>તેમા એક્યડી વ્યનાથ બટકર્તી તું શું હિ પડી ન લગાર.</p>
+<p>410</p>
+<p>લીલાવતીની જીવનકથા ખડ ૩, ૪૧, ૪૨, જીવાચાર્ય તે શાસ્ત્રીછ .. છવરામ લ’લભાઈ પ્રેય ન પામી, શ્રેયને પ્દેાચી, માર્મો પરમ ખઘોલ. ઐહિક અર્થ અનર્થ થયા, તાં પ્રકટવા નહી સુખ-લેશ, ત્હાય ન દેન્ય ધર્યું તહે, બાળા, દીઠા ન તુજમાં કલેશ ! તાપત્રયથી તપતાં પોંકાતી આંસુ ન ધરતાં તું બ્હેન, વેઘસમા પ્રભુને ગણું તેને સાંપતો દ્લના વિવેક ! પાસ પ્રભુની પણુ તું ન યાચે, તે યાચે હું પાસે કુમ ? ભારધુરધર પુત્રી ! તું મુજ શિર- ભારથોં ડરતો હમેશ ! માતપિતાના શિરપર દેખી ભાર, ડરી દિનરાત, તે તું ગ્હેતી ભાર અતુલ નિજ, કહેતી ન કેાઈ ને વાત ! ધેર્ય ધરી ધરી ધેર્ય ધરાવ્યુ તહે, મધુર દોંધા ઉપદેશ, જનની ત્હારી થઈ દાજ શિષ્યા, તું પાર્મો સ્વરૂપ પરમેશ. બુદ્ધિથી વાદળ વેરી ઉપાધનું દેવા તહે માંક્યા યત્વ, આધિનોં નળ ઉકેલતું દીર્દુ ગ્હેં આર્યહેદય તુન રત્ન. આધિઉપાધશું અતુલ ખળયોં કરી, ગાળા, પ્રેલ્ડ પ્રયાસ, દાગલ દેહલતા ગઈ હારી રહેતાં વ્યાધિના ત્રાસ.</p>
+<p>ધાન્ દાય ન દેવી દૂધિતને તુજ પ્રીતિ પરમ ઉદાર, થઈ ક્ષયરાગિણી દેહલતા પછુ આશ ધરાવોં સદાય. દાવ મનુષ્યને દેવી નહી તે દે જ પ્રભૂને કેમ ? તાતના તાત જ ઇશ્વિરની મંતિયર નવ આણ્લો વ્હેય. પગલાં યમનાં સમજું ગયા તુજ શરવા કાન ચકાર, सक्ल ह्या सह पक्षोंने रहेवा पक्षीने। विथेाग. - દર્પણમાં દેખાતી નગરી જેવા આ સંસાર, रहेर्नु इर्पण आत्मस्वरॅंप, ते शाध्युं रहें महारी पासर !</p>
+<p>ย่ไจ ભદ્રાસુદ્રાના જ રહસ્યનું પુંછી પિતાને મર્ગ, રમરહ્યુ કરાવ્યે। ન સ્પષ્ટ કુહેવાતા શું મુજને મ્દારા ધર્મ ? ભાગવાં પૂર્વનું પ્રારથ્ધ અંદીઓ, પામી ઉડા સંસ્કાર, દુસ્તર તપ તપી, ખાલ તપસ્વિની, શાધ્યું તહે નિજ પરધામ. ધી.</p>
+<p>ા. લી. છ. ક. ખંડ ૭. (૨) લી છે. ક. ખંડ ૩૬. આમન્ત્રિત મુજ અતિથિ થઈ, શાધાવાં સ્વરૂપ અધ્યાત્મ, સ્યૂલને સ્યૂલમાં રાખોં ચાલી ગઈ જ્યાં તુજ મુજ પરમાત્મ ! રપપ્ન--લીલાના, લીલાવતી ! ત્હેં મચબ્ધા આ સ્વધ્ને ઠાક ! સાવિત્રી-નાટક પ્રિય તને તે ભજવ્યું અંહીં ભરસાજ. સ્વપ્તનું નાટક એ બજવી, તું ગઈ પડદાની માંઘ ! ગઈ પડદાની માંઠા તું, પુત્રી જિનેા રહ્યા હું બ્હાર ! ઉમેા રહ્યા ડંઈ નાંખી નજર; ત્હે કેઈ લીધી હશે વાટ ? જોઈ અનુંબનું એક સ્વરંપ તુજ મુજ, પણ દેઉં નિવાય. તુજ જેવી કંઈ શુપ્ત તપસ્વિની જગમાં હશે અંહી આજ, તે સઉને, ન્યાં દ્વાય તુ સાંધી દેજે તુજ ગુણુકાલ. છવવું મરવું ત્હે જાણ્યું અનુંભન્યું, રે વિધિ દેખાડી દોધ, એ વિધિમાં ભા છેલા વિધિ તુજ જેવીને કરજો સિદ્ધ ! લેાબન્વતી ગ્હેં કહપોં કુસુમ મુજ, કલ્પી ઔંસષ્ટિ સનાથ ! લાેબ-વતી એવી જન્મોં કા લેએ તું જેવાંયાની સંસાળ !</p>
+<p>ધાન શુરુયા “ મહાસંતાયક !” દાન તુજ કરીં લીધા સંતાય ! ( ધુવ ) કમ્પ્યું હેદય દેઈ, ન્નપ્યું “ ગયા અધિકાર, ” થતો તુજ દાન; સંપ્રતીતપ ભવસાગરમાં મુર્કો ચાલી, છેાડી તોંર, નાવ. ખાળ વયે પુછતી " કારણ શું ગણે વિવાહે લેહ ?<sup id="fnref:p154-1"><a class="footnote-ref" href="#fn:p154-1">1</a></sup> પુરુષકાર કંઈ કઈ માંડયા, મ્હેં ગણ્યા ન યાગ અયોગ.</p>
+<p>हान० ભાગ્ય ર્ટ્રોકું મુજ, જે જે કર્યું મ્હેં અવળું નોંવડયું તે બહુ, ચેત્યાે નહીં તુજ ભાળ પ્રશ્નથી, વથા બુદ્ધિ મુજ સઉ.</p>
+<p>eldo “ ન્યાસ-પ્રતિ-અર્પેણ મુજ દાનથી ગણીં પામા સંતેષ, ઉડવું શોંખી તમ પાસથી ઉડી હું પ્ ”, એ જ કર્યો તરે ઘેલ ! દાન• એમ મહાસંતાય શુણાવતાં કાપતાં મુજ પરિતાપ, ભવસાગરથી ઉદ્ધરવા તું ખેડલોં ધર્મનું નાવ.</p>
+<p>Eldo ધર્મ-નાવમાં એમ તું તરતી, ચલવલીં ચતુર સુકાન, ⊎શ–વાલની પ્રેરી ગઈ તું પ્હેાચી પેલે પાર.</p>
+<p>દાન• ઘટી તું ભવની બળ જ કાપી, છેાડી પ્રતીત સંસાર, છેાડી માત ને તાત જ જીંઠાં, ચાલીં પરમ પ્રભ્ન પાસ.</p>
+<p>દાન• જે કળ અમથી દેવાયું નહી, દેશે તે પ્રભુ બાપ, વિશુદ્ધિની મૂર્તિ ! તું સમછ નથી જ ચરતું પાપ.</p>
+<p>হানত પશ્ચિમ મુદ્ધિના હું નોંવડધા, હવે જાશુરૂં આમ, પ્રત્રી મડી તું માત બની મુજ, રમરૂં તહે દીધા સાર.</p>
+<p>દાન• ચાેગ્ય નહી આ રંક મ્હાફ ફહેવાતું ગૃહ તુજ કાજ, ન્યાસ પ્રભુના તું મુજ કર હવી, સાંપ્યા તે પ્રભુને આજ.</p>
+<p>হাৰণ છૂટો બન્ધનથી, છુટો સંપ્રલોંતિથી, પામી તું પ્રભુષદ, બ્હ્રેન, એ સંતાેષ તું ધરતી ધરાવતી પામી પ્રભુમાં ચ્હેનુ!</p>
+<p>हान० *મુપ્રપૈતા તજ જિછવિષાથી છવાઈ! મુપ્ર્યુતાં એ અંતે કાવી !</p>
+<p>માઈ ! અહિક ધર્મ વૉશ ઉત્સાહે પ્રવર્તતી દૉર્ઠો કાલ; સમન્ત્યેા હું ન, પણુ સમજી હતી તું, વિયોગ લખોંચેા બાલ ! મુમ્• (1) લી. છ. ક. ખંડ. ૩. (૨) લી. છ. ક ખંડ. ૭, ૮. ભાગ્ય મુમ્યુનું નાંખતું ધુળમાં એ સઉ ઐહિક રવ !</p>
+<p>મુમૂન એક જ વસ્તુ ખપી તુજને અમ આપોં, હૃદય જડીં રાખી, ભવચ્છેદપડું સ્વીકારી તહે જે વિદ્યાપરિષાટી.</p>
+<p>권자이 દેહલતા છુજ જેવી હતી છુજ વિધા લઘુપરિમાણ, યથુ તુજ જીવરપુલિંગ સમા ત્યાં રપુલિંગ દીઠે બલવાનુ,</p>
+<p>권격이 ભવચ્છેદ ઇચ્છતો પામી ગઈ લઈ સ્પુલિંગ એ સાથ, પણ તુજ માટે અન્ય સષ્ટિ રચી આવી ન ત્હારે કામ.</p>
+<p>મુમ્∘ સગાં સંબન્ધી ધન તન માયા ઔષધ ને ઉપચાર, નિજીવિષાથી તે સહતે। તું જણાઈ કરતાં સ્વૉકાર.</p>
+<p>મુમૂ૦ સ્વીંકારતી આતિથ્ય અમારું, મૂઢ અમે યજમાન. તુજ બાગ્યે લખી મુપ્ર્યુતાનું પાર્મો શક્યાં નહી ભાન,</p>
+<p>મુમૂ • ∽યર્થ ગણી આલિધ્ય કર્યું તુજ સુપ્રધુંતાએ વાન્ત, ધર્મવતી ! યમ-ધર્મપિતાનુ શરણ સાહીં થઈ શાન્ત ! એ જ પિતા દ્રુજ મુજ ને સઉતા, જીહાં એમ યજમાન, છવર્તી મરતોં બળી જતોં તુજને જોઈ વજ સમાં ઝૅવમાન ! મુમ્ પડનોં બધ ! નિઃધાસ વિચારી, પડનોં બંધ ! નિઃધાસ ! ( ધ્રુવ ) डाण वही हैं वही जवाने।, ते। ज आजने। आज ! હદય નોંચાેલી આંસુ આણુંનિ દુખવે શાને આંખ ?</p>
+<p>વિચારી • પડી પલંગે દેહલુતા મ્હે દોંડી દુદ્ધિતાની કાલ. તીવ વેદના વેઠતા; તેના લોધો ન ગહે કંઈ બાગ !</p>
+<p>विश्वारीः એઈ શકી દીન દેહલતાને ભુઠી પ્રીતિબરી આંખ, કહ્યું હૃદય મુજ કાટ્યું ન, જાતાં એ દુર્ભીયારી રાંક !</p>
+<p>વિયારી• નાંખી બૂમિપર દેહલતા પડી, વગર પયારી કાલ ! , જતા—જીવના દીકા નોંકળતા દીન ગ્યાસપર ચાસ !</p>
+<p>64181 એાઇ-કળા તુજ કંપતી, જણવતી ગ્રાન્ત જીવન-આયાસ સાહાય્ય માગતી અનાથ કષ્ટપી, મુઢ ઉભેા હું પાસ.</p>
+<p>वियारी० ( ૧ ) લી. છે. કે, ખુડે. ૨૩ ગયા પ્રાણ ને મંદિર તેનું પડ્યું અગ્નિને સ્કંધ.</p>
+<p>वियारी• વગર આંમુએ જોઈ રહ્યો તે હવે આંમ ધઠ કેમ ? શ્વાસ નોંકળવા એઈ નીકળ્યા, હવે તું નીકળે દેમ ?</p>
+<p>विथारी • હવે તું, એા નિ:યાસ ! ઠગારા ! હવે તું નોંકલે કેમ ? (ધુવ ) વ્તુકા સ્તેહ એ સમે ધર્યો તા હવે કરે શા વેશ ?</p>
+<p>7311510 કુ:ખ સામે ધરું ઢાલ જ્ઞાનની, બાેગવું છવનસુંખ, એ શહતા-બરી ભાગતો નહીં મુજ ઐહિક સુખની ભુખ ! ઠગારા• રાંકડી ચકલીનાં પીછાં મહે દોંડાં પીંખાતાં કાલ ! તાે પણ છવું, શ્વાસ ધરં, આ ઢાગ બધા નિ:શ્વાસ !</p>
+<p>ઢગારા∘ તાનો હાહ તા તરું શાકને, લખું ન આવા લેખ ! રનેહીં હેાઉ તેા છવું ન જાતે, ભર્જી ન આવા ભેખ !</p>
+<p>ાશાવ્ય લેખ લખું અજ્ઞાની જેવા, ભર્જી સ્તેક્ર્સીન ભેખ ! રશું જગતને ! રશું જાતને ! રગાઈ નહીં તું એક !</p>
+<p>0151163 ડગાઈ નહી, તું એક ! લીલાવતી ! સુકી તું મુજને ગઈ ! શા સંસાર અસાર નિન્દતી, છુટી તું એયી થઈ.</p>
+<p>રગાશ+ મુજ જીવનમાં તુજ જીવનના વાગે થહુ ભણકાર, મરતાં મરતાં ઉધડી તુજ આંખા કુહેતાં મને કંઈવાત !</p>
+<p>ઢગારા• પક્ષપાતી ‘ અંહીં સ્નેહ ઉંગતા અંદ્રર તેના થેય, એક ધર્માર તે વ્યધર્મ્ય બીએર નિવાસ-શાખા એક.</p>
+<p>પક્ષ• પ્રભુએ જેશું યાગ જ સાધ્યા તેપર ધર સંતાય: પક્ષપાતો સંતાય ધર્મ એ, નહીં એમાં કંઈ દાવ.</p>
+<p>પક્ષ• પ્રસન્ન આવા ધર્મ ધરાવી પ્રભુએ મુંડી માયા, પક્ષપાલ એ ધર્ગે ધરીંને ધર્મ્ય ગ્રેરવી કાયા.</p>
+<p>પક્ષ = રુશ આતિ વધારવો પ્રભુએ નિર્માં, ધર્મ ધરાવી, તેના ગુણ શાધી શાધી, ગણ ધર્મ્ય કથા તે ગાવી,</p>
+<p>પક્ષ • (1) લી. છત ખંડ ૩૨. (૨) લી. છ. ક. ખંડ ૨૮. માત્ર ન ધર્મ્ય જ, ધર્મરૂપ તે, ધર, મન ! શુદ્ધ સ્વભાવે.</p>
+<p>भक्ष क તુ લીલાવતી ધર્મા સમજ એ, સમજજ્ઞ ઉગતાં સાથે. વિરક્ત છું પશુ સુરક્ત રહું હું એ જ પક્ષમાં પાતે.</p>
+<p>પક્ષ• પક્ષપાતી છે રનેઢ અપર એ શાખાપર અંકેર. અધર્મના સગી રંગી તે; જોઈ, બ્રમર, મા જિલ ! મકો સંતાેબ-સીમા, મમતા કરી જે ત સમયને શક.</p>
+<p>4क्ष• કમળ પાંદડીએ બીડે નિજ, બન્ધ તને નહી સુકે. પવન માક્ષના પડે બન્ધ ત્યાં, માયા બહુ શુંગળાવે,</p>
+<p>પક્ષ 🛶 મિથ્યા કારમાં ચીસ તને ત્યાં સુઝાવતી રાવડાવે.</p>
+<p>પક્ષ• ધર્મ–અધર્મની વચ્ચે ઉભી લાગતો આટલોં માયા. માહયાં શાકર્યો વીટાતી થતોં વ્યનાય કારણ–કાયા ! એક પગલ જરી આગળ ભરતી મમતા વાધે જ્યાંય,</p>
+<p>শধাৰ અધર્મ આવી ઉભેા રહે જાતે ! ન્હસાય તા સાં ન્હાશ !</p>
+<p>પક્ષ∙ સ્વાર્થો અલિંચિ બનો યજમાનનો જ્યાં ન દયા ઉર ધારે, મુક્રીન જ્યાં વ્યતિથિ વ્યતિથિપણું યત્તવિધિ નહીં માટે *,</p>
+<p>પક્ષ • એ અતિયિના સ્વાર્થ સ્નેહનું નામ બલે અંહીં ધારા, દોંઠા ભટકતો ઘર ઘર, એ તા ખરા પાપના ભારા,</p>
+<p>પક્ષ∙ એ અતિચિના યજમાનાની પુણ્ય જગતમા કાયા3 तपतों तपतों तप, संचित थतों ते तले प्रुष्य तरुधाया.</p>
+<p>પક્ષ• धर्भ रतेद्वने ढडये धरती निरपेक्षा यलमाना र આર્ય દેશમાં કંઈક જન્મતી પુણ્ય છેવન છેવમાના !</p>
+<p>પક્ષ૦ ઐશ છેવન ધરી અતિયાઝ્ય આ કરતી પરાક્રમ ભાળા ન્યાં અવતાર ધરે ત્યા દેખું જગદમ્બાની માયા.</p>
+<p>પક્ષ• ઝાંખો કરાવે સિદ્ધ સ્વરૂપનું ભક્તજનાને અગ્ભા; કંઈ અમ્બા, કંઈ દુહિલા, થતી, કંઈ થતી પત્નીં, જગટમ્બા. પક્ષ૦ (1) ell. o. s. vis ? c. (?) ell o. s. 30 (3) (Y) ell. o. s 3. 31. ( ? ) ( 3 ) ( ४ ) સરસ્વવીચંદ્ર, ભાગ ૪, પ્રકરણ ૨૫.</p>
+<p>સકર્યો આંસ અણલાલાં, પડતા આંખ ધેનમાં મ્હારી !. પક્ષ• ચન્દ્રકળા ! 🛃 ઉદયાચળ પર પ્રકટી 🧃 મુજ રાત્રિ-સમે, મજ સન્ધ્યા તરું પ્રથમ પ્રકાશી મુદ્રા સ્નેહની ગાઈ ગ્હું જે.?</p>
+<p>21-60 ચન્દ્રકળા ! પડ્યા નિયત્તિમાં ટું તુજ વ્યસ્તાચળ રહ્યા થઈ, લેખથી પણીહતિ * કરીં મહે તે જોઈ મુજ પાસ તું અસ્ત થઈ !</p>
+<p>ચન્દ્ર ૦ અસ્ત થતી થતી ઘડી ટેકવવા તુજને હું જ નિમિત્ત થયે! 3 પણ સંસાર અસાર જણવીં તહે વાટ લીંધી ! હું મૃઢ ઉનેા !</p>
+<p>21-20 અસ્તાચળ હું દર્ષિ કરી શકું, જોઈ શકું તુ હજું કર્યા જ ઉભી ! ક્ષિતિનતરે હું હતા નેઈ શકું તુજ ઉભય લેહ્ક થઈ થતી ગતિ! ચન્દ્ર • પણુ તે જેતાં ન તુજ જનની ધગ્ણી, જેને હૃદય તું વસી હસી; તેનું હદય તાે અન્ધકારભરી રાત્રિ, પુઠે તુજ, પડી રહી !</p>
+<p>21-50</p>
+<p>ચંદની ચન્દ્રસાથે રે ચાલી ગઈ જેત--જેતામાં !</p>
+<p>( ક્ષુવ ).</p>
+<p>અમ સરખાંની દૃષ્ટિને થાતા ચન્દનીના ચળકાર.</p>
+<p>ચન્દનીવ</p>
+<p>રાત્રિસમાં અમ આયુષ્યામાં શાન્ત શૉતળ એકાન્ત</p>
+<p>વત્સલતાની વૃત્તિ પ્રેરતી ચન્દનોં ચદારનોં કાન્ત !</p>
+<p>ચન્દની૦</p>
+<p>મુજ વાડીમાં, ચન્દ્રકળા ! તુંને ઝંખત ટાળું ચકાર,</p>
+<p>તે તેા પ્રવાસિની રહીં આકાશે, પામ્યું ત્યાં મન તુજ માજ !</p>
+<p>ચન્દની •</p>
+<p>ક્ષયરેાગિણી તું ચન્દ્રકળા થઈ, થઈ તુ સુધાકર જાત !</p>
+<p>સુધા પાઈ હે અન્ય છવાને ! આવી ન તરારે જ કામ !</p>
+<p>ચન્દની૦</p>
+<p>વાાન્ત સંકામળ જ્યાત્રના સ્વજનને દેતી દેતી કાલ,</p>
+<p>મરણક્ષિતિજના તિમિરનિર્ધિમાં સરી જોવા સ્વપ્રભાત !</p>
+<p>ચન્દ્રની૦</p>
+<p>(૧) લી. છે. કે. ૨. (૨) સરસ્વતીચંદ્ર ભાગ ૪ પ્રસિદ્ધ થયેં ! ते लेई सीसावती भई. ( 3 ). सीसावतीने। ज्याधि जयारे येथाओ अने आत- રાએ અસાધ્ય ગય્યા, અને તેની દેહવ્યયા અસહા થઈ તેવામાં આ લેખકે ઢામીયાપેયીનું આવધ વીશેક દિવસ આપ્યું તેટલી વેળા એની વ્યયા કેવળ શાંત થઈ ગયા જેવા થઈ હતી અને તેનું આયુષ્ય એટલા દિવસ લંબાયલું પાન સેન મંડળને લાગ્યું હતુ. નહીં ગ્રુદ્ધોદકસ્તાન ! હૃદયતે નહીં ગ્રુદ્ધાદકસ્તાન !'</p>
+<p>( 1990 એવુ પામાં તું ભાન, રમતમા એવું પામાં તું ભાન.</p>
+<p>હદયને• રમતોં રમતોં ને પુછતોં પુછતોં શિશુવયે હુ પામોં એ ભાન !</p>
+<p>हृदयने० નહીં શુદ્ધોદકસ્તાન, દુ ખસમુ નહીં શુદ્ધાદકરનાન,</p>
+<p>E 40 કષ્ટરપ મસારે મરતી સરતો હુ પામોં એ ગ્રાન !ર</p>
+<p>६ भ० કુ ખ સંગે વિશ્વાસ, પ્રસુપર ધાર્યો તહે ૮૮ વિશ્વાસ, એ નિયાસનું કવચ હૃદયપર પ્હેરીં ખમ્યા તહે ધાવ !</p>
+<p>সপ্ত৽ પુરુષ કંઈ ફહેવાતા દુ:ખર્મા દેતા પ્રભુને શાપ,</p>
+<p>પ્રસુ• મુજ મધુરી તતુંજા દુ ખધીરા અચળ રહી પ્રસુપાસ !</p>
+<p>সপ্ত৽ ચ્યચળ રહી પ્રભુપાસ, ધરી વિશ્વાસકવચના લાર,</p>
+<p>মপ্রত ભાગ ખમતા, ડંઈ ઘાવ ખમતા મરતી પામી પ્રભુસાર.</p>
+<p>પ્રભૂ૦ નહીં પૂજાના કાક ! હદયને નહીં પૂજાના કાક ! મતિ કૃતિ હેા કલ્યાણી ! વાણી મત્ય કરા ઉચ્ચાર ! तपती तपती ने भरता भरता 🖬 के ल हेती गई जान !*</p>
+<p>હદયને જન્મ સુરાયે કે આવેમાં હેા જ્યા પ્રભુના વાસ ! જ્યાં સાં પણ કલ્યાણી મતિ કૃતિ વાણીમા માગ્યા તહે વાસ !</p>
+<p>હદયતે. ક્રોધ કટાક્ષયી એ જ ધર્મના બાહ્ય કર્મા પળવાર ! -એ ખાધનોં મર જાયર બૂમિ હા ! તું તેા વર્ષા વર્ષચુઢાર !</p>
+<p>હદયને. મ્મતિ કૃતિ વાણી એ કલ્યાણી, તેા પૂઅદિક ભૂષણુ છે. ( કાવ ) મ્મતિ કૃતિ વાણી નહીં કદયાણી તેા બીંજી દાભિક દ્વપણ છે !</p>
+<p>મતિ.<sup id="fnref:p160-1"><a class="footnote-ref" href="#fn:p160-1">2</a></sup> સાં મુજ હૃદય નમ્યું, શિર પશુ નમ્યું, અગ્રું એક વ્હડી જ પડ્યું ! મતિ. ટ્રેઇચ્છે લેકા સુખ, જગતમાં ઇચ્છે લેકા સુખ, સુખ યાછળ દાંડે પ્રવેગે, પણ તવ ભાગે છેખ,</p>
+<p>જગતમાં, ન્હાંગે દેખી ૬ ખ, જગત સઉ ન્હારી દેખી દુ:ખ, દેખી દુ:ખને ન્હાસે સઉ પણ દુ:ખ સુકે નહીં પુંક.</p>
+<p>ન/ગતમાં. ફુખ૬ ખબર્યુ જગ ધક્§લી, મીચોઁ દોંધી ત્હૅ આખ, ∗૬ ખમાં ન્હાઈ, સુખને હ્હાઈ, ચલવોં ચતુર ત્ઢે પાંખ.</p>
+<p>નગતમા. ઐ ચતુરાર્ધની ઉદાર પ્રર્છના ગુણસુન્દરી મહે ગાઈ; એ ગાયનની તું તાલ દેતો લય પામોં અલખ થઈ માઈ!</p>
+<p>લગતમા. માઈ કહું કે કડું મૈયા કે કહુ દુદ્ધિતા કે બ્હેન ? એ સઉનું કરેબ્ય કરી કરી પામાં અલખનુ તુ ઘેન !</p>
+<p>ศาสน์. એક કામ એ, એક અર્થ એ, એ જ ધર્મ, એ મેાક્ષ. એ પુરુષાર્થ તેણે પુરુષાર્થ તુ પામતી થઈ પરાક્ષ.</p>
+<p>જગતમાં કાણ જ અગે ? ને મુસ્ય કાણ જ ? અપસ કા ? કા તાત ? લક્ષ્ય યત્રમાં પૂર્ણ આહુર્તિ દેતી ચાલીં તું માત !</p>
+<p>જગતમાં. અમેાધ છવન છેવતો પામોં તું જાતે પ્રભુના પાર, અંતસમે તે સ્મરતો સ્મરતી મરતી પામી ઉદ્ધાર I૧</p>
+<p>અમેાધ બ્હેમી પણ પરમેશ્વર તુજ માતામહીંનાે ન અસસ,</p>
+<p>અમેાધ. ભક્ત પિતામહને હદયે પણ દોંઠોં પ્રભુ તહે સત્ય. હું તું ને તે સહમાં એક જ પરમજ્યાતિ ઘિયમાણ, મુજ હદયેયી તે ગતિબિશ્મિત થયું તુજમાં કંઈ કાળ.</p>
+<p>વ્યમાધ. અધિકાર-સાપેક્ષ થતું પ્રતિબિમ્નિત એક જ ભિષ્ભ; પ્રતિભિમ્માનું વગીકરણ કરી પામોં તુ ત્રિપુડીભિષ્ય.</p>
+<p>અમેહ. ઝાંગ ઝાંગથી ઉદ્ભવોં ભાળા, હૃદય થકી અધિજાત ગ (1) थी छ. 5. ६१. (२) थी छ 5. भंड ६५ (3) अह्मारह्मासंभवसि इर्यादधिआयसे आत्मा वे युग्रनामासि એ પ્દેડીની, એ પ્રતિબિમ્બની, ત્રિપુડી આ બંધાઈ, તે ત્રિપુડીનું એક ભિગ્બ તું અંત સમે રહી ગાઈ I</p>
+<p>વ્યમાલ. અંત સમે એકાગ્ર હૃદયમાં એક એ વાલ ભરાઈ. મ્માંખ માંગી તું સ્તવન કરતોં જ્યાં હૃદયકળી બીડાઈ 1</p>
+<p>.. અમેાધ. તુજ છવનમાં ગુપ્ત તપાચય સંચિત કૉધ બંડાર, અંતસમે પ્રકર્ણા મુજ પાસે તેના ઉપસંહાર !</p>
+<p>અન્નાક્ષ. શાક શા કરું હું ? પુત્રી ! શાક શા કરું હું ? . ..</p>
+<p>Nº In री। हो। त्यन्तुं हुं ? पुत्री । री। ह री। त्यन्तुं हुं ?</p>
+<p>হাচিত જે વધે તું ગઈ તે વધે શાકમાં હતા હુ ! રનેક-શાક-માન કરી ગાઈ સાં રહ્યા હા</p>
+<p>शिक्ष શાક-પાન કર્યુ એ સાં જ ત્રાન ઉદય પામ્યું, લેઈ નિવાય પ્રથમ 1 માહ-તિમિર સાં વિરામ્યું.</p>
+<p>হী।১০ તિમિર નષ્ટ એ થયું ને આંખ રાવું શુલી, સાં તુને લ્રેરનારોં બગિનોં મ્હારોં ડેલી !</p>
+<p>રો1ક• નિવાય ઑન્સ પાસીર એ ! ત્રીંસ તને હઉં હું ! અશાક શાકના નિવાપ ૐવનમાં ભરૂં છું.</p>
+<p>शिकेव શાકના નિવાયરૂપ છૅવનને બર્જ્સ છું ! શ્રતિએ બાધો જિઝંવિયા તે ધર્મને સર્જો છું.</p>
+<p>PII30 દુઃખ તું સમીતું જોઈ સુખર્યો વિરત થઉ છું ! માક્ષ તેજ એઈ, દુઃખર્યો મુક્ત હું રહે હું !</p>
+<p>રોા ક• સુખ દુ:ખ ઉભયમુક્ત નિરવલેપ છતું, છવું ને પ્રવર્તુ, દત્તિ આધરૂપ શીવું !</p>
+<p>શાકવ છૅવન એ જ વિકૃતિ, 3 સાંથી પ્રકૃતિમાં તું પ્દેાચી! વિકૃત ત્હાય પ્રકૃત જીવન્મુક્તિતણે ભાગી.</p>
+<p>રોાક∘ (1) સ્તેહમુડાની નિવાપાંજલિ. ( ર ) સરસ્વવીચંદ્ર ભાગ ૩ નો નિવાપાંજલિ (3) मरणं प्रकृतिः सरीरिणां ।। विश्वतिर्ज्ञावनसुच्यते बुधेः ॥ अधिदास. સાં મુજ હૃદય નમ્યું, શિગ્પણ નમ્યું, અશુ એક ચ્દડી જ પડશું 1 મતિ. ટ્રેઇચ્ઝે લેહા સુખ, જગતમાં ઇચ્છે લેહા સુખ, મુખ પાછળ દાંડે પ્રવેગે, પણ નવ ભાગે જીખ,</p>
+<p>જગતમા. ન્હાએ દેખી દુ ખ, જગત મઉ ન્હાએ દેખી દુ-ખ, દેખી દુ:ખને ન્હાસે સઉ પણ દુઃખ મુકે નહીં પુંઠ</p>
+<p>જગતમાં. સુખદુ ખબર્યુ જગ ધક્રેલી, સૌચાઁ દોંધી ત્હૅ આખ, દુ ખમા ન્હાઈ, સુખને ૮૮ાઈ, ચલવોં ચતુર ત્હે પાંખ.</p>
+<p>જગતમા. એ ચતુરાઈની ઉદાર મર્છના ગુણુસુન્દરી મહે ગાઈ, એ ગાયનની તું તાલ દેતોં લય પામોં અલખ શઈં! માઈ!</p>
+<p>જગતમા. માઈ કહું કે કહું મૈયા દે કહું દુહિતા કે બ્હેન ? એ સઉનું કર્તવ્ય કરી કરી પામાં અલખતું તુ ઘેન !</p>
+<p>જગતમાં. એક કામ એ, એક અર્થ એ, એ જ ધર્મ, એ મેાક્ષ. એ પુરુષાર્થ તેણા પુરુષાર્થ તુ પામતાં થઈ પરાક્ષ.</p>
+<p>જગતમાં. દેાણું જ રુવી ? ને પુરુષ કેાણું જ ? અપસ કેા ? કેા તાત ? લક્ષ્ય યત્તમાં પૂર્ણ આહુતિ દેતી ચાલોં તું માત !</p>
+<p>જગતમાં અમેાધ છવન છેવતો પામોં તું જાતે પ્રભુના પાર, અંતસમે તે સ્મરતી સ્મરતી મરતી પામી ઉદ્ધાર !*</p>
+<p>અમેાધ ન્હેમી પણ પરમેશ્વર તુજ માતામહીંના ન વ્યસસ, ભક્ત પિતામહને હૃદયે પણ દોંઠાં પ્રભું તહે સત્ય.</p>
+<p>અમેાધ. હું તું ને તે સઉમાં એક જ પરમજ્યાંતિ ઘ્રિયમાણ, સુજ હૃદ્યેથી તે પ્રતિબિમ્યિત થયું તુજમા કઈ કાળ.</p>
+<p>અંમેાઘ. અધિકાર-સાયેક્ષ થતું પ્રતિભિમ્મિત એક જ ભિષ્ભ; પ્રતિષિમ્ભાનું વર્ગીકરણ કરી પામોં તુ ત્રિપુટીભિષ્ણ.</p>
+<p>ચ્યમેાઘ. અંગ અંગથી ઉદ્ભર્વો બાળા, હદય થક્રી અધિન્નત ૩ (1) थी छ. १. ९१. (१) थी छ १ भंड १५ (३) अइगादङ्गासभवासे हर्मादधिआपसे आत्मा वै प्रजनामासि એ પ્ઢેડીની એ પ્રતિબિમ્ળની, ત્રિપુરી આ બંધાઈ, તે ત્રિપ્રદાનું એક બિમ્બ હું અંત સમે રહી ગાઈ !</p>
+<p>અમેાધ. અંત સમે એકાગ્ર હૃદયમાં એક એ વાત લરાઈ. આંખ મોંચી તું સ્તવન કરતોં જ્યાં હૃદયકળી બીડાઈ 1 ા અમેાધ. તુજ છવનમાં ગુપ્ત તપામય સંચિત કોંધ બંડાર, અંતસમે પ્રકટ્યા મુજ પાસે તેના ઉપસંહાર !</p>
+<p>અનેાધ. શાક શા કરું હું ! પુત્રી ! શાક શા કરું હું ! શાક શા ત્મન્નું હું ! પુત્રી ! શાક શા ત્મન્નું હું !</p>
+<p>হী।৯০ જે વયે તું ગઈ તે વધે શાકમાં હતા હુ ! રનેહ-શાક-માન કરી ગાઈ સાં રહેા હું !</p>
+<p>21150 રીાક-પાન કર્યુ એ સાં જ જ્ઞાન ઉદય પામ્યું, લેઈ નિવાય પ્રથમ ગેહ-તિમિર સાં વિરાગ્યું.</p>
+<p>হাঃ તિમિર નષ્ટ એ થયું ને આંખ રાવું જીલી, સાં તુને લ્રેગ્નારી ભગિની મ્હારી ડુલી !​<sup id="fnref:p164-1"><a class="footnote-ref" href="#fn:p164-1">3</a></sup> જીવ-મુક્તિના લાેબ ધકલી પાડી ખડી થતાં માયા, ઘડો સંસારી, ઘડી સંત્યાંસી થઉં જેમ વાદળ-છાયા.</p>
+<p>চ্বন છવન તુજ જેયું, તુજ જેયું મરઘુ, થઈ સન્યાસી; ગયા પછી તે સઉ કંરી દષ્ટિ સૈંહોં,' ખર્નુ સંસારી.</p>
+<p>070q ઐદ્ધિક ઉપસંદ્ધાર કરૂં ત્યાં અસંતોષ ઉભરાય; કહાડું છૅવન-ઉત્મથન નવનીંત તુજ, ત્યાં શાલિ થાય.</p>
+<p>0040 ઐષ્ઇંગન-શિશ્રુઝંગન-ગણી તુજ, ગણી મુજ ઉપહિલ જાલ,</p>
+<p>গুরুরত તુજ અધ્યાત્મ-જીવન અંધારે દૂર કરે એ સઉતું; ભાળા પહ્યુ સલળા તું ચ્હડતોં દોંડોં વ્યભય-નિસરશ્ચિ-પગથીંઉ. છૅગ્પ અભય-નિસરણિ-તણાં પગથીંઆંષર ક્રુદી ચ્હડી ગઈ બાળા ! નોંકળ્યા પ્હેલા, ચાલે પાછળ, ધોંમા ધોંમા પગ ગ્હારા.</p>
+<p>গ্র্র ৩ સકર્મ ધરતી વેશ I જિછવિયા મુજ સકમ ધરતી વેશ. व्यतीतानुसंधि न करे ते क्षणवे। केने। केण, ભિક્ષુ—જીવન–નદીં ભળતોં સમુદ્ર જોતોં ન મૂલ—પ્રદેશ.</p>
+<p>જિવ૦ *એક પાસ મુલાચલ ઉંબેા સલિલનિર્ધિ બોંછ પાસ, તે ખેતું સંધાન કરે મુજ છાવન-નદી-જળભાર.</p>
+<p>โญ4= કર્મ-સલિલ છૅવતું ખયતો નદો કર્મમૂલ સંસાર, દેહ પડયા સુધો દાગ્ભિક દોંસતાે મૂલત્યાગસંસાર.</p>
+<p>610 કુટુમ્બદેશાદિક મૂલાચલ માગે ઐહિંક યત્ર;3 યતકર્મમાં ભૂલ-બાવિને જાવા સઉ મર્ચત્ર. મિષ્ટ સલિલના લિક્ષુ, દઈ ઉપકૂંલ જગને કલ્યાણુ, ક્ષાર સલિલરાશિમાં ઉન્મુખ પુરા કરૂં સંસાર ! મૂલાચલના ભિક્ષુ અતિથિ, ઉપરૂંલ જગના યજમાન, પરમ પરાવરમાં છેવું હું ધરીં આંતરાત્મનું ભાન.</p>
+<p>610</p>
+<p>( ૧ ) સેંલી દષ્ટિ=સિંહાવલાકન. ( ૨) લી. છ. ક. ખંદ. ૨૧. ( ૩ ) સરસ્વતી ચંદ્ર ભાગ ૪, પ્રકરણ ૨૫, સાધુજનાના પંચમહાયજ્ઞ. પરમ પરાવરમાં ઝણકે આ માયાના વિલાસ, નિર્વિકલ્પમાં કર્મવતી કા શક્તિ કરે વિહાર !</p>
+<p>610 એ શક્તિના મદિરના ગોપુર વચ્ચે હું આજ ઉભા ઉભા ખે પાસ દર્ષિ કરી જોતા ચિત્રક-સાજ. ભૂતકાલમાં બજતો વિકલ્પ 🕃 દેખુ લોંલાવતી આપ, વર્તમાનમાં કર્મ-ધર્મ ધરી કર્ હે હેનું ગાન, એ ગાપુરની બીછ પાસ હું જેતેા શાંત સ્વ-ભાત, જીસાઈ એ, બુસાયા હું, નહીં દેખું દેશ, નહીં કાળ,</p>
+<p>Gro. તિર્વિકલ્પ ને પરમ પરાવર કંઈક અનુભવ થાય, સર્વ ભુસાયાં, કંઈન ભુસાયું નિરવલેપ એકાંત.</p>
+<p>610</p>
+<p><em>Scan pages 152–166 of the <a href="https://archive.org/details/in.ernet.dli.2015.305046">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p154-1">
+<p>वत वैभानस हम न वाधे ? ” धीमे। पुछती जी कोस. 4 डान• સંપ્રતીત * કળરો તુજને પણુ મુજ પેઠે સંસાર, ગઢે વિશ્વાસ ધર્યો એ, નોંવડોં તું ચતુર ચેતાં જે સાર !</p>
+<p>হান০ સંપ્રતીત પ્રીતિહ ઉદાર રચતી સરી તું નાવ સુજાત, મુપૂર્યુતા તુજ દીઠી ન, દીર્દુ ન યમને હાથ સુકાન.</p>
+<p>દાન• તળ સંસાર વ્યસાર થતા અધિકાધિક એઈ દિન રાત. પુરુષયન ગઢે માંડયા તે તે ધ્વસ્ત થયા જ સદાય.</p>
+<p>fielo</p>
+<p>(1) સરરવલીચંદ્ર ભાગ ૪. પૂ. ૪૪૮ (૨) લી છ છ ક ખંડ. ૭ અને ૮. (૩) લી, છ. ક. ખંડ ૩. (૪) લી. છ. ક. ખંડ. ૨૨ (૫) લી. છ. ક. ખંડ. ૨. (૧) (૭) લી. છ. ક. ખંડ ૨૨ (૮) લી. છ. ક. ખંડ ૮.&#160;<a class="footnote-backref" href="#fnref:p154-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-1">
+<p>मे दूपण, सल मे लूपण, को छव १६ हि याज धरे, ते। भ र्री भामे ज्ञान उहयते , लेम भाना र सहल १८ !</p>
+<p>મતિ. રપઇ કર્યું મહે એ તુજ જીવન-મર્મ બહુબર્ટુ જોઈ રહે ! કરવાણી મરિતા ! કર્યુ મહે લખ અલખ હદય હુજ જતું વહી ! મતિ. (1) की 20 के १० न यारिणा शुध्यति धान्तरात्मा (?) की, 20. 5. 4 - Ft. (3) el e. 5. W's 49 (8) el e. 1-44 ( 5 ) el 10 + 52-53&#160;<a class="footnote-backref" href="#fnref:p160-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-1">
+<p>શાકવ નિવાય બૉરુ પામાં ? એ ! ત્રીંગ તને દલ હે ! મ્મરાક શાકના નિવાય જીવનમાં લઇ છું.</p>
+<p>शिहर રાાકના નિવાપરપ છૅવનને બર્જ્સે છું ! શ્રુતિએ ગાંધોં જિન્દુવિયા તે ધર્મને સર્જો છું.</p>
+<p>रे।। ५० દુ:ખ તું સમાનું જોઈ સુખર્યો વિરત થઉ છું ! માક્ષ તુંજ અર્ખ, દુ:ખર્થો મુક્ત હું રહું છું !</p>
+<p>શાક• સુખ દુ:ખ ઉભયમુક્ત નિરવલેપ છતું, છવું ને પ્રવર્તુ, વૃત્તિ બાધરૂપ શીવું !</p>
+<p>શાકગ છૅવન એ જ વિકૃતિ,3 સાંથી પ્રકૃતિમાં તું પ્દ્વાચી! વિકૃત ત્હાય પ્રકૃત જૅવન્મુક્તિતણે ભાગી.</p>
+<p>হা৷১০ (1) રનેહમુદ્રાની નિવાયાંજલિ. ( ર ) સરસ્વલીચંદ્ર ભાગ ૩ નો નિવાયાજવિ (3) मरणं प्रकृतिः शरीरिणां ॥ विश्तिर्जीवनस्रच्यते वधेः ॥ अखिहास.&#160;<a class="footnote-backref" href="#fnref:p164-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-8.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: જીવનકથાનું પરિશિષ્ટ">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+જીવનકથાનું પરિશિષ્ટ
+</div>
+</div>
+</a>
+<a href="chapter-10.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. ભાગ ૩">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. ભાગ ૩
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

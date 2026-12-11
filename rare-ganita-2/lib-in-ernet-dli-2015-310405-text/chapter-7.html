@@ -1,0 +1,592 @@
+
+<!doctype html>
+<html lang="mr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-310405-text/chapter-7.html">
+<link rel="prev" href="chapter-6.html">
+<link rel="next" href="chapter-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. भा स्ता वि क - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. भा स्ता वि क
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Sulabh Panchang (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+लेखकाचे दोन शब्द
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+समर्पण
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+शिक्षणतज्ज्ञांचे ‘ सुलभ पंचांगा’वर अभिपाय
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+कृतज्ञता
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+अनुक्रमाणेका
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. भा स्ता वि क
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. भा स्ता वि क
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 भा स्ता वि क
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. पंचांग म्हणजे काय ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. पंचांग कसें पहावें ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. पंचांगांतील ज्योतिषविषयक माहिती
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. पंचांगांती उब्यो तिप विपयक माहिती
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. विशेष माहिती
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. खंड दुस रा
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+अभिनय योजना
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 भा स्ता वि क
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1">Chapter 1: भा स्ता वि क<a class="headerlink" href="#chapter-1" title="Permanent link">&para;</a></h1>
+<h2 id="11">1.1 भा स्ता वि क<a class="headerlink" href="#11" title="Permanent link">&para;</a></h2>
+<p>ॐं नमः शिवाय ।</p>
+<p>भा स्ता वि क</p>
+<p>कोंवडा आरवला, पूर्वेक्षितिजावर एक तेजस्वी तारा चमकुं लागला, प्रयंदिशा आरक्त झाली, पूर्वश्वितिजावरून मगवान् सहसरस्मा सर्थनारा- यणाचा कोमल किरणे पृथ्वीवर पराले लागली. सकाळच्या प्रहरी सूर्यांची चीनेरी किरणे चोहोंकडे पसरल्याने मनाला आनंद, उत्पाह व सुलप्रद बाटणारें तें कोवळे जन्द जसवसा सूर्य वर येऊं लागला तसतरें तें कडक मार्गु लागलें. मण्यान्इ साली. सूर्व डोळ्यांवर आला. जभीन तापून निषाली तेथ्हा अंगांतून यामाच्या धारा वाहूं लागल्या. सूर्य पूर्वेकडून श्वेट पश्चिमेकडे गेला. आपण संध्याकाळ झाली असे म्हणूं लागली. सुर्य पश्चिम शितिजाखाली गेल्याने अंधार पहुं लागला. कोही येळाने ग्रुम्ही अर आकाश्चाकडे पाहुं लागलांत तर तुम्हांला चंद्र उगवलेला दिरेल आणि चंद्राच्या शीतल व अमृतमय किरणांनी द्रुमचें मन प्रकुछित होईल.</p>
+<p>नियमाने तुम्ही रोज लाकाशाकडे पहा. आकाशांत चंद्र दिस्ंलागच्या- पासून रोज करेकठेनी घाढत गेठेला व सूर्य अस्त साल्यानंतर पश्चिमे- कडून पूर्वेकडे ठिकठिकाणी उगवलेला तुम्हाला दिरोल. व एके दियशी वरीयर सूर्य पश्चिमेला मापळल्यावरीयर चंद्र पूर्वेछा उगवलेला दिधेल आणि पुन्हां जर तुम्ही त्या चंद्राकडे नजर टाकळी तर रोज मागे जला चंद्र यादत गेला तसा कलेकलेनें रोज कमी कमी होत आहे असे पहाल. परंतु ती सूर्य अस्तावरीयर न दिखतां सूर्यास्तानंतर रोज समारे एकेक तास उग्नीरांच पूर्वाञ्चीतेवावर उगवतो आहे अला दिसेल आणि माहित्या- रत एक दिवस चंद्र तुम्हाला आकाशांत दिसणारच नाही, आणि त्या दिवर्धी आकाशांत इजारों ल्हानमोठमा चादण्या चमकतांना तम्होला टरहेल्या बेळीच सर्यं जसा पूर्यक्षितिजावर उगवतो तसा चंद्र उगवत नाई, तर चंद्राची उगवण्याची रोजची वेळ बदल्लेली आहे हे समजूत</p>
+<p>सूर्य उगवला की दिवस, सायळा की राप, उन्हाळ्यांतील छडक चेरल. उन्हाचा, पावसाज्यांतील शिळंधार पावसाचा व हिंवाज्यांतील कडक र्भडीचा तम्ही अनुमय घेतलेला असेल, तेग्हा दिवस, रात्र, उन्हाळा, पायसाळा, दियाळा या अगदी नियमित आणि वक्तदीर, धिस्तरीर चारुरेल्या पडामोडी तुन्हीं पाहिल्या म्हणजे तुमच्या मनांत राइजिक्च अशी जिज्ञाता उत्पत होईल की, हें काय आहे, क्रें होते, हें जाणून धेण्याची मनची इच्छा अलगें साइजिकच आहे, म्हणून आज तुम्होला विश्वकर्म्यांने निर्माण केलेल्या या सुष्टीच्या घडामोडीचे ज्ञान करून देण्याचें ठरावेलें आहे.</p>
+<p>दूप, दही, दूप, धान्य वगैरे मोजण्याची मार्पे आहेत, तसेंच दिवस मोलण्पाचेंही माप आहे. त्याला कालमापन ग्इणतात, आणि तेयपासनच आपण सरवात करू. आपणांकडे पंचीग आहे हें स्वीना साहीत आहे ध हे पंचीय म्हणजेच आकाशांतील दिखणान्या ग्रहांचा व तारकांच्या माहितीचा नकाशाच म्हणानात. किंवा पंचागांवरून बरील माहिती आपणाला समजेल. तेब्हा पंचांग म्हणजे काय व त्यात काय काय अक्ते वगैरे गोर्टीची आज आपण सागीपांग माहिती करून थेऊं.</p>
+<p>तिथी, बार, नक्षत्र, योग, करण, ही कालाची पाच अंगे आहेत- आणि महांची सूडम स्थिति, प्रहणें, उदयास्त, संकाति, विषुयदिवस, युती, इत्यादि विश्रेप गोष्टी व्यांत दिखेल्या असतात, त्यालाच पंचाग असे म्हणतात व त्याच पंचांगाची संगोपांग माहिती आज आपण करून धेण्याचें ठरविलें आहे.</p>
+<p>खगोल-दर्शन</p>
+<p>खगोलांतील दिसगाऱ्या ग्रह, ताऱ्यांची माहिती कार कठीण आहे. अशी समजूत करून घेऊं नका, जरा काळजीपूर्यक पटा म्हणजे तुम्ही त्यांत श्मन जाल.</p>
+<p>आपण ज्या प्रयोगर राइतों ती पृथ्वी हा मह 'असून तो आपत्या भोवती व सूर्वामोवती फिरत असतो.</p>
+<p>युध, गुरु, पृथ्वी, संगळ, एका भग्नमहाचे ८०० गुफडे. गुरु, धाने, र्शल, नेपचून, पद्रो, दे दहा बह होत. ते स्वतःभोवती व सूर्यामविती फेरत अस्तात.</p>
+<p>पृथ्वीचा जसा १ चंद्र आहे तसे मंगळाचे २, गुरूचे ९, शनीचे ९, र्घालचे ४. नेप्व्यनचा १ असे २६ वंद आहेत.</p>
+<p>सूर्य, दहा ग्रह, २६ चंद्र, धूमकेद्र य उल्का ही मिद्रन सूर्यमाला झालेली आहे.</p>
+<p>ही सर्वमाला म्हणने आकाशगंगेतील एक तारा होय.</p>
+<p>आकाशगंगेचा पांडरा पट्टा सुमारे २० अंध संदीचा असून त्यानें तारकामय आकाशाचे दीन भाग पाढलेले दिसतात.</p>
+<p>आकाधगंगा हा विश्वाचा एक माम असून त्यात सूर्वमाला, इतर तारे च तारकापुंज आहेत. ही आकाद्यमंगा एकाद्या चाकाप्रमाणे आहे.</p>
+<p>आकादागंगेचा पांतरा प्रकाशाचा पट्टा दिसतो तो तिच्यातील ताच्याच्या एकत्र झालेच्या प्रकाद्यामळें होय.</p>
+<p>आपण आकाशगरीत असल्याने हा प्रकाशमय पट्टा आपणांस दिसती. तर्मेच दर सेफंदाला १२ मैळ या बेगानें सर्व सूर्यमाला जामिजित् नविष्या साम्याकडे जात आहे.</p>
+<p>सुर्यमालारूपी जहाजात वसून आपण सर्वे त्या ताऱ्याकडे चाललो आहों, मध्येच एकाद्या ताऱ्याची टकर होऊन आपली सूर्यमाला तुटून जाईल की काय अश्री भीति बाळगण्याचें कारण नाही. ताऱ्यांच्या मानानें रिकामी जागा इतकी विपुल आहे की, अधा प्रकारें दीन ताऱ्यांची टकर होणे जवळजवळ अशस्यच आहे.</p>
+<p>याप्रमाणे आपली स्पूर्यमाला या ताऱ्याकडे जात आहे हैं पाहून हा तारा देव जगात्रियंत्याचे वास्तभ्यस्थान अठावे अठे एका पाआत्य- হান্দেহালা যাত্র্ট,</p>
+<p>आकारागंगेच्या बाहेर ठिकठिकाणी जे पांडरे प्रकाराचे पुज दिखतात त्यांच तेजीमेघ म्हणतात.</p>
+<p>+ ताऱ्यांची संख्या</p>
+<p>आपला सूर्य हा तान्यांपैकीच एक होय, किंवा तारे हे सूर्य होत. नुषत्या डोळगांनी दिवणाऱ्या ताऱ्यांची चंख्या सुमारे ७ इजार आहे. दुरदर्शक यंत्रांतून सुमारे १२ कोटी तारे दिसनात. भोठया दूरदर्शकांतून १।। अब्ज तारे दिस्तील, फोटोमाफीच्या मदतीने ताऱ्यांची संख्या ५ अन्ज निर्णित झाली आहे। विश्वाच्या व्यासीचा विचार करून गणिताने य अनुमानाने, विश्वातील सर्व ताऱ्यांची संख्या २ कोटी परार्थ असावी. असे शास्त्रज्ञांनी ठरावेले आहे.</p>
+<p>star आकाशस्य गोलाचें आकारमान</p>
+<p>प्रयोमीवर्ती फिरणाऱ्या चंद्राचा ब्यास २१६० मैठ आहे. प्रयीचा ब्यास सुमारें ८००० मैल असून तिचा पारिष २५००० मैल आहे. प्रथ्वीचें आकारमान चंद्राच्या ४८ पट झाहे.</p>
+<p>बच, मंगळ, प्लुटो, हे ग्रह पृथ्वींपेक्षो लहान आहेत. गुरु पृथ्वींपेक्षां</p>
+<p>ख गो छ--द ई न जरा मोठा आहे. बाकीचे यह प्रधीवेशां मीठे असून त्यांतील स्वीत मोठा मद हा पृष्णीपेशी १३ ईो पट मीठा आहे.</p>
+<p>स्य प्रयोपेश १३ व्यापट मोठा आहे. कोही तारे स्पाहून लहान तर कांहों तारे सूर्याहून मोठे आदेत.</p>
+<p>आद्रां नधनांतील योगतारा आकाराने संयांच्या २॥ कोटीपट तर हुत्ररा सारा ३ कोटीपट मोठा आहे.</p>
+<p>* कालगणना.</p>
+<p>आपल्पा धार्मिक विधीप्रमाणे आपण खालीलप्रमाणे कालगणना करती. महादेवाचे प्रकूण आयुष्य १०० वर्षे. त्यांपैकी आज ५० वर्षे साली. इहीं ५१ व्या वर्षोचा पहिला दिवस मुद्रं आहे. या दिवसास क्षेतवाराह- कल्प अशी सेश आहे. या कल्पाच्या १४ मन्वंतरांपैकी ६ मन्वंतरें संपून रातचे मैयस्वत मन्धंतर सुरूं आहे. मन्यंतराच्या ७१ महायुगांवैकी २८ व्या महायुगतिल कलियुगाचा १ ला चरण सच्यां चार्द आहे.</p>
+<p>पुर्दाल कोष्टक पहाः--- `</p>
+<p>कोएक १ लें.</p>
+<p>&#36;P25 ? I. ६० विपळें = १ एळ</p>
+<p>ग्राप्त १ =ामडीक देश</p>
+<p>६० पळें = १ घाटेका</p>
+<p>८ प्रहर = १ दिवस</p>
+<p>६० घटिका= १ दिवस</p>
+<p>१५ दिवस= १ पद्य (पंध्रवहा) ' ३० दिवस == १ महिना</p>
+<p>੨ ਪਤ ⊨ੀ ਹਾਸ</p>
+<p>१२ महिने = १ वर्ष ( संवत्सर )</p>
+<p>२ साथ = १ ऋत</p>
+<p>३ नहां = १ अयन</p>
+<p>२ अयन ≕ १ वर्ष</p>
+<p>कोष्टक २ रे.</p>
+<p>२ अपने किंवा१२ मास } = १ वर्ष (भीम=ग्रम्बीवरील)</p>
+<p>६० वर्षे = १ संवत्सरचक</p>
+<p>६ संवताचरचक = १ दिव्यवर्ष</p>
+<p>श्विच्यवर्षे = १ कलियुग</p>
+<p>9200</p>
+<p>दिव्यवर्षे = १ द्वापारयुग</p>
+<p>2800</p>
+<p>दिव्यक्षें = १ केतायुग</p>
+<p>38.00</p>
+<p>दिव्यवर्थे = १ इत्यम</p>
+<p>8600</p>
+<p>कोएक ४ थें</p>
+<p>रिव्यवयें किंवा ) = १ चानुर्युग ( इ.त., वेता,</p>
+<p>92000</p>
+<p>मान्यी थरीं दापार, कली.)</p>
+<p>A350000</p>
+<p>१ चात्रपुंग = १ महायुग (चीकडी)</p>
+<p>७१ महायुर्गे = १ सन्वंतर</p>
+<p>१४ मन्वंतरे = १ कल्प ( प्रसदेवाचा एक दिवछ, रात्र नाही )</p>
+<p>२ कल्प = १ ब्रह्मदेवाचा एक दिवस ( अहीरात्र ) ७२००० कहा = इसदेवाचे आयुष्य १००० हहादेव = १ थिष्णूची घटिका १००० विष्णुवरी = १ झिवानेमिप १००० दिवनिमिप= १ सहामायानिमिय<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">1</a></sup></p>
+<p>थावरून तुमच्या ध्यानी वेईछ की ब्रह्मदेवाच्या ५१ व्या-वर्पांच्या पहिल्या दिवसाच्या १३ घटिका व ४२. पळें होऊन ४३ यें पळ सरूं आहे.</p>
+<p>यर जी एका दिवसाची बहादेवाची वर्षे सांगितली आहेत, ती म्हणजे ८६४०००००० ही या पपौला ३६० नी गुणले म्हणजे प्रतदेवाच्या एका वर्गाची मानवी वर्षे वेतील. त्याला १०० नी गुगले असतां ३ ललवी मानवी वर्षे हे प्रहादेवाचे एकंदर आयुष्य निवते. स्यापैकों अवें आयुष्य गेलें म्हणजे १॥ जलघी वर्षे मेली, ११२ जलवी वर्षांपूर्वी आपला आध- तेजोमेच अस्तित्यांत आला तेण्हा विणापुराणांतील हे गाणित व हार्डाच्या शाखशांचे शोघ हा आधर्यकारक रीतीने मिळती येव आहेत.</p>
+<p>* काळपापन</p>
+<p>आतो आपण ज्या शकावरून कालमणना करितो ती शकगणना आपल्या देशोत निरनिगळ्या नांगांनी निरानिराज्या ठिकाणी चादं आहे. तेव्हां प्रथम आपण संयत, शक, यन, धरौरेंची माहिती वेण्यास प्रारंग करूं.</p>
+<p>(१) विक्रमसंबत्:---राजा विकमादित्य थाने हा संवत् सर्क केला. संयताची वर्षगणना यंगालप्रताखेरीज सर्वे हिंदस्यानभर चालं आहे. गुजरायेत हाँच काठगणना फार चालते. नर्मदेच्या उत्तरेष या कालगणनेचा आरंभ चैत्रापामून करितात, बहाराष्ट्रांत कार्तिक झद प्रतिपदेपासून करितात, आणि गुजरायच्या कोईं। भागांत याचा आरंभ आयाद शुद्ध प्रातिपदेपासून करितात. च्या ठिकाणी आरंभ चैत्रापासन करितात स्था ठिकाणी पौर्णिमान्त महिने आहेत. म्हणजेच चैत्र शुद १५ ते वैशाख बुद्ध १५ अर्थात् प्रथम कृष्णपदा व नेतर शुद्ध पक्ष अठे येतात. येणाऱ्या फुण्णपश्चात पुत्रील महिन्यांचा कृष्णपश्च म्हणतात उदा०- आपस्या पंचागांत लेथे आपण चैत्रहण्ण म्हणतों तेथे ते वैद्यालखण्ण ×हणतात. ही कालगणना इसवीसनापूर्वी ५६ वर्षे मुरू झाली.-</p>
+<p>(२) शाखिवाहन हाकः-ही काल्यणना विकमसंबतानंतर १३५ यपानी सुरू झाली. बालिवाइन शकांत १३५ मिळ विले की चैत्रादि विक्रमसंवताचे वर्ष येते. हाच शक ज्योतिपप्रयांत धेतला आहे. दशिण- हिंदुस्थानांत याचा प्रचार कार आहे म हिंदुस्थानांतही स्थानिक काल- गणनेवरोयर हा काल देण्यांत येती. चैत्र ग्रुद १ प्रतिपदेपासून याचें वर्ष सर्क होते. हा शक सौरमानाच्या वर्षांचा आहे. महिने चांद्र असतात. इसवी सनाच्या ७८ व्या वर्गी याचा आरंभ झाला असच्याकारणाने शालियाइन शकांत ७८ मिळावेले म्हणजे इत्त्वी सनाचें वर्ष वेतें.</p>
+<p>( ३ ) दिस्ती झकः- म्हणजे इसवी सन प्रभू येग्न्यिस्ताच्या जन्मा- पासन हा यक ( सन ) सरुं झाला. वर्ष और आहे. वर्षारंभ जानेवारी महिन्याच्या १ तारसेपासून करितात. शतकालेरीज सनाच्या अंकाला जेव्हां ४ नी भाग जाई तेव्हां फेब्रुवारी महिन्याचे दिवस २९ मानितात. इरव्ही केंद्रवारी महिन्याचे दिवस २८ मानतात.</p>
+<p>(४) फसली सनः-हा सन अक्षयर यादधाहानें चार्छ केला. या सनाचा धर्माझी कोही संबंध नसल्याने याच्या वर्षारंमाचे हिंदस्थानांत पुष्कळ प्रकार आहेत. संवईपांतांत मूगनधर्षी सूर्य गेल्यापासून याचा वर्षारंम होत असे. हला निजामचे राज्यांत या सनाचे वर्ष अजुर महिन्या- पासन सरूं करावयाचे ठरविलें असल्यानें श्रके १८६६ आधिन कृष्ण ५ ला या सनाचे १३५४ वें वर्ष सुरूं झालें. याच्या महिन्याचे दिवस इंग्रजी महिन्याधमाणेंच ठरावेण्यांत आछे असुन छोपवर्षमुदा इंग्रजी वर्पाच्या प्रदर्ताप्रमाणेच मानितात.</p>
+<p>( ५ ) हिंजरी सनः--( मुख्लमानी ) हा सन मूळचा अरवस्थानां-</p>
+<p>ख गो छ-द ई न तील होय. हिजरी=पक्षायन. याचा प्रारंभ तारीख १५ जुलै १६२२ साली झाला म्हणजे शालिवाहन शके ५४४ आवण खुद १ गुहवार रात्री ( म्हणजे मुहलमानी झुभवार ) झाला. १२ चांद्रमास मिद्रन ३५४-३५५ दिवसाचें वर्ष आहे. सुसलमानी धर्मसंस्थापक महमद पैगेवर हा सके ५४४ आवल हा. १ गुरुवारी तारील १५ छुठै ६२२ साठी रात्री मकेहन मदिनेला पठन गेला. त्या बेळेपासून हा सन सर्फ झालेला आहे. हा मुख्लमानी अमदानीत हिंदुस्थानांत आला. याला रात्रीपासून सुरवात झाली असल्याने धाराचा आरंम सूर्यस्तापासून होत असल्याने गुरुवारी सूर्य अस्त झाला की शुक्रवार सुरूं होती, शुद्धपश्चांत पहिल्या अगर हुतन्मा दिवधी चंद्रदर्धन हालें की त्याच गर्तापासून नवीन महिन्याला मुखात होते. चांद्र १२ महित्याचे वर्षे मानितात. महित्यांतील दिवसाला १ पहिला चंद्र, २ रा चंद्र अधी नावें जाहेत. राके १८६६ पीप शु. ३ सीमवार तारील १८ हिर्देवर १९४४ छा या सनाचे १९६४ हे नवें षर्थं ग्रेलं झालें. वर्णारंम मोइरम माइन्यावासून करितात.</p>
+<p>. (६) पारशी सनः-याचा महिना पूर्ण ३० छावन दिवछाचा अगतो. १२ महिन्याचे १ वर्ष अगते. इहणजे १६० दिवसांच्या शैर- मानाधीं मेळ रक्षया म्हणून वर्ष संपल्यानंतर गाथा म्हणून ५ दिवस जास्त मानून मग नयीन वर्पाला प्रारंभ करितात. शके १८६६ माद्रपद कृष्ण २ सोमवार तारील ४सप्टेंबर १९४४ ला या सनाचे १३१४ वें वर्भ मुख बाले. यर्पारंभ गर्वदिन महिन्यापासून करितात.</p>
+<p>(७) यंगाली सनः-याचा आशंभ मेपरंकतिपायून होती. मेप- संकातीला जो महिना सुरूं होती त्याला धैद्यान म्हणतात. आणि यालाच तामिळवांती चैत्र म्हणतात. हा दिल्लीयकानंतर ५९३ वर्षांनी गुरूं mer.</p>
+<p>(८) अमलीसनः---- वा सनाचा वर्षारम भाद्रपद ग्रुद १२ पासून धोतो. वर्ष चांद्र व सौर आहे. हा सन ओव्या, ओरोसा व बंगालचा ; कोई। भाग यांत चाटते।</p>
+<p>(९) विलायती सनः---याचे वर्ग सौर व महिने चांद्र आहेत. वर्णारंभ कन्याराधीच्या संक्रमणी मादपदात होतो. हा इसवी सन ५९२ साली सुरूं झाला. हा मुदा, ओरीस, ओटना य बंगालच्या काही भागति चालती.</p>
+<p>(१०) सरसन किंवा शाहरसनः-दा सन इवयीछनापेकां ५९९</p>
+<p>वर्षौनी कमी आहे. वर्गारंभ मृगनश्चत्रापासून किंवा ६०० करितात. वर्ष सौर, म महिने चाद्र आहेत. मराठ्यांच्या राजवटीत हा चालत असे.</p>
+<p>(११) कोइम किंवा शूरामपर कालः-मलबार प्रोतांत मंगरूळ- पानून कन्याकुमारीपर्यंत हा चालतो. इसवी सनाहून ८२४-८२५ वर्णनी कमी आहे.</p>
+<p>(१२) राजधकः---गोबाझवमतिपालक छत्रपति ाधिवाजी महा- राजांनी यके १५९६ आनंदनाम संवरतों मिति ज्येष्ठ हाद १३ या दिवशी आपल्या राज्यारीहणानिमित्त हा शक मुरू केला. हा कोल्हापूर व इतर अनेक रंस्यानांतून चालतो.</p>
+<p>* महिने</p>
+<p>मराठी महिनेः- १ चैत्र, २ वैद्याल, ३ व्येष्ठ, ४ आपाद, 4 शावण, ६ भादपद, ७ आश्विन, ८ दार्तिक, ९ मार्गशीर्थ, १० पीप. १) माथ, १२ पाल्पन.</p>
+<p>पारशी महिनेः- १ फर्वदीन, २ अर्दविहस्त, ३ सोर्दाद, भ तीर, ५ अमदीद, ६ दोहरेवार, ७ मेहेर, ८ अवान, ९ आदर, १० दय, ११ वहमन, १२ अस्वंदामंद.</p>
+<p>फसली महिनेः---(१) आन्र, ३० (२) दय २९, (३) बहमन ३०, (४) इस्पिदाद ३०, (५) परवर्दी ३१, (६) अदियेहस्त ३१, (७) खुर्राद ३१, (८) सीर ३१, (९) अमरदाद ३१, (१०) शहरेवार ११, (११) मेहेर २०, (१२) आवान ३०. ज्या पसली सनाज्या अंकाला ४ मी भाग जाईल त्या वयीला लीपवर्ष मानून दय महि- न्याचे ३० दिवस धरितात.</p>
+<p>हिजरी अयवा मुसलमानी महिनेः-- भोइरम, २ सप्मर, इ रविलावल, ४ रविलाखर, ५ जमादिलावल, ६ जमादिलाखर, ७ राजव, ८ सायान, ९ रमजान. १० सञ्चाल, ११ जिल्हाद, १९ विल्हेन.</p>
+<p>ईमजी महिनेः---(१) जानेवारी ३१, (२) केहुवारी २८, (१) मार्च ११, (४) एप्रिल ३०, (५) में ३१, (६) जून ३०, (७) शुछे २१, (८) आगष्ट २१, (९) सप्टेंबर २०, (१०) आक्टोबर २१, (११) मीव्हेंबर ३०, (१२) डिसेंबर ३१. शतकालेरीज सनाच्या अंकाका ¥ नीं माम नाईल तेन्हां फेलुवारी महित्याचे दिवस २९ मानून<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">2</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">3</a></sup><sup id="fnref:p25-3"><a class="footnote-ref" href="#fn:p25-3">4</a></sup></p>
+<p>सौरवर्षः--सूर्य अधिनी नधत्राच्या आरंमापासून निघुन आपल्या पूर्वगतींने नश्चत्रचकांत अमण करीत पुन्हां त्याच ठिकाणी ेरेष्यात जो काल खागती त्याला सौरवर्ग अर्थे म्हणतात.</p>
+<p>अयनें:---- एका सीरवर्णत अयनें दोन होतात. एक उदगयन व दुसरें दाधिगायन. तर्छेच एका सौरवर्गीत देवांचें व अमुरांचें एक अहो- रात्र होते. ( उदगयन हा देवांचा दिवस व अमुरांची रात्र आणि दक्षि- णायन ही देवांची रात्र य अग्रराचा दिवस. अशी मौराणिक कल्पना आहे.)</p>
+<p>चांद्रमासः—सूर्य व चंद्र यांची रकदां सुती (अमावास्या) झाली म्हणजे स्था चेळेपासून तयोच हुत्तरी अमावास्या पुग्हां हो ईपर्यंत जो काल जातो ग्याला चोट्रमास म्हणतात.</p>
+<p>सौरवर्गांचा काछः---३६५ दिवत १५ घटिका २२ पळे व ५७ विपळे एवडा ठरविला आहे.</p>
+<p>चांट्रवर्पांचा कालः----३५४ दिवसाचा आहे. ज्या चांद्र- बगौत अधिक महिना वेईल ग्या वर्गाला सुमारे ३८४ दिवस लागतात.</p>
+<p>सावत वर्षकाळः---३६०-दिवसाच्या कालाला सायनवर्ष म्हणतात. तीव वावन दिवस झाले म्हणजे एक वावन माहेना होतो.</p>
+<p>नाखन महिनाः--- रुथे नन्तत्रचकांतून चंद्राचे एक परि- भ्रमण झालें म्हणजे एक नशत्र महिना होतो. याचे मध्यम मान २७ दिवस १९ घटिका १८ पळे असन या वर्षाला ३२८ दिवस लामतात.</p>
+<p>* साठ संवत्सरें</p>
+<p>म्वाली भी ६० संवत्सरांची नांवें दिली आहेत ती चांद्रसंवत्सराची आहेत. चार्ड संवत्सर हे सीर वर्पालाच सर्वदा अनुसल्न असने.</p>
+<p>શ્ર</p>
+<p>खगो छ–द ईं न</p>
+<p>१ प्रमव, २विमव, ३5ुक, ४ प्रमोद,५ प्रजापती, इअंगिरा, ७ श्रीमुल, ८ माय, ९ गुव, १० धातृ, ११ ईंधर, १२, बहुधात्व, १३ प्रमाथी, १४ विक्रम, १५ वृध, १६ चित्रमानु, १७ सुमानु, १८तारण, १९ पार्थिव, २० व्यय, २१ धर्वजित,२२ सर्वधारी, २३ विरोधी, २४ विकृति, २५ खर, २६ नंदन, २७ विजय, २८जय, २९ मन्मय, ३० दुर्मुख, ३१ हेमलंबी, ३२ विलंबी, ३१ विकारी, ३४ बावेरी, ३५८व, ३६ इमहत, ३७ शोमन. ३८ फोपी, ३९ विश्वायस, ४० परामव, ४११वंग, ४२कलिक, ४३ सीम्य, ४४ सायारण, ४५ विरोधहत, ४६ परिवानी, ४७ प्रमादी, ४८ आनंद, ४९ राक्षस, ५० अनल, ५१ विंगल, ५२ काल्युक्त, ५३विदायी, ५४ राँद, ५५ हुमंती, ५६ हुंदामे,५७ हाधेरोहारी,५८रकाशी,५९ क्रोधन, ६० क्षय. अभी ही खाउ नावे असून ही अनुक्रमाने एकदां संपच्यावर पुन्हां पहिल्या- वासन सुरू होतात. य त्या बेरजेश ६० नी भागले असता जी वाकी राहील स्या अंकाइतके प्रभवापासन जे नौव येईल ते त्या श्रकाच्या संवत्तराचे नांव होय. त्याच- प्रमाणें विक्रम धवतांत ९ मिळवून ६० ची मागावें जी माकी राहील त्याच्या अंग्राइतके प्रभवापासून में नांव येईल ते त्या चिक्रमधेवत्तराचे নাৰ হাইত.</p>
+<p>* उत्तरायण व दक्षिणायन</p>
+<p>खयनः---अयनें दोन आहेन (१) उत्तरायण (२) दक्षिणायन. ( ) ) शिशिर, परंत, प्राप्म, या अहत्त सुयांची गाती उत्तरेस असते म्हणून या तीन ऋतूंस उत्तरायण म्हणतात, याचा आरंभ मकरएंकार्ता- पायून दोतो. सूर्याने मकरराशीत प्रवेध केल्यापासून सहा राशी भोगून आईसों म्हणजे १ मकर, २ कुंम, ३ मीन, ४ मेप, ५ वृपम, ६ मिधुन, या राघीतून सूर्य जात अखतांना उत्तरायण असते. उत्तरायणांत दिवस मोठा होत असतो व रात्र ल्हान असते.</p>
+<p>(२) वर्गा, बरद, इमंत, या तीन ऋतूंत सूर्यांची गति, दाहेणेव असते, म्हणून या तीन ऋत्म दाक्षणायन म्हणतात. याचा आरंभ कर्क. संकातीपासून होतो. सूर्यानें कर्करायीत प्रवेध केल्यापासून सहा रायी मोगून जाईतों म्हणजे । कर्क, २ सिंह, ३ कन्या, ४ तूळ, ५ शश्विक, ६ धतु, या राशीदन सूर्य जात अरताना दक्षिणायन अरते.</p>
+<p>हाक्षिणायनांत रात्र मोठी होत' अयते व दियस लहान होत असती. तर्वेच दक्षिणायन ही देवांची रात्र होय.</p>
+<p>उत्तरायणांत सर्वे शुम कर्मे करावीत य दाक्षेणायनांत शुम कर्मे वर्क कराबीत असा चालाचार आहे. दुखरा चोद्रमान असे आहेत. ( १ ) मकरादि दोन राघी सूर्वाने मोगिल्या म्हणूजे, शिशिर ऋतु होती. याप्रमाणें दोन दोन राशी मूर्यानें मोगिल्या श्हणूवे एकेक ऋतु होतो. या मताप्रमाण सीरमान खालीलप्रमाणे:----<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">5</a></sup> मास आहेत व्यापैकी दोन, दोन मारांचा एकेक याप्रमाणें कगाने वर्धत आदिकरून ६ कतु होतात. ते चांद्रमानाग्रमाणे पुढील्प्रमाणे आहेत. १ चैत्र२ वैद्याल } = १ घर्छत्त ७ आश्विन } = ४ द्याद् ३ ज्येष्ठ४ आपाढ } ≔ २ घष्मि ९ मार्गधीर्भ } ⇔ ५ हेमंत</p>
+<p>५ शलग = ३ यर्ग १९ मान = ६ बिशिर६ माद्रपद = ३ यर्ग १९ फाल्गन = ६ बिशिर</p>
+<p>येगेंप्रमाणें हे सहा करत आहेत.</p>
+<p>* महिन्यांचे प्रकार</p>
+<p>महिने:---महिने चार प्रकारने सांगितलेले आहेत. (१) चांद्र महिना (२) सायन महिना, (३) सौर महिना, (४) नशत्र महिना.</p>
+<p>(१) चांद्र महिनाः--- एका अमायस्येगापून दुवऱ्या अमायस्य- पर्यतचे काळाच चांद्रमहिना ग्हणतात.</p>
+<p>(२) सावन महिनाः--- एकदां मुर्व उगवल्यायासून प्रःहां तो उगवेपर्यतच्या काळाला दिवस म्हणतात व असे ३० सावन दिवस झाले की एक कावन महिना होती.</p>
+<p>( ३ ) सौर महिनाः-मेपादि राश्चोंपैकी एका साहीत परिम्रमण करण्यास सर्यांत्रा जेवडा चेळ लामती त्याला सीर महिना म्हणतात.</p>
+<p>(४) नक्षत्र महिनाः - स्वं नक्षतचकातून चंद्राचे एक परिभ्रमण हालें स्टपजे एक नक्षत्र सहिता होतो.</p>
+<p>आता एका अमावस्पेपासून दुखऱ्या अमावस्येपर्यंत एक चांद्रमाध होतो हे धांगितलेलें आहे. हा चांद्रमाधाचा व सौरमाधांचा मेळ राहाया म्हणून चांद्रमासाची नांवें ठरावेण्याची पदति नैलेली आहे ती अशी:----</p>
+<p>( १ ) सीन राचीत सूर्य असतांना ज्या चांद्रमासाचा प्रारंभ होती न्याठा चैत्र म्इणार्वे.</p>
+<p>(२) मेप राशीत सूर्य अस्ताना ज्या चांद्रमासाचा प्रारंभ होती स्याला वैद्याल म्हणार्वे.</p>
+<p>( ३ ) इपम राधीत सूर्य असतांना ज्या चांद्रमासाचा प्रारंम होतो च्याला ज्येष्ठ म्हणायें.</p>
+<p>( ४ ) मिधन राधीत सूर्य अस्तांना ज्या चांद्रमासाचा प्रारंभ होती स्याला आपाद म्हणावें.</p>
+<p>(५) कर्क राधीत सूर्य अग्रतांना च्या चांद्रमाताचा प्रारंम होती ⊀বাজা থাৰণ ∓ছগাৰঁ.</p>
+<p>( ६') सिंह राग्रीत सूर्य असतांना ज्या चांद्रमाताचा आरंभ होती त्याला भाइपद म्हणार्वे.</p>
+<p>( ७ ) कम्या राशींत सूर्य अग्रतांना ग्या चांद्रमाग्राचा आरंभ होती त्याला आश्विन म्हणावे.</p>
+<p>(८) वुळ राधीत सूर्व अखतांना ज्या चांद्रमाखाचा प्रारंभ होती स्याठा कार्तिक म्हणावे.</p>
+<p>( ९ ) वृश्चिक राग्रीत सूर्य असतांना ज्या चांद्रमासाचा मारंभ होती त्याला भागेशीर्थ म्हणावें.</p>
+<p>( १० ) धनु राधीत सूर्य अस्तांना चांद्रमासाचा घारंभ होतो त्याला यीप म्हणार्थे.</p>
+<p>( ११ ) मकर राधीत सूर्य असताना च्या चाद्रमासाचा प्रारंभ होती त्याला माघ म्हणार्चे.</p>
+<p>( 1२ ) कुंम राधीत सूर्य अस्तांना ज्या चांद्रमासाचा आरंम होतो न्याला फाल्गुन म्हणावे.</p>
+<p>खगो छ--दर्शन</p>
+<p>आतां ही जी महिन्याला चैत्र, बैधाल, व्येष्ठ, ही नांधे देण्यांत आली 🕴 आहेत ती नांचे नखत्रांवरून पढलेली आहेत. पौणिमेला के नधत्र असते त्या नश्चत्रायरूनच महिन्याचे नांव पडठेलें लाहे असे स्टटल्यास वायगे द्रीणार नाही. अया नजनांव मास नधनें असे म्हणतात. हीं मात नधानें पुदीज्यमार्गे आहेत. १ चित्रा, र विद्याला, १व्येष्ठा, ४ पूर्वापाठा,५ अवण, ६ पूर्वाभादपदा, ७ आश्रिनी, ८ क्रालिका, ९ मण, १० पुष्य, ११ मधा. १२ पूर्वाप्रस्तुनी, हो मासनसर्वे, चैत्रापासून मामाने थेतात.</p>
+<p>वर जी माछनअने दिली आहेत ती बहुतकरून पीर्णिमेला असतात परंतु एलादा दियस पुढेमागेंहि होती. तणाच स्प्रेंतिद्वांतात लकाता आहे.</p>
+<p>याप्रमाणे १ चैन, २ बैशाल, ३ व्येष्ठ, ४ आपाड, ५ आवण. इ मादपद, ७ आभिन, ८ कार्तिक, ९ मार्गशीर्ष, १० पीप, ११ माघ, १२ फालान, ही नांवे पडटेली आहेत हे तुमन्या ध्यानी येहेल.</p>
+<p>* पक्ष.</p>
+<p>पक्ष:-- एका महित्याचे दोन भाग केलेले अस्तात. प्रत्येक भागाला पस ( पंचरवडा ) अद्यी संज्ञा आहे.</p>
+<p>महित्यांत ने दीन पंधरवडे होतात त्यापेकी पहिल्या १५ दिवसाखा गुङ्ग पश्च म्हणतात व टुस=याला कुण्य पश्च म्हणतात.</p>
+<p>(१) गुरूपक्:--( गुद्रपध)--गुरू म्हणजे पांडरा. चादण्याचा प्रकाश पांदरा स्वच्छ असून ते शुक्लपञ्चात वादत्या प्रमाणायर असते म्हणून अमायास्या पूर्ण झाल्यानंतर तेयपासून पीर्णिमा पूर्ण होईपर्यतच्या १५ तियाँना शुद्ध किंवा शुरूपण म्हणतात.</p>
+<p>(२) कुरणपक्ष (वयपध) कृष्ण म्हणजे काळसर. काळोखाचा रंग</p>
+<p>काळका असून तो द्वितीयाचीत पौर्णिमेच्या समातीपासून अमावारेयच्या</p>
+<p>समासीपर्यंत १५ तिथाँना ऋण्णपश किंवा वयपक्ष म्हणतात.</p>
+<p><em>Scan pages 15–31 of the <a href="https://archive.org/details/in.ernet.dli.2015.310405">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p20-1">
+<p>करद किंग }२००० महायुग } ≈ ८६४०००००००१ इसदेवाचें एक खहोरात्र ( मानवी वर्षे ) ८६४०००००० इतकों वर्षे इतका वहादेवाचा एक दिवस आहे.&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>त्याला लीपवर्ष म्हणनात.</p>
+<p>संकांति अथवा राझीः-- १ मेप, २ इपम, ३ मिधुन.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>कर्क, ५ सिंह, ६ कन्या, ७ तूळ,८ इत्रिक, ९ घनु, १० सकर,&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-3">
+<p>ફુંમ, ૧૨, મીત્ર.&#160;<a class="footnote-backref" href="#fnref:p25-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>मकर२ हुंस१ मीति२ मीति२ मीति२ वर्धतकडा२ मीति२ वर्धतकडा२ मीति२ वर्धतकडा२ न्द्रम२ वर्धतकडा२ न्द्रम२ न्द्रम२ न्द्रम२ न्द्रम२ न्द्रम२ न्द्रम२ न्द्रम२ वर्धतकडा२ न्द्रम२ न्द्रम२ वर्धतकडा२ न्द्रम२ न्द ( २ ) चारमानानें, मालपरत्वें ऋतु होतात. चैत्र आदिवरून जे १२&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: अनुक्रमाणेका">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+अनुक्रमाणेका
+</div>
+</div>
+</a>
+<a href="chapter-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. पंचांग म्हणजे काय ?">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. पंचांग म्हणजे काय ?
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

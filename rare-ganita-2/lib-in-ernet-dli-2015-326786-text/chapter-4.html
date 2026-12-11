@@ -1,0 +1,534 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-326786-text/chapter-4.html">
+<link rel="prev" href="chapter-3.html">
+<link rel="next" href="chapter-5.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. राष्ट्रीय पञ्चाङ्गम् - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. राष्ट्रीय पञ्चाङ्गम्
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Rashtriya Panchang (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+राष्ट्रीयंपञ्चाङ्गम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+भूमिका
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+पञ्चाङ्ग-सम्बन्धि-ज्ञातव्य-विषयाः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. राष्ट्रीय पञ्चाङ्गम्
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-4.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. राष्ट्रीय पञ्चाङ्गम्
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 राष्ट्रीय पञ्चाङ्गम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. वैशाख मासः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ज्यैष्ठमासः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. आषाढ़मासः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. श्रावणमासः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. भाद्रमासः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. कार्त्तिकमासः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. अग्रहायणमासः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. पौषमासः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. माघ मासः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. फाल्गुनमासः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. अथ कालाशुद्धिः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. शुभदिनानि
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+ग्रहणानि
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 राष्ट्रीय पञ्चाङ्गम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1">Chapter 1: राष्ट्रीय पञ्चाङ्गम्<a class="headerlink" href="#chapter-1" title="Permanent link">&para;</a></h1>
+<h2 id="11">1.1 राष्ट्रीय पञ्चाङ्गम्<a class="headerlink" href="#11" title="Permanent link">&para;</a></h2>
+<p>राष्ट्रीय पञ्चाङ्गम्</p>
+<p>शकाब्दाः १८८३ । ख्रीण्टाब्दाः १९६१ -- ६२ ।</p>
+<p>चैत्रमासः—३० दिनात्मकः ।</p>
+<p>वैदिकमासो—माधवः ( मेेपः ) वसन्तऋतोर्द्वितीयमासः।</p>
+<p>उत्तरायणे – उत्तरगोले</p>
+<p>१ चैत्रः, बुधवारः, अं० २२ मार्चः, हि० ४ शओयालः । स्योंदयः घ० ६।३ ( कलि उः घ० ५।४०, दिल्ल्यां उ० घ० ६।२४ ) । सूर्वास्तम् घ० १८।१२ ( कलि अ० घ० १७।४८, दिल्ल्यां अ० घ० १८।३३ ) दिनाईम् घ० १२। ७१, चन्द्रोद्यः घ० १०।८, चन्द्रास्तम् घ० २३। ३५।</p>
+<p>तिथिः---(चैत्री गुक्रा) षष्ठी घ० १७।५५, रोहिणी नक्षत्रम् घ० २३।४२, प्रीतियोगः घ० १४।२१, तैतिलकरणम् । चन्द्रोवृषे । षष्ठया एकोहिष्टं सपिण्डन आद्ध । स्कन्द वष्ठी । अशोकषष्ठी (बङ्ग देशे) । सायं श्री श्री वासन्ती देव्या आमन्त्रणाधिवासौ । पूर्वाह्न घ० १०१६ ( कुलिकातायां घ० ९१४४ ) मध्ये श्री श्री वासन्ती देव्याः षष्ठयादि कल्पारम्मः प्रशस्तः ।</p>
+<p>भारतीय नववर्ष दिवसः ।</p>
+<p>२ चैत्रः, गुरुवारः, अं० २३ मार्चः, हि० ४ शओयालः। सूर्योंदयः घ० ६१२, ( कलि० उ० घ० ५१३९, दिल्ल्यां उ० घ० ६१२३ ) सूर्यास्तम् घ० १८।१२, ( कलि० अ० घ० १७।४८, दिल्ल्यां अ० घ० १८।३४ ) दिनार्द्धम् घ० १२।६।४६, चन्द्रोद्यः घ० १०।५४, चन्द्रास्तम् घ० २४।२६ ।</p>
+<p>तिथिः---(चैत्री गुक्रा) सप्तमी घ० १९।२१, मृगशिरोनक्षत्रम् घ० २५।५०, आयुष्मानयोगः घ० १४।१८, बणिजकरणम् घ० १९।२१, गते विष्टिकरणम् । चन्द्रो वृषे घ० १२१४१, गते मिथुने । सप्तम्या एकोहिष्टं सपिण्डनश्राद्ध्व । श्री श्री वासन्ती पूजा (बङ्गदेशे) मध्यरेखापुरे पूर्वाह्न घ० १०।५, कलिकातायां पूर्वाह्न घ० ९।४२, तत्र विद्तिलग्नादयनुरोधेन घ० ९।२ मध्ये द्वयात्मक चरखग्न- नवांशेय, पुनः ६० ९ २८ गते ६० ९४१ मध्ये चरनवांशे श्री श्री वासन्ती देव्या नवपत्रिका प्रवेश-स्थापने कार्ये । प्रागुक्त पूर्वाङ्ग मध्ये सतमी विहित पूजा प्रशस्ता सप्तम्यादिकन्पारम्मन्च प्रशस्तः । घ० १९१२१ गते अक्षया ।</p>
+<p>श्रो श्री लक्ष्मी पुजा।</p>
+<p>३ चेत्रः, शुक्रवारः, अं० २४ मार्चः, हि० ६ शओयालः। सूरोंदरः घर ६१९, ( कलि० उ० घर ५।३८, दिल्ल्यां उ० घर ६।२१) सुयांस्तम् घ० १८:२२, ( कलि० अ० घ० १७।४९, दिल्ल्यां अ० घ० १८।३४ ) दिनार्द्रम् घ» १२! श२८, चन्द्रोद्यः घ० ११।४१, चन्द्रास्तम् घ० २५।१४।</p>
+<p>तिथि- वैत्री शुक्ला) अप्टमी घ० २९।२३, आद्रीनक्षत्रम् घ० २८।३०, सौमान्ययोगः घ० १४ ८८, विध्टिकरणम् घ० ८१२२ गते बबकरणम् । चन्द्रो- मिथूने । अष्टन्या एकोडि्छं सपिण्डन आदछ । अशोकाप्टमी । श्री श्रो अन्नवूणी पूजा (बङ्गदेश) : पूर्वाक घ० १०१५ (कलिकातायां घ० ९।४२) मध्ये श्री श्री वासन्ती देव्या अष्टनी विहित पूजा प्रशस्ता । घ० २०१५९ गते सन्धिप्जारम्भः घ॰ २९१२३ गते वलिदानम् घ॰ २९१४७ मध्ये सन्धिपूजा समापनम् । भवान्या उनपत्तिः । मेला बहुकोर्ट (जम्बुदेशे) व्रह्मपुत्र स्नानम् ।</p>
+<p>जैनानां ओलि पर्वारम्भः।</p>
+<p>४ चैत्रः शनिवारः, अं० २४ माचः, हि० ७ शओयालः । सूर्योदयः घ॰ ६३०, ( कलि॰ उ॰ घ॰ ५३७ दिल्ल्यां उ॰ घ॰ ६१२० ) सूर्यास्तम् घ० १८1१३, ( कलि० अ० घ० १७४९ दिल्ल्यां अ० घ० १८1३५) दिनाईम् घ० १२:६:९, चन्द्रोदयः घ० १२:३०, चन्द्रास्तम् घ० २५:५९।</p>
+<p>तिथिः --- ( चैंत्री गुक्रा ) नवमी ४० २३।४९, पुनर्वसुनक्षत्रम् अहोरात्रम्, शोमनयोगः घ॰ १५।३१, वालवकरणम् । चन्द्रोमिथुने घ० २४।४३ गते कर्कटे । नवम्या एकोद्दिष्टं सपिण्डनआद्धः अोरामनवमीत्रतम् ( पुनर्वस्वृक्षयोगः ) पूर्वाह घ० १०१४ (कलिकातायां घ० ९१४१) मध्ये श्री श्री वासन्ती देव्या नवमी विहित पुजा प्रशस्ता ।</p>
+<p>४ चैत्रः•रविवारः, अं० २६ माचः, हि० ८ शओयालः । स्योंदयः घ॰ ५१५९, ( क्रलि॰ उ॰ घ॰ ५१३६, दिल्ल्यां उ॰ घ॰ ६१९९ सुर्यास्तम् घ० १८११३, ( कल्लि० अ० घ० १७१४९, दिल्ल्यां अ० घ० १८१३५ ) दिनाईम् ४० १२ा५ा५१, चन्द्रोद्यः धः १३ा२०, चन्द्रास्तम् ४० २६ा४४।</p>
+<p>तिथिः - ( रोत्री ग्रुका ) दशमो घ० २६।२६, पुनर्वसुनक्षत्रम् घ० ७३०, अतिगण्डयोगः घ॰ १६१२९, तंतिलकरणम् । चन्द्रः कर्कटे । द्शन्या एकोदिष्टं सपिण्डनश्राद्धञ्च । पुर्वाह्न घ० १०१४ ( कलिकातार्या घ० ९१४३ ) मध्ये श्रीराम नवमी वनस्य पारणम् । धर्म्मराजदशमी । पूर्वाह्न घ० १०१४ ( कलिकातार्या घ॰ ९१४३) पर्यन्तम् । तत्र विहितलानाद्यनुरोधेन घ० ८१५० मध्ये द्वयात्मक- चरलग्न-चरनवांशेषु पुनः घ० ९।१६ गते घ० ९।२९ मध्ये चरनवांशे च श्री श्री वासन्तीदेव्या दशमीविहिन पूजा समापनान्ते विसर्जनम् ।</p>
+<p>अ० तालाकें दिवसः ( पाम सानडे )</p>
+<p>ह चैत्रः, सोमवारः, अं० २० मार्चः, हि० ६ शओयालः। सूर्योदयः घ० ५१५८, ( क्रलि० उ० घ० ५१३५ दिल्ल्यां उ० घ० ६११६ ) सूर्यास्तम् घ० १८।१३, ( कलि० अ० घ० १७।५० दिल्ल्यां अ० घ० १८।३६ ) दिनार्द्धम् घ॰ १२।५।३३, चन्द्रोद्यः घ॰ १४।९, चन्द्रास्तम् घ॰ २७२५ ।</p>
+<p>तिथिः --- ( चैत्री शुक्रा ) एकादशी घ० २८।५९, पुष्पानक्षत्रम् घ० १०।३७, सुकर्मयोगः घ० २७।२९, बणिजकरणम् घ० ९५।४३ गते विघ्टिकरणम् घ० २८।५९ गते ववकरणम् । चन्द्रः कर्कटे । एकाद्र्या एकोहिष्टं सपिण्डनश्राद्धव । विष्णु दोलोत्सवः । ( कामदा ) एकादश्युपवासः ।</p>
+<p>७ चैत्रः, मङ्गलवारः, अं० २८ मार्चः, हि० १० शओयालः । सुर्योदयः घ० ५।५७, ( कलि० उ० घ० ५।३४ दिल्ल्यां उ० घ० ६।१७ ) सुर्यास्तम् घ० १८।१४, ( कलि॰ अ॰ घ॰ १७।५० दिल्ल्यां अ० घ० १८।३६ )</p>
+<p>१२।५।१४, चन्द्रोद्यः घ० १५:० चन्द्रास्तम् घ० २८।४। दिनाईम् घ०</p>
+<p>तिथिः--( चैत्री शुक्ता ) द्वादशी अहोरात्रम्, आइलेषानक्षत्रम् घ० १३।३४ धृतियोगः घ० १८१२०, ववकरणम् । चन्द्रः कर्कटे घ० १३।३४ गते सिंहे । द्वादत्र्या एकोहिष्टं सपिण्डनश्राद्धः । साय सन्ध्या नास्ति ( बङ्ग देशे ) घ० १९।३४ गते एकादक्याः पारणम् । वैष्णव मते महाव्यञ्जुली महाद्वादशी व्रतम् । अवमः--- (तिथि वृद्धिः)।</p>
+<p>ु८ चैत्रः, बुधवारः, अं० २९ मार्चः, हि० ११ शओयोलः । स्योंदयः घ० ५ा५६, (कलि० उ० घ० ५।३३, दिल्ल्यां उ० घ० ६।१६) सुर्यास्तम् घ० १८११४, ( कलि० अ० घ० १७५०, दिल्ल्यां अ० घ० १८१३७ ) दिनाईम् घ० १२।४।५६, चन्द्रोदयः घ० १५।५१, चन्द्रास्तम् घ० २८।४२ ।</p>
+<p>तिथिः-( चैत्री शुक्ता ) द्वादशी घ० ७१६, मघानक्षत्रम् घ० १६११४, श्लयोगः घ० १८14६, वालवकरणम् । चन्द्रः सिंहे । त्रयोदस्याः एकोहिष्टं सपिण्डन श्राद्ध । मट्न त्रयोदशी ( अनङ्ग त्रयोदशी ) । घ० ७१९ मध्ये व्यञ्जुली- महाद्वाददयाः पारणम् ।</p>
+<p>१ चंत्रः, गुरुवारः, अं० ३० माचः, हि० १२ शओयालः। सूर्योदयः घ० ५१५५, (कलि० उ० घ० ५१३२ दिल्ल्यां उ० घ० ६११४) स्यांस्तम् घ० १८१९५, ( कलि॰ अ० घ० १७७५१ दिल्ल्यां अ० घ० १८१३८ ) दिनार्दम् घ० १२।४।३८, चन्द्रोद्यः घ० १६।४२, चन्द्रास्तम् घ० २९।१९।</p>
+<p>तिथिः-( चैंत्री युद्धा ) त्रयोद्शी घ॰ ९।८, पूर्वफल्गुनी नक्षत्रम् घ० १८१२८, गण्डयोगः घ० १९११०, तैतिलकरणम् । चन्द्रः सिंहे घ० २४१५७ गते कन्यायाम् । सायनव्यतीपातः घ० १९१९ । रविः रेवती नक्षत्रे घ० २७१५ । चतुई्रया एकोह्प्टं सपिण्डनश्राद्धा दमनक चतुई्शी। महावीर जयन्ती- ( जैनानाम् )।</p>
+<p>१० चेंत्रः, शुक्रवारः, अं० ३१ मार्चः, हि० १३ शओयालः । सूर्योदयः घ० ५१५४, (कलि॰ उ० घ० ५१३१, दिल्ल्यां उ० घ० ६११३) स्यांस्नम् घ॰ १८११५, ( कलि० अ० घ० १७७५१, दिल्ल्यां अ० घ० १८१३८ ) दिनार्द्धम् घ० १२।४।२०, चन्द्रोदयः घ० १७।३५।</p>
+<p>तिथिः--( चैंत्री शुक्रा ) चतुईशी घ० १०१९, उत्तरफल्गुनी नक्षत्रम् घ० २०।१२, ब्रद्धियोगः १९।१, वणिजकरणम् घ० १०।२९ गते विष्टिकरणम् ध० २२।७.३ गते वबकरणम् । चन्द्रः कन्यायाम । पूर्णिमायाः एकोहिष्टं सपिण्डन- आदध । पूर्णिमाया निशायालनम् । मदन मञ्जी । सायंसन्ध्या नास्ति ( बङ्गदेशे ) पांगुनी उत्तिराम् ( मदासे ) भारत-( केरले ) । अं०-गुड् फ्राइडे ।</p>
+<p>११ चैत्रः, शनिवारः, अं० १ एप्रिलः, हि० १४ शओयालः । स्योंदयः घ० ५।५३, ( कलि० उ० घ० ५।३०, दिल्ल्यां उ० घ० ६।१२ ) स्यांस्तम् घ० १८११५, ( कलि० अ० घ० १७७५१, दिल्ल्यां अ० घ० १८१३९ ) दिनार्डम् घ०3 १२।४।२, चन्द्रास्तम् घ० ५।५७, चन्द्रोदयः घ० १८।२८।<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">1</a></sup> अ०---इष्ठार स्याटारडे। चैत्रो प्रणिमा मन्वन्तरा। गोस्वामिनां मते श्री श्री वलदेवस्य रासयात्रा श्रो श्री कृष्णस्य वसन्तरासयात्रा च ।</p>
+<p>१२ चैत्रः, रविवारः, अं० २ एप्रिलः, हि० १४ शओयालः । सूर्योद्यः घ० ५।५२, ( कलि० उ० घ० ५।२९, दिल्ल्यां उ० घ० ६।११) सुर्यास्तम् घ० १८।१६, ( कलि० अ० घ० १७।५२, दिल्ल्यां अ० घ० १८।३९ ) दिनार्डम् घ० १२।३।४४, चन्द्रास्तम् घ० ६।३६, चन्द्रोद्यः घ० १९।२३।</p>
+<p>तिथिः-( चैत्री कृष्णा ) प्रतिपद् घ० १९।३३, चित्रा नक्षत्रम् घ० २२।४, व्याधातयोगः घ० १७१२६, कौलवकरणम् । चन्द्रः कन्यायाम् घ० ९१४७ गते तुलायाम् । द्वितीयाया एकोहिष्टं सपिण्डनश्राद्ध ।</p>
+<p>अ०-- इष्टार सानडे !</p>
+<p>१३ चैत्रः, सोमवारः, अं० ३ एप्रिलः, हि० १६ शओयालः । सूर्योदरः घ० ५।५१, ( कलि० उ० घ० ५।२८ दिल्ल्यां उ० घ० ६।१० ) सूर्यास्तम् घ० १८।१६, ( कलि० अ० घ० १७।५२ दिल्ल्यां अ० घ० १८।४० ) दिनार्ड्सम् घ० १२।३।२६, चन्द्रास्तम् घ० ७१६ चन्द्रोद्यः घ० २०।१९।</p>
+<p>तिथिः-( चैत्री कृष्णा) द्वितीया घ० १९।९९, स्वातीनक्षत्रम् घ० २२।१८, इर्षणयोगः घ० १६१४, गरकरणम् ततो बणिजकरणम् घ० २२१५९ गते विष्टि- करणम् । चन्द्रस्तुलायाम । तृतीयायाः एकोहिष्टं सपिण्डनश्राद्ध ।</p>
+<p>१४ चैत्रः, मङ्गलवारः, अं० ४ एप्रिलः, हि० १७ शओयालः। सुर्योदयः घ० ५१५०, (कलि० उ० घ० ५१२७ दिल्ल्यां उ• घ० ६१९) स्यस्तिम् घ० १८।१६, ( कलि० अ० घ० १७।५३ दिल्ल्यां अ० घ० १८।४० ) दिनार्द्धम् घ॰ १२।३।८, चन्द्रास्तम् घ॰ ७।५९, चन्द्रोदयः घ॰ २१।१५।</p>
+<p>तिथिः - ( चैत्री कृष्णा ) तृतीया घः १०।३९, विशाखानक्षत्रम् घ० २२।८, बज्रयोगः घ० १४१२१, विष्टिकरणम घ० १०१३९ गते ववकरणम । चन्द्रस्तुलायां घ० १६।१२ गते वृत्त्चिके । चतुर्थ्या एकोहिष्टं सपिण्डनश्राद्ध्व ।</p>
+<p>१४ चैत्रः, बुधवारः, अं० ४ एप्रिलः, हि० १८ शओयालः। सूर्योदयः घ० ५।४९, ( कछि० उ० घ० ५।२६, दिल्ल्यां उ० घ० ६।८ ) सुर्यास्तम् घ० १८।१७, ( कलि० अ० घ० १७।५३, दिल्ल्यां अ० घ० १८।४१) दिनार्द्धम् घ० १२।२।५० चन्द्रास्तम् घ०८।४६, चन्द्रोद्यः घ० २२।१४।</p>
+<p>तिथिः---( चैत्री कृष्णा ) चतुर्थी घ० ९।३६, अनुराधानक्षत्रम् घ० २१।३७ सिद्धिः (असुकृ) योगः घ० १२।२२, वालवकरणम् । चन्द्रः वृद्दिचके । पत्रम्याः एकोहिष्टं सपिण्डनश्राद्धन्न ।</p>
+<p>१ई चंत्रः, गुरुवारः, अं० ई एप्रिलः, हि० १९ शओयालः । सूर्योदयः घ० ५।४८, ( कलि॰ ड॰ घ० ५।२५ दिल्ल्यां ड॰ घ० ६।६ ) स्यांस्तम् घ॰ १८।१७, ( कलि॰ अ॰ घ॰ २७।५२ दिल्ल्यां अ॰ घ॰ १८।४२ ) दिनार्द्धम् घ० ५२।२।३३, चन्द्रास्तम् घ० ९।३६, चन्द्रोद्यः घ० २३।१२।</p>
+<p>निधिः — ( चैत्री कृष्णा ) पश्चमी घ॰ ८१९५ ज्येष्ठानक्षत्रम् घ॰ २०१४९, व्यतीपानयोगः घ० १०:७ हौतिलकरणम् । चन्द्रो वृद्दिचके घ० २०१४९ गते धनुषि । पष्टया एकोहिष्टं सपिण्डन आद्ध ।</p>
+<p>१० चैत्रः, शुक्रवारः, अं० ७ एप्रिलः, हि० २० शओयालः । सूर्योदयः घ॰ ५१४७, ( कलि॰ उ॰ घ॰ ५१२४, दिल्ल्यां उ॰ घ॰ ६१७ ) स्यांस्तम् घ० १८११७, ( क्रलि॰ अ० घ० १७१५४, दिल्ल्यां अ० घ• १८१४२ ) दिनार्द्धम् घ० १२।२।१६, चन्द्रास्तम् घ० १०।३०, चन्द्रोद्यः घ० २४।१०।</p>
+<p>तिथिः - (चैत्री कृष्णा) पष्ठी घ॰ ६।३७, ततः सप्तमी घ॰ २८।४६ । मूलनसत्रम घ० १९१४७, वरीयान्योगः घ० ७१४१ ततः परिधयोगः घ० २९१३ बणिजकरणम घ॰ ६।३७ गते विष्टिकरणम् घ॰ १७।४१ गते ववकरणम्। चन्द्रो- धतुषि । स्गोरस्तं पश्चात् घ० १५१९ । सप्तम्या एकोहिष्टं सपिण्डनश्राद्ध । त्र्यहरपर्शः-( निधिक्षयः )।</p>
+<p>१८ चैत्रः. शनिवारः, अं० ८ एप्रिल , हि० २१ शओयालः । सूर्योद्यः घ० ५।४७, ( कलि० उ० घ० ५।२३ दिल्ल्यां उ० घ० ६।४ ) स्यांस्तम् घ॰ १८।१८, ( कलि॰ अ॰ घ॰ १७।५४ दिल्ल्यां अ॰ घ॰ १८।४३ ) दिनार्द्रम् ४० १२।१।५९, चन्द्रास्तम् ४० १९।२७ चन्द्रोद्यः ४० २५।६।</p>
+<p>तिथिः—( चौत्री ऋष्णा) अष्टनी घ॰ २६।४३, पूर्वाषाढ़ानक्षत्रम् घ० १८।३३ शिवयोगः ध॰ २६।१६, वाल्वकरणमः। चन्द्रो धनुषि घ॰ २४।१३ गते मकरे :- अष्ठम्या एकोहिष्टं सपिण्डनश्राद्धत्र । घ० २६१४३ मध्ये पुण्यतरा ।</p>
+<p>१९ चैंत्रः, रविवारः, अं० ९ एप्रिलः, हि० २२ शओयालः स्योंदयः घ॰ ५।४६, (क्रलि॰ उ॰ घ॰ ५।२३, दिल्ल्यां उ॰ घ॰ ६।३) सुर्यास्तम् घ॰ १८।१८, ( कलि॰ अ॰ घ॰ १७।५४, दिल्ल्यां अ॰ घ॰१८।४३ ) दिनार्द्धम घ० १२।१।४२, चन्द्रास्तम् घ० १२।२८, चन्द्रोदयः घ० २५।५९।</p>
+<p>तिथिः--- ( चैत्रीकृष्णा ) नवमी घ० २४।३१, उत्तराषाढ़ानक्षत्रम् घ० १७१, सिद्धयोगः घ० २३।२१, तैतिलकरणम । चन्द्रो मकरे । नवम्या एकोहिष्टं सपिण्डन- প্নাৱন্থ।</p>
+<p>२० चैत्रः, सोमवारः, अं० १० एप्रिलः, हि० २३ शओयालः । सूर्योदयः घ० ५।४५, ( कलि० उ० घ० ५।२२, दिल्ल्यां उ० घ० ६।२ ) स्यांस्तम् घ० १८।१९, ( कलि॰ अ० घ० १७।५५, दिल्ल्यां अ० घ० १८।४४ ) दिनार्द्धम् घ० १२।१।२६, चन्द्रास्तम् घ० १३।३०, चन्द्रोदयः घ० २६।४९।</p>
+<p>तिथिः---( चैंत्रीकृष्णा) दशमी घ॰ २२।१२, श्रवणानक्षत्रम् घ॰ १५:३७, साध्ययोगः घ० २०१२, बणिजकरणम घ० १९१२ गते विध्टिकरणम् घ० २२।१२ गते ववकरणम । चन्द्रो मकरे घ० २६।४८ गते कुम्मे ।</p>
+<p>दशम्या एकोहिष्टं सपिण्डनश्रादच ।</p>
+<p>२१ चैत्रः, मङ्गलवारः, अं० ११ एप्रिलः, हि० २४ शओयालः। सूर्योदयः घ० ५१४४, ( कलि० उ० घ० ५१२१, दिल्ल्यां उ० घ० ६११ ) सूर्यास्तम् घ० १८।१९, ( कलि० अ० घ० १७।५५, दिल्ल्यां अ० घ० १८।४४ ) दिनार्द्धम् घ० १२।१।१०, चन्द्रास्तम् घ० १४।३२, चन्द्रोद्यः घ० २७।३६ ।</p>
+<p>तिथिः—( चैंत्रीकृष्णा ) एकाद्शी घ०</p>
+<p>१९।४९, धनिष्ठानक्षत्रम् घ० १३।५९, शुमयोगः घ० १७।१७ वालवकरणम् । चन्द्रः कुम्मे । सायनवैष्टतिः घ० २०१४८ । मृगोह्तदयःप्राक् घ० २५१४० । एकाद्र्या एकोह्ष्टं सपिण्डनश्राद्ध्व । (वरूथिनी) एकादश्युपवासः । सायं सन्ध्या नास्ति (बङ्गदेशे) ।</p>
+<p>२२ चैत्रः, बुधवारः, अं० १२ एप्रिलः, हि० २४ शओयालः। सुर्योदयः घ० ५।४३, (कलि०उ० घ० ५।२०, दिल्ल्यां उ० घ० ६।०) सूर्यास्तम् घ॰ १८।१९, ( कलि॰ अ॰ घ॰ १७।५५, दिल्ल्यां अ॰ घ॰ १८।४५ ) दिनाईम् घ० १२।०।५४,, चन्द्रास्तम् घ० १५।३३, चन्द्रोद्यः घ० २८।२१।</p>
+<p>तिथिः---(चैंत्रीकृष्णा) द्वादशी घ० १७१२५, शतमिषक्नक्षत्रम् घ० १२१२१ ग्रुङ्ग (शुक्र) योगः घ० १४।१२, कौलवकरणम् । चन्द्रः कुम्भे घ० २९।९ गते मीने । द्वादर्श्या एकोहिष्टं सपिण्डनश्राद्धः । पूर्वाह्न घ० १०१९५ (कलि० घ० &lt;।५२) मध्ये एकादश्याः पारणम् । नील पूजा (वङ्गदेशे) उपवासध ।</p>
+<p>२३ चैत्रः, गुरुवार, अं० १३ एप्रिलः, हि० २६ शओयालः । स्योदियः घ० ५।४२, ( कलि० उ० घ० ५।१९, दिल्ल्यां उ० घ० ५।५९ ) सूर्यास्तम् घ० १८१२०, ( कलि० अ० घ० १७७५६, दि्ल्त्यां अ० घ० १८१४५ ) दिनार्द्रम् ६० १२।०।३८, चन्द्रास्तम् ६० १६।३४ चन्द्रोद्यः ६० २९।४।</p>
+<p>तिथिः-( चैत्रीकृष्णा ) त्रयोदशी घ॰ १५१६, पूर्वभाइपदानक्षत्रम् घ॰ १०।४६ व्रह्मयोगः घ० १२।११, बणिजकरणम घ० १५।६ गते विष्टिकरणम घ• २६।२ गते शकुनिकरणम् । चन्द्रो मीने । रविः अश्विनीनक्षत्रे घ० १७।२१ सौर वैशाखादिः घ० १५।४८ । त्रयोझ्दया एकोद्दिष्टं सपिण्डन श्राद्धम् । सार्यसन्थ्या नास्ति (बङ्गदेशे) । वैशाखी चेरिरवा (मणिपुरे) । वहागविहुः (असम देशे) । चड़क- पूजा (वङ्गदेशे)।</p>
+<p>२४ चैत्रः; शुक्रवारः: अं० १४ एप्रिल, हि० २७ शओयालः । स्योंदय: घ० ५१४१, (कलि० उ० घ० ५११८, दिल्त्यां उ० घ० ४१५८) स्यांस्तम् घ० १८।२०, ( कलि० अ० घ० १७।५६, दिल्ल्यां अ० घ० १८।४६ ) दिनार्द्धम् घ० १२।०।२३, चन्द्रास्तम् घ० १७।३४।</p>
+<p>तिथिः---( चैत्रोकृष्णा ) चतुर्दशी घ॰ १२।५८, उत्तरमादपदानक्षत्रम् ध० ९ २०, इन्द्रयोगः घ० ८ १९८ ततो वैधृतियोगः घ० २९ २, अकुनिकरणम । चन्द्रो मीने । चतुईदया एकोद्दिप्टं सपिण्डन आदछ । अमावस्याया एकोद्दिप्टं सपिण्डन आदव । सायसन्ध्या नास्ति ( बङ्गदेशे ) । विद्युः ( केरल प्रदेशे ) शिलहेन्वा । अमावस्याया निशापालनम् ।</p>
+<p>२५ चेंत्रः, शनिवारः, अ० १४ एप्रिलः, हि० २८ शओयालः । सुर्योदयः घ० ५।४०, ( क्रलि० उ० घ० ५।१७, दिल्ल्यां उ० घ० ५।५७) सूर्यास्तम घ० १८१२१, ( कलि० अ० घ० १७१५६, दिल्ल्यां अ० घ० १८१४७) दिनाईम् घ० १२१०१८, चन्द्रोद्य: घ० ५१४७, चन्द्रास्तम् घ० १८१३३।</p>
+<p>तिथिः-( चेंत्री कृष्णा ) अमावस्या घ० १९१७, रेवतीनक्षत्रम् घ० ८१९१, विकुम्मयोगः घ० २७१६ नागकरणम्। चन्द्रो मीने घ० ८१११ गते मेथे। प्रतिपद एकोहिष्टं सपण्डन श्राद्धा दामोदरदेवस्यतिथिः (असमदेशे)। अमावस्याया वतोपवासौ ।</p>
+<p>२६ चैंत्रः रविवारः, अं० १६ एप्रिलः, हि० २६ शओयालः । स्रोंदियः घ॰ ५१३९, ( कलि॰ उ॰ घ॰ ५१९६, दिल्ल्यां उ॰ घ॰ ५१५५ ) स्वांस्तम् घ० १८१२१, ( कलि० अ० घ० १७१५७, दिल्ल्यां अ० घ० १८१४७ ) दिनार्द्धम् घ० १९१५४, चन्द्रोदयः घ० ६१३०, चन्द्रास्तम् घ० १९१३१।</p>
+<p>तिथिः-( वैशाखी शुक्ला ) प्रतिपद् घ॰ ९।४२, अश्विनीनक्षत्रम् घ० ७१५, प्रीतियोगः घ० २५1१८, वालवकरणम् । चन्द्रो मेषे । द्वितीयायाः एकोहिष्टं सपिण्डन श्राद्धन्न ।</p>
+<p>२७ चैत्रः, सोमवारः, अं० १७ एप्रिलः, हि० १ जेल्कदः । सूर्योदयः घ० ५१३८, ( कलि० उ० घ० ५१९५, दिल्ल्यां ड० घ० ५१५४ ) स्यांस्तम् घ० १८।२१, ( कलि० अ० घ० १७।५७, दिल्ल्यां अ० घ० १८।४८ ) दिनार्डम् घ० १९१५९।४०, चन्द्रोद्यः घ० ७१३, चन्द्रास्तम् घ० २०१२८।</p>
+<p>तिथिः - ( वैशाखी शुक्ला ) द्वितीया घ० ८१४७, भरणीनक्षत्रम् घ० ७१०, आयुष्मान्योगः घ० २३।४९ कौलबकरणम् । चन्द्रो मेषे घ० १३।१२ गते वृषे । तृनीयायाः एकोहिष्टं सपिण्डन श्राद्धः परशुराम जयन्ती, शिवाजी जयन्ती, घ० ८।४७ गते मतान्तरे अक्षया तृतीया ।</p>
+<p>२८ चैत्रः, मङ्गलवारः, अं० १८ एप्रिलः, हि० २ जेल्कदः । सूर्योदयः घ० ५।३८, (कलि० उ० घ० ५।१५, दिल्ल्यां उ० घ० ५।५३) सूर्यास्तम् घ० १८।२२, ( कलि० अ० घ० १७।५८, दिल्ल्यां अ० घ० १८।४८ ) दिनार्द्धम् घ॰ ११।५९।२६, चन्द्रोद्यः घ॰ अ५९, चन्द्रास्तम् घ॰ २१।२४।</p>
+<p>तिथिः - ( वैशाखी शुक्ला ) तृतीया घ॰ ८।३१, कृत्तिकानक्षत्रम् घ॰ ७३२, सौमाग्ययोगः घ० २२।५३ गरकरणम ततो बनिजकरणम् घ० २०।४४ गते बिष्टिकरणम् । चन्द्रोत्रुषे । चतुर्थ्याः एकोहिष्टं सपिण्डन आद्ध । घ० ८।३१ मध्ये अक्षयातृनीया वतम् । सत्ययुगाद्या मतान्तरे त्रैतायुगाद्या । श्रोकृष्णस्य चन्दन- यात्रा । वर्षीतपः समापनम् ( जैनानाम् ) ।</p>
+<p>२९ चैत्रः, बुधवारः, अं० १९ एप्रिलः, हि० ३ जेल्कदः । सूर्योदयः घ॰ ५१३७, (कलि॰ उ॰ घ॰ ५११४, दिल्ल्यां उ॰ घ॰ ५१५२) सुर्यात्नम् घ० १८।२२, ( कलि० अ० घ० १७।५८, दि्ल्त्यां अ० घ० १८।४९ ) दिनार्द्धम् १९१५९११३, चन्द्रोदयः घ० ८१४५, चन्द्रास्तम् घ० २२११६।</p>
+<p>तिथिः - ( वैशाखी शुद्धा ) चतुर्थी घ० ८१५६, रोद्दिणीनक्षत्रम् घ० ८१३४, शोमनयोगः घ० २२।२९, विष्ठिकरणम् घ० ८।५६ गते ववकरणम् । चन्द्रो वृषे घ० २९।२१ गते मिथुने । पद्यम्या एकोहिष्टं सपिण्डनश्राद्धव्व ।</p>
+<p>३० चैत्रः, गुरुवारः, अं० २० एप्रिलः, हि० ४ जेल्कदः । सुर्योद्यः घ० ५।३६, (कछि० उ० घ० ५।१३, दिल्ल्यां उ० घ० ५।५१) स्यस्तिम्ः घ० १८१२३, ( कलि० अ० घ० १७१५८, दिल्ल्यां अ० घ० १८१९९ ) दिनाईम घ॰ १११५९१०, चन्द्रोदयः घ० ९१३३, चन्द्रास्तम घ० २३१७।</p>
+<p>तिथिः-( वैशाखी गुक्रा ) पत्रमी घ० १०१४ मृगशिरोनक्षत्रम् घ० १०१९, अतिगण्डयोगः घ॰ २२ ३७ वालवकरणम् । चन्द्रोमिशुने । रविः सायनवृषे घ॰ १३।२५ । षष्ठया एकोदिष्ठं सपिण्डन श्राद्ध । श्री शङ्कर देवस्य जन्मतिथिः ।</p>
+<p><em>Scan pages 12–20 of the <a href="https://archive.org/details/in.ernet.dli.2015.326786">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p15-1">
+<p>तिथिः — (चैंत्री शुक्रा) पूर्णिमा घ॰ ११।१७, इस्तनक्षत्रम् घ॰ २१।२३, ध्रुवयोगः घ॰ १८१२५, वाल्वकरणम् । चन्द्रः कन्यायाम् । प्रतिपद एकोहिष्टं संपिण्डनश्राद्धः । पूर्णिमाया व्रतोपवासौ । ओलिपर्व समापनम् ---( जैनानाम् )&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-3.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: पञ्चाङ्ग-सम्बन्धि-ज्ञातव्य-विषयाः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+पञ्चाङ्ग-सम्बन्धि-ज्ञातव्य-विषयाः
+</div>
+</div>
+</a>
+<a href="chapter-5.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. वैशाख मासः">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. वैशाख मासः
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
