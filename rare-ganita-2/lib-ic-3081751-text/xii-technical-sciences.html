@@ -1,0 +1,565 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-3081751-text/xii-technical-sciences.html">
+<link rel="prev" href="xi-hthnology-and-folklore.html">
+<link rel="next" href="xit1-general.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>14. XII.-——Technical Sciences. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#141-xii-technical-sciences" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+14. XII.-——Technical Sciences.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings & Transactions of the First Oriental Conference (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="proceedings-transactions-first-oriental-conference-poona.html" class="md-nav__link">
+<span class="md-ellipsis">
+PROCEEDINGS & TRANSACTIONS / FIRST ORIENTAL CONFERENCE, POONA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-first-oriental-conference-poona.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE / FIRST ORIENTAL CONFERENCE, POONA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iisecond-sitting-on-the-same-day.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. II—SECOND SITTING ON THE SAME DAY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-third-sitting-thursday-the-6th-november-1919.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. III, THIRD SITTING, THURSDAY, THE 6TH NOVEMBER 1919.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-of-the-summaries-of-papers.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS OF THE SUMMARIES OF PAPERS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="1-vedie.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. 1.—Vedie.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="il-avesta.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Il.—Avesta.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="it-pali-and-buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. IT].—Pali and Buddhism.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-philology-and-prakrits.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. IV.—Philology and Prakrits.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v-olassical-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. V.—Olassical Literature.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vipersian-and-arabic.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Vi—Persian and Arabic.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vildravidian.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ViL—Dravidian.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viii-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. VIII.—Philosophy.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ix-archaeology.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. IX.—Archaeology.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="x-ancient-history.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. X.— Ancient History.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xi-hthnology-and-folklore.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. XI.—Hthnology and Folklore.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+14. XII.-——Technical Sciences.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="xii-technical-sciences.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+14. XII.-——Technical Sciences.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#141-xii-technical-sciences" class="md-nav__link">
+<span class="md-ellipsis">
+14.1 XII.-——Technical Sciences.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="xit1-general.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. XIT1.—General.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-to-names-and-subjects-in-the-summaries-of-papers.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX TO NAMES AND SUBJECTS IN THE / SUMMARIES OF PAPERS.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#141-xii-technical-sciences" class="md-nav__link">
+<span class="md-ellipsis">
+14.1 XII.-——Technical Sciences.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-14-xii-technical-sciences">Chapter 14: XII.-——Technical Sciences.<a class="headerlink" href="#chapter-14-xii-technical-sciences" title="Permanent link">&para;</a></h1>
+<h2 id="141-xii-technical-sciences">14.1 XII.-——Technical Sciences.<a class="headerlink" href="#141-xii-technical-sciences" title="Permanent link">&para;</a></h2>
+<p>The Constructive Geometry of Altars in the Vedas. By</p>
+<p>R. N, APTE: ; 1. Constructive Geometry of Altars as treated in the Sulvasiiiras is given and discussed by Dr. Thibaut and Dr, Birk. They have also shown how the construction of Altars in the Vedas presupposes an amount of geometrical knowledge. It is the object of this paper to give some new points in this connection.</p>
+<p>2 The method of determining the Hast-West line as given by Varahamihira stated. It is shown from passages in the Vedas that the central East-West line of the Sacrificial compound is a very important line.</p>
+<p>3 The Cayana or high-Altar. of bricks considered and passages from the Taitt. Sam. and Tait. Brahmauu cited to show the Naksatra bricks and the way of consecrating and laying them on the Cayana.</p>
+<p>4 This shows that the East-West line was determined by the rising and setting points of the asterism Kritika and verified by the Sun’s position on the equinox day; and from this the age of Tailt. Sai. determined to be about 3000 B. C.</p>
+<p>5 The next line of reference in importance is a North- South line. The way in which this was determined in the Vedas pointed out,</p>
+<p>6 The Aksny# (st091) the hypotenuse of a right angled-triangle given in the Vedas explained and the way in which V5, V3, Vdy..-..-..found by the Vedas by geometrical construction pointed out by considering the Hkavimsagni of ASvamedha and the Aneckavidhapurusa Cayana,</p>
+<p>7 The Sulvasiitras were only meanias guides for practical sonstruction and vite the theorem of the hypotenuse, or the theorem of Pythagoras as it is called, as already weliknown.</p>
+<p>S The Mahivedi--the measurements of it given in the Vedas geometrically discussed, which leads to the conclusion that the theorem was known in the times of the Vedas.</p>
+<p>Naksatras and Precession. by G. KR. KAYE,</p>
+<p>Mr. G. BR. Kaye very briefly refers to the generally accepted view, that the naksatras are certain constellations that mark the ecliptic. Ee distinguishes the ritualistic, stellar and scalar aspects of the naksatras and hints that thesa may indicate a mixed origin. He refers to certain passages in early texts that indicate, that the constellations revolve with reference to the naksatras, points out that this implies a knowledge of precession, and suggests that the naksatras conceived as an ecliptic scale whose initial point is the vernal equinox, would fit these passages, and would perhaps clear up mang other controversial points.</p>
+<p>Astronomical Phenoniena in fixing the Chronological periods‘in Indian History. By V. B. KETKAR.</p>
+<p>1 The Aryans lived in an age when there was no public era.</p>
+<p>2 The existence of the celestial eras.</p>
+<p>3 Aryan observations available for the determination of the ancient dates.</p>
+<p>4 The date of the Solstices in the Vedanga Jyotisa,</p>
+<p>) The age of the Krttikas’ rising due east.</p>
+<p>6 The date of the occultation of the star Pusya by Jupiter.</p>
+<p>7 The date of the first appearance of Canopus on the ridge of the Vindhya Mountain.</p>
+<p>8 The drinking off uf the sea by Agastya explained.</p>
+<p>tad</p>
+<p>} The date of the Battle of Kuruksetra,</p>
+<p>Technical Sciences. ely</p>
+<p>10 The Gavamayana, which resembles in sound the Egyptian word Epagomene used in the same sense-</p>
+<p>Medicine.</p>
+<p>Rasavidyaé or Alchemy in Ancient India. By R. V.</p>
+<p>PATVARDHAN.</p>
+<p>It is difficult to say definitely in what country Alchemy arose. -But neither Egypt, nor Greece could be its birth-place. The works of Gebez, the Arabian Alchemist, are the oldest genuine works extant, and treatises attributed to the Egyptian Hermes are undoubtedly spurious. Greek philosophy yas anthropomorphic and never indulged in occultism. Mysticism in Greek philosophy is due to the -influence of oriental transcendentalism of which neo-platoism or pseudo-platonism was the result.. The 3rd and 4th centuries of the Christian Era are notorious for forgeries in the sphere of occultism. Alchemy or Chemia was not derived from Chemi; neither was chem? ever + name of Egypt. Chemia was derived from chymies a word coined in the 3rd century A. ©., and the word chemia in the sense of Alchemy was first used by Snidas a lexicographer of the 10th century,</p>
+<p>The tradition that Emperors Severus and Diocletian caused the Egyptian works on Alchemy to be burnt, finds no support from trustworthy authors. There is no reference to Alchemy in the works of Herodotus, Diodorus, Plutarch and Pliny. The medicinal properties of mercury, which plays an important part in alchemy, were unknown to the Greeks. Consequently the Greeks must have been unacquainted with Alchemy before the 3rd or the 4th century A. C.;</p>
+<p>On the other hand we find that in the Satakas of Bhartrhari’ who flourished about the Ist century A. C. there are clear allusions to alchemy. In the alchemical works compiled by the Greeks there are references to Oriental and Persian authorities, and Ammianus Marcellinus a great Roman historian of the 4th century tells us that the: magi or Persian priests derived their secre’ arts from the Brahmins of India. From this it appears prebable that India and not Leypt was the birth-place of Alchemy.</p>
+<p>Metrics,</p>
+<p>A short Note on the Use of Metres by Sanskrit Poets, By A. 8, BHANDAREAR.</p>
+<p>Need of artistic appreciation and pure literary criticism as such in Sanskrit lterature. Metric fault Yatibhanga cecurs when a pause due to a metre falls in the middle of a word in the absence of sandhi. There is a science and art underlying the use of metres, in general, by Sanskrit poets especially Kalidasa,</p>
+<p>Well suited for narration due to their shortness. Anustubh, Upujati, Vamsasthu most prominent; Vasantatilaka, Malini. following. Appropriate: use of Mandakranta in Meghadhita, of Anustubh and Viyogini in Kumarasazi bhava Il, Raghuvamsa X and Kumara. IV, Raghu. VIII respectively, A change in metre relieves monotony and ig often introduced at the end of a canto to give the subject matter a kind of finish.</p>
+<p>A Sanskrit drama with its essentially lyrical nature and comparatively slow development of action offers good opportunities for a variety of meters in consonance with the prevailing sentiment or atmosphere. Sragdhara mainly a metre of heroic and kindred sentiments and seldom used in dramas of love and pathos; therefore, its abundance in Mudraraiksasa and Venisainhira end all but total absence in Kalidasa’s works. Also, scarcity of Sikharini, abundance of Ary@ and liberal use of Vamhsastha and Upajati in these works as compared with those of other poets.</p>
+<p>Sragdhara.—Used chiefly in dramas of heroic and kindred sentiments and in invocations. Suited for descriptive purposes on account of its length.</p>
+<p>Sardulavikridita :—Mainly a metre of softer sentiments and nature’s normal moods, Among longer vrttas most favourite with Kalidasa after Vasantatilaka. Its length suits it for descriptive purposes like Sragdhara.</p>
+<p>Sikharini :—Sparingly used by Kalidasa, Wit for conveying pathos because of its syllable arrangement,</p>
+<p>Technical Seiences. elvii</p>
+<p>Mandakrinta The most symmetric of metres. Its four opening long syllable justify its name and fit for depicting nature in her calmer aspects.</p>
+<p>Harini :-—A somewhat symmetric metre having a sad, sweet melody when sung in tune. Unlike other poets Kalidasa uses it only on choice occasions. Some Huarinis in Uttararamacarita III ave also beautiful.</p>
+<p>Prthvi:—Sparingly used by Sanskrit poets. Examples of, it in Uttara. and Veni. are charming because of alteration and mainly concern the heroic sentiment. Equally symmetric with Harini.</p>
+<p>Malini :—After Vasantatiulakai, most used among metres of medium length. Its opening short syllables render it fit for,conveying hurry, excitement &amp;c. Frequently used as a change metre by Kalidasa in lis narrative poems,</p>
+<p>Vasantatilaka :—Most used among metres of medium length. Kalidasa is specially fond of it and often uses it as a change metre in his non-dramatic poems.</p>
+<p>Vamsastha, Indravajra, Upajati :—Comparatively scarce in the works of dramatists othér than Kalidasa, probably because the latter was used to them in his narrative poems.</p>
+<p>Sdlini :—Rarely used.- Wide difference between the number of its short and long syllables. Those occuring in Uttara. contain subject matter noble or dignified in tone.</p>
+<p>Arya :—Most favourite with Kalidasa but least so with other poets. Its preponderance in Malavikagnimitra points to Kalidasa as being the author of the work.</p>
+<p>Anustubh :—A metre of old and sacred traditione Therefore, frequently used in invocations, propitiation of gods and in connection with revered characters generally containing high moral, ethical or similar ideas. Fit vehicle for alankaras like Upama, Drstanta etc. because of its shortness,</p>
+<p>Music.</p>
+<p>Early. History of Music. By E, CLEMENTS,</p>
+<p>Harly history of music involved in confusion. The musical training and surroundings of the European make it almost impossible for him to understand oriental music. His prejudices illustrated.</p>
+<p>It is fallacious to take the theories of ancient writers on music at their face value. They knew nothing of science. The idea that (ireek music was based mainly upon the scale of Pythagoras is also erroneous.</p>
+<p>The nucleus from which the chief systems of oriental music sprang was a musical civilisation in Central Asia which favoured the scale (odhura). In Assyria and Bgypt the harp was the chief instrument. In ancient Greece the lyre became many stringed like the harp. In India the harp was probably in vogue in Aryan times. It was succeeded by the ving</p>
+<p>In Greece ‘the art of the sirangi-player’ was brought to a high degree of excellence. Many-stringed instruments led to an intricate notation and a system of keys. The tradition of all this had its effect.on the evolution of modern European music, which is distinguished by (1) relying for unity of mode upon successions of chords, not so much upon a chief note (samvadi onamsa svara), (2) a system of keys, by means of which one can repeat phrases of melody at different pitches and so introduce variety (modulation), (3) the leading note, the tonic or fundamental note of every mode having a note a semitone below it which leads up to it. The last property leads to a paucity of modes. To counterbalance this, modulation is resorted to moreand more. The second property made temperament of some sort inevitable. [Equal temperament was finally adopted about 1850.</p>
+<p>In India, the Aryan system appears to have been super-imposed upon an indigenous.or Dravidian system. Indian music resembles ancient (Greek music to a remarkable extent, in its modes and their derivative the rdgus. The music of Europe and that of India belong to the same family. It may be inferred that each has something to gain from the other.</p>
+<p>Principles of melodic Classification in Ancient Indian</p>
+<p>Music. By V. G. PARANJPE.</p>
+<p>The pre-requisites of the study cf the ancient melecie almost impossible for him to understand oriental music. His prejudices illustrated.</p>
+<p>It is fallacious to take the theories of ancient writers on music at their face value. They knew nothing of science. The idea that (ireek music was based mainly upon the scale of Pythagoras is also erroneous.</p>
+<p>The nucleus from which the chief systems of oriental music sprang was a musical civilisation in Central Asia which favoured the scale (odhura). In Assyria and Bgypt the harp was the chief instrument. In ancient Greece the lyre became many stringed like the harp. In India the harp was probably in vogue in Aryan times. It was succeeded by the ving</p>
+<p>In Greece ‘the art of the sirangi-player’ was brought to a high degree of excellence. Many-stringed instruments led to an intricate notation and a system of keys. The tradition of all this had its effect.on the evolution of modern European music, which is distinguished by (1) relying for unity of mode upon successions of chords, not so much upon a chief note (samvadi onamsa svara), (2) a system of keys, by means of which one can repeat phrases of melody at different pitches and so introduce variety (modulation), (3) the leading note, the tonic or fundamental note of every mode having a note a semitone below it which leads up to it. The last property leads to a paucity of modes. To counterbalance this, modulation is resorted to moreand more. The second property made temperament of some sort inevitable. [Equal temperament was finally adopted about 1850.</p>
+<p>In India, the Aryan system appears to have been super-imposed upon an indigenous.or Dravidian system. Indian music resembles ancient (Greek music to a remarkable extent, in its modes and their derivative the rdgus. The music of Europe and that of India belong to the same family. It may be inferred that each has something to gain from the other.</p>
+<p>Principles of melodic Classification in Ancient Indian</p>
+<p>Music. By V. G. PARANJPE.</p>
+<p>The pre-requisites of the study cf the ancient melecie classification, The system, -however, did not retain its vitality long. The Jatissoon made room for the Ragas, the chromatic intervals and the relative pitch and the old classification became useless. The insufficiency of the number of Gramas being at the root of the disappearance of the old system, it. is a question whether the old system of classification, which has at least a scientific basis and has a parallel in the Greek system of scales and letrachords, could not be revived with advantage, care being taken to arrive at a sufficiency of Gramas that would meet all the requirements of modern music. XIT1.—General.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0278.jpg" alt="Page 278 of the scan: a picture, a plate or a page with little text." loading="lazy" width="607" height="953">
+<figcaption><strong>Scan page 278.</strong> Page 278 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 271–279 of the <a href="https://www.indianculture.gov.in/rare-books/title=Proceedings_&amp;_Transactions_of_the_First_Orienta.../nid=3081751">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="xi-hthnology-and-folklore.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 13. XI.—Hthnology and Folklore.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+13. XI.—Hthnology and Folklore.
+</div>
+</div>
+</a>
+<a href="xit1-general.html" class="md-footer__link md-footer__link--next" aria-label="Next: 15. XIT1.—General.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+15. XIT1.—General.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

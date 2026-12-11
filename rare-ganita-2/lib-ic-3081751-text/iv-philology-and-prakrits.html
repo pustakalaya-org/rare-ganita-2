@@ -1,0 +1,651 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-ic-3081751-text/iv-philology-and-prakrits.html">
+<link rel="prev" href="it-pali-and-buddhism.html">
+<link rel="next" href="v-olassical-literature.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. IV.—Philology and Prakrits. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-ivphilology-and-prakrits" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. IV.—Philology and Prakrits.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings & Transactions of the First Oriental Conference (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="proceedings-transactions-first-oriental-conference-poona.html" class="md-nav__link">
+<span class="md-ellipsis">
+PROCEEDINGS & TRANSACTIONS / FIRST ORIENTAL CONFERENCE, POONA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-first-oriental-conference-poona.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE / FIRST ORIENTAL CONFERENCE, POONA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iisecond-sitting-on-the-same-day.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. II—SECOND SITTING ON THE SAME DAY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-third-sitting-thursday-the-6th-november-1919.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. III, THIRD SITTING, THURSDAY, THE 6TH NOVEMBER 1919.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-of-the-summaries-of-papers.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS OF THE SUMMARIES OF PAPERS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="1-vedie.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. 1.—Vedie.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="il-avesta.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Il.—Avesta.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="it-pali-and-buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. IT].—Pali and Buddhism.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. IV.—Philology and Prakrits.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="iv-philology-and-prakrits.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. IV.—Philology and Prakrits.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-ivphilology-and-prakrits" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 IV.—Philology and Prakrits.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="v-olassical-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. V.—Olassical Literature.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vipersian-and-arabic.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Vi—Persian and Arabic.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vildravidian.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ViL—Dravidian.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viii-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. VIII.—Philosophy.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ix-archaeology.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. IX.—Archaeology.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="x-ancient-history.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. X.— Ancient History.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xi-hthnology-and-folklore.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. XI.—Hthnology and Folklore.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xii-technical-sciences.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. XII.-——Technical Sciences.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xit1-general.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. XIT1.—General.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-to-names-and-subjects-in-the-summaries-of-papers.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX TO NAMES AND SUBJECTS IN THE / SUMMARIES OF PAPERS.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-ivphilology-and-prakrits" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 IV.—Philology and Prakrits.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-ivphilology-and-prakrits">Chapter 6: IV.—Philology and Prakrits.<a class="headerlink" href="#chapter-6-ivphilology-and-prakrits" title="Permanent link">&para;</a></h1>
+<h2 id="61-ivphilology-and-prakrits">6.1 IV.—Philology and Prakrits.<a class="headerlink" href="#61-ivphilology-and-prakrits" title="Permanent link">&para;</a></h2>
+<p>The Phonogenesis of the wide E and O in Gujarati.</p>
+<p>By N.B. DIVATIA.</p>
+<p>1 Natureand Scope of this sound.</p>
+<p>eat (=a jar), afél (=the wood-apple tree); ats (=round). ate (=molasses); 4%, @; aq, 4;—these represent the narrow and wide sounds. (I mark the wide sound with an inverted Matra sign.)</p>
+<p>The wide sound resembles the sound in English “hat” and “awl” and the narrow one resembles that in Hnglish “hale” and “hole”.</p>
+<p>The wide sound is peculiar to Gujarati, and Maravadi, Hindi represents by = and} the sound which is slightly different from the wide sound.</p>
+<p>2 History of the notice taken of this wide sound.</p>
+<p>Stray attempts at recognition of this sound were made by Gujarati writers before 1888 A. D.</p>
+<p>In A. D. 1888 and 1905, I brought this prominently to notice in a pamphlet (1888 A. D.) on ‘Spelling Reform’ and in a paper (1905 A. D.) on “Spelling” read before the 1st Gujarati Sahitya Parisad.</p>
+<p>(1) My article (Indian Antiquary, January and May</p>
+<p>1915 A. D.)</p>
+<p>(2) Dr. Tessitori’s article on ‘‘Bardic Survey”, Appen.</p>
+<p>dix I,J. A. 8., Beng. A. S. XTI, 1916 A. D.</p>
+<p>(3) My second article, Ind. Ant. 1917 A.D. and 1918</p>
+<p>A. D. on ‘The wide sound of # and O”.</p>
+<p>(4) Dy. Tessitori’s article in reply to above (No. (3) )</p>
+<p>Ind. Ant. September 1918. A. D. contain the whole discussion of this subject.</p>
+<p>The present paper is in the form of a rejoinder.</p>
+<p>8 The main issue: What is the origin of the wide sound ?</p>
+<p>According to Dr. Tessitori, the wide sound is generated direct by 43-313 (original or derived by samprasdrana) [and the narrow one direct by Hq-314.] xl First Oriental Conference. According to me, the wide sound is generated by sy-31q (through Hy) original or derived by prati-samprasarana {and the narrow one by 4-8, original as well as derived.].</p>
+<p>Thus :— ma PT wy aT ma wae awa ae</p>
+<p>Sci afte represent Dr. Tessitori’s Steps; while</p>
+<p>SCI SIEKCI TART Tf use ass wae was are represent my steps.</p>
+<p>4° aqcand similar forms; Dr. Tessitori’s account of the y.</p>
+<p>Dr. Tessitori denies prati-samprasdrana. I confront him with forms like agv, ayett, Treat, ayes, qaas &amp;c., actually found in O. W. Raj. works. - Dr. Tessitori explains this 7 as @ mere writing peculiarity, the scribe’s writing 4 forg; itis not a real phonetic change, according to him.</p>
+<p>To prove this Dr. Tessitori goes back to Prakrit works even and shows that in Jacobi’s Hrzthlungen in Mahardastri (Pp. 60, 61, 63, 72).</p>
+<p>mt, ware, aay and qq, are found for</p>
+<p>Te, WA, aeAT and aR.</p>
+<p>My reply :—The Mss. on which Jacobi based his edition were written in V. S. 1611 and 1660 respectively. Thus this 7 in Prakrit work can easily be accounted for by the fact that the forms with y were in actual use in O. W.R. and the scribes of this period naturally slipped into the Prakrit work this spelling quite foreign to Prakrit, as it came long after Apabhramsga ceased.<sup id="fnref:p163-1"><a class="footnote-ref" href="#fn:p163-1">1</a></sup></p>
+<p>(5) He, then, later on regards</p>
+<p>(1) aqazt &amp;c. as instances of writing peculiarity;</p>
+<p>(2) qa, aaerit as Prakrit tatsamas;</p>
+<p>(3) That the aq may be a corruption of the Sanskrit</p>
+<p>(“Bardic Survey” App. 1, p. 76.)</p>
+<p>(c) Lastly, he regards</p>
+<p>(1) The 4 as a writing peculiarity for;</p>
+<p>(2) ayant as a tatsama in part modelled on aR.</p>
+<p>(Ind. Ant. September 1918.)</p>
+<p>(3) Also Beames, Vol. L., P. 238, § 60.</p>
+<p>Thus, he is shifting his ground from time to time. Besides, the three sub-heads under (b) above show a conflict of views.</p>
+<p>6 Changeofsto4. Isita gla?</p>
+<p>Dr. Tessitori objects that once O. W. R. has turned the q to 3, it cannot send the g back to 4. (O. W. R. changes the a to 3 invariably ¢.9. aagt-aeet ; Taes—Tees and so forth),</p>
+<p>My answer was that reversioi is a well-known principle, and I cited instances of Sanskrit 4, Pr. mm, O. W. R. and offspring languages 4 again; Sanskrit. 4, Ap. 4, again a(G). This being the case, there is nothing strange in g re-verting to gif necessary. Dr. Tessitori repeats old objections, and in the instances cited by me ( Sasv-Sanay, Wo-sqa, @et-gav) sees, not reversion, but an interpolation of q yfa; citing Mar. wg, wgad in support of the argument.</p>
+<p>My answer:—This qy is not the result of qafq interpolated, but the turning of q tog, just as Mayr. turns @ tog in feats &amp;c. Any how 4 gfd argument will. not explain the case of au back from eT.</p>
+<p>7% Movement of linguistic change backward and forward.</p>
+<p>ITexplained the presence of forms like aqeg and agag side by side, by the theory that laguages do not move on regular lines of uniform march, some forms will linger, some progress, go backwards and forwards, till a final settled state is reached. Dr. Tessitori considers this a novel theory reduiring proof, xiii First Oriental Conference.</p>
+<p>My answer :—(1) The change of sto@and back tog and again to @; 4 to and back to 4; axg-#it and @t are seen in such backward and forward movement in Mss. of different periods, so also sgg-st8, BE-B.</p>
+<p>(2) Dr. Tessitori’s own views support me.</p>
+<p>(Vide his “Notes”, Reprint, P. 5, 1]. 16-20).</p>
+<p>8 The significance of the symbol 3 Yin Mss. of a period about the 16th Century A. D.</p>
+<p>Dr. Tessitori has a double argument;</p>
+<p>(2) He regards these &amp;-3{f as steps from ag-ag towards the wide sound;</p>
+<p>(b) He contends that such %-ef are found in Gujarati</p>
+<p>Mss. of this period.</p>
+<p>My answer :—</p>
+<p>(a) The sy-3it in Mar. Mss. are but a feeble attempt to symbolize the wide sound;</p>
+<p>(2). I have made a patient scrutiny of many old Gujarati Mss. of the period, and found that nowhere do these Mss. usg~, t for the evolutes of 33-38 and that, where in very rare instances, these symbols (2, ¥) are found, they are there either because the scribe was a Maravadi or one under Maravadi influence.</p>
+<p>9 Confusion in Dr. Tessitori’s view of the pronunciation of these Y-ai.</p>
+<p>What was the actual pronunciation of these a-sil, tadbhava S-stt as Dr. Tessitori calls them? He really gives varying answers to this question: Thus</p>
+<p>(a) The 3-8 were pronounced as diphthongs.</p>
+<p>(Ind. Ant. September 1918, P. 227.)</p>
+<p>(b) Tadbhava %-stt were not pronounced exactly the same way as tatsama {-i but they were probably pronounced in a way similar to the &amp;-sit of Hindi.</p>
+<p>(Ibid. P. 228 and n. 10.)</p>
+<p>(c) The Hindi %-sii sounds are identical with the wide 4-sif of Mar. and Gujarati, except that they:</p>
+<p>represent a slightly earlier stage, the very same stage of the Mar. and Gujarati diphthongs as they</p>
+<p>Philology and Prakrits. xliii must have been pronounced previous to their transition into the wide vowels, 4-3if.</p>
+<p>(Ibid, pp. 231-232).</p>
+<p>My answer :—</p>
+<p>How did 3y-st all of a sudden jump into the wide sound, if they were pronounced as pure diphthongs? Evidently Dr. Tessitori has a lurking suspicion that the 3-37 in question were not sounded as pure diphthongs, but, fighting shy of the wide sound (#-sif), lingered somewhere before the fully developed wide sound. He again regards sr as representing this fully developed wide sound. This confusion as to the real nature of the Bait symbols lands Dr. Tessitori into apparent inconsistencies.</p>
+<p>My view is that the Mar. &amp;-si are poor symbols for the truly wide sound. I prefer, then, to represent this wide sound by the inverted mdfrad sign (as in 4-af), especially as S-at, as das dea, keep the components 4g and 4-3 slightly apart from each other, whereas &lt;-af as dali after, hold the component 4g, #7 interfused.</p>
+<p>10 The ear-test.Is it to be rejetted ?</p>
+<p>I have all along contended that the wide sound can only be produced by the aq-e1q and the narrow one by ag-sy, and for this I appealed to the test supplied by the ear. Dr. Tessitori regards this test as misleading. Ihold thatin matters of this kind oral tradition and demonstration are essential Dead formule and symbols are useless without such demonstration. Live sound must be presented to the ear.</p>
+<p>11 Samprastdrana,—what part it plays inthe present question.</p>
+<p>In cases like aqunar—eaadi-masd-mral and waawinamad qe, Dr. Tessitori objects to the g-g changes ( samprasarana) on the ground that samprasdrana is not possible (in O. W. R. ) where the q or q is intial. Furthermore, he holds that ifthe q and 4 are stressed, there is no samprasiranu but if unstressed they take samprastrana.</p>
+<p>My view is opposite. Ifq—y, or rather thew thereof, is accented there is samprasdrana, and if unaccented, samprasdrana is prevented by the accent being shifted to the pre-xliv First Oriental Conference. ceding af ( of ay-stq ) thus turning the # of y-q into a Rae et and consequently dropping it, leaving aq-“q as the cause of the wide sound.</p>
+<p>The genesis of samprasarana in words coming into the vernaculars is this, as I perceive. Samprasarana is due to a softening of effort in pronouncing the semi-vowels, it is a liquefaction of these sounds. This is possible when the rq are intervocalic; for the two adjacent vowels provide a vocalic atmosphere and influence. This, asa first step, reduces the strong y-4 to weak 4-4, and then finally to g-3. As Dr. Hoernle in his Introduction to the Prakrita~Laksana P. XXVITL. § 4 happily calls them, the strong 4-q are really semi-consonants and the weak 4-q are semi-vowels. Thus under the intervocalic condition the semi-consonant passes into a semi-vowel and then a vocalic stage.</p>
+<p>Thus the conditions for samprasGrana are :—</p>
+<p>(a) Intervocalic position of 7-4; and (2) stress on the a of q-a.</p>
+<p>eafa ( Skr. ) ga (G. )</p>
+<p>ex (Skr.) a (G.)</p>
+<p>fg (Skr) (HF. )</p>
+<p>qt ( Skr. ) ata ( G. ) may at first sight appear to violate this condition as regards intervocalic position of ya But in these cases a minute eTANT steps in first and yields wWufa, gy az, @ fF, Bak as intermediate steps, thus furnishing an intervocalic position for the 4 and q</p>
+<p>12 Accent and tis influence. Dr. Tessitori is puzzled at my use of accent. He asks if it is the old Sanskrit accent. It cannot be in the case of Prakrits and vernaculars. Hiven the old Sanskrit accent was partly pitch and partly stress, no one is as yet decided as to its true nature, and scholars like Beames and Sir R. G. Bhandarkar have used the term “ accent” in the sense of “stress” in dealing with the phonology of modern vernaculars. There was therefore no occasion to ask what I meant<sup id="fnref:p167-1"><a class="footnote-ref" href="#fn:p167-1">2</a></sup></p>
+<p>Philology and Prakrits xlv</p>
+<p>18 Foreign influence assisting the wide sound.</p>
+<p>T have put forward a merely tentative theory that the wide -sound, appearing during the Mogul period of Akbar's rule and intellectual upheavel when Persian and Arabic flourished in India, may have been matured under this indirect foreign influence, as aa-du, aaqet-airét answer inherently to the type presented by equ, Hae (Arabic-Persian). Dr. Tessitori laughs away this theory, and says that we may as well attribute the Gujarati and Marvadi wide sound to English influence, because English has this sound in words like ‘hat’ and “hot”.</p>
+<p>My answer:—</p>
+<p>I have simply stated that the sound was matured under the indirect influence of Arabic- Persian. The Arabic-Persian sound is not the wide #-e7 but sz-e7a, All that I suggest is that qm-#ael represent a type that matured into dy-#iet under conditions similar to the foreign words typified by am #aqe (which in Gujarati are ¢-4re). The joke about English influence involves a reversal of cause and effect, for the wide sound began four centugies ago while the English contact is only a century old.</p>
+<p>Apabhraméa Literature and its Importance to Philology,</p>
+<p>By P. D. GUNE.</p>
+<p>1 The importance of the Apabhramga language and literature is very great,as that is the stage immediately preceding the modern Aryan vernaculars of India.</p>
+<p>2, Apabhramsa Literature known to the world of scholars was, until recently, limited to (a) the Vikramorvasi, IVth act, (b) the Prakrta-pingalasiitra, (c) Hemacandra’s Grammar, IV 329 to 446, (d) the Kumarapialacarita, verses 14 to 82 only of Canto VIII, (e) stray quotations in afew Jain legends and Alankara works.</p>
+<p>3 There has been a considerable addition to our knowledge of Apabhranéa literature during recent years :— (a) Printed works :-—</p>
+<p>I The Bhavisayattakaha of Dhanaviala, edited by the late Mr, C. D. Dalal, in the Gaekwad’s Oriental xlvi</p>
+<p>Series, but not yet published. The whole is in</p>
+<p>Apabhramsa.</p>
+<p>The Kuméarapala-pratibodha of Somaprabha, edited by Muni Jinavijayaji in the same series, but not yet published, contains much Apabhraméa, especially in the 5th Prastiava,. III</p>
+<p>The Upadesatarafigini of Ratnamandiraganin, edited ity Mr. H. B. Shah, Benares, 1911, contains some stray verses and passages in Apabhraméa.</p>
+<p>The Supasandhacariyam of Laksmanaganin I and IT, edited by Pandit Haragovinda Das Seth,</p>
+<p>Benares 1918, contains besides stray verses, passages of considerable length at pp. 50, 190, 212,</p>
+<p>286, etc. (6) Manuscripts in different libraries :— I The Safijamamafijari of Mahesarasiri, in 35 dohaverses, complete, No. 1359 of 1886-92 of the Deccan</p>
+<p>College Mss. at the Bhandarkar Institute. TI The commentary on the above by a pupil of</p>
+<p>Hemahamsastri, This contains, besides stray quotations, a long’ story in Apabhraméga, corresponding to our Kahani. TI The Tisatthimahapurisagunalankara of Pupphadanta, No. 370 of 1879-80 of the Deccan College</p>
+<p>Mss. atthe Bhandarkar Institute, isan incomplete but voluminous work in Apabhraméga, folios</p>
+<p>304. It throws additional light on Apabhrmsga grammar, idiom and metre. IV There is alot of Apabhraméa Mss. atthe Patan</p>
+<p>Bhandar mentioned by the late Mr. Dalal in his paper read before the Gujarat Sahitya Parisad</p>
+<p>(pp. 11 to 19). Of about fifty Mss. that Mr. Dalal has mentioned, only some three or four are of some considerable size.</p>
+<p>(a) The Aradhana of Nayanandin, a Digambara</p>
+<p>Jain, folios 18.</p>
+<p>(2) The Paramatmaprakasa of Yogindradeva, also a Digambara, folios 19.</p>
+<p>(c) The Vairasamicariya of Varadatta, in two sandhis, with twelve and nine stanzas in each respectively.</p>
+<p>(d) The Patimasiricariya of Dhahala in four sandhis. Most of the others are of the nature of rasaka, and contain either praises or lives of Jaina saints.</p>
+<p>4 The importance of this literature :—</p>
+<p>I As parent of some of the modern vernaculars, especially of the Gujarati and the Rajasthani. Some points of close similarity like--u of the neuter nom. sing.,—@ of the nom. plural, the pronoun, the diminutive in da etc.</p>
+<p>tI As containing a lot of desi words, which throw a flood of light on the vocabulary of the modern</p>
+<p>Aryan vernaculars.</p>
+<p>IIT As showing the richness and flexibility of Apabhramsa Grammar such as is not gathered from a perusal of mere Hemacandra.</p>
+<p>The Dialects of Burmese. Sy L. F. TAYLOR.</p>
+<p>Three different families of languages are to be found in Burma, viz: the Tibeto-Burmane the Tai-Chinese and the Mon-Khmer. The present investigation is sonfined to a comparison of nine dialects belonging to the Burma group of the Tibeto-Burman languages. The dialects are (i) Burmese, which is the lingua franca of the Province, (ii) Arakanese, which resembles in pronunciation to the Burmese of a thousand years ago, (iii) Tavoyan, which is supposed to be an off-shoot from Arakanese,.(iv) Intha, which is supposed to be an offshoot from Tavoyan, (v) Danu, which is less archaic than Arakanese, (vi) Yaw, which is the dialect most resembling modern Burmese, (vii) and (viii) Two dialects of Hpon, which retain some very archaic features, though the language is on the verge of extinction, and (ix) Tanugyo, another dialect which retains archaic features, though it has undergone phonetic decay.</p>
+<p>Comparison shows that in syntax, grammar, idiom and vocabulary, these dialects are practically identical. It follows, then, that the essential part of our investigation will be a study of the phonetic changes that words undergo as they pass from one dialect te another.</p>
+<p>For this purpose tables have been constructed which show (i) the elementary sounds which are found in each dialect andin the group as a whole, also the various combinations which occur and (ii) the phonetic changes that occur, first in the initial, and secondly in the middle and final parts of words.</p>
+<p>Finally the suggestion is thrown out that Burmese, though now a monosyllabic language, was once disyllabic or polysyllabic, and in the structure it was perhaps similar to Indonesian. It is submitted that we now possess evidence which, though it is quite insufficient to amount to proof, is sufficient to make this hypothesis worthy of consideration.</p>
+<p>The Importance of Philology for modern languages. By J. M. UNWALA.</p>
+<p>“1 The descent of the Modern Indian languages of the Aryan Stock and their sister-languages in Asia and Europe from their common parent, the so-called Indo-Germanic or Indo-European language, shown by a geneological tree.</p>
+<p>2 The Home of the Indo-Germans lay inthe Carpathian mountain-ranges,</p>
+<p>3 The rise of different dialects from one common language and the development and fossilisation of these dialects in the course of generations into separate languages</p>
+<p>(1) due to natural barriers, like mountains and rivers between two regions or countries;</p>
+<p>(2) due to mannerisms of a person, used by him while speaking his mother-language;</p>
+<p>(3) due to analogy in word-formation, etc.</p>
+<p>4 The importance of philology :—</p>
+<p>(1) it proves that the so-called exceptions in the grammar of any language whatsoever are analogical formations or no exceptions at all;</p>
+<p>(2) it shows the common relation between languages of the same stock, howsoever different in external features they may be;<sup id="fnref:p171-1"><a class="footnote-ref" href="#fn:p171-1">3</a></sup></p>
+<p>Philology and Prakrits. xlix</p>
+<p>(4) it throws indirectly much important light on the question of the history of civilisation and culture of the people, whose language it deals with;</p>
+<p>(5) it helps us. also to discover the fossil remains of some dead languages preserved in a language, which we.are subjecting to a comparative study.</p>
+<p>5 Philology is studied more in Germany than anywhere else in Europe, except lately in France, since the time of Francis Bopp (1719-1867), the father of Philology.</p>
+<p>6 What has been said above on the importance of Philology in general is also applicable to the modern Indian languages.</p>
+<p>” The necessity of a comparative grammar of the modern Indian languages worked out on the principles of Philology. A preliminary work or works are, however, required viz. grammars of Gujarati, Marathi, Bengali, and other modern Indian languanges of the Aryan stock written on the basis of Philology, wherein chief stress is laid on the comparison of one of these languages with Sanskrit or Prakrit dialects. Intermediate works already dongby German savants, Jacobi Pischel and Kuhn, wiz. Comparative Grammar of the Parkrit dialects and Pali.</p>
+<p>8 Such a comparative grammar is also necessary for the languages of the Dravidian stock. Buthere we have to reconstruct, by comparing these languages with one another, the once spoken ancient Dravidian language, which has died out without leaving behind it any written record whatsoever. V.—Olassical Literature.</p>
+<p><em>Scan pages 162–172 of the <a href="https://www.indianculture.gov.in/rare-books/title=Proceedings_&amp;_Transactions_of_the_First_Orienta.../nid=3081751">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p163-1">
+<p>Dr. Tessitori’s varying views as regards this q.</p>
+<p>(a) Dr. Tessitori has actually regarded this as a real change, and cited qqv etc. as instances thereof from O. W. B works. (His “Notes”, [Skt.] 4-(5)).&#160;<a class="footnote-backref" href="#fnref:p163-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-1">
+<p>by the term accent, or to contend that my accent did not fall on the same syllable on’which the Sanskrit accent falls,&#160;<a class="footnote-backref" href="#fnref:p167-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-1">
+<p>(3) it simplifies grammar by bringing the so-called ex-</p>
+<p>ceptions under hard and fast rules;&#160;<a class="footnote-backref" href="#fnref:p171-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="it-pali-and-buddhism.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. IT].—Pali and Buddhism.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. IT].—Pali and Buddhism.
+</div>
+</div>
+</a>
+<a href="v-olassical-literature.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. V.—Olassical Literature.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. V.—Olassical Literature.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
