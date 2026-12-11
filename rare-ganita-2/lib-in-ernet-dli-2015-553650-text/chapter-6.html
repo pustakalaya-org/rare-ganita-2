@@ -1,0 +1,769 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ganita-2/rare-ganita-2/lib-in-ernet-dli-2015-553650-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=44a27b0170"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. अथ दोषटूष्यव्याधिनिर्णयः । - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. अथ दोषटूष्यव्याधिनिर्णयः ।
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Siddhanta Nidanam (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="santiniketan-viswa-bharati-library.html" class="md-nav__link">
+<span class="md-ellipsis">
+तमसो मा ज्योतिर्गमय / SANTINIKETAN / VISWA BHARATI / LIBRARY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="siddhanta-nidanam.html" class="md-nav__link">
+<span class="md-ellipsis">
+SIDDHANTA NIDANAM.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+सिद्धान्तनिदानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ग्रन्धकर्त्तुनिवेदनम् ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रयमखराडस सूचो।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+सिद्धान्त-निदानम्।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रस्तावना ।
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. अथ दोषटूष्यव्याधिनिर्णयः ।
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. अथ दोषटूष्यव्याधिनिर्णयः ।
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 अथ दोषटूष्यव्याधिनिर्णयः ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अथ द्वितीयोऽध्यायः ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. अथ तृतीयोऽध्यायः ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. अथ चतुर्थोऽध्यायः ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ज्वरनिदानम्।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. अभिन्यासज्वरः ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. आगन्तकज्बराः ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ग्रंत्यिकच्चरां: ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. अथ श्लेष्मकज्वरः ।*
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. अथ सान्धकज्वरः ।*
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. खसनमज्बर:।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. खर्मनंतज्वर: ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. खसनकज्वर: ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. अथ आक्षेपकज्वरः ।*
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. आत्तेपकज्वर:।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. अथ मसूर्रिकाज्वराः ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. वंडनासरिका।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. ज्रहमासरिका ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. अथ लघुमसूरका ।*
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. अथ रोमान्तिका ।*
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. कर्णमूलिकज्वरः ।*
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. अथ विषमज्वराः ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. अथ विषमज्वरजातयः ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. अन्येसुष्क-तृतीयक-चतुर्थकाः ।†
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. विवसज्बरा: ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. अथ प्रलेपकः ज्वरः ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. अथ औपदुविकज्वरः ।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-33.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. अथ देशान्तरीयञ्वराः ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 अथ दोषटूष्यव्याधिनिर्णयः ।
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1">Chapter 1: अथ दोषटूष्यव्याधिनिर्णयः ।<a class="headerlink" href="#chapter-1" title="Permanent link">&para;</a></h1>
+<h2 id="11">1.1 अथ दोषटूष्यव्याधिनिर्णयः ।<a class="headerlink" href="#11" title="Permanent link">&para;</a></h2>
+<p>अथ दोषटूष्यव्याधिनिर्णयः ।</p>
+<p>“वायुः पित्तं कफञ्चेति शारीरो दोषसंग्रहः ।</p>
+<p>मानसः पुनकदिष्टो रजञ्च तम एव च ॥ ४ ॥” सिब' समादत्य बहुमानेन ग्टहीत्वा। वत्त,विशेषनिःस्पृहगुणग्टह्यतया खग्रत्ये निवेम्स्रेति भावः । नन्वाप्ताः किल परमर्षेयः यडेयवचनाः, तटुक्त'- "येषां .तिकालममलं ज्ञानमव्याहतं सदा । आप्ताः शिष्टा विवुदास्ते तेषां ज्ञानमसं शयम्” इति ; अनाप्तास्त्वन्धे न अडे यवचनाः - इति चेत्, दृष्यतां चरकानुशासनम् - “त्राप्तागमस्तावद्वेदो यथान्योऽपि कथिद्वेदार्थादविपरीतः परीच्कैः प्रगीतः शिष्टानुमतो लोकानुग्रहप्रवृत्त: शास्तवाद: म चाप्तागम:।" इति (च॰ सू॰</p>
+<p>तथाच-यथालाभरुषिप्रणीतैरवितथार्थैरतृषिप्रणीतैश्व ११ ३४०)।</p>
+<p>वचनै: सत्यनिर्द्वारणपरोऽयं :सिदान्तग्रन्थः प्रेचावतुप्रियो भवितुमईति, प्रत्यचादिप्रमाण- सुपरोचितसत्यादरणस्य नियतत्रेयस्तरत्वात ॥ ३ ॥ त्रय शास्तारको प्रतिपाद्यव्याधिविज्ञानसूलभूतं दोषट्रष्णादिविवेकमुपक्रमतं चर- कीयस्नोकेन ( च॰ स्॰ १ग्र॰)--वायुरिति टूषयन्ति गरीरं मनस्रेति दोषा: । तेषां संग्रह: ससुचय:, वच्चमाणमेदप्रपञ्चमंचेपो वा, उद्दिष्ट: कथित: परमर्षिभि: पूर्वै: । स च शारीर: शरीरसम्बन्धी दोषमंग्रहो -- वायु: पित्तं कफञ्चेति वितयात्मक: । मानसः पुनरसी रजय तमयैवेति डितयालकः । एवकारेण सत्तं व्यवच्छिनत्ति, सर्ख द्यविकारि गुग् एव न दोषसंज्ञामईतीति। अयमभिसन्धिः । द्विविधाः खल्वधिष्ठानभेदतो रोगाः वच्चमाणस्वरूपाः - गारीरा मानसास, तत्र गारीराणां रोगाणामाभ्यन्तरहेतुभूता</p>
+<p>विक्तता वातादयस्ते हि तथाभूता</p>
+<p>विक्तर्वन्ति द्रथाणि रसरक्तादीनि, मानसानान्तु रोगाणामाभ्यन्तरहेतुभूते प्रवृद्धे रजस्तमसी; ताभ्यां हि तथाभूताभ्यां कामकोधमोहोत्मादादिपरीतं भवति मन इति।</p>
+<p>अवेदमवधेयम् । वातादीनां विकतानामेव दोषसंज्ञा मुख्या, अविक्वता- नान्तु तेषां धातुसंज्ञा, क्षचिद् गौणी वा दोषसंज्ञा खरूपयोग्यलात् ।</p>
+<p>रजस्तमसी तु प्रष्टहे दोषसंज्ञे, खभावस्थे पुनस्ते अपि प्रवृत्तिनियमार्थं गुणसंज्ञे प्राहः । तथाच प्रदीपवच्चार्थतो हत्ति: ॥ प्रीत्यप्रीतिविषादात्मकाः प्रकाश-प्रहत्ति-नियमार्था: । अन्धोन्धाभिभवात्रय-जनन-मिधुनवत्तयत्र गुणाः ॥” इति (साङ्कारक्रायाम् )। सन्ति चात्र विश्वेषप्रतिपादकानि भगवद्वचनानि -- "सत्वं रजस्तम इति गुणाः</p>
+<p>“नित्याः प्रागस्ततां देई वातपित्तकामास्तयः ।</p>
+<p>विक्तताः प्रकृतिस्या वा तान् बभ्तसेत पण्डितः ॥ ५ ॥” प्रकृतिसम्भवाः । निबधन्ति महावाहो देहे देहिनमव्ययम् ॥ तत्र सलं निर्धनः लात् प्रकाशकमनामयम् । सुखसङ्गेन बभ्राति ज्ञानमङ्गेन चान्ध ॥ रजो रागा- त्मकं विडि त्रणासङ्गसमुद्भवम्। तनिवभ्राति कौन्तेय कम्मसङ्गेन देहिनम्॥ तमस्वज्ञानजं विडि मोइनं सर्व्वदेहिनाम् । प्रमादालस्यनिद्राभिस्तत्रिवध्नाति भारत ॥ सत्त्वं सुखे सञ्जयति रजः कर्म्मणि भारत । ज्ञानमावत्य तु तमः प्रमादे सञ्जयत्यत ॥ रजस्तमद्याभिभूय सत्त्वं भवति भारत । रजःमत्त्वं तमद्वेव तमः मत्त्वं रजस्तथा ॥ सर्व्वदारेषु देहेऽस्मिन् प्रकाग उपजायते । ज्ञानं यदा तदा विद्याद् विष्ठडं सलमित्युत ॥ लोभः प्रवृत्तिरारमः कर्म्मणामणमः स्पृहा । रजस्य तानि नायन्ते विष्ठडे भरतर्षभ ॥ अप्रकागोऽप्रवृत्तिय प्रमादो मोइ एव च । तमस्ये तानि जायन्ते विव्वन्ने कुरुनन्दन ॥” (गीता १४ग्र २४०)। विस्तरस्वेषामानर्ग द्रष्टव्यः प्रष्टव्यस गुरुचरणेभ्यः ॥ ४ ॥</p>
+<p>अय शारीरमानसरोगेषु शारीगणामेव रोगाणां प्रधानत्वात् तन्मुलहेतुभूत दोषविवरणं सम्यक् प्रतिपादयितं प्रपञ्चयति पुनचरकीयस्नोकन-नित्या द्वति । एतेषु पूर्व्वोक्तेषु गारीरमानसदोधेषु मध्ये प्राणभृतां प्राणिनामाकीटमनुष्याणां देहे तयो वातण्त्तिकफा नित्या नियतावस्थायिनो यावच्छरीरावस्थानाः, विक्तताः प्रकृतिस्था वेति दिधा वर्त्तमानाच रोगारोग्यकरा इति ग्रेष: । तत्र विक्रताः चयं वा वर्डिं वा प्राप्ता रोगकराः, प्रकृतिस्थाः खभावस्थाः ग्ररीरधारण्ह्रतवः पुनरारोग्य- कराः--- इत्यभिप्रायः । अतस हेतोः पण्डितः प्राज्ञस्तान् बुभुत्सेत बोडुमिच्छेत्. दुर्बीधानपि तान् खरूपतो वेत्तं प्रयतेत ।</p>
+<p>तत वातपित्तकफा इति तयाणां नामतः प्रथङ्निई ग्रेऽपि पुनस्तय इति क्षधनं नियमार्थम् । तथाच वातादयस्तय एव दोषा नित्या:, रजस्तमसी तु न नित्ये, पातज्जलोत्तं रुपायैस्तयोः सर्व्वथा तिरोभावसभवादित्यभिसन्धिः । अयते च “रजस्तमोभ्यां निम्मुंताः”--इत्यादि । एवच्च वातादिदोषत्रयाहते शरीरमेव शीर्यते, रजस्तमोभ्यां निर्मुत्तां तु मनः मत्त्वमात्रे उवतिष्ठमानं महीयते इत्यर्थांऽवसेय: ॥ ५ ॥</p>
+<p>- अध प्रकृतिस्थवातादिकमाणि ।</p>
+<p>अर्थादी दिविधा एते प्रसाद-मलभेदतः ।</p>
+<p>माग्भूताः प्रसादाः स्यः किट्टभूता मलाः स्मृताः ॥६॥</p>
+<p>“उत्साहोच्छामनिः प्रवासचेष्टा धातुगतिः समा।</p>
+<p>ममो मोचो गतिमतां वायोः कर्माऽविकारजम् ॥०॥”</p>
+<p>एतेषाच वातादीनां खरूपं दिङ्मातं ग बोधयितुमाइ - अधेति । अर्थते वातादयस्तयः आदा वज्ञव्योपन्नमे डिविधाः खरूपभेदाबोडव्याः । खरूप- भेदय प्रसाद-मलभेदतः । तत्र सारभूताः ग्रच्छभागभूतास्ते प्रसादभूतास्ते स्तथा- विधेरेव विचेपादानविसगेकमाभाः गरीरधारणात्। किट्टभूताः,-- किट्ट' नाम लौहा दीनां भातानां यस्त्याच्योभागः, तादृणत्याज्यभागरूपाः मलाः स्मृताः मलिनीकरणाः होतोः । अयमभिसन्धिः – एतं खलु वाताद्यः ग्रीरं देधाऽवतिष्ठन्ते, तत्न तेषां ये सूच्माः सारभूताः शरीरधारणचालनात्रविपाचनपोषणादिकारिणो भागास्ते प्रसादाः, शरीरावाधकरास्याज्यभागास्त ऋ भमिङ्वाग्गकाद्याः मलभूताः इति । एवञ्च प्रसाद भूतेष्वेव तेषु वातादिसंज्ञा मुख्याः मलभूतेषु तु गौणीत्याचार्य्याणामभिप्रायः। तयाच चरकः — “ग्ररीरधातवः पुनद्विविधाः संग्रहेण मलभूताः प्रसादभूताय । तत्र मलभूतास्ते ये गरीगस्य बाधकराः स्युस्तद्यया --गरीरच्छिद्रे षृपदेहाः प्रयग- जन्मानो बहिर्मुखाः परिपकाश्च धातवः, प्रकुपिताश्च वातपत्तस्नेषाणः, ये चान्येऽपि कीचित ग्ररीरे तिष्ठन्तो भावाः ग्ररीरस्योपघातायोपपदान्ते सर्व्वां स्तान मलान सञ्चच्छाई, इतरांग्तु प्रमादान्' इति (च॰ गा॰ ६ अ॰)। तथाच वायु: साधारणो मरुदेव, पित्तं नाम सुखादिनिर्गतं पीतद्रव्यमेव, श्लेषा नासादिनिर्गतो मलविशेष एवति न समितव्यम् । वाताटिखरूपविशेषांय विस्तरतः प्रसङ्घ- ग्रेषे विचारयिष्यामः ॥ ६ ॥</p>
+<p>मम्प्रति वातादीनामविक्कतानां खरूपं कार्थ्यमुखेन परिचाययति चरकीयरेव (च॰ सू॰ १८ अ॰)तिभिः स्नोकैः--उत्साईत्यादिभिः । उत्साहः कर्मारभ- प्रदो रजोगुणप्रभवो मानसव्यापार: । उच्छाम: म्वामपर्धन बाह्यवायीराकर्षणम् । निःश्वासः आक्षष्टश्वासवायोर्निरसनम्। चेष्टा तावदिह अविक्वतचेष्टा भाषण- गमनादि । समा धातुगतिर्धातूनां रसादीनामविषमा गतिर्निखिलग्ररीरसम्प्रीणनाय यथायथस्थानगमनम् । एतेन हृदयाडमनीषु, धमनीभ्यो जालकमागैं: सिरासु,<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">1</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">2</a></sup></p>
+<p>“दर्शनं पत्तिरूषा च चत् टप्गा देहमाईवम् ।</p>
+<p>प्रभा प्रसादो मेधा च पित्तकमाऽविकारजम् ॥ ८ ॥’’ स्तूचते। गतिमतां 'पुरीषादीनां वहिनिः सरतां' ममः खभावानुकूलो मोत्ती विसर्ग-इत्येटखिलं रजोगुणात्मकस्य प्रवृत्तिधर्म्मिणो वायोगविकारजं प्राक्ततं कर्मोति । एष तावत् संचेपः । विस्तरम् चरकं वातकलाकलीये प्रति- पादितः, यथा- "वायस्तन्त्वयन्त्वधरः, प्राणोदानममानव्यानापानात्मा, प्रवर्त्ततन- श्वेष्टानामुचावचानां, नियन्ता प्रणेता च मनसः, मर्व्वन्द्रियाण्गुमुद्योतकः, सर्वे- ्न्द्रियार्थानामभिवीढ़ा, सर्व्वशरीरधातुव्यूह्लकरः, सन्धानकरः शरीरस्य, प्रवर्त्तको वाचः, अतः प्रक्षतिः सार्गगब्दयोः, योतसार्गनयोर्मूलं, हर्षोत्साहयोयौनिः, समी रणोऽग्नेः, दोषमंशोषणः, चेप्ता बह्निमलानां, स्थूलागुस्रोतमां भेत्ता, कत्ती गर्भा- क्ततीनाम, आयुषोऽनुवृत्तिप्रत्ययभूतो भवत्यकुपितः” इति । (च॰ सू॰ १२ अ॰) । एवंविधञ्च वायरचिन्त्याऽनीन्द्रियगत्तिस्वरूप एवेत्यग्रे विग्रदं वच्चामः ।</p>
+<p>अय प्रकुतिभूतस्य पित्तस्य कार्थ्वजातं संचिप्याह - दर्शनमिति । दर्शनं रूंपोद्वासनम् । दृष्टिनाडीवितानभूतें नैतान्तरीयचरमपटले त्रालोचकपित्तस्य तैजःप्रकागनस्त्रमावस्याऽवस्थानात्तस्य कर्मम दर्गनं रूववद्वसुप्रतिभासनसूर्च्यत, तद्वेधविग्रेषसु प्रकाशितरूपस्य दृष्टिनाडीमार्गण वायना मस्तिष्कप्रापणे सति समुद्भवति । तथाचोत्तां चरके--- "मर्वेन्ट्रियार्थानामभिवोढ़ेति ।" पत्ति: पाको भुक्तजरणात्मकः, म च ग्रामागये तीत्रान्तरमुखावात् पकाग्रये पित्ता- गयाद्यागतपाचकपित्तादिमंयोगाच मम्पदार्त। रसस्य च यक्ततुष्क्रीक्लोविंचग्तो रज्जकपित्तेन य: पाको रागद:, माऽपि पत्ति: । इयर्ज्जतदाग्नेयं कर्मा पाचक-रज्जक- पित्तजम् । जभा गरीरस्य स्वाभाविकः सन्तापः । चुत् चुधा--बुभुचा । तृश्णा प्रिपासा - जलाकाङ्घा। तानीमानि जर्माणि पित्तकतानि, अग्निरूपेण पित्तेन दन्दद्यमानेषु गरीग्धातुषु तेषामुद्रवात् । देहमाई वं देहस्य स्टुता खेदादिकता, खेरो हि पित्तभव उच्चते, तत्क़तञ्च माई वं खचि प्रसिद्धम् । अथवा खगधः स्थर्स मेदसः पित्ततेजसा नियतं विलाय्यमानस्य मम्पर्कात्त्वचि माईवं खाभा विकम्। प्रभा कान्ति:, भाजकपित्तस्य त्वचि स्थितस्य भाजनधर्मतवात। प्रसादः प्रकाशो, मेधा स्मृतिः, ते च दे सच्चगुणोइ ्तं मनोनिष्ठे, सच्चगुणभूधिष्ठत्वात् पित्तस्य तेजोधस्मिणः । तदेतदखिलमविकारजं खाभाविकं पित्तकर्म्म संचेपात् स्चितं परमर्षिणा पुनरप्यग्रे सप्रपञ्चं वच्चामः । एवंविधञ्च पित्तं धातुभूतं मूर्त्तामूर्त्तखरूपं स्वादित्यधुनाऽष्यवर्धयम् । • १, २, एतद्विस्तरश्व स्त्रसादीय 'प्रत्यचगारीर' ८एव्य: ।</p>
+<p>“सेहो बन्धः स्थिरत्वच्च गौरवं हघता बलम्।</p>
+<p>चमा धतिरलोभञ्च कफकर्माऽविकारजम ॥ ८ ॥”</p>
+<p>एवं विभिन्नकर्माणः प्रत्येकं पञ्चधा स्थिताः ।</p>
+<p>प्रसादभूता वाताद्यास्तैः श्ररीगं प्रधार्थ्यते ॥ १० ॥</p>
+<p>अय प्रकृतिभूतस्य काफ्य कार्थ्यजातमाइ सेह दृति । से हः सिग्धता स्वंधातुष्वाप्यभागयोजनात्। मोमगुणात्मको हि क्षेषा मर्वधातृनामार्द्रतां विदधद्रचति गोषणतः, अन्यथा सर्वमपि पित्ततेजसा श्रष्येत । बन्धो बन्धनं यथा सर्व्वास्थिसन्धीनाम् । सन्धयो हि स्नायुनिबढा अपि नियतघर्षणेण चौयेरन् प्रचवेरंश स्थानाट यदि स्नेषाधराख्यकलान्तर्गतः स्नेषा घर्षणवारणेन तेषां बन्धनं नाभिरत्तेत्। तथाच बन्ध इत्यस्य बन्धाभिरत्तणमित्यर्थः । स्थिरत्वमङ्गानां दार्व्धम । गौरवं प्राक्तं गरीगगोरवमशून्यतारूपम् । इवता श्रुक्रलत्वम् । वत्तं व्यायामादि- सहिण्णुता। तदेतत्वयमुपचयधर्मात्वात् स्नेषाक्षतम्। उपचयप्रदो हि स्नेषा सौम्यः, प्रभावात्। जमा प्रतीकारण्ज्ञावपि अपकारमहत्वम्। धृतिर्धं र्थ्यम्। अलोभो लोभाभावः । तदेतचितयं किञ्चित्तमोगुणप्रभवं, तमोगुणप्रधानश्च श्लेषा प्रकृतिस्थः । तमोगुणस्य व सत्त्वादिनियामकस्य अनतिप्रवृडस्य चमादिप्रभव- लात्। चमादितयं हि गौर्थ-चाञ्चल्य-लोभानां नियमनेन समावन्ति। नियमनञ्च तमोगुणस्यैव धर्मः: । प्रवृडसु स्नेषा प्रमाटालस्यमोहादिकर इति न कश्चिद- विगेध: । ग्रत एवोक्त'--“तमो’गुणाधिक: स्नेषा”- इत्यादि ( एतत् प्रासङ्गिक- विचारस्वग्रे द्रष्टव्य: )। स चायं माम्यः स्नेषा धातुभूतो सूर्त्तासूर्त्तस्वरूपः स्यादित्यधुनाप्युत्रेयम् ॥ ८ ॥</p>
+<p>तचै तद्खिलं कम्म नानाप्रकारकं प्रमाट्भूतवातादिकतं, तत्तलम्मसूलञ्च शरीरधारणं प्राणिनामित्युपमंहरति शिष्यबुद्धिवैगयाय - एवमिति । ते पूर्वींका वाताद्या वातपित्तकफाः</p>
+<p>एवसुक्तप्रकारेण विभिन्नकमाणिः पृष्ठक्कमानिष्पा- दनाः प्रत्येकं पञ्चधा स्थिताः सन्तः, स्थानकार्थ्यमेदेन एकैकस्य पञ्च पर्ञ्च मेद- स्त्रीकारात्। यथा सुत्रुते—“प्रागोदानौ समानस व्यानसापान एव च। स्थानस्था मारुताः पञ्च यापयन्ति शरीरिणम् ॥ वायुर्य्यौ वक्तसञ्चारी स प्राणो नाम देइधक् । सीऽत्रं प्रवेशयत्यन्त: प्राणांशाप्यवलम्बते । प्रायश: कुरुते दुष्टो हिकाम्बासादि- कान् गदान् ॥ उदानो नाम यस्तूर्ङ्भमुपैति पवनोत्तमः । तैन भाषितगीतादि- विशेषोऽभिष्रवर्त्त । ऊर्ड्वजत्गतान् रोगान् करोति च विशेषत: ॥ आम-<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">3</a></sup></p>
+<p>ते च प्रसादा दिविधाः सूच्यास्यूलविभेदतः ।</p>
+<p>तव वायुः सदा सूच्म इतरी तु दयातमकौ ॥ ११ ॥ पकाश्ययंचर: समानो वज्लिसङ्गत: । सोऽत्रं पचति तज्जांस विश्रेषान् विविनत्ति</p>
+<p>गुल्माग्निसङ्गातीसारप्रभतीन् क़रुते गदान् ॥ कतस्रदेहचरो</p>
+<p>व्यानो रससंवहनाद्यतः । स्वेदास्टक्सावणी वापि पञ्चधा चेष्टयत्यपि ।</p>
+<p>দা বস্থ कुरुते रोगान् प्रायगः सर्वदेहगान् ॥ पकाधानालयोऽपानः काले कर्षतं चाप्य- यम्। समीरणः शकन्मूतश्रकगर्भात्तं वान्यधः। कृ दय कुरुते रोगान् घोरान् वस्तिगुदात्रयान् ॥” इति (सु॰ निदान॰ १त्र॰)। पञ्चधा पित्तस्वरूपं च तत्रैव यथा – “पक्तामाग्रयमध्यस्थं पित्तं चतुर्विधमन्नपानं पचति, विवेचयति च रस-दोष मूत्र-पुरीषाणि, तत्रस्थमेव चात्मशक्त्या ग्रेषाणां पित्तस्थानानां ग्ररीरस्थ चाग्निकमंशाऽनुग्रहं करोति, लस्मिन् पाचकोऽग्निरिति संज्ञा । यत्त् यक्तुम्लीझी: पित्तं तस्मिन् रज्जकोऽग्निरिति संज्ञा,- स रसस्य रागकटुक्त: । यत् पित्तं द्वदय- संस्थितं तम्मिन् साधकोऽग्निरिति संज्ञा, सोऽभिप्रार्थितमनोरयसाधनकदुत्त: । यद् दृष्ट्यां पित्तं तस्मित्रालोचकोऽग्निरिति संज्ञा, - स खरूपग्रहणेऽधिकत: । यत्त् लचि पित्तं, तस्मिन् स्ताजकोऽग्निरिति संज्ञा,--सोऽभ्यङ्गपरिषेकावगाहालेपनादीनां कियाद्रव्यागां पत्ता, कायानाञ्च प्रकाशक:।” इति ( सु॰ सूत॰ २१ अर॰ )। अध स्नेषणो मेदा अपि कर्ममेदेन पत्रैव । तद्यया सुश्रुते - "माधुर्थ्यात् पिच्छिललाच प्रकोदित्वात्तयैव च। आमाणये समावति स्नोषा मधुरणीतनः” (सु॰ सूत॰ २१ अ०)। तत्र 'क़ोटक' इति संज्ञा। "उरःस्यस्तिकसन्धारणमात्मवीय्यें- णात्ररसमहितेन हृदयावलम्बनं करोति। तस्मिन् ‘अवलम्बक’ इति संज्ञा। ग्वासपथार्ट्रीनां किञ्चित स्नेषाणाऽलेपनं स्वाभाविकमर्स्य व स्नेषाणः कम्म। “जिह्वामूलकण्ठस्थो जिह्वेन्द्रियस्य सम्ययमज्ञाने वर्त्तते।” तस्मिन् ‘रसक’ इति 'बोधक' इति वा संज्ञा। "शिर:स्थ: स्नेइसन्तपेणाधिक्ततत्वादिन्द्रियाणामात्म- वीर्य्य ‘णानुग्रहं करोति।’’ तस्मिन् ‘तर्पक’ इति मंज्ञा। “सन्धिस्थस्तु अज्ञेषा सर्व्वेमन्धिसंग्लेषात् सर्वसब्यनुग्रहं करोति।” तक्तिन् ‘ञ्लेषक’ इति संज्ञा। सोऽयं पद्वविधखरूप: स्नेषा निखिलमपि शरीरमुदककर्मणाऽनुग्टह्लाति।</p>
+<p>त्रतत्र विभुरूपेण सर्व्वग्ररीरचरा एते अनुग्राहका: । प्रसादनधर्मालात् प्रसादभूता: प्रसंत्राच्छधातुरूपा विज्ञेयाः । तैय तथाभूतेः ग्रीरं प्रधार्थ्वते, प्रवर्षेण रच्यते । मलभूतैर्वातादिभिरीदृशानुग्रहनमांणामश्रकातात् ॥ १० ॥</p>
+<p>नन्वेते शतादयो मूर्त्ता अमूर्त्ता वा, तत्र वायुस्तावदास्ताममूर्त्तः, पित्तन्नेभाणी तु मूर्त्तांचित्र स्थातामित्याग्रङ्गां निरस्थति मंग्रय-च्छेदिनां वचनेन-ते चे ति । ते च पूर्व्वीक्तकर्माणः प्रमादाः प्रसादरूपा वाताद्या दिविधा देधा वर्त्तन्ते खरूपेगा। सूच्नास्यूलविभेदतः,- सूच्नारूपेग खुलरूपेग च विशिष्टभेददर्भ- नात्। सूच्मालं च नामेइ ग्रतीन्द्रियलम्, खुललन्तु इन्द्रियगोचरलं दृश्यलं वा। नन्वेवं वायुरपि सूच्या: स्युलचेति द्विविध: स्यादिति विग्रेषमाइ - तते ति । तत तेषां मध्ये वायुः सदा सर्वाखवस्थासु सूच्मः अप्रत्यची विद्युच्छत्तिवद् अचि- न्यातीन्द्रियग्रक्तिस्वरूपः क्रियामात्रानुमेययः। इतरी पित्तन्नेषाणी तु दयात्मनौ सूच्रारूपतः स्थुलरूपतय वत्ते गरीरे। तत्र वायीः सूच्रालं चरके वातकला- कलीयाध्याये येथा प्रतिपादितं तथा प्रागदर्भयाम । सुत्रुतेऽप्युक्तम्-“खयमा्रेष भगवान् वायुरित्यभिग्रब्दितः । खातन्त्वान्नित्यभावाच मर्वगत्वात्तयैव च । सर्वेषा- मेव सर्वात्मा सर्वलोकनमस्कृतः । स्थित्यत्पत्तिविनाग्रेषु भूतानामेष कारणम् । श्रव्यको व्यतनमा च रूच: गोतो लघ: खर:। तिय्यमो दिगुं गर्यव रजोबहुल एव च। अचिन्यवीय्यौ दोषाणां निता रोगममूहराट्” इत्यादि ( सु॰ निदान॰ १ग्र॰)। पित्तस्यापि मर्वत्नेवातीन्द्रियत्वमन्यत्र पाचकपित्तात्। पाचकपित्त श्वामांगये अस्तरूपमंग्रतय पच्चमानाग्यात् प्रभृति कट्रसमुपलभ्यते। दृश्यञ्च तत् खाभाविकं सद्यो विपाटितोदरस्य गगैरे, विक्ततञ्च मुखादिनिर्गतं प्रच्छर्दतः पुरुषस्य । तदेतत् स्थलरूपं पित्तस्य । सूच्मा तु रमरक्तादिधातुविपरिणामिनी क्रिया सन्तापशोषणाऽदानादिक्रिया च सूच्मस्यैव पित्तस्य । तदपि पाचकपित्तस्यैव सूच्म- रूपेण चरतञ्चरकमते धालग्निमंत्रस्य कर्माति ग्राचार्य्याः । तथाहि सुत्रुते-“तत- स्वमेव चात्मशक्त्या भेषाणां पित्तस्थानानां गरीरस्य चाग्निकर्म्मणाऽतुग्रहं करोति” इति (सु॰ सूत॰ ११ अ॰)। “जाठरो भगवानग्निरोखरोऽत्रस्य पाचक: । सौच्मग्रा- द्रसानाददानो विवेत्तं नैव ग्रुकाते"---इति च । अथ स्नेषा पुनः स्थूलप्राय उद्क- गुणभूयिष्ठः । किन्तु तर्पकाख्यः स्नेषा सूत्त्मप्रायः । यथामाग्रये क्लेदकाख्यः स्नेषा स्य लस्तस्यापि सूच्मो भागः सर्वग्ररीरचरः सर्वधातुष्वाष्यभागयोजकः--द्रत्याहुः । यया सुश्रुते- "स ततस्य एव खगक्त्या ग्रेषाणां स्नेषस्थानानां ग्रीरस्य चोदकंकमी- णानुग्रहं करोतीति।” अपरे लाहु:- अवलम्बक-रसक-स्नेषकाख्याः स्नेषभेदाः स्यू ला एव सर्वजनदृश्याः, तत्नावलम्बकः म्वासपधादेरभ्यन्तरतः स्वाभाविका- उद्देताप्रदः । रसको जिह्वादेराद्रीतासम्पादकः खाभाविकलालारूपः खादग्रहणः<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">4</a></sup><sup id="fnref:p27-2"><a class="footnote-ref" href="#fn:p27-2">5</a></sup></p>
+<p>मलभूती तु नियतं स्यूली पित्तकफी स्मतीं।</p>
+<p>ते प्राकृताः प्रसादाः स्यवैकृता मलसंज्ञकाः ॥ १२ ॥ नासाचंचुरादीनामाद्र ताप्रदः स्यूलभूयिष्ठ एवेत्येके। अन्ये तु -- सोऽयम् “द्रन्द्रियाणामासवीर्य्यणानुग्रहं करोती”ति कत्वा गिरमि सीम्यगुणाधानकर: सूच्म एवेत्यामनन्ति । वसुतसु तस्यापि दं रूप्यमेव तत्त्वम् । किञ्च स्थिरत- गौरव-वृषता-बल-चमादिकस्प्रीणि पूर्वांत्तानि</p>
+<p>प्राक्ततस्य सूच्झास्यैव सर्व- गरीरचरस्य क्षेषग्यः कार्य्याणि स्युरित्यपि कदाचित् सूच्मखुरूपता क्षेषगो दुर्वारेव। न हि तत्तत्स्थानमात्रव्यापकैग्वलम्बकादिस्थुलस्ने प्रभेदैः सुकराणि तानि कार्य्याणि कयाऽपि कन्पनया। एवच प्रसादभूतानां वातादीनां निखिल- शरीरधारणाय खूणात्रयभूतानामखिलं कर्मजातमुपसंहरबुपदिशत्याचार्थः--- “विसर्गादानविज्ञेषें: मोमसूर्य्यानिला यथा। धारयन्ति जगदु देहं कफपित्ता निलास्तया’’ इति─( सु॰ स्त० २१ अ० ) । यत्तु सुयुते कचित् शोणितस्यापि दोषत्वमुक्तं “तेरेव गोणितचतुर्थं”रिति ( सु॰ सूत्र॰ २१अ॰ ), तदौपचारिकं वणानां विग्रेषेण शोणितसन्धानीयत्वात्। वन्तुतन्तु स्वतन्वदूषणात्मकत्वाभावात् प्रक्तत्यारस्वकत्वाभावाच द्रष्टतैव ग्रोगितस्य न दोषता । त्रथ पित्तक्षे प्रणोर्मलभूतयोः खरूपं विशिनष्टि मलभूताविति । मलभूतौ किट्टरूपी पित्तकफी तु नियतं सदैव स्थृली स्मृती, न तु पूर्ववद् इयात्मकी। तयाच अम्बपित्तादिविकारेषु मुखादिनिगतमस्तरमं कट्रमं व। पित्तम्, प्रति- श्यायादी नासादिस्ततः ऋषा चेति दयमपि किटरूपमेवावगन्तव्यम् । ईटग्रयोख किटरूपलं प्रतिपादयत्याचार्थः--- "किटमवस्य विग्मूतं रसस्य च कफोऽस्रजः। पित्तं मांसस्य च मलो मल: खेदलु मेदस: 'इति (च॰ चिकि॰ १५३॰) किटखरूपञ्च यया──़“पित्तं तीच्एां द्रवं पूति नीलं पीतं तयैव च । उप्एं कट्रसच्चैव विदग्धं चास्त्रमेव च ॥ स्नेषा खेतो गुरुः स्निग्धः पिच्छिलः गीत एव च । मधुरस्वविदग्धः स्याद्श्विदग्धो लवणः स्रृतः” इति (सु॰ स्॰ २१अ॰) वायुसु मलावस्थायामपि स्द्स एव । यत्तूतां — “पत्नाशयन्तु प्राप्तस्य शोष्यमाणस्य वज्लिना । परिपिण्डितपत्तस्य वायुः स्यात् कटुभावतः” इति, (च॰ चि॰ १५अ०)—तव वायुपदेन अन्नादिविपरिणाम- जन्यो वाष्यविशेषउच्चते ज्ञानाहाटोपादिकरः, तदवरोधय खाभाविकवायुक्रिया- जन्यमलांदिनिःसारणकर्माणेऽभावादेवः भवति । अथ तादृणं वाष्यमेव वायोर्मलं मन्यसे, तथापि कार्य्यादिवेद्योऽयं नेन्द्रियगोचर इति पित्तस्ने क्रणोरेव मलमूतयोः स्पूललाभिधानं सङ्गच्छते । अय शिष्यबुद्धिवैभयाय प्रसाद-मलभूतानां वातादीनां प्रकृति-विकृतिभावसम्बन्धं स्प्तुटं प्रदर्शयति - ते इति । ते वातादयः प्राक्तताः खाभाविका एव प्रसादाः प्रमाद्भं ज्ञाः प्रागुत्तस्वरूपाः, प्रसादनकर्भ्याणः सूच्त- खनरूपाभ्यां खिता: । तेरेव ह्वव्यापनैः प्रसन्नालेन्द्रियमनाः खखो भवति पुरुष: । वैकेता विकतिं प्राप्ता व्यापन्नासु ते मलमंज्ञका मलिनीकरणाडेतोः । जित्तच - “ग्रीरद्ररणाद्दोषा धातवो देहधारणात्। वानपित्तकफा ज्ञेया मलिनीकरणाः माला: ।ें' इति ( शार्ङ्ग॰ पूर्व॰ ५अ॰)। आहुस प्राञ्चः - "पित्तादेवोआणः पक्तिन- राणामुपजायते। पित्तञ्चैव प्रकुपितं विकारान् कुरुते बहन् ॥ प्राक्तस बलं स्नेषा वैकतो मन उच्यते। स एवौज: स्पृतं काये स च पामोपदिग्धते ॥ सर्वा हि चेष्टा वातेन सप्राणाः प्राणिनां स्मृताः । तनैव रोगा जायन्ते तेन चैवावरूध्यते ।” इति (च॰ स्तब॰ १७ अ॰)। तदेवं बुडिमता प्रसादभूतानां मलभूतानाञ्च वातादीनां भेदः पर्वतवदप्रकम्पाः सदा सात्त्रेव्यः, यतोऽसुं भेदमजानन्तो बद्ध्धा व्याक्तली- क्तर्वन्ति परमधीणामभिष्रायमनेके भिषग्बुवाः ।</p>
+<p>इदच्चात्रावधेयम् । एतेषां वातादीनां प्रसादभूतानां मलभूतानाच सत्यपि मइति भेदे प्रसाद मलभावसम्बन्धोऽप्यतितरां नेदिष्ठो व्यवसेयः, सूच्माणां प्रकृति- भूतानां वातादीनां प्रसादाख्यानां कारणभूतानां स्युलेषु विक्वतिरूपेषु मलाख्येषु कार्थ्यभूतेषु परिणामदर्शनात्, पञ्चतनाताणां पञ्चमहाभूतेषु परिणामवत् । एवञ्च यत यत कायांग्रे विशेषेण मलपरिणामो वैक्षतलचणदर्भनं वा वातादीनां, तत्वैव तेषामवस्थानविशेषः कल्पाते, स्थूलब्द्बीनां बोधसीकर्य्याय । तयाहि चरके महा रोगाध्याये – "तेषां तयाणामपि दोषाणां गरीरे स्थानविभागमनुव्याख्यास्यामः । तद्यया—वस्तिः पुरोषाधानं कटिः सकथिनी पादावस्थीनि च वातस्थानानि,— ततापि पक्षाग्रयो विग्रेषेण वातस्थानम् । स्वेदो रसो लसीका रुधिरमामाग्रयत्रीत पित्तस्थानानि, तताप्यामाग्रयो विशेषेण</p>
+<p>पित्तस्थानम् । उर: शिरो यौवा पर्वाखामागयो मेदच स्नेषाणः स्थानानि, तवापि उरो विगेषेण स्नेषंस्थानम्।" इति (च॰ सूत्र॰ २॰ अ॰)। परमार्थतस्तु वातादयः सर्वशरीरचरा एव।अतयानुपदमेव दृश्यते चरके तत्नैव-“सर्वशरीरचराः खलु वातपित्तस्नेषाणः सर्वस्मिन् ग्ररीरे कुपिताकुपिता: ग्रुभाग्रुभानि कुर्वन्ति' इति। किञ्चैतेषु वातादिषु प्रसादभूतेषु वायुरेव प्रधानम्, पित्तकफयोस्तदधीनत्वात्। उज्ञज्व- “वायुरायुर्बेलं वायुर्वायुर्धाता शरीरिणाम्। वायुर्विश्वसिदं सर्वे प्रभुर्वायुच कोर्त्ति तः” इति (च॰ चिकि॰ २८ अ॰)। “पित्तं पङ्गु कफः पङ्गः पङ्गवो मलधातवः । वायुना यत नीयन्ते तत वर्षन्ति मेघवदिति ।” (ग्रार्ङ्ग० पृ० ५ ग्र०) . ननु वायुच्चेदतीन्द्रिय एव, तर्हि किमिदमुचते- "रूच: शीतो मघु: सच्म- सलोऽय विग्रद: खर: 1 विपरीतगुर्णेंद्र व्यैर्मारुत: सम्प्रग्राम्यति' इति (च॰ सू॰ १८१०) नहि रूचलशीतलादिगुणा अतीन्द्रियस्य स्युरिति चेत्,- उच्चते । रूच- लादिगुणा वायोः कार्य्यानुमेया एव न तु साचादिन्द्रियगोचरा अस्नाहंशाम्। अत एव सूच्सलमपि युगपदुद्दिशति स्वमवारणार्थमाचार्थः । गोतलं तु वायोः स्वाभाविकमपि न नियतं दृश्यते, - तस्य योगवाहित्वात् । तथाह्यतं - "योगवाहः परं वायुः संयोगादुभयार्थकत्। दाइकत्तेजसा युक्तः गीतकत् मीममंत्रयात्” इति। एवंविधगुणममूहमंपन्नश्च वायुग्तीन्द्रियस्तन्तयन्त्रधरः सर्व्वधा सर्वर्भावे- र्ययाग्रति वेटितव्यः ।</p>
+<p>अधैषां वातादीनां प्रक्तत्यारमाकत्वं चाऽहराचार्य्याः, गर्भाधानकाले माता- पितोः शारीरावस्थाविशेषानुसारतो जातस्य प्रकुतिनिष्यत्तेः । तदाह सुत्रुतः--- "ग्रुक्रग्रोगितमंयोगे यो भवेदुदोष उल्कट: । प्रक्रतिजीयते तेन तस्या मे लच्चणं - ऋणु’’- इत्युपक्रम्य “तत जागरूक: गोतदेषी टुर्भग: स्तेनी मसर्थ्यनार्य्यां गान्धर्वचत्तः स्फ्टितकरचरणोऽतिरूचश्मयुकेशनखः क्रोधी दन्तनखखादी च भवति।''-- इति वातप्रकर्तर्लचणम्। "खेदनो दुर्गन्धः पीतणिथिलाङ्गस्तास्त- नखनयनतालुजिह्वीष्ठपाणिपादतलो दुर्भंगो वलीपलितखालित्यजुष्टो भुगुउणाह ेषी चिप्रकोपप्रसादो मध्यमबलमध्यमायुख भवति ।”---इति?पित्तवक्ती- र्लचेगम् । “दूर्वेन्दीवरनिस्तिंशार्द्र कारिष्टशरकाग्डानामन्यतमवर्गः सुभगः प्रिय- दर्शनो मध्रप्रियः कतज्ञो धतिमान् महिष्णुरलोलुपो बलवां चिरग्राही टढ्वैरच भवति।”- इति कफप्रक्षतेर्लचणम ।</p>
+<p>नन्वेते वातादयः किंगुणास्तत वायुस्तावद्रजोगुणवहुलः स्यात्, चलनधमीत्वादि- त्यत न संग्रयः ; पित्तं तु तामसं स्यात्, स्नेषा च साच्विकः । यतः पैत्तिकप्रक्ततौ पुरुषे तामसा एव गुणाः कोपादयो विशेषेण दृश्यन्ते, कफप्रक्ततौ च साच्विकाः -चमादयः । उक्तञ्च—“रकान्तनेत्रः सुविभक्तगात्रः स्निग्धच्छविः सप्त्वगुग्गेपपत्रः । लो गचमो मानयिता गुरूणां ज्ञेयो वलासप्रकृतिर्मनुष्यः ।''-इति चेत् । मैवम । प्रभाप्रकाशादिधमि भा: पित्तस्य तमोभूयिष्ठत्वासभावात्। तथाह्य तं--- “मत्त्वं लघु प्रकाशकमिति।” अत एव “मेधावी निपुणमतिर्विग्टेद्य वक्ता तेजस्वी समितिषु दुर्निं वारवीर्थः” इत्यपि पित्तप्रक्ततिगुणानाहः । तीद्द्यकोपता तु किञ्चित्तमो- गुण्पसम्पर्काटु भवति । अतञ्चोत्रं—“पत्तमुण् द्रवं पीतं नीलं सत्त्वगुणोत्तरम्” इति (ग्राई॰ पू॰ ५ अ॰)। सत्त्वगुणोत्तरं सत्त्वपधानं, न तु सर्वधा सात्त्विकम्। अभा पुनस्तमोगुगोत्तरः । अभाषरोगेषु अभग्रकती च गौरवालस्यादीनामाधिका- दर्शनात् । गुणाय चमा-धैर्यादयः तमोगुणमम्पर्कणाभिभूताट्रजमः सत्त्वाचोज्ञवन्ति शौर्थ्यचाञ्चत्यादीनां नियमनादित्यवोचाम । एवच्च सतुर्खाप नानासदुगुणेषु स्नोभ- प्रकृतिः पुरुषो नियतं दीर्घसूत्री दृश्यते-इति दिक् । उक्तञ्च- "स्नेषा सिग्धो गुरुः</p>
+<p>रमास्झांसमेट्रोऽस्थिमज्जशुकाणि धातवः ।</p>
+<p>टूव्यक्ते तदधिष्ठानमाश्याञ्च पृथग्विधाः ॥ १३ ॥ खेतः पिच्छिलः शीतलम्तुया । तमोगुणाधिकः खादुर्विदग्धो लवणी भवेत्। " इति ( शार्ङ्ग० प्र० क्षत्रा०)। अध्येषप्रकृति: पुरुष: “सत्त्वगुग्गोपपत्र:”—दत्यभिधानन्तु मतुर्खि ग्राल्स्यादिषु तमोगुण्कार्थ्यंषु दोषेषु मानसानां बह्रनां सात्त्विक-राजस- गुणानामष्यधिकारी भवति प्रभावात् स्नेषप्रक्षतिरित्यर्थं सूचयति । सुच्चपदं हि मनोवाचि दृष्यते बहुधा वैद्यते । यथा चरके - "ग्ररीरं सत्त्वमंज्ञञ्च व्याधीनामा- अयो मतः ।”. “मत्त्वमात्मा भरीग्च तयमेतचिदण्डवद्” इत्वादी । तथाच न कश्चिद् विरोधः । वस्ततस्त किञ्चित्तमोगुणाधिक्येऽपि त्रयो गुणाः सामज्जस्येन तिष्ठन्ति स्ने भप्रकृताविति तां विग्रेपेग प्रगंसन्ति क्रुग्रलाः-इति तत्त्वम् । अध संचेपतो दोषसंग्रहं व्याक्षत्य सम्प्रति दूष्यसंग्रहं निबभ्नाति------------------------------------ रससास्रक् च मांमं च मेदयास्थि च मज्जा च ग्रुकचेति ये सप्त धातवः ग्ररीर- धारकत्वात् प्राधान्धेन धातुमंज्ञास्ते दूष्याः दूषणीयाः विकार्थ्याः । वातादयो हि प्रकुपिताः विकरणग्रीला विकार्थवस्तृन्यपेचन्ते, रसादीनि च तानि विकार्थवस्तुनि । अधैषां रसादीनां खरूपाणि असात्कत-“प्रत्यचगारीर”तः समुद्धिन्ते—“तत्न रसो नाम -चतुर्विधस्य षट्रसस्य दिविधवीर्थ्यस्याहारस्य सम्यक् परिणतस्य तेजोभूतः सार: सौम्य: । ‘रस गतौ धातुरहरहर्गच्छतीति रस:’ । स खल्वाप्यो रमो भुत्त- मार्गस्थैरतिमूच्मी: स्रोतोभिराक्तव्यमाणो यक्तत्प्लीहानी प्राप्य पाक-रागावुपैति रक्त- संज्ञाञ्चानन्तरं लभते। भवति चात - "रज्जितास्ते जसा लाप: श्ररीरस्थेन देहिनाम् । अव्यापत्रा: प्रसत्रेन रक्तमित्यभिधीयते ॥'' ( सु॰ सू॰ १४ अ॰ ) । रतं नाम-सजलधातुप्रीणनः सारः ग्ररीरस्य रस एव रज्जकाख्येन पित्तेन तथा विपरिणमितः । तस्य च ग्रहणप्रेरणस्थानं हृदयं, तडि हृदयादेव धमनीरनु- प्रविश्य कत्म्नं शरीरमहरहस्तर्थयति धारयति यापयति जीवयति च । मलिनी- भूतच तत् गरीरप्रचारात्, सिराभिः प्रविगति हृदयमेव पुनः श्रुडार्धं फुस्फुस-</p>
+<p>( लसीका तु-ग्रीणितस्य व तन्वच्छजलभागो रसायनीषु प्रचरिष्णु: गमनाय । सर्व्वधातुपोषणः, तस्याः गोणित एव रस एव वान्तर्भावः ।) मांसं नाम-पेग्री- नामुपादानधातुर्मुदुलोह्तितन्तुमयो जलौकाग्ररीरवत् सङ्कोचप्रसरण्ग्रील: । मेदो नाम -सान्द्रमर्पिसुख्यः स्ने इधातुः शरीरस्य, तस्य स्थानमुदरान्तस्त्वचामधञ्च। · (वसा तु—मांसगत: स्ने इस्तस्या मेदस्यनुप्रवेशसुख्योपादानलात् ।) अस्थीनि नाम — स्थिरकठिनावलम्बनधातः कायस्य यमाश्रित्य समग्रं ग्ररीरमवतिष्ठते । मज्जा मन्तः, रत्तः सर्वेष्वितरेषु प्रान्तभागेषु च नलकास्याम् । सीऽयं खरूपती मेद- सोऽभिन्नोऽपि कमीवैशेष्यात् एथगेव धातुः । एकं नाम-प्रजाजननार्धश्वरमों धातुः, तस्य प्रभवस्थानं सुष्कौ, स्रोतसी चास्य इे मूत्रमार्गप्रतिबद्दे, ततखल्व- व्याक्ततं ‘स्प्राटिकामं द्रव्यं सिग्धं मधुरं मधुगन्धि’ चाहुः । त एते रमादिश्वकान्ता धातवः” इति (प्रत्यच् २ २ १)। वाग्भटस्वाह - “रसाम्रद्भांसमेदोऽस्थिमज्ज्ञाक्राणि धातवः । सप्त द्रष्या मला मूत्रग्रकत्स्वेदादयोऽपि च।” ( ग्रष्टाङ्ग हृ॰ १ ग्र॰ )। व्याख्यातचेदमर्ग्यदत्तेन - "शक्तदादयो मला उच्चन्ते। अपिचेति शब्दादु दूष्याचेति । न केवलं रसादय एव दूष्या यावनालाम्लेऽपि वातादिभिर्दूव्यन्त इति टूथाः । एवं च रसादीनां टूथमंज्ञा धातुसंज्ञा च, तथः विख्मू तादीनां मलमंज्ञा दूर्थभंज्ञा चेति।” सोऽयं शारीरदूर्थंसंग्रहः । मानसरोगेषु तुरेजस्तमसी दोषी मन एव दूष्यम् । मनसोऽगुत्वान्निरवयवत्वादु दूष्यान्तरासमावात् ।</p>
+<p>इदञ्चातावर्धयम् । एतेषां रसरकादीनां द्रष्याणां वातादिभिरात्रयात्रया- भावोऽपि घनिष्ठ: । यथाह वाग्भट: “ततास्थिनि स्थितो वायु: पित्तं तु स्नेद- रक्तयोः । स्नेषा ग्रेपेषु तेर्नं वामात्रयात्रयिग्ां मिष्ठः । यदेकस्य तदन्यस्य वर्डन-चपणौषधम् ।</p>
+<p>स्रव॰ ११अ०)। अतएव वातवडी पर्वभेदादि, पित्तवडी खेदरज्ञदुष्यादि लिङ्ग' प्रायिकमित्यायनुव्याख्यास्यामः । दोषाणां सामता चार्ये वच्चमाणा अविपक्षात्र- रससम्पर्काटेव विज्ञे या।</p>
+<p>त्रयैवं दोषदूष्यसंग्रह्तमुपक्रम्य तत्स्थानान्याचष्टे- तद्धिष्ठानमिति । तेषां दोषाणां दूष्याणाञ्चाधिष्ठानमात्रयस्थानं प्रथग्विधा आणयाः गास्ते समुपदिष्टाः प्रत्यत्तदृश्याः । अत आगेरते दोषधातुमना एषु -दति व्युत्पत्या आग्यपदेन श्वस- नात्रविपाचन-सूत्रोचारविभजन-ग्रोणितमंवह्ननादिक्रियाकराणां फुस्फुसाऽऽमागय- वकान्त्रहृदयादीनां यहण्णम्, उपलचणतः</p>
+<p>मिराधमन्यादीनाञ्च।</p>
+<p>आश्रय- वर्णनविस्तरसु असादीयप्रत्यच्च शारीरे प्रतिपादितो द्रष्टव्यः । दिग्दर्शनार्थं सु इहार्पि किञ्चिटुडियते – “ग्राग्रया नाम—ग्वमनावपचनग्रोणितमंवह्रनादिक्रिया- करा बहव: । तेषां तिसृषु गुहाखवस्थानम् । तालु यथा-शिरोगुहा, उरो- गुइ।, उदरगुहा चेति। तत शिरोगुहायां-मस्तिष्कमनुमस्तिष्कं सुषुम्ना शीर्षकञ्च । तदेतत्तवयं निखिलसंज्ञाचेष्टामूलं, येन सम्बध्यते निम्नत: सुषुम्ना- काण्ड: पृष्ठवंशान्तरस्थ: । सेयं प्रथमा शिरोगुहा व्याख्याता भवति ।</p>
+<p>उरो-<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">6</a></sup></p>
+<p>[·अथ विक्ततवातादिकमाणि]</p>
+<p>दोषाणां विक्रतिईंधा चयजा वर्ड्विजा तथा।</p>
+<p>धातुवैषम्यजा रोगा चारोग्यं धातुसाम्यजम् ॥ गुहायां---फुस्फु सहयं हृदयञ्च प्रधानम्। तत्र खसनार्थौ फुस्फु सौ म्बासपर्धन कर्ग्ठाभिगतेनोरमि देधाविभक्षेन प्रतिबद्धी। शोणितसंग्रहणप्रेरणार्थकं हृदयं पुर्एडरीकाकारं फुस्फ सयोरन्तरालस्यम्, तत्र प्रतिबद्धं महासिराइयं महा धमनीमूलं मिराधमन्यय यथास्थानं वच्चमाणाः। सेयं दितीया उरोगुहा व्याख्याता भवति । उदर गुहायां भुक्तमात्रस्याधारो हतिसमाकार आमा- श्यः, स नाभेरूई (मध्यतः)। पचमानस्य पक्तस्य चाशयः</p>
+<p>पकाशयः स नाभरधः परितञ्च। ( पक्राग्यञ्च मलागयञ्चान्ताणि चेत्यनर्थान्तर्रम् )। पाचकरञ्जकपित्तयोः प्रभवो प्रकृत, तत्र संलग्नः पित्तकोषः । रञ्जकपित्त- प्रभवः म्लीहा। यसत्म्लीझी सिथतिः जमिण दत्तिगतो वामतयामाग्रयात्। पृष्ठत ग्रामाग्यात कुठारिकाकारोऽग्याग्यः । स्वप्रभवी महाग्रिग्बीबीजाकारी कोषा हकी नाम कटिपार्खयोः । हकप्रभवस्य मूत्रस्रोतोभ्यां समागतस्य सूत्र- स्याग्र्यो वस्तिनीम स नाभेरधः । योनेरूईमुखप्रतिबदः चुद्रकलगाकारो गर्भाग्रयः, स स्तिया एव। सोऽयं स्तमुष्टिभावाकारोऽग्टहीतगर्भायाः, ग्टहीतगर्भायासु यथा- गर्भमभिवईते । तस्य चोभयोः पार्खयोः बीजकोषौं नाम, तौ बीजस्रोतोभ्यां प्रति- बद्दी गर्भागयेन - तावेव तु पुरुषस्य बहिःस्थिती सुष्की नाम ग्रुक्रप्रभवी । सेयं त्वतीया उदरगुहा व्याख्याता भवति। ता एतास्तिस्रो गुहा यासु निखिला- गयावरोध: ।’’ इति ( प्रत्यच॰ २३॰ )।</p>
+<p>श्रय वातादीनां प्रसादमलभावाभ्यां स्थितानां प्राक्ततं खरूपं निरूष्य सम्प्रति तडिक्कतेः प्रकारहयं दर्गयति - दोषागामिति । दोषागां वातपत्तिकफानां विकृतिः स्वभावविपर्थयो देधा दिप्रकारा ज्ञातव्या- चयजा वृद्धिजा चेति । तत् चयो इहास:, वृद्धिरुपचय: प्रकोपो वा। न च प्रकोपो नाम वृद्धेरतिरिक्तं किञ्चिदिति गद्भम् । प्रमाणाभावात् । यत्तु चरके--- "चयः स्थानञ्च द्वडिञ्च विज्ञे या तिविधा गति''रिति, तत्र खानमित्यस्य समत्वमित्यर्थः सम्प्रदायप्रसिद्धः । तेन चयवुद्धी विक्ततिप्रकारभूते, समत्वच्च प्राक्ततमित्याचार्य्याणामभिप्रायः । गन्व- मूर्त्तस्य वायोरतीन्द्रियावस्थयोः पित्तकफयोद्य कथङ्कारं ज्ञायेतां चयष्टडी इति चेत्। उच्यते। यथा हि ग्रतीन्द्रियाणां सत्त्वरजस्तमसां खाभाविककर्म्यापचयो-<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">7</a></sup></p>
+<p>(तत्र वातादिक्षयलिङ्गानि)</p>
+<p>तत्न वातचयं मन्दर्चष्टता वचसोऽल्पता ।</p>
+<p>अंल्पहर्षस्तया मूठसंज्ञता चेति लचग्गम् ॥ १५ ॥</p>
+<p>पित्तचये तु मन्दोषाा मन्दाग्नित्वं प्रभाल्पता । पचयदर्शनादनुमीयेते चयहर्डी तडदिहापि जायेताम्। किञ्चेह्न दोषवद् द्रथाणामपि चयव्रडालिका विक्ततिरस्तीत्यपि सात्त्र्यम्। त्रथ चय- छेडरी: फलमाइ-धातुवैषम्यजा इति । वैषम्यं चयतुद्रात्मकं, तच धातूनां वातादीनां रसादीनाञ्च। धातुग्रब्देन संवंधामेषामुपादानात्। तज्जातास्तत्- समुखाख रोगा व्याधयो वच्चमाणस्वरूपाः । आरोग्यं रोगाभावः स्वाख्यं तु धातुसाम्यजम्, धातूनां स्वाभाविकपरिमाणावस्थानस्य फलभूतम्। च साम्यं नाम धातूनां परस्परपरिमाणसमल्बमिति गङ्यम्, तेषां पुरुषे पुरुषे खुभावतः प्रक्षत्याहारविहारादिभेदतञ्च परिमाणभेद्संनियमात्। तेन साम्यं खल्विह वैंकारिकवैषम्याभाव इति तत्त्वम्। आयुर्वेदप्रयोजनञ्च वैंकारिकवैषम्य- निवारणमाद्दः, तदुत्तम्-“चौणा वर्डयितव्याः, वडा ज्ञामयितव्याः, समाः पाल- यितव्या इति” ( सु॰ सूत्र॰ १ अ॰ )। खाभाविकवैषम्यं पुनः – “वैलच्रुग्धा- च्छरीराणामस्यायित्वात्तर्थव च । दोषधातुमलानान्तु परिमाणं न विद्यते।”-- ( सु॰ सूत॰ १६ अ॰) इत्यादिना वचनेन अञ्जलिपरिमाणतक्षोक्तमाकर ट्रष्टव्य- मिखलमिहातिप्रसङेन ।</p>
+<p>अध सौग्रुतवचोऽनुवादेन चयहडिलिङ्गेष्वादी चयलिङ्गानि वक्तुमुपक्रमते वातादिक्रमेण—तत्नेति । तत्न धातुर्वेषम्यप्रकारेषु मध्ये वातस्य. पूर्वीक्रा- चिंग्यातीन्द्रियगत्निस्वरूपस्य चये सति मन्दचेष्टता जन्माहोच्छासनिः श्वासादीनां ययोज्ञस्वाभाविककभ्रीणां मन्दता । वचमो वाक्स्प्रगणस्याल्पता । अल्पहर्षी विषाद्ववणता, स्तीषु प्रहर्षमान्यञ्च। मूट्मंज्ञता मूट्प्रायचित्तता, न तु. मूर्च्छा, — “मूर्च्छा पित्ततमः प्राये”ति सष्टमभिधानात् । तदेतचतुष्कं वीजरूपेग वातचयस्य लचणं, विस्तरस्य तु न प्रमाणमस्ति, यं खल्विह सर्वतन्त्वयन्त्वेषु खाभाविकक्रियात्पतानिमित्तमनेकलच्चणं खरूपेण्राऽनाकलयन्तो बद्दधा विमु- श्चन्ति खल्पधिय: । सोऽसी विस्तरो दर्शितदिशा मतिमझिः समुत्रेय: ।</p>
+<p>अय पित्तचये दूति । मन्दोका खाभाविकणारीरसन्तापस्याल्पता । मन्दा- ग्नित्वं ज्ञुधाया अन्नजरण्णक्तेयात्यता । प्रभात्यता कान्तेरत्यता, खाभाविकदेष्ट-</p>
+<p>्रे</p>
+<p>श्लेषानये रूनताऽन्तर्दाहस्तुष्णा च जागर: ।</p>
+<p>अन्यताऽमाणयात् सर्वाणयानां णिरसम्तथा।</p>
+<p>ग्रन्यता सन्धिगेथिल्यमिति लिङ्गानि षड् विदुः ॥१६११०॥</p>
+<p>( अथ वातादिवृद्धिलिङ्गानि )</p>
+<p>वातहद्वी परुषता लचः कार्ग्यं च क्रषाता ।</p>
+<p>गातागां स्फुटनञ्चोषगकामिता चाल्पनिद्रता ।</p>
+<p>वलाल्पत्वं तथा गाढ़वर्चम्त्वच्चैवमादि च ॥ १८ ॥ माईवाभावात्, प्रभायाः पित्तकतत्वस्त्रीकाराच । एतत्त्वयञ्च वीजरूपं लिङ्गमुत्तम्, विस्तरतसु दृष्टिणतिन्हासो मनः प्रसादाभावो मधाल्पतादि च पूर्वांत्तस्वाभाविक- पित्तकर्मणं खालचण्यहानेः ममुत्रेयम ।</p>
+<p>अय स्नेमचयलिङ्गान्याह ग्री क्मेति माथुतवचमैव। रूचता स्नेहाभाद:, त्रन्तर्राइस्टब्णा चेति वयं खाभाविकसोमगुणचयात्। जागरो निद्राविरहः, निद्रा यास्तमः प्रभवत्वात्, तमोगुणाधिकञ्च क्षेणेत्ववोचाम । अन्यतामाण्यादिति । उगः- शिरयामाश्रययेति तयाणां स्नेषस्थानानां मध्ये आमाण्यस्य न भवति शून्यता, उर:शिरसोस्त खाभाविक स्नेहनतपेणस्नेषज्ञचयाट् भवत्येवित्यभिप्राय: । नन्वामाणयेऽपि त्ने दनन्नेषणोऽत्पत्वाच्छ्रन्यतेव स्यादिति चेत्. उचते । तृणाधिक्येन जलादिपानाधि- क्यात् तत्र प्रायः पूर्णतैव स्यादिति विचार्थ्यवाहुरन्यतामाण्यादिति । मन्धिगैथित्वं सन्ध्यन्तः स्थितन्न प्रधग्कलासु स्नेषकन्नेषणोऽन्पत्वात्। तट्तेतन्निङ्गषट्कं 'सामान्धाद- वगन्तव्यं, विगेषतसु बल-वृषता-स्यैर्थ्यादिच्लामोऽपि ससुन्नेयः ।</p>
+<p>वृद्धिलिङ्गान्याह पुनः माश्रुतवचोऽनुवादेनैव -वातवृद्धाविति ।</p>
+<p>স্বয वातव्ही वायुप्रकोपे मति त्वचः पर्षता रूचता, कार्श्य क्रगता गरीरस्य । क्रयाता</p>
+<p>विग्म् तनखचर्मणाम् । गाताणां स्मुटनमङ्गमर्टः । उष्णकामिता श्यामाभता वायोः खाभाविकग्रैल्याधिव्यप्रतीकाराय उपगुण्गनवसनाटेराकांचा । गाढ़वच स्व पुरीषस्य कठिनीभावः । एवमादिचेत्यन्येषामसंख्यानां वातवृडिलिङ्गानां ग्रहणम् । तथाहि तद्दिस्तरवर्णनपरं सुदान्तमेनक्ततं प्राचीनपद्यद्वयम्-“ग्राभानस्तम- रीच्चस्फटनविमधनचोभकम्पप्रतोदा:, कण्ठश्वं मावसादी अमकविलपनं स्रंसशूल प्रसिदाः । पारुषां कर्णनादो विषयपरिणतिभ्वं शहष्टिप्रमोहाः, विसान्दोद्घटनानि ग्तपनमण्यन' ताडन' पीडनञ्च ॥ नामोत्रामा विषादो भ्वमपरिपतन' जुभाणं</p>
+<p>पित्तवृद्धौ तु सन्तापः पीतभाः भीतकामिता ।</p>
+<p>पीतविग्मूवनेवल्वमेवमाद्याऽक्ततिः स्फुटा ॥ १८ ॥</p>
+<p>श्लेषाहडी भवेत् गौरां प्रवेत्यं गौरवमेव च।</p>
+<p>तन्द्राऽवसादः स्तैमित्यं प्रसेक्स ण्लयाङ्गता ॥ २० ॥ रोमहर्षी, वित्तेपात्त्विपग्रेषिग्रहणग्रुषिरता च्हे टनं वेष्टनञ्च। वर्णः ग्र्वावीऽरुणो वा तटडपि च महती खापविश्लेषमङ्गा. विद्यात् कर्माण्डमूनि प्रकुपितमरुत: स्यात् कषायो रमय” ॥ इति । अत्र चैतावान् विग्रेषो लचगौयः---पर्षतादीनि मूलोक्तानि लिङ्गानि निरामवायोग्व, आधानशूलादीनि कानिचित तु साम- वायोरेव। सुदान्तमेनौयपद्येषु तु दिविधानामपि लिङ्गानां समावेश:। साम- निरामलत्तगविवेकस्विहैवाग्रे वच्चते। पित्तवृद्धाविति । मन्तापः खाभाविकमन्तापस्याधिक्यं इम्तपादनेवदाह- लज्ञगं ज्वरलज्ञगं वा वृद्धेस्तारतम्येन । पीतभाष्त्वचः पीतदातिः । शीतकामिता, पित्तस्य मन्तापहरणायं गीतस्पृहा । पीतविग्मूतनेत्रलञ्चे त्येवमाद्या स्प्रटा वच्च- माणविस्तरा आक्ततिलिङ्गम् । विस्तरन् सुटान्तसेनीये पद्ये यथा---- "विस्फोटान्त्रक- धूमकाः प्रलेपनं खंटस्रतिर्मुच्छेनं टागेच्यं टरणं मटी विमरणं पाकोऽरतिम्रहड्-</p>
+<p>जषाऽत्रितमः प्रवेग-टडनं कटुम्बतिका गमा वर्णः पाण्डुविवर्जितः भ्रमा । कथितता कम्माणि पित्तस्य वें॥” इति।</p>
+<p>श्ले प्रतिद्वाविति । गैंग्यं गीताधिक्यम् । श्वैत्यं श्वेताभता विश्मूत्रवनेत- चर्मणाम् । गौरवं गाताणाम् । तन्द्रा निद्रामङ्गः । स्तै मित्यं गात्राणामाद्र पटाव- गुग्ठितवत् प्रतीतिः । प्रमेको मुखे लालाधिक्यं, यावत् प्रतिभ्यायोऽपि ।</p>
+<p>स्तथा- ङ्गता अङ्गानां गिथिलीभावः । तान्येतानि मंचेपतो लिङ्गानि । विस्तरतस्त यथा- “हप्तिम्तुन्द्रा गुरुता, स्तॅमित्यं कठिनता मलाधिक्यम्। स्नेहाऽपन्नय् पलेपाः, ग्रैत्यं कण्डु: प्रसेकथ । चिरकर्त्तुत्वं गोथो, निद्राधिक्यं रमी पटुखादू । वर्णु: खेताऽलंसता, कमाणि कफस्य जानीयात्" -इति ।</p>
+<p>तान्ग्रेतानि वातादीनामेकेकस्य चयहादिलिङ्गान्यभिद्धितानि । दयोः संसर्गे तयाणां सनिपाते वा ययासमावं लचणानामपि माइर्थ्यमुन्नेयम्। तदुज्ञम्--- “दिदोषलिङ्गः मंमगः सन्निपातस्तिलिङ्गकः” --इति ।</p>
+<p>इदञ्च मामान्यतः मर्वलिङ्गमंग्राहकं सुत्रमाहराचार्थ्याः---"दोषाः प्रष्टश्वाः खं सिङ्गं दर्गयन्ति यथावलं। चीणा जहति लिङ्गं खं समाः खं कर्म कुर्वते।" इति ( स॰ सूत्र १९ ग्र॰ )।</p>
+<p>( अथ दोषाणां सामता-निरामतादि )</p>
+<p>“जषाणोऽल्पबलत्वेन धातुमाद्यमपाचितम्।</p>
+<p>दुष्टमामाणयगतं रसमामं प्रचचते ॥ २१ ॥</p>
+<p>आमेन तेन संयुक्ता दोषा दृष्यास दूषिताः ।</p>
+<p>सामा इत्युपदिग्धने ये च रोगासटुट्भवाः” ॥ २२</p>
+<p>अय प्रवृडानां दोषाणां सामनिगामताभेदालचणेषु वैशेष्यं दर्शयितुमुप- क्रममाग आदी तावदामपदार्थं व्याचष्टे-जषाग द्रति । जषगः कायान- रत्पबललेन दीर्बल्येन। अल्पबललञ्चेदमाष्ठारापेचया, यस्य श्वमिर्यावन्तमाष्ठारं सुखेन् जरयति तस्य तावद्वलोऽग्निक् चते। स चेदधिकमाहारं मात्रागुरुं वा द्रव्यगुरुं वा लभने, न तं सुखेन जरयतीति खाभाविकोऽप्यग्निस्तदाहारापेक्षया ब्रल्पकुलः । तस्मात् आह्रारादिदोषादग्निशक्तेरतिक्रमणेनित्यभिसन्धिः । आद्य धातुं रसाख्यम् । अपाचितं सम्यगपरिणतमत एव दुष्टं विक्ततम् । आमाण्य- गतमामाण्यादुखितम्, नत्वामाण्य एवावतिष्ठमानम् । रसस्य सर्वणरीरचरत्वात् ।</p>
+<p>आमाशयादेरुइूय यखदादिमागेंग हृदयं प्रविशति, चरति च क्रमात् स हि क्रत्मुमपि देइमभिव्याप्य । तथाचाइः - "क्रत्म्नदेहचरस्यापि रसस्य इदयं स्थलम् । पूर्वे समानमरुता यदयं हृदये धतः ॥” अन्यत चोक्तम् — “आरुह्य धमनीर्गत्वा सर्वान् धातूनयं रसः —” इत्यादि। वाग्भटोऽप्याह्न—“व्यानेन रसधातुर्ह्तं वित्तेपोचित कर्मणा। युगपत् सर्वतोऽजसं देई विचिप्यते सदा॥” इति ( अष्टाङ्गह्र० शा० ३ अ०)। तसात् दुष्टरसस्य सर्वगरीरचरस्य सम्पर्कात् प्रवृडदोषाणामपि सर्वदेइचराणां विशिष्टानि लिङ्गानि अत्स्रेऽपि देई द्रष्टव्यानीति तत्त्वम् । अय शास्त्रे व्यवहारायं सामेतिपदमपि स्पष्टं निर्वत्ति-आमेनेति। तेन आमेन दुष्टर सेन संयुक्ता अतएव दूषिता दोषा वातादयो दूष्या रक्तादय थ। रसस्य श्रामात्मकलेन वर्जनात् दूष्यपदेन नेह्न रसस्य ग्रहण्म् । केचित्तु श्रामपदार्थं विषा- लाकं रसस्यं प्रथड्मत्वा “रस: साम” इति काचित्कां व्यवहारं समर्थयन्ते । सामा इत्यपदिग्धन्ते-सामसंज्ञया शास्त्रे व्यवक्रियन्ते । ये च रोगा १ति । तदुइवाः सामदोषादिकता रोगा अपि उपचारात् सामा इत्युचान्ते-यथा सामोऽयं ज्वरः, सामोऽसावतीसार इत्यादि।</p>
+<p>“स्रोतोरोध-बनभंग-गौरवानिलमूढ्ताः।</p>
+<p>त्रालस्याऽपत्ति-निष्ठेव-मलभेदाकचिक्रमाः ।</p>
+<p>लिङ्गं मलानां सामानां निरामाणां विपर्य्ययः'' ॥ २३ ॥</p>
+<p>“वायुः सामो विबन्धाग्निसाटतन्द्रान्वकूजनैः।</p>
+<p>वेदनाशोधनिस्तोदैः क्रमशोऽङ्गानि पौडयेत् ॥ २४ ॥</p>
+<p>विचरेट् युगपचापि ग्रह्लाति कुपितो स्थम्।</p>
+<p>स्नेहाद्यैर्वुद्धिमाप्नोति सूर्व्यमेघोदये निणि'' ॥ २५ ॥</p>
+<p>श्रय रसरकादीनां द्रष्याणां मलानाञ्च चयवडिकतानि लिङ्गानि सुत्रुते दोष- धातुमलच्चयद्वविविज्ञानीयाध्याये ( सु॰ सूत्र १५ अ॰ ) द्रष्टव्यानि ।</p>
+<p>अय सामदोषाणां सर्वसाधारणानि लिङ्गान्याइ - स्रोतोरोधेति । स्रोतो- रोधो विग्म तादिस्रोतसां रुडवदुभाव: सुखेनाऽप्रवृत्तिरिति यावत । बलभ्रंशो ऽकस्माद बलहानिः । गौरवं शिरःकोष्ठादीनाम् । अनिलमूढ्ता वायोरानुलोम्या- भावः स्तब्धता वा । आलस्यमनुत्साइः । अपतिः अन्नविपानस्य मन्दता । निष्ठेवो सुखप्रसेकः । मलभेदः अतीसारः । ननु स्रोतोरोधेन मलविबन्ध एवोक्तः, कथं पुनरतीसारोऽपि ? उच्चते । अवस्थाभेदेनोभयोः मस्भव इति न दोषः । अरुचि- रवस्याऽनभिनन्दनम् । ल्लमः अल्लतत्रमस्यापि ल्लान्तिबोधः । तान्येतानि प्रायः सर्वत्वेव दोषसामतायां सभावन्तीति सामान्यतो निर्दिशति- लिङ्गं मलानां सामानामिति। निरामाणां दोषाणान्तु विपर्थयः, सतुखपि दोषवुडिलिङ्गेषु स्रोतोरोधादीनां वैपरीत्यमभाव एव किञ्चिदुभावो वा । यथा चैतत् तथाऽनुपट्मेव प्रतिपादयिष्यते ।</p>
+<p>. तंत्र सामवायोर्लिङ्गान्याइ-वायुरिति। विबन्धः स्रोतोरोधो वायोरानु- लोग्याभावायालादेः अच्छेण वा नैव वा प्रवृत्तिः । अग्निसादः पाचकाग्नेर्मन्दी- भावः । अन्त्वकूजनमन्त्रेषु गुडगुडाग्रब्दः, स च मलभूतवायोराधिक्ये नोइवाद ।नेर्गमाङ भवति । वेदना यतस्तत: कटीपार्श्वादिपीडा कर्त्तनवत पीडा वा, सा च शोधः शूनलं च यथा ग्रामवातादौ सन्धिषु । निम्तोदः सूचीवेधवद् व्यथा । ज्ञमग्र- इत्यनेन आदी विबन्धादीनि लिङ्गानि कोठे दर्गयित्वा अक्षतप्रतीकारी वायुः क्रमात सर्वाख्यप्रानि पोडयतीत्यक्तं भवति । विचरेदित्यादि च सामवायोखर-</p>
+<p>“निरामो विग्रदो रूचो निर्विबस्पोऽल्पवेटनः ।</p>
+<p>विपरीतंगणेः णान्तिं सिग्धेर्याति विशेषतः''॥ २६ मावस्था - अतएव विशिनष्टि 'भूगं कुपित' इति । मामो हि वायस्तदा यगपत समकालं यतस्ततो विचरत अङ्गेषु पिपीलिकामंसपेणादिवत्रानाविधाः चिप्रोत्यान- प्रश्माः पीडा जनयेत् । ग्टह्लाति चाङ्गानि कटीपृष्ठपार्श्वादीनि । अधान्य' उपश्व- वैलचण्यात्मकं लिङ्गमाह-संहार्यरिति। संहादिमई ननापि किसुत सेह- पानेन वृद्धिमाध्रोति। किञ्च सुर्य्योदये मेघोदये च. तथा निणि वृद्धिमाध्रोति. तदा सूर्य्यतेजःमम्पर्कस्याल्पत्वादभावाद्वाऽधिकतरं ऋषाच्छन्नवद भूत्वा वर्द्धते।</p>
+<p>नन चरके विगोधीये वातिकगोधः चिप्रोत्यानप्रगमो वर्णितः, आमवातादी त चिरानवत्तीं भवति मन्धिष गोथ इति खगास्त्रमिडान्तव्याकोप इति चेन्न। चरकोक्तस्य वातिकगोधस्य निगमवायुक्ततत्वात, तथाह्यक्तं तत्र व-''ग्रीतरूच- लघुविग्रद्धमोषवामानिकर्षणचपगादिभिर्वायुः कुपिनस्वङ्मांमगोगितादीन्यभि- भय शोधं जनयति । म जिप्रोत्यानप्रशमो भवति । तथा श्यावारुणवर्णुः प्रकुति- वर्गी वा चलन: सान्दन: खरपरुषभिन्नरीमा किद्यत इव भिद्यत इव पीछत इव सूचीभिरिव तुद्यते पिपीलिकाभिरिव मंखप्यते मर्षपकल्कावलिप्त इव चिमिचिमा- यते मंजुच्चत आयस्यत इति वातणोश्वः ।" (च॰ सूच॰ १८ अ॰ ) इति । न हि रूच्रलघादिसेवनोपवासादिभिः कुपितो वायुः मामः मस्मवति, मामस्य तु रसस्य सिग्धगुर्वादिमेवनोत्यस्य श्रेषमधर्मात्वादामवाते चिरकर्त्तत्वमित्यविरोधः । अत- चानयोरुपक्रमोऽपि भित्र एव यया निरामवातिकशोध से ईन प्रतीकार:, साम वातशोधे तु. रूच खेदादिनति ।</p>
+<p>निरामवायोर्लिङ्गान्याह निराम इति । निरामवायुः कुपितो यानि यानि लिङ्गानि जनयति तान्यवोचामेति संचिपेण भेटकान्येवाऽत लिङ्गान्यच्यन्ते । तट्यया—विशदो वैगयाकरो मुखादीनां, मामवायुसु तद्विपरीतर्षेच्छित्त्यापादक: । रूचो रूचलकरस्वगादीनां, मामवायुमु चिकणुताकरः। निर्विबन्धः स्रोतसा- मरोधकः, आनुलोग्येन मलमूतार्द्रीनामुलर्गप्रदः। अल्पवेदनः, आमसम्पर्का भावादनवस्थितव्यथः, क्वचित् किञ्चिन्गाववेदनाप्रदो वा । ग्रतय विषरीतगुणैः रूचादिप्रत्यनीकै: स्निम्धपिच्छिलादिभिः शान्तिं याति, खुभाव' प्रतिपदात्ते विशेषतस् सिर्ग्धः । स्रोइयुक्तानामाषधात्रपानादीनां प्राधान्येन वातप्रश्रमनत्वात् निरामावस्थायामविरोधाच ।</p>
+<p>“दुर्गन्धं इरितं ग्यावं पित्तमन्त्रं स्थिरं गुरु।</p>
+<p>अस्तिकाकगठहृद्दाहकां सामं विनिर्द्धित्॥ २०॥</p>
+<p>चातामं पीतमत्युषां रसे कट्कमस्यिरम् ॥ २८ ॥</p>
+<p>पक्तं विगन्धं विद्तेयं रुचिपत्तिबलप्रदम्।</p>
+<p>त्राविलस्तन्तुलः स्त्यानः कगठदेशेऽवतिष्ठते ।</p>
+<p>सामी वलासी दुर्गन्धः चुदुद्गारविघातकत्? ॥ २८ ॥</p>
+<p>“फेनवान् पिखिडतः पाग्डुनिःसारोऽगस्य एव च।</p>
+<p>पकः स एव विज्ञेयण्छे दवान् वक्तशुद्धिकत्” ॥ ३० ॥</p>
+<p>अय सामपत्तिलिङ्गान्याइ-टुर्गस्यमिति । दुर्गन्यलादि च आमसम्पर्केण विक्वतस्य मुखादिनिर्गतस्य मलभूतस्य पित्तस्य लिङ्गम्। इरितं इरिद्वणं, श्यावमीषत्मत्तरणपीतं वा। अन्तं प्रायेणान्त्ररमं यथा अन्त्रपित्तादी, कचित् तिन्नं चेति सात्त्र्वियम् । स्थिरं जलादिषु अनतिप्रमागि, तथात्वञ्चामसम्पर्कादेव । गुरु किञ्चित् सान्द्रप्रायम्। तदेतन्निङ्गवट्कं कहिर्ते पित्ते लच्चते, अनिर्गच्छत्तु तद् अस्तिकाकग्ठहृट्टाहकत्। अस्तिका अस्तोट्गारः। टुर्गन्धपटेन मुख- दांगेन्थ्यादि च सामपित्तलिङ्गस्वेयम।</p>
+<p>निरामपित्तलिङ्गाह द्याताममिति। पत्रं निरामं पित्तं कचिट् वग्या- दीनामतियोगानाखात् प्रवर्त्तमानमपि विगन्धं प्रचुरगन्धरहितम् । आतास- मीषत्तांम्ववर्णं मत्य शां ग्रामसम्पर्काभावेन तोत्तात्वात् तप्ततप्तमिव । रसे कटुकं तीच्एम्। अस्थिरं जलादिषु गौघप्रसरणगीलम्। तदेतत् सर्वं स्थूलस्य पित्तस्य लिङ्गम्। सूच्मस्य तु लिङ्गमाह---रुचिपत्तिबलप्रदमिति। रुचिरवाभिनन्दन पतिरित्रजरगण्शतिस्तयोर्जनप्रदं तीव्रतापादकम् । ् अय स्रेषगः सामनिरामतालचग्रमाह आविल द्रति। आविलः अखच्छो दुग्धमित्र इव । तन्तुलस्तन्तुमान् । स्यानः सान्द्रः । कग्छदेग्रेऽवतिष्ठते करछोपलेपकरो विशेषात् । दुर्गन्धो विक्ततमधुरद्रव्यगन्धिः । चुधाया उद्गारस्य च विधातकः, सामं। वलासः श्लेषा मलपरिणामी । अय निरामश्लेषलत्त्रणमाच्च-- फेनवानित्यादि । फेनवानीषत्फेनिचस्तन्तुलत्वाभावात् । पाण्डुरीषत्पीताभग्नेत: ।</p>
+<p>( अथ व्याधिस्वरूपनिरूपणम् )</p>
+<p>‘'ग्रीगं सत्तवसंज्ञ व्याधीनामात्रयो मतः।”</p>
+<p>ये हि तद्दुःखसंयोगाः सामान्याद् व्याधयसु ते ॥</p>
+<p>समष्टयोऽध लिङ्गानां निदाने व्याधिसंज्ञिताः ॥ ३१ ॥ निःसारो लघुर्जले प्रतरणशीलः । अगन्धो गन्धरहितः । हेदवान् अनुपलेपी, वासतः पंसः ग्रोध्रमेव निःसरणग्रीलः। वक्तग्राडिकत् मुखस्य विश्वरत्ताप्रदः, पैच्छिच्यापगमात्। नन्वेवंविधोऽपि श्लेषा मलभूत एव शरीरावाधकरत्वात् ?. सत्यं, सामावस्थायां पैच्छिल्यादियुतः स एव स्नोषा पक्षावस्थायामेवंविधो भवति । सर्वथा दीषश्रडौ तु प्रायो विलीयत एव सः, तिष्ठति तु केवलं खाभाविकस्ते इन- तप्रेणस्ने परूपेग्रेति विवेकः । तदेवं दोषद्रव्यखरूपलिङ्गादीन्यभिधायेदानीं व्याधिखरूपं प्रतिपादयितुमुपक्रमते चरकीयवचर्नन - शरीरसिति । शरीरं पाञ्चभीतिकं पिण्डं, सलसंज्ञं मनः । तदेतद्द्तितयं व्याधीनामात्रयः। यत्तृत्तं — “सत्त्वमात्मा श्ररीरञ्च त्रयमेतत् तिदण्डवत्। लोकस्तिष्ठति संयोगात्तत सर्वं प्रतिष्ठितम्” इति, तत्न आत्मा तावत् खयं निर्वि- कारोऽनाययो रोगाणां, तेषां मनः शरीरमातनिष्ठत्वादित्याययोऽभिह्तिः । रोग- खरूषं तूचते ये हीति । तत्पदेन श्ररीरमनसोर्ग्र इणम् । श्ररीरमनसोर्दुःखाय ये संयोगा ग्राभ्यन्तरहेतुकता बाह्यहेतुकता वा ते सामान्यादु व्याधयो रोगा: स्मृताः । तु इति भिन्नक्रमे । सुग्रुतोऽप्याह-“तद्दुःखमंयोगा व्याधय इत्युचन्ते । ते चतुर्विधाः,—त्रागन्तवः णारीरा मानसाः खाभाविकाचेति । तेषामागन्तवोऽभि- घातनिमित्ताः । शारीराख्वत्रपानमूला</p>
+<p>वातपित्तकफशोणितसन्निपातवैषम्य- निमित्ताः । मानसासु क्रोधग्रोकभयहर्षविषादेर्थाभ्यसूयादैन्यमासय्यकामसोभ-</p>
+<p>इच्छादेषभेटैभेवन्ति। खाभाविका: चुत्पिपासाजराम्रत्युनिद्राप्रभ्ट- प्रस्तय तयः । त एतं मनः ग्रोराधिष्ठानाः ।” इति (सु॰ सूत्र॰ १ अ॰) । तेषामेषां त्रिविध- दुःखमंयोगानां प्रथगुलचणात्मकानामपि व्याधिसंज्ञा साधारणीति वोधयितुं मूले सामान्यादितिनिईंगः। एवञ्च सामान्यतः पूर्वरूपरूपोपद्रवाणामपि क्षचिद् व्याधिपदवाच्यता शास्त्रे दृश्चते। यथा सुत्रुते आतुरोपक्रमणीये--"तन तान् (व्याधीन्) भूयस्तिधा परोचेत-किमसावीपसर्गिक: प्राक्त वलोऽन्यलच्चणो वेति। तवीपसर्गिको यः पूर्वीत्पन्नं व्याधिं जघन्यकालजातो व्याधिरुपस्टजति, स तन्मूल- एव उपद्रवसंचः । प्राक्तेवलो यः प्रागेवोत्पन्नो व्याधिरपूर्वरूपोऽनुपद्रवच । अन्य- लचणो यो भविष्यद्व्याधिख्यापकः, स पूर्वरूपसंज्ञः"-इति (सु॰ सूत्र॰ ३५ अ॰)</p>
+<p>“व्याधयोऽपरिसंख्येया भिद्यमाना भवन्ति हिं।</p>
+<p>रुजा-वर्ण-समुत्यान-स्यान-संस्थान नामभिः” ॥३२॥ ‘</p>
+<p>स्यादेतत्, तथापि निदानगास्त्रे लिङ्गसमष्टीनामेव प्रायेण व्याधिसंज्ञा: अयन्ते, न प्रथग लिङ्गानामिति सप्टं दर्भयति समष्टय इति। अधेति क्रमभेदाय। निदाने निदानाख्येऽस्मिन् रुग्विनिश्वयशास्त्रे लिङ्गानां कंषाञ्चित्तचणादीनां सन्ताप- दाइ पार्श्व रजादीनां समष्टयः समूहा एव मिलिता व्याधिसंज्ञिताः ज्वर-यद्मादि- व्याधिपदवाच्या: । यथा-एकादशरूपः षड्रप स्तिरूपो वा राजयत्त्वो त्यादि । त्रत समष्टिवचनं प्रायिकं तेन “ज्वरस्त्वेक एवं सन्तापलच्ग्” इत्यादि चरकोज्ञ- दिशा कचिदेकेनापि लिङ्गेन व्याधिसंज्ञाप्रतिपत्तिः । वातिकादिविशेषप्रतिपत्ती</p>
+<p>तत्रापि लिङ्गसमष्टरावश्यकल्वमस्योव, यथोचत-"वेपयुर्विषमो</p>
+<p>वेग: कण्ठौष्ठपरिशोषग" मित्यादि । अतएव चरके -- "ज्ञानार्थ यानि चोक्तानि व्याधि- लिङ्गानि मंग्रहे। व्याधयस्ते तथात्वे तु लिङ्गानीष्टानि नामयाः” इति। अस्यह्य- तत्तद्रोगनिर्वाह्वकलच्रणान्यक्तानि, ते व्याधयस्तत्तज्ञिङ्गममष्टय एव व्याधयः। तथाले तत्तद्रोगसंज्ञानिर्वाह्व तत्वे च लिङ्गान्येवेष्टानि न त्वामयास्तत्तत्तिङ्गवोधिताभ्यन्तर विक्वतिविशेषा इति । नन्वेवं लिङ्गानुमेयाधेदामया:, भिन्ना एव ते लिङ्गेभ्यस्तर्हि खरूपतो रोगाणामज्ञाने नैतावता तृतिः सूच्मदृशामिति चेत्, सत्यम् । तत्त सचण- समष्टिवीधिताभ्यान्तरविक्वतिपरम्परा एव परमार्थतो रोगा इति गर्मीरदर्शिनां सिडान्तः। तथापि वच्छमाण्एसम्प्राप्तिबोधिन तद्वोधसम्भवान्नैदानिकानां लिङ्ग- समष्टिषु रोगपदव्यवहारी गौणोऽपि पर्य्याप्तप्रयोजन इति कतं बहुप्रसङ्गेन ।</p>
+<p>ते चैते व्याधयो नानाविधविभागईतुभिरनेकविधा उच्चन्ते । यथा अधिष्ठान- भेदादु दिविधाः—श्वारीरा मानसाञ्च। वाह्याभ्यन्तरहृतुभेदादा दिविधा त्रागन्तवो निजायः। बलप्रवृत्तिभेदादा सप्तविधाः, यथा सुत्रुते व्याधिसमुद्देशीयें – "त्रादि- बलप्रवत्ता जन्मबलप्रवत्ता दोषवलप्रवत्ताः संघातवलप्रवत्ताः कालबल-प्रवत्ता दैवबल्प्रवृत्ताः स्वभावबलप्रवृत्तार्थति” ( सु० सूत० २४ अ० ) । चिकित्सासौक- र्य्येण वा दिविधाः — साध्या त्रसाध्यायः । चतुर्विधा वा — सुखसाध्याः कच्छू साध्याः याप्याः प्रत्याख्येयाचेति । तैरेतैविंग्रेषणे विविधे विंग्रेषिता व्याधयो बहुधाऽस्मिन् शास्त्रे युयन्ते इति समासेनोपन्यासः ।</p>
+<p>ष्प्रय व्याधीनामसंख्येयत्वं सहतुकं प्रतिषादयति चरकीयस्नोकेन-व्याधय दति (च॰ सू॰ १८ अ॰) । व्याधयो रोगा अपरिमंख्येया एतावन्त इति संख्यया</p>
+<p>दोषट्रष्यगगेऽभिन्ने संमूर्च्छन-विग्रेषतः ।</p>
+<p>अटष्ट-देग-कालादि-परिगामादनेकधा ।</p>
+<p>पुरागाः प्रविलीयन्ते नवीनाः प्राटुरासते ।</p>
+<p>विभिदान्ते स्थिताञ्चाथ नृगां नानाविधा गदाः ॥३३।३४॥ व्यवच्छेत्तमग्रचा भवन्ति । होति निखये । कथमेवमित्याह - तजावर्गीत्यादि । रुजा: पीड़ाविग्रेषा:, वर्णा जातयो रोगाणां भोग्यकालादिविचित्राचिन्त्यस्वभाव- दर्णनात, समुखानानि निदानानि, स्थानानि आमाणय-पक्षाणय-फुस्फुस-इट्यन्वा दीनि रोगाधिष्ठानानि, संखानानि लचणानि, तेषां नामानि संज्ञाविशेषास्तै- भिंद्यमानाः सन्तः । नामेतिपदेन प्रत्यकं सम्बन्धः न तु नामभेदादपि भेद इति व्याख्येयं, तादृश्मेदकल्पनाया अयुक्तत्वात्। तथाहि रुजाभेदाद व्याधिमेदो यथा त्रतीसार-प्रवाह्तिकयोः । वर्णभेदाद् भेदो यथा ऌतीयक-चातुर्थकज्वरयोः । समुखान- भेदादु भेदो यथा धुस्तूराहिफीन जन्यविषलचणादीनाम् । स्यानभेदादु भेदो यथा स एव वायु: सक्षिगिती ग्टभ्रसीं बाइगतच विष्वाचीं जनयति । तदेवं रोगाणाम- नन्तत्वे सिर्डेऽपि ज्ञाततमाः केचिदवश्यं ज्ञातव्याः । “व्यवस्थाकरणं तेषां यवास्यूलेषु संग्रह” इति ॥ एतेषु चार्षाऽनार्षय्रत्यविव्वतेष्वनेकेषु रोगेषु कालान्तरपरिणामादि-कारण-विशेष- वशात् तेषुचिद्विलुप्तप्रायेष्वन्येषु रूपान्तरं प्राप्तेष्वपरेषु च नवीनरूपैः प्राटुर्भू तेषु तत्तद्रोगविनिश्वयोपक्रमाऽसमर्थप्रायानुपलभ्य वैद्यविद्योपजीविन आर्षाभप्रायं सष्टीकुर्वमाइ - दोषट्ट्रप्ये ति । दोषा वातपित्तकफाः, टूष्याणि</p>
+<p>रसरका दोनि, तेषां गणः समूहः, तस्मित्रभित्रे सर्वत सर्वदा खरूपतस्तयाविध एव</p>
+<p>ब्रह्टदेशकालादिपरिसामाडेतोः—ब्रह्टस्य वत्त मानेऽपि।</p>
+<p>श्रभाश्रभनमा- फलरूपस, देगानां कालस चानेकवा परिणामात् नानाविवविषयीयात् । काला- दीत्यादिपदेन नानाविधमिष्याहारविहाराणां ग्रहण्म्। तयाहि पूर्वे याद्रणा मिथ्याहारविहारा लोकै: कचित कदाचिद्पयुज्यन्ते सा, तानेवेदानीं नियमेनोप- युद्धते बह्रवस्ततोऽपि नवनवरोगविंग्रेषसमुद्भव इति भावः । संमूर्च्छनविंग्रेषतः--- तयाविधविपर्थ्ययजनित-दोषट्रत्र्यसंघटनप्रकारभेदात् । पुराणाः प्रसिद्धाः प्राचा</p>
+<p>प्रविलीयन्ते विलुप्ता भवन्ति, गदा रोगा इत्यन्वयः।</p>
+<p>नवीना ग्रन्थोत्ताः श्रंभिनवास रोगाः प्राटुरासते प्राटुर्भवन्ति । विभिद्यन्ते स्थितास्वेति – त एव रोगा भिम्ररूपाः सन्तो रोगान्तरवत् प्रतीयन्ते । तत पुराणरोगाणां विलोपो यथा शुक्रदोष- केग्रसीमंतकज्ज्वरादीनाम्, तथाहि सुत्रुते “व्याधयस्तत जायन्ते दग्र चाष्टी च शूकजा” इत्यादि, “त्रसाध्यो बलवान् यसु केश्सीमन्तकज्ज्वर:” इति च। स्थितानां भिन्नरूपलं, यथा माधवीयनिदानोड्गृत चरकोक्त समतिदोष- संविपातादेः। नह्तीदानीं प्रायः संविपातज्वरे—“कोठानां</p>
+<p>ध्यावरतानां मण्डलानांच दर्शनं” भवति। नवानां प्रादुर्भावः, यथा फिरङ्गरोग-ग्रन्थित- संविपातादीनां वच्चमाणानाम्। अत चार्यं प्राचां समातिर्यथा-चरके तते व “विकारनामाकुण्रलो जिन्नियात्र कदाचन। नन्नि सर्वविकाराणां नामतोऽस्ति भुवा स्थिति” रिति । अस्य ह्ययमभिसन्धिः । अनन्ताः खलु रोगा अभुवस्थितयय, अमी च समुत्यवाः समुत्यद्यमानाः समुत्यत्मामानाञ्च न तावत्मवे शक्या निर्देष्टु-</p>
+<p>ये पुनरिदानीं प्रसिदास्तेऽस्माभिर्निदिग्धन्ते नाम- मियत्तया नामतः। लत्तगादिभिः ; कालान्तरागामिनसु लत्तगादिपरिलत्तगेन सम्यग् वेदितव्याः । न चेदं लज्जापदं यदसादीयसंहितायामपि केषाचिद्रोगाणां न लभ्येरन् लच्चणादी- नीति ; निरवधिर्ह्ति कालो विपरिणामी नियतपरिवृत्तिग्रीलञ्च जगत्, कथं न्वत्र नियमो भुवसंस्थानलचणास्तयाविधा एव सदा वर्त्तरन् रोगा इति। अन्यचाह सुश्रुतोऽपि—“श्रनुक्तमपि दोषाग्ां लिङ्गैर्व्याधिमुपाचरेत्’’ इति (सु०सू० ३५ऋ०) । अस्य ह्ययमभिप्रायः। बह्रवः खल्बसाभिरभिहिता रोगाः, सन्ति चेतरे समुत्पत्प्रमाना ये नेह्र ग्रच्या विवरीतुम् । उपक्रमसु तेषां सच्चगदर्शनाद्दोष- संयोगविशेषानुमानतो दर्शितदिशा तत्तद्दोषप्रशमनाद्युपायविधानेन विधेय इति।</p>
+<p>मन्वेवमास्तां नवीनरोगमंघो नाम, तथापि यदि सीञ्चतेङ्गितानुसारेण तत्त- द्रोगारम्भकदोषानुमानपुर:सर-दोषप्रशमनभेषजादिप्रदानेनैव तत्तद्रोगनिवत्तिः, अलं तर्हि नवीनरोगलचण्परिज्ञानप्रयासेनेति चेत्, उच्यते। त्रिविधो हि रोगाणामुपक्रमो भवति ईतुप्रत्यनीको व्याधिप्रत्यनीक उभयप्रत्यनीकचेति । तत्न खल्पबलदोषारब्धो हेतुप्रत्यनीकोपन्नमेण मध्यबलदोषारब्धो व्याधिप्रत्यनीकोप क्रमेण महावलदोषारव्यस्तुभयप्रत्यनीकोपक्रमेण प्रशाम्यति रोगः इति.तत्त्वविदां सिंखान्तः । वत्त्यमाणनवीनरोगासु प्रायगो मध्यवलदोषारआ महाबलदोषारआ वा दुरुपक्रमार्थति व्याधिप्रत्यनीको हेतुव्याधिप्रत्यनीको वैषां भवितुर्भच्चत्युपक्रमः ।</p>
+<p>व्याधिविग्रेषनिश्वायकात्तचिकित्साविग्रेषोपदेशकाचागमाटते न तादृशोयक्रमञ्च शकाः कर्त्तम् । सीश्रतोपदेशसु खल्पबलनवीनरोगेष्वेव चरितार्थौ नाधिकबल- नवोनरोगबित्यमोघ एवायमभिनवरोगलचणपरिज्ञानप्रयासः । किञ्च, अनभ्यस्त- नवीनरीग तच गविशेषो भिषङ् नवीनरोगेषु परिज्ञात-रोग तच गासाद ग्याऽसाट ग्य-. दर्गनात् संगयानो नैव वा गक्नुयादुजाः प्रतिकर्त्तुं इन्यादातुरमसमञ्जसो- पत्रमणेन । न चायमलं पूर्वत एव प्रतिविधातुं वच्चमाणफस्फ्साघातसत्रिपातस्यं</p>
+<p>सिडान्त-निदानम।</p>
+<p>प्रबन्धेषु ततः प्राचामुक्तानुक्ताक्टतीन् गदान् ।</p>
+<p>भाविष्कृततमान् ब्रूमः स्फुटलिङ्गान् समासतः ॥ ३५ ॥ पञ्चमे ,सप्तमे वा दिवसे भविष्यन्तोमकसाज्वरनिस्त्तीं प्राय: प्राणान्तकरीम्, पान्त्रिकाख्ये वा संत्रिपाते दितीये वतीये वा सप्ताई जनिष्यमाणं रत्तास्तावच्च। तस्मादितोऽपि पुष्कलफलो नवीनरोगलच्चणाभ्यासप्रयासः ॥ अतएवाइः---"तस्मा- हिकारप्रक्षतीरधिष्ठानान्तराणि च। समुत्यानविशेषांच बुढा कम्म</p>
+<p>समा- चरेत्॥” इति ( च॰ सतव० १८ अ०)।</p>
+<p>भयैवं तैकार्लिकनिखिलरोगाणामानन्त्यं विगदीक्वत्य विवच्चितं प्रतिजानीते- प्रबन्धे जिति। ततः, यत एवं तस्मादेतोः, प्राचां पूर्वतनानामाचार्य्याणां प्रबन्धेष ग्रन्थे ष उत्ताक्ततीननुत्ताक्ततींथ, स्प्रष्टोत्तस्वरूपानस्प्रष्टोत्तस्वरूपाननभिद्दित- स्वरूपां ये ति फलितार्थः । स्फटलिङ्गान् परिव्यक्तलचणत्वेन सुप्रसिद्धान् गदान् रोगान् समासतः संचिपतो ब्रमो वर्णयामः । नन्वपरिसंख्येया रोगा इति खयं प्रतिपाद्य कथमधुना त एव परिमंख्याय वर्णनीयास्त्रयेत्याणंच विशेषणमाह- षाविष्कृततमानिति । आविष्कृततमाः मम्यक् खरूपादिपरिन्नानेन य द्रदानौं परिज्ञाततमास्तानिव बूमी न तु मर्वान्, सर्वेषां खरूपवचनस्याग्रकात्वात्। इयञ्चाषीं ग्रेंसी यदाविष्कृततमवचनं नाम । तथाहि चरकः—“अश्रीतिर्वातजा विकारा'' इत्युपक्रस्य उपमंहरति ‘'इमे द्याबिष्कृततमा'' इत्यादि । ( च॰ स्॰ ११ अ०)। एवञ्च कालान्तरागामिनोऽपि रोगाः स्फुटलचणा अवश्यं वेदितव्या वर्णयतव्यास्रेति सूचर्त ॥ ६ ॥</p>
+<p>इति</p>
+<p>योगनागयणा करुणावतार श्रीक्रणाचे तन्य-</p>
+<p>तनशीक्षतधन्य जनिश्रीमद्र घनन्दनगांग्वामिवंशावर संख</p>
+<p>विद्याक्ल्पट्रमत्यत्वर्धनामः सर्वतत्त्व --चीविश्वनायोपम चौविश्वनाय-</p>
+<p>कविराजायाजस्य निद्धि बमारतीय मिषक् सम्प्रेलन लच्च-वैधावतंस-पदवी कस्य</p>
+<p>एम-ए विद्यानिचि कविभूषण-कविराजादि नानापाधिकस्य</p>
+<p>योगगनाथ सेन भिषजः क्षती</p>
+<p>सिडान्तनिदाने</p>
+<p>दोषद्रष्यादिनिर्णयाख्यः प्रथमोऽध्यायः ।</p>
+<p><em>Scan pages 21–45 of the <a href="https://archive.org/details/in.ernet.dli.2015.553650">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p23-1">
+<p>सिराभ्य य पुनर्ह्वदयाभिमुखं प्रवर्त्तमाना रक्तसंवह्ननादिक्रियाऽपि वातक्ततेवति&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>एषा ज्व रत्तसंवद्दनक्रियाऽस्मदीय "प्रत्यक्तशाशीव" सम्यग् वर्णिताः&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>अंगा सच्चगगप्रधान इति प्रत्ययस्त केषाधित् प्रामादिक एव । म चास्नाभिरये निरसः: ।&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>सहायः । स्नेषकः सन्ध्यन्तः स्ने हवत् पिच्छिलपदार्धमयः-द्रति । तर्पकोऽपि स्नेषा&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-2">
+<p>दिगृण इति सत्त्वतमः सम्पृत्तः, तेन हैजमम्य सत्त्वगुणस्य सम्पर्कादुणाः, सामस्य तभोगुणस्य सम्पर्का- च्छीतय, खयं तु खभावाद्र जोगुणभ्यिष्ठ इत्यभिप्राय:। २ विरुपं हि स्थूलं पित्तं पाचकाख्यं सुवेदं शारीर जै:। तवामाग्रये अस्तरमं, यहण्यां पिनकांषादागतं कट्तिकप्रायं, अन्याणयात्रि:स्तं कटरसम्। भतएब पित्तं बचिदसं, बचित् कट चाइगिति तत्त्वम्।&#160;<a class="footnote-backref" href="#fnref:p27-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>वातादीनां तु दोषसंज्ञा धातुसंज्ञा च, कचित् मलमंजाऽपि - इत्य क्रपूर्वम् ।&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>तुल्यार्थकम् । २ यथा निदानटीकायां प्रवर्षे रूपऱ्याख्याने विजयः ।&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: प्रस्तावना ।">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+प्रस्तावना ।
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. अथ द्वितीयोऽध्यायः ।">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. अथ द्वितीयोऽध्यायः ।
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
